@@ -1,0 +1,28 @@
+{
+  "app": {
+    "name": "Peptides",
+    "tagline": "What we know about these substances, and what we don't"
+  },
+  "nav": {
+    "catalog": "Catalog",
+    "education": "Learn",
+    "tools": "Tools",
+    "tracking": "Records",
+    "about": "About"
+  },
+  "screens": {
+    "catalog": { "title": "Compound catalog" },
+    "education": { "title": "Educational module" },
+    "tools": { "title": "Tools" },
+    "tracking": { "title": "Records" },
+    "about": { "title": "About" }
+  },
+  "common": {
+    "language": "Language",
+    "notYetBuilt": "This part is still being built.",
+    "backToCatalog": "Back to catalog"
+  },
+  "disclaimer": {
+    "footerLink": "Educational reference, not medical advice — see the About page"
+  }
+}

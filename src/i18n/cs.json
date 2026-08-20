@@ -1,0 +1,28 @@
+{
+  "app": {
+    "name": "Peptidy",
+    "tagline": "Co o těchto látkách víme a co nevíme"
+  },
+  "nav": {
+    "catalog": "Katalog",
+    "education": "Vzdělávání",
+    "tools": "Nástroje",
+    "tracking": "Záznamy",
+    "about": "O aplikaci"
+  },
+  "screens": {
+    "catalog": { "title": "Katalog látek" },
+    "education": { "title": "Vzdělávací modul" },
+    "tools": { "title": "Nástroje" },
+    "tracking": { "title": "Záznamy" },
+    "about": { "title": "O aplikaci" }
+  },
+  "common": {
+    "language": "Jazyk",
+    "notYetBuilt": "Tato část se teprve staví.",
+    "backToCatalog": "Zpět na katalog"
+  },
+  "disclaimer": {
+    "footerLink": "Vzdělávací přehled, ne lékařská rada — více na stránce O aplikaci"
+  }
+}
