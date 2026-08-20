@@ -22,6 +22,83 @@
     "notYetBuilt": "Tato část se teprve staví.",
     "backToCatalog": "Zpět na katalog"
   },
+  "evidence": {
+    "axis": "Síla důkazů",
+    "grade": {
+      "A": {
+        "short": "A — nejsilnější důkazy",
+        "label": "Více nezávislých humánních studií nebo schválený lék"
+      },
+      "B": { "short": "B — dobré důkazy", "label": "Humánní studie, ale malé, krátké nebo v jiné populaci" },
+      "C": { "short": "C — omezené důkazy", "label": "Pouze humánní pilotní nebo pozorovací data" },
+      "D": { "short": "D — jen zvířata", "label": "Pouze zvířecí modely" },
+      "E": { "short": "E — nejslabší důkazy", "label": "Pouze laboratorní pokusy, teorie nebo pozorování" }
+    }
+  },
+  "risk": {
+    "axis": "Riziko",
+    "tier": {
+      "R1": { "short": "R1 — nejnižší riziko", "label": "Schválený lék s popsaným bezpečnostním profilem" },
+      "R2": { "short": "R2 — známé riziko", "label": "Humánní bezpečnostní data existují, ale mimo schválené použití" },
+      "R3": { "short": "R3 — neznámé riziko", "label": "Žádná humánní bezpečnostní data, dlouhodobé účinky neznámé" },
+      "R4": { "short": "R4 — nejvyšší riziko", "label": "Doložená závažná toxicita nebo přerušený vývoj" }
+    }
+  },
+  "tag": {
+    "peptide": "Peptid",
+    "nonPeptide": "Nepeptid"
+  },
+  "sequence": {
+    "title": "Aminokyselinový řetězec",
+    "length_one": "{{count}} aminokyselina",
+    "length_few": "{{count}} aminokyseliny",
+    "length_many": "{{count}} aminokyseliny",
+    "length_other": "{{count}} aminokyselin",
+    "unknownSequence_one": "Sekvence se zde neuvádí. Řetězec má {{count}} aminokyselinu.",
+    "unknownSequence_few": "Sekvence se zde neuvádí. Řetězec má {{count}} aminokyseliny.",
+    "unknownSequence_many": "Sekvence se zde neuvádí. Řetězec má {{count}} aminokyseliny.",
+    "unknownSequence_other": "Sekvence se zde neuvádí. Řetězec má {{count}} aminokyselin.",
+    "nonPeptideNote": "Tato látka není peptid, ale {{className}}. Aminokyselinový řetězec nemá — schéma ukazuje, jak je molekula stavěná ve skutečnosti.",
+    "property": {
+      "hydrophobic": "hydrofobní",
+      "polar": "polární",
+      "positive": "kladně nabitá",
+      "negative": "záporně nabitá"
+    }
+  },
+  "chemicalClass": {
+    "natural_peptide": "přirozený peptid",
+    "synthetic_peptide_analog": "syntetický analog peptidu",
+    "peptide_hormone": "peptidový hormon",
+    "growth_factor": "růstový faktor",
+    "fusion_protein": "fúzní bílkovina",
+    "cosmetic_peptide": "kosmetický peptid",
+    "protein_toxin": "bakteriální bílkovinný toxin",
+    "small_molecule": "malá molekula",
+    "nucleoside_analog": "analog nukleosidu",
+    "nucleotide": "nukleotid",
+    "hormone_non_peptide": "nepeptidový hormon",
+    "solvent": "rozpouštědlo",
+    "undisclosed_formulation": "přípravek s nezveřejněným složením"
+  },
+  "category": {
+    "metabolic": "Metabolismus a hmotnost",
+    "gh_axis": "Osa růstového hormonu",
+    "repair": "Regenerace a hojení",
+    "mitochondrial": "Mitochondrie a buněčná energie",
+    "longevity": "Longevita",
+    "immune": "Imunita a zánět",
+    "nootropic": "Kognice",
+    "sleep": "Spánek",
+    "reproductive": "Reprodukce a hormonální osa",
+    "sexual": "Sexuální funkce",
+    "muscle": "Svalová hmota a výkon",
+    "cosmetic": "Kůže, vlasy, pigmentace",
+    "ancillary": "Pomocné látky"
+  },
+  "empty": {
+    "generic": "Pro tuto látku nejsou v této sekci publikována žádná data."
+  },
   "disclaimer": {
     "footerLink": "Vzdělávací přehled, ne lékařská rada — více na stránce O aplikaci"
   }

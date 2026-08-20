@@ -2,16 +2,15 @@ import { BrowserRouter, Route, Routes } from "react-router";
 import { Analytics } from "@vercel/analytics/react";
 import { AppShell } from "./components/AppShell";
 import { Placeholder } from "./screens/Placeholder";
+import { VisualSystemPreview } from "./screens/VisualSystemPreview";
 
 export default function App() {
   return (
     <BrowserRouter>
       <Routes>
         <Route element={<AppShell />}>
-          <Route
-            index
-            element={<Placeholder titleKey="screens.catalog.title" phase="Fáze 4" />}
-          />
+          {/* Dočasně: přehlídka vizuálního systému. Ve fázi 4 ji nahradí katalog. */}
+          <Route index element={<VisualSystemPreview />} />
           <Route
             path="latka/:id"
             element={<Placeholder titleKey="screens.catalog.title" phase="Fáze 4" />}
