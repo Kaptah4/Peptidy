@@ -43,6 +43,11 @@ export function AppShell() {
             >
               {t("disclaimer.footerLink")}
             </Link>
+            {/* Označení sestavení — podle něj se pozná, jestli zařízení
+                nedrží starou verzi z offline cache. */}
+            <p className="mt-2 font-mono text-[0.625rem] tabular-nums text-ink-dim">
+              {__BUILD_ID__}
+            </p>
           </footer>
         </div>
       </main>

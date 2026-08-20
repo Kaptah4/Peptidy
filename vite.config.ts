@@ -5,7 +5,14 @@ import tailwindcss from "@tailwindcss/vite";
 import { VitePWA } from "vite-plugin-pwa";
 import { fileURLToPath, URL } from "node:url";
 
+// Označení sestavení. Zobrazuje se v patičce, takže je z aplikace poznat,
+// kterou verzi zařízení právě používá — bez toho se stará cache pozná těžko.
+const BUILD_ID = new Date().toISOString().slice(0, 16).replace("T", " ");
+
 export default defineConfig({
+  define: {
+    __BUILD_ID__: JSON.stringify(BUILD_ID),
+  },
   resolve: {
     alias: {
       "@": fileURLToPath(new URL("./src", import.meta.url)),
