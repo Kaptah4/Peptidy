@@ -20,10 +20,160 @@
   "common": {
     "language": "Language",
     "notYetBuilt": "This part is still being built.",
-    "backToCatalog": "Back to catalog"
+    "backToCatalog": "Back to catalog",
+    "yes": "yes",
+    "no": "no"
+  },
+  "catalog": {
+    "subtitle": "A reference to published data. Not medical advice, not a how-to guide.",
+    "searchLabel": "Search compounds",
+    "searchPlaceholder": "Name or other designation",
+    "filters": "Filters",
+    "resultCount_one": "{{count}} compound",
+    "resultCount_other": "{{count}} compounds",
+    "noResults": "No compound matches your search. Try loosening the filters."
+  },
+  "filters": {
+    "sort": "Sort",
+    "sortBy": {
+      "name": "By name",
+      "evidence": "By strength of evidence",
+      "risk": "By risk"
+    },
+    "type": "Type",
+    "hideR4": "Hide R4",
+    "category": "Category",
+    "route": "Route",
+    "halfLife": "Half-life",
+    "halfLifeBand": {
+      "short": "under 6 hours",
+      "medium": "6 to 48 hours",
+      "long": "over 48 hours",
+      "unknown": "unknown"
+    },
+    "regulatory": "Regulatory status",
+    "reset": "Clear all filters"
+  },
+  "detail": {
+    "notFound": "No such compound in the catalog."
+  },
+  "section": {
+    "summary": "In short",
+    "history": "History and development",
+    "milestones": "Milestones",
+    "developmentStatus": "Where development stands today",
+    "evidence": "What we actually know",
+    "findings": "Individual findings",
+    "risk": "Risk profile",
+    "riskReasons": "Why this tier",
+    "seriousEvents": "Documented serious events",
+    "developmentHalted": "Halted development",
+    "theoreticalConcerns": "Theoretical concerns",
+    "mechanism": "Mechanism of action",
+    "claimedUses": "Claimed uses",
+    "demonstratedEffects": "Demonstrated effects",
+    "pharmacokinetics": "Pharmacokinetics",
+    "metabolism": "Clearance",
+    "oralBioavailability": "Taken orally",
+    "steadyState": "Steady state",
+    "dosing": "Dosing",
+    "timing": "Timing",
+    "foodInteraction": "Relation to food",
+    "notes": "Notes",
+    "cycling": "Cycling and timing",
+    "reconstitution": "Reconstitution and storage",
+    "storageLyophilized": "Storing the powder",
+    "storageReconstituted": "Storing after reconstitution",
+    "sideEffects": "Adverse effects",
+    "onsetTiming": "When they appear",
+    "reversibility": "Reversibility",
+    "aboutTheseNumbers": "Where these numbers come from",
+    "contraindications": "Contraindications and interactions",
+    "absoluteContraindications": "Absolute contraindications",
+    "relativeContraindications": "Relative contraindications",
+    "populations": "Special populations",
+    "drugInteractions": "Drug interactions",
+    "stopSignals": "When to stop immediately",
+    "stopSignalsTitle": "Stop and see a doctor",
+    "monitoring": "What to monitor",
+    "combinations": "Combinations with other substances",
+    "addedRisks": "What the combination adds in risk",
+    "myths": "Myths and claims",
+    "regulatory": "Regulatory and legal status",
+    "approvedIndications": "Approved indications",
+    "czEuStatus": "Situation in Czechia and the EU",
+    "pricing": "Indicative prices",
+    "sources": "Sources and verification date",
+    "structure": "Molecular structure"
+  },
+  "field": {
+    "discoveredYear": "Year described",
+    "discoveredBy": "Described by",
+    "evidenceGrade": "Evidence grade",
+    "humanTrials": "Human trials",
+    "largestTrial": "Largest trial",
+    "participants": "{{count}} participants",
+    "replication": "Independent confirmation",
+    "riskTier": "Risk tier",
+    "halfLife": "Half-life",
+    "halfLifeSource": "Source of the half-life figure",
+    "tmax": "Time to peak",
+    "hours_one": "{{count}} hour",
+    "hours_other": "{{count}} hours",
+    "days_one": "{{count}} day",
+    "days_other": "{{count}} days",
+    "weeks_one": "{{count}} week",
+    "weeks_other": "{{count}} weeks",
+    "dataOrigin": "Where the dosing comes from",
+    "route": "Route",
+    "frequency": "Frequency",
+    "startingDose": "Starting dose",
+    "maintenanceDose": "Maintenance dose",
+    "titration": "Dose escalation",
+    "maxReported": "Highest reported",
+    "cycleDuration": "Typical duration",
+    "washout": "Washout",
+    "diluent": "Diluent",
+    "vialSizes": "Common sizes (mg)",
+    "stability": "Stability after reconstitution",
+    "lightSensitive": "Light sensitive",
+    "frequencySource": "Source of frequency data",
+    "regulatoryStatus": "Status",
+    "wada": "On the WADA list",
+    "approvedIn": "Approved in",
+    "chemicalClass": "Chemical class",
+    "molecularWeight": "Molecular weight",
+    "lastVerified": "Verified",
+    "contentComplete": "Record complete",
+    "source": "source"
+  },
+  "empty": {
+    "generic": "No data have been published for this substance in this section.",
+    "milestones": "No documented milestones can be traced for this substance.",
+    "findings": "No specific findings have been published for this substance to point to.",
+    "seriousEvents": "No serious events have been published. For a substance nobody monitors systematically, that does not mean none occurred — there is nowhere to report them.",
+    "theoreticalConcerns": "No theoretical concerns have been raised in the literature.",
+    "claimedUses": "No specific claimed use attaches to this substance.",
+    "demonstratedEffects": "No effect has been demonstrated in humans. That is not the same as the substance not working — it means nobody has checked.",
+    "dosing": "There is no dosing derived from human trials or a registration document for this substance.",
+    "reconstitutionNotApplicable": "This substance is not reconstituted. It comes as a ready-made solution or is given by another route.",
+    "sideEffectFrequency": "No data on the frequency of adverse effects have been published. There was no registration trial and nobody monitored users systematically.",
+    "seriousSideEffects": "No serious adverse effects have been published. That says more about nobody looking than about there being none.",
+    "absoluteContraindications": "No absolute contraindications have been established. For an unregistered substance, nobody set them — there is no one to.",
+    "relativeContraindications": "No relative contraindications have been established.",
+    "populations": "For special populations — pregnancy, breastfeeding, adolescents, older adults, cancer history — there are no data on this substance.",
+    "drugInteractions": "Interactions with other medicines have not been studied for this substance. The absence of a record does not mean interactions do not exist.",
+    "stopSignals": "No specific warning signs for stopping have been published.",
+    "monitoring": "No specific monitoring is suggested, because there is nothing established about this substance's effects in humans to monitor.",
+    "combinations": "No combinations worth noting have been described for this substance.",
+    "myths": "No widespread claims about this substance need correcting.",
+    "pricing": "Price bands for this substance have not been calculated yet.",
+    "sources": "No sources are listed for this record yet."
   },
   "evidence": {
     "axis": "Strength of evidence",
+    "singleGroupNote": "All published literature on this substance comes from a single institute. Without independent confirmation there is no way to tell a real finding from an error or bias of one team.",
+    "noHumanData": "None of the findings listed comes from an experiment in humans. Carrying a result from cell culture or an animal over to humans is a step that routinely fails.",
     "grade": {
       "A": { "short": "A — strongest evidence", "label": "Multiple independent human trials or an approved drug" },
       "B": { "short": "B — good evidence", "label": "Human trials, but small, short or in a different population" },
@@ -34,6 +184,7 @@
   },
   "risk": {
     "axis": "Risk",
+    "requiresMedical": "Administering this substance is a medical procedure. The risk lies not only in the substance but in how and by whom it is given.",
     "tier": {
       "R1": { "short": "R1 — lowest risk", "label": "Approved drug with a characterised safety profile" },
       "R2": { "short": "R2 — known risk", "label": "Human safety data exist, but outside approved use" },
@@ -58,6 +209,115 @@
       "positive": "positively charged",
       "negative": "negatively charged"
     }
+  },
+  "species": {
+    "human": "human",
+    "rat": "rat",
+    "mouse": "mouse",
+    "primate": "primate",
+    "dog": "dog",
+    "in_vitro": "cell culture",
+    "other": "other"
+  },
+  "studyType": {
+    "rct": "randomised trial",
+    "open_label": "open-label trial",
+    "observational": "observational study",
+    "case_report": "case report",
+    "animal": "animal model",
+    "in_vitro": "laboratory experiment",
+    "review": "review article",
+    "meta_analysis": "meta-analysis"
+  },
+  "replication": {
+    "independently_replicated": "independently confirmed",
+    "single_group_only": "single institute only",
+    "not_replicated": "not reproduced",
+    "unknown": "unknown"
+  },
+  "halfLifeSource": {
+    "human_pk_study": "measured in humans",
+    "animal_pk_study": "measured in animals",
+    "manufacturer_label": "manufacturer's figure",
+    "estimated": "estimate",
+    "unknown": "unknown"
+  },
+  "dosingOrigin": {
+    "human_trials": "from human trials",
+    "approved_label": "from a registration document",
+    "animal_extrapolation": "extrapolated from animals",
+    "community_practice": "from community practice, no data",
+    "unknown": "unknown"
+  },
+  "route": {
+    "subcutaneous": "subcutaneous",
+    "intramuscular": "intramuscular",
+    "intravenous": "intravenous",
+    "oral": "oral",
+    "intranasal": "intranasal",
+    "topical": "topical"
+  },
+  "frequencySource": {
+    "clinical_trials": "clinical trials",
+    "postmarketing": "post-marketing reports",
+    "case_reports": "individual case reports",
+    "anecdotal": "user accounts",
+    "none": "none"
+  },
+  "sideEffects": {
+    "veryCommon": "Very common (over 10%)",
+    "common": "Common (1 to 10%)",
+    "uncommon": "Uncommon (under 1%)",
+    "serious": "Serious"
+  },
+  "populationSeverity": {
+    "avoid": "avoid",
+    "caution": "caution",
+    "no_data": "no data"
+  },
+  "interactionSeverity": {
+    "low": "minor",
+    "moderate": "moderate",
+    "high": "major"
+  },
+  "evidenceBasis": {
+    "documented": "documented",
+    "theoretical": "theoretical"
+  },
+  "relationship": {
+    "documented_synergy": "documented in humans",
+    "theoretical_synergy": "theory only",
+    "community_practice": "practice without data",
+    "redundant": "redundant duplication",
+    "avoid": "avoid"
+  },
+  "combinations": {
+    "humanDataExists": "The combination has been studied in humans.",
+    "noHumanData": "The combination has not been studied in humans."
+  },
+  "verdict": {
+    "supported": "Supported",
+    "partially_supported": "Partly supported",
+    "unsupported": "Unsupported",
+    "contradicted": "Contradicted"
+  },
+  "regulatoryStatus": {
+    "approved_drug": "approved drug",
+    "investigational": "investigational",
+    "research_chemical": "research use only",
+    "prescription_only": "prescription only",
+    "not_for_human_use": "not for human use",
+    "cosmetic_unregulated": "unregulated cosmetic"
+  },
+  "regulatory": {
+    "controlledConcern": "Controlled-substance rules may apply to this substance. Legal status differs between countries and can change."
+  },
+  "sourceType": {
+    "pubmed": "PubMed",
+    "clinicaltrials": "trial registry",
+    "regulatory": "official document",
+    "review": "review article",
+    "other": "other"
   },
   "chemicalClass": {
     "natural_peptide": "a natural peptide",
@@ -89,8 +349,33 @@
     "cosmetic": "Skin, hair, pigmentation",
     "ancillary": "Ancillary substances"
   },
-  "empty": {
-    "generic": "No data have been published for this substance in this section."
+  "pricing": {
+    "pending": "Price bands will be added."
+  },
+  "notice": {
+    "dosing": {
+      "title": "About dosing",
+      "body": "The figures here describe what has been published, not what you should take. Most substances in this catalogue are not approved for human use anywhere, and using them without medical supervision is not recommended."
+    },
+    "dosingSuppressed": {
+      "title": "Dosing is not given here"
+    },
+    "combinations": {
+      "title": "About combinations",
+      "body": "This is not a list of recommended combinations. For the vast majority of pairs there are no data at all on giving them together in humans — so every combination is a step into the unknown, even when both substances look well studied on their own."
+    },
+    "incomplete": {
+      "title": "Incomplete record",
+      "body": "This record is not finished yet. Some sections may be empty even though data exist."
+    }
+  },
+  "firstRun": {
+    "title": "Before you start",
+    "purpose": "This app is an educational and reference overview of published scientific data. It is not medical advice and not a how-to guide. Its purpose is to show what we actually know about these substances — and above all what we don't.",
+    "notApproved": "Most of the substances listed are not approved for human use anywhere in the world. Using them without medical supervision is not recommended.",
+    "pricing": "The prices shown are indicative and refer to an unregulated market where nobody guarantees what a product actually contains.",
+    "accept": "I understand",
+    "fullText": "Read the full text"
   },
   "disclaimer": {
     "footerLink": "Educational reference, not medical advice — see the About page"

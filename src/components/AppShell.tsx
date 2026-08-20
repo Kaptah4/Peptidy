@@ -1,5 +1,6 @@
-import { Outlet, useLocation } from "react-router";
+import { Link, Outlet, useLocation } from "react-router";
 import { useEffect, useRef } from "react";
+import { useTranslation } from "react-i18next";
 import { BottomNav } from "./BottomNav";
 import { LanguageToggle } from "./LanguageToggle";
 
@@ -11,6 +12,7 @@ import { LanguageToggle } from "./LanguageToggle";
 export function AppShell() {
   const location = useLocation();
   const mainRef = useRef<HTMLElement>(null);
+  const { t } = useTranslation();
 
   // Při přechodu na jinou obrazovku začít nahoře, ne tam, kde skončila předchozí.
   useEffect(() => {
@@ -32,6 +34,16 @@ export function AppShell() {
       <main ref={mainRef} className="min-h-0 flex-1 overflow-y-auto overscroll-contain">
         <div className="mx-auto max-w-lg px-4 pt-5 pb-8">
           <Outlet />
+
+          {/* Patička je vidět na každé obrazovce — upozornění nepatří do šedi. */}
+          <footer className="mt-10 border-t border-line pt-4">
+            <Link
+              to="/o-aplikaci"
+              className="block text-xs leading-relaxed text-balance text-ink-dim underline underline-offset-2 hover:text-ink-muted"
+            >
+              {t("disclaimer.footerLink")}
+            </Link>
+          </footer>
         </div>
       </main>
 

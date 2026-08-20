@@ -20,10 +20,168 @@
   "common": {
     "language": "Jazyk",
     "notYetBuilt": "Tato část se teprve staví.",
-    "backToCatalog": "Zpět na katalog"
+    "backToCatalog": "Zpět na katalog",
+    "yes": "ano",
+    "no": "ne"
+  },
+  "catalog": {
+    "subtitle": "Přehled publikovaných dat. Není to lékařská rada ani návod k užívání.",
+    "searchLabel": "Hledat látku",
+    "searchPlaceholder": "Název nebo jiné označení",
+    "filters": "Filtry",
+    "resultCount_one": "{{count}} látka",
+    "resultCount_few": "{{count}} látky",
+    "resultCount_many": "{{count}} látky",
+    "resultCount_other": "{{count}} látek",
+    "noResults": "Zadání neodpovídá žádná látka. Zkuste rozvolnit filtry."
+  },
+  "filters": {
+    "sort": "Řazení",
+    "sortBy": {
+      "name": "Podle názvu",
+      "evidence": "Podle síly důkazů",
+      "risk": "Podle rizika"
+    },
+    "type": "Typ látky",
+    "hideR4": "Skrýt R4",
+    "category": "Kategorie",
+    "route": "Cesta podání",
+    "halfLife": "Poločas",
+    "halfLifeBand": {
+      "short": "do 6 hodin",
+      "medium": "6 až 48 hodin",
+      "long": "nad 48 hodin",
+      "unknown": "neznámý"
+    },
+    "regulatory": "Regulační status",
+    "reset": "Zrušit všechny filtry"
+  },
+  "detail": {
+    "notFound": "Taková látka v katalogu není."
+  },
+  "section": {
+    "summary": "Ve zkratce",
+    "history": "Historie a vývoj",
+    "milestones": "Milníky",
+    "developmentStatus": "Stav vývoje dnes",
+    "evidence": "Co skutečně víme",
+    "findings": "Jednotlivé nálezy",
+    "risk": "Rizikový profil",
+    "riskReasons": "Proč právě tento stupeň",
+    "seriousEvents": "Doložené závažné příhody",
+    "developmentHalted": "Přerušený vývoj",
+    "theoreticalConcerns": "Teoretické obavy",
+    "mechanism": "Mechanismus účinku",
+    "claimedUses": "Deklarovaná použití",
+    "demonstratedEffects": "Doložené účinky",
+    "pharmacokinetics": "Farmakokinetika",
+    "metabolism": "Odbourávání",
+    "oralBioavailability": "Podání ústy",
+    "steadyState": "Ustálená hladina",
+    "dosing": "Dávkování",
+    "timing": "Časování",
+    "foodInteraction": "Vztah k jídlu",
+    "notes": "Poznámky",
+    "cycling": "Cyklování a časování",
+    "reconstitution": "Ředění a skladování",
+    "storageLyophilized": "Skladování prášku",
+    "storageReconstituted": "Skladování po naředění",
+    "sideEffects": "Nežádoucí účinky",
+    "onsetTiming": "Kdy se objevují",
+    "reversibility": "Vratnost",
+    "aboutTheseNumbers": "Odkud tato čísla pocházejí",
+    "contraindications": "Kontraindikace a interakce",
+    "absoluteContraindications": "Absolutní kontraindikace",
+    "relativeContraindications": "Relativní kontraindikace",
+    "populations": "Zvláštní skupiny",
+    "drugInteractions": "Lékové interakce",
+    "stopSignals": "Kdy okamžitě přestat",
+    "stopSignalsTitle": "Vysadit a vyhledat lékaře",
+    "monitoring": "Co sledovat",
+    "combinations": "Kombinace s jinými látkami",
+    "addedRisks": "Co kombinace přidává za riziko",
+    "myths": "Mýty a tvrzení",
+    "regulatory": "Regulační a právní status",
+    "approvedIndications": "Schválené indikace",
+    "czEuStatus": "Situace v ČR a EU",
+    "pricing": "Orientační ceny",
+    "sources": "Zdroje a datum ověření",
+    "structure": "Stavba molekuly"
+  },
+  "field": {
+    "discoveredYear": "Rok objevu",
+    "discoveredBy": "Kdo popsal",
+    "evidenceGrade": "Stupeň důkazů",
+    "humanTrials": "Humánních studií",
+    "largestTrial": "Největší studie",
+    "participants": "{{count}} účastníků",
+    "replication": "Nezávislé potvrzení",
+    "riskTier": "Stupeň rizika",
+    "halfLife": "Poločas",
+    "halfLifeSource": "Zdroj údaje o poločase",
+    "tmax": "Vrchol hladiny",
+    "hours_one": "{{count}} hodina",
+    "hours_few": "{{count}} hodiny",
+    "hours_many": "{{count}} hodiny",
+    "hours_other": "{{count}} hodin",
+    "days_one": "{{count}} den",
+    "days_few": "{{count}} dny",
+    "days_many": "{{count}} dne",
+    "days_other": "{{count}} dnů",
+    "weeks_one": "{{count}} týden",
+    "weeks_few": "{{count}} týdny",
+    "weeks_many": "{{count}} týdne",
+    "weeks_other": "{{count}} týdnů",
+    "dataOrigin": "Odkud dávkování pochází",
+    "route": "Cesta podání",
+    "frequency": "Frekvence",
+    "startingDose": "Zahajovací dávka",
+    "maintenanceDose": "Udržovací dávka",
+    "titration": "Zvyšování dávky",
+    "maxReported": "Nejvyšší uváděná",
+    "cycleDuration": "Obvyklá délka",
+    "washout": "Pauza",
+    "diluent": "Rozpouštědlo",
+    "vialSizes": "Běžné velikosti (mg)",
+    "stability": "Stabilita po naředění",
+    "lightSensitive": "Citlivé na světlo",
+    "frequencySource": "Zdroj údajů o četnosti",
+    "regulatoryStatus": "Status",
+    "wada": "Na seznamu WADA",
+    "approvedIn": "Schváleno v",
+    "chemicalClass": "Chemická třída",
+    "molecularWeight": "Molekulová hmotnost",
+    "lastVerified": "Ověřeno",
+    "contentComplete": "Záznam dokončen",
+    "source": "zdroj"
+  },
+  "empty": {
+    "generic": "Pro tuto látku nejsou v této sekci publikována žádná data.",
+    "milestones": "K vývoji této látky nejsou dohledatelné doložené milníky.",
+    "findings": "Pro tuto látku nejsou publikované žádné konkrétní nálezy, na které by šlo odkázat.",
+    "seriousEvents": "Nejsou publikovány žádné závažné příhody. U látky, kterou nikdo systematicky nesleduje, to ale neznamená, že žádné nenastaly — chybí místo, kam by se hlásily.",
+    "theoreticalConcerns": "K této látce nejsou v literatuře formulované teoretické obavy.",
+    "claimedUses": "K této látce se neváže žádné konkrétní deklarované použití.",
+    "demonstratedEffects": "U člověka nebyl doložen žádný účinek. To není totéž jako že látka nefunguje — znamená to, že to nikdo neověřil.",
+    "dosing": "Pro tuto látku neexistuje dávkování odvozené z humánních studií ani z registračního dokumentu.",
+    "reconstitutionNotApplicable": "Tato látka se neředí. Dodává se jako hotový roztok nebo se podává jinou cestou.",
+    "sideEffectFrequency": "Pro tuto látku nejsou publikována žádná data o frekvenci nežádoucích účinků. Neproběhla registrační studie a nikdo uživatele systematicky nesledoval.",
+    "seriousSideEffects": "Nejsou publikovány žádné závažné nežádoucí účinky. To vypovídá spíš o tom, že nikdo nesledoval, než že by žádné nebyly.",
+    "absoluteContraindications": "Nejsou stanoveny žádné absolutní kontraindikace. U neregistrované látky je nikdo neurčil — chybí, kdo by je stanovil.",
+    "relativeContraindications": "Nejsou stanoveny žádné relativní kontraindikace.",
+    "populations": "Pro zvláštní skupiny — těhotenství, kojení, mladiství, senioři, onkologická anamnéza — nejsou k této látce žádná data.",
+    "drugInteractions": "Interakce s jinými léky nebyly u této látky zkoumány. Absence záznamu neznamená, že interakce neexistují.",
+    "stopSignals": "Nejsou publikovány konkrétní příznaky, při kterých podávání ukončit.",
+    "monitoring": "Není doporučeno žádné konkrétní sledování, protože o účincích této látky u člověka není co sledovat.",
+    "combinations": "K této látce nejsou popsané žádné kombinace, které by stály za zmínku.",
+    "myths": "K této látce se neváží rozšířená tvrzení, která by bylo potřeba uvést na pravou míru.",
+    "pricing": "Cenová pásma pro tuto látku zatím nejsou vypočtená.",
+    "sources": "K tomuto záznamu zatím nejsou uvedené zdroje."
   },
   "evidence": {
     "axis": "Síla důkazů",
+    "singleGroupNote": "Veškerá publikovaná literatura k této látce pochází z jediného pracoviště. Bez nezávislého potvrzení nelze odlišit skutečný nález od chyby nebo zkreslení jednoho týmu.",
+    "noHumanData": "Žádný z uvedených nálezů nepochází z pokusu u člověka. Přenášet výsledek z buněčné kultury nebo ze zvířete na člověka je krok, který se běžně nepodaří.",
     "grade": {
       "A": {
         "short": "A — nejsilnější důkazy",
@@ -37,6 +195,7 @@
   },
   "risk": {
     "axis": "Riziko",
+    "requiresMedical": "Podání této látky je zdravotnický výkon. Riziko nespočívá jen v látce samotné, ale i v tom, jak a kým je podána.",
     "tier": {
       "R1": { "short": "R1 — nejnižší riziko", "label": "Schválený lék s popsaným bezpečnostním profilem" },
       "R2": { "short": "R2 — známé riziko", "label": "Humánní bezpečnostní data existují, ale mimo schválené použití" },
@@ -65,6 +224,115 @@
       "positive": "kladně nabitá",
       "negative": "záporně nabitá"
     }
+  },
+  "species": {
+    "human": "člověk",
+    "rat": "potkan",
+    "mouse": "myš",
+    "primate": "primát",
+    "dog": "pes",
+    "in_vitro": "buněčná kultura",
+    "other": "jiné"
+  },
+  "studyType": {
+    "rct": "randomizovaná studie",
+    "open_label": "otevřená studie",
+    "observational": "pozorovací studie",
+    "case_report": "popis případu",
+    "animal": "zvířecí model",
+    "in_vitro": "laboratorní pokus",
+    "review": "přehledový článek",
+    "meta_analysis": "metaanalýza"
+  },
+  "replication": {
+    "independently_replicated": "potvrzeno nezávisle",
+    "single_group_only": "jen jedno pracoviště",
+    "not_replicated": "nezopakováno",
+    "unknown": "neznámo"
+  },
+  "halfLifeSource": {
+    "human_pk_study": "měřeno u člověka",
+    "animal_pk_study": "měřeno u zvířat",
+    "manufacturer_label": "údaj výrobce",
+    "estimated": "odhad",
+    "unknown": "neznámý"
+  },
+  "dosingOrigin": {
+    "human_trials": "z humánních studií",
+    "approved_label": "z registračního dokumentu",
+    "animal_extrapolation": "přepočet ze zvířat",
+    "community_practice": "z komunitní praxe, bez dat",
+    "unknown": "neznámo"
+  },
+  "route": {
+    "subcutaneous": "podkožně",
+    "intramuscular": "do svalu",
+    "intravenous": "do žíly",
+    "oral": "ústy",
+    "intranasal": "do nosu",
+    "topical": "na kůži"
+  },
+  "frequencySource": {
+    "clinical_trials": "klinické studie",
+    "postmarketing": "hlášení po uvedení na trh",
+    "case_reports": "jednotlivé popsané případy",
+    "anecdotal": "zkušenosti uživatelů",
+    "none": "žádný"
+  },
+  "sideEffects": {
+    "veryCommon": "Velmi časté (nad 10 %)",
+    "common": "Časté (1 až 10 %)",
+    "uncommon": "Méně časté (pod 1 %)",
+    "serious": "Závažné"
+  },
+  "populationSeverity": {
+    "avoid": "nepodávat",
+    "caution": "opatrnost",
+    "no_data": "žádná data"
+  },
+  "interactionSeverity": {
+    "low": "malý význam",
+    "moderate": "střední význam",
+    "high": "velký význam"
+  },
+  "evidenceBasis": {
+    "documented": "doloženo",
+    "theoretical": "teoretické"
+  },
+  "relationship": {
+    "documented_synergy": "doloženo u lidí",
+    "theoretical_synergy": "jen teorie",
+    "community_practice": "praxe bez dat",
+    "redundant": "zbytečné zdvojení",
+    "avoid": "vyhnout se"
+  },
+  "combinations": {
+    "humanDataExists": "Kombinace byla zkoumána u lidí.",
+    "noHumanData": "Kombinace nebyla u lidí zkoumána."
+  },
+  "verdict": {
+    "supported": "Podloženo",
+    "partially_supported": "Zčásti podloženo",
+    "unsupported": "Nepodloženo",
+    "contradicted": "Vyvráceno"
+  },
+  "regulatoryStatus": {
+    "approved_drug": "schválený lék",
+    "investigational": "ve výzkumu",
+    "research_chemical": "pro výzkumné účely",
+    "prescription_only": "na předpis",
+    "not_for_human_use": "ne pro humánní použití",
+    "cosmetic_unregulated": "kosmetika bez regulace"
+  },
+  "regulatory": {
+    "controlledConcern": "U této látky přichází v úvahu i režim kontrolovaných látek. Právní status se mezi zeměmi liší a může se měnit."
+  },
+  "sourceType": {
+    "pubmed": "PubMed",
+    "clinicaltrials": "registr studií",
+    "regulatory": "úřední dokument",
+    "review": "přehledový článek",
+    "other": "jiný"
   },
   "chemicalClass": {
     "natural_peptide": "přirozený peptid",
@@ -96,8 +364,33 @@
     "cosmetic": "Kůže, vlasy, pigmentace",
     "ancillary": "Pomocné látky"
   },
-  "empty": {
-    "generic": "Pro tuto látku nejsou v této sekci publikována žádná data."
+  "pricing": {
+    "pending": "Cenová pásma se doplní."
+  },
+  "notice": {
+    "dosing": {
+      "title": "K dávkování",
+      "body": "Uvedené údaje popisují, co je publikováno, ne co byste měli užívat. Většina látek v tomto katalogu není nikde schválena k humánnímu použití a jejich užívání se bez lékařského dohledu nedoporučuje."
+    },
+    "dosingSuppressed": {
+      "title": "Dávkování se zde neuvádí"
+    },
+    "combinations": {
+      "title": "Ke kombinacím",
+      "body": "Tohle není seznam doporučených kombinací. Pro naprostou většinu dvojic neexistují žádná data o společném podávání u lidí — každá kombinace je proto krok do neznáma, i když obě látky zvlášť vypadají prozkoumaně."
+    },
+    "incomplete": {
+      "title": "Nedokončený záznam",
+      "body": "Tento záznam ještě není hotový. Některé sekce mohou být prázdné, i když data existují."
+    }
+  },
+  "firstRun": {
+    "title": "Než začnete",
+    "purpose": "Tato aplikace je vzdělávací a referenční přehled publikovaných vědeckých dat. Není to lékařská rada ani návod k užívání. Jejím smyslem je ukázat, co o těchto látkách skutečně víme — a hlavně co nevíme.",
+    "notApproved": "Většina uvedených látek není nikde na světě schválena k humánnímu použití. Jejich užívání se bez lékařského dohledu nedoporučuje.",
+    "pricing": "Uvedené ceny jsou orientační a týkají se neregulovaného trhu, kde skutečný obsah přípravku nikdo nezaručuje.",
+    "accept": "Rozumím",
+    "fullText": "Přečíst plné znění"
   },
   "disclaimer": {
     "footerLink": "Vzdělávací přehled, ne lékařská rada — více na stránce O aplikaci"

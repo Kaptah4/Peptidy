@@ -1,20 +1,21 @@
 import { BrowserRouter, Route, Routes } from "react-router";
 import { Analytics } from "@vercel/analytics/react";
 import { AppShell } from "./components/AppShell";
+import { FirstRunModal } from "./components/disclaimers/FirstRunModal";
+import { CatalogScreen } from "./screens/CatalogScreen";
+import { CompoundDetail } from "./screens/CompoundDetail";
 import { Placeholder } from "./screens/Placeholder";
-import { VisualSystemPreview } from "./screens/VisualSystemPreview";
 
 export default function App() {
   return (
     <BrowserRouter>
+      {/* Blokující upozornění při prvním spuštění. Aplikace za ním nefunguje. */}
+      <FirstRunModal />
+
       <Routes>
         <Route element={<AppShell />}>
-          {/* Dočasně: přehlídka vizuálního systému. Ve fázi 4 ji nahradí katalog. */}
-          <Route index element={<VisualSystemPreview />} />
-          <Route
-            path="latka/:id"
-            element={<Placeholder titleKey="screens.catalog.title" phase="Fáze 4" />}
-          />
+          <Route index element={<CatalogScreen />} />
+          <Route path="latka/:id" element={<CompoundDetail />} />
           <Route
             path="vzdelavani/*"
             element={<Placeholder titleKey="screens.education.title" phase="Fáze 9" />}
@@ -31,12 +32,10 @@ export default function App() {
             path="o-aplikaci"
             element={<Placeholder titleKey="screens.about.title" phase="Fáze 13" />}
           />
-          <Route
-            path="*"
-            element={<Placeholder titleKey="screens.catalog.title" phase="Fáze 4" />}
-          />
+          <Route path="*" element={<CatalogScreen />} />
         </Route>
       </Routes>
+
       {/* Anonymní návštěvnost bez cookies. Uživatelská data zařízení neopouštějí. */}
       <Analytics />
     </BrowserRouter>

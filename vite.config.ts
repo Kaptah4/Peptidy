@@ -48,7 +48,12 @@ export default defineConfig({
         // Aplikace je česko-anglická. Cyrilice, řečtina a vietnamština
         // zůstávají v buildu (prohlížeč si je stáhne, kdyby je potřeboval),
         // ale do offline balíčku nepatří — ušetří to přes 300 kB.
-        globIgnores: ["**/*-{cyrillic,cyrillic-ext,greek,greek-ext,vietnamese}-*.woff2"],
+        globIgnores: [
+          "**/*-{cyrillic,cyrillic-ext,greek,greek-ext,vietnamese}-*.woff2",
+          // Statické fontsource balíčky nesou i .woff fallback. Každý
+          // prohlížeč, který tuhle aplikaci utáhne, umí woff2.
+          "**/*.woff",
+        ],
         cleanupOutdatedCaches: true,
         navigateFallback: "/index.html",
         // Balík s ~90 látkami ve dvou jazycích přeroste výchozí 2 MB limit.
