@@ -1,0 +1,443 @@
+{
+  "id": "nad-plus",
+  "name": "NAD+ (injekční)",
+  "aliases": [
+    "NAD",
+    "nikotinamidadenindinukleotid",
+    "Nicotinamide adenine dinucleotide"
+  ],
+  "isPeptide": false,
+  "chemicalClass": "nucleotide",
+  "classNote": {
+    "cs": "NAD+ není peptid. Je to dinukleotid — molekula složená ze dvou nukleotidů spojených fosfátovým můstkem, tedy chemicky příbuzná stavebním kamenům DNA a RNA, ne bílkovinám. Neobsahuje jedinou aminokyselinu.\n\nV peptidových ceníkách se objevuje proto, že se prodává ve stejné podobě jako peptidy: jako prášek v lahvičce k naředění a injekčnímu podání, přes stejné distribuční kanály a stejné zákazníky. Společný je způsob prodeje, ne chemie. Rozdíl má praktický dopad: NAD+ se chová jinak při skladování, jinak se odbourává a nevztahuje se na něj nic z toho, co platí o stabilitě peptidů.",
+    "en": "NAD+ is not a peptide. It is a dinucleotide — a molecule of two nucleotides joined by a phosphate bridge, chemically related to the building blocks of DNA and RNA, not to proteins. It contains no amino acids at all.\n\nIt appears in peptide price lists because it is sold in the same form as peptides: powder in a vial for reconstitution and injection, through the same channels to the same customers. What they share is the sales route, not the chemistry. The difference matters in practice: NAD+ behaves differently in storage, is broken down differently, and nothing that applies to peptide stability applies to it."
+  },
+  "molecularWeight": 663.43,
+  "categories": [
+    "mitochondrial",
+    "longevity"
+  ],
+  "primaryCategory": "mitochondrial",
+  "history": {
+    "discoveredYear": 1906,
+    "discoveredBy": "Arthur Harden a William Young",
+    "originalPurpose": {
+      "cs": "Objeven při výzkumu kvašení jako látka nutná k tomu, aby kvasinkový výtažek zpracoval cukr. Nešlo o doplněk ani lék — byla to základní součást buněčného metabolismu, kterou má každá živá buňka.",
+      "en": "Discovered during fermentation research as a substance required for a yeast extract to process sugar. It was neither a supplement nor a drug — it is a basic component of cellular metabolism present in every living cell."
+    },
+    "milestones": [
+      {
+        "year": 1937,
+        "event": {
+          "cs": "Objasněna souvislost s vitaminem B3: nedostatek niacinu vede k pelagře právě proto, že tělo z něj NAD+ vyrábí.",
+          "en": "The link with vitamin B3 was clarified: niacin deficiency causes pellagra precisely because the body makes NAD+ from it."
+        }
+      },
+      {
+        "year": 2013,
+        "event": {
+          "cs": "Práce na myších obrátily pozornost k poklesu hladiny NAD+ během stárnutí. Odtud pochází dnešní zájem o jeho doplňování.",
+          "en": "Mouse studies drew attention to the decline of NAD+ levels with ageing. Today's interest in supplementing it stems from here."
+        }
+      },
+      {
+        "year": 2019,
+        "event": {
+          "cs": "Pilotní studie sledovala, co se během šestihodinové nitrožilní infuze děje s hladinou NAD+ a jeho metabolitů v krvi a v moči. Změna se objevila až po druhé hodině infuze.",
+          "en": "A pilot study tracked what happens to NAD+ and its metabolites in blood and urine during a six-hour intravenous infusion. Change appeared only after the second hour."
+        },
+        "citation": "A Pilot Study Investigating Changes in the Human Plasma and Urine NAD+ Metabolome During a 6 Hour Intravenous Infusion of NAD+"
+      },
+      {
+        "year": 2024,
+        "event": {
+          "cs": "Nitrožilní NAD+ se rozšířilo do tisíců wellness a infuzních klinik po celém světě — výrazně dřív, než k němu vznikla použitelná humánní data.",
+          "en": "Intravenous NAD+ spread to thousands of wellness and infusion clinics worldwide — well before usable human data existed for it."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Není lékem a neprobíhá registrační proces pro nitrožilní podání. Výzkum se soustředí spíš na prekurzory podávané ústy (nikotinamidribosid, nikotinamidmononukleotid), u kterých jsou humánní data lepší než u samotné infuze.",
+      "en": "It is not a medicine and no registration process is under way for intravenous use. Research focuses more on oral precursors (nicotinamide riboside, nicotinamide mononucleotide), for which human data are better than for the infusion itself."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeSource": "unknown",
+    "halfLifeNote": {
+      "cs": "Mluvit o poločasu NAD+ je zavádějící. Není to lék, který se podá a pak z těla mizí — je to běžná součást metabolismu, kterou si tělo neustále vyrábí a spotřebovává, s obratem řádově v minutách. Podaný NAD+ se navíc z velké části rozkládá na menší stavební jednotky ještě dřív, než se dostane do buněk, a ty se pak uvnitř znovu skládají.\n\nPilotní studie ukázala, že během šestihodinové infuze se hladina v krvi nezměnila dřív než po dvou hodinách. To samo o sobě říká, že vztah mezi podanou dávkou a tím, co se děje uvnitř buněk, není přímočarý.",
+      "en": "Talking about a half-life for NAD+ is misleading. It is not a drug that is given and then disappears — it is a normal part of metabolism that the body continuously makes and consumes, with turnover on the order of minutes. Administered NAD+ is also largely broken down into smaller units before reaching cells, which then reassemble them inside.\n\nA pilot study showed that during a six-hour infusion the blood level did not change until after two hours. That alone says the relationship between the dose given and what happens inside cells is not straightforward."
+    },
+    "oralBioavailability": {
+      "cs": "Podaný ústy se z velké části rozloží v trávicím traktu. To je hlavní argument zastánců nitrožilního podání — obchází trávení. Že se látka dostane do krve, ale ještě neznamená, že se dostane tam, kde má působit.",
+      "en": "Taken orally it is largely broken down in the digestive tract. That is the main argument of proponents of intravenous use — it bypasses digestion. But getting the substance into the blood does not yet mean getting it where it is supposed to act."
+    },
+    "metabolism": {
+      "cs": "Rozkládá se na nikotinamid a další stavební jednotky, které buňky vstřebávají a znovu z nich NAD+ skládají. Cesta dovnitř buňky tedy zřejmě nevede přes celou molekulu.",
+      "en": "It is broken down into nicotinamide and other building blocks, which cells take up and reassemble into NAD+. The route into the cell therefore appears not to involve the whole molecule."
+    }
+  },
+  "evidence": {
+    "grade": "C",
+    "summary": {
+      "cs": "Že NAD+ je pro buněčný metabolismus nezbytný, je základní biochemie mimo jakoukoli pochybnost. To ale není totéž jako doklad, že jeho podání do žíly něčemu pomůže.\n\nHumánní data k nitrožilnímu podání jsou tenká: pilotní studie sledující metabolismus během infuze a menší práce o snášenlivosti. Jde o studie zaměřené na to, co se v těle děje a zda je podání snesitelné, ne na to, jestli přináší nějaký užitek. Účinky, kvůli kterým se infuze prodávají — více energie, zpomalení stárnutí, lepší soustředění — v kontrolovaných humánních studiích doloženy nejsou.\n\nJde o názorný příklad rozdílu mezi tím, že látka je v těle důležitá, a tím, že její dodání zvenčí něco změní.",
+      "en": "That NAD+ is essential to cellular metabolism is basic biochemistry beyond any doubt. That is not the same as evidence that putting it into a vein helps with anything.\n\nHuman data for intravenous use are thin: pilot studies tracking metabolism during infusion and smaller work on tolerability. These are studies of what happens in the body and whether administration is tolerable, not of whether it brings any benefit. The effects the infusions are sold for — more energy, slower ageing, better focus — are not documented in controlled human trials.\n\nIt is a clear illustration of the difference between a substance being important in the body and supplying it from outside changing anything."
+    },
+    "humanTrialCount": 3,
+    "largestHumanTrialN": 30,
+    "findings": [
+      {
+        "claim": {
+          "cs": "Během šestihodinové nitrožilní infuze se hladina NAD+ a jeho metabolitů v krvi nezměnila dříve než po druhé hodině. Vylučování metabolitů močí se zvýšilo.",
+          "en": "During a six-hour intravenous infusion, blood levels of NAD+ and its metabolites did not change until after the second hour. Urinary excretion of metabolites increased."
+        },
+        "species": "human",
+        "studyType": "open_label",
+        "participantCount": 11,
+        "outcome": "mixed",
+        "citation": "A Pilot Study Investigating Changes in the Human Plasma and Urine NAD+ Metabolome During a 6 Hour Intravenous Infusion of NAD+.",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6751327/"
+      },
+      {
+        "claim": {
+          "cs": "Srovnání nitrožilního NAD+ s nikotinamidribosidem sledovalo snášenlivost, rychlost infuze a bezpečnostní ukazatele. Šlo o snášenlivost, ne o účinek na zdraví.",
+          "en": "A comparison of intravenous NAD+ with nicotinamide riboside tracked tolerability, infusion rate and safety markers. It addressed tolerability, not a health effect."
+        },
+        "species": "human",
+        "studyType": "observational",
+        "outcome": "mixed",
+        "citation": "Intravenous infusion of NAD+ versus nicotinamide riboside: a retrospective tolerability pilot study in a real-world setting.",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12907335/"
+      },
+      {
+        "claim": {
+          "cs": "U myší vedlo obnovení hladiny NAD+ ke zlepšení funkce mitochondrií a některých ukazatelů stárnutí. Tyto práce stojí za celým dnešním zájmem, ale byly provedeny na hlodavcích a jinou cestou podání.",
+          "en": "In mice, restoring NAD+ levels improved mitochondrial function and some markers of ageing. This work underpins all current interest, but it was done in rodents and by a different route of administration."
+        },
+        "species": "mouse",
+        "studyType": "animal",
+        "outcome": "positive",
+        "citation": "Přehledové práce k biologii NAD+ a jeho doplňování."
+      }
+    ],
+    "replicationStatus": "not_replicated"
+  },
+  "risk": {
+    "tier": "R2",
+    "reasons": [
+      {
+        "cs": "Humánní data o snášenlivosti existují, ale jde o malé pilotní studie, ne o registrační program.",
+        "en": "Human tolerability data exist, but they come from small pilot studies, not a registration programme."
+      },
+      {
+        "cs": "Nitrožilní podání je zdravotnický výkon. Riziko nespočívá jen v látce, ale i v zavedení kanyly, sterilitě a rychlosti infuze.",
+        "en": "Intravenous administration is a medical procedure. The risk lies not only in the substance but in cannulation, sterility and infusion rate."
+      },
+      {
+        "cs": "Bezpečnost při opakovaném dlouhodobém podávání nikdo nesledoval.",
+        "en": "Nobody has monitored safety with repeated long-term administration."
+      },
+      {
+        "cs": "Samotná látka je tělu vlastní a v obvyklých dávkách nemá popsanou závažnou toxicitu — proto R2, ne vyšší.",
+        "en": "The substance itself is endogenous and has no documented serious toxicity at usual doses — hence R2, not higher."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Infekce a zánět žíly v souvislosti se zavedením kanyly, zvláště mimo zdravotnické zařízení",
+        "en": "Infection and vein inflammation related to cannulation, especially outside a healthcare setting"
+      },
+      {
+        "cs": "Výrazné nepříjemné pocity při rychlé infuzi — tlak na hrudi, nevolnost, návaly, křeče",
+        "en": "Marked discomfort during rapid infusion — chest pressure, nausea, flushing, cramping"
+      }
+    ],
+    "requiresMedicalAdministration": true,
+    "theoreticalConcerns": [
+      {
+        "cs": "NAD+ se podílí na energetickém metabolismu všech buněk včetně nádorových. Co to znamená pro člověka s nádorovým onemocněním, není známo.",
+        "en": "NAD+ participates in the energy metabolism of all cells, including tumour cells. What this means for a person with cancer is unknown."
+      },
+      {
+        "cs": "Rychlost infuze je hlavní příčinou nepříjemných pocitů. Zkracování infuze kvůli pohodlí klienta jde přímo proti snášenlivosti.",
+        "en": "Infusion rate is the main cause of discomfort. Shortening the infusion for client convenience works directly against tolerability."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "NAD+ je přenašeč elektronů, bez kterého se v buňce neobejde získávání energie ze živin. Zároveň slouží jako palivo pro enzymy sirtuiny a PARP, které se podílejí na opravách DNA a na regulaci genů — odtud pochází spojení s tématem stárnutí.\n\nSlabým místem není tato biochemie, ale krok mezi ní a infuzí. Podaná molekula se z velké části rozloží dřív, než se dostane do buňky, a co se uvnitř buňky po infuzi skutečně děje, publikované humánní práce neukazují.",
+    "en": "NAD+ is an electron carrier without which cells cannot extract energy from nutrients. It also fuels the sirtuin and PARP enzymes involved in DNA repair and gene regulation — hence the connection to ageing.\n\nThe weak point is not this biochemistry but the step between it and an infusion. The administered molecule is largely broken down before reaching the cell, and what actually happens inside cells after an infusion is not shown by the published human work."
+  },
+  "mechanismSimple": {
+    "cs": "Je to pomocná molekula, kterou buňky potřebují, aby z jídla získaly energii. S věkem jí v tkáních ubývá a odtud vzešel nápad ji doplňovat. Háček je v tom, že co se nakape do žíly, se z velké části rozloží dřív, než se to dostane dovnitř buněk.",
+    "en": "It is a helper molecule cells need to extract energy from food. Its level in tissues falls with age, which is where the idea of topping it up came from. The catch is that what is dripped into a vein is largely broken down before it gets inside cells."
+  },
+  "claimedUses": [
+    {
+      "cs": "Zvýšení energie a odstranění únavy",
+      "en": "Increased energy and relief of fatigue"
+    },
+    {
+      "cs": "Zpomalení stárnutí",
+      "en": "Slowing ageing"
+    },
+    {
+      "cs": "Zlepšení soustředění a jasnosti myšlení",
+      "en": "Improved focus and mental clarity"
+    },
+    {
+      "cs": "Podpora při odvykání závislostem",
+      "en": "Support during addiction withdrawal"
+    },
+    {
+      "cs": "Zotavení po fyzické zátěži",
+      "en": "Recovery after physical exertion"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Zvýšené vylučování metabolitů NAD+ močí, tedy doklad, že se podaná látka v těle zpracovala",
+      "en": "Increased urinary excretion of NAD+ metabolites, i.e. evidence the administered substance was processed"
+    },
+    {
+      "cs": "Změna hladin metabolitů v krvi v průběhu delší infuze",
+      "en": "Change in blood metabolite levels over the course of a longer infusion"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Nitrožilní podání má stoprocentní vstřebatelnost, takže je jednoznačně účinnější než tablety.",
+        "en": "Intravenous administration has 100% bioavailability, so it is clearly more effective than tablets."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Do krve se skutečně dostane celá dávka, to je definice nitrožilního podání. Jenže vstřebatelnost do krve není totéž co dostupnost uvnitř buňky, kde NAD+ působí. Podaná molekula se z velké části rozloží na menší jednotky, které se teprve v buňce znovu skládají — což je stejná cesta, jakou fungují prekurzory podávané ústy.",
+        "en": "The whole dose does reach the blood; that is the definition of intravenous administration. But bioavailability to blood is not the same as availability inside the cell, where NAD+ acts. The administered molecule is largely broken into smaller units that are only reassembled inside the cell — the same route by which oral precursors work."
+      }
+    },
+    {
+      "claim": {
+        "cs": "NAD+ je peptid.",
+        "en": "NAD+ is a peptide."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Není. Je to dinukleotid, chemicky příbuzný stavebním kamenům DNA. Neobsahuje žádné aminokyseliny a nic z toho, co platí o peptidech, se na něj nevztahuje. V peptidových seznamech je proto, že se prodává stejnou cestou.",
+        "en": "It is not. It is a dinucleotide, chemically related to the building blocks of DNA. It contains no amino acids and nothing that applies to peptides applies to it. It appears in peptide lists because it is sold through the same channel."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Studie na myších dokládají, že prodlužuje život.",
+        "en": "Mouse studies show it extends lifespan."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Práce na hlodavcích ukázaly zlepšení některých ukazatelů, ale používaly jinou cestu podání a jiné látky (prekurzory). Přenést to na šestihodinovou infuzi u člověka není podložený krok — a humánní studie zaměřená na délku života neexistuje ani náhodou.",
+        "en": "Rodent work showed improvement in some markers, but used a different route and different substances (precursors). Transferring that to a six-hour infusion in humans is not a supported step — and a human lifespan study does not remotely exist."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": false,
+    "dataOrigin": "community_practice",
+    "route": [
+      "intravenous",
+      "subcutaneous"
+    ],
+    "unit": "mg",
+    "notes": {
+      "cs": "Dávkování na infuzních klinikách nevychází z klinických studií — žádná studie neurčila dávku, při které by byl doložen užitek. Pilotní práce používaly řádově stovky miligramů podávané pomalu po dobu hodin, a to se záměrem sledovat metabolismus, ne léčit.\n\nRozhodující je rychlost, ne jen množství. Nepříjemné pocity při infuzi rostou přímo s tím, jak rychle látka kape. Nitrožilní podání je navíc zdravotnický výkon, který patří do rukou zdravotníka — riziko se netýká jen látky, ale i sterility a zavedení kanyly.",
+      "en": "Dosing at infusion clinics does not derive from clinical trials — no study has established a dose at which benefit is documented. Pilot work used on the order of hundreds of milligrams given slowly over hours, and with the aim of tracking metabolism, not treating.\n\nRate matters, not just amount. Discomfort during infusion rises directly with how fast the substance runs in. Intravenous administration is also a medical procedure belonging in the hands of a healthcare professional — the risk concerns not only the substance but sterility and cannulation."
+    }
+  },
+  "cycling": {
+    "notes": {
+      "cs": "Schémata opakovaných infuzí nabízená klinikami nevycházejí z publikovaných dat. Neexistuje studie, která by porovnala různé frekvence nebo doložila, že opakování přináší víc než jednorázové podání.",
+      "en": "The repeat-infusion schedules offered by clinics do not derive from published data. No study has compared different frequencies or shown that repetition adds anything over a single administration."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      100,
+      500,
+      1000
+    ],
+    "diluent": "sterilní fyziologický roztok (pro nitrožilní podání), bakteriostatická voda (pro podkožní)",
+    "storageLyophilized": {
+      "cs": "V chladu a chráněno před světlem. NAD+ je citlivější na vlhkost a světlo než většina peptidů a v roztoku se rozkládá rychleji.",
+      "en": "Cool and protected from light. NAD+ is more sensitive to moisture and light than most peptides and degrades faster in solution."
+    },
+    "storageReconstituted": {
+      "cs": "V chladničce a co nejkratší dobu. Roztok je nestabilnější než u peptidů; konkrétní počet dnů zde není uveden, protože pro přípravky z neregulovaného trhu žádná data o stabilitě nejsou.",
+      "en": "Refrigerated and for as short a time as possible. The solution is less stable than for peptides; no specific number of days is given here because no stability data exist for unregulated-market products."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Pro nitrožilní podání se nesmí použít bakteriostatická voda s benzylalkoholem ve velkém objemu — pro infuze se používá sterilní fyziologický roztok. Toto je jeden z bodů, kde se postup pro NAD+ liší od postupu pro peptidy, a záměna má reálné důsledky.",
+      "en": "For intravenous use, bacteriostatic water with benzyl alcohol must not be used in large volume — infusions use sterile saline. This is one of the points where the procedure for NAD+ differs from that for peptides, and confusing them has real consequences."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [
+      {
+        "cs": "Tlak nebo svírání na hrudi během infuze",
+        "en": "Chest pressure or tightness during infusion"
+      },
+      {
+        "cs": "Nevolnost",
+        "en": "Nausea"
+      },
+      {
+        "cs": "Návaly a pocit horka",
+        "en": "Flushing and a sensation of heat"
+      },
+      {
+        "cs": "Křeče v břiše",
+        "en": "Abdominal cramping"
+      }
+    ],
+    "common": [
+      {
+        "cs": "Bolest hlavy",
+        "en": "Headache"
+      },
+      {
+        "cs": "Bolest v místě zavedení kanyly",
+        "en": "Pain at the cannulation site"
+      },
+      {
+        "cs": "Únava po výkonu",
+        "en": "Fatigue after the procedure"
+      }
+    ],
+    "uncommon": [],
+    "serious": [
+      {
+        "cs": "Infekce v místě zavedení kanyly nebo zánět žíly",
+        "en": "Infection at the cannulation site or vein inflammation"
+      },
+      {
+        "cs": "Celková infekce při nedodržení sterilního postupu mimo zdravotnické zařízení",
+        "en": "Systemic infection when sterile technique is not maintained outside a healthcare setting"
+      }
+    ],
+    "frequencyDataSource": "case_reports",
+    "onsetTiming": {
+      "cs": "Nepříjemné pocity se objevují v průběhu infuze a jsou tím silnější, čím rychleji roztok kape. Po zpomalení obvykle ustoupí během minut.",
+      "en": "Discomfort appears during the infusion and is stronger the faster the solution runs. Slowing the rate usually relieves it within minutes."
+    },
+    "reversibility": {
+      "cs": "Potíže spojené s rychlostí infuze odezní po jejím zpomalení nebo ukončení. Komplikace spojené se vpichem vyžadují lékařské ošetření.",
+      "en": "Rate-related symptoms resolve when the infusion is slowed or stopped. Complications related to the puncture require medical care."
+    },
+    "note": {
+      "cs": "Uvedené účinky pocházejí z pilotních studií snášenlivosti a z popisů z infuzních klinik, ne z registračních studií s měřenou frekvencí. Rozdělení podle četnosti je proto orientační. Zásadní je, že většina obtíží souvisí s rychlostí infuze, ne s dávkou.",
+      "en": "The effects listed come from pilot tolerability studies and reports from infusion clinics, not from registration trials with measured frequencies. The grouping by frequency is therefore approximate. Crucially, most complaints relate to infusion rate rather than dose."
+    }
+  },
+  "contraindications": {
+    "absolute": [],
+    "relative": [
+      {
+        "cs": "Onemocnění srdce — tlak na hrudi během infuze může zakrýt nebo napodobit srdeční potíže",
+        "en": "Heart disease — chest pressure during infusion may mask or mimic cardiac symptoms"
+      },
+      {
+        "cs": "Aktivní infekce",
+        "en": "Active infection"
+      },
+      {
+        "cs": "Onemocnění ledvin",
+        "en": "Kidney disease"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Žádná data pro nitrožilní podávání vysokých dávek.",
+          "en": "No data for intravenous administration of high doses."
+        },
+        "severity": "no_data"
+      },
+      {
+        "population": {
+          "cs": "Onkologická anamnéza",
+          "en": "History of cancer"
+        },
+        "concern": {
+          "cs": "NAD+ je součástí energetického metabolismu všech buněk včetně nádorových. Zda vysoké dávky mohou růstu nádoru prospět, není známo v žádném směru.",
+          "en": "NAD+ is part of the energy metabolism of all cells, tumour cells included. Whether high doses could favour tumour growth is unknown in either direction."
+        },
+        "severity": "no_data"
+      }
+    ],
+    "drugInteractions": [],
+    "stopSignals": [
+      {
+        "cs": "Silná bolest na hrudi, dušnost nebo bušení srdce během infuze",
+        "en": "Severe chest pain, shortness of breath or palpitations during the infusion"
+      },
+      {
+        "cs": "Zarudnutí, otok, bolest nebo teplá kůže v místě vpichu — možný zánět žíly",
+        "en": "Redness, swelling, pain or warm skin at the puncture site — possible vein inflammation"
+      },
+      {
+        "cs": "Horečka a zimnice po výkonu — podezření na infekci",
+        "en": "Fever and chills after the procedure — suspected infection"
+      },
+      {
+        "cs": "Vyrážka, otok obličeje nebo dušnost",
+        "en": "Rash, facial swelling or shortness of breath"
+      }
+    ],
+    "monitoringSuggested": []
+  },
+  "combinations": [],
+  "regulatory": {
+    "status": "research_chemical",
+    "detail": {
+      "cs": "NAD+ podávaný ústy jako doplněk stravy je běžně dostupný. Nitrožilní podávání vysokých dávek ale není registrovanou léčbou žádné diagnózy a probíhá mimo lékovou regulaci, v režimu wellness služby.",
+      "en": "NAD+ taken orally as a food supplement is widely available. Intravenous administration of high doses, however, is not a registered treatment for any diagnosis and takes place outside medicines regulation, as a wellness service."
+    },
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "Jako doplněk stravy k užívání ústy je v Evropské unii běžně dostupný. Nitrožilní infuze není registrovaným léčivým přípravkem; jde o zdravotnický výkon, který smí provádět jen zdravotnický pracovník ve vhodných podmínkách, bez ohledu na to, kdo ho nabízí.",
+      "en": "As an oral food supplement it is widely available in the European Union. The intravenous infusion is not a registered medicinal product; it is a medical procedure that may only be performed by a healthcare professional in appropriate conditions, regardless of who offers it."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 94,
+    "glyph": "mitochondrial"
+  },
+  "sources": [
+    {
+      "title": "A Pilot Study Investigating Changes in the Human Plasma and Urine NAD+ Metabolome During a 6 Hour Intravenous Infusion of NAD+",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6751327/",
+      "type": "pubmed"
+    },
+    {
+      "title": "Intravenous infusion of NAD+ versus nicotinamide riboside: a retrospective tolerability pilot study",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12907335/",
+      "type": "pubmed"
+    },
+    {
+      "title": "NAD+ biology and supplementation: from mechanisms to clinical perspectives",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42489969/",
+      "type": "review"
+    }
+  ],
+  "lastVerified": "2026-08-20",
+  "contentComplete": true
+}

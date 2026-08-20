@@ -1,0 +1,594 @@
+{
+  "id": "melanotan-2",
+  "name": "Melanotan 2",
+  "aliases": [
+    "Melanotan II",
+    "MT-2",
+    "MT-II",
+    "MTII"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "synthetic_peptide_analog",
+  "classNote": {
+    "cs": "Cyklický syntetický analog hormonu alfa-MSH o sedmi aminokyselinách. Obsahuje nestandardní stavební kameny (norleucin a zrcadlovou formu fenylalaninu), proto se zde neuvádí jednopísmenná sekvence — běžnými kódy ji zapsat nelze.",
+    "en": "A cyclic synthetic analog of the hormone alpha-MSH, seven amino acids long. It contains non-standard building blocks (norleucine and the mirror form of phenylalanine), which is why no single-letter sequence is given here — standard codes cannot express it."
+  },
+  "aminoAcidCount": 7,
+  "molecularWeight": 1024.2,
+  "categories": [
+    "cosmetic",
+    "sexual"
+  ],
+  "primaryCategory": "cosmetic",
+  "history": {
+    "discoveredYear": 1987,
+    "discoveredBy": "University of Arizona, skupina Victora Hadleyho a Maca Hrubyho",
+    "originalPurpose": {
+      "cs": "Vyvinut jako prostředek k vyvolání ochranného opálení bez slunce. Původní myšlenkou byla prevence rakoviny kůže u lidí se světlou pletí — pigment měl vzniknout bez ultrafialového záření, které kůži poškozuje.",
+      "en": "Developed to induce protective tanning without sun. The original idea was skin cancer prevention in fair-skinned people — pigment was to form without the ultraviolet radiation that damages skin."
+    },
+    "milestones": [
+      {
+        "year": 1996,
+        "event": {
+          "cs": "Malé humánní studie potvrdily, že látka skutečně vyvolá ztmavnutí kůže bez slunečního záření.",
+          "en": "Small human studies confirmed that the substance does darken skin without sun exposure."
+        }
+      },
+      {
+        "year": 1998,
+        "event": {
+          "cs": "Při zkoušení se ukázal nečekaný vedlejší účinek — erekce. Ten vedl k oddělení příbuzné látky bremelanotidu, která se dál vyvíjela na poruchy sexuální touhy a nakonec byla schválena.",
+          "en": "During testing an unexpected side effect emerged — erections. This led to the spin-off of the related substance bremelanotide, which was developed for sexual desire disorders and eventually approved."
+        }
+      },
+      {
+        "year": 2007,
+        "event": {
+          "cs": "Lékové agentury v Evropě začaly varovat před prodejem přípravku na internetu. Sám melanotan 2 nikdy neprošel do pozdních fází klinického vývoje.",
+          "en": "Drug agencies in Europe began warning against online sales of the product. Melanotan 2 itself never advanced to late-stage clinical development."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Vývoj jako léku byl opuštěn. Nikde na světě není registrován. Pokračuje pouze prodej na neregulovaném trhu. Registraci získal jen příbuzný bremelanotid, a to v jiné indikaci a jiném dávkování.",
+      "en": "Development as a medicine was abandoned. It is not registered anywhere in the world. Only sales on the unregulated market continue. Only the related bremelanotide gained approval, in a different indication and at a different dose."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeSource": "unknown",
+    "halfLifeNote": {
+      "cs": "Řádná humánní farmakokinetická studie pro melanotan 2 nebyla publikována. Poločas se často uvádí kolem 33 hodin, ale toto číslo pochází z komunitních zdrojů bez dohledatelného měření, a proto zde není uvedeno jako údaj. Viditelné ztmavnutí kůže přetrvává týdny až měsíce, což však vypovídá o životnosti pigmentu v kůži, ne o době, po kterou látka koluje v těle.",
+      "en": "No proper human pharmacokinetic study has been published for melanotan 2. A half-life around 33 hours is often quoted, but that figure comes from community sources with no traceable measurement and is therefore not presented here as data. Visible skin darkening persists for weeks to months, but that reflects the lifespan of pigment in the skin, not how long the substance circulates in the body."
+    }
+  },
+  "evidence": {
+    "grade": "C",
+    "summary": {
+      "cs": "Že látka vyvolá ztmavnutí kůže a u části mužů erekci, je doloženo malými humánními studiemi z osmdesátých a devadesátých let. V tom smyslu melanotan 2 prokazatelně funguje — na rozdíl od většiny látek v tomto katalogu.\n\nProblém není účinnost, ale bezpečnost. Studie byly malé, krátké a hodnotily bezprostřední účinek, ne dlouhodobé následky. Právě dlouhodobé podávání je přitom způsob, jakým se látka používá dnes. Co o rizicích víme, pochází z hlášených případů poškození, ne ze systematického sledování.",
+      "en": "That the substance induces skin darkening and, in some men, erections is documented by small human studies from the 1980s and 1990s. In that sense melanotan 2 demonstrably works — unlike most substances in this catalogue.\n\nThe problem is not efficacy but safety. The studies were small, short and assessed the immediate effect, not long-term consequences. Yet long-term use is exactly how the substance is used today. What we know about the risks comes from reported cases of harm, not from systematic monitoring."
+    },
+    "humanTrialCount": 4,
+    "largestHumanTrialN": 40,
+    "findings": [
+      {
+        "claim": {
+          "cs": "Podkožní podávání vyvolalo měřitelné ztmavnutí kůže bez vystavení ultrafialovému záření.",
+          "en": "Subcutaneous administration produced measurable skin darkening without ultraviolet exposure."
+        },
+        "species": "human",
+        "studyType": "open_label",
+        "participantCount": 40,
+        "outcome": "positive",
+        "citation": "Rané klinické práce University of Arizona k analogům alfa-MSH, 90. léta."
+      },
+      {
+        "claim": {
+          "cs": "U mužů s erektilní dysfunkcí vyvolalo podání erekci nezávisle na sexuální stimulaci. Právě tento nález vedl k vývoji příbuzného bremelanotidu.",
+          "en": "In men with erectile dysfunction, administration produced erections independently of sexual stimulation. This finding led to the development of the related bremelanotide."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "participantCount": 10,
+        "outcome": "positive",
+        "citation": "Wessells H et al., studie melanotanu II u erektilní dysfunkce, konec 90. let."
+      },
+      {
+        "claim": {
+          "cs": "Popsán případ systémové otravy s rozpadem svalové tkáně a poruchou funkce ledvin po podání.",
+          "en": "A case of systemic toxicity with muscle breakdown and impaired kidney function following administration was described."
+        },
+        "species": "human",
+        "studyType": "case_report",
+        "participantCount": 1,
+        "outcome": "negative",
+        "citation": "Melanotan II injection resulting in systemic toxicity and rhabdomyolysis. Clin Toxicol.",
+        "pmid": "23121206",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23121206/"
+      },
+      {
+        "claim": {
+          "cs": "Popsán případ dlouhotrvající bolestivé erekce po předávkování, tedy stav vyžadující akutní urologické ošetření.",
+          "en": "A case of prolonged painful erection after overdose was described — a condition requiring emergency urological care."
+        },
+        "species": "human",
+        "studyType": "case_report",
+        "participantCount": 1,
+        "outcome": "negative",
+        "citation": "Melanotan II overdose associated with priapism.",
+        "pmid": "23537392",
+        "url": "https://www.ncbi.nlm.nih.gov/pubmed/23537392"
+      },
+      {
+        "claim": {
+          "cs": "Popsán případ zhoubného melanomu ústní sliznice u mladé ženy užívající melanotan 2 v nosním spreji. Souvislost není prokázaná, ale je to přesně ten typ signálu, který u látky měnící pigmentové buňky nelze přejít.",
+          "en": "A case of malignant melanoma of the oral mucosa was described in a young woman using melanotan 2 as a nasal spray. Causation is not proven, but this is exactly the kind of signal that cannot be ignored for a substance acting on pigment cells."
+        },
+        "species": "human",
+        "studyType": "case_report",
+        "participantCount": 1,
+        "outcome": "negative",
+        "citation": "Melanotan II nasal spray: a possible risk factor for oral mucosal malignant melanoma?",
+        "pmid": "40210573",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40210573/"
+      },
+      {
+        "claim": {
+          "cs": "Popsán případ infarktu ledviny v časové souvislosti s užíváním, spolu s přehledem dalších hlášených cévních příhod.",
+          "en": "A case of renal infarction temporally associated with use was described, together with a review of other reported vascular events."
+        },
+        "species": "human",
+        "studyType": "case_report",
+        "participantCount": 1,
+        "outcome": "negative",
+        "citation": "Melanotan II: a possible cause of renal infarction — review of the literature and case report.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7148395/"
+      }
+    ],
+    "replicationStatus": "not_replicated"
+  },
+  "risk": {
+    "tier": "R4",
+    "reasons": [
+      {
+        "cs": "Doložené závažné příhody v hlášených případech: rozpad svalové tkáně s poškozením ledvin, dlouhotrvající bolestivá erekce, infarkt ledviny.",
+        "en": "Documented serious events in reported cases: muscle breakdown with kidney injury, prolonged painful erection, renal infarction."
+      },
+      {
+        "cs": "Působí přímo na pigmentové buňky, tedy na buňky, ze kterých vzniká melanom. Popsané případy melanomu u uživatelů souvislost nedokazují, ale nelze je odbýt.",
+        "en": "It acts directly on pigment cells, the cells melanoma arises from. Reported melanoma cases in users do not prove causation but cannot be dismissed."
+      },
+      {
+        "cs": "Vývoj jako léku byl opuštěn a látka nikdy neprošla posouzením lékové agentury.",
+        "en": "Development as a medicine was abandoned and the substance never underwent drug agency assessment."
+      },
+      {
+        "cs": "Uživatelé si často nechávají existující znaménka ztmavnout, což ztěžuje včasné rozpoznání zhoubné změny.",
+        "en": "Users often let existing moles darken, which makes timely recognition of a malignant change harder."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Rozpad svalové tkáně (rhabdomyolýza) s akutním poškozením ledvin",
+        "en": "Muscle breakdown (rhabdomyolysis) with acute kidney injury"
+      },
+      {
+        "cs": "Dlouhotrvající bolestivá erekce vyžadující akutní ošetření",
+        "en": "Prolonged painful erection requiring emergency care"
+      },
+      {
+        "cs": "Infarkt ledviny a další cévní příhody",
+        "en": "Renal infarction and other vascular events"
+      },
+      {
+        "cs": "Ztmavnutí a změna stávajících znamének",
+        "en": "Darkening and change of existing moles"
+      },
+      {
+        "cs": "Popsané případy melanomu u uživatelů, bez prokázané příčinné souvislosti",
+        "en": "Reported melanoma cases in users, without proven causation"
+      }
+    ],
+    "developmentHalted": {
+      "halted": true,
+      "reason": {
+        "cs": "Vývoj samotného melanotanu 2 jako léku byl opuštěn. Dál pokračoval jen příbuzný bremelanotid v jiné indikaci — ten registraci získal.",
+        "en": "Development of melanotan 2 itself as a medicine was abandoned. Only the related bremelanotide continued in a different indication — and that one gained approval."
+      }
+    },
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Stimulace pigmentových buněk u člověka s velkým počtem znamének je zásah do tkáně, ze které melanom vychází.",
+        "en": "Stimulating pigment cells in a person with many moles is an intervention in the tissue melanoma arises from."
+      },
+      {
+        "cs": "Ztmavnutí kůže vyvolává dojem ochrany před sluncem a může vést k delšímu pobytu na slunci bez krému, tedy k vyšší dávce ultrafialového záření, ne nižší.",
+        "en": "Skin darkening creates an impression of sun protection and may lead to longer sun exposure without sunscreen — a higher ultraviolet dose, not a lower one."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Napodobuje hormon alfa-MSH a aktivuje melanokortinové receptory. Přes receptor MC1R v pigmentových buňkách kůže spouští tvorbu eumelaninu, tedy tmavého pigmentu, bez ultrafialového podnětu. Není však vybíravý a aktivuje i další receptory téže rodiny — přes MC4R v mozku ovlivňuje chuť k jídlu a sexuální vzrušení. Právě tato nevybíravost stojí za tím, že se vedle opálení objevuje nevolnost, erekce a návaly.",
+    "en": "It mimics the hormone alpha-MSH and activates melanocortin receptors. Through MC1R in skin pigment cells it triggers production of eumelanin, the dark pigment, without an ultraviolet stimulus. It is not selective, however, and also activates other receptors in the same family — through MC4R in the brain it affects appetite and sexual arousal. This lack of selectivity is why nausea, erections and flushing appear alongside the tan."
+  },
+  "mechanismSimple": {
+    "cs": "Napodobuje hormon, kterým tělo spouští tvorbu pigmentu po slunci. Kůže proto ztmavne, aniž by na ni svítilo slunce. Stejný typ přepínače má ale mozek pro chuť k jídlu a sexuální vzrušení, a látka je nerozlišuje.",
+    "en": "It mimics the hormone the body uses to trigger pigment production after sun exposure, so the skin darkens without any sun. But the brain uses the same type of switch for appetite and sexual arousal, and the substance does not tell them apart."
+  },
+  "claimedUses": [
+    {
+      "cs": "Opálení bez slunce",
+      "en": "Tanning without sun"
+    },
+    {
+      "cs": "Ochrana před spálením",
+      "en": "Protection against sunburn"
+    },
+    {
+      "cs": "Zvýšení sexuální touhy a podpora erekce",
+      "en": "Increased sexual desire and erectile support"
+    },
+    {
+      "cs": "Potlačení chuti k jídlu",
+      "en": "Appetite suppression"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Ztmavnutí kůže bez ultrafialového záření",
+      "en": "Skin darkening without ultraviolet radiation"
+    },
+    {
+      "cs": "Erekce nezávislá na sexuální stimulaci u části mužů",
+      "en": "Erections independent of sexual stimulation in some men"
+    },
+    {
+      "cs": "Snížení chuti k jídlu",
+      "en": "Reduced appetite"
+    },
+    {
+      "cs": "Nevolnost a návaly v prvních dnech podávání",
+      "en": "Nausea and flushing during the first days of use"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Opálení z melanotanu chrání před spálením stejně jako opálení ze slunce.",
+        "en": "A melanotan tan protects against sunburn just like a tan from the sun."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Pigment skutečně vzniká a určitou ochranu poskytuje, ale je to ochrana slabá — řádově srovnatelná s nízkým ochranným faktorem. Spolehnout se na ni a vysadit krém znamená vystavit se vyšší dávce záření, ne nižší.",
+        "en": "Pigment does form and provides some protection, but it is weak — roughly comparable to a low sun protection factor. Relying on it and dropping sunscreen means a higher radiation dose, not a lower one."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Je bezpečnější než solárium, protože se člověk vyhne ultrafialovému záření.",
+        "en": "It is safer than a tanning bed because it avoids ultraviolet radiation."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Srovnávají se dvě různá rizika, ne stejné riziko v různé míře. Solárium poškozuje kůži zářením, melanotan 2 přináší systémové účinky na celé tělo a hlášené případy rozpadu svalové tkáně, cévních příhod a změn znamének. Nižší riziko z toho nevyplývá.",
+        "en": "This compares two different risks, not the same risk at different levels. Tanning beds damage skin by radiation; melanotan 2 brings systemic effects across the whole body plus reported cases of muscle breakdown, vascular events and mole changes. Lower risk does not follow."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Je to v podstatě totéž co schválený lék bremelanotid.",
+        "en": "It is essentially the same as the approved drug bremelanotide."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Bremelanotid je příbuzná, ale odlišná molekula, podávaná jednorázově v přesné dávce a jen v jedné indikaci. Melanotan 2 se používá opakovaně a dlouhodobě, což je přesně ten způsob podávání, který nikdy nebyl posouzen.",
+        "en": "Bremelanotide is a related but different molecule, given as a single dose at a precise amount and in one indication only. Melanotan 2 is used repeatedly and long-term — exactly the pattern of use that was never assessed."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": false,
+    "dataOrigin": "community_practice",
+    "route": [
+      "subcutaneous"
+    ],
+    "unit": "mcg",
+    "notes": {
+      "cs": "Žádné dávkovací schéma pro dlouhodobé opalování nepochází z klinické studie. Rané humánní studie používaly jednorázové nebo krátkodobé podání pod lékařským dohledem, ne opakované podávání po týdny. Konkrétní čísla, která kolují v komunitních zdrojích, zde proto nejsou uvedena — nemají oporu v publikovaných datech a hlášené případy vážného poškození vznikly právě při takovém způsobu užívání.",
+      "en": "No dosing scheme for long-term tanning comes from a clinical trial. The early human studies used single or short-term administration under medical supervision, not repeated dosing over weeks. The specific numbers circulating in community sources are therefore not given here — they have no basis in published data, and the reported cases of serious harm arose from exactly that pattern of use."
+    }
+  },
+  "cycling": {
+    "notes": {
+      "cs": "V komunitní praxi se rozlišuje nasycovací a udržovací fáze. Toto rozdělení nepochází ze studie a nikdo neporovnal, zda pauzy riziko snižují.",
+      "en": "Community practice distinguishes a loading and a maintenance phase. This split does not come from a study, and nobody has compared whether breaks reduce risk."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      10
+    ],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek v chladu a temnu.",
+      "en": "Powder kept cool and dark."
+    },
+    "storageReconstituted": {
+      "cs": "Po naředění v chladničce a chráněno před světlem. Publikovaná data o stabilitě pro tuto látku nejsou, proto zde není uveden počet dnů.",
+      "en": "Refrigerated after reconstitution and protected from light. No published stability data exist for this substance, so no number of days is given here."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "U látky z neregulovaného zdroje nikdo nezaručuje ani identitu obsahu, ani jeho čistotu. Rozbor, který dodává prodejce, se váže k šarži, kterou nechal analyzovat, ne nutně k lahvičce ve vaší ruce.",
+      "en": "For a substance from an unregulated source, nobody guarantees the identity of the contents or their purity. An analysis supplied by a seller relates to the batch they had tested, not necessarily to the vial in your hand."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [
+      {
+        "cs": "Nevolnost, zejména v prvních dnech",
+        "en": "Nausea, especially in the first days"
+      },
+      {
+        "cs": "Návaly a zčervenání obličeje",
+        "en": "Flushing and facial redness"
+      },
+      {
+        "cs": "Ztmavnutí stávajících znamének a pih",
+        "en": "Darkening of existing moles and freckles"
+      },
+      {
+        "cs": "Snížená chuť k jídlu",
+        "en": "Reduced appetite"
+      }
+    ],
+    "common": [
+      {
+        "cs": "Spontánní erekce u mužů",
+        "en": "Spontaneous erections in men"
+      },
+      {
+        "cs": "Zívání a protahování krátce po podání",
+        "en": "Yawning and stretching shortly after administration"
+      },
+      {
+        "cs": "Reakce v místě vpichu",
+        "en": "Injection site reactions"
+      },
+      {
+        "cs": "Ztmavnutí kůže na místech, kde je nežádoucí — v podpaží, na dlaních, v obličeji nerovnoměrně",
+        "en": "Darkening of skin where it is unwanted — armpits, palms, patchy on the face"
+      }
+    ],
+    "uncommon": [],
+    "serious": [
+      {
+        "cs": "Rozpad svalové tkáně s poškozením ledvin",
+        "en": "Muscle breakdown with kidney injury"
+      },
+      {
+        "cs": "Dlouhotrvající bolestivá erekce vyžadující akutní urologické ošetření",
+        "en": "Prolonged painful erection requiring emergency urological care"
+      },
+      {
+        "cs": "Cévní příhody včetně infarktu ledviny",
+        "en": "Vascular events including renal infarction"
+      }
+    ],
+    "frequencyDataSource": "case_reports",
+    "onsetTiming": {
+      "cs": "Nevolnost a návaly obvykle během první hodiny po podání a v prvních dnech. Ztmavnutí kůže po dnech až týdnech.",
+      "en": "Nausea and flushing usually within the first hour and during the first days. Skin darkening after days to weeks."
+    },
+    "reversibility": {
+      "cs": "Ztmavnutí kůže postupně ustupuje po vysazení. Změny znamének ale nemusí být vratné a vyžadují kontrolu u kožního lékaře.",
+      "en": "Skin darkening gradually fades after discontinuation. Changes to moles, however, may not be reversible and warrant dermatological review."
+    },
+    "note": {
+      "cs": "Uvedené účinky nejsou setříděné podle měřené frekvence, protože žádná studie frekvence nesledovala. Rozdělení vychází z toho, jak často se objevují v hlášených případech a v popisech uživatelů, což je slabší podklad než klinická studie. Závažné příhody v posledním oddílu pocházejí z jednotlivých publikovaných případů — o tom, jak často nastávají, nevíme nic.",
+      "en": "The effects listed are not sorted by measured frequency, because no study tracked frequency. The grouping reflects how often they appear in reported cases and user accounts, which is weaker ground than a clinical trial. The serious events in the last group come from individual published case reports — we know nothing about how often they occur."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Melanom nebo jiný nádor kůže v osobní anamnéze",
+        "en": "Personal history of melanoma or other skin cancer"
+      },
+      {
+        "cs": "Velký počet znamének nebo atypická znaménka",
+        "en": "Large number of moles or atypical moles"
+      },
+      {
+        "cs": "Melanom v rodinné anamnéze",
+        "en": "Family history of melanoma"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Onemocnění ledvin",
+        "en": "Kidney disease"
+      },
+      {
+        "cs": "Onemocnění srdce a cév",
+        "en": "Cardiovascular disease"
+      },
+      {
+        "cs": "Vysoký krevní tlak",
+        "en": "High blood pressure"
+      },
+      {
+        "cs": "Světlá pleť s pihami, tedy typ kůže s nejvyšším rizikem melanomu",
+        "en": "Fair, freckled skin — the skin type at highest melanoma risk"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Žádná data. Zásah do hormonálního systému, který se v těhotenství mění, s neznámým dopadem na plod.",
+          "en": "No data. Interference with a hormonal system that changes during pregnancy, with unknown impact on the fetus."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Mladiství",
+          "en": "Adolescents"
+        },
+        "concern": {
+          "cs": "Žádná data. Kosmetický důvod užívání nevyváží neznámé riziko u nedokončeného vývoje.",
+          "en": "No data. A cosmetic motive does not outweigh unknown risk during incomplete development."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Onkologická anamnéza",
+          "en": "History of cancer"
+        },
+        "concern": {
+          "cs": "Zvlášť u nádorů kůže. Látka stimuluje právě ty buňky, ze kterých melanom vychází.",
+          "en": "Especially for skin cancers. The substance stimulates precisely the cells melanoma arises from."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Léky na vysoký krevní tlak",
+        "description": {
+          "cs": "Melanokortinové receptory ovlivňují krevní tlak a srdeční frekvenci. Souběžné podávání může působit proti sobě. Doloženo mechanismem, ne studií interakce.",
+          "en": "Melanocortin receptors influence blood pressure and heart rate. Concurrent use may work against the medication. Supported by mechanism, not by an interaction study."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "theoretical"
+      },
+      {
+        "with": "Léky na erektilní dysfunkci",
+        "description": {
+          "cs": "Obojí působí na erekci odlišnou cestou. Souběžné podání zvyšuje riziko dlouhotrvající bolestivé erekce, což je stav vyžadující akutní ošetření.",
+          "en": "Both act on erection by different routes. Concurrent use raises the risk of a prolonged painful erection, a condition requiring emergency care."
+        },
+        "severity": "high",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Erekce trvající déle než čtyři hodiny — okamžitě vyhledat lékařskou pomoc, hrozí trvalé poškození",
+        "en": "An erection lasting more than four hours — seek medical help immediately, permanent damage is possible"
+      },
+      {
+        "cs": "Tmavá moč barvy coca-coly spolu se svalovou bolestí a slabostí — podezření na rozpad svalové tkáně",
+        "en": "Dark cola-coloured urine together with muscle pain and weakness — suspected muscle breakdown"
+      },
+      {
+        "cs": "Jakákoli změna velikosti, tvaru, barvy nebo okrajů znaménka",
+        "en": "Any change in the size, shape, colour or borders of a mole"
+      },
+      {
+        "cs": "Bolest v zádech nebo boku, krev v moči",
+        "en": "Back or flank pain, blood in the urine"
+      },
+      {
+        "cs": "Vytrvalé zvracení, které brání pití",
+        "en": "Persistent vomiting that prevents drinking"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Prohlídka znamének u kožního lékaře před zahájením a pravidelně poté",
+        "en": "Dermatological mole check before starting and regularly thereafter"
+      },
+      {
+        "cs": "Fotodokumentace znamének pro srovnání v čase",
+        "en": "Photographic record of moles for comparison over time"
+      },
+      {
+        "cs": "Funkce ledvin a svalový enzym kreatinkináza při svalových potížích",
+        "en": "Kidney function and the muscle enzyme creatine kinase if muscle symptoms occur"
+      },
+      {
+        "cs": "Krevní tlak",
+        "en": "Blood pressure"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "tirzepatid",
+      "relationship": "avoid",
+      "rationale": {
+        "cs": "Obě látky samostatně tlumí chuť k jídlu a obě vyvolávají nevolnost. Souběžné podávání sčítá tentýž nežádoucí účinek a ztěžuje rozlišení, co potíže způsobuje. Při vytrvalém zvracení navíc hrozí odvodnění, které je zároveň rizikovým faktorem pro poškození ledvin popsané u melanotanu 2.",
+        "en": "Both substances suppress appetite on their own and both cause nausea. Concurrent use stacks the same adverse effect and makes it harder to tell what is causing the trouble. Persistent vomiting also risks dehydration, itself a risk factor for the kidney injury reported with melanotan 2."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Sčítání nevolnosti a zvracení z obou látek",
+          "en": "Additive nausea and vomiting from both substances"
+        },
+        {
+          "cs": "Odvodnění a s ním spojené riziko poškození ledvin",
+          "en": "Dehydration and the associated risk of kidney injury"
+        },
+        {
+          "cs": "Nemožnost určit, která látka za obtíže může, což oddaluje správné rozhodnutí",
+          "en": "Inability to tell which substance is responsible, delaying the right decision"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "not_for_human_use",
+    "detail": {
+      "cs": "Není registrován jako lék nikde na světě. Lékové agentury v několika zemích vydaly varování před jeho prodejem a užíváním.",
+      "en": "Not registered as a medicine anywhere in the world. Drug agencies in several countries have issued warnings against its sale and use."
+    },
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaným léčivým přípravkem a nesmí být uváděn na trh k humánnímu použití. Prodej pod označením pro výzkumné účely nebo jako kosmetika obchází lékovou regulaci; na kvalitu ani obsah přípravku se přitom nevztahuje žádná kontrola.",
+      "en": "Not a registered medicinal product in Czechia or the European Union, and it may not be placed on the market for human use. Selling it labelled for research use or as a cosmetic circumvents medicines regulation; no quality or content control applies."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 272,
+    "glyph": "cosmetic"
+  },
+  "sources": [
+    {
+      "title": "Melanotan II injection resulting in systemic toxicity and rhabdomyolysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23121206/",
+      "type": "pubmed"
+    },
+    {
+      "title": "Melanotan II overdose associated with priapism",
+      "url": "https://www.ncbi.nlm.nih.gov/pubmed/23537392",
+      "type": "pubmed"
+    },
+    {
+      "title": "Melanotan II: a possible cause of renal infarction — review and case report",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7148395/",
+      "type": "review"
+    },
+    {
+      "title": "Melanotan II nasal spray: a possible risk factor for oral mucosal malignant melanoma?",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40210573/",
+      "type": "pubmed"
+    }
+  ],
+  "lastVerified": "2026-08-20",
+  "contentComplete": true
+}

@@ -1,0 +1,600 @@
+{
+  "id": "botox",
+  "name": "Botulotoxin typu A",
+  "aliases": [
+    "Botox",
+    "botulinum toxin",
+    "onabotulinumtoxinA",
+    "botulotoxin"
+  ],
+  "isPeptide": false,
+  "chemicalClass": "protein_toxin",
+  "classNote": {
+    "cs": "Botulotoxin není peptid. Je to bakteriální bílkovina o hmotnosti kolem 150 kilodaltonů, tedy zhruba stokrát větší molekula než typický peptid z tohoto katalogu. Vyrábí ji bakterie Clostridium botulinum a je to jeden z nejúčinnějších známých jedů — v přípravku se dávkuje v miliardtinách gramu.\n\nV peptidových ceníkách se objevuje proto, že jde o injekčně podávaný přípravek prodávaný stejným zákazníkům stejnými kanály. Chemicky ani způsobem účinku nemá s peptidy nic společného. Rozdíl je zásadní: u peptidu znamená chyba v dávce obvykle silnější nebo slabší účinek, u botulotoxinu může znamenat ochrnutí dýchacích svalů.",
+    "en": "Botulinum toxin is not a peptide. It is a bacterial protein of about 150 kilodaltons — a molecule roughly a hundred times larger than a typical peptide in this catalogue. It is produced by the bacterium Clostridium botulinum and is one of the most potent known poisons; in the product it is dosed in billionths of a gram.\n\nIt appears in peptide price lists because it is an injectable product sold to the same customers through the same channels. Chemically and mechanistically it has nothing in common with peptides. The difference is fundamental: with a peptide, a dosing error usually means a stronger or weaker effect; with botulinum toxin it can mean paralysis of the breathing muscles."
+  },
+  "molecularWeight": 150000,
+  "categories": [
+    "cosmetic"
+  ],
+  "primaryCategory": "cosmetic",
+  "history": {
+    "discoveredYear": 1820,
+    "discoveredBy": "Justinus Kerner",
+    "originalPurpose": {
+      "cs": "Popsán nejprve jako příčina otrav z uzenin — odtud latinské botulus, tedy klobása. Kerner jako první vyslovil myšlenku, že by se jed, který ochromuje svaly, dal léčebně využít. Trvalo přes sto padesát let, než se to podařilo.",
+      "en": "First described as the cause of sausage poisoning — hence the Latin botulus, sausage. Kerner was the first to suggest that a poison paralysing muscles might be used therapeutically. It took more than a hundred and fifty years to achieve."
+    },
+    "milestones": [
+      {
+        "year": 1977,
+        "event": {
+          "cs": "První léčebné použití u člověka: oční lékař Alan Scott jím ošetřoval šilhání. Původní indikace byla čistě lékařská, ne kosmetická.",
+          "en": "First therapeutic use in humans: ophthalmologist Alan Scott treated strabismus with it. The original indication was purely medical, not cosmetic."
+        }
+      },
+      {
+        "year": 1989,
+        "event": {
+          "cs": "FDA schvaluje první přípravek pro oční a neurologické indikace.",
+          "en": "The FDA approves the first product for ophthalmic and neurological indications."
+        }
+      },
+      {
+        "year": 2002,
+        "event": {
+          "cs": "Schválení kosmetické indikace pro vrásky mezi obočím. Odtud pochází dnešní masové rozšíření.",
+          "en": "Approval of the cosmetic indication for frown lines. Today's widespread use dates from here."
+        }
+      },
+      {
+        "year": 2024,
+        "event": {
+          "cs": "Americké úřady vyšetřovaly shluky případů ve více státech: lidé po injekcích padělaným přípravkem nebo od nekvalifikovaných osob mimo zdravotnická zařízení skončili v nemocnici, část z nich musela dostat antitoxin.",
+          "en": "US authorities investigated clusters of cases across multiple states: people injected with counterfeit product or by unqualified individuals outside healthcare settings were hospitalised, some requiring antitoxin."
+        },
+        "citation": "CDC Health Alert Network 00507, duben 2024."
+      },
+      {
+        "year": 2025,
+        "event": {
+          "cs": "Hlášeny další případy těžkého onemocnění po tom, co si lidé sami aplikovali botulotoxin koupený přes internet.",
+          "en": "Further cases of severe illness were reported after people self-injected botulinum toxin purchased online."
+        },
+        "citation": "CDC MMWR, Notes From the Field: Severe Illnesses After Self-Injection of Botulinum Toxin Purchased Online, 2025."
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Zavedený registrovaný lék s desítkami schválených indikací, od migrény přes nadměrné pocení a spasticitu po kosmetické použití. Vývoj pokračuje v nových indikacích a u přípravků s delším účinkem.",
+      "en": "An established registered medicine with dozens of approved indications, from migraine and excessive sweating to spasticity and cosmetic use. Development continues in new indications and longer-acting formulations."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeSource": "manufacturer_label",
+    "halfLifeNote": {
+      "cs": "Poločas v krvi je u botulotoxinu bezvýznamný údaj a záměrně zde není uveden jako číslo. Přípravek se neváže na oběh — po vpravení do svalu se naváže na nervová zakončení v jeho okolí a tam zůstává. Délka účinku, obvykle tři až čtyři měsíce, není dána vylučováním látky, ale tím, jak dlouho trvá, než nerv vytvoří nová zakončení a spojení se svalem obnoví.\n\nJde o zásadní rozdíl oproti peptidům v tomto katalogu: u nich poločas říká, jak často se dávka opakuje. Zde o intervalu rozhoduje regenerace nervu.",
+      "en": "Blood half-life is a meaningless figure for botulinum toxin and is deliberately not given here as a number. The product does not act through the circulation — once injected into a muscle it binds to nerve endings nearby and stays there. The duration of effect, usually three to four months, is not determined by elimination of the substance but by how long it takes the nerve to grow new endings and restore the connection to the muscle.\n\nThis is a fundamental difference from the peptides in this catalogue: for them, half-life tells you how often to repeat a dose. Here the interval is set by nerve regeneration."
+    }
+  },
+  "evidence": {
+    "grade": "A",
+    "summary": {
+      "cs": "Jeden z nejlépe doložených léků v tomto katalogu. Prošel registračním procesem pro řadu indikací, existují randomizované studie s placebem, desítky let používání a systém hlášení nežádoucích účinků.\n\nJe ale nutné oddělit dvě věci. Silné důkazy platí pro přípravek od registrovaného výrobce, podaný vyškoleným zdravotníkem v přesně určené dávce a na přesně určené místo. Nevztahují se na lahvičku z neregulovaného zdroje a na podání někým bez potřebných znalostí — a právě tam vznikly zdokumentované případy otrav a hospitalizací.",
+      "en": "One of the best-documented medicines in this catalogue. It has gone through registration for a range of indications, with randomised placebo-controlled trials, decades of use and an adverse event reporting system.\n\nTwo things must be kept apart, however. The strong evidence applies to product from a registered manufacturer, administered by a trained professional at a precise dose into a precise site. It does not extend to a vial from an unregulated source injected by someone without the necessary knowledge — and that is exactly where the documented poisonings and hospitalisations arose."
+    },
+    "humanTrialCount": 50,
+    "findings": [
+      {
+        "claim": {
+          "cs": "V randomizovaných studiích s placebem vedlo podání do svalů mezi obočím ke zmírnění vrásek. Na tomto podkladě byla schválena kosmetická indikace.",
+          "en": "In randomised placebo-controlled trials, injection into the muscles between the eyebrows reduced frown lines. The cosmetic indication was approved on this basis."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "positive",
+        "citation": "Registrační studie kosmetické indikace, podklad schválení FDA 2002."
+      },
+      {
+        "claim": {
+          "cs": "U chronické migrény snížilo podávání počet dnů s bolestí hlavy oproti placebu. Vedlo to k samostatné registrované indikaci.",
+          "en": "In chronic migraine, treatment reduced headache days compared with placebo, leading to a separate registered indication."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "positive",
+        "citation": "Program PREEMPT, registrační studie pro chronickou migrénu."
+      },
+      {
+        "claim": {
+          "cs": "Ve více amerických státech byly zdokumentovány případy poškození po injekcích padělaným přípravkem nebo po podání nekvalifikovanou osobou mimo zdravotnické zařízení. Část postižených byla hospitalizována, někteří dostali antitoxin pro příznaky odpovídající šíření toxinu.",
+          "en": "Across multiple US states, cases of harm were documented after injections with counterfeit product or administration by unqualified individuals outside healthcare settings. Some of those affected were hospitalised and some received antitoxin for symptoms consistent with toxin spread."
+        },
+        "species": "human",
+        "studyType": "case_report",
+        "participantCount": 22,
+        "outcome": "negative",
+        "citation": "CDC Health Alert Network 00507: Adverse Effects Linked to Counterfeit or Mishandled Botulinum Toxin Injections, duben 2024.",
+        "url": "https://www.cdc.gov/han/2024/han00507.html"
+      },
+      {
+        "claim": {
+          "cs": "Popsány případy těžkého onemocnění u lidí, kteří si botulotoxin koupený přes internet aplikovali sami. Jde přesně o způsob použití, který připadá v úvahu u přípravku z peptidového ceníku.",
+          "en": "Cases of severe illness were described in people who self-injected botulinum toxin bought online. This is precisely the pattern of use that a product from a peptide price list invites."
+        },
+        "species": "human",
+        "studyType": "case_report",
+        "outcome": "negative",
+        "citation": "CDC MMWR: Severe Illnesses After Self-Injection of Botulinum Toxin Purchased Online — New York, Texas, Wisconsin, 2025.",
+        "url": "https://www.cdc.gov/mmwr/volumes/74/wr/mm7438a1.htm"
+      }
+    ],
+    "replicationStatus": "independently_replicated"
+  },
+  "risk": {
+    "tier": "R4",
+    "reasons": [
+      {
+        "cs": "Účinná látka je jedním z nejsilnějších známých jedů. Rozdíl mezi léčebnou a nebezpečnou dávkou je malý a měří se v jednotkách, ne v miligramech.",
+        "en": "The active substance is one of the most potent known poisons. The gap between a therapeutic and a dangerous dose is small and measured in units, not milligrams."
+      },
+      {
+        "cs": "Existují zdokumentované případy otravy botulismem po injekcích padělaným přípravkem nebo po podání nekvalifikovanou osobou, včetně hospitalizací a podání antitoxinu.",
+        "en": "There are documented cases of botulism poisoning after injections with counterfeit product or administration by unqualified individuals, including hospitalisations and antitoxin treatment."
+      },
+      {
+        "cs": "Toxin se může z místa vpichu rozšířit do okolí a ochromit svaly, které ochromit neměl — včetně svalů zajišťujících polykání a dýchání.",
+        "en": "The toxin can spread from the injection site and paralyse muscles it was not meant to — including those responsible for swallowing and breathing."
+      },
+      {
+        "cs": "Bezpečné podání závisí na znalosti anatomie obličeje. Bez ní nejde odhadnout, kam se účinek rozšíří.",
+        "en": "Safe administration depends on knowledge of facial anatomy. Without it, there is no way to judge where the effect will spread."
+      },
+      {
+        "cs": "U přípravku z neregulovaného zdroje není zaručena ani koncentrace, ani identita obsahu. Deklarovaný počet jednotek nemusí odpovídat skutečnosti — a právě počet jednotek je zde jediné, co odděluje běžný zákrok od otravy.",
+        "en": "For product from an unregulated source, neither the concentration nor the identity of the contents is guaranteed. The stated number of units may not match reality — and the number of units is the only thing separating a routine procedure from poisoning."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Iatrogenní botulismus — otrava způsobená podáním, s obtížemi při polykání, dvojitým viděním a slabostí, vyžadující hospitalizaci a někdy antitoxin",
+        "en": "Iatrogenic botulism — poisoning caused by administration, with swallowing difficulty, double vision and weakness, requiring hospitalisation and sometimes antitoxin"
+      },
+      {
+        "cs": "Porucha polykání s rizikem vdechnutí potravy a zápalu plic",
+        "en": "Swallowing impairment with a risk of aspiration and pneumonia"
+      },
+      {
+        "cs": "Slabost dýchacích svalů",
+        "en": "Weakness of the breathing muscles"
+      },
+      {
+        "cs": "Pokles víčka nebo obočí při zasažení nesprávného svalu",
+        "en": "Drooping eyelid or eyebrow when the wrong muscle is affected"
+      },
+      {
+        "cs": "Ochrnutí okohybných svalů s dvojitým viděním",
+        "en": "Paralysis of eye muscles with double vision"
+      }
+    ],
+    "requiresMedicalAdministration": true,
+    "theoreticalConcerns": [
+      {
+        "cs": "Opakované podávání může vést k tvorbě protilátek a ke ztrátě účinku.",
+        "en": "Repeated administration may lead to antibody formation and loss of effect."
+      },
+      {
+        "cs": "Dlouhodobé vyřazení mimických svalů vede k jejich úbytku, což je změna, která se plně nevrátí.",
+        "en": "Long-term deactivation of facial muscles leads to their atrophy — a change that does not fully reverse."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Toxin se naváže na zakončení nervu v místě, kde se nerv stýká se svalem, a proniká dovnitř. Uvnitř rozštěpí bílkovinu, bez které nemůže nervová buňka vylít acetylcholin — přenašeč, jímž nerv svalu velí ke stahu. Povel se tak nemá čím přenést a sval zůstává uvolněný.\n\nÚčinek pomine až tehdy, když nerv vytvoří nová zakončení, obvykle za tři až čtyři měsíce. Poškozený nerv se tedy opraví; toxin se nevyplaví.",
+    "en": "The toxin binds to nerve endings where the nerve meets the muscle and enters them. Inside, it cleaves a protein without which the nerve cell cannot release acetylcholine — the messenger by which the nerve commands the muscle to contract. The command has no way to cross, and the muscle stays relaxed.\n\nThe effect wears off only when the nerve grows new endings, usually in three to four months. So the nerve repairs itself; the toxin is not washed out."
+  },
+  "mechanismSimple": {
+    "cs": "Přeruší spojení mezi nervem a svalem. Nerv sice dál posílá povel ke stahu, ale ten se ke svalu nedostane, takže sval zůstane uvolněný. Vrásky, které tento sval vytvářel, se vyhladí. Účinek pomine, až nerv vypěstuje nové spojení.",
+    "en": "It cuts the link between nerve and muscle. The nerve keeps sending the command to contract, but it never reaches the muscle, so the muscle stays relaxed. The wrinkles that muscle created smooth out. The effect ends once the nerve grows a new connection."
+  },
+  "claimedUses": [
+    {
+      "cs": "Vyhlazení mimických vrásek",
+      "en": "Smoothing of expression lines"
+    },
+    {
+      "cs": "Chronická migréna",
+      "en": "Chronic migraine"
+    },
+    {
+      "cs": "Nadměrné pocení",
+      "en": "Excessive sweating"
+    },
+    {
+      "cs": "Svalová spasticita po cévní mozkové příhodě",
+      "en": "Muscle spasticity after stroke"
+    },
+    {
+      "cs": "Hyperaktivní močový měchýř",
+      "en": "Overactive bladder"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Dočasné uvolnění ošetřeného svalu s nástupem během dnů a trváním tři až čtyři měsíce",
+      "en": "Temporary relaxation of the treated muscle, starting within days and lasting three to four months"
+    },
+    {
+      "cs": "Zmírnění mimických vrásek doložené v randomizovaných studiích",
+      "en": "Reduction of expression lines demonstrated in randomised trials"
+    },
+    {
+      "cs": "Snížení počtu dnů s bolestí hlavy u chronické migrény",
+      "en": "Fewer headache days in chronic migraine"
+    },
+    {
+      "cs": "Snížení tvorby potu v ošetřené oblasti",
+      "en": "Reduced sweat production in the treated area"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Botox je peptid.",
+        "en": "Botox is a peptide."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Není. Je to bakteriální bílkovina o hmotnosti kolem 150 kilodaltonů, řádově větší než peptidy v tomto katalogu, a dávkuje se v jednotkách biologické účinnosti, ne v miligramech. V peptidových seznamech je jen proto, že se prodává stejnou cestou.",
+        "en": "It is not. It is a bacterial protein of about 150 kilodaltons, orders of magnitude larger than the peptides in this catalogue, and it is dosed in units of biological activity, not milligrams. It appears in peptide lists only because it is sold through the same channel."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Když je to schválený lék, je jedno, odkud lahvička pochází.",
+        "en": "Since it is an approved drug, it does not matter where the vial comes from."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Schválení se vztahuje ke konkrétnímu výrobci a jeho výrobnímu procesu, ne k účinné látce obecně. Právě u padělaných přípravků došlo k doloženým otravám: v lahvičce byl toxin v jiné koncentraci, než tvrdil štítek. U látky, kde o bezpečnosti rozhoduje počet jednotek, je to rozdíl mezi zákrokem a nemocnicí.",
+        "en": "Approval attaches to a specific manufacturer and its production process, not to the active substance in general. Documented poisonings occurred precisely with counterfeit product: the vial contained toxin at a different concentration than the label claimed. For a substance where safety hinges on the number of units, that is the difference between a procedure and a hospital."
+      },
+      "citation": "CDC HAN 00507, 2024."
+    },
+    {
+      "claim": {
+        "cs": "Nejhorší, co se může stát, je spadlé víčko.",
+        "en": "The worst that can happen is a drooping eyelid."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Pokles víčka je nejčastější viditelná komplikace, ne nejhorší. Toxin se může rozšířit dál a ochromit svaly zajišťující polykání a dýchání. Zdokumentované případy vedly k hospitalizaci a k podání antitoxinu.",
+        "en": "A drooping eyelid is the most common visible complication, not the worst. The toxin can spread further and paralyse muscles responsible for swallowing and breathing. Documented cases led to hospitalisation and antitoxin treatment."
+      },
+      "citation": "CDC HAN 00507, 2024."
+    }
+  ],
+  "dosing": {
+    "displayDosing": false,
+    "suppressionReason": {
+      "cs": "Dávkování botulotoxinu zde záměrně neuvádíme.\n\nNejde o zdrženlivost ani o právní opatrnost. Podání je zdravotnický výkon, jehož bezpečnost stojí na znalosti anatomie obličeje — na tom, který sval se ošetřuje, kde přesně leží u konkrétního člověka, kolik jednotek do něj patří a do jaké hloubky. Tabulka čísel by tyto znalosti nenahradila, jen by vzbudila dojem, že to jde i bez nich.\n\nNavíc přípravky z neregulovaných zdrojů mají doloženou souvislost s případy otravy botulismem, hospitalizacemi a podáním antitoxinu. Šlo právě o situace, kdy někdo podával přípravek bez potřebného výcviku nebo si ho aplikoval sám. Jakékoli dávkovací schéma na této stránce by tuto praxi podpořilo.\n\nVšechno ostatní — mechanismus, historie, schválená použití, důkazy i rizika — najdete v ostatních sekcích v plném rozsahu.",
+      "en": "Dosing for botulinum toxin is deliberately not given here.\n\nThis is not reticence or legal caution. Administration is a medical procedure whose safety rests on knowledge of facial anatomy — which muscle is being treated, exactly where it lies in a particular person, how many units belong in it and at what depth. A table of numbers would not substitute for that knowledge; it would only create the impression that it can be done without it.\n\nMoreover, products from unregulated sources are documented in cases of botulism poisoning, hospitalisation and antitoxin treatment. These were precisely situations where someone administered the product without the necessary training or injected themselves. Any dosing scheme on this page would support that practice.\n\nEverything else — mechanism, history, approved uses, evidence and risks — is given in full in the other sections."
+    },
+    "dataAvailable": true,
+    "dataOrigin": "approved_label",
+    "route": [
+      "intramuscular"
+    ],
+    "unit": "units",
+    "notes": {
+      "cs": "Dávkuje se v jednotkách biologické účinnosti, ne v miligramech. Jednotky navíc nejsou mezi přípravky různých výrobců zaměnitelné — stejné číslo znamená u jiné značky jinou sílu. Toto je jeden z důvodů, proč je podání vyhrazeno vyškolenému zdravotníkovi.",
+      "en": "It is dosed in units of biological activity, not milligrams. Units are also not interchangeable between manufacturers — the same number means a different strength for another brand. This is one reason administration is reserved for trained healthcare professionals."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "účinek jednoho podání trvá tři až čtyři měsíce",
+    "notes": {
+      "cs": "Necykluje se v tom smyslu, jak se to chápe u peptidů. Zákrok se opakuje, až účinek pomine. Zkracování intervalu zvyšuje riziko tvorby protilátek a ztráty účinku, proto se odstup dodržuje.",
+      "en": "Not cycled in the sense used for peptides. The procedure is repeated once the effect wears off. Shortening the interval increases the risk of antibody formation and loss of effect, so the spacing is respected."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      100,
+      150,
+      200
+    ],
+    "diluent": "sterilní fyziologický roztok bez konzervantů",
+    "storageLyophilized": {
+      "cs": "V chladničce podle pokynů výrobce. Toxin je bílkovina a ztrácí účinnost při zahřátí nebo protřepání.",
+      "en": "Refrigerated per the manufacturer's instructions. The toxin is a protein and loses potency if heated or shaken."
+    },
+    "storageReconstituted": {
+      "cs": "Po naředění v chladničce a použití v krátké lhůtě podle pokynů výrobce.",
+      "en": "Refrigerated after reconstitution and used within a short window per the manufacturer's instructions."
+    },
+    "lightSensitive": false,
+    "notes": {
+      "cs": "Ředí se sterilním fyziologickým roztokem bez konzervantů, ne bakteriostatickou vodou používanou u peptidů. Objem rozpouštědla přímo určuje, kolik jednotek je v každém dílku stříkačky, takže je součástí dávkování, ne jen technickým krokem. Kalkulačka ředění v této aplikaci je proto pro botulotoxin nedostupná.",
+      "en": "It is reconstituted with preservative-free sterile saline, not the bacteriostatic water used for peptides. The diluent volume directly determines how many units are in each syringe graduation, making it part of the dosing rather than a mere technical step. The reconstitution calculator in this app is therefore unavailable for botulinum toxin."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [
+      {
+        "cs": "Bolest a zarudnutí v místě vpichu",
+        "en": "Pain and redness at the injection site"
+      },
+      {
+        "cs": "Drobné modřiny",
+        "en": "Minor bruising"
+      },
+      {
+        "cs": "Bolest hlavy v prvních dnech",
+        "en": "Headache in the first days"
+      }
+    ],
+    "common": [
+      {
+        "cs": "Pokles víčka nebo obočí",
+        "en": "Drooping eyelid or eyebrow"
+      },
+      {
+        "cs": "Nesouměrný výraz obličeje",
+        "en": "Asymmetric facial expression"
+      },
+      {
+        "cs": "Napětí nebo tlak v ošetřené oblasti",
+        "en": "Tightness or pressure in the treated area"
+      },
+      {
+        "cs": "Chřipkovité příznaky krátce po zákroku",
+        "en": "Flu-like symptoms shortly after the procedure"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Dvojité vidění",
+        "en": "Double vision"
+      },
+      {
+        "cs": "Suché oko nebo naopak slzení",
+        "en": "Dry eye or, conversely, watering"
+      },
+      {
+        "cs": "Obtížné polykání",
+        "en": "Difficulty swallowing"
+      }
+    ],
+    "serious": [
+      {
+        "cs": "Rozšíření toxinu mimo místo vpichu s celkovou svalovou slabostí",
+        "en": "Spread of toxin beyond the injection site with generalised muscle weakness"
+      },
+      {
+        "cs": "Porucha polykání s rizikem vdechnutí a zápalu plic",
+        "en": "Swallowing impairment with a risk of aspiration and pneumonia"
+      },
+      {
+        "cs": "Slabost dýchacích svalů",
+        "en": "Weakness of the breathing muscles"
+      },
+      {
+        "cs": "Iatrogenní botulismus vyžadující hospitalizaci a antitoxin",
+        "en": "Iatrogenic botulism requiring hospitalisation and antitoxin"
+      }
+    ],
+    "frequencyDataSource": "clinical_trials",
+    "onsetTiming": {
+      "cs": "Účinek nastupuje za dva až sedm dnů a vrcholí kolem druhého týdne. Příznaky rozšíření toxinu se mohou objevit i s odstupem hodin až týdnů po podání.",
+      "en": "The effect begins in two to seven days and peaks around the second week. Symptoms of toxin spread may appear anywhere from hours to weeks after administration."
+    },
+    "reversibility": {
+      "cs": "Nežádoucí účinky odezní, až se obnoví nervová zakončení, tedy obvykle za týdny až měsíce. Neexistuje způsob, jak účinek zrušit dřív — to je zásadní rozdíl oproti látkám, které stačí vysadit.",
+      "en": "Adverse effects resolve once nerve endings regenerate, usually over weeks to months. There is no way to reverse the effect sooner — a fundamental difference from substances you can simply stop taking."
+    },
+    "note": {
+      "cs": "Frekvence pocházejí z registračních studií registrovaných přípravků podávaných zdravotníky. Na přípravek z neregulovaného zdroje nebo na podání bez výcviku se nevztahují — tam vzniklá poškození popsaná zdravotnickými úřady žádnou známou četnost nemají, protože se nikde systematicky nesbírají.",
+      "en": "The frequencies come from registration trials of registered products administered by healthcare professionals. They do not apply to product from an unregulated source or to administration without training — the harms documented there by health authorities have no known frequency, because nobody collects them systematically."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Infekce v místě plánovaného vpichu",
+        "en": "Infection at the intended injection site"
+      },
+      {
+        "cs": "Myasthenia gravis a další onemocnění nervosvalového přenosu",
+        "en": "Myasthenia gravis and other disorders of neuromuscular transmission"
+      },
+      {
+        "cs": "Známá přecitlivělost na botulotoxin",
+        "en": "Known hypersensitivity to botulinum toxin"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Amyotrofická laterální skleróza a jiná onemocnění motorických neuronů",
+        "en": "Amyotrophic lateral sclerosis and other motor neuron diseases"
+      },
+      {
+        "cs": "Poruchy polykání v anamnéze",
+        "en": "History of swallowing disorders"
+      },
+      {
+        "cs": "Předchozí operace v ošetřované oblasti se změněnou anatomií",
+        "en": "Previous surgery in the treated area with altered anatomy"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Těhotenství",
+          "en": "Pregnancy"
+        },
+        "concern": {
+          "cs": "Nedoporučuje se. Data o bezpečnosti pro plod nejsou dostatečná a u kosmetické indikace neexistuje důvod riziko podstupovat.",
+          "en": "Not recommended. Fetal safety data are insufficient, and for a cosmetic indication there is no reason to take the risk."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Kojení",
+          "en": "Breastfeeding"
+        },
+        "concern": {
+          "cs": "Nedoporučuje se pro nedostatek dat.",
+          "en": "Not recommended due to lack of data."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Mladiství pod 18 let",
+          "en": "Adolescents under 18"
+        },
+        "concern": {
+          "cs": "Kosmetické použití u nedospělých není namístě. Léčebné indikace u dětí existují a patří do rukou specialisty.",
+          "en": "Cosmetic use in minors is not appropriate. Therapeutic indications in children do exist and belong with a specialist."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Aminoglykosidová antibiotika",
+        "description": {
+          "cs": "Zesilují blokádu nervosvalového přenosu, a tím i účinek toxinu. Souběžné podání může vést k výraznější svalové slabosti, než se čekalo.",
+          "en": "They potentiate neuromuscular blockade and thus the toxin's effect. Concurrent use may cause more pronounced muscle weakness than expected."
+        },
+        "severity": "high",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Léky uvolňující svalstvo",
+        "description": {
+          "cs": "Účinky se sčítají. Riziko nadměrné svalové slabosti.",
+          "en": "Effects are additive. Risk of excessive muscle weakness."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Léky snižující srážlivost krve",
+        "description": {
+          "cs": "Zvyšují riziko modřin a krvácení v místě vpichu. Nejde o interakci s toxinem, ale se zákrokem samotným.",
+          "en": "They increase the risk of bruising and bleeding at the injection site. This is an interaction with the procedure, not with the toxin."
+        },
+        "severity": "low",
+        "evidenceBasis": "documented"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Obtížné polykání, dušení se při jídle nebo pití — okamžitě vyhledat lékařskou pomoc",
+        "en": "Difficulty swallowing, choking on food or drink — seek medical help immediately"
+      },
+      {
+        "cs": "Dušnost nebo pocit, že se nedá zhluboka nadechnout",
+        "en": "Shortness of breath or an inability to take a deep breath"
+      },
+      {
+        "cs": "Slabost, která se šíří mimo ošetřenou oblast",
+        "en": "Weakness spreading beyond the treated area"
+      },
+      {
+        "cs": "Dvojité vidění nebo neschopnost otevřít oko",
+        "en": "Double vision or inability to open an eye"
+      },
+      {
+        "cs": "Nezřetelná řeč nebo pokleslá polovina obličeje",
+        "en": "Slurred speech or a drooping side of the face"
+      },
+      {
+        "cs": "Horečka a zarudnutí v místě vpichu",
+        "en": "Fever and redness at the injection site"
+      }
+    ],
+    "monitoringSuggested": []
+  },
+  "combinations": [],
+  "regulatory": {
+    "status": "approved_drug",
+    "detail": {
+      "cs": "Registrovaný lék vázaný na lékařský předpis, určený k podání zdravotnickým pracovníkem. Podání laikem nebo přípravkem z neregulovaného zdroje stojí zcela mimo tento rámec.",
+      "en": "A registered prescription medicine intended for administration by a healthcare professional. Administration by a layperson, or with product from an unregulated source, falls entirely outside that framework."
+    },
+    "approvedIndications": [
+      {
+        "cs": "Mimické vrásky v oblasti mezi obočím a v okolí očí",
+        "en": "Expression lines between the eyebrows and around the eyes"
+      },
+      {
+        "cs": "Chronická migréna",
+        "en": "Chronic migraine"
+      },
+      {
+        "cs": "Nadměrné pocení v podpaží",
+        "en": "Excessive underarm sweating"
+      },
+      {
+        "cs": "Svalová spasticita u dospělých i dětí",
+        "en": "Muscle spasticity in adults and children"
+      },
+      {
+        "cs": "Hyperaktivní močový měchýř",
+        "en": "Overactive bladder"
+      },
+      {
+        "cs": "Blefarospasmus a šilhání",
+        "en": "Blepharospasm and strabismus"
+      }
+    ],
+    "approvedIn": [
+      "US",
+      "EU",
+      "UK",
+      "CZ"
+    ],
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice registrovaný léčivý přípravek vázaný na lékařský předpis. Kosmetické podání je zdravotní výkon, který smí provádět jen lékař s odpovídající kvalifikací. Nabídka botulotoxinu v peptidových ceníkách stojí mimo tento režim: nejde o registrovanou distribuci a u takového přípravku není zaručen ani obsah, ani koncentrace.",
+      "en": "In Czechia a registered prescription-only medicine. Cosmetic administration is a medical procedure that may only be performed by an appropriately qualified physician. Botulinum toxin offered in peptide price lists sits outside that regime: it is not registered distribution, and neither the contents nor the concentration of such product is guaranteed."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 16,
+    "glyph": "cosmetic"
+  },
+  "sources": [
+    {
+      "title": "CDC Health Alert Network 00507 — Adverse Effects Linked to Counterfeit or Mishandled Botulinum Toxin Injections",
+      "url": "https://www.cdc.gov/han/2024/han00507.html",
+      "type": "regulatory"
+    },
+    {
+      "title": "CDC MMWR — Severe Illnesses After Self-Injection of Botulinum Toxin Purchased Online, 2025",
+      "url": "https://www.cdc.gov/mmwr/volumes/74/wr/mm7438a1.htm",
+      "type": "regulatory"
+    },
+    {
+      "title": "FDA — Counterfeit Version of Botox Found in Multiple States",
+      "url": "https://www.fda.gov/drugs/drug-alerts-and-statements/counterfeit-version-botox-found-multiple-states",
+      "type": "regulatory"
+    },
+    {
+      "title": "CDC — Harmful Reactions Linked to Counterfeit Botox or Mishandled Botulinum Toxin Injections",
+      "url": "https://www.cdc.gov/botulism/outbreaks/harmful-reactions-botox-injections/index.html",
+      "type": "regulatory"
+    }
+  ],
+  "lastVerified": "2026-08-20",
+  "contentComplete": true
+}

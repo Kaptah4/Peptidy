@@ -1,0 +1,357 @@
+{
+  "id": "epitalon",
+  "name": "Epitalon",
+  "aliases": [
+    "Epithalon",
+    "Epithalone",
+    "AEDG",
+    "Ala-Glu-Asp-Gly"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "synthetic_peptide_analog",
+  "classNote": {
+    "cs": "Syntetický tetrapeptid odvozený od epithalaminu, výtažku z epifýzy skotu. Patří mezi takzvané peptidové bioregulátory — skupinu krátkých peptidů popsaných jedním ruským pracovištěm.",
+    "en": "A synthetic tetrapeptide derived from epithalamin, an extract of bovine pineal gland. It belongs to the so-called peptide bioregulators — a group of short peptides described by a single Russian research institute."
+  },
+  "sequence": "AEDG",
+  "aminoAcidCount": 4,
+  "molecularWeight": 390.35,
+  "categories": [
+    "longevity"
+  ],
+  "primaryCategory": "longevity",
+  "history": {
+    "discoveredYear": 1990,
+    "discoveredBy": "Vladimir Chavinson, Petrohradský institut bioregulace a gerontologie",
+    "originalPurpose": {
+      "cs": "Vznikl jako syntetická náhrada epithalaminu, výtažku z epifýzy, který se v Sovětském svazu zkoumal jako prostředek proti stárnutí. Cílem bylo nahradit zvířecí extrakt definovanou molekulou o čtyřech aminokyselinách.",
+      "en": "Created as a synthetic replacement for epithalamin, a pineal extract studied in the Soviet Union as an anti-ageing agent. The aim was to replace an animal extract with a defined four-amino-acid molecule."
+    },
+    "milestones": [
+      {
+        "year": 2003,
+        "event": {
+          "cs": "Publikována laboratorní práce, podle níž epitalon zvyšuje aktivitu telomerázy a prodlužuje telomery v buněčné kultuře. Tato práce je základem prakticky všech pozdějších tvrzení o prodlužování života.",
+          "en": "A laboratory paper is published reporting that epitalon increases telomerase activity and elongates telomeres in cell culture. This work underpins virtually every later longevity claim."
+        }
+      },
+      {
+        "year": 2011,
+        "event": {
+          "cs": "Nezávislá americká skupina se pokusila laboratorní nález zopakovat a zvýšení aktivity telomerázy nepozorovala. Rozpor nebyl uspokojivě vysvětlen.",
+          "en": "An independent US group attempted to reproduce the laboratory finding and observed no increase in telomerase activity. The discrepancy has not been satisfactorily explained."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Není a nikdy nebyl v registračním procesu u americké ani evropské lékové agentury. Neprobíhá žádná registrovaná klinická studie fáze 3. Prodává se jako látka pro výzkumné účely.",
+      "en": "It is not, and never has been, in a registration process with the US or European drug agency. No registered phase 3 clinical trial is under way. It is sold as a research chemical."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeSource": "unknown",
+    "halfLifeNote": {
+      "cs": "Humánní farmakokinetická studie neexistuje. Poločas u člověka nikdo nezměřil. Podle obecných vlastností krátkých peptidů se dá čekat rozpad v řádu minut, ale to je odhad z chování podobných molekul, ne měření — a proto zde není uvedeno žádné číslo. Údaje o poločasu, které kolují v komunitních zdrojích, nemají doložitelný původ.",
+      "en": "No human pharmacokinetic study exists. Nobody has measured the half-life in humans. From the general behaviour of short peptides, breakdown within minutes would be expected, but that is an inference from similar molecules, not a measurement — which is why no figure is given here. Half-life values circulating in community sources have no traceable origin."
+    },
+    "oralBioavailability": {
+      "cs": "Neměřeno. Jako krátký peptid by se v trávicím traktu s velkou pravděpodobností rozložil.",
+      "en": "Not measured. As a short peptide it would very likely be broken down in the digestive tract."
+    }
+  },
+  "evidence": {
+    "grade": "E",
+    "summary": {
+      "cs": "Prakticky veškerá publikovaná literatura pochází z jediného pracoviště a jeho spolupracovníků. Ruské klinické práce zahrnovaly řádově desítky starších osob, ale bez placebové kontroly, bez předem registrovaných cílů a bez analýzy podle původního zařazení. Klíčový laboratorní nález o telomeráze se nezávislé skupině nepodařilo zopakovat. Žádná dokončená humánní studie nezměřila délku telomer před podáváním a po něm za kontrolovaných podmínek.\n\nProto je zde stupeň E, přestože humánní práce formálně existují: data z jediného pracoviště bez kontrolní skupiny a bez nezávislého potvrzení nemají jako důkaz účinku větší váhu než pozorování. Přesná kritéria najdete na stránce Metodika.",
+      "en": "Virtually all published literature comes from a single institute and its collaborators. Russian clinical papers involved on the order of dozens of elderly participants, but without placebo control, without pre-registered endpoints and without intention-to-treat analysis. The key laboratory finding on telomerase could not be reproduced by an independent group. No completed human study has measured telomere length before and after administration under controlled conditions.\n\nHence grade E, even though human work formally exists: data from a single institute without a control group and without independent confirmation carry no more weight as evidence of effect than observation. Exact criteria are on the Methodology page."
+    },
+    "humanTrialCount": 0,
+    "findings": [
+      {
+        "claim": {
+          "cs": "V buněčné kultuře zvyšoval expresi telomerázy a prodlužoval telomery. Jde o laboratorní nález, ne o účinek pozorovaný u člověka.",
+          "en": "In cell culture it increased telomerase expression and elongated telomeres. This is a laboratory finding, not an effect observed in humans."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "positive",
+        "citation": "Chavinsonova skupina, práce o indukci hTERT v lidských fibroblastech, 2003."
+      },
+      {
+        "claim": {
+          "cs": "Nezávislý pokus zopakovat nález o telomeráze v lidských fibroblastech zvýšení aktivity neprokázal.",
+          "en": "An independent attempt to reproduce the telomerase finding in human fibroblasts showed no increase in activity."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "negative",
+        "citation": "Nezávislá replikace se syntetizovaným AEDG, 2011."
+      },
+      {
+        "claim": {
+          "cs": "U starších hlodavců bylo popsáno prodloužení průměrné délky života. Výsledky pocházejí ze stejného pracoviště jako ostatní práce a nebyly nezávisle zopakovány.",
+          "en": "An extension of mean lifespan was reported in aged rodents. The results come from the same institute as the other work and have not been independently reproduced."
+        },
+        "species": "rat",
+        "studyType": "animal",
+        "outcome": "positive",
+        "citation": "Přehledový článek k epitalonu, PMC11943447."
+      }
+    ],
+    "replicationStatus": "single_group_only"
+  },
+  "risk": {
+    "tier": "R3",
+    "reasons": [
+      {
+        "cs": "Neexistují humánní bezpečnostní data v moderním slova smyslu — žádná registrační studie, žádné systematické sledování nežádoucích účinků.",
+        "en": "There are no human safety data in the modern sense — no registration study, no systematic adverse event monitoring."
+      },
+      {
+        "cs": "Dlouhodobé účinky nejsou známé. Podávání se opakuje v kúrách po řadu let, aniž by kdokoli sledoval, co to dělá.",
+        "en": "Long-term effects are unknown. It is taken in repeated courses over years without anyone tracking what that does."
+      },
+      {
+        "cs": "Deklarovaný mechanismus zasahuje do telomerázy, tedy do systému, který souvisí s dělením buněk. Pokud by tvrzení platilo, nebyl by to jednoznačně dobrý zásah.",
+        "en": "The claimed mechanism touches telomerase, a system tied to cell division. If the claim were true, it would not be an unambiguously good intervention."
+      }
+    ],
+    "knownSeriousEvents": [],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Aktivace telomerázy je jedním z mechanismů, kterými se nádorové buňky vyhýbají stárnutí. Tvrzení o prodlužování telomer a obava z podpory růstu nádoru jsou dvě strany téže mince.",
+        "en": "Telomerase activation is one of the mechanisms by which tumour cells evade senescence. The claim of telomere lengthening and the concern about supporting tumour growth are two sides of the same coin."
+      },
+      {
+        "cs": "Absence hlášených nežádoucích účinků není totéž co jejich nepřítomnost. U látky, kterou nikdo systematicky nesleduje, se hlásit nemá kam.",
+        "en": "The absence of reported adverse effects is not the same as their absence. For a substance nobody monitors systematically, there is nowhere to report them."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Deklarovaný mechanismus je vazba na určité úseky DNA a ovlivnění exprese genů, mimo jiné genu pro telomerázu. Tato představa pochází ze stejné skupiny, která látku popsala, a nemá nezávislé potvrzení. U tetrapeptidu podaného podkožně je cesta k jádru buňky a k DNA netriviální otázka, na kterou publikované práce uspokojivě neodpovídají.",
+    "en": "The claimed mechanism is binding to particular DNA regions and modulation of gene expression, including the telomerase gene. This picture comes from the same group that described the substance and has no independent confirmation. For a tetrapeptide given subcutaneously, the route to the cell nucleus and to DNA is a non-trivial question that the published work does not answer satisfactorily."
+  },
+  "mechanismSimple": {
+    "cs": "Má prý zapínat enzym, který obnovuje konce chromozomů, a tím zpomalovat stárnutí buněk. Tohle tvrzení stojí na laboratorních pokusech jediné skupiny a jiná laboratoř je nezopakovala.",
+    "en": "It is said to switch on an enzyme that restores the ends of chromosomes, thereby slowing cell ageing. This claim rests on laboratory experiments by a single group, and another laboratory failed to reproduce them."
+  },
+  "claimedUses": [
+    {
+      "cs": "Zpomalení stárnutí a prodloužení života",
+      "en": "Slowing ageing and extending lifespan"
+    },
+    {
+      "cs": "Prodloužení telomer",
+      "en": "Telomere lengthening"
+    },
+    {
+      "cs": "Úprava spánkového rytmu",
+      "en": "Adjustment of sleep rhythm"
+    },
+    {
+      "cs": "Podpora funkce epifýzy",
+      "en": "Support of pineal function"
+    }
+  ],
+  "demonstratedEffects": [],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Epitalon prodlužuje telomery u lidí.",
+        "en": "Epitalon lengthens telomeres in humans."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Žádná dokončená humánní studie délku telomer před podáváním a po něm nezměřila. Tvrzení pochází z buněčných kultur jednoho pracoviště, jehož nález se nezávislé skupině nepodařilo zopakovat.",
+        "en": "No completed human study has measured telomere length before and after administration. The claim comes from cell cultures at a single institute whose finding an independent group failed to reproduce."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Je bezpečný, protože se používá desítky let a nikdo nehlásí problémy.",
+        "en": "It is safe because it has been used for decades and nobody reports problems."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Nikdo nehlásí problémy proto, že neexistuje systém, kam by je hlásil. Není to registrovaný lék, nemá farmakovigilanci ani sledování po uvedení na trh. Ticho není důkaz bezpečnosti.",
+        "en": "Nobody reports problems because there is no system to report them to. It is not a registered medicine and has neither pharmacovigilance nor post-marketing surveillance. Silence is not evidence of safety."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Za nedostatkem důkazů stojí to, že se z krátkého peptidu nedá patentovat zisk.",
+        "en": "The lack of evidence is because there is no patentable profit in a short peptide."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Nezávislé akademické skupiny publikují studie i u nepatentovatelných látek a laboratorní replikace stojí zlomek nákladů klinické studie. Jeden takový pokus proběhl a dopadl negativně.",
+        "en": "Independent academic groups publish studies on unpatentable substances too, and a laboratory replication costs a fraction of a clinical trial. One such attempt was made and came out negative."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": false,
+    "dataOrigin": "community_practice",
+    "route": [
+      "subcutaneous",
+      "intramuscular"
+    ],
+    "unit": "mg",
+    "frequency": "v komunitní praxi denně po dobu 10 až 20 dnů, pak pauza",
+    "notes": {
+      "cs": "Žádné dávkování nevychází z humánní studie. Čísla, která kolují v komunitních zdrojích, nemají dohledatelný původ v publikované literatuře — nejsou odvozena z měření u člověka ani z registračního dokumentu, protože žádný neexistuje. Proto zde nejsou uvedena konkrétní čísla: opakovat je by znamenalo dodat jim váhu, kterou nemají.",
+      "en": "No dosing derives from a human study. The figures circulating in community sources have no traceable origin in the published literature — they are derived neither from measurement in humans nor from a registration document, because none exists. Specific numbers are therefore not given here: repeating them would lend them a weight they do not have."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "v komunitní praxi 10 až 20 dnů",
+    "washout": "obvykle několik měsíců",
+    "notes": {
+      "cs": "Schéma kúra a pauza pochází výhradně z komunitní praxe. Neexistuje studie, která by porovnala různé délky podávání nebo pauzy, ani doklad, že pauza k něčemu je.",
+      "en": "The course-and-washout scheme comes purely from community practice. No study has compared different durations or washouts, nor is there evidence that the washout serves any purpose."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      10,
+      50,
+      100
+    ],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek se uchovává v chladu a v temnu. U látky z neregulovaného zdroje ovšem nikdo nezaručuje, co v lahvičce doopravdy je ani jak byla skladována cestou k vám.",
+      "en": "The powder is kept cool and dark. For a substance from an unregulated source, however, nobody guarantees what is actually in the vial or how it was stored on its way to you."
+    },
+    "storageReconstituted": {
+      "cs": "Po naředění v chladničce. Stabilita nebyla pro tuto látku publikována, proto zde není uveden počet dnů — obvykle uváděná čísla pocházejí z obecných doporučení pro peptidy, ne z měření.",
+      "en": "Refrigerated after reconstitution. Stability has not been published for this substance, which is why no number of days is given here — the figures usually quoted come from general peptide guidance, not measurement."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Bakteriostatická voda obsahuje benzylalkohol, který brání množení bakterií po opakovaném propíchnutí zátky. Sterilní voda pro injekci tuto ochranu nemá.",
+      "en": "Bacteriostatic water contains benzyl alcohol, which prevents bacterial growth after repeated puncturing of the stopper. Sterile water for injection has no such protection."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [],
+    "uncommon": [],
+    "serious": [],
+    "frequencyDataSource": "none",
+    "note": {
+      "cs": "Pro tuto látku nejsou publikována žádná data o frekvenci nežádoucích účinků. Neproběhla registrační studie, neexistuje hlášení po uvedení na trh a nikdo účastníky systematicky nesledoval. Tato prázdná sekce je sama o sobě informace: nevíme, co látka dělá, ne že nedělá nic.",
+      "en": "No data on the frequency of adverse effects have been published for this substance. There was no registration trial, there is no post-marketing reporting, and nobody has monitored users systematically. This empty section is itself the information: we do not know what the substance does, not that it does nothing."
+    }
+  },
+  "contraindications": {
+    "absolute": [],
+    "relative": [],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Onkologická anamnéza",
+          "en": "History of cancer"
+        },
+        "concern": {
+          "cs": "Deklarovaný mechanismus působí na telomerázu, kterou nádorové buňky využívají k neomezenému dělení. Data u lidí s nádorem v anamnéze neexistují, takže nelze říct, zda je riziko skutečné ani jak velké.",
+          "en": "The claimed mechanism acts on telomerase, which tumour cells use for unlimited division. There are no data in people with a cancer history, so it cannot be said whether the risk is real or how large."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Žádná data. Neznámý účinek na vývoj plodu i na kojence.",
+          "en": "No data. Unknown effect on fetal development and on the infant."
+        },
+        "severity": "no_data"
+      },
+      {
+        "population": {
+          "cs": "Mladiství",
+          "en": "Adolescents"
+        },
+        "concern": {
+          "cs": "Žádná data. Zásah do regulace růstu a dělení buněk u nedokončeného vývoje nebyl nikdy zkoumán.",
+          "en": "No data. Interference with growth and cell division regulation during incomplete development has never been studied."
+        },
+        "severity": "no_data"
+      }
+    ],
+    "drugInteractions": [],
+    "stopSignals": [
+      {
+        "cs": "Reakce v místě vpichu s bolestí, zarudnutím a otokem, které se zhoršují — možný absces",
+        "en": "Injection site reaction with pain, redness and swelling that worsen — possible abscess"
+      },
+      {
+        "cs": "Horečka, zimnice nebo celkově chřipkovité příznaky po podání",
+        "en": "Fever, chills or generally flu-like symptoms after administration"
+      },
+      {
+        "cs": "Vyrážka, otok obličeje nebo dušnost",
+        "en": "Rash, facial swelling or shortness of breath"
+      }
+    ],
+    "monitoringSuggested": []
+  },
+  "combinations": [
+    {
+      "partnerId": "melanotan-2",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Nejde o duplicitní mechanismus, ale o častou dvojici v komunitních seznamech. Není důvod je spojovat: nemají společný cíl ani doklad, že by se ovlivňovaly. Kombinace přidává jen druhou látku bez humánních dat, další vpich a další cenu.",
+        "en": "Not a duplicated mechanism, but a common pairing in community lists. There is no reason to combine them: they share neither a target nor any evidence of interaction. The combination merely adds a second substance without human data, another injection and another cost."
+      },
+      "humanDataExists": false,
+      "addedRisks": []
+    }
+  ],
+  "regulatory": {
+    "status": "research_chemical",
+    "detail": {
+      "cs": "Není registrovaným lékem nikde na světě. Prodává se s označením pouze pro výzkumné účely, což je právní formulace prodejce, nikoli doklad o kvalitě nebo bezpečnosti.",
+      "en": "It is not a registered medicine anywhere in the world. It is sold labelled for research use only, which is a seller's legal formulation, not evidence of quality or safety."
+    },
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrován jako léčivý přípravek. Nelze jej legálně uvádět na trh k humánnímu použití a jeho výroba nepodléhá kontrole kvality, jakou procházejí léky.",
+      "en": "It is not registered as a medicinal product in Czechia or the European Union. It cannot legally be placed on the market for human use, and its manufacture is not subject to the quality control that medicines undergo."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 280,
+    "glyph": "longevity"
+  },
+  "sources": [
+    {
+      "title": "Overview of Epitalon — Highly Bioactive Pineal Tetrapeptide (přehledový článek)",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11943447/",
+      "type": "review"
+    },
+    {
+      "title": "Epithalamin a Epithalon — přehled důkazů, Alzheimer's Drug Discovery Foundation",
+      "url": "https://www.alzdiscovery.org/uploads/cognitive_vitality_media/Epithalamin-and-Epithalon-Cognitive-Vitality-For-Researchers.pdf",
+      "type": "review"
+    },
+    {
+      "title": "Přehled publikací k epitalonu na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=epitalon+OR+epithalon",
+      "type": "pubmed"
+    }
+  ],
+  "lastVerified": "2026-08-20",
+  "contentComplete": true
+}
