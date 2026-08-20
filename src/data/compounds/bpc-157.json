@@ -1,0 +1,389 @@
+{
+  "id": "bpc-157",
+  "name": "BPC-157",
+  "aliases": [
+    "Body Protection Compound 157",
+    "PL 14736",
+    "Bepecin",
+    "PL-10"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "synthetic_peptide_analog",
+  "classNote": {
+    "cs": "Syntetický peptid o patnácti aminokyselinách, odvozený z úseku bílkoviny objevené v lidské žaludeční šťávě.",
+    "en": "A synthetic fifteen-amino-acid peptide derived from a fragment of a protein found in human gastric juice."
+  },
+  "sequence": "GEPPPGKPADDAGLV",
+  "aminoAcidCount": 15,
+  "molecularWeight": 1419.53,
+  "categories": [
+    "repair"
+  ],
+  "primaryCategory": "repair",
+  "history": {
+    "discoveredYear": 1991,
+    "discoveredBy": "Predrag Sikirić a spolupracovníci, Záhřebská univerzita",
+    "originalPurpose": {
+      "cs": "Vznikl při hledání látky, která by chránila sliznici zažívacího traktu. Vychází z bílkoviny, kterou obsahuje žaludeční šťáva a která zřejmě pomáhá žaludku odolávat vlastní kyselině.",
+      "en": "It emerged from a search for a substance that would protect the lining of the digestive tract. It derives from a protein present in gastric juice that appears to help the stomach withstand its own acid."
+    },
+    "milestones": [
+      {
+        "year": 2000,
+        "event": {
+          "cs": "Série zvířecích prací popisuje rychlejší hojení šlach, svalů, střeva i kostí. Prakticky celý pozdější zájem stojí na těchto výsledcích.",
+          "en": "A series of animal studies reports faster healing of tendons, muscle, gut and bone. Practically all later interest rests on these results."
+        }
+      },
+      {
+        "year": 2005,
+        "event": {
+          "cs": "Proběhla klinická studie u zánětlivého onemocnění střev pod označením PL 14736. Do dalších fází vývoj nepokročil.",
+          "en": "A clinical trial in inflammatory bowel disease was run under the designation PL 14736. Development did not progress to later phases."
+        }
+      },
+      {
+        "year": 2023,
+        "event": {
+          "cs": "Americká léková agentura zařadila BPC-157 mezi látky, u nichž příprava v lékárně představuje závažné bezpečnostní riziko. Prakticky to znamená, že ji lékárny nesmějí legálně připravovat.",
+          "en": "The US drug agency placed BPC-157 among substances for which pharmacy compounding presents significant safety risks. In practice this means pharmacies may not legally prepare it."
+        },
+        "citation": "FDA — Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks."
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Není registrovaným lékem nikde na světě a žádná firma ho do registrace nevede. Přes obrovskou popularitu mezi sportovci se za třicet let od objevu nenašel nikdo, kdo by zaplatil pořádnou humánní studii.",
+      "en": "It is not a registered medicine anywhere and no company is taking it toward registration. Despite enormous popularity among athletes, in thirty years since its discovery nobody has funded a proper human trial."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeSource": "unknown",
+    "halfLifeNote": {
+      "cs": "Humánní farmakokinetická studie nebyla publikována. Poločas u člověka nikdo nezměřil, a proto zde není uvedeno žádné číslo. Údaje kolující v komunitních zdrojích nemají dohledatelný původ.\n\nZastánci látky argumentují její stabilitou v žaludeční šťávě. To je ovšem doloženo v laboratorních podmínkách, ne měřením u člověka, a nevypovídá o tom, kolik se jí dostane do krve po podání ústy.",
+      "en": "No human pharmacokinetic study has been published. Nobody has measured the half-life in humans, which is why no figure is given here. The values circulating in community sources have no traceable origin.\n\nProponents point to its stability in gastric juice. That has been shown under laboratory conditions, not measured in humans, and says nothing about how much reaches the bloodstream after oral administration."
+    },
+    "oralBioavailability": {
+      "cs": "Neměřeno u člověka. Odolnost vůči žaludeční kyselině v laboratoři neznamená, že se peptid vstřebá do krve — to jsou dvě různé věci a druhá z nich doložená není.",
+      "en": "Not measured in humans. Resistance to stomach acid in the laboratory does not mean the peptide is absorbed into the blood — those are two different things, and the second one is not documented."
+    }
+  },
+  "evidence": {
+    "grade": "C",
+    "summary": {
+      "cs": "Zvířecích prací jsou desítky a výsledky vypadají působivě: rychlejší hojení šlach, svalů, střeva, dokonce i nervů. Potíž je v tom, že drtivá většina pochází z jediné výzkumné skupiny v Záhřebu a nezávislé potvrzení chybí.\n\nU člověka prakticky nic. Proběhla studie u zánětlivého onemocnění střev, ale vývoj se zastavil a výsledky nevedly k pokračování. Žádná randomizovaná studie na hojení šlach nebo svalů u lidí neexistuje — přitom právě to je důvod, proč se látka užívá.\n\nStupeň C zde odráží, že humánní testování proběhlo — ale u zánětlivého onemocnění střev, ne u hojení šlach. Pro účel, kvůli kterému se látka dnes užívá, jsou data pouze zvířecí.\n\nTohle je názorný případ rozdílu mezi „vypadá to slibně u potkanů” a „víme, že to funguje u lidí”.",
+      "en": "There are dozens of animal studies and the results look impressive: faster healing of tendons, muscle, gut, even nerves. The trouble is that the overwhelming majority come from a single research group in Zagreb, with no independent confirmation.\n\nIn humans, practically nothing. A trial in inflammatory bowel disease was run, but development stopped and the results did not lead anywhere. No randomised trial on tendon or muscle healing in humans exists — yet that is precisely why people use it.\n\nGrade C here reflects that human testing did take place — but in inflammatory bowel disease, not in tendon healing. For the purpose the substance is used for today, the data are animal only.\n\nThis is a clear case of the difference between 'looks promising in rats' and 'we know it works in people'."
+    },
+    "humanTrialCount": 1,
+    "findings": [
+      {
+        "claim": {
+          "cs": "U potkanů urychlilo podávání hojení přetnuté Achillovy šlachy a zlepšilo mechanickou pevnost hojící se tkáně.",
+          "en": "In rats, administration accelerated healing of a transected Achilles tendon and improved the mechanical strength of the healing tissue."
+        },
+        "species": "rat",
+        "studyType": "animal",
+        "outcome": "positive",
+        "citation": "Série prací záhřebské skupiny k hojení šlach, přehled v PMC11859134."
+      },
+      {
+        "claim": {
+          "cs": "U hlodavců chránilo sliznici žaludku a střeva před poškozením protizánětlivými léky a urychlovalo hojení vředů.",
+          "en": "In rodents it protected the stomach and gut lining against damage from anti-inflammatory drugs and accelerated ulcer healing."
+        },
+        "species": "rat",
+        "studyType": "animal",
+        "outcome": "positive",
+        "citation": "Přehledový článek k BPC-157, PMC11859134."
+      },
+      {
+        "claim": {
+          "cs": "V klinické studii u zánětlivého onemocnění střev látka postoupila do humánního testování, ale vývoj se dál neposunul a výsledky nevedly k registraci.",
+          "en": "In a clinical trial in inflammatory bowel disease the substance reached human testing, but development went no further and the results did not lead to registration."
+        },
+        "species": "human",
+        "studyType": "open_label",
+        "outcome": "mixed",
+        "citation": "Program PL 14736, vývoj zastaven."
+      }
+    ],
+    "replicationStatus": "single_group_only"
+  },
+  "risk": {
+    "tier": "R3",
+    "reasons": [
+      {
+        "cs": "Neexistují humánní bezpečnostní data. Žádná registrační studie neproběhla a nikdo uživatele systematicky nesleduje.",
+        "en": "There are no human safety data. No registration trial was run and nobody monitors users systematically."
+      },
+      {
+        "cs": "Dlouhodobé účinky nejsou známé, přestože se látka běžně užívá v opakovaných kúrách po řadu let.",
+        "en": "Long-term effects are unknown, although the substance is routinely taken in repeated courses over years."
+      },
+      {
+        "cs": "Deklarovaný mechanismus zahrnuje podporu tvorby nových cév. To je při hojení žádoucí, ale je to zároveň proces, který využívají nádory k růstu — a co to znamená u člověka, nikdo nezkoumal.",
+        "en": "The claimed mechanism includes promoting new blood vessel formation. That is desirable in healing, but it is also a process tumours use to grow — and nobody has studied what this means in humans."
+      },
+      {
+        "cs": "Léková agentura zařadila látku mezi ty, u nichž příprava v lékárně představuje závažné bezpečnostní riziko.",
+        "en": "The drug agency placed the substance among those for which pharmacy compounding presents significant safety risks."
+      }
+    ],
+    "knownSeriousEvents": [],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Podpora tvorby cév je obousečná. Co pomáhá hojící se šlaše, může teoreticky pomoci i nádoru, který o sobě člověk zatím neví.",
+        "en": "Promoting blood vessel growth cuts both ways. What helps a healing tendon could in theory also help a tumour a person does not yet know about."
+      },
+      {
+        "cs": "Rychlejší hojení nemusí znamenat lepší hojení. U šlachy záleží na tom, jaká tkáň vznikne, ne jen jak rychle.",
+        "en": "Faster healing does not necessarily mean better healing. For a tendon, what matters is the tissue that forms, not just how quickly."
+      },
+      {
+        "cs": "Absence hlášených nežádoucích účinků je u látky mimo jakýkoli dohled slabý argument — chybí systém, kam by se hlásily.",
+        "en": "The absence of reported adverse effects is a weak argument for a substance under no oversight — there is no system to report to."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Popisovaný mechanismus je spíš soubor pozorování než jedna jasná dráha. Ve zvířecích pracích látka podporuje tvorbu nových cév v poškozené tkáni, ovlivňuje růstové faktory podílející se na hojení a zasahuje do systému oxidu dusnatého, který řídí prokrvení.\n\nŽádný konkrétní receptor, na který by se BPC-157 vázala, nebyl identifikován. To je u peptidu neobvyklé a znamená to, že mechanismus zůstává na úrovni popisu následků, ne vysvětlení příčiny.",
+    "en": "The described mechanism is more a collection of observations than one clear pathway. In animal work the substance promotes new blood vessel formation in damaged tissue, influences growth factors involved in healing, and acts on the nitric oxide system that governs blood flow.\n\nNo specific receptor that BPC-157 binds to has been identified. That is unusual for a peptide and means the mechanism remains a description of effects rather than an explanation of cause."
+  },
+  "mechanismSimple": {
+    "cs": "V pokusech na zvířatech pomáhá poškozené tkáni rychleji se zahojit — zřejmě tím, že do ní přivede víc krve a nastartuje procesy hojení. Jak přesně to dělá, se ale neví: nenašel se receptor, přes který by působila.",
+    "en": "In animal experiments it helps damaged tissue heal faster — apparently by bringing more blood to it and kick-starting repair. How exactly it does that is unknown: no receptor it acts through has been found."
+  },
+  "claimedUses": [
+    {
+      "cs": "Hojení šlach, vazů a svalů po zranění",
+      "en": "Healing of tendons, ligaments and muscle after injury"
+    },
+    {
+      "cs": "Ochrana žaludeční sliznice při užívání protizánětlivých léků",
+      "en": "Protection of the stomach lining when taking anti-inflammatory drugs"
+    },
+    {
+      "cs": "Zánětlivá onemocnění střev a takzvané prosakující střevo",
+      "en": "Inflammatory bowel disease and so-called leaky gut"
+    },
+    {
+      "cs": "Hojení po operacích",
+      "en": "Post-surgical healing"
+    },
+    {
+      "cs": "Bolesti kloubů",
+      "en": "Joint pain"
+    }
+  ],
+  "demonstratedEffects": [],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "BPC-157 hojí šlachy — je to prokázané.",
+        "en": "BPC-157 heals tendons — it's proven."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Prokázané je to u potkanů, a to jednou výzkumnou skupinou. U člověka neproběhla jediná randomizovaná studie na hojení šlach. Přenos z hlodavce na člověka je krok, který v medicíně selhává mnohem častěji, než se povede.",
+        "en": "It is proven in rats, and by one research group. Not a single randomised trial on tendon healing has been run in humans. Carrying a result from rodent to human is a step that fails far more often than it succeeds."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Je to přirozená látka z těla, takže je bezpečná.",
+        "en": "It's a natural substance from the body, so it's safe."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "BPC-157 se v lidském těle nevyskytuje. Je to synteticky vyrobený úsek jiné bílkoviny, sestavený v laboratoři — nikoli něco, co by tělo samo tvořilo. A i kdyby ano, přirozený původ o bezpečnosti nevypovídá: botulotoxin je také přírodní.",
+        "en": "BPC-157 does not occur in the human body. It is a synthetically produced fragment of another protein, assembled in a laboratory — not something the body makes. And even if it were, natural origin says nothing about safety: botulinum toxin is natural too."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Funguje i v tabletě, protože přežije žaludeční kyselinu.",
+        "en": "It works as a capsule too, because it survives stomach acid."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Odolnost vůči kyselině je doložená v laboratorních podmínkách. Jenže přežít v žaludku a vstřebat se do krve jsou dvě různé věci a druhá u člověka změřená nebyla. Ze samotné stability se nedá usoudit, že tableta funguje.",
+        "en": "Acid resistance is documented under laboratory conditions. But surviving the stomach and being absorbed into the blood are two different things, and the second has not been measured in humans. Stability alone does not establish that a capsule works."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": false,
+    "dataOrigin": "community_practice",
+    "route": [
+      "subcutaneous",
+      "oral",
+      "intramuscular"
+    ],
+    "unit": "mcg",
+    "notes": {
+      "cs": "Žádné dávkování nevychází z humánní studie. Čísla, která kolují v komunitních zdrojích, nemají původ v publikovaných datech — nejsou odvozena z měření u člověka ani z registračního dokumentu, protože žádný neexistuje. Proto zde nejsou uvedena: opakovat je by znamenalo dodat jim váhu, kterou nemají.\n\nRozšířená praxe podávat látku „do místa zranění” nemá oporu v žádné publikované práci u člověka a přidává riziko zavlečení infekce do poškozené tkáně.",
+      "en": "No dosing derives from a human study. The figures circulating in community sources have no basis in published data — they are derived neither from measurement in humans nor from a registration document, because none exists. They are therefore not given here: repeating them would lend them a weight they do not have.\n\nThe widespread practice of injecting 'into the site of injury' has no support in any published human work and adds the risk of introducing infection into damaged tissue."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "v komunitní praxi obvykle 4 až 6 týdnů",
+    "notes": {
+      "cs": "Délka podávání i pauzy pocházejí výhradně z komunitní praxe. Neexistuje studie, která by srovnala různá schémata nebo doložila, že pauza k něčemu je.",
+      "en": "Both duration and washout come purely from community practice. No study has compared different schemes or shown that a break serves any purpose."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      2,
+      5,
+      10
+    ],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek v chladu a temnu. U přípravku z neregulovaného zdroje ovšem nikdo neručí za to, co v lahvičce je, ani jak byla skladována cestou k vám.",
+      "en": "Powder kept cool and dark. For a product from an unregulated source, however, nobody vouches for what is in the vial or how it was stored on its way to you."
+    },
+    "storageReconstituted": {
+      "cs": "Po naředění v chladničce. Data o stabilitě pro tuto látku publikována nejsou, proto zde není uveden počet dnů — čísla, která se běžně uvádějí, pocházejí z obecných doporučení pro peptidy, ne z měření.",
+      "en": "Refrigerated after reconstitution. No stability data have been published for this substance, so no number of days is given here — the figures usually quoted come from general peptide guidance, not measurement."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Bakteriostatická voda obsahuje benzylalkohol, který brání množení bakterií po opakovaném propíchnutí zátky. Sterilní voda pro injekci tuto ochranu nemá.",
+      "en": "Bacteriostatic water contains benzyl alcohol, which prevents bacterial growth after repeated puncturing of the stopper. Sterile water for injection has no such protection."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [],
+    "uncommon": [],
+    "serious": [],
+    "frequencyDataSource": "none",
+    "note": {
+      "cs": "Pro tuto látku nejsou publikována žádná data o frekvenci nežádoucích účinků. Ve zvířecích pracích se popisuje dobrá snášenlivost, ale to je zvíře, ne člověk, a jde o krátkodobé podávání.\n\nČasto slýchaný argument, že BPC-157 „nemá vedlejší účinky”, je nedorozumění: neexistuje systém, kam by se hlásily, a nikdo uživatele nesleduje. Ticho není totéž co bezpečnost.",
+      "en": "No data on the frequency of adverse effects have been published for this substance. Animal work describes good tolerability, but that is an animal, not a human, and the dosing was short-term.\n\nThe common claim that BPC-157 'has no side effects' is a misunderstanding: there is no system to report them to and nobody monitors users. Silence is not the same as safety."
+    }
+  },
+  "contraindications": {
+    "absolute": [],
+    "relative": [
+      {
+        "cs": "Aktivní nádorové onemocnění nebo nádor v anamnéze",
+        "en": "Active cancer or a history of cancer"
+      },
+      {
+        "cs": "Neobjasněné potíže, které dosud nikdo nevyšetřil — utlumení bolesti může oddálit diagnózu",
+        "en": "Unexplained symptoms nobody has investigated — masking pain can delay a diagnosis"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Onkologická anamnéza",
+          "en": "History of cancer"
+        },
+        "concern": {
+          "cs": "Deklarovaný mechanismus zahrnuje podporu tvorby nových cév, což je proces, kterým nádory zajišťují svůj růst. Data u lidí s nádorem neexistují, takže nelze říct, zda je riziko skutečné ani jak velké.",
+          "en": "The claimed mechanism includes promoting new blood vessel formation, the process tumours use to sustain growth. There are no data in people with cancer, so it cannot be said whether the risk is real or how large."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Žádná data. Neznámý účinek na vývoj plodu i na kojence.",
+          "en": "No data. Unknown effect on fetal development and on the infant."
+        },
+        "severity": "no_data"
+      },
+      {
+        "population": {
+          "cs": "Mladiství",
+          "en": "Adolescents"
+        },
+        "concern": {
+          "cs": "Žádná data. Zásah do hojení a růstu tkání u nedokončeného vývoje nebyl nikdy zkoumán.",
+          "en": "No data. Interference with tissue healing and growth during incomplete development has never been studied."
+        },
+        "severity": "no_data"
+      }
+    ],
+    "drugInteractions": [],
+    "stopSignals": [
+      {
+        "cs": "Reakce v místě vpichu s bolestí, zarudnutím a otokem, které se zhoršují — možný absces",
+        "en": "Injection site reaction with pain, redness and swelling that worsen — possible abscess"
+      },
+      {
+        "cs": "Horečka nebo zimnice po podání",
+        "en": "Fever or chills after administration"
+      },
+      {
+        "cs": "Vyrážka, otok obličeje nebo dušnost",
+        "en": "Rash, facial swelling or shortness of breath"
+      },
+      {
+        "cs": "Zhoršení potíží, kvůli kterým látku užíváte",
+        "en": "Worsening of the problem you are taking it for"
+      }
+    ],
+    "monitoringSuggested": []
+  },
+  "combinations": [
+    {
+      "partnerId": "epitalon",
+      "relationship": "community_practice",
+      "rationale": {
+        "cs": "Obě látky se běžně objevují ve stejných seznamech a užívají se souběžně. Nespojuje je žádný společný mechanismus ani jediná studie, která by kombinaci zkoumala. Je to praxe bez dat, ne synergie.",
+        "en": "Both substances routinely appear in the same lists and are taken together. They share no mechanism and no study has examined the combination. This is practice without data, not synergy."
+      },
+      "humanDataExists": false,
+      "addedRisks": []
+    }
+  ],
+  "regulatory": {
+    "status": "research_chemical",
+    "detail": {
+      "cs": "Není registrovaným lékem nikde na světě. Americká léková agentura ho navíc zařadila mezi látky, u nichž příprava v lékárně představuje závažné bezpečnostní riziko — lékárny ho tedy nesmějí legálně připravovat ani na předpis.",
+      "en": "Not a registered medicine anywhere in the world. The US drug agency has additionally placed it among substances for which pharmacy compounding presents significant safety risks — so pharmacies may not legally prepare it, even on prescription."
+    },
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrován jako léčivý přípravek a nesmí být uváděn na trh k humánnímu použití. Prodej pod označením pro výzkumné účely je právní formulace prodejce, ne doklad o kvalitě nebo bezpečnosti.",
+      "en": "Not registered as a medicinal product in Czechia or the European Union and may not be placed on the market for human use. Selling it labelled for research use is a seller's legal formulation, not evidence of quality or safety."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 355,
+    "glyph": "repair"
+  },
+  "sources": [
+    {
+      "title": "Multifunctionality and Possible Medical Application of the BPC 157 Peptide — přehledový článek",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11859134/",
+      "type": "review"
+    },
+    {
+      "title": "FDA — Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks",
+      "url": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+      "type": "regulatory"
+    },
+    {
+      "title": "Přehled publikací k BPC-157 na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=BPC-157",
+      "type": "pubmed"
+    }
+  ],
+  "lastVerified": "2026-08-21",
+  "contentComplete": true
+}

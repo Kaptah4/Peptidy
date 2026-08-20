@@ -1,0 +1,545 @@
+{
+  "id": "mk-677",
+  "name": "MK-677 (ibutamoren)",
+  "aliases": [
+    "Ibutamoren",
+    "MK-0677",
+    "Nutrobal",
+    "L-163,191"
+  ],
+  "isPeptide": false,
+  "chemicalClass": "small_molecule",
+  "classNote": {
+    "cs": "MK-677 není peptid. Je to malá syntetická molekula vyrobená klasickou chemickou syntézou — neobsahuje aminokyseliny ani peptidové vazby.\n\nV peptidových seznamech se objevuje proto, že působí na stejnou osu jako peptidy typu ipamorelin nebo GHRP a používá se k témuž. Napodobuje účinek ghrelinu, což je peptid, ale sama peptidem není. Rozdíl má praktický dopad: MK-677 je stabilní, dá se polykat a v žaludku se nerozloží, zatímco peptidy z téhle skupiny se musí píchat. Právě proto se prodává v tabletách.",
+    "en": "MK-677 is not a peptide. It is a small synthetic molecule made by ordinary chemical synthesis — it contains no amino acids and no peptide bonds.\n\nIt appears in peptide lists because it acts on the same axis as peptides such as ipamorelin or the GHRPs and is used for the same purpose. It mimics the effect of ghrelin, which is a peptide, but it is not one itself. The difference matters in practice: MK-677 is stable, can be swallowed and is not broken down in the stomach, whereas peptides in this group must be injected. That is exactly why it is sold as tablets."
+  },
+  "molecularWeight": 528.66,
+  "categories": [
+    "gh_axis",
+    "muscle"
+  ],
+  "primaryCategory": "gh_axis",
+  "history": {
+    "discoveredYear": 1995,
+    "discoveredBy": "Merck",
+    "originalPurpose": {
+      "cs": "Vyvinut jako lék na úbytek svalové hmoty ve stáří a na osteoporózu. Myšlenka byla přímočará: hladina růstového hormonu s věkem klesá, tak ji zvedneme tabletou.",
+      "en": "Developed as a drug for age-related muscle loss and osteoporosis. The idea was straightforward: growth hormone declines with age, so raise it with a tablet."
+    },
+    "milestones": [
+      {
+        "year": 1998,
+        "event": {
+          "cs": "Studie u zdravých starších lidí potvrdila, že látka spolehlivě zvyšuje hladinu růstového hormonu a IGF-1 na úroveň mladších dospělých.",
+          "en": "A study in healthy older adults confirmed the substance reliably raises growth hormone and IGF-1 to the levels of younger adults."
+        }
+      },
+      {
+        "year": 2005,
+        "event": {
+          "cs": "Studie u starších pacientů po zlomenině kyčle ukázala nárůst hladin hormonů, ale bez odpovídajícího zlepšení funkce. Zároveň se objevily otoky, zvýšená hladina cukru a případy srdečního selhání ve skupině s látkou.",
+          "en": "A trial in older patients after hip fracture showed hormone levels rose but with no matching improvement in function. At the same time swelling, raised blood sugar and cases of heart failure appeared in the treated group."
+        }
+      },
+      {
+        "year": 2010,
+        "event": {
+          "cs": "Merck vývoj ukončil. Látka nikdy nedosáhla registrace v žádné indikaci — zvýšení hormonálních hladin se nepromítlo do zdravotního přínosu, který by vyvážil rizika.",
+          "en": "Merck ended development. The substance never reached approval in any indication — the rise in hormone levels did not translate into a health benefit that would outweigh the risks."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Vývoj jako léku je opuštěný. Prodává se na šedém trhu jako doplněk pro nabírání svalové hmoty a lepší spánek. Je na seznamu zakázaných látek WADA.",
+      "en": "Development as a medicine has been abandoned. It is sold on the grey market as a supplement for muscle gain and better sleep. It is on the WADA prohibited list."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeHours": 24,
+    "halfLifeRange": "přibližně 24 hodin",
+    "halfLifeSource": "human_pk_study",
+    "halfLifeNote": {
+      "cs": "Poločas kolem jednoho dne umožňuje dávkování jednou denně a je také důvodem, proč se hladiny při každodenním užívání kumulují.\n\nNa rozdíl od peptidů ze stejné skupiny je MK-677 stabilní v trávicím traktu, takže funguje i v tabletě. To je hlavní praktický rozdíl a hlavní důvod její popularity — a zároveň je to důsledek toho, že to není peptid.",
+      "en": "A half-life of about a day allows once-daily dosing and is also why levels accumulate with daily use.\n\nUnlike the peptides in the same group, MK-677 is stable in the digestive tract, so it works as a tablet. That is the main practical difference and the main reason for its popularity — and it follows from the fact that it is not a peptide."
+    },
+    "oralBioavailability": {
+      "cs": "Funguje v tabletě, což je u látek z této skupiny výjimka. Právě proto, že to není peptid — trávicí enzymy na ni nemají.",
+      "en": "It works as a tablet, which is an exception in this group. Precisely because it is not a peptide — digestive enzymes have no purchase on it."
+    }
+  },
+  "evidence": {
+    "grade": "C",
+    "summary": {
+      "cs": "Zajímavý případ: u této látky humánní studie proběhly, a to slušné velikosti. Jenže výsledek je jiný, než se čeká.\n\nSpolehlivě doloženo je, že MK-677 zvyšuje hladinu růstového hormonu a IGF-1. To není sporné. Sporné je, co z toho plyne — a právě tady studie zklamaly. U starších pacientů po zlomenině kyčle se hladiny zvedly, ale funkční zlepšení nepřišlo. Vývoj se zastavil, protože zvýšená čísla v krvi nevedla k lepšímu zdraví.\n\nJde tedy o vzácný případ, kdy neplatí „nikdo to nezkoumal”. Zkoumali to — a nevyšlo to.",
+      "en": "An interesting case: human trials were run for this substance, and of decent size. But the result is not what people expect.\n\nWhat is reliably documented is that MK-677 raises growth hormone and IGF-1. That is not in dispute. What is in dispute is what follows from it — and this is where the trials disappointed. In older patients after hip fracture the levels rose but functional improvement did not follow. Development stopped because higher numbers in the blood did not lead to better health.\n\nSo this is a rare case where 'nobody studied it' does not apply. They did study it — and it did not work out."
+    },
+    "humanTrialCount": 5,
+    "largestHumanTrialN": 395,
+    "findings": [
+      {
+        "claim": {
+          "cs": "U zdravých starších lidí zvýšilo denní podávání hladinu růstového hormonu a IGF-1 na úroveň obvyklou u mladých dospělých. Doprovázel to nárůst tělesné hmotnosti, převážně beztukové složky.",
+          "en": "In healthy older adults, daily administration raised growth hormone and IGF-1 to levels typical of young adults. This was accompanied by weight gain, mostly of lean mass."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "positive",
+        "citation": "Studie MK-677 u zdravých starších dospělých, konec 90. let."
+      },
+      {
+        "claim": {
+          "cs": "U starších pacientů po zlomenině kyčle nevedlo zvýšení hormonálních hladin ke zlepšení pohyblivosti ani soběstačnosti. Ve skupině s látkou se objevily případy srdečního selhání.",
+          "en": "In older patients after hip fracture, the rise in hormone levels did not improve mobility or independence. Cases of heart failure appeared in the treated group."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "participantCount": 395,
+        "outcome": "negative",
+        "citation": "Studie MK-677 u pacientů po zlomenině kyčle, 2005."
+      },
+      {
+        "claim": {
+          "cs": "Podávání zhoršilo citlivost na inzulin a zvýšilo hladinu cukru nalačno.",
+          "en": "Treatment worsened insulin sensitivity and raised fasting blood sugar."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "negative",
+        "citation": "Bezpečnostní data z klinických studií MK-677."
+      }
+    ],
+    "replicationStatus": "independently_replicated"
+  },
+  "risk": {
+    "tier": "R4",
+    "reasons": [
+      {
+        "cs": "Vývoj byl ukončen ve fázi 3 poté, co se přínos nepotvrdil a objevily se bezpečnostní signály včetně případů srdečního selhání. Přerušený vývoj z bezpečnostních důvodů znamená nejvyšší stupeň rizika bez ohledu na to, jak dobrá jsou data o účinku.",
+        "en": "Development was terminated in phase 3 after benefit failed to materialise and safety signals appeared, including cases of heart failure. Development halted for safety reasons means the highest risk tier regardless of how good the efficacy data are."
+      },
+      {
+        "cs": "Vývoj byl ukončen poté, co se přínos nepotvrdil a objevily se bezpečnostní signály.",
+        "en": "Development was terminated after benefit failed to materialise and safety signals appeared."
+      },
+      {
+        "cs": "Doloženě zhoršuje citlivost na inzulin a zvyšuje hladinu cukru v krvi — to není teoretická obava, ale změřený účinek.",
+        "en": "It demonstrably worsens insulin sensitivity and raises blood sugar — that is not a theoretical concern but a measured effect."
+      },
+      {
+        "cs": "Ve studii u starších pacientů se objevily případy srdečního selhání.",
+        "en": "Cases of heart failure appeared in the trial in older patients."
+      },
+      {
+        "cs": "Zadržování vody a otoky jsou pravidlem, ne výjimkou.",
+        "en": "Water retention and swelling are the rule, not the exception."
+      },
+      {
+        "cs": "Dlouhodobé podávání u zdravých mladých lidí, kteří ho dnes užívají, nikdo nesledoval.",
+        "en": "Nobody has monitored long-term use in the healthy young people who take it today."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Zhoršení citlivosti na inzulin a vznik poruchy glukózové tolerance",
+        "en": "Worsened insulin sensitivity and onset of impaired glucose tolerance"
+      },
+      {
+        "cs": "Srdeční selhání popsané ve studii u starších pacientů",
+        "en": "Heart failure reported in the trial in older patients"
+      },
+      {
+        "cs": "Výrazné zadržování vody s otoky",
+        "en": "Marked water retention with swelling"
+      }
+    ],
+    "developmentHalted": {
+      "halted": true,
+      "reason": {
+        "cs": "Vývoj byl ukončen, protože zvýšení hladiny růstového hormonu a IGF-1 nevedlo k funkčnímu zlepšení, zatímco nežádoucí účinky — zhoršená glukózová tolerance, otoky a případy srdečního selhání — zůstaly. Poměr přínosu a rizika nevyšel.",
+        "en": "Development ended because raising growth hormone and IGF-1 did not produce functional improvement, while the adverse effects — worsened glucose tolerance, swelling and cases of heart failure — remained. The benefit-risk balance did not work out."
+      },
+      "phase": "fáze 3"
+    },
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Trvale zvýšená hladina IGF-1 je teoretickým rizikem u člověka s nepoznaným nádorem.",
+        "en": "Persistently raised IGF-1 is a theoretical risk in someone with an undetected tumour."
+      },
+      {
+        "cs": "Zvyšuje chuť k jídlu, což je u někoho žádoucí a u jiného přesně opačný problém, než jaký chtěl řešit.",
+        "en": "It increases appetite, which for some is desirable and for others is exactly the opposite of the problem they wanted to solve."
+      },
+      {
+        "cs": "Na rozdíl od peptidů ze stejné skupiny se užívá denně a dlouhodobě, protože je to tableta — kumulativní expozice je tak řádově vyšší.",
+        "en": "Unlike peptides in the same group it is taken daily and long-term because it is a tablet — cumulative exposure is therefore far higher."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Napodobuje ghrelin, hormon hladu, a aktivuje jeho receptor v podvěsku mozkovém. Tím spouští výdej růstového hormonu. Zároveň ale aktivuje tentýž receptor v centrech řídících chuť k jídlu, takže spolehlivě zvyšuje hlad — to není vedlejší účinek, ale přímý důsledek mechanismu.\n\nNa rozdíl od podání růstového hormonu zvenčí zůstává výdej pod kontrolou zpětné vazby. To je bezpečnostní výhoda, ale znamená také, že dosažitelné hladiny mají strop.",
+    "en": "It mimics ghrelin, the hunger hormone, and activates its receptor in the pituitary, triggering growth hormone release. But it also activates the same receptor in appetite-control centres, so it reliably increases hunger — that is not a side effect but a direct consequence of the mechanism.\n\nUnlike giving growth hormone from outside, release stays under feedback control. That is a safety advantage, but it also means achievable levels have a ceiling."
+  },
+  "mechanismSimple": {
+    "cs": "Napodobuje hormon hladu a tím přiměje mozek vyplavit růstový hormon. Protože jde o tabletu, dá se to dělat každý den. Vedle růstového hormonu ale spouští i hlad — a to nejde oddělit, je to tentýž přepínač.",
+    "en": "It mimics the hunger hormone and thereby gets the brain to release growth hormone. Because it is a tablet, this can be done every day. Alongside growth hormone it also triggers hunger — and that cannot be separated, it is the same switch."
+  },
+  "claimedUses": [
+    {
+      "cs": "Nabírání svalové hmoty",
+      "en": "Muscle gain"
+    },
+    {
+      "cs": "Zlepšení kvality spánku",
+      "en": "Improved sleep quality"
+    },
+    {
+      "cs": "Rychlejší regenerace",
+      "en": "Faster recovery"
+    },
+    {
+      "cs": "Zpomalení stárnutí",
+      "en": "Slowing ageing"
+    },
+    {
+      "cs": "Zvýšení chuti k jídlu při nabírání",
+      "en": "Increased appetite when bulking"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Zvýšení hladiny růstového hormonu a IGF-1",
+      "en": "Increased growth hormone and IGF-1"
+    },
+    {
+      "cs": "Nárůst tělesné hmotnosti včetně beztukové složky",
+      "en": "Weight gain including lean mass"
+    },
+    {
+      "cs": "Zvýšení chuti k jídlu",
+      "en": "Increased appetite"
+    },
+    {
+      "cs": "Zhoršení citlivosti na inzulin a zvýšení hladiny cukru nalačno",
+      "en": "Worsened insulin sensitivity and raised fasting blood sugar"
+    },
+    {
+      "cs": "Zadržování vody",
+      "en": "Water retention"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "MK-677 je peptid.",
+        "en": "MK-677 is a peptide."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Není. Je to malá syntetická molekula bez jediné aminokyseliny. V peptidových seznamech je proto, že působí na stejnou osu a používá se k témuž. Že funguje v tabletě, je právě důsledek toho, že peptid není.",
+        "en": "It is not. It is a small synthetic molecule without a single amino acid. It appears in peptide lists because it acts on the same axis and is used for the same purpose. That it works as a tablet is precisely a consequence of it not being a peptide."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Zvyšuje růstový hormon, takže musí fungovat na nabírání svalů a regeneraci.",
+        "en": "It raises growth hormone, so it must work for muscle and recovery."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Zvýšení hladin je doloženo. Jenže přesně tenhle předpoklad — vyšší hormon znamená lepší výsledek — studie prověřily a nepotvrdily. U pacientů po zlomenině kyčle se hladiny zvedly, funkce se nezlepšila a vývoj se zastavil. Nárůst hmotnosti přitom zčásti tvoří zadržená voda, ne svalová tkáň.",
+        "en": "The rise in levels is documented. But that exact assumption — higher hormone means better outcome — was tested by trials and not confirmed. In patients after hip fracture the levels rose, function did not improve, and development stopped. Part of the weight gain is retained water, not muscle tissue."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Je bezpečnější než růstový hormon, protože tělo si samo řekne dost.",
+        "en": "It's safer than growth hormone because the body regulates itself."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Zpětná vazba skutečně brání tomu, aby hladiny vystoupaly libovolně vysoko. To ale neřeší doložené problémy: zhoršenou citlivost na inzulin, otoky a případy srdečního selhání ve studii. Ty nastaly právě při dávkování pod kontrolou zpětné vazby.",
+        "en": "Feedback does prevent levels from climbing arbitrarily high. But that does not address the documented problems: worsened insulin sensitivity, swelling and cases of heart failure in the trial. Those occurred precisely under feedback-controlled dosing."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "human_trials",
+    "route": [
+      "oral"
+    ],
+    "unit": "mg",
+    "maxReported": "25 mg denně ve studiích u starších dospělých",
+    "frequency": "jednou denně",
+    "timing": {
+      "cs": "Ve studiích se podávalo večer, aby se využil přirozený noční vrchol výdeje růstového hormonu. Silné zvýšení chuti k jídlu je při večerním podání pro některé lidi problém.",
+      "en": "In trials it was given in the evening to exploit the natural nocturnal peak of growth hormone release. The strong increase in appetite makes evening dosing a problem for some."
+    },
+    "notes": {
+      "cs": "Dávky pocházejí z klinických studií, ne z registračního dokumentu — látka registraci nikdy nezískala. Jsou zde uvedeny proto, že jde o skutečně změřená humánní data, ne o komunitní odhad. Neznamená to doporučení: právě při těchto dávkách se objevily zhoršená glukózová tolerance a otoky, a právě proto se vývoj zastavil.",
+      "en": "The doses come from clinical trials, not a registration document — the substance never gained approval. They are given here because they are genuinely measured human data, not a community estimate. That is not a recommendation: it was at these doses that worsened glucose tolerance and swelling appeared, and that is why development stopped."
+    }
+  },
+  "cycling": {
+    "notes": {
+      "cs": "V komunitní praxi se používají několikaměsíční kúry s pauzou, obvykle s odůvodněním, že se tím omezí zadržování vody a zhoršení citlivosti na inzulin. Žádná studie tento předpoklad neověřila.",
+      "en": "Community practice uses multi-month courses with breaks, usually justified by limiting water retention and worsened insulin sensitivity. No study has tested that assumption."
+    }
+  },
+  "reconstitution": {
+    "applicable": false,
+    "commonVialSizes": [],
+    "diluent": "",
+    "storageLyophilized": {
+      "cs": "",
+      "en": ""
+    },
+    "storageReconstituted": {
+      "cs": "",
+      "en": ""
+    },
+    "lightSensitive": false,
+    "notes": {
+      "cs": "Neředí se — podává se ústy jako tableta nebo roztok. To je zásadní rozdíl oproti peptidům ze stejné skupiny, které se musí píchat. Kalkulačka ředění se na tuto látku nevztahuje.",
+      "en": "Not reconstituted — taken orally as a tablet or solution. That is a fundamental difference from the peptides in the same group, which must be injected. The reconstitution calculator does not apply here."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [
+      {
+        "cs": "Výrazné zvýšení chuti k jídlu",
+        "en": "Marked increase in appetite"
+      },
+      {
+        "cs": "Zadržování vody a otoky",
+        "en": "Water retention and swelling"
+      },
+      {
+        "cs": "Únava nebo ospalost během dne",
+        "en": "Daytime fatigue or drowsiness"
+      }
+    ],
+    "common": [
+      {
+        "cs": "Brnění nebo necitlivost v rukou",
+        "en": "Tingling or numbness in the hands"
+      },
+      {
+        "cs": "Bolest kloubů a svalů",
+        "en": "Joint and muscle pain"
+      },
+      {
+        "cs": "Zvýšení hladiny cukru nalačno",
+        "en": "Raised fasting blood sugar"
+      },
+      {
+        "cs": "Živé sny",
+        "en": "Vivid dreams"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Syndrom karpálního tunelu",
+        "en": "Carpal tunnel syndrome"
+      },
+      {
+        "cs": "Vznik poruchy glukózové tolerance",
+        "en": "Onset of impaired glucose tolerance"
+      }
+    ],
+    "serious": [
+      {
+        "cs": "Srdeční selhání popsané ve studii u starších pacientů",
+        "en": "Heart failure reported in the trial in older patients"
+      },
+      {
+        "cs": "Rozvoj cukrovky 2. typu",
+        "en": "Development of type 2 diabetes"
+      }
+    ],
+    "frequencyDataSource": "clinical_trials",
+    "onsetTiming": {
+      "cs": "Zvýšená chuť k jídlu a zadržování vody nastupují během prvních dnů. Změny v hladině cukru se objevují v řádu týdnů.",
+      "en": "Increased appetite and water retention start within the first days. Blood sugar changes appear over weeks."
+    },
+    "reversibility": {
+      "cs": "Otoky a chuť k jídlu se po vysazení upraví během dnů až týdnů. Zhoršená glukózová tolerance nemusí být plně vratná.",
+      "en": "Swelling and appetite settle within days to weeks after stopping. Worsened glucose tolerance may not fully reverse."
+    },
+    "note": {
+      "cs": "Frekvence pocházejí z klinických studií, což je v tomto katalogu vzácnost. Studie ovšem probíhaly převážně u starších dospělých, ne u mladých lidí, kteří látku užívají dnes. Přenos mezi těmito skupinami není samozřejmý ani jedním směrem.",
+      "en": "The frequencies come from clinical trials, a rarity in this catalogue. But those trials ran mostly in older adults, not in the young people who take the substance today. Carrying findings between those groups is not automatic in either direction."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Aktivní nádorové onemocnění",
+        "en": "Active malignancy"
+      },
+      {
+        "cs": "Srdeční selhání",
+        "en": "Heart failure"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Cukrovka nebo porucha glukózové tolerance",
+        "en": "Diabetes or impaired glucose tolerance"
+      },
+      {
+        "cs": "Vysoký krevní tlak",
+        "en": "High blood pressure"
+      },
+      {
+        "cs": "Nádor v anamnéze",
+        "en": "History of cancer"
+      },
+      {
+        "cs": "Sklon k otokům nebo onemocnění ledvin",
+        "en": "Tendency to oedema or kidney disease"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Cukrovka a prediabetes",
+          "en": "Diabetes and prediabetes"
+        },
+        "concern": {
+          "cs": "Doložené zhoršení citlivosti na inzulin. U člověka, který už má poruchu glukózové tolerance, jde o přímé zhoršení stávajícího onemocnění, ne o teoretické riziko.",
+          "en": "Documented worsening of insulin sensitivity. In someone who already has impaired glucose tolerance, this directly worsens an existing condition; it is not a theoretical risk."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Onkologická anamnéza",
+          "en": "History of cancer"
+        },
+        "concern": {
+          "cs": "Trvale zvýšená hladina IGF-1 podporuje buněčné dělení. Data u lidí s nádorem v anamnéze neexistují.",
+          "en": "Persistently raised IGF-1 promotes cell division. There are no data in people with a cancer history."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Mladiství",
+          "en": "Adolescents"
+        },
+        "concern": {
+          "cs": "Zásah do růstové osy před uzavřením růstových štěrbin nebyl u této látky zkoumán a má jiné důsledky než u dospělého.",
+          "en": "Interfering with the growth axis before the growth plates close has not been studied for this substance and has different consequences than in an adult."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Žádná data.",
+          "en": "No data."
+        },
+        "severity": "no_data"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Léky na cukrovku",
+        "description": {
+          "cs": "Zhoršená citlivost na inzulin působí přímo proti nim. Dávky antidiabetik může být potřeba upravit a hladinu cukru sledovat.",
+          "en": "Worsened insulin sensitivity works directly against them. Doses may need adjusting and blood sugar monitoring."
+        },
+        "severity": "high",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Léky prodlužující QT interval",
+        "description": {
+          "cs": "V klinických studiích bylo popsáno mírné prodloužení QT intervalu. Souběh s dalšími léky se stejným účinkem zvyšuje riziko poruchy srdečního rytmu.",
+          "en": "Mild QT prolongation was reported in clinical trials. Combining with other drugs having the same effect raises the risk of arrhythmia."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Dušnost, otoky nohou nebo náhlý přírůstek hmotnosti během dnů — možné srdeční selhání",
+        "en": "Shortness of breath, leg swelling or sudden weight gain over days — possible heart failure"
+      },
+      {
+        "cs": "Výrazná žízeň, časté močení a únava — možné zhoršení glukózové tolerance",
+        "en": "Marked thirst, frequent urination and fatigue — possible worsening of glucose tolerance"
+      },
+      {
+        "cs": "Bušení srdce nebo nepravidelný tep",
+        "en": "Palpitations or an irregular heartbeat"
+      },
+      {
+        "cs": "Vytrvalé brnění a slabost v rukou",
+        "en": "Persistent tingling and weakness in the hands"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Hladina cukru nalačno a glykovaný hemoglobin",
+        "en": "Fasting blood sugar and glycated haemoglobin"
+      },
+      {
+        "cs": "IGF-1",
+        "en": "IGF-1"
+      },
+      {
+        "cs": "Krevní tlak a tělesná hmotnost (rychlý přírůstek značí zadrženou vodu)",
+        "en": "Blood pressure and body weight (rapid gain indicates retained water)"
+      },
+      {
+        "cs": "Otoky nohou",
+        "en": "Leg swelling"
+      }
+    ]
+  },
+  "combinations": [],
+  "regulatory": {
+    "status": "research_chemical",
+    "detail": {
+      "cs": "Není registrovaným lékem nikde na světě. Vývoj byl ukončen ve fázi 3. Prodává se jako látka pro výzkumné účely nebo jako doplněk, což je v obou případech obcházení lékové regulace.",
+      "en": "Not a registered medicine anywhere in the world. Development ended in phase 3. It is sold as a research chemical or as a supplement, which in both cases circumvents medicines regulation."
+    },
+    "wadaProhibited": true,
+    "wadaCategory": "S2 — peptidové hormony, růstové faktory a příbuzné látky",
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrován jako léčivý přípravek a nesmí být uváděn na trh k humánnímu použití ani prodáván jako doplněk stravy. Pro sportovce je podstatné, že jde o látku zakázanou WADA jak v soutěži, tak mimo ni.",
+      "en": "Not registered as a medicinal product in Czechia or the European Union and may not be placed on the market for human use or sold as a food supplement. For athletes it matters that WADA prohibits it both in and out of competition."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 215,
+    "glyph": "gh_axis"
+  },
+  "sources": [
+    {
+      "title": "Přehled publikací k MK-677 / ibutamorenu na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=MK-677+OR+ibutamoren",
+      "type": "pubmed"
+    },
+    {
+      "title": "WADA — seznam zakázaných látek",
+      "url": "https://www.wada-ama.org/en/prohibited-list",
+      "type": "regulatory"
+    }
+  ],
+  "lastVerified": "2026-08-21",
+  "contentComplete": true
+}

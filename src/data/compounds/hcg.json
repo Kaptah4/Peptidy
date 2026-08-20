@@ -1,0 +1,532 @@
+{
+  "id": "hcg",
+  "name": "HCG (choriový gonadotropin)",
+  "aliases": [
+    "hCG",
+    "lidský choriový gonadotropin",
+    "Pregnyl",
+    "Ovitrelle",
+    "choriogonadotropin alfa"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "peptide_hormone",
+  "classNote": {
+    "cs": "Přirozený lidský hormon bílkovinné povahy. Není to jeden řetězec, ale dvě spojené podjednotky doplněné cukernými řetězci — právě ty cukry mu dávají nezvykle dlouhou životnost v těle. Proto se zde neuvádí jednopísmenná sekvence: jednoduchý řetězec to není.",
+    "en": "A natural human protein hormone. It is not a single chain but two joined subunits with attached sugar chains — those sugars give it an unusually long lifetime in the body. This is why no single-letter sequence is shown: it is not a simple chain."
+  },
+  "aminoAcidCount": 237,
+  "molecularWeight": 36700,
+  "categories": [
+    "reproductive"
+  ],
+  "primaryCategory": "reproductive",
+  "history": {
+    "discoveredYear": 1927,
+    "discoveredBy": "Selmar Aschheim a Bernhard Zondek",
+    "originalPurpose": {
+      "cs": "Objeven jako látka, kterou v těhotenství vylučuje placenta. Prvním praktickým využitím byl těhotenský test — dodnes je HCG přesně to, co těhotenské testy v moči detekují.",
+      "en": "Discovered as a substance secreted by the placenta during pregnancy. Its first practical use was the pregnancy test — to this day HCG is exactly what urine pregnancy tests detect."
+    },
+    "milestones": [
+      {
+        "year": 1930,
+        "event": {
+          "cs": "Začíná se používat v léčbě neplodnosti. Napodobuje totiž luteinizační hormon, kterým tělo spouští uvolnění vajíčka.",
+          "en": "It begins to be used in fertility treatment, because it mimics luteinising hormone, by which the body triggers egg release."
+        }
+      },
+      {
+        "year": 1954,
+        "event": {
+          "cs": "Britský lékař Simeons představuje takzvanou HCG dietu — kombinaci injekcí s příjmem kolem 500 kalorií denně. Přestože se od té doby opakovaně ukázalo, že za hubnutí může hladovění a ne hormon, dieta se drží dodnes.",
+          "en": "British physician Simeons introduces the so-called HCG diet — injections combined with an intake of around 500 calories a day. Although it has since been repeatedly shown that the starvation, not the hormone, causes the weight loss, the diet persists."
+        }
+      },
+      {
+        "year": 2011,
+        "event": {
+          "cs": "Americké úřady vydávají varovné dopisy prodejcům přípravků na HCG dietu a označují je za neúčinné a nezákonně prodávané.",
+          "en": "US authorities issue warning letters to sellers of HCG diet products, calling them ineffective and unlawfully marketed."
+        },
+        "citation": "FDA a FTC, společné varovné dopisy k HCG přípravkům na hubnutí, 2011."
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Zavedený registrovaný lék s desítkami let používání v reprodukční medicíně. Mimo schválené indikace se hojně užívá k obnovení vlastní tvorby testosteronu po užívání anabolik — to je použití, které registrační dokument nezahrnuje, ale má aspoň jasný fyziologický základ.",
+      "en": "An established registered medicine with decades of use in reproductive medicine. Outside approved indications it is widely used to restore the body's own testosterone production after anabolic steroid use — a use not covered by the registration document, but at least one with a clear physiological rationale."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeHours": 30,
+    "halfLifeRange": "přibližně 30 hodin po podkožním podání",
+    "halfLifeSource": "manufacturer_label",
+    "halfLifeSourceCitation": "Souhrn údajů o přípravku (EMA)",
+    "halfLifeNote": {
+      "cs": "Poločas kolem 30 hodin je na hormon neobvykle dlouhý a je to zásluha cukerných řetězců na molekule — ty ji chrání před odbouráním. Vlastní luteinizační hormon, který HCG napodobuje, vydrží v těle jen kolem hodiny.\n\nPraktický důsledek: po podání zůstává hladina zvýšená několik dní. Proto se také podává jen několikrát týdně, ne denně, a proto je detekovatelný v moči — na čemž stojí těhotenský test.",
+      "en": "A half-life of about 30 hours is unusually long for a hormone, thanks to the sugar chains on the molecule that shield it from breakdown. The body's own luteinising hormone, which HCG mimics, lasts only about an hour.\n\nThe practical consequence: levels stay raised for several days after a dose. That is why it is given a few times a week rather than daily, and why it is detectable in urine — which is what a pregnancy test relies on."
+    },
+    "oralBioavailability": {
+      "cs": "V tabletě ani v kapkách pod jazyk nefunguje. Jde o velkou bílkovinnou molekulu, která se v trávicím traktu rozloží. Přípravky na hubnutí prodávané jako kapky HCG proto nemohou fungovat už z principu — a mnohé žádné HCG ani neobsahují.",
+      "en": "It does not work as a tablet or as drops under the tongue. It is a large protein molecule broken down in the digestive tract. Weight-loss products sold as HCG drops therefore cannot work in principle — and many contain no HCG at all."
+    }
+  },
+  "evidence": {
+    "grade": "A",
+    "summary": {
+      "cs": "V reprodukční medicíně jde o jeden z nejdéle a nejlépe doložených hormonů vůbec: desítky let používání, randomizované studie, jasná registrační data.\n\nRozlišit je ale potřeba tři různá použití. Pro vyvolání ovulace a léčbu neplodnosti jsou důkazy silné. Pro obnovení vlastní tvorby testosteronu po anabolicích je fyziologický základ jasný a data přiměřená, byť to není schválená indikace. A pro hubnutí — tam jsou důkazy opakovaně negativní: kontrolované studie ukázaly, že HCG nepřidává k úbytku hmotnosti nic nad rámec hladovky, kterou dieta předepisuje.",
+      "en": "In reproductive medicine this is one of the longest and best documented hormones there is: decades of use, randomised trials, clear registration data.\n\nThree different uses need separating, however. For triggering ovulation and treating infertility the evidence is strong. For restoring the body's own testosterone production after anabolic steroids the physiological rationale is clear and the data reasonable, though it is not an approved indication. And for weight loss the evidence is repeatedly negative: controlled trials showed HCG adds nothing to weight loss beyond the starvation the diet prescribes."
+    },
+    "humanTrialCount": 20,
+    "findings": [
+      {
+        "claim": {
+          "cs": "Podání spolehlivě vyvolá uvolnění vajíčka u žen v cyklu asistované reprodukce. Na tomto účinku stojí celá schválená indikace.",
+          "en": "Administration reliably triggers egg release in women in assisted reproduction cycles. The entire approved indication rests on this effect."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "positive",
+        "citation": "Registrační data pro indikaci indukce ovulace, EMA."
+      },
+      {
+        "claim": {
+          "cs": "U mužů se sníženou funkcí varlat centrálního původu obnovuje tvorbu testosteronu a podporuje tvorbu spermií — na rozdíl od podávání testosteronu zvenčí, které tvorbu spermií naopak potlačuje.",
+          "en": "In men with centrally caused testicular underfunction it restores testosterone production and supports sperm production — unlike giving testosterone from outside, which suppresses sperm production."
+        },
+        "species": "human",
+        "studyType": "observational",
+        "outcome": "positive",
+        "citation": "Klinická praxe a publikace k léčbě hypogonadotropního hypogonadismu."
+      },
+      {
+        "claim": {
+          "cs": "V kontrolovaných studiích u hubnutí nepřineslo podávání HCG oproti placebu žádný přídavný úbytek hmotnosti ani menší pocit hladu. Za výsledky HCG diety je odpovědný extrémně nízký příjem kalorií.",
+          "en": "In controlled weight-loss trials, HCG produced no additional weight loss or reduction in hunger compared with placebo. The results of the HCG diet are due to the extremely low calorie intake."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "negative",
+        "citation": "Kontrolované studie HCG u obezity; shrnuto ve varováních FDA a FTC z roku 2011."
+      }
+    ],
+    "replicationStatus": "independently_replicated"
+  },
+  "risk": {
+    "tier": "R1",
+    "reasons": [
+      {
+        "cs": "Registrovaný lék s desítkami let klinického používání a popsaným bezpečnostním profilem.",
+        "en": "A registered medicine with decades of clinical use and a characterised safety profile."
+      },
+      {
+        "cs": "Nežádoucí účinky jsou známé a jejich frekvence dohledatelné v registračních dokumentech.",
+        "en": "Adverse effects are known and their frequencies traceable in registration documents."
+      },
+      {
+        "cs": "Hlavní závažné riziko — nadměrná reakce vaječníků — se týká léčby neplodnosti a probíhá pod lékařským dohledem s kontrolami.",
+        "en": "The main serious risk — excessive ovarian response — concerns fertility treatment and occurs under medical supervision with monitoring."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Syndrom hyperstimulace vaječníků — u léčby neplodnosti, může být závažný a vyžadovat hospitalizaci",
+        "en": "Ovarian hyperstimulation syndrome — in fertility treatment; can be severe and require hospitalisation"
+      },
+      {
+        "cs": "Vícečetné těhotenství při indukci ovulace",
+        "en": "Multiple pregnancy with ovulation induction"
+      },
+      {
+        "cs": "Tvorba krevních sraženin, zejména při hyperstimulaci",
+        "en": "Blood clot formation, especially with hyperstimulation"
+      },
+      {
+        "cs": "Alergická reakce",
+        "en": "Allergic reaction"
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "U mužů dlouhodobě zvyšuje i hladinu estradiolu, protože zvýšený testosteron se zčásti přeměňuje. Bez sledování to může vést k citlivosti prsních žláz a k zadržování vody.",
+        "en": "In men, long-term use also raises estradiol, because some of the increased testosterone is converted. Without monitoring this can cause breast tissue tenderness and water retention."
+      },
+      {
+        "cs": "Přípravky prodávané jako HCG kapky nebo tablety na hubnutí často žádné HCG neobsahují — což je z hlediska účinku vlastně vedlejší, protože ani skutečné HCG by touto cestou nefungovalo.",
+        "en": "Products sold as HCG drops or tablets for weight loss often contain no HCG at all — which for the effect is beside the point, since real HCG would not work by that route either."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Napodobuje luteinizační hormon a váže se na tentýž receptor. U žen tím spouští závěrečné dozrání a uvolnění vajíčka. U mužů působí na Leydigovy buňky ve varlatech, které na jeho signál začnou tvořit testosteron.\n\nPrávě z toho plyne jeho použití po anabolicích: podávání testosteronu zvenčí utlumí vlastní signál z mozku a varlata přestanou pracovat. HCG tento signál nahradí přímo, takže se varlata znovu rozběhnou — obchází tím utlumenou část osy.",
+    "en": "It mimics luteinising hormone and binds the same receptor. In women this triggers final maturation and release of the egg. In men it acts on the Leydig cells in the testes, which start producing testosterone on its signal.\n\nThat is where its use after anabolic steroids comes from: giving testosterone from outside suppresses the body's own signal from the brain and the testes shut down. HCG replaces that signal directly, so the testes start working again — bypassing the suppressed part of the axis."
+  },
+  "mechanismSimple": {
+    "cs": "Napodobuje hormon, kterým mozek dává povel pohlavním žlázám. U žen tím spustí uvolnění vajíčka, u mužů rozběhne tvorbu testosteronu ve varlatech. Právě proto se používá po anabolicích, po kterých varlata přestanou pracovat.",
+    "en": "It mimics the hormone by which the brain commands the sex glands. In women it triggers egg release; in men it starts testosterone production in the testes. That is why it is used after anabolic steroids, which shut the testes down."
+  },
+  "claimedUses": [
+    {
+      "cs": "Vyvolání ovulace při léčbě neplodnosti",
+      "en": "Triggering ovulation in fertility treatment"
+    },
+    {
+      "cs": "Nesestouplá varlata u chlapců",
+      "en": "Undescended testes in boys"
+    },
+    {
+      "cs": "Snížená funkce pohlavních žláz centrálního původu",
+      "en": "Centrally caused underfunction of the sex glands"
+    },
+    {
+      "cs": "Obnovení vlastní tvorby testosteronu po anabolikách",
+      "en": "Restoring the body's own testosterone production after anabolic steroids"
+    },
+    {
+      "cs": "Hubnutí v rámci takzvané HCG diety",
+      "en": "Weight loss as part of the so-called HCG diet"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Vyvolání uvolnění vajíčka",
+      "en": "Triggering egg release"
+    },
+    {
+      "cs": "Zvýšení hladiny testosteronu u mužů",
+      "en": "Increased testosterone levels in men"
+    },
+    {
+      "cs": "Obnovení objemu varlat po jejich útlumu",
+      "en": "Restoration of testicular volume after suppression"
+    },
+    {
+      "cs": "Podpora tvorby spermií, na rozdíl od podávání testosteronu zvenčí",
+      "en": "Support of sperm production, unlike giving testosterone from outside"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "HCG dieta funguje — lidé na ní hubnou.",
+        "en": "The HCG diet works — people lose weight on it."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Hubnou, ale ne kvůli HCG. Dieta předepisuje kolem 500 kalorií denně, což je méně než třetina běžné potřeby — na takovém příjmu zhubne každý bez ohledu na to, co si píchá. Kontrolované studie srovnaly HCG s placebem při stejné dietě a rozdíl nenašly, ani v úbytku hmotnosti, ani v pocitu hladu.\n\nSamotný extrémně nízký příjem je přitom vlastní riziko: ztráta svalové hmoty, žlučové kameny a poruchy srdečního rytmu.",
+        "en": "They do, but not because of HCG. The diet prescribes around 500 calories a day, less than a third of normal needs — anyone loses weight on that regardless of what they inject. Controlled trials compared HCG with placebo on the same diet and found no difference, neither in weight loss nor in hunger.\n\nThe extreme calorie restriction is itself the risk: muscle loss, gallstones and heart rhythm disturbances."
+      },
+      "citation": "FDA a FTC, varovné dopisy k HCG přípravkům na hubnutí, 2011."
+    },
+    {
+      "claim": {
+        "cs": "HCG kapky pod jazyk fungují stejně jako injekce.",
+        "en": "HCG drops under the tongue work the same as injections."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Nefungují a nemohou. HCG je velká bílkovinná molekula, která se sliznicí nevstřebá a v trávicím traktu se rozloží. Navíc mnoho takových přípravků žádné HCG neobsahuje — což je vlastně jedno, protože i kdyby obsahovaly, touto cestou by se do krve nedostalo.",
+        "en": "They do not and cannot. HCG is a large protein molecule that is not absorbed through mucous membranes and is broken down in the digestive tract. Many such products also contain no HCG — which hardly matters, since even if they did, it would not reach the blood by that route."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Je to jen ženský hormon, muži z něj mít nic nemůžou.",
+        "en": "It's a female hormone; men can get nothing from it."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "HCG napodobuje luteinizační hormon, který mají obě pohlaví. U mužů působí přímo na varlata a spouští tvorbu testosteronu — to je doložené a je to důvod jeho schválené indikace u mužů se sníženou funkcí pohlavních žláz.",
+        "en": "HCG mimics luteinising hormone, which both sexes have. In men it acts directly on the testes and triggers testosterone production — that is documented and is the basis of its approved indication in men with underactive sex glands."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "approved_label",
+    "route": [
+      "subcutaneous",
+      "intramuscular"
+    ],
+    "unit": "IU",
+    "maintenanceDose": "podle indikace se registrační dávky pohybují řádově od stovek do několika tisíc mezinárodních jednotek",
+    "frequency": "podle indikace — jednorázově pro vyvolání ovulace, nebo několikrát týdně u dlouhodobé léčby",
+    "notes": {
+      "cs": "HCG se dávkuje v mezinárodních jednotkách, ne v miligramech. Konkrétní dávka se u jednotlivých indikací liší řádově — od jednorázového podání k vyvolání ovulace až po opakované podávání u snížené funkce pohlavních žláz. Proto zde není uvedeno jedno číslo: bez určení indikace by nedávalo smysl a s ním patří do rukou lékaře, který sleduje hladiny.\n\nU použití po anabolicích, které registrační dokument nezahrnuje, žádné ověřené schéma neexistuje.",
+      "en": "HCG is dosed in international units, not milligrams. The actual dose differs by an order of magnitude between indications — from a single dose to trigger ovulation to repeated dosing in underactive sex glands. That is why no single figure is given here: without specifying the indication it would be meaningless, and with it, it belongs to a physician monitoring hormone levels.\n\nFor use after anabolic steroids, which the registration document does not cover, no validated scheme exists."
+    }
+  },
+  "cycling": {
+    "notes": {
+      "cs": "V registrovaných indikacích se podává podle léčebného plánu, ne v kúrách. Schémata používaná po anabolicích pocházejí z komunitní praxe; kontrolovaná studie, která by je porovnala, neexistuje.",
+      "en": "In registered indications it is given according to a treatment plan, not in courses. The schemes used after anabolic steroids come from community practice; no controlled trial has compared them."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      1000,
+      2000,
+      5000,
+      10000
+    ],
+    "diluent": "sterilní rozpouštědlo dodané v balení (registrovaný přípravek), případně bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek se skladuje podle pokynů výrobce, obvykle při pokojové teplotě nebo v chladu, chráněný před světlem.",
+      "en": "The powder is stored per the manufacturer's instructions, usually at room temperature or refrigerated, protected from light."
+    },
+    "storageReconstituted": {
+      "cs": "Po naředění v chladničce. U registrovaného přípravku platí lhůta uvedená v příbalové informaci; naředěný roztok se nemá uchovávat dlouho.",
+      "en": "Refrigerated after reconstitution. For the registered product the period stated in the package leaflet applies; the reconstituted solution should not be kept long."
+    },
+    "stabilityDaysReconstituted": 30,
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Velikost balení se udává v mezinárodních jednotkách, ne v miligramech. Při výpočtu dávky ze stříkačky je proto nutné pracovat s jednotkami — přepočet na miligramy u této látky nedává smysl.",
+      "en": "Pack size is stated in international units, not milligrams. When calculating a syringe dose you must therefore work in units — converting to milligrams makes no sense for this substance."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [
+      {
+        "cs": "Bolest a zarudnutí v místě vpichu",
+        "en": "Pain and redness at the injection site"
+      },
+      {
+        "cs": "Bolest hlavy",
+        "en": "Headache"
+      },
+      {
+        "cs": "Únava",
+        "en": "Fatigue"
+      }
+    ],
+    "common": [
+      {
+        "cs": "Zadržování vody a otoky",
+        "en": "Water retention and swelling"
+      },
+      {
+        "cs": "Změny nálady a podrážděnost",
+        "en": "Mood changes and irritability"
+      },
+      {
+        "cs": "U mužů citlivost prsních žláz",
+        "en": "Breast tenderness in men"
+      },
+      {
+        "cs": "U žen bolest v podbřišku",
+        "en": "Lower abdominal pain in women"
+      },
+      {
+        "cs": "Akné",
+        "en": "Acne"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Alergická reakce",
+        "en": "Allergic reaction"
+      },
+      {
+        "cs": "Zvětšení prsní žlázy u mužů",
+        "en": "Breast tissue enlargement in men"
+      }
+    ],
+    "serious": [
+      {
+        "cs": "Syndrom hyperstimulace vaječníků s bolestí břicha, zvětšením břicha a dušností",
+        "en": "Ovarian hyperstimulation syndrome with abdominal pain, distension and breathlessness"
+      },
+      {
+        "cs": "Tvorba krevních sraženin",
+        "en": "Blood clot formation"
+      },
+      {
+        "cs": "Těžká alergická reakce",
+        "en": "Severe allergic reaction"
+      }
+    ],
+    "frequencyDataSource": "clinical_trials",
+    "onsetTiming": {
+      "cs": "Příznaky hyperstimulace vaječníků se objevují obvykle několik dní po podání, ne bezprostředně.",
+      "en": "Symptoms of ovarian hyperstimulation usually appear several days after administration, not immediately."
+    },
+    "reversibility": {
+      "cs": "Většina účinků odezní po vysazení. Hyperstimulace vaječníků vyžaduje lékařské sledování a v těžších případech hospitalizaci.",
+      "en": "Most effects resolve after stopping. Ovarian hyperstimulation requires medical monitoring and, in severe cases, hospitalisation."
+    },
+    "note": {
+      "cs": "Frekvence pocházejí z registračních dat a z desetiletí klinického používání, převážně v reprodukční medicíně pod lékařským dohledem. Na dlouhodobé podávání mužům po anabolicích, které probíhá mimo dohled, se nevztahují — tam měřená data nejsou.",
+      "en": "The frequencies come from registration data and decades of clinical use, mostly in reproductive medicine under medical supervision. They do not apply to long-term use in men after anabolic steroids, which happens outside supervision — no measured data exist there."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Nádory závislé na pohlavních hormonech — rakovina prsu, vaječníků, dělohy, prostaty",
+        "en": "Hormone-dependent tumours — breast, ovarian, uterine, prostate cancer"
+      },
+      {
+        "cs": "Neobjasněné krvácení z rodidel",
+        "en": "Unexplained vaginal bleeding"
+      },
+      {
+        "cs": "Nádor podvěsku mozkového nebo hypotalamu",
+        "en": "Pituitary or hypothalamic tumour"
+      },
+      {
+        "cs": "Známá přecitlivělost na léčivou látku",
+        "en": "Known hypersensitivity to the active substance"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Sklon k tvorbě krevních sraženin",
+        "en": "Predisposition to blood clots"
+      },
+      {
+        "cs": "Syndrom polycystických vaječníků — vyšší riziko hyperstimulace",
+        "en": "Polycystic ovary syndrome — higher risk of hyperstimulation"
+      },
+      {
+        "cs": "Nedoléčené onemocnění štítné žlázy nebo nadledvin",
+        "en": "Untreated thyroid or adrenal disease"
+      },
+      {
+        "cs": "Epilepsie, migréna, astma",
+        "en": "Epilepsy, migraine, asthma"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Těhotenství",
+          "en": "Pregnancy"
+        },
+        "concern": {
+          "cs": "V těhotenství se nepodává. Podávání HCG navíc znemožňuje spolehlivé odečtení těhotenského testu, protože právě HCG test detekuje — po podání může být test falešně pozitivní i řadu dní.",
+          "en": "Not given during pregnancy. Administering HCG also makes a pregnancy test unreliable, because HCG is exactly what the test detects — a test can read falsely positive for days afterwards."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Onkologická anamnéza",
+          "en": "History of cancer"
+        },
+        "concern": {
+          "cs": "U nádorů závislých na pohlavních hormonech je podávání kontraindikováno, protože zvyšuje hladiny těchto hormonů.",
+          "en": "Contraindicated in hormone-dependent tumours, because it raises the levels of those hormones."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Mladiství",
+          "en": "Adolescents"
+        },
+        "concern": {
+          "cs": "Léčebné použití u chlapců s nesestouplými varlaty existuje a patří do rukou dětského endokrinologa. Jiné použití u nedospělých namístě není — předčasná stimulace pohlavní osy může urychlit uzavření růstových štěrbin.",
+          "en": "Therapeutic use in boys with undescended testes exists and belongs with a paediatric endocrinologist. Other use in minors is not appropriate — premature stimulation of the sex axis can accelerate closure of the growth plates."
+        },
+        "severity": "caution"
+      }
+    ],
+    "drugInteractions": [],
+    "stopSignals": [
+      {
+        "cs": "Silná bolest břicha, zvětšení břicha, nevolnost a dušnost — možná hyperstimulace vaječníků",
+        "en": "Severe abdominal pain, distension, nausea and breathlessness — possible ovarian hyperstimulation"
+      },
+      {
+        "cs": "Bolest a otok jedné dolní končetiny nebo náhlá dušnost — možná krevní sraženina",
+        "en": "Pain and swelling in one leg or sudden breathlessness — possible blood clot"
+      },
+      {
+        "cs": "Otok obličeje, vyrážka nebo dušnost po podání",
+        "en": "Facial swelling, rash or shortness of breath after administration"
+      },
+      {
+        "cs": "U mužů rychle rostoucí bolestivá tkáň pod bradavkou",
+        "en": "In men, rapidly growing tender tissue under the nipple"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "U mužů testosteron a estradiol",
+        "en": "Testosterone and estradiol in men"
+      },
+      {
+        "cs": "U žen v cyklu asistované reprodukce ultrazvuk vaječníků a hladina estradiolu",
+        "en": "Ovarian ultrasound and estradiol in women in assisted reproduction cycles"
+      },
+      {
+        "cs": "Krevní obraz a jaterní testy při dlouhodobém podávání",
+        "en": "Blood count and liver tests with long-term use"
+      }
+    ]
+  },
+  "combinations": [],
+  "regulatory": {
+    "status": "approved_drug",
+    "detail": {
+      "cs": "Registrovaný lék na lékařský předpis, používaný desítky let především v reprodukční medicíně. Přípravky na hubnutí obsahující nebo deklarující HCG jsou samostatná věc — ty úřady označily za neúčinné a nezákonně prodávané.",
+      "en": "A registered prescription medicine used for decades, mainly in reproductive medicine. Weight-loss products containing or claiming HCG are a separate matter — authorities have declared those ineffective and unlawfully marketed."
+    },
+    "approvedIndications": [
+      {
+        "cs": "Vyvolání ovulace při léčbě neplodnosti a v cyklech asistované reprodukce",
+        "en": "Ovulation induction in fertility treatment and assisted reproduction cycles"
+      },
+      {
+        "cs": "Snížená funkce pohlavních žláz centrálního původu u mužů",
+        "en": "Centrally caused underfunction of the sex glands in men"
+      },
+      {
+        "cs": "Nesestouplá varlata u chlapců",
+        "en": "Undescended testes in boys"
+      }
+    ],
+    "approvedIn": [
+      "US",
+      "EU",
+      "CZ"
+    ],
+    "wadaProhibited": true,
+    "wadaCategory": "S2 — u mužů zakázáno stále, v soutěži i mimo ni",
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice registrovaný léčivý přípravek vázaný na lékařský předpis, dostupný v lékárnách. Pro sportovce je podstatné, že u mužů jde o látku zakázanou WADA v soutěži i mimo ni — používá se totiž k maskování a k obnově po anabolicích.",
+      "en": "In Czechia a registered prescription-only medicine available in pharmacies. For athletes it matters that in men WADA prohibits it both in and out of competition — because it is used for masking and for recovery after anabolic steroids."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 156,
+    "glyph": "reproductive"
+  },
+  "sources": [
+    {
+      "title": "FDA — HCG Diet Products Are Illegal (varování k přípravkům na hubnutí)",
+      "url": "https://www.fda.gov/consumers/consumer-updates/hcg-diet-products-are-illegal",
+      "type": "regulatory"
+    },
+    {
+      "title": "Ovitrelle — souhrn údajů o přípravku, Evropská léková agentura",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ovitrelle",
+      "type": "regulatory"
+    },
+    {
+      "title": "Přehled publikací k HCG na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=human+chorionic+gonadotropin",
+      "type": "pubmed"
+    }
+  ],
+  "lastVerified": "2026-08-21",
+  "contentComplete": true
+}

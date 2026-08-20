@@ -1,0 +1,635 @@
+{
+  "id": "semaglutid",
+  "name": "Semaglutid",
+  "aliases": [
+    "Semaglutide",
+    "Ozempic",
+    "Wegovy",
+    "Rybelsus",
+    "NN9535"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "synthetic_peptide_analog",
+  "classNote": {
+    "cs": "Syntetický analog lidského hormonu GLP-1 o 31 aminokyselinách. Obsahuje nestandardní aminokyselinu a navázaný řetězec mastné kyseliny, proto se zde neuvádí jednopísmenná sekvence — běžnými kódy ji zapsat nelze.",
+    "en": "A synthetic analog of the human hormone GLP-1, 31 amino acids long. It contains a non-standard amino acid and an attached fatty-acid chain, which is why no single-letter sequence is given here — standard codes cannot express it."
+  },
+  "aminoAcidCount": 31,
+  "molecularWeight": 4113.6,
+  "categories": [
+    "metabolic"
+  ],
+  "primaryCategory": "metabolic",
+  "history": {
+    "discoveredYear": 2012,
+    "discoveredBy": "Novo Nordisk",
+    "originalPurpose": {
+      "cs": "Vyvinut jako lék na diabetes 2. typu. Cílem bylo upravit přirozený hormon GLP-1 tak, aby v těle vydržel dny místo minut — tělu vlastní GLP-1 se rozpadá tak rychle, že se jako lék použít nedá.",
+      "en": "Developed as a type 2 diabetes drug. The aim was to modify the natural hormone GLP-1 so it would last days instead of minutes — the body's own GLP-1 breaks down too fast to be used as a medicine."
+    },
+    "milestones": [
+      {
+        "year": 2017,
+        "event": {
+          "cs": "Schválen pro diabetes 2. typu pod názvem Ozempic.",
+          "en": "Approved for type 2 diabetes as Ozempic."
+        }
+      },
+      {
+        "year": 2019,
+        "event": {
+          "cs": "Schválena tabletová forma. Aby se peptid vůbec vstřebal, musí obsahovat pomocnou látku chránící ho před trávením — a i tak se vstřebá jen zlomek dávky.",
+          "en": "A tablet form is approved. For the peptide to be absorbed at all it must include a helper substance shielding it from digestion — and even then only a fraction of the dose gets through."
+        }
+      },
+      {
+        "year": 2021,
+        "event": {
+          "cs": "Schválen ve vyšší dávce pro léčbu obezity pod názvem Wegovy. Program STEP doložil pokles hmotnosti, jaký se dosud u léku nevídal.",
+          "en": "Approved at a higher dose for obesity as Wegovy. The STEP programme documented weight loss not previously seen with a drug."
+        }
+      },
+      {
+        "year": 2023,
+        "event": {
+          "cs": "Studie SELECT ukázala, že u lidí s obezitou a srdečně-cévním onemocněním, ale bez cukrovky, snižuje riziko srdečního infarktu a mozkové mrtvice. To posunulo látku z léčby hmotnosti do prevence.",
+          "en": "The SELECT trial showed that in people with obesity and cardiovascular disease but without diabetes it reduces the risk of heart attack and stroke. That moved the substance from weight treatment into prevention."
+        },
+        "citation": "SELECT, N Engl J Med 2023."
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Schválený a jeden z nejpředepisovanějších léků na světě. Výzkum pokračuje u ztukovatění jater, chronického onemocnění ledvin a dalších stavů spojených s obezitou.",
+      "en": "Approved and among the most prescribed medicines in the world. Research continues in fatty liver disease, chronic kidney disease and other obesity-related conditions."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeHours": 168,
+    "halfLifeRange": "přibližně 7 dní",
+    "halfLifeSource": "manufacturer_label",
+    "halfLifeSourceCitation": "Souhrn údajů o přípravku Ozempic / Wegovy (EMA, FDA)",
+    "halfLifeNote": {
+      "cs": "Poločas kolem sedmi dní umožňuje dávkování jednou týdně. Je tak dlouhý díky navázané mastné kyselině, která molekulu drží na albuminu a chrání ji před rychlým odbouráním.\n\nPraktický důsledek: ustálené hladiny se dosáhne až za čtyři až pět týdnů. Zvýšení dávky se proto neprojeví hned a nevolnost po navýšení může nastoupit se zpožděním. Stejně tak po vysazení látka z těla mizí několik týdnů.",
+      "en": "A half-life of about seven days allows once-weekly dosing. It is this long thanks to the attached fatty acid, which keeps the molecule bound to albumin and shields it from rapid breakdown.\n\nThe practical consequence: steady state is reached only after four to five weeks. A dose increase therefore does not show immediately, and nausea after an increase can appear with a delay. Likewise, after stopping, the substance takes weeks to clear."
+    },
+    "tmaxHours": 36,
+    "oralBioavailability": {
+      "cs": "Tabletová forma existuje, ale vstřebá se jen velmi malý podíl dávky — proto obsahuje tableta mnohonásobně víc účinné látky než injekce. Musí se užívat nalačno se sníkem vody a s odstupem od jídla, jinak nefunguje ani to.",
+      "en": "A tablet form exists, but only a very small share of the dose is absorbed — which is why the tablet contains many times more active substance than the injection. It must be taken fasting with a sip of water and well before food, otherwise even that fails."
+    },
+    "metabolism": {
+      "cs": "Odbourává se štěpením peptidové kostry a rozkladem navázané mastné kyseliny, tedy stejnými cestami jako tělu vlastní bílkoviny.",
+      "en": "Cleared by cleavage of the peptide backbone and breakdown of the attached fatty acid — the same routes the body uses for its own proteins."
+    },
+    "steadyStateNote": {
+      "cs": "Ustálená hladina nastává po čtyřech až pěti týdnech stejného dávkování.",
+      "en": "Steady state occurs after four to five weeks at the same dose."
+    }
+  },
+  "evidence": {
+    "grade": "A",
+    "summary": {
+      "cs": "Spolu s tirzepatidem nejlépe doložená látka v tomto katalogu. Desítky randomizovaných studií, desetitisíce účastníků, posouzení lékovými agenturami v USA i Evropě a — což je vzácné — doložený vliv na tvrdé cílové ukazatele, tedy na infarkty a mrtvice, ne jen na čísla na váze.\n\nTo je úroveň důkazů, jakou většina látek v tomto seznamu nemá ani zdaleka. Stojí za to si to uvědomit při srovnávání: vedle sebe tu stojí lék s daty od desetitisíců pacientů a peptidy, u nichž neproběhla jediná humánní studie.",
+      "en": "Together with tirzepatide the best-documented substance in this catalogue. Dozens of randomised trials, tens of thousands of participants, assessment by drug agencies in the US and Europe, and — rarely — demonstrated effect on hard endpoints, that is heart attacks and strokes, not just numbers on a scale.\n\nThat is a level of evidence most substances in this list come nowhere near. It is worth keeping in mind when comparing: side by side here stand a drug with data from tens of thousands of patients and peptides for which not a single human trial has been run."
+    },
+    "humanTrialCount": 30,
+    "largestHumanTrialN": 17604,
+    "findings": [
+      {
+        "claim": {
+          "cs": "U dospělých s obezitou vedlo týdenní podávání po dobu 68 týdnů k průměrnému poklesu hmotnosti kolem 15 %, oproti přibližně 2,5 % u placeba.",
+          "en": "In adults with obesity, weekly administration for 68 weeks produced average weight loss of around 15%, versus roughly 2.5% on placebo."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "participantCount": 1961,
+        "durationWeeks": 68,
+        "outcome": "positive",
+        "citation": "Wilding JPH et al., Once-Weekly Semaglutide in Adults with Overweight or Obesity (STEP 1). N Engl J Med 2021;384:989-1002."
+      },
+      {
+        "claim": {
+          "cs": "U lidí s obezitou a srdečně-cévním onemocněním, ale bez cukrovky, snížilo podávání výskyt infarktu, mrtvice a úmrtí z kardiovaskulárních příčin. Jde o doklad přínosu na tvrdém cílovém ukazateli, ne jen na hmotnosti.",
+          "en": "In people with obesity and cardiovascular disease but without diabetes, treatment reduced heart attacks, strokes and cardiovascular deaths. This is evidence of benefit on a hard endpoint, not just on weight."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "participantCount": 17604,
+        "outcome": "positive",
+        "citation": "Lincoff AM et al., Semaglutide and Cardiovascular Outcomes in Obesity without Diabetes (SELECT). N Engl J Med 2023."
+      },
+      {
+        "claim": {
+          "cs": "Po vysazení se hmotnost z velké části vrací. V prodloužení studie nabrali účastníci po převedení na placebo zpět většinu toho, co zhubli.",
+          "en": "After discontinuation, weight largely returns. In a trial extension, participants switched to placebo regained most of what they had lost."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "mixed",
+        "citation": "STEP 1 extension, Diabetes Obes Metab 2022."
+      }
+    ],
+    "replicationStatus": "independently_replicated"
+  },
+  "risk": {
+    "tier": "R1",
+    "reasons": [
+      {
+        "cs": "Schválený lék s bezpečnostním profilem popsaným na desetitisících pacientů.",
+        "en": "An approved drug with a safety profile characterised in tens of thousands of patients."
+      },
+      {
+        "cs": "Frekvence nežádoucích účinků jsou změřené a dohledatelné v registračních dokumentech.",
+        "en": "Adverse effect frequencies are measured and traceable in registration documents."
+      },
+      {
+        "cs": "Bezpečnost při dlouhodobém podávání se sleduje systémem hlášení po uvedení na trh.",
+        "en": "Long-term safety is monitored through post-marketing reporting."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Zánět slinivky břišní — vzácný, ale popsaný",
+        "en": "Pancreatitis — rare but documented"
+      },
+      {
+        "cs": "Onemocnění žlučníku včetně zánětu a kamenů",
+        "en": "Gallbladder disease including inflammation and stones"
+      },
+      {
+        "cs": "Akutní poškození ledvin následkem dehydratace při vytrvalém zvracení",
+        "en": "Acute kidney injury following dehydration from persistent vomiting"
+      },
+      {
+        "cs": "Zhoršení diabetické retinopatie při rychlém zlepšení kompenzace cukrovky",
+        "en": "Worsening of diabetic retinopathy with rapid improvement in glycaemic control"
+      },
+      {
+        "cs": "U hlodavců nádory C-buněk štítné žlázy; zda to platí pro člověka, není známo",
+        "en": "Thyroid C-cell tumours in rodents; whether this applies to humans is unknown"
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Rychlý úbytek hmotnosti bez dostatečného příjmu bílkovin a bez silového tréninku znamená i ztrátu svalové hmoty.",
+        "en": "Rapid weight loss without adequate protein intake and resistance training also means loss of muscle mass."
+      },
+      {
+        "cs": "Zpomalené vyprazdňování žaludku může ovlivnit vstřebávání jiných léků užívaných ústy.",
+        "en": "Delayed gastric emptying may affect absorption of other orally taken medicines."
+      },
+      {
+        "cs": "Přípravky ze šedého trhu prodávané jako prášek k ředění nemají zaručený obsah — u léku, kde se dávkuje v desetinách miligramu, je to zásadní rozdíl.",
+        "en": "Grey-market products sold as powder for reconstitution have no guaranteed content — for a drug dosed in tenths of a milligram, that is a fundamental difference."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Napodobuje hormon GLP-1, který střevo vyplavuje po jídle. Působí na několika místech zároveň: ve slinivce zesiluje výdej inzulinu, ale jen když je zvýšená hladina cukru — proto sám o sobě nezpůsobuje hypoglykemii. V žaludku zpomaluje vyprazdňování, takže jídlo v něm zůstává déle. A v mozkových centrech řídících chuť k jídlu tlumí pocit hladu.\n\nPrávě to poslední je hlavní důvod úbytku hmotnosti. Nejde o zrychlení metabolismu, ale o to, že člověk sní méně.",
+    "en": "It mimics GLP-1, the hormone the gut releases after a meal. It acts in several places at once: in the pancreas it boosts insulin release, but only when blood sugar is elevated — which is why it does not cause hypoglycaemia on its own. In the stomach it slows emptying, so food stays there longer. And in the brain centres governing appetite it dampens hunger.\n\nThat last one is the main reason for weight loss. It is not a metabolic speed-up; the person simply eats less."
+  },
+  "mechanismSimple": {
+    "cs": "Napodobuje hormon, který střevo vyplavuje po jídle a kterým tělu hlásí, že je nasyceno. Žaludek se vyprazdňuje pomaleji a mozek dostává signál sytosti dřív a na déle. Výsledkem je menší chuť k jídlu — hubnutí přichází odtud, ne ze zrychleného metabolismu.",
+    "en": "It mimics the hormone the gut releases after eating to signal fullness. The stomach empties more slowly and the brain gets the fullness signal sooner and for longer. The result is less appetite — that is where the weight loss comes from, not from a faster metabolism."
+  },
+  "claimedUses": [
+    {
+      "cs": "Léčba diabetu 2. typu",
+      "en": "Treatment of type 2 diabetes"
+    },
+    {
+      "cs": "Léčba obezity a nadváhy s přidruženými komplikacemi",
+      "en": "Treatment of obesity and overweight with related complications"
+    },
+    {
+      "cs": "Snížení srdečně-cévního rizika u lidí s obezitou",
+      "en": "Reduction of cardiovascular risk in people with obesity"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Pokles tělesné hmotnosti doložený v randomizovaných studiích s placebem",
+      "en": "Weight loss demonstrated in randomised placebo-controlled trials"
+    },
+    {
+      "cs": "Snížení glykovaného hemoglobinu u diabetu 2. typu",
+      "en": "Reduction of glycated haemoglobin in type 2 diabetes"
+    },
+    {
+      "cs": "Snížení výskytu infarktu a mozkové mrtvice u rizikové skupiny",
+      "en": "Fewer heart attacks and strokes in a high-risk group"
+    },
+    {
+      "cs": "Snížení chuti k jídlu a zpomalení vyprazdňování žaludku",
+      "en": "Reduced appetite and slowed gastric emptying"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Zrychluje metabolismus a spaluje tuk.",
+        "en": "It speeds up metabolism and burns fat."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Nespaluje nic. Působí na chuť k jídlu a na rychlost vyprazdňování žaludku, takže člověk sní méně. Výsledek je stejný, ale mechanismus je jiný — a to má důsledky: po vysazení se chuť k jídlu vrátí a s ní i hmotnost.",
+        "en": "It burns nothing. It acts on appetite and on how fast the stomach empties, so a person eats less. The result is the same but the mechanism is different — and that has consequences: once you stop, appetite returns and weight with it."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Prášek k ředění koupený online je totéž co lék z lékárny, jen levnější.",
+        "en": "Powder for reconstitution bought online is the same as the pharmacy drug, just cheaper."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Registrace se vztahuje ke konkrétnímu výrobci a jeho výrobnímu procesu, ne k účinné látce obecně. U přípravku z neregulovaného zdroje nikdo neručí za obsah ani za koncentraci. Semaglutid se dávkuje v desetinách miligramu — odchylka, která by u vitaminu nevadila, tady znamená několikanásobek dávky.",
+        "en": "Approval attaches to a specific manufacturer and process, not to the active substance in general. For product from an unregulated source nobody vouches for content or concentration. Semaglutide is dosed in tenths of a milligram — a deviation that would not matter for a vitamin here means several times the dose."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Je to jen pro lidi s cukrovkou, u zdravých je to zneužívání léku.",
+        "en": "It's only for diabetics; in healthy people it's drug abuse."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Léčba obezity je samostatná schválená indikace s vlastními registračními studiemi, ne obcházení pravidel. Něco jiného je užívání bez lékařského dohledu u člověka s normální hmotností — tam přínos doložený není a rizika zůstávají.",
+        "en": "Obesity treatment is a separate approved indication with its own registration trials, not a workaround. Using it without medical supervision in a person of normal weight is a different matter — there the benefit is not documented while the risks remain."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "approved_label",
+    "route": [
+      "subcutaneous",
+      "oral"
+    ],
+    "unit": "mg",
+    "startingDose": "0,25 mg jednou týdně po dobu 4 týdnů (zahajovací dávka, není určena k léčebnému účinku)",
+    "maintenanceDose": "0,5 až 2,4 mg jednou týdně podle indikace a snášenlivosti",
+    "maxReported": "2,4 mg jednou týdně v indikaci obezity",
+    "titrationSchedule": "Zvyšování nejdříve po 4 týdnech na dané dávce",
+    "frequency": "jednou týdně, stejný den v týdnu",
+    "timing": {
+      "cs": "Injekční forma kdykoli během dne, nezávisle na jídle. Tabletová forma nalačno, se sníkem vody a nejméně 30 minut před prvním jídlem, jinak se nevstřebá.",
+      "en": "The injectable form at any time of day, independently of meals. The tablet on an empty stomach, with a sip of water and at least 30 minutes before the first food, otherwise it is not absorbed."
+    },
+    "foodInteraction": {
+      "cs": "Velké a tučné porce výrazně zhoršují nevolnost, protože žaludek se vyprazdňuje pomaleji.",
+      "en": "Large, fatty portions markedly worsen nausea, because the stomach empties more slowly."
+    },
+    "notes": {
+      "cs": "Postupné zvyšování dávky je hlavní nástroj proti nevolnosti a zvracení — většina trávicích potíží vzniká při příliš rychlém navyšování. Dávkování zde odpovídá registračním dokumentům a předpokládá lékařský dohled.",
+      "en": "Gradual dose escalation is the main tool against nausea and vomiting — most gastrointestinal problems arise from escalating too fast. The dosing here follows registration documents and assumes medical supervision."
+    }
+  },
+  "cycling": {
+    "notes": {
+      "cs": "Necykluje se. Jde o léčbu chronického stavu, která trvá tak dlouho, dokud přináší užitek a je snášena. Po vysazení se hmotnost i chuť k jídlu vracejí, takže představa kúry s pauzou sem nepatří.",
+      "en": "Not cycled. This is treatment of a chronic condition, continued as long as it brings benefit and is tolerated. Weight and appetite return after stopping, so the idea of a course with a washout does not apply."
+    }
+  },
+  "reconstitution": {
+    "applicable": false,
+    "commonVialSizes": [],
+    "diluent": "",
+    "storageLyophilized": {
+      "cs": "",
+      "en": ""
+    },
+    "storageReconstituted": {
+      "cs": "",
+      "en": ""
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Registrovaný přípravek se dodává jako hotový roztok v peru a neředí se. Uchovává se v chladničce při 2 až 8 °C; po prvním použití lze pero podle souhrnu údajů omezenou dobu ponechat i při pokojové teplotě. Lyofilizovaný prášek k ředění pochází z neregulovaného trhu, ne od výrobce.",
+      "en": "The registered product comes as a ready-made solution in a pen and is not reconstituted. It is stored refrigerated at 2 to 8 °C; after first use the pen may be kept at room temperature for a limited period per the product information. Lyophilised powder for reconstitution comes from the unregulated market, not from the manufacturer."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [
+      {
+        "cs": "Nevolnost",
+        "en": "Nausea"
+      },
+      {
+        "cs": "Průjem",
+        "en": "Diarrhoea"
+      },
+      {
+        "cs": "Zvracení",
+        "en": "Vomiting"
+      },
+      {
+        "cs": "Zácpa",
+        "en": "Constipation"
+      },
+      {
+        "cs": "Bolest břicha",
+        "en": "Abdominal pain"
+      },
+      {
+        "cs": "Snížená chuť k jídlu",
+        "en": "Reduced appetite"
+      }
+    ],
+    "common": [
+      {
+        "cs": "Říhání a pálení žáhy",
+        "en": "Belching and heartburn"
+      },
+      {
+        "cs": "Únava",
+        "en": "Fatigue"
+      },
+      {
+        "cs": "Reakce v místě vpichu",
+        "en": "Injection site reactions"
+      },
+      {
+        "cs": "Bolest hlavy",
+        "en": "Headache"
+      },
+      {
+        "cs": "Vypadávání vlasů při rychlém úbytku hmotnosti",
+        "en": "Hair shedding with rapid weight loss"
+      },
+      {
+        "cs": "Onemocnění žlučníku",
+        "en": "Gallbladder disease"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Zánět slinivky břišní",
+        "en": "Pancreatitis"
+      },
+      {
+        "cs": "Zrychlený tep",
+        "en": "Increased heart rate"
+      },
+      {
+        "cs": "Alergické reakce",
+        "en": "Allergic reactions"
+      }
+    ],
+    "serious": [
+      {
+        "cs": "Zánět slinivky břišní s vytrvalou silnou bolestí břicha vyzařující do zad",
+        "en": "Pancreatitis with persistent severe abdominal pain radiating to the back"
+      },
+      {
+        "cs": "Akutní poškození ledvin následkem dehydratace",
+        "en": "Acute kidney injury following dehydration"
+      },
+      {
+        "cs": "Těžká alergická reakce",
+        "en": "Severe allergic reaction"
+      }
+    ],
+    "frequencyDataSource": "clinical_trials",
+    "onsetTiming": {
+      "cs": "Trávicí potíže nastupují nejčastěji v prvních týdnech a po každém zvýšení dávky. Kvůli dlouhému poločasu se nemusí objevit hned, ale s několikadenním zpožděním.",
+      "en": "Gastrointestinal problems appear most often in the first weeks and after each dose increase. Because of the long half-life they may not show immediately but with a delay of several days."
+    },
+    "reversibility": {
+      "cs": "Trávicí obtíže odezní po snížení dávky nebo vysazení, ale kvůli dlouhému poločasu to trvá týdny, ne dny. Onemocnění žlučníku a zánět slinivky vyžadují lékařské ošetření.",
+      "en": "Gastrointestinal effects resolve on dose reduction or discontinuation, but because of the long half-life this takes weeks, not days. Gallbladder disease and pancreatitis require medical care."
+    },
+    "note": {
+      "cs": "Frekvence pocházejí z registračních klinických studií, tedy z tisíců sledovaných pacientů. To je v tomto katalogu výjimka — u většiny ostatních látek žádná taková čísla neexistují.",
+      "en": "The frequencies come from registration clinical trials, i.e. thousands of monitored patients. That is an exception in this catalogue — for most other substances no such figures exist."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Osobní nebo rodinná anamnéza medulárního karcinomu štítné žlázy",
+        "en": "Personal or family history of medullary thyroid carcinoma"
+      },
+      {
+        "cs": "Syndrom mnohočetné endokrinní neoplazie typu 2",
+        "en": "Multiple endocrine neoplasia syndrome type 2"
+      },
+      {
+        "cs": "Známá přecitlivělost na léčivou látku",
+        "en": "Known hypersensitivity to the active substance"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Prodělaný zánět slinivky břišní",
+        "en": "Previous pancreatitis"
+      },
+      {
+        "cs": "Těžká gastroparéza",
+        "en": "Severe gastroparesis"
+      },
+      {
+        "cs": "Diabetická retinopatie",
+        "en": "Diabetic retinopathy"
+      },
+      {
+        "cs": "Onemocnění žlučníku",
+        "en": "Gallbladder disease"
+      },
+      {
+        "cs": "Porucha příjmu potravy v anamnéze",
+        "en": "History of an eating disorder"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Těhotenství",
+          "en": "Pregnancy"
+        },
+        "concern": {
+          "cs": "Nedoporučuje se. Úbytek hmotnosti v těhotenství je nežádoucí a data o bezpečnosti pro plod chybí. Kvůli dlouhému poločasu se podávání ukončuje s výrazným předstihem před plánovaným otěhotněním.",
+          "en": "Not recommended. Weight loss in pregnancy is undesirable and fetal safety data are lacking. Because of the long half-life, treatment is stopped well in advance of a planned pregnancy."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Kojení",
+          "en": "Breastfeeding"
+        },
+        "concern": {
+          "cs": "Není známo, zda přechází do mateřského mléka. Podávání se nedoporučuje.",
+          "en": "It is not known whether it passes into breast milk. Use is not recommended."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Porucha příjmu potravy v anamnéze",
+          "en": "History of an eating disorder"
+        },
+        "concern": {
+          "cs": "Silné potlačení chuti k jídlu může zhoršit restriktivní vzorce chování. Vyžaduje odborné vedení.",
+          "en": "Strong appetite suppression may worsen restrictive behaviour patterns. Requires specialist guidance."
+        },
+        "severity": "caution"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Inzulin a deriváty sulfonylurey",
+        "description": {
+          "cs": "Kombinace výrazně zvyšuje riziko hypoglykemie. Dávky těchto léků se obvykle musí snížit, což je rozhodnutí pro lékaře.",
+          "en": "The combination markedly raises the risk of hypoglycaemia. Doses usually need lowering, which is a decision for a physician."
+        },
+        "severity": "high",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Léky užívané ústy s úzkým terapeutickým rozmezím",
+        "description": {
+          "cs": "Zpomalené vyprazdňování žaludku mění rychlost vstřebávání. U léků, kde záleží na přesné hladině, je namístě sledování.",
+          "en": "Delayed gastric emptying alters absorption. For drugs where the exact level matters, monitoring is appropriate."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Vytrvalá silná bolest břicha vyzařující do zad, zvláště se zvracením — podezření na zánět slinivky",
+        "en": "Persistent severe abdominal pain radiating to the back, especially with vomiting — suspected pancreatitis"
+      },
+      {
+        "cs": "Zvracení nebo průjem, které nelze zvládnout a hrozí odvodnění",
+        "en": "Vomiting or diarrhoea that cannot be controlled, with a risk of dehydration"
+      },
+      {
+        "cs": "Zežloutnutí kůže nebo očního bělma, silná bolest pod pravým žeberním obloukem",
+        "en": "Yellowing of the skin or whites of the eyes, severe pain under the right rib margin"
+      },
+      {
+        "cs": "Otok obličeje, jazyka nebo hrdla a dušnost",
+        "en": "Swelling of the face, tongue or throat and shortness of breath"
+      },
+      {
+        "cs": "Náhlé zhoršení zraku",
+        "en": "Sudden worsening of vision"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Hmotnost a obvod pasu",
+        "en": "Weight and waist circumference"
+      },
+      {
+        "cs": "Glykovaný hemoglobin u diabetu",
+        "en": "Glycated haemoglobin in diabetes"
+      },
+      {
+        "cs": "Ledvinné funkce, zvláště po epizodách zvracení nebo průjmu",
+        "en": "Kidney function, especially after episodes of vomiting or diarrhoea"
+      },
+      {
+        "cs": "Příjem bílkovin a udržení svalové hmoty",
+        "en": "Protein intake and maintenance of muscle mass"
+      },
+      {
+        "cs": "Oční vyšetření u diabetiků s retinopatií",
+        "en": "Eye examination in diabetics with retinopathy"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "tirzepatid",
+      "relationship": "avoid",
+      "rationale": {
+        "cs": "Obě látky působí na tentýž receptor pro GLP-1. Podávat je současně neznamená dvojí účinek, ale dvojnásobnou dávku téhož mechanismu — s odpovídajícím nárůstem nevolnosti, zvracení a rizika odvodnění. Žádná studie tuto kombinaci nezkoumala a v žádném registračním dokumentu se nevyskytuje.\n\nKdo chce silnější účinek, má cestu zvýšit dávku jedné látky pod dohledem, ne skládat dvě. Druhá cesta přidává riziko, ne účinnost.",
+        "en": "Both substances act on the same GLP-1 receptor. Giving them together does not mean two effects but a double dose of one mechanism — with a matching rise in nausea, vomiting and dehydration risk. No study has examined this combination and it appears in no registration document.\n\nAnyone wanting a stronger effect has the option of raising the dose of one substance under supervision, not stacking two. The second route adds risk, not efficacy."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Sečtená nevolnost a zvracení z obou látek",
+          "en": "Additive nausea and vomiting from both substances"
+        },
+        {
+          "cs": "Odvodnění a s ním riziko akutního poškození ledvin",
+          "en": "Dehydration and with it a risk of acute kidney injury"
+        },
+        {
+          "cs": "Vyšší riziko hypoglykemie u člověka, který zároveň užívá inzulin nebo deriváty sulfonylurey",
+          "en": "Higher risk of hypoglycaemia in someone also taking insulin or sulfonylureas"
+        },
+        {
+          "cs": "Nemožnost určit, která látka za obtíže může",
+          "en": "Inability to tell which substance is causing the trouble"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "approved_drug",
+    "detail": {
+      "cs": "Registrovaný lék na lékařský předpis. Prodává se pod různými obchodními názvy podle indikace a lékové formy.",
+      "en": "A registered prescription medicine, sold under different brand names by indication and formulation."
+    },
+    "approvedIndications": [
+      {
+        "cs": "Diabetes mellitus 2. typu jako doplněk k dietě a pohybu",
+        "en": "Type 2 diabetes mellitus as an adjunct to diet and exercise"
+      },
+      {
+        "cs": "Obezita nebo nadváha s přidruženým onemocněním",
+        "en": "Obesity or overweight with a weight-related condition"
+      },
+      {
+        "cs": "Snížení srdečně-cévního rizika u dospělých s obezitou a kardiovaskulárním onemocněním",
+        "en": "Reduction of cardiovascular risk in adults with obesity and cardiovascular disease"
+      }
+    ],
+    "approvedIn": [
+      "US",
+      "EU",
+      "UK",
+      "CZ"
+    ],
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice i v Evropské unii registrovaný lék vázaný na lékařský předpis, dostupný v lékárnách. Přípravky se stejnou účinnou látkou nabízené jako prášek k ředění pocházejí z neregulovaného trhu; nejde o registrovaný lék a obsah lahvičky nikdo nezaručuje.",
+      "en": "In Czechia and the European Union a registered prescription-only medicine available in pharmacies. Products with the same active substance offered as powder for reconstitution come from the unregulated market; they are not a registered medicine and nobody guarantees the vial's contents."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 221,
+    "glyph": "metabolic"
+  },
+  "sources": [
+    {
+      "title": "Wilding JPH et al. Once-Weekly Semaglutide in Adults with Overweight or Obesity (STEP 1), NEJM 2021",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33567185/",
+      "type": "pubmed"
+    },
+    {
+      "title": "Lincoff AM et al. Semaglutide and Cardiovascular Outcomes in Obesity without Diabetes (SELECT), NEJM 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37952131/",
+      "type": "pubmed"
+    },
+    {
+      "title": "Wegovy — souhrn údajů o přípravku, Evropská léková agentura",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/wegovy",
+      "type": "regulatory"
+    }
+  ],
+  "lastVerified": "2026-08-21",
+  "contentComplete": true
+}

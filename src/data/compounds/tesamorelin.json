@@ -1,0 +1,537 @@
+{
+  "id": "tesamorelin",
+  "name": "Tesamorelin",
+  "aliases": [
+    "Egrifta",
+    "TH9507",
+    "tesamorelin acetát"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "synthetic_peptide_analog",
+  "classNote": {
+    "cs": "Syntetický analog přirozeného hormonu GHRH o 44 aminokyselinách. Na začátek řetězce je navázána mastná kyselina, která ho chrání před rychlým rozpadem — proto se zde neuvádí jednopísmenná sekvence.",
+    "en": "A synthetic analog of the natural hormone GHRH, 44 amino acids long. A fatty acid is attached to the start of the chain to protect it from rapid breakdown — which is why no single-letter sequence is given here."
+  },
+  "aminoAcidCount": 44,
+  "molecularWeight": 5135.9,
+  "categories": [
+    "gh_axis",
+    "metabolic"
+  ],
+  "primaryCategory": "gh_axis",
+  "history": {
+    "discoveredYear": 2000,
+    "discoveredBy": "Theratechnologies",
+    "originalPurpose": {
+      "cs": "Vyvinut pro pacienty s HIV, u nichž léčba vedla k hromadění tuku v břiše. Šlo o konkrétní zdravotní problém s konkrétní příčinou, ne o omlazování.",
+      "en": "Developed for HIV patients whose treatment caused fat to accumulate in the abdomen. It addressed a specific medical problem with a specific cause, not rejuvenation."
+    },
+    "milestones": [
+      {
+        "year": 2010,
+        "event": {
+          "cs": "Schválen americkou lékovou agenturou pro snížení nadbytečného břišního tuku u pacientů s HIV a lipodystrofií. Je to jediná schválená indikace.",
+          "en": "Approved by the US drug agency to reduce excess abdominal fat in HIV patients with lipodystrophy. This is its only approved indication."
+        }
+      },
+      {
+        "year": 2019,
+        "event": {
+          "cs": "Studie u ztukovatění jater u pacientů s HIV ukázala snížení obsahu tuku v játrech — zájem se tím rozšířil i mimo původní indikaci.",
+          "en": "A study in fatty liver disease in HIV patients showed reduced liver fat content, widening interest beyond the original indication."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Schválený lék v úzké indikaci. Výzkum pokračuje u ztukovatění jater. Mimo schválené použití se prodává na šedém trhu jako prostředek na hubnutí a proti stárnutí, což je použití, které nikdo neověřil.",
+      "en": "An approved drug in a narrow indication. Research continues in fatty liver disease. Outside approved use it is sold on the grey market as a weight-loss and anti-ageing agent — a use nobody has validated."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeHours": 0.4,
+    "halfLifeRange": "přibližně 26 minut u zdravých dospělých",
+    "halfLifeSource": "manufacturer_label",
+    "halfLifeSourceCitation": "Souhrn údajů o přípravku Egrifta (FDA)",
+    "halfLifeNote": {
+      "cs": "Poločas je velmi krátký, v řádu desítek minut. To ale neznamená krátké působení: tesamorelin nepůsobí sám, jen spouští výdej vlastního růstového hormonu z podvěsku mozkového. Odezní tedy rychle, ale následek — vyplavená dávka růstového hormonu — trvá déle.\n\nProto se podává jednou denně večer: napodobuje se tím přirozený noční vrchol výdeje růstového hormonu.",
+      "en": "The half-life is very short, on the order of tens of minutes. That does not mean short action: tesamorelin does not act by itself, it only triggers release of the body's own growth hormone from the pituitary. It clears quickly, but the consequence — the released growth hormone — lasts longer.\n\nThis is why it is given once daily in the evening: it mimics the natural nocturnal peak of growth hormone release."
+    },
+    "metabolism": {
+      "cs": "Rozkládá se štěpením peptidové kostry jako běžná bílkovina.",
+      "en": "Broken down by cleavage of the peptide backbone like an ordinary protein."
+    }
+  },
+  "evidence": {
+    "grade": "A",
+    "summary": {
+      "cs": "V rámci své schválené indikace dobře doložený lék: randomizované studie s placebem, posouzení lékovou agenturou, změřené frekvence nežádoucích účinků. Doloženo je snížení nadbytečného břišního tuku u pacientů s HIV a lipodystrofií.\n\nDůležité je ale, na koho se ty důkazy vztahují. Studie probíhaly u lidí s konkrétním onemocněním a konkrétní příčinou hromadění tuku. Že by látka fungovala stejně u zdravého člověka, který chce zhubnout nebo zpomalit stárnutí, doloženo není — a právě k tomu se na šedém trhu prodává.",
+      "en": "Within its approved indication a well-documented drug: randomised placebo-controlled trials, drug agency assessment, measured adverse effect frequencies. What is documented is a reduction of excess abdominal fat in HIV patients with lipodystrophy.\n\nWhat matters is who that evidence applies to. The trials were run in people with a specific disease and a specific cause of fat accumulation. That the substance would work the same way in a healthy person wanting to lose weight or slow ageing is not documented — and that is exactly what it is sold for on the grey market."
+    },
+    "humanTrialCount": 6,
+    "largestHumanTrialN": 816,
+    "findings": [
+      {
+        "claim": {
+          "cs": "U pacientů s HIV a nadbytečným břišním tukem snížilo denní podávání po dobu 26 týdnů množství viscerálního tuku oproti placebu.",
+          "en": "In HIV patients with excess abdominal fat, daily administration for 26 weeks reduced visceral fat compared with placebo."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "participantCount": 816,
+        "durationWeeks": 26,
+        "outcome": "positive",
+        "citation": "Registrační studie fáze 3 pro indikaci HIV lipodystrofie, podklad schválení FDA 2010."
+      },
+      {
+        "claim": {
+          "cs": "Po vysazení se nahromaděný břišní tuk vrací. Účinek je vázaný na pokračující podávání.",
+          "en": "After discontinuation the abdominal fat returns. The effect depends on continued administration."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "mixed",
+        "citation": "Prodloužená fáze registračních studií."
+      },
+      {
+        "claim": {
+          "cs": "U pacientů s HIV a ztukovatěním jater snížilo podávání obsah tuku v játrech.",
+          "en": "In HIV patients with fatty liver disease, treatment reduced liver fat content."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "positive",
+        "citation": "Studie tesamorelinu u jaterní steatózy u HIV, 2019."
+      }
+    ],
+    "replicationStatus": "independently_replicated"
+  },
+  "risk": {
+    "tier": "R2",
+    "reasons": [
+      {
+        "cs": "Humánní bezpečnostní data existují a jsou dobrá — ale platí pro schválenou indikaci a sledovanou populaci pacientů s HIV.",
+        "en": "Human safety data exist and are good — but they apply to the approved indication and a monitored population of HIV patients."
+      },
+      {
+        "cs": "Použití, kvůli kterému se látka kupuje na šedém trhu (hubnutí, omlazení u zdravých lidí), nebylo zkoumáno vůbec.",
+        "en": "The use it is bought for on the grey market (weight loss, rejuvenation in healthy people) has not been studied at all."
+      },
+      {
+        "cs": "Zvyšuje hladinu růstového hormonu a IGF-1, což s sebou nese známá rizika: zhoršení citlivosti na inzulin, otoky, bolesti kloubů.",
+        "en": "It raises growth hormone and IGF-1 levels, which carries known risks: worsened insulin sensitivity, swelling, joint pain."
+      },
+      {
+        "cs": "Dlouhodobé podávání u zdravého člověka nikdo nesledoval.",
+        "en": "Nobody has monitored long-term use in a healthy person."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Zhoršení kompenzace cukrovky a vznik poruchy glukózové tolerance",
+        "en": "Worsening of diabetes control and development of impaired glucose tolerance"
+      },
+      {
+        "cs": "Alergické reakce včetně závažných",
+        "en": "Allergic reactions, including severe ones"
+      },
+      {
+        "cs": "Otoky a syndrom karpálního tunelu při vyšší hladině růstového hormonu",
+        "en": "Swelling and carpal tunnel syndrome at higher growth hormone levels"
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Zvýšená hladina IGF-1 je teoretickým rizikem u člověka s nepoznaným nádorem, protože IGF-1 podporuje buněčné dělení.",
+        "en": "Raised IGF-1 is a theoretical risk in someone with an undetected tumour, because IGF-1 promotes cell division."
+      },
+      {
+        "cs": "Stimulace vlastního výdeje růstového hormonu má strop — na rozdíl od podání hormonu zvenčí. To je bezpečnostní výhoda, ale zároveň důvod, proč očekávání založená na podávání růstového hormonu neplatí.",
+        "en": "Stimulating the body's own growth hormone release has a ceiling — unlike giving the hormone from outside. That is a safety advantage, but also why expectations based on growth hormone administration do not carry over."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Napodobuje hormon GHRH, kterým hypotalamus říká podvěsku mozkovému, aby vyplavil růstový hormon. Tesamorelin tedy sám žádný hormon nedodává — jen stiskne spínač, který v těle už je.\n\nTo má důsledek, který se často přehlíží: výdej zůstává pod kontrolou zpětné vazby. Když hladina růstového hormonu stoupne, tělo si samo přibrzdí. Proto se s tesamorelinem nedá dosáhnout takových hladin jako s podáním růstového hormonu zvenčí — a proto je také bezpečnější.",
+    "en": "It mimics GHRH, the hormone by which the hypothalamus tells the pituitary to release growth hormone. Tesamorelin therefore supplies no hormone itself — it only presses a switch the body already has.\n\nThis has an often-overlooked consequence: release stays under feedback control. When growth hormone rises, the body throttles itself. So tesamorelin cannot reach the levels achievable by giving growth hormone from outside — and that is also why it is safer."
+  },
+  "mechanismSimple": {
+    "cs": "Řekne podvěsku mozkovému, aby vyplavil vlastní růstový hormon. Nedodává hormon zvenčí, jen zapne přepínač, který v těle už je — takže tělo si může říct dost, když je toho moc.",
+    "en": "It tells the pituitary to release the body's own growth hormone. It supplies no hormone from outside, only flips a switch already present — so the body can say enough when there is too much."
+  },
+  "claimedUses": [
+    {
+      "cs": "Snížení nadbytečného břišního tuku u pacientů s HIV a lipodystrofií",
+      "en": "Reduction of excess abdominal fat in HIV patients with lipodystrophy"
+    },
+    {
+      "cs": "Ztukovatění jater",
+      "en": "Fatty liver disease"
+    },
+    {
+      "cs": "Hubnutí u zdravých lidí",
+      "en": "Weight loss in healthy people"
+    },
+    {
+      "cs": "Zpomalení stárnutí a zlepšení kvality spánku",
+      "en": "Slowing ageing and improving sleep quality"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Snížení objemu viscerálního tuku u pacientů s HIV a lipodystrofií",
+      "en": "Reduced visceral fat volume in HIV patients with lipodystrophy"
+    },
+    {
+      "cs": "Zvýšení hladiny IGF-1",
+      "en": "Increased IGF-1 levels"
+    },
+    {
+      "cs": "Snížení obsahu tuku v játrech u sledované populace",
+      "en": "Reduced liver fat content in the studied population"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Funguje na hubnutí i u zdravých lidí — je to přece schválený lék na břišní tuk.",
+        "en": "It works for weight loss in healthy people too — after all it's an approved drug for belly fat."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Schválení se vztahuje k pacientům s HIV a lipodystrofií, tedy k hromadění tuku s konkrétní příčinou danou léčbou. U zdravého člověka s běžnou nadváhou žádná studie neproběhla. Přenášet výsledek z jedné populace na druhou je krok, který registrační dokument výslovně nedělá.",
+        "en": "Approval covers HIV patients with lipodystrophy — fat accumulation with a specific cause tied to their treatment. No trial has been run in a healthy person with ordinary excess weight. Carrying a result from one population to another is a step the registration document explicitly does not take."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Je to bezpečnější varianta růstového hormonu se stejným účinkem.",
+        "en": "It's a safer version of growth hormone with the same effect."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Bezpečnější pravděpodobně ano — výdej zůstává pod kontrolou zpětné vazby, takže hladiny nemohou vystoupat libovolně vysoko. Stejný účinek ale ne, a to ze stejného důvodu. Nižší dosažitelné hladiny znamenají i menší účinek, ne jen menší riziko.",
+        "en": "Safer probably yes — release stays under feedback control, so levels cannot climb arbitrarily high. The same effect, no, and for the same reason. Lower achievable levels mean a smaller effect, not just lower risk."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "approved_label",
+    "route": [
+      "subcutaneous"
+    ],
+    "unit": "mg",
+    "maintenanceDose": "2 mg jednou denně (registrační dávka pro schválenou indikaci)",
+    "frequency": "jednou denně, večer",
+    "timing": {
+      "cs": "Podává se večer, aby se napodobil přirozený noční vrchol výdeje růstového hormonu.",
+      "en": "Given in the evening to mimic the natural nocturnal peak of growth hormone release."
+    },
+    "notes": {
+      "cs": "Uvedená dávka pochází z registračního dokumentu pro léčbu lipodystrofie u pacientů s HIV a předpokládá lékařský dohled s pravidelnou kontrolou hladiny cukru a IGF-1. Pro použití mimo tuto indikaci — hubnutí nebo omlazování u zdravého člověka — žádné ověřené dávkování neexistuje.",
+      "en": "The dose given comes from the registration document for HIV lipodystrophy and assumes medical supervision with regular monitoring of blood sugar and IGF-1. For use outside that indication — weight loss or rejuvenation in a healthy person — no validated dosing exists."
+    }
+  },
+  "cycling": {
+    "notes": {
+      "cs": "V registrační indikaci se necykluje, podává se souvisle, protože po vysazení se tuk vrací. Schémata s pauzami pocházejí z komunitní praxe a nikdo je neporovnal.",
+      "en": "In the registered indication it is not cycled but given continuously, because the fat returns after stopping. Schemes with breaks come from community practice and nobody has compared them."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      2,
+      5,
+      10,
+      20
+    ],
+    "diluent": "sterilní voda pro injekci (registrovaný přípravek se dodává s vlastním rozpouštědlem)",
+    "storageLyophilized": {
+      "cs": "Registrovaný přípravek se skladuje podle pokynů výrobce; některé formy vyžadují chladničku. Přípravek z neregulovaného zdroje nemá zaručený obsah ani způsob skladování cestou k vám.",
+      "en": "The registered product is stored per the manufacturer's instructions; some forms require refrigeration. Product from an unregulated source has neither guaranteed contents nor a known storage history."
+    },
+    "storageReconstituted": {
+      "cs": "Po naředění se registrovaný přípravek podává bezprostředně. Delší skladování naředěného roztoku není v registračním dokumentu podloženo.",
+      "en": "After reconstitution the registered product is given immediately. Longer storage of the reconstituted solution is not supported by the registration document."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Registrovaná forma se ředí sterilní vodou dodanou v balení, ne bakteriostatickou vodou. To je rozdíl oproti většině peptidů z šedého trhu.",
+      "en": "The registered form is reconstituted with sterile water supplied in the package, not bacteriostatic water. That differs from most grey-market peptides."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [
+      {
+        "cs": "Reakce v místě vpichu — zarudnutí, svědění, bolest",
+        "en": "Injection site reactions — redness, itching, pain"
+      },
+      {
+        "cs": "Bolest kloubů",
+        "en": "Joint pain"
+      },
+      {
+        "cs": "Bolest svalů",
+        "en": "Muscle pain"
+      }
+    ],
+    "common": [
+      {
+        "cs": "Otoky rukou a nohou",
+        "en": "Swelling of hands and feet"
+      },
+      {
+        "cs": "Brnění nebo necitlivost v prstech",
+        "en": "Tingling or numbness in the fingers"
+      },
+      {
+        "cs": "Bolest hlavy",
+        "en": "Headache"
+      },
+      {
+        "cs": "Nevolnost",
+        "en": "Nausea"
+      },
+      {
+        "cs": "Zvýšení hladiny cukru v krvi",
+        "en": "Increased blood sugar"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Syndrom karpálního tunelu",
+        "en": "Carpal tunnel syndrome"
+      },
+      {
+        "cs": "Vznik poruchy glukózové tolerance nebo cukrovky",
+        "en": "Onset of impaired glucose tolerance or diabetes"
+      }
+    ],
+    "serious": [
+      {
+        "cs": "Závažná alergická reakce",
+        "en": "Severe allergic reaction"
+      },
+      {
+        "cs": "Výrazné zhoršení kompenzace cukrovky",
+        "en": "Marked worsening of diabetes control"
+      }
+    ],
+    "frequencyDataSource": "clinical_trials",
+    "onsetTiming": {
+      "cs": "Otoky a bolesti kloubů se objevují nejčastěji v prvních týdnech a s časem obvykle slábnou.",
+      "en": "Swelling and joint pain appear most often in the first weeks and usually ease with time."
+    },
+    "reversibility": {
+      "cs": "Otoky a bolesti kloubů odezní po vysazení. Zhoršení glukózové tolerance nemusí být plně vratné a vyžaduje sledování.",
+      "en": "Swelling and joint pain resolve after stopping. Worsened glucose tolerance may not fully reverse and requires monitoring."
+    },
+    "note": {
+      "cs": "Frekvence pocházejí z registračních studií u pacientů s HIV a lipodystrofií. Na zdravého člověka užívajícího látku mimo tuto indikaci se nevztahují — tam žádná měřená data nejsou.",
+      "en": "The frequencies come from registration trials in HIV patients with lipodystrophy. They do not apply to a healthy person using the substance outside that indication — no measured data exist there."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Aktivní nádorové onemocnění",
+        "en": "Active malignancy"
+      },
+      {
+        "cs": "Porucha funkce podvěsku mozkového po operaci, ozáření nebo úrazu hlavy",
+        "en": "Pituitary dysfunction after surgery, irradiation or head trauma"
+      },
+      {
+        "cs": "Těhotenství",
+        "en": "Pregnancy"
+      },
+      {
+        "cs": "Známá přecitlivělost na léčivou látku nebo na mannitol",
+        "en": "Known hypersensitivity to the active substance or to mannitol"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Cukrovka nebo porucha glukózové tolerance",
+        "en": "Diabetes or impaired glucose tolerance"
+      },
+      {
+        "cs": "Nádor v anamnéze",
+        "en": "History of cancer"
+      },
+      {
+        "cs": "Diabetická retinopatie",
+        "en": "Diabetic retinopathy"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Těhotenství",
+          "en": "Pregnancy"
+        },
+        "concern": {
+          "cs": "Kontraindikováno. Úbytek tuku ani zásah do růstové osy nejsou v těhotenství žádoucí.",
+          "en": "Contraindicated. Neither fat loss nor interference with the growth axis is desirable in pregnancy."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Onkologická anamnéza",
+          "en": "History of cancer"
+        },
+        "concern": {
+          "cs": "Zvyšuje hladinu IGF-1, který podporuje buněčné dělení. U aktivního nádoru je podávání kontraindikováno, u nádoru v anamnéze vyžaduje rozvahu lékaře.",
+          "en": "It raises IGF-1, which promotes cell division. With active cancer it is contraindicated; with a cancer history it requires a physician's judgement."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Mladiství",
+          "en": "Adolescents"
+        },
+        "concern": {
+          "cs": "Není určeno pro nedospělé. Zásah do růstové osy před uzavřením růstových štěrbin má jiné důsledky než u dospělého.",
+          "en": "Not intended for minors. Interfering with the growth axis before the growth plates close has different consequences than in an adult."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Léky na cukrovku",
+        "description": {
+          "cs": "Zvýšení hladiny růstového hormonu zhoršuje citlivost na inzulin, takže může být potřeba upravit dávky antidiabetik.",
+          "en": "Raised growth hormone worsens insulin sensitivity, so doses of diabetes medicines may need adjusting."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Kortikosteroidy",
+        "description": {
+          "cs": "Změna hladiny růstového hormonu ovlivňuje přeměnu kortizolu v těle. U člověka na náhradě kortikosteroidy může být potřeba dávku upravit.",
+          "en": "Changing growth hormone levels affects cortisol conversion in the body. Someone on corticosteroid replacement may need a dose adjustment."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Vyrážka, otok obličeje nebo hrdla, dušnost — možná alergická reakce",
+        "en": "Rash, swelling of the face or throat, shortness of breath — possible allergic reaction"
+      },
+      {
+        "cs": "Výrazná žízeň, časté močení a únava — možné zhoršení glukózové tolerance",
+        "en": "Marked thirst, frequent urination and fatigue — possible worsening of glucose tolerance"
+      },
+      {
+        "cs": "Vytrvalé brnění a slabost v rukou",
+        "en": "Persistent tingling and weakness in the hands"
+      },
+      {
+        "cs": "Silné otoky, které neustupují",
+        "en": "Severe swelling that does not subside"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Hladina cukru nalačno a glykovaný hemoglobin",
+        "en": "Fasting blood sugar and glycated haemoglobin"
+      },
+      {
+        "cs": "IGF-1",
+        "en": "IGF-1"
+      },
+      {
+        "cs": "Obvod pasu",
+        "en": "Waist circumference"
+      },
+      {
+        "cs": "Otoky a příznaky útlaku nervů v zápěstí",
+        "en": "Swelling and signs of nerve compression in the wrist"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "mk-677",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Obě látky vedou ke zvýšení výdeje růstového hormonu, jen jinou cestou — tesamorelin přes receptor pro GHRH, MK-677 přes receptor pro ghrelin. Komunitní praxe je proto ráda kombinuje s odůvodněním, že se doplňují.\n\nVýsledkem je ale hlavně součet stejných nežádoucích účinků: otoky, bolesti kloubů a zhoršená citlivost na inzulin přicházejí od obou. Humánní studie kombinace neexistuje a přínos, který by ospravedlnil zdvojení rizika, doložený není.",
+        "en": "Both substances raise growth hormone release, just by different routes — tesamorelin through the GHRH receptor, MK-677 through the ghrelin receptor. Community practice therefore likes to combine them, arguing they complement each other.\n\nWhat mainly results is a sum of the same adverse effects: swelling, joint pain and worsened insulin sensitivity come from both. No human study of the combination exists and no benefit justifying the doubled risk is documented."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Sečtené zhoršení citlivosti na inzulin z obou látek",
+          "en": "Additive worsening of insulin sensitivity from both substances"
+        },
+        {
+          "cs": "Výraznější otoky a bolesti kloubů",
+          "en": "More pronounced swelling and joint pain"
+        },
+        {
+          "cs": "Vyšší hladina IGF-1, než jaké kterákoli látka dosáhne sama",
+          "en": "Higher IGF-1 than either substance reaches on its own"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "approved_drug",
+    "detail": {
+      "cs": "Registrovaný lék na lékařský předpis v jediné úzké indikaci. Vše ostatní, k čemu se používá, je mimo schválené použití.",
+      "en": "A registered prescription medicine in a single narrow indication. Everything else it is used for is off-label."
+    },
+    "approvedIndications": [
+      {
+        "cs": "Snížení nadbytečného viscerálního tuku u dospělých s HIV a lipodystrofií",
+        "en": "Reduction of excess visceral fat in adults with HIV and lipodystrophy"
+      }
+    ],
+    "approvedIn": [
+      "US"
+    ],
+    "wadaProhibited": true,
+    "wadaCategory": "S2 — peptidové hormony, růstové faktory a příbuzné látky",
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V Evropské unii není registrován; schválení má v USA. V České republice tedy nejde o dostupný registrovaný přípravek. Nabídky na šedém trhu se schválené indikace ani registrované jakosti netýkají.",
+      "en": "Not registered in the European Union; it holds approval in the US. In Czechia it is therefore not an available registered product. Grey-market offerings relate neither to the approved indication nor to registered quality."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 213,
+    "glyph": "gh_axis"
+  },
+  "sources": [
+    {
+      "title": "Egrifta — informace o přípravku, FDA",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=022505",
+      "type": "regulatory"
+    },
+    {
+      "title": "Přehled publikací k tesamorelinu na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=tesamorelin",
+      "type": "pubmed"
+    },
+    {
+      "title": "WADA — seznam zakázaných látek",
+      "url": "https://www.wada-ama.org/en/prohibited-list",
+      "type": "regulatory"
+    }
+  ],
+  "lastVerified": "2026-08-21",
+  "contentComplete": true
+}
