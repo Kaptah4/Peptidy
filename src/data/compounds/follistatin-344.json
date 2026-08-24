@@ -1,0 +1,545 @@
+{
+  "id": "follistatin-344",
+  "name": "Follistatin 344",
+  "aliases": [
+    "FS-344",
+    "follistatin",
+    "FST"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "fusion_protein",
+  "classNote": {
+    "cs": "Není to peptid v běžném smyslu, ale plnohodnotná bílkovina o 344 aminokyselinách — řádově větší než cokoli jiného v tomhle katalogu kromě růstového hormonu.\n\nTo má praktický důsledek, který se v nabídkách nezmiňuje: velká bílkovina se vyrábí složitě, draho a musí být správně poskládaná, aby fungovala. Peptid o deseti aminokyselinách se dá syntetizovat chemicky; bílkovinu téhle velikosti musí vyrobit živé buňky a pak ji někdo musí vyčistit.",
+    "en": "This is not a peptide in the ordinary sense but a full protein of 344 amino acids — an order of magnitude larger than anything else in this catalogue except growth hormone.\n\nThat has a practical consequence not mentioned in listings: a large protein is difficult and expensive to make and must be folded correctly to work. A ten-amino-acid peptide can be synthesised chemically; a protein this size must be made by living cells and then purified by someone."
+  },
+  "aminoAcidCount": 344,
+  "molecularWeight": 38000,
+  "categories": [
+    "muscle"
+  ],
+  "primaryCategory": "muscle",
+  "history": {
+    "discoveredYear": 1987,
+    "discoveredBy": "výzkum reprodukčních hormonů",
+    "originalPurpose": {
+      "cs": "Objeven jako bílkovina, která tlumí uvolňování folikuly stimulujícího hormonu, tedy v souvislosti s reprodukcí, ne se svaly. Souvislost se svalovou hmotou se ukázala až o desetiletí později, když se zjistilo, že follistatin blokuje myostatin.",
+      "en": "Discovered as a protein that suppresses follicle-stimulating hormone release: in a reproductive context, not a muscular one. The link to muscle mass emerged a decade later, when follistatin was found to block myostatin."
+    },
+    "milestones": [
+      {
+        "year": 1997,
+        "event": {
+          "cs": "Objeven myostatin — bílkovina, která růst svalu brzdí. Myši, kterým chybí, mají zhruba dvojnásobek svalové hmoty. Tenhle objev otevřel celý obor.",
+          "en": "Myostatin was discovered: a protein that restrains muscle growth. Mice lacking it have roughly twice the muscle mass. That discovery opened the whole field."
+        }
+      },
+      {
+        "year": 2009,
+        "event": {
+          "cs": "Zahájeny první pokusy s genovou terapií, při které se do svalu vpraví gen pro follistatin. Šlo o pacienty se svalovou dystrofií a byly to velmi malé studie.",
+          "en": "First gene therapy attempts began, delivering the follistatin gene into muscle. They involved patients with muscular dystrophy and were very small studies."
+        }
+      },
+      {
+        "year": 2014,
+        "event": {
+          "cs": "Farmaceutické firmy testují protilátky blokující myostatin u svalových onemocnění a u stárnutí. Přinesly zjištění, které celý obor přeorientovalo.",
+          "en": "Pharmaceutical companies test myostatin-blocking antibodies in muscle diseases and in ageing. They produced a finding that reoriented the whole field."
+        }
+      },
+      {
+        "year": 2020,
+        "event": {
+          "cs": "Souhrn výsledků: blokáda myostatinu u lidí spolehlivě zvyšuje svalovou hmotu, ale nezlepšuje sílu ani schopnost pohybu. Několik programů bylo z tohohle důvodu ukončeno.",
+          "en": "The results were summed up: blocking myostatin in humans reliably increases muscle mass but does not improve strength or mobility. Several programmes were terminated for that reason."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Follistatin jako injekční bílkovina není a nikdy nebyl předmětem klinického vývoje. Zkoumala se genová terapie, tedy vpravení genu do svalu, což je něco úplně jiného.\n\nCelý obor blokády myostatinu se mezitím posunul jinam: zjištění, že sval přibývá bez odpovídajícího nárůstu síly, vedlo k opuštění představy o léku na svalovou slabost. Zájem se přesunul k zachování svalu při rychlém hubnutí, kde jde o jiný cíl.",
+      "en": "Follistatin as an injectable protein is not and never was the subject of clinical development. What was studied was gene therapy — delivering the gene into muscle, which is something entirely different.\n\nThe whole myostatin-blocking field has meanwhile moved on: the finding that muscle grows without a matching gain in strength led to abandoning the idea of a drug for muscle weakness. Interest shifted to preserving muscle during rapid weight loss, a different goal."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeSource": "unknown",
+    "halfLifeNote": {
+      "cs": "Pro injekčně podávaný follistatin u lidí není publikovaná žádná farmakokinetická studie. Neví se, jak rychle mizí z krve, kolik se ho dostane do svalu ani jak dlouho tam působí.\n\nU bílkoviny téhle velikosti se dá čekat, že se z oběhu ztrácí rychle a do svalové tkáně se dostává obtížně. Právě proto se ve výzkumu volila genová terapie: místo aby se bílkovina podávala zvenčí, vpraví se do svalu gen, který si ji vyrábí sám a na místě.\n\nTo je zásadní rozdíl, který se v nabídkách stírá. Studie, na které se prodejci odvolávají, nepoužívaly injekci follistatinu — používaly jinou technologii s jiným principem.\n\nProto se u téhle látky nezobrazuje graf hladiny v čase.",
+      "en": "No pharmacokinetic study of injected follistatin in humans is published. It is unknown how fast it clears from the blood, how much reaches muscle, or how long it acts there.\n\nFor a protein this size one would expect rapid clearance from the circulation and difficult access to muscle tissue. That is precisely why research chose gene therapy: instead of giving the protein from outside, the gene is delivered into muscle, which then makes it on site.\n\nThat is a fundamental difference blurred in listings. The studies sellers cite did not use follistatin injections — they used a different technology on a different principle.\n\nThis is why no concentration-over-time chart is shown for this substance."
+    },
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje. Bílkovina o 344 aminokyselinách se v žaludku rozloží stejně jako maso.",
+      "en": "It does not work by mouth. A 344-amino-acid protein is broken down in the stomach just like meat."
+    },
+    "metabolism": {
+      "cs": "Rozkládá se jako běžná bílkovina. U molekuly téhle velikosti hraje roli i to, že se proti ní mohou vytvořit protilátky.",
+      "en": "Broken down like an ordinary protein. For a molecule this size, antibody formation against it is also a factor."
+    }
+  },
+  "evidence": {
+    "grade": "E",
+    "summary": {
+      "cs": "U follistatinu je potřeba rozlišit tři věci, které se v nabídkách slévají do jedné.\n\nZa prvé, základní biologie: že myostatin brzdí růst svalu a že jeho vyřazení vede k obrovskému nárůstu svalové hmoty, je doloženo dokonale: u myší, u skotu a u několika vzácných lidských mutací. To není sporné.\n\nZa druhé, blokáda myostatinu u lidí: farmaceutické firmy vyzkoušely protilátky u svalových onemocnění, u stárnutí a u dalších stavů. Výsledek byl napříč programy stejný a je to nejdůležitější informace v celém tomhle záznamu — svalová hmota přibyla, ale síla a schopnost pohybu se nezlepšily.\n\nZa třetí, injekční follistatin: neexistuje ani jedna studie. Ani u lidí, ani u zvířat. Výzkum, na který se prodejci odvolávají, používal genovou terapii, tedy vpravení genu do svalu, což je jiná technologie s jiným principem a jinými riziky.\n\nHodnocení „E\" tedy nevyjadřuje, že myostatin není důležitý. Vyjadřuje, že pro látku prodávanou pod tímhle jménem neexistují žádná data.",
+      "en": "With follistatin three things must be distinguished that listings merge into one.\n\nFirst, the basic biology: that myostatin restrains muscle growth and that removing it produces an enormous gain in muscle mass is documented perfectly: in mice, in cattle and in a few rare human mutations. That is not disputed.\n\nSecond, blocking myostatin in humans: pharmaceutical companies tested antibodies in muscle diseases, in ageing and other conditions. The result was the same across programmes and is the most important information in this entry, muscle mass increased, but strength and mobility did not improve.\n\nThird, injectable follistatin: not a single study exists. Not in humans, not in animals. The research sellers cite used gene therapy — delivering the gene into muscle, a different technology with a different principle and different risks.\n\nThe grade \"E\" therefore does not say myostatin is unimportant. It says that for the substance sold under this name there are no data at all."
+    },
+    "humanTrialCount": 5,
+    "findings": [
+      {
+        "claim": {
+          "cs": "Myši s vyřazeným myostatinem mají zhruba dvojnásobek svalové hmoty; totéž je popsáno u některých plemen skotu a u vzácných lidských mutací.",
+          "en": "Mice with myostatin knocked out have roughly twice the muscle mass; the same is described in some cattle breeds and in rare human mutations."
+        },
+        "species": "mouse",
+        "studyType": "animal",
+        "outcome": "positive",
+        "citation": "Původní práce o myostatinu a svalové hmotě, 1997."
+      },
+      {
+        "claim": {
+          "cs": "U lidí zvýšila blokáda myostatinu protilátkou svalovou hmotu, ale nevedla ke zlepšení svalové síly ani schopnosti pohybu.",
+          "en": "In humans, blocking myostatin with an antibody increased muscle mass but did not improve muscle strength or mobility."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "mixed",
+        "citation": "Klinické programy protilátek proti myostatinu u svalových onemocnění a sarkopenie."
+      },
+      {
+        "claim": {
+          "cs": "Genová terapie vpravující gen pro follistatin do svalu byla u malého počtu pacientů se svalovou dystrofií snášena a naznačila zlepšení chůze; šlo o otevřené studie bez kontrolní skupiny.",
+          "en": "Gene therapy delivering the follistatin gene into muscle was tolerated in a small number of muscular dystrophy patients and suggested improved walking; these were open-label studies without a control group."
+        },
+        "species": "human",
+        "studyType": "open_label",
+        "outcome": "mixed",
+        "citation": "Studie genové terapie AAV-follistatin u svalových dystrofií."
+      },
+      {
+        "claim": {
+          "cs": "Follistatin neblokuje jen myostatin, ale i aktivin — bílkovinu zapojenou do reprodukce, hojení a regulace růstu buněk.",
+          "en": "Follistatin blocks not only myostatin but also activin, a protein involved in reproduction, healing and regulating cell growth."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "negative",
+        "citation": "Práce k vazebné specificitě follistatinu."
+      },
+      {
+        "claim": {
+          "cs": "Pro injekční podávání rekombinantního follistatinu u lidí nebyla publikována žádná studie.",
+          "en": "For injected recombinant follistatin in humans, no study has been published."
+        },
+        "species": "human",
+        "studyType": "review",
+        "outcome": "negative",
+        "citation": "Rešerše publikované literatury k follistatinu."
+      }
+    ],
+    "replicationStatus": "not_replicated"
+  },
+  "risk": {
+    "tier": "R4",
+    "reasons": [
+      {
+        "cs": "Follistatin neblokuje jen myostatin. Váže i aktivin, který se podílí na regulaci reprodukce, na hojení a, což je podstatné — na potlačování růstu buněk v některých tkáních.",
+        "en": "Follistatin does not block only myostatin. It also binds activin, which helps regulate reproduction, healing and, importantly — the suppression of cell growth in some tissues."
+      },
+      {
+        "cs": "Aktivin má v některých tkáních roli brzdy nádorového růstu. Jeho dlouhodobé blokování u zdravého člověka nikdo nezkoumal a je to nejzávažnější teoretická obava celého záznamu.",
+        "en": "In some tissues activin acts as a brake on tumour growth. Blocking it long-term in a healthy person has not been studied and is the gravest theoretical concern in this entry."
+      },
+      {
+        "cs": "Pro injekční podávání neexistují žádná bezpečnostní data u lidí ani u zvířat.",
+        "en": "For injected administration there are no safety data in humans or animals."
+      },
+      {
+        "cs": "Jde o velkou bílkovinu vyráběnou v buňkách. Prodávaný produkt může obsahovat zbytky buněčného materiálu a nesprávně poskládanou bílkovinu — obojí může vyvolat imunitní reakci.",
+        "en": "It is a large protein produced in cells. The product sold may contain residual cellular material and misfolded protein — both of which can provoke an immune reaction."
+      },
+      {
+        "cs": "Blokáda myostatinu u lidí zvyšuje svalovou hmotu, aniž by se zvýšila síla. Sval, který přibude bez odpovídajícího zpevnění šlach a kloubů, je sám o sobě rizikový faktor pro poranění.",
+        "en": "Blocking myostatin in humans increases muscle mass without increasing strength. Muscle gained without matching strengthening of tendons and joints is itself a risk factor for injury."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Imunitní reakce proti podávané bílkovině",
+        "en": "Immune reaction against the administered protein"
+      },
+      {
+        "cs": "Ve studiích genové terapie byly hlášeny reakce související s podáním virového nosiče, což je riziko jiné technologie, ne injekční bílkoviny",
+        "en": "In gene therapy studies, reactions related to the viral vector were reported, a risk of a different technology, not of an injected protein"
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Blokáda aktivinu je nejvážnější obava. Aktivin patří do stejné rodiny bílkovin jako TGF-beta a v některých tkáních brzdí dělení buněk. Odstranit tuhle brzdu u člověka, který nemá důvod ji odstraňovat, je zásah s nepředvídatelnými následky.",
+        "en": "Blocking activin is the gravest concern. Activin belongs to the same protein family as TGF-beta and in some tissues restrains cell division. Removing that brake in someone with no reason to remove it is an intervention with unpredictable consequences."
+      },
+      {
+        "cs": "Aktivin má roli i v reprodukci — podílí se na regulaci folikuly stimulujícího hormonu. Follistatin byl objeven právě kvůli tomuhle působení a jeho vliv na plodnost není u dlouhodobého podávání znám.",
+        "en": "Activin also has a role in reproduction — helping regulate follicle-stimulating hormone. Follistatin was discovered precisely for that action, and its effect on fertility with long-term use is unknown."
+      },
+      {
+        "cs": "Rychlý přírůstek svalové hmoty bez odpovídajícího přizpůsobení šlach, vazů a kloubů zvyšuje riziko jejich poranění. U blokády myostatinu je tohle riziko obzvlášť namístě, protože sval přibývá jinou cestou než tréninkem.",
+        "en": "Rapid muscle gain without matching adaptation of tendons, ligaments and joints raises the risk of injuring them. With myostatin blockade this concern is particularly apt, because the muscle is gained by a route other than training."
+      },
+      {
+        "cs": "U velké bílkoviny hrozí tvorba protilátek. Kdyby se vytvořily protilátky proti podávanému follistatinu, mohly by teoreticky napadat i vlastní follistatin v těle.",
+        "en": "With a large protein, antibody formation is a risk. If antibodies formed against the administered follistatin, they could in theory attack the body's own follistatin too."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Sval má vestavěnou brzdu. Bílkovina jménem myostatin dává svalovým buňkám pokyn, aby nerostly nad určitou míru: je to způsob, jak tělo hlídá, aby si nevybudovalo víc svalu, než uživí.\n\nFollistatin je přirozený vypínač téhle brzdy. Naváže se na myostatin a znemožní mu působit, takže sval může růst dál.\n\nZ toho plyne představa, která je za veškerým zájmem: vyřadit brzdu a nechat sval růst. U myší to funguje spektakulárně a u několika lidí s vzácnou vrozenou mutací také.\n\nDvě věci ale tuhle úvahu podstatně komplikují.\n\nPrvní zjistily klinické studie s protilátkami proti myostatinu. Sval přibyl, ale síla ne. Ukázalo se, že hmota svalu a jeho funkčnost nejsou totéž, přibývá tkáň, která není propojená a natrénovaná tak, aby se dala použít.\n\nDruhá je v tom, co follistatin blokuje kromě myostatinu. Váže i aktivin, bílkovinu zapojenou do reprodukce, hojení a hlídání buněčného dělení. Follistatin tedy není přesný vypínač jedné brzdy — vypíná jich několik, a u té druhé není zřejmé, proč by ji člověk chtěl vypnout.",
+    "en": "Muscle has a built-in brake. A protein called myostatin tells muscle cells not to grow beyond a certain point, the body's way of ensuring it does not build more muscle than it can sustain.\n\nFollistatin is the natural off-switch for that brake. It binds myostatin and prevents it acting, so muscle can keep growing.\n\nHence the idea behind all the interest: disable the brake and let muscle grow. In mice it works spectacularly, and in a few people with a rare inherited mutation too.\n\nTwo things complicate that reasoning substantially.\n\nThe first was found by clinical trials of anti-myostatin antibodies. Muscle increased, strength did not. Muscle mass and muscle function turned out not to be the same thing — the tissue gained is not wired and trained to be usable.\n\nThe second is what follistatin blocks besides myostatin. It also binds activin, a protein involved in reproduction, healing and policing cell division. Follistatin is therefore not a precise off-switch for one brake; it switches off several, and for the second it is not obvious why anyone would want it off."
+  },
+  "mechanismSimple": {
+    "cs": "Vypíná přirozenou brzdu růstu svalu. U myší to zdvojnásobí svalovou hmotu. U lidí ale studie ukázaly, že sval přibude bez odpovídajícího nárůstu síly a follistatin navíc vypíná i druhou bílkovinu, která v některých tkáních brzdí dělení buněk.",
+    "en": "It switches off the natural brake on muscle growth. In mice that doubles muscle mass. But in humans, trials showed muscle is gained without a matching gain in strength, and follistatin also switches off a second protein that restrains cell division in some tissues."
+  },
+  "claimedUses": [
+    {
+      "cs": "Rychlý přírůstek svalové hmoty",
+      "en": "Rapid muscle mass gain"
+    },
+    {
+      "cs": "Zvýšení síly",
+      "en": "Increased strength"
+    },
+    {
+      "cs": "Zachování svalu při hubnutí",
+      "en": "Preserving muscle during weight loss"
+    },
+    {
+      "cs": "Svalová onemocnění a úbytek svalu ve stáří",
+      "en": "Muscle diseases and age-related muscle loss"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Zvýšení svalové hmoty u zvířat s vyřazeným myostatinem",
+      "en": "Increased muscle mass in animals with myostatin knocked out"
+    },
+    {
+      "cs": "Zvýšení svalové hmoty u lidí při blokádě myostatinu protilátkou — bez zlepšení síly",
+      "en": "Increased muscle mass in humans with antibody myostatin blockade — without improved strength"
+    },
+    {
+      "cs": "Blokáda aktivinu vedle myostatinu",
+      "en": "Blockade of activin alongside myostatin"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Myši s vyřazeným myostatinem mají dvojnásobek svalu, takže follistatin udělá totéž.",
+        "en": "Mice without myostatin have twice the muscle, so follistatin will do the same."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Myši, o kterých je řeč, se bez myostatinu narodily a rostly. Vypnutí brzdy během vývoje je něco úplně jiného než její dočasné zablokování u dospělého člověka, jehož sval už je hotový.\n\nA hlavně: u lidí se to zkusilo. Protilátky proti myostatinu byly testovány v řádných klinických studiích a svalová hmota po nich skutečně přibyla. Síla ani schopnost pohybu se ale nezlepšily.\n\nTo je zjištění, které se v propagaci follistatinu nikdy neobjeví, a přitom je to nejdůležitější věc, kterou o téhle myšlence víme. Přibýt sval, který nefunguje, není totéž co zesílit.",
+        "en": "The mice in question were born and grew without myostatin. Disabling the brake during development is entirely different from blocking it temporarily in an adult whose muscle is already built.\n\nAnd above all: it was tried in humans. Anti-myostatin antibodies were tested in proper clinical trials and muscle mass really did increase. Strength and mobility did not improve.\n\nThat finding never appears in follistatin promotion, and yet it is the most important thing known about this idea. Gaining muscle that does not work is not the same as getting stronger."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Byla to genová terapie s follistatinem u pacientů, takže je to prověřené.",
+        "en": "There was gene therapy with follistatin in patients, so it's proven."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Genová terapie a injekce bílkoviny jsou dvě různé věci, které spolu sdílejí jen jméno účinné látky.\n\nPři genové terapii se do svalu vpraví gen, návod, podle kterého si sval bílkovinu vyrábí sám, na místě a průběžně. Injekce dodá hotovou bílkovinu do podkoží a spoléhá, že se odtud dostane tam, kam má.\n\nU velké bílkoviny je právě tenhle krok problém. Proto se ve výzkumu volila genová terapie, přestože je nesrovnatelně složitější a dražší — kdyby stačila injekce, nikdo by se s viry netrápil.\n\nA k tomu: ty studie genové terapie byly velmi malé, otevřené a bez kontrolní skupiny. Slovo prověřené je pro ně příliš silné i samo o sobě.",
+        "en": "Gene therapy and a protein injection are two different things sharing only the name of the active substance.\n\nIn gene therapy a gene is delivered into muscle, the instructions by which the muscle makes the protein itself, on site and continuously. An injection delivers the finished protein into subcutaneous tissue and relies on it reaching where it should.\n\nFor a large protein that step is precisely the problem. That is why research chose gene therapy despite it being incomparably more complex and expensive — if an injection sufficed, nobody would bother with viruses.\n\nAnd besides: those gene therapy studies were very small, open-label and without a control group. The word proven is too strong for them on its own."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Blokuje jen myostatin, takže nemůže nic jiného pokazit.",
+        "en": "It only blocks myostatin, so it can't mess anything else up."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Follistatin je vazebná bílkovina a váže víc než jednu věc. Kromě myostatinu blokuje aktivin, který patří do stejné rodiny.\n\nAktivin má role, které s růstem svalu nesouvisí vůbec: podílí se na regulaci hormonů řídících plodnost, na hojení a v některých tkáních na brzdění buněčného dělení.\n\nTa poslední role je důvodem, proč má follistatin v tomhle katalogu nejvyšší rizikový stupeň. Blokovat bílkovinu, která v některých tkáních funguje jako brzda růstu, je zásah, jehož následky se neprojeví hned a nedají se sledovat.\n\nProtilátky proti myostatinu, které se testovaly farmaceuticky, byly proti tomuhle navrženy: měly blokovat jen myostatin a aktivinu se vyhnout. Že se šlo touhle složitější cestou, samo o sobě naznačuje, že rozdíl je podstatný.",
+        "en": "Follistatin is a binding protein and it binds more than one thing. Besides myostatin it blocks activin, a member of the same family.\n\nActivin has roles unrelated to muscle growth: it helps regulate the hormones governing fertility, participates in healing and, in some tissues, restrains cell division.\n\nThat last role is why follistatin carries the highest risk tier in this catalogue. Blocking a protein that acts as a growth brake in some tissues is an intervention whose consequences do not appear at once and cannot be monitored.\n\nThe anti-myostatin antibodies tested pharmaceutically were designed against precisely this: they were to block only myostatin and avoid activin. That this more complex route was taken itself suggests the difference matters."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "unknown",
+    "route": [
+      "subcutaneous",
+      "intramuscular"
+    ],
+    "unit": "mcg",
+    "startingDose": "komunitní praxe uvádí 100 mcg denně",
+    "maintenanceDose": "100 až 300 mcg denně po dobu kúry",
+    "maxReported": "500 mcg denně v anekdotických zprávách",
+    "frequency": "denně, kúra obvykle deset až třicet dní",
+    "timing": {
+      "cs": "Bez doloženého významu. Komunitní praxe volí podání po tréninku, ale opora pro to není žádná.",
+      "en": "No documented significance. Community practice favours post-training dosing, but there is no basis for it."
+    },
+    "notes": {
+      "cs": "Žádné z uvedených čísel nepochází ze studie, protože žádná studie s injekčním follistatinem u lidí ani u zvířat neproběhla. Čísla vznikla na fórech.\n\nU téhle látky je ale dávkování nejmenší z problémů. Podstatnější je otázka, jestli je vůbec co dávkovat.\n\nFollistatin je bílkovina o 344 aminokyselinách a musí ji vyrobit živé buňky. Výroba, čištění a ověření správného poskládání jsou u takové molekuly nákladné a náročné — mluvíme o postupech běžných v biotechnologické výrobě léků, ne o chemické syntéze peptidu.\n\nCena, za kterou se follistatin na šedém trhu prodává, tomu neodpovídá. To samo o sobě nedokazuje, že ve vialkách nic není, ale je to okolnost, kterou stojí za to vzít v úvahu.\n\nPřepočet: vialka 1 mg naředěná 2 ml bakteriostatické vody dá 500 mcg/ml, tedy 5 mcg na jeden dílek inzulinové stříkačky U-100. Dávka 100 mcg je pak 20 dílků.",
+      "en": "None of the figures above comes from a study, because no study of injected follistatin has been run in humans or animals. The numbers originated on forums.\n\nWith this substance, though, dosing is the smallest problem. The more important question is whether there is anything to dose.\n\nFollistatin is a 344-amino-acid protein and must be made by living cells. Producing, purifying and verifying the correct folding of such a molecule is costly and demanding — we are talking about processes standard in biotech drug manufacture, not chemical peptide synthesis.\n\nThe price follistatin sells for on the grey market does not match that. That does not by itself prove the vials contain nothing, but it is a circumstance worth taking into account.\n\nConversion: a 1 mg vial reconstituted with 2 ml of bacteriostatic water gives 500 mcg/ml, i.e. 5 mcg per mark on a U-100 insulin syringe. A 100 mcg dose is then 20 marks."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "komunitní praxe uvádí deset až třicet dní",
+    "washout": "několik měsíců mezi kúrami",
+    "notes": {
+      "cs": "Krátké kúry se odůvodňují cenou a obavou z blokády aktivinu. Ta obava je namístě, ale délka kúry vychází z odhadu, ne z dat.\n\nZa zmínku stojí, že u genové terapie, na kterou se prodejci odvolávají, je situace přesně opačná: gen vpravený do svalu tam zůstává a bílkovinu vyrábí trvale. Přenášet z ní cokoli o kúrách a pauzách tedy nedává smysl.",
+      "en": "Short courses are justified by cost and by concern over activin blockade. That concern is apt, but the course length comes from guesswork, not data.\n\nIt is worth noting that with the gene therapy sellers invoke, the situation is exactly the opposite: a gene delivered into muscle stays there and produces the protein permanently. Carrying anything from it over to courses and breaks therefore makes no sense."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      0.1,
+      1
+    ],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce nebo v mrazáku, chráněný před světlem. U velké bílkoviny je skladování citlivější než u krátkých peptidů.",
+      "en": "Powder refrigerated or frozen, protected from light. For a large protein, storage is more delicate than for short peptides."
+    },
+    "storageReconstituted": {
+      "cs": "Po naředění v chladničce, rozhodně netřepat. Velká bílkovina se prudkým mícháním a pěněním poškodí a ztratí funkci, aniž by to bylo na roztoku vidět.",
+      "en": "Refrigerated after reconstitution, and definitely not shaken. A large protein is damaged by vigorous mixing and foaming and loses function without the solution looking any different."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Technicky platí přísnější pravidla než u krátkých peptidů: netřepat, nepěnit, nevystavovat teplu, roztok musí být čirý.\n\nDůležitější je ale otázka, které se pečlivá technika nedotkne. Velká bílkovina musí být správně poskládaná, aby fungovala. Špatně poskládaná bílkovina vypadá v roztoku úplně stejně, dá se odměřit stejně přesně a nedělá nic nebo vyvolá imunitní reakci.\n\nOvěřit to bez laboratoře nelze. U follistatinu není žádný způsob, jak poznat, jestli ve vialce je funkční bílkovina, nefunkční bílkovina, nebo něco úplně jiného.\n\nZa zmínku stojí i to, že u velkých bílkovin je riziko imunitní reakce vyšší než u krátkých peptidů, a to nejen kvůli molekule samotné, ale i kvůli zbytkům z výroby.",
+      "en": "Technically, stricter rules apply than for short peptides: do not shake, do not foam, do not expose to heat, the solution must be clear.\n\nMore important, though, is a question careful technique does not touch. A large protein must be folded correctly to work. A misfolded protein looks identical in solution, can be measured out just as precisely, and does nothing or provokes an immune reaction.\n\nThis cannot be verified without a laboratory. With follistatin there is no way to tell whether a vial holds functional protein, non-functional protein, or something else entirely.\n\nIt is also worth noting that with large proteins the risk of an immune reaction is higher than with short peptides, not only because of the molecule itself but because of manufacturing residues."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [],
+    "uncommon": [],
+    "serious": [],
+    "frequencyDataSource": "none",
+    "onsetTiming": {
+      "cs": "Anekdotické zprávy zmiňují reakci v místě vpichu a pocit napětí ve svalech. Nic z toho není ověřeno.",
+      "en": "Anecdotal reports mention injection site reactions and a feeling of tightness in the muscles. None of this is verified."
+    },
+    "note": {
+      "cs": "Pro injekční follistatin u lidí neexistuje žádný zdroj frekvencí nežádoucích účinků, žádné studie, žádná hlášení, žádný registr.\n\nPrázdné sloupce tedy neznamenají, že látka nežádoucí účinky nemá.\n\nU téhle látky je ale namístě zmínit něco specifického. Nejzávažnější rizika — blokáda aktivinu a s ní spojený zásah do regulace buněčného dělení, by se neprojevila jako nežádoucí účinek po injekci. Projevila by se za roky a nikdo by je se zdrojem nespojil.\n\nA je tu ještě jedna, méně obvyklá možnost: že se neprojeví nic, protože ve vialce nebyla funkční bílkovina. U velké molekuly vyráběné v buňkách a prodávané za zlomek nákladů na výrobu je to reálná varianta.",
+      "en": "For injected follistatin in humans there is no source of adverse effect frequencies, no studies, no reporting, no registry.\n\nThe empty columns therefore do not mean the substance has no adverse effects.\n\nWith this substance, though, something specific is worth mentioning. The gravest risks — activin blockade and the interference with cell division regulation that comes with it, would not appear as an adverse effect after an injection. They would appear years later and nobody would connect them to the source.\n\nAnd there is one further, less usual possibility: that nothing appears at all, because the vial contained no functional protein. For a large molecule made in cells and sold at a fraction of its production cost, that is a realistic option."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Nádorové onemocnění, aktivní i v anamnéze",
+        "en": "Cancer, active or in the past"
+      },
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Nedospělý věk",
+        "en": "Minors"
+      },
+      {
+        "cs": "Plánované rodičovství",
+        "en": "Planned conception"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Nádor v rodinné anamnéze",
+        "en": "Family history of cancer"
+      },
+      {
+        "cs": "Onemocnění šlach a kloubů",
+        "en": "Tendon and joint disorders"
+      },
+      {
+        "cs": "Autoimunitní onemocnění",
+        "en": "Autoimmune disease"
+      },
+      {
+        "cs": "Sportovní zátěž pod dopingovou kontrolou",
+        "en": "Competitive sport under anti-doping testing"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Kdokoli s nádorem v anamnéze nebo v rodině",
+          "en": "Anyone with a personal or family history of cancer"
+        },
+        "concern": {
+          "cs": "Follistatin blokuje aktivin, který v některých tkáních brzdí dělení buněk. Odstranění téhle brzdy je zásah, jehož následky se nedají sledovat ani předvídat.",
+          "en": "Follistatin blocks activin, which restrains cell division in some tissues. Removing that brake is an intervention whose consequences can be neither monitored nor predicted."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé plánující rodičovství",
+          "en": "People planning to conceive"
+        },
+        "concern": {
+          "cs": "Aktivin se podílí na regulaci hormonů řídících plodnost a follistatin byl objeven právě kvůli tomuhle působení. Vliv na plodnost u dlouhodobého podávání není znám.",
+          "en": "Activin helps regulate the hormones governing fertility, and follistatin was discovered precisely for that action. Its effect on fertility with long-term use is unknown."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Sportovci a lidé zvyšující tréninkovou zátěž",
+          "en": "Athletes and people increasing training load"
+        },
+        "concern": {
+          "cs": "Sval, který přibude bez odpovídajícího přizpůsobení šlach a kloubů, zvyšuje riziko jejich poranění. U blokády myostatinu přibývá hmota rychleji, než se stihne přizpůsobit zbytek.",
+          "en": "Muscle gained without matching adaptation of tendons and joints raises the risk of injuring them. With myostatin blockade, mass is gained faster than the rest can adapt."
+        },
+        "severity": "caution"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Žádná data. Aktivin má v těhotenství vlastní role, do kterých by blokáda zasáhla.",
+          "en": "No data. Activin has its own roles in pregnancy, which blockade would interfere with."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Růstový hormon a IGF-1",
+        "description": {
+          "cs": "Kombinace se v komunitní praxi objevuje s cílem zvýšit přírůstek svalu. Sčítá se tím růstový signál z několika stran, včetně rizik.",
+          "en": "The combination appears in community practice to increase muscle gain. It sums growth signalling from several directions, risks included."
+        },
+        "severity": "high",
+        "evidenceBasis": "theoretical"
+      },
+      {
+        "with": "Léky ovlivňující imunitní systém",
+        "description": {
+          "cs": "Follistatin zasahuje do rodiny bílkovin zapojené i do regulace zánětu. Součet nebyl zkoumán.",
+          "en": "Follistatin interferes with a protein family also involved in regulating inflammation. The combination has not been studied."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Jakákoli nová bulka nebo rychle rostoucí útvar",
+        "en": "Any new lump or rapidly growing mass"
+      },
+      {
+        "cs": "Bolest šlachy nebo kloubu při zátěži",
+        "en": "Tendon or joint pain under load"
+      },
+      {
+        "cs": "Vyrážka, horečka nebo otok po podání — možná imunitní reakce",
+        "en": "Rash, fever or swelling after dosing — possible immune reaction"
+      },
+      {
+        "cs": "Změny menstruačního cyklu nebo sexuální funkce",
+        "en": "Changes in menstrual cycle or sexual function"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Objektivní síla, ne obvod svalu: u blokády myostatinu je právě tenhle rozdíl podstatou věci",
+        "en": "Objective strength rather than muscle circumference — with myostatin blockade that distinction is the whole point"
+      },
+      {
+        "cs": "Stav šlach a kloubů při zvyšování zátěže",
+        "en": "The condition of tendons and joints when increasing load"
+      },
+      {
+        "cs": "Preventivní onkologické prohlídky odpovídající věku a rodinné anamnéze",
+        "en": "Cancer screening appropriate to age and family history"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "igf-1-lr3",
+      "relationship": "avoid",
+      "rationale": {
+        "cs": "Obě látky odstraňují nebo obcházejí regulaci růstu, jen z opačných stran: IGF-1 LR3 posiluje signál k růstu, follistatin vypíná brzdu, která ho má omezovat.\n\nKombinace tedy znamená růstový podnět bez horní hranice u tkání, které mají příslušné receptory, a to nejsou jen svalové buňky.\n\nSečtou se přitom obě nejzávažnější obavy z tohohle katalogu: působení IGF-1 na dělení buněk, které je u lidí doloženo pozorováním, a blokáda aktivinu, který v některých tkáních dělení brzdí. Jde o dva zásahy do téže věci z opačných konců.",
+        "en": "Both substances remove or bypass growth regulation, from opposite ends: IGF-1 LR3 strengthens the growth signal, follistatin switches off the brake meant to limit it.\n\nThe combination therefore means a growth stimulus with no ceiling in tissues carrying the relevant receptors and those are not only muscle cells.\n\nThe two gravest concerns in this catalogue add up: IGF-1's action on cell division, documented in humans by observation, and blockade of activin, which restrains division in some tissues. Two interventions in the same thing from opposite ends."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Zesílený růstový signál současně s vypnutou brzdou růstu",
+          "en": "An amplified growth signal alongside a disabled growth brake"
+        },
+        {
+          "cs": "Sečtené riziko u nepoznaného nádoru ze dvou různých mechanismů",
+          "en": "Additive risk with an undetected tumour from two different mechanisms"
+        },
+        {
+          "cs": "Rychlý přírůstek hmoty bez přizpůsobení šlach a kloubů",
+          "en": "Rapid mass gain without adaptation of tendons and joints"
+        },
+        {
+          "cs": "Riziko těžké hypoglykemie od IGF-1 LR3 zůstává v plné míře",
+          "en": "The risk of severe hypoglycaemia from IGF-1 LR3 remains in full"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "not_for_human_use",
+    "detail": {
+      "cs": "Není a nikdy nebyl léčivem. Klinicky se zkoumala genová terapie s genem pro follistatin, ne podávání bílkoviny.\n\nProdává se s označením „pouze pro výzkumné účely\" a jako laboratorní reagencie.",
+      "en": "It is not and never was a medicine. What was studied clinically was gene therapy with the follistatin gene, not administration of the protein.\n\nIt is sold labelled \"for research use only\" and as a laboratory reagent."
+    },
+    "wadaProhibited": true,
+    "wadaCategory": "S4 — hormonální a metabolické modulátory (látky snižující účinek myostatinu)",
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaný a k humánnímu použití se prodávat nesmí.\n\nPro sportovce platí zákaz stále, tedy i mimo soutěž. Látky snižující účinek myostatinu jsou uvedeny na seznamu zakázaných látek výslovně.",
+      "en": "It is registered neither in Czechia nor in the European Union and may not be sold for human use.\n\nFor athletes the ban applies at all times, including out of competition. Substances that reduce myostatin's effect are named explicitly on the prohibited list."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 183,
+    "glyph": "muscle"
+  },
+  "sources": [
+    {
+      "title": "Přehled publikací k follistatinu a myostatinu na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=follistatin+myostatin",
+      "type": "pubmed"
+    },
+    {
+      "title": "Myostatin inhibition in humans — muscle mass without strength",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=myostatin+inhibitor+clinical+trial+muscle+mass+strength",
+      "type": "review"
+    },
+    {
+      "title": "Follistatin gene therapy trials in muscular dystrophy",
+      "url": "https://clinicaltrials.gov/search?intr=follistatin",
+      "type": "clinicaltrials"
+    },
+    {
+      "title": "WADA — seznam zakázaných látek",
+      "url": "https://www.wada-ama.org/en/prohibited-list",
+      "type": "regulatory"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

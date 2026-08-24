@@ -79,8 +79,8 @@
   "evidence": {
     "grade": "A",
     "summary": {
-      "cs": "Jeden z nejlépe doložených léků v tomto katalogu. Prošel registračním procesem pro řadu indikací, existují randomizované studie s placebem, desítky let používání a systém hlášení nežádoucích účinků.\n\nJe ale nutné oddělit dvě věci. Silné důkazy platí pro přípravek od registrovaného výrobce, podaný vyškoleným zdravotníkem v přesně určené dávce a na přesně určené místo. Nevztahují se na lahvičku z neregulovaného zdroje a na podání někým bez potřebných znalostí — a právě tam vznikly zdokumentované případy otrav a hospitalizací.",
-      "en": "One of the best-documented medicines in this catalogue. It has gone through registration for a range of indications, with randomised placebo-controlled trials, decades of use and an adverse event reporting system.\n\nTwo things must be kept apart, however. The strong evidence applies to product from a registered manufacturer, administered by a trained professional at a precise dose into a precise site. It does not extend to a vial from an unregulated source injected by someone without the necessary knowledge — and that is exactly where the documented poisonings and hospitalisations arose."
+      "cs": "Jeden z nejlépe doložených léků v tomto katalogu. Prošel registračním procesem pro řadu indikací, existují randomizované studie s placebem, desítky let používání a systém hlášení nežádoucích účinků.\n\nJe ale nutné oddělit dvě věci. Silné důkazy platí pro přípravek od registrovaného výrobce, podaný vyškoleným zdravotníkem v přesně určené dávce a na přesně určené místo. Nevztahují se na lahvičku z neregulovaného zdroje a na podání někým bez potřebných znalostí, a právě tam vznikly zdokumentované případy otrav a hospitalizací.",
+      "en": "One of the best-documented medicines in this catalogue. It has gone through registration for a range of indications, with randomised placebo-controlled trials, decades of use and an adverse event reporting system.\n\nTwo things must be kept apart, however. The strong evidence applies to product from a registered manufacturer, administered by a trained professional at a precise dose into a precise site. It does not extend to a vial from an unregulated source injected by someone without the necessary knowledge, and that is exactly where the documented poisonings and hospitalisations arose."
     },
     "humanTrialCount": 50,
     "findings": [
@@ -150,8 +150,8 @@
         "en": "Safe administration depends on knowledge of facial anatomy. Without it, there is no way to judge where the effect will spread."
       },
       {
-        "cs": "U přípravku z neregulovaného zdroje není zaručena ani koncentrace, ani identita obsahu. Deklarovaný počet jednotek nemusí odpovídat skutečnosti — a právě počet jednotek je zde jediné, co odděluje běžný zákrok od otravy.",
-        "en": "For product from an unregulated source, neither the concentration nor the identity of the contents is guaranteed. The stated number of units may not match reality — and the number of units is the only thing separating a routine procedure from poisoning."
+        "cs": "U přípravku z neregulovaného zdroje není zaručena ani koncentrace, ani identita obsahu. Deklarovaný počet jednotek nemusí odpovídat skutečnosti, a právě počet jednotek je zde jediné, co odděluje běžný zákrok od otravy.",
+        "en": "For product from an unregulated source, neither the concentration nor the identity of the contents is guaranteed. The stated number of units may not match reality and the number of units is the only thing separating a routine procedure from poisoning."
       }
     ],
     "knownSeriousEvents": [
@@ -276,8 +276,8 @@
   "dosing": {
     "displayDosing": false,
     "suppressionReason": {
-      "cs": "Dávkování botulotoxinu zde záměrně neuvádíme.\n\nNejde o zdrženlivost ani o právní opatrnost. Podání je zdravotnický výkon, jehož bezpečnost stojí na znalosti anatomie obličeje — na tom, který sval se ošetřuje, kde přesně leží u konkrétního člověka, kolik jednotek do něj patří a do jaké hloubky. Tabulka čísel by tyto znalosti nenahradila, jen by vzbudila dojem, že to jde i bez nich.\n\nNavíc přípravky z neregulovaných zdrojů mají doloženou souvislost s případy otravy botulismem, hospitalizacemi a podáním antitoxinu. Šlo právě o situace, kdy někdo podával přípravek bez potřebného výcviku nebo si ho aplikoval sám. Jakékoli dávkovací schéma na této stránce by tuto praxi podpořilo.\n\nVšechno ostatní — mechanismus, historie, schválená použití, důkazy i rizika — najdete v ostatních sekcích v plném rozsahu.",
-      "en": "Dosing for botulinum toxin is deliberately not given here.\n\nThis is not reticence or legal caution. Administration is a medical procedure whose safety rests on knowledge of facial anatomy — which muscle is being treated, exactly where it lies in a particular person, how many units belong in it and at what depth. A table of numbers would not substitute for that knowledge; it would only create the impression that it can be done without it.\n\nMoreover, products from unregulated sources are documented in cases of botulism poisoning, hospitalisation and antitoxin treatment. These were precisely situations where someone administered the product without the necessary training or injected themselves. Any dosing scheme on this page would support that practice.\n\nEverything else — mechanism, history, approved uses, evidence and risks — is given in full in the other sections."
+      "cs": "Dávkování botulotoxinu zde záměrně neuvádíme.\n\nNejde o zdrženlivost ani o právní opatrnost. Podání je zdravotnický výkon, jehož bezpečnost stojí na znalosti anatomie obličeje, na tom, který sval se ošetřuje, kde přesně leží u konkrétního člověka, kolik jednotek do něj patří a do jaké hloubky. Tabulka čísel by tyto znalosti nenahradila, jen by vzbudila dojem, že to jde i bez nich.\n\nNavíc přípravky z neregulovaných zdrojů mají doloženou souvislost s případy otravy botulismem, hospitalizacemi a podáním antitoxinu. Šlo právě o situace, kdy někdo podával přípravek bez potřebného výcviku nebo si ho aplikoval sám. Jakékoli dávkovací schéma na této stránce by tuto praxi podpořilo.\n\nVšechno ostatní — mechanismus, historie, schválená použití, důkazy i rizika, najdete v ostatních sekcích v plném rozsahu.",
+      "en": "Dosing for botulinum toxin is deliberately not given here.\n\nThis is not reticence or legal caution. Administration is a medical procedure whose safety rests on knowledge of facial anatomy, which muscle is being treated, exactly where it lies in a particular person, how many units belong in it and at what depth. A table of numbers would not substitute for that knowledge; it would only create the impression that it can be done without it.\n\nMoreover, products from unregulated sources are documented in cases of botulism poisoning, hospitalisation and antitoxin treatment. These were precisely situations where someone administered the product without the necessary training or injected themselves. Any dosing scheme on this page would support that practice.\n\nEverything else, mechanism, history, approved uses, evidence and risks — is given in full in the other sections."
     },
     "dataAvailable": true,
     "dataOrigin": "approved_label",
@@ -390,7 +390,7 @@
       "en": "The effect begins in two to seven days and peaks around the second week. Symptoms of toxin spread may appear anywhere from hours to weeks after administration."
     },
     "reversibility": {
-      "cs": "Nežádoucí účinky odezní, až se obnoví nervová zakončení, tedy obvykle za týdny až měsíce. Neexistuje způsob, jak účinek zrušit dřív — to je zásadní rozdíl oproti látkám, které stačí vysadit.",
+      "cs": "Nežádoucí účinky odezní, až se obnoví nervová zakončení, tedy obvykle za týdny až měsíce. Neexistuje způsob, jak účinek zrušit dřív: to je zásadní rozdíl oproti látkám, které stačí vysadit.",
       "en": "Adverse effects resolve once nerve endings regenerate, usually over weeks to months. There is no way to reverse the effect sooner — a fundamental difference from substances you can simply stop taking."
     },
     "note": {

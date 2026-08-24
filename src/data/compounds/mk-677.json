@@ -59,8 +59,8 @@
     "halfLifeRange": "přibližně 24 hodin",
     "halfLifeSource": "human_pk_study",
     "halfLifeNote": {
-      "cs": "Poločas kolem jednoho dne umožňuje dávkování jednou denně a je také důvodem, proč se hladiny při každodenním užívání kumulují.\n\nNa rozdíl od peptidů ze stejné skupiny je MK-677 stabilní v trávicím traktu, takže funguje i v tabletě. To je hlavní praktický rozdíl a hlavní důvod její popularity — a zároveň je to důsledek toho, že to není peptid.",
-      "en": "A half-life of about a day allows once-daily dosing and is also why levels accumulate with daily use.\n\nUnlike the peptides in the same group, MK-677 is stable in the digestive tract, so it works as a tablet. That is the main practical difference and the main reason for its popularity — and it follows from the fact that it is not a peptide."
+      "cs": "Poločas kolem jednoho dne umožňuje dávkování jednou denně a je také důvodem, proč se hladiny při každodenním užívání kumulují.\n\nNa rozdíl od peptidů ze stejné skupiny je MK-677 stabilní v trávicím traktu, takže funguje i v tabletě. To je hlavní praktický rozdíl a hlavní důvod její popularity a zároveň je to důsledek toho, že to není peptid.",
+      "en": "A half-life of about a day allows once-daily dosing and is also why levels accumulate with daily use.\n\nUnlike the peptides in the same group, MK-677 is stable in the digestive tract, so it works as a tablet. That is the main practical difference and the main reason for its popularity and it follows from the fact that it is not a peptide."
     },
     "oralBioavailability": {
       "cs": "Funguje v tabletě, což je u látek z této skupiny výjimka. Právě proto, že to není peptid — trávicí enzymy na ni nemají.",
@@ -70,8 +70,8 @@
   "evidence": {
     "grade": "C",
     "summary": {
-      "cs": "Zajímavý případ: u této látky humánní studie proběhly, a to slušné velikosti. Jenže výsledek je jiný, než se čeká.\n\nSpolehlivě doloženo je, že MK-677 zvyšuje hladinu růstového hormonu a IGF-1. To není sporné. Sporné je, co z toho plyne — a právě tady studie zklamaly. U starších pacientů po zlomenině kyčle se hladiny zvedly, ale funkční zlepšení nepřišlo. Vývoj se zastavil, protože zvýšená čísla v krvi nevedla k lepšímu zdraví.\n\nJde tedy o vzácný případ, kdy neplatí „nikdo to nezkoumal”. Zkoumali to — a nevyšlo to.",
-      "en": "An interesting case: human trials were run for this substance, and of decent size. But the result is not what people expect.\n\nWhat is reliably documented is that MK-677 raises growth hormone and IGF-1. That is not in dispute. What is in dispute is what follows from it — and this is where the trials disappointed. In older patients after hip fracture the levels rose but functional improvement did not follow. Development stopped because higher numbers in the blood did not lead to better health.\n\nSo this is a rare case where 'nobody studied it' does not apply. They did study it — and it did not work out."
+      "cs": "Zajímavý případ: u této látky humánní studie proběhly, a to slušné velikosti. Jenže výsledek je jiný, než se čeká.\n\nSpolehlivě doloženo je, že MK-677 zvyšuje hladinu růstového hormonu a IGF-1. To není sporné. Sporné je, co z toho plyne, a právě tady studie zklamaly. U starších pacientů po zlomenině kyčle se hladiny zvedly, ale funkční zlepšení nepřišlo. Vývoj se zastavil, protože zvýšená čísla v krvi nevedla k lepšímu zdraví.\n\nJde tedy o vzácný případ, kdy neplatí „nikdo to nezkoumal”. Zkoumali to a nevyšlo to.",
+      "en": "An interesting case: human trials were run for this substance, and of decent size. But the result is not what people expect.\n\nWhat is reliably documented is that MK-677 raises growth hormone and IGF-1. That is not in dispute. What is in dispute is what follows from it and this is where the trials disappointed. In older patients after hip fracture the levels rose but functional improvement did not follow. Development stopped because higher numbers in the blood did not lead to better health.\n\nSo this is a rare case where 'nobody studied it' does not apply. They did study it and it did not work out."
     },
     "humanTrialCount": 5,
     "largestHumanTrialN": 395,
@@ -123,7 +123,7 @@
       },
       {
         "cs": "Doloženě zhoršuje citlivost na inzulin a zvyšuje hladinu cukru v krvi — to není teoretická obava, ale změřený účinek.",
-        "en": "It demonstrably worsens insulin sensitivity and raises blood sugar — that is not a theoretical concern but a measured effect."
+        "en": "It demonstrably worsens insulin sensitivity and raises blood sugar: that is not a theoretical concern but a measured effect."
       },
       {
         "cs": "Ve studii u starších pacientů se objevily případy srdečního selhání.",
@@ -155,8 +155,8 @@
     "developmentHalted": {
       "halted": true,
       "reason": {
-        "cs": "Vývoj byl ukončen, protože zvýšení hladiny růstového hormonu a IGF-1 nevedlo k funkčnímu zlepšení, zatímco nežádoucí účinky — zhoršená glukózová tolerance, otoky a případy srdečního selhání — zůstaly. Poměr přínosu a rizika nevyšel.",
-        "en": "Development ended because raising growth hormone and IGF-1 did not produce functional improvement, while the adverse effects — worsened glucose tolerance, swelling and cases of heart failure — remained. The benefit-risk balance did not work out."
+        "cs": "Vývoj byl ukončen, protože zvýšení hladiny růstového hormonu a IGF-1 nevedlo k funkčnímu zlepšení, zatímco nežádoucí účinky, zhoršená glukózová tolerance, otoky a případy srdečního selhání — zůstaly. Poměr přínosu a rizika nevyšel.",
+        "en": "Development ended because raising growth hormone and IGF-1 did not produce functional improvement, while the adverse effects, worsened glucose tolerance, swelling and cases of heart failure — remained. The benefit-risk balance did not work out."
       },
       "phase": "fáze 3"
     },
@@ -178,11 +178,11 @@
   },
   "mechanism": {
     "cs": "Napodobuje ghrelin, hormon hladu, a aktivuje jeho receptor v podvěsku mozkovém. Tím spouští výdej růstového hormonu. Zároveň ale aktivuje tentýž receptor v centrech řídících chuť k jídlu, takže spolehlivě zvyšuje hlad — to není vedlejší účinek, ale přímý důsledek mechanismu.\n\nNa rozdíl od podání růstového hormonu zvenčí zůstává výdej pod kontrolou zpětné vazby. To je bezpečnostní výhoda, ale znamená také, že dosažitelné hladiny mají strop.",
-    "en": "It mimics ghrelin, the hunger hormone, and activates its receptor in the pituitary, triggering growth hormone release. But it also activates the same receptor in appetite-control centres, so it reliably increases hunger — that is not a side effect but a direct consequence of the mechanism.\n\nUnlike giving growth hormone from outside, release stays under feedback control. That is a safety advantage, but it also means achievable levels have a ceiling."
+    "en": "It mimics ghrelin, the hunger hormone, and activates its receptor in the pituitary, triggering growth hormone release. But it also activates the same receptor in appetite-control centres, so it reliably increases hunger: that is not a side effect but a direct consequence of the mechanism.\n\nUnlike giving growth hormone from outside, release stays under feedback control. That is a safety advantage, but it also means achievable levels have a ceiling."
   },
   "mechanismSimple": {
-    "cs": "Napodobuje hormon hladu a tím přiměje mozek vyplavit růstový hormon. Protože jde o tabletu, dá se to dělat každý den. Vedle růstového hormonu ale spouští i hlad — a to nejde oddělit, je to tentýž přepínač.",
-    "en": "It mimics the hunger hormone and thereby gets the brain to release growth hormone. Because it is a tablet, this can be done every day. Alongside growth hormone it also triggers hunger — and that cannot be separated, it is the same switch."
+    "cs": "Napodobuje hormon hladu a tím přiměje mozek vyplavit růstový hormon. Protože jde o tabletu, dá se to dělat každý den. Vedle růstového hormonu ale spouští i hlad, a to nejde oddělit, je to tentýž přepínač.",
+    "en": "It mimics the hunger hormone and thereby gets the brain to release growth hormone. Because it is a tablet, this can be done every day. Alongside growth hormone it also triggers hunger, and that cannot be separated: it is the same switch."
   },
   "claimedUses": [
     {
@@ -247,8 +247,8 @@
       },
       "verdict": "partially_supported",
       "explanation": {
-        "cs": "Zvýšení hladin je doloženo. Jenže přesně tenhle předpoklad — vyšší hormon znamená lepší výsledek — studie prověřily a nepotvrdily. U pacientů po zlomenině kyčle se hladiny zvedly, funkce se nezlepšila a vývoj se zastavil. Nárůst hmotnosti přitom zčásti tvoří zadržená voda, ne svalová tkáň.",
-        "en": "The rise in levels is documented. But that exact assumption — higher hormone means better outcome — was tested by trials and not confirmed. In patients after hip fracture the levels rose, function did not improve, and development stopped. Part of the weight gain is retained water, not muscle tissue."
+        "cs": "Zvýšení hladin je doloženo. Jenže přesně tenhle předpoklad, vyšší hormon znamená lepší výsledek — studie prověřily a nepotvrdily. U pacientů po zlomenině kyčle se hladiny zvedly, funkce se nezlepšila a vývoj se zastavil. Nárůst hmotnosti přitom zčásti tvoří zadržená voda, ne svalová tkáň.",
+        "en": "The rise in levels is documented. But that exact assumption, higher hormone means better outcome — was tested by trials and not confirmed. In patients after hip fracture the levels rose, function did not improve, and development stopped. Part of the weight gain is retained water, not muscle tissue."
       }
     },
     {

@@ -1,0 +1,550 @@
+{
+  "id": "ll-37",
+  "name": "LL-37",
+  "aliases": [
+    "katelicidin",
+    "cathelicidin",
+    "hCAP18",
+    "CAMP"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "natural_peptide",
+  "classNote": {
+    "cs": "Přirozený peptid o 37 aminokyselinách, jediný svého druhu, který si člověk vyrábí. Vzniká odštěpením z větší bílkoviny a jeho název pochází ze dvou leucinů na začátku řetězce.\n\nTvoří ho bílé krvinky, kožní buňky a sliznice, a je součástí té nejstarší části imunity: obrany, která nerozlišuje konkrétní původce a působí okamžitě.",
+    "en": "A natural 37-amino-acid peptide, the only one of its kind that humans produce. It is cleaved from a larger protein and its name comes from the two leucines at the start of the chain.\n\nIt is made by white blood cells, skin cells and mucous membranes, and is part of the oldest branch of immunity: the defence that does not distinguish specific pathogens and acts immediately."
+  },
+  "sequence": "LLGDFFRKSKEKIGKEFKRIVQRIKDFLRNLVPRTES",
+  "aminoAcidCount": 37,
+  "molecularWeight": 4493,
+  "categories": [
+    "immune",
+    "repair"
+  ],
+  "primaryCategory": "immune",
+  "history": {
+    "discoveredYear": 1995,
+    "discoveredBy": "výzkum antimikrobiálních peptidů",
+    "originalPurpose": {
+      "cs": "Objeven při hledání vlastních antibiotik lidského těla. Ukázalo se, že kůže a sliznice si vyrábějí látky, které dokážou usmrtit bakterie přímo, bez pomoci imunitních buněk. LL-37 je z nich u člověka nejdůležitější.",
+      "en": "Discovered while looking for the human body's own antibiotics. It turned out that skin and mucous membranes make substances able to kill bacteria directly, without help from immune cells. LL-37 is the most important of these in humans."
+    },
+    "milestones": [
+      {
+        "year": 2004,
+        "event": {
+          "cs": "Zjištěno, že tvorbu LL-37 v buňkách řídí vitamin D. Tím se vysvětlila stará a do té doby nejasná souvislost mezi nedostatkem vitaminu D a náchylností k infekcím.",
+          "en": "It was found that vitamin D governs LL-37 production in cells. This explained an old and until then unclear link between vitamin D deficiency and susceptibility to infection."
+        }
+      },
+      {
+        "year": 2007,
+        "event": {
+          "cs": "Popsána temná stránka téhle molekuly. U lupénky se LL-37 spojuje s vlastní DNA z poškozených buněk a vzniklý komplex spouští zánětlivou reakci proti vlastní tkáni. Z obranné látky se stává součást autoimunitního děje.",
+          "en": "The molecule's dark side was described. In psoriasis, LL-37 binds the body's own DNA from damaged cells and the resulting complex triggers an inflammatory reaction against the body's own tissue. A defensive substance becomes part of an autoimmune process."
+        }
+      },
+      {
+        "year": 2014,
+        "event": {
+          "cs": "Klinická studie s lokálním podáním u špatně se hojících bércových vředů naznačila zlepšení hojení. Šlo o malou studii s podáním na ránu, ne o injekce.",
+          "en": "A clinical study of topical application in poorly healing leg ulcers suggested improved healing. It was a small study applying the peptide to the wound, not injecting it."
+        }
+      },
+      {
+        "year": 2020,
+        "event": {
+          "cs": "Objevuje se na šedém trhu jako prostředek proti chronickým infekcím, na akné a na střevní potíže. Klinický vývoj injekční formy přitom nikdy nezačal.",
+          "en": "It appears on the grey market as a remedy for chronic infections, acne and gut problems. Clinical development of an injectable form, meanwhile, never began."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Předmětem akademického výzkumu, hlavně v souvislosti s hojením ran a s odolností bakterií vůči antibiotikům. Klinicky se zkoušelo lokální podání na ránu, injekční nikoli.\n\nZájem o antimikrobiální peptidy je odborně opodstatněný: bakterie si proti nim vytvářejí odolnost obtížněji než proti běžným antibiotikům. Cesta od téhle myšlenky k použitelnému léku je ale dlouhá a LL-37 na ní zatím nepokročil daleko.",
+      "en": "A subject of academic research, mainly in wound healing and bacterial antibiotic resistance. Topical application to wounds has been tested clinically; injection has not.\n\nInterest in antimicrobial peptides is professionally justified: bacteria develop resistance to them less readily than to conventional antibiotics. But the path from that idea to a usable drug is long, and LL-37 has not travelled far along it."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeSource": "unknown",
+    "halfLifeNote": {
+      "cs": "Pro injekční podání LL-37 u lidí není publikovaná žádná farmakokinetická studie. Neví se, jak rychle mizí z krve ani kam se dostane.\n\nJe tu ale okolnost, která u tohohle peptidu váží víc než u ostatních. LL-37 v těle nekoluje volně v krvi. Vyrábí se cíleně tam, kde je potřeba: v kůži při poranění, na sliznici při infekci, v bílých krvinkách při setkání s bakterií. Jeho koncentrace v krvi je za normálních okolností nízká, a to není nedostatek, ale způsob, jakým je celý systém navržený.\n\nDůvod je v tom, co peptid dělá. Narušuje buněčné membrány. U bakterií je to žádoucí, ve vyšších koncentracích ale poškozuje i vlastní buňky. Proto se vyrábí místně a v omezeném množství.\n\nInjekce podaná pod kůži tenhle systém obchází. Nezvyšuje hladinu tam, kde je infekce, ale všude.",
+      "en": "No pharmacokinetic study of injected LL-37 in humans is published. It is unknown how fast it clears from the blood or where it goes.\n\nBut one circumstance weighs more heavily here than with other peptides. LL-37 does not circulate freely in the blood. It is produced deliberately where needed: in skin on injury, on mucous membranes during infection, in white blood cells on encountering a bacterium. Its blood concentration is normally low, and that is not a shortcoming but how the whole system is designed.\n\nThe reason lies in what the peptide does. It disrupts cell membranes. In bacteria that is desirable, but at higher concentrations it damages the body's own cells too. Hence it is made locally and in limited amounts.\n\nAn injection under the skin bypasses that system. It raises the level not where the infection is, but everywhere."
+    },
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje. Peptid o 37 aminokyselinách se v trávicím traktu rozloží.",
+      "en": "It does not work by mouth. A 37-amino-acid peptide is broken down in the digestive tract."
+    },
+    "routeSpecific": [
+      {
+        "route": "topical",
+        "bioavailability": "působí přímo na ráně; tohle je jediná cesta podání, pro kterou existují humánní klinická data"
+      }
+    ],
+    "metabolism": {
+      "cs": "Rozkládá se peptidázami. V těle je jeho množství řízeno hlavně tím, kolik ho buňky vyrobí, ne tím, jak rychle se odbourá.",
+      "en": "Broken down by peptidases. In the body its amount is governed mainly by how much cells produce, not by how fast it is cleared."
+    }
+  },
+  "evidence": {
+    "grade": "C",
+    "summary": {
+      "cs": "Základní věda kolem LL-37 je rozsáhlá a dobře udělaná. Použití u lidí je proti tomu na začátku.\n\nCo je doloženo důkladně: peptid usmrcuje bakterie přímo narušením jejich obalu, působí i na plísně a některé viry a zvládá i bakterie chráněné biofilmem, které běžným antibiotikům odolávají. Zároveň řídí zánětlivou odpověď a podílí se na hojení. Doložená je i vazba na vitamin D, který tvorbu peptidu v buňkách zapíná.\n\nCo je doloženo u lidí: malé klinické studie s podáním přímo na ránu u špatně se hojících bércových vředů, s příznivým výsledkem.\n\nCo doloženo není: účinek injekčního podání, kvůli kterému se peptid kupuje. Neproběhla žádná studie s podkožním podáváním u chronických infekcí, u akné ani u střevních potíží.\n\nA teď to, co odlišuje tenhle záznam od většiny ostatních. U LL-37 nechybí jen data o účinku, ale existují data o škodlivosti. Peptid je zapojený do vzniku lupénky a podílí se na autoimunitní reakci, při které si tělo poškozuje vlastní tkáň. To není teoretická obava odvozená z mechanismu, ale opakovaně popsaný děj.",
+      "en": "The basic science around LL-37 is extensive and well done. Human use, by contrast, is at the beginning.\n\nThoroughly documented: the peptide kills bacteria directly by disrupting their envelope, acts on fungi and some viruses, and handles biofilm-protected bacteria that resist conventional antibiotics. It also directs the inflammatory response and takes part in healing. The link to vitamin D, which switches on production of the peptide in cells, is documented too.\n\nDocumented in humans: small clinical studies applying it directly to the wound in poorly healing leg ulcers, with a favourable result.\n\nNot documented: any effect of injection, the reason the peptide is bought. No study of subcutaneous administration in chronic infections, acne or gut problems has been run.\n\nAnd here is what sets this entry apart from most others. With LL-37 it is not only effect data that are missing; there are data on harm. The peptide is implicated in the development of psoriasis and takes part in an autoimmune reaction in which the body damages its own tissue. That is not a theoretical concern inferred from a mechanism but a repeatedly described process."
+    },
+    "humanTrialCount": 3,
+    "largestHumanTrialN": 34,
+    "findings": [
+      {
+        "claim": {
+          "cs": "Podání přímo na ránu zlepšilo v malé klinické studii hojení špatně se hojících bércových vředů.",
+          "en": "Applied directly to the wound, it improved healing of poorly healing leg ulcers in a small clinical study."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "participantCount": 34,
+        "outcome": "positive",
+        "citation": "Klinická studie lokálního LL-37 u chronických bércových vředů."
+      },
+      {
+        "claim": {
+          "cs": "U lupénky tvoří LL-37 komplexy s vlastní DNA a spouští zánětlivou reakci proti vlastní tkáni.",
+          "en": "In psoriasis LL-37 forms complexes with the body's own DNA and triggers an inflammatory reaction against the body's own tissue."
+        },
+        "species": "human",
+        "studyType": "observational",
+        "outcome": "negative",
+        "citation": "Práce o úloze katelicidinu v patogenezi lupénky, 2007."
+      },
+      {
+        "claim": {
+          "cs": "Tvorbu LL-37 v buňkách zapíná vitamin D. To vysvětluje souvislost mezi jeho nedostatkem a náchylností k infekcím.",
+          "en": "Vitamin D switches on LL-37 production in cells. This explains the link between its deficiency and susceptibility to infection."
+        },
+        "species": "human",
+        "studyType": "observational",
+        "outcome": "positive",
+        "citation": "Práce o regulaci genu pro katelicidin vitaminem D."
+      },
+      {
+        "claim": {
+          "cs": "V laboratorních podmínkách usmrcuje peptid bakterie včetně těch chráněných biofilmem a odolných vůči antibiotikům.",
+          "en": "In laboratory conditions the peptide kills bacteria, including biofilm-protected and antibiotic-resistant ones."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "positive",
+        "citation": "Práce k antimikrobiálnímu působení LL-37."
+      },
+      {
+        "claim": {
+          "cs": "Ve vyšších koncentracích poškozuje peptid i lidské buňky, včetně červených krvinek.",
+          "en": "At higher concentrations the peptide damages human cells too, red blood cells included."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "negative",
+        "citation": "Práce k cytotoxicitě antimikrobiálních peptidů."
+      }
+    ],
+    "replicationStatus": "independently_replicated"
+  },
+  "risk": {
+    "tier": "R3",
+    "reasons": [
+      {
+        "cs": "Pro injekční podávání u lidí neexistují žádná bezpečnostní data. Humánní zkušenost se týká podání na ránu, což je jiná situace.",
+        "en": "For injected administration in humans there are no safety data. Human experience concerns application to a wound, which is a different situation."
+      },
+      {
+        "cs": "Peptid má doloženou úlohu ve vzniku lupénky, kde se podílí na reakci proti vlastní tkáni. Je to jedna z mála látek v katalogu, u které se ví o konkrétním způsobu, jakým může uškodit.",
+        "en": "The peptide has a documented role in the development of psoriasis, where it takes part in a reaction against the body's own tissue. It is one of the few substances in this catalogue with a known specific way of causing harm."
+      },
+      {
+        "cs": "Ve vyšších koncentracích narušuje membrány i vlastních buněk. Tělo proto peptid vyrábí místně a v omezeném množství, což injekce obchází.",
+        "en": "At higher concentrations it disrupts the membranes of the body's own cells too. That is why the body makes it locally and in limited amounts, which an injection bypasses."
+      },
+      {
+        "cs": "Prodávaný peptid nepodléhá kontrole a u molekuly této velikosti nelze bez laboratoře poznat, jestli je ve vialce to, co má být.",
+        "en": "The peptide sold is subject to no control, and for a molecule this size it is impossible to tell without a laboratory whether the vial contains what it should."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Zhoršení lupénky nebo jiného autoimunitního onemocnění kůže",
+        "en": "Worsening of psoriasis or another autoimmune skin disease"
+      },
+      {
+        "cs": "U lidí podávajících si peptid injekčně nejsou příhody systematicky sledovány",
+        "en": "In people injecting the peptide, events are not systematically monitored"
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Zapojení do autoimunitních dějů je hlavní obava a není teoretická. Kromě lupénky se LL-37 zmiňuje i v souvislosti s růžovkou a s lupusem, tedy s onemocněními, při kterých se imunita obrací proti vlastnímu tělu.",
+        "en": "Involvement in autoimmune processes is the main concern and it is not theoretical. Besides psoriasis, LL-37 is also mentioned in connection with rosacea and lupus, diseases in which immunity turns against the body itself."
+      },
+      {
+        "cs": "Poškození vlastních buněk při vyšších koncentracích je doložené v laboratorních podmínkách. Jaká koncentrace vznikne po injekci u člověka, nikdo neměřil.",
+        "en": "Damage to the body's own cells at higher concentrations is documented in laboratory conditions. What concentration an injection produces in a human has never been measured."
+      },
+      {
+        "cs": "Peptid podporuje tvorbu nových cév, což s sebou nese stejnou obavu jako u ostatních regeneračních peptidů: u člověka s nepoznaným nádorem není podpora prokrvení žádoucí.",
+        "en": "The peptide promotes new vessel growth, carrying the same concern as other regenerative peptides: in someone with an undetected tumour, promoting blood supply is not desirable."
+      },
+      {
+        "cs": "Chronické potíže, kvůli kterým se LL-37 kupuje, mívají příčinu, kterou je potřeba najít. Podávání antimikrobiální látky bez určení původce znamená hlavně odklad.",
+        "en": "The chronic problems LL-37 is bought for usually have a cause that needs finding. Taking an antimicrobial substance without identifying the pathogen mainly means delay."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "LL-37 zabíjí bakterie mechanicky. Molekula má jednu stranu nabitou a druhou mastnou, což jí umožní zachytit se na povrchu bakterie a zabořit se do jejího obalu. Vzniknou v něm díry a bakterie se rozpadne.\n\nTenhle způsob má zajímavou vlastnost: bakterie proti němu obtížně získávají odolnost. Odolnost proti běžnému antibiotiku vzniká změnou jediné bílkoviny, ale bránit se proti něčemu, co napadá samotný obal, by znamenalo přestavět celý povrch buňky. Právě proto je o antimikrobiální peptidy odborný zájem.\n\nLL-37 ale nedělá jen tohle. Přivolává imunitní buňky k místu infekce, řídí zánětlivou odpověď a podílí se na hojení a na tvorbě nových cév. Je to spíš dirigent než zbraň.\n\nA z toho plyne i jeho problém. Molekula, která umí narušit obal bakterie, umí narušit i membránu vlastní buňky, jen k tomu potřebuje vyšší koncentraci. Tělo to řeší tím, že peptid vyrábí přesně tam, kde je potřeba, a jinde jeho hladinu drží nízko.\n\nA je tu ještě jedna věc, kterou žádná jiná látka v tomhle katalogu nemá popsanou tak jasně. Když se LL-37 setká s DNA z rozpadlých vlastních buněk, vytvoří s ní komplex, který imunitní systém rozpozná jako cizí. Tímhle způsobem se z obranné látky stává spouštěč zánětu proti vlastní tkáni. U lupénky je to jeden z ústředních dějů.",
+    "en": "LL-37 kills bacteria mechanically. The molecule has one charged side and one fatty side, letting it latch onto a bacterium's surface and bury itself in its envelope. Holes form and the bacterium falls apart.\n\nThis approach has an interesting property: bacteria acquire resistance to it only with difficulty. Resistance to a conventional antibiotic arises from changing a single protein, but defending against something that attacks the envelope itself would mean rebuilding the entire cell surface. That is precisely why antimicrobial peptides attract professional interest.\n\nBut LL-37 does more than this. It summons immune cells to the site of infection, directs the inflammatory response and takes part in healing and in forming new blood vessels. It is a conductor rather than a weapon.\n\nAnd from that comes its problem. A molecule able to disrupt a bacterial envelope can disrupt the membrane of the body's own cells too; it just needs a higher concentration. The body solves this by producing the peptide exactly where it is needed and keeping levels low elsewhere.\n\nThere is one more thing no other substance in this catalogue has described so clearly. When LL-37 meets DNA from disintegrated host cells, it forms a complex with it that the immune system recognises as foreign. In this way a defensive substance becomes a trigger of inflammation against the body's own tissue. In psoriasis that is one of the central processes."
+  },
+  "mechanismSimple": {
+    "cs": "Vlastní antibiotikum lidského těla. Zabíjí bakterie tím, že jim rozruší obal, takže si proti němu těžko vytvářejí odolnost. Tělo ho ale vyrábí cíleně v místě infekce a jinde ho drží nízko, protože ve vyšších koncentracích poškozuje i vlastní buňky. U lupénky se navíc podílí na zánětu proti vlastní tkáni.",
+    "en": "The human body's own antibiotic. It kills bacteria by disrupting their envelope, so resistance to it develops only with difficulty. But the body produces it deliberately at the site of infection and keeps it low elsewhere, because at higher concentrations it damages its own cells too. In psoriasis it also takes part in inflammation against the body's own tissue."
+  },
+  "claimedUses": [
+    {
+      "cs": "Chronické a špatně léčitelné infekce",
+      "en": "Chronic and hard-to-treat infections"
+    },
+    {
+      "cs": "Akné a záněty kůže",
+      "en": "Acne and skin inflammation"
+    },
+    {
+      "cs": "Střevní potíže a přerůstání bakterií v tenkém střevě",
+      "en": "Gut problems and small intestinal bacterial overgrowth"
+    },
+    {
+      "cs": "Hojení špatně se hojících ran",
+      "en": "Healing of poorly healing wounds"
+    },
+    {
+      "cs": "Posílení imunity",
+      "en": "Boosting immunity"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Usmrcení bakterií, plísní a některých virů v laboratorních podmínkách",
+      "en": "Killing of bacteria, fungi and some viruses in laboratory conditions"
+    },
+    {
+      "cs": "Zlepšení hojení bércových vředů při podání přímo na ránu",
+      "en": "Improved healing of leg ulcers when applied directly to the wound"
+    },
+    {
+      "cs": "Podíl na zánětlivé reakci proti vlastní tkáni u lupénky",
+      "en": "A role in the inflammatory reaction against the body's own tissue in psoriasis"
+    },
+    {
+      "cs": "Poškození lidských buněk při vyšších koncentracích",
+      "en": "Damage to human cells at higher concentrations"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Je to přirozené antibiotikum těla, takže je bezpečnější než léky.",
+        "en": "It's the body's natural antibiotic, so it's safer than medication."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "První část platí, druhá z ní neplyne. LL-37 skutečně je vlastní antimikrobiální látka a mechanismus, kterým bakterie ničí, je pozoruhodný.\n\nJenže tělo ho nevyrábí všude a stále. Vyrábí ho cíleně, v místě, kde je potřeba, a v množství, které udrží pod hranicí, kdy začne škodit vlastním buňkám. Injekce tenhle režim obchází.\n\nA hlavně: u LL-37 se ví, jak konkrétně dokáže uškodit. Podílí se na zánětlivé reakci proti vlastní tkáni u lupénky. To je popsaný děj, ne obava. U běžných antibiotik jsou nežádoucí účinky známé, měřené a předvídatelné, což je při srovnávání podstatná výhoda.",
+        "en": "The first part holds, the second does not follow. LL-37 really is the body's own antimicrobial substance and the mechanism by which it destroys bacteria is remarkable.\n\nBut the body does not make it everywhere and constantly. It makes it deliberately, where needed, and in amounts kept below the threshold at which it starts harming its own cells. An injection bypasses that regime.\n\nAnd above all: with LL-37 it is known specifically how it can cause harm. It takes part in the inflammatory reaction against the body's own tissue in psoriasis. That is a described process, not a concern. With conventional antibiotics the adverse effects are known, measured and predictable, which is a substantial advantage in any comparison."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Zabírá i na bakterie odolné vůči antibiotikům, takže vyřeší chronickou infekci.",
+        "en": "It works on antibiotic-resistant bacteria, so it will resolve a chronic infection."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "V laboratorní misce to platí a je to důvod, proč se antimikrobiální peptidy zkoumají.\n\nCesta od misky k člověku je ale u téhle skupiny látek mimořádně obtížná, a to z důvodů, které se nedají obejít. Peptid se v krvi rychle rozkládá. Váže se na bílkoviny krevní plazmy, což jeho účinek tlumí. A koncentrace, které v misce spolehlivě zabíjejí bakterie, jsou blízko těm, které poškozují vlastní buňky.\n\nProto se u LL-37 klinicky zkoušelo podání přímo na ránu, kde se vysoké koncentrace dají udržet místně. Celkové podání zkoušené nebylo.\n\nA k chronickým infekcím: pokud infekce trvá, je namístě zjistit, co ji způsobuje. Podávat antimikrobiální látku bez určení původce a bez měření účinku je postup, který nedá odpověď ani při úspěchu.",
+        "en": "In a laboratory dish it holds, and it is why antimicrobial peptides are studied.\n\nBut the path from dish to human is exceptionally difficult for this class, for reasons that cannot be worked around. The peptide breaks down rapidly in blood. It binds plasma proteins, which blunts its effect. And the concentrations that reliably kill bacteria in a dish are close to those that damage the body's own cells.\n\nThat is why LL-37 was tested clinically applied directly to a wound, where high concentrations can be maintained locally. Systemic administration was not tested.\n\nAs for chronic infections: if an infection persists, the thing to do is find out what causes it. Taking an antimicrobial substance without identifying the pathogen and without measuring the effect is an approach that gives no answer even when it succeeds."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Když ho tvorbu zapíná vitamin D, stačí ho brát a peptid si tělo vyrobí samo.",
+        "en": "Since vitamin D switches on its production, taking vitamin D is enough and the body makes the peptide itself."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Tahle úvaha je z celého záznamu nejlépe podložená a stojí za to ji nepřehlédnout.\n\nVitamin D skutečně zapíná gen pro tvorbu LL-37 v buňkách. Souvislost mezi jeho nedostatkem a náchylností k infekcím je popsaná a tenhle mechanismus ji vysvětluje. Doplnění vitaminu D při jeho nedostatku je navíc levné, bezpečné a jeho hladina se dá změřit.\n\nČeho se to netýká: doplňování vitaminu D u člověka, který ho má dost, nepřinese další zvýšení tvorby peptidu, a studie s podáváním vitaminu D pro prevenci infekcí u lidí s normální hladinou vycházejí spíš neutrálně.\n\nSprávné znění tedy zní: má smysl zjistit hladinu vitaminu D a doplnit ji, pokud je nízká. To je postup, který má oporu v datech, na rozdíl od injekcí peptidu.",
+        "en": "This reasoning is the best-supported in the whole entry and deserves not to be overlooked.\n\nVitamin D really does switch on the gene for LL-37 production in cells. The link between its deficiency and susceptibility to infection is described and this mechanism explains it. Correcting a vitamin D deficiency is also cheap, safe, and its level can be measured.\n\nWhat it does not extend to: supplementing vitamin D in someone who has enough will not further raise peptide production, and trials of vitamin D for infection prevention in people with normal levels come out largely neutral.\n\nThe accurate wording is therefore: it makes sense to check a vitamin D level and correct it if low. That is an approach with data behind it, unlike injecting the peptide."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "community_practice",
+    "route": [
+      "subcutaneous",
+      "topical"
+    ],
+    "unit": "mcg",
+    "startingDose": "komunitní praxe uvádí 50 až 100 mcg podkožně",
+    "maintenanceDose": "100 mcg denně po dobu kúry",
+    "maxReported": "500 mcg denně v anekdotických zprávách",
+    "frequency": "denně, kúra obvykle deset až třicet dní",
+    "timing": {
+      "cs": "Bez doloženého významu. Komunitní praxe volí podání večer kvůli hlášené únavě po podání.",
+      "en": "No documented significance. Community practice favours evening dosing because of reported fatigue afterwards."
+    },
+    "notes": {
+      "cs": "Žádné z uvedených čísel nepochází z humánní studie. Klinicky se zkoušelo jen podání přímo na ránu, kde se pracuje s koncentrací v přípravku, ne s dávkou v mikrogramech.\n\nU téhle látky je ale zajímavější než dávkování otázka místa. LL-37 působí tam, kde je jeho koncentrace vysoká, a v těle je právě proto vyráběn místně. Injekce do podkoží stehna nemá jak vytvořit vysokou koncentraci ve střevě nebo v dutinách, kam bývá mířena.\n\nPřepočet: vialka 5 mg naředěná 2 ml bakteriostatické vody dá 2,5 mg/ml, tedy 25 mcg na jeden dílek inzulinové stříkačky U-100. Dávka 100 mcg je pak 4 dílky.\n\nA poznámka, která je u chronických potíží užitečnější než dávka: pokud potíže trvají měsíce, patří k lékaři. Chronická infekce se dá prokázat a léčit cíleně, a pokud se nenajde, bývá příčina jiná než infekční. V obou případech je určení příčiny to, co rozhoduje.",
+      "en": "None of the figures above comes from a human study. Clinically, only application directly to a wound was tested, where one works with a concentration in a preparation, not a dose in micrograms.\n\nWith this substance, though, the question of location is more interesting than dosing. LL-37 acts where its concentration is high, and that is precisely why the body produces it locally. An injection into the thigh has no way of creating a high concentration in the gut or the sinuses, where it is often aimed.\n\nConversion: a 5 mg vial reconstituted with 2 ml of bacteriostatic water gives 2.5 mg/ml, i.e. 25 mcg per mark on a U-100 insulin syringe. A 100 mcg dose is then 4 marks.\n\nAnd a note more useful than a dose where chronic problems are concerned: if they last months, they belong with a doctor. A chronic infection can be demonstrated and treated specifically, and if none is found, the cause is usually not infectious. Either way, identifying the cause is what decides matters."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "komunitní praxe uvádí deset až třicet dní",
+    "washout": "několik týdnů mezi kúrami",
+    "notes": {
+      "cs": "Schémata kúr pocházejí z komunitní praxe a nemají oporu v datech.\n\nKrátké kúry se odůvodňují obavou z podráždění imunitního systému. Ta obava je u téhle látky namístě víc než u ostatních, protože zapojení LL-37 do autoimunitních dějů je popsané. Konkrétní délky ale vycházejí z odhadu.",
+      "en": "Course schemes come from community practice and have no basis in data.\n\nShort courses are justified by concern about irritating the immune system. That concern is more apt here than with other substances, because LL-37's involvement in autoimmune processes is described. The specific lengths, though, come from guesswork."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      5,
+      10
+    ],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce, chráněný před světlem.",
+      "en": "Powder in the refrigerator, protected from light."
+    },
+    "storageReconstituted": {
+      "cs": "Naředěný roztok v chladničce, chráněný před světlem. Údaje o stabilitě publikované nejsou.",
+      "en": "The reconstituted solution refrigerated, protected from light. No stability data are published."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Postup je obvyklý: voda po stěně vialky, převalovat mezi prsty, netřepat.\n\nU LL-37 stojí za zmínku jedna vlastnost molekuly. Peptid má jednu stranu nabitou a druhou mastnou, což znamená, že se ochotně váže na povrchy. Část podaného množství tedy může ulpět na stěně vialky nebo na stříkačce. Kolik, se bez laboratoře nezjistí.\n\nA obecná poznámka k obsahu vialky: u peptidu o 37 aminokyselinách je výroba náročnější než u krátkých peptidů, a stejně jako u ostatních položek v tomhle katalogu neexistuje způsob, jak doma ověřit, co je uvnitř.",
+      "en": "The procedure is the usual one: water down the vial wall, roll between the fingers, do not shake.\n\nOne property of the molecule is worth mentioning with LL-37. The peptide has one charged and one fatty side, which means it readily binds to surfaces. Part of the amount given may therefore stick to the vial wall or the syringe. How much cannot be established without a laboratory.\n\nAnd a general note on vial contents: for a 37-amino-acid peptide, manufacture is more demanding than for short peptides, and as with the other entries in this catalogue there is no way to verify at home what is inside."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [],
+    "uncommon": [],
+    "serious": [],
+    "frequencyDataSource": "none",
+    "onsetTiming": {
+      "cs": "Anekdotické zprávy zmiňují bolestivou reakci v místě vpichu, únavu a přechodné zhoršení potíží v prvních dnech. Nic z toho není ověřeno.",
+      "en": "Anecdotal reports mention a painful injection site reaction, fatigue and a transient worsening of symptoms in the first days. None of this is verified."
+    },
+    "note": {
+      "cs": "Pro injekční LL-37 u lidí neexistuje žádný zdroj frekvencí nežádoucích účinků. Klinicky se zkoušelo jen podání na ránu, kde byla snášenlivost dobrá.\n\nPrázdné sloupce tedy neznamenají, že látka nežádoucí účinky nemá.\n\nU LL-37 je ale namístě zdůraznit něco, co ostatní záznamy v této sekci obvykle nemají. Existuje konkrétní, popsaný způsob, jakým může tenhle peptid uškodit: zapojením do zánětlivé reakce proti vlastní tkáni. U člověka s lupénkou, růžovkou nebo jiným autoimunitním onemocněním kůže to není okrajová možnost, ale mechanismus, který je u těch onemocnění součástí jejich vzniku.",
+      "en": "For injected LL-37 in humans there is no source of adverse effect frequencies. Clinically only wound application was tested, where tolerability was good.\n\nThe empty columns therefore do not mean the substance has no adverse effects.\n\nWith LL-37 something deserves emphasis that other entries in this section usually lack. There is a specific, described way this peptide can cause harm: by taking part in an inflammatory reaction against the body's own tissue. In someone with psoriasis, rosacea or another autoimmune skin disease that is not a marginal possibility but a mechanism that is part of how those diseases arise."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Lupénka, růžovka a další autoimunitní onemocnění kůže",
+        "en": "Psoriasis, rosacea and other autoimmune skin diseases"
+      },
+      {
+        "cs": "Systémové autoimunitní onemocnění, například lupus",
+        "en": "Systemic autoimmune disease such as lupus"
+      },
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Autoimunitní onemocnění v rodinné anamnéze",
+        "en": "Family history of autoimmune disease"
+      },
+      {
+        "cs": "Nediagnostikované chronické potíže",
+        "en": "Undiagnosed chronic symptoms"
+      },
+      {
+        "cs": "Aktivní nádorové onemocnění",
+        "en": "Active malignancy"
+      },
+      {
+        "cs": "Chronické onemocnění kůže jakéhokoli typu",
+        "en": "Chronic skin disease of any kind"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Lidé s lupénkou nebo jiným autoimunitním onemocněním kůže",
+          "en": "People with psoriasis or another autoimmune skin disease"
+        },
+        "concern": {
+          "cs": "LL-37 se u lupénky podílí na vzniku zánětu proti vlastní tkáni. Podávat ho člověku s tímhle onemocněním znamená dodávat látku, která je v jeho průběhu jedním z ústředních článků.",
+          "en": "In psoriasis, LL-37 takes part in generating inflammation against the body's own tissue. Giving it to someone with that disease means supplying a substance that is one of the central links in its course."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé s nediagnostikovanými chronickými potížemi",
+          "en": "People with undiagnosed chronic symptoms"
+        },
+        "concern": {
+          "cs": "Chronická infekce se dá prokázat a léčit cíleně. Podávání antimikrobiální látky naslepo může průběh zamlžit a hlavně odkládá zjištění, o co jde.",
+          "en": "A chronic infection can be demonstrated and treated specifically. Taking an antimicrobial substance blindly can obscure the picture and, above all, delays finding out what is going on."
+        },
+        "severity": "caution"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Žádná data. Zásah do vrozené imunity je v těhotenství citlivá oblast.",
+          "en": "No data. Interfering with innate immunity is a sensitive area in pregnancy."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Vitamin D ve vysokých dávkách",
+        "description": {
+          "cs": "Vitamin D zvyšuje vlastní tvorbu LL-37. Podávání peptidu k tomu přidává další množství, jehož celkovou výši nelze odhadnout.",
+          "en": "Vitamin D increases the body's own LL-37 production. Injecting the peptide adds a further amount whose total cannot be estimated."
+        },
+        "severity": "low",
+        "evidenceBasis": "theoretical"
+      },
+      {
+        "with": "Léky tlumící imunitu",
+        "description": {
+          "cs": "Působí opačným směrem. U pacienta léčeného pro autoimunitní onemocnění by podávání peptidu mohlo jít proti smyslu léčby.",
+          "en": "They act in the opposite direction. In a patient treated for autoimmune disease, injecting the peptide could work against the purpose of the treatment."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "theoretical"
+      },
+      {
+        "with": "Antibiotika",
+        "description": {
+          "cs": "Souběžné podávání nebylo zkoumáno. U léčené infekce je podstatnější, že přidání látky bez měřitelného účinku znejasní, co za výsledek může.",
+          "en": "Concurrent use has not been studied. With a treated infection, what matters more is that adding a substance with no measurable effect obscures what is responsible for the result."
+        },
+        "severity": "low",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Nová vyrážka, zarudlé olupující se plochy nebo zhoršení stávajícího kožního onemocnění",
+        "en": "A new rash, red flaking patches or worsening of an existing skin condition"
+      },
+      {
+        "cs": "Horečka nebo zhoršení celkového stavu",
+        "en": "Fever or a general deterioration"
+      },
+      {
+        "cs": "Bolestivá a zhoršující se reakce v místě vpichu",
+        "en": "A painful and worsening injection site reaction"
+      },
+      {
+        "cs": "Bolesti kloubů nebo únava, které dříve nebyly",
+        "en": "Joint pain or fatigue that was not there before"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Stav kůže, zejména u člověka se sklonem ke kožnímu onemocnění",
+        "en": "The condition of the skin, especially in someone prone to skin disease"
+      },
+      {
+        "cs": "Hladina vitaminu D, protože je to jediný doložený způsob, jak tvorbu peptidu v těle ovlivnit",
+        "en": "Vitamin D level, since it is the only documented way to influence the body's production of the peptide"
+      },
+      {
+        "cs": "Zánětlivé ukazatele, pokud je pro ně důvod",
+        "en": "Inflammatory markers, where there is reason for them"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "kpv",
+      "relationship": "avoid",
+      "rationale": {
+        "cs": "Obě látky se prodávají na záněty, ale působí proti sobě. KPV zánětlivou odpověď tlumí, LL-37 ji naopak spouští a řídí. Kombinace tedy nemíří ke společnému cíli.\n\nU člověka se sklonem k autoimunitnímu onemocnění kůže je navíc LL-37 rizikový sám o sobě a přidání protizánětlivé látky riziko nesnižuje, jen může zamaskovat první příznaky.\n\nStudie kombinace neexistuje.",
+        "en": "Both substances are sold for inflammation, but they work against each other. KPV dampens the inflammatory response while LL-37 triggers and directs it. The combination therefore does not aim at a shared goal.\n\nIn someone prone to autoimmune skin disease, LL-37 is risky in its own right, and adding an anti-inflammatory substance does not reduce that risk; it may only mask the first signs.\n\nNo study of the combination exists."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Protichůdné působení na zánětlivou odpověď, takže výsledek nelze odhadnout",
+          "en": "Opposing effects on the inflammatory response, so the outcome cannot be predicted"
+        },
+        {
+          "cs": "Tlumení zánětu může zakrýt první příznaky autoimunitní reakce vyvolané LL-37",
+          "en": "Dampening inflammation can mask the first signs of an autoimmune reaction triggered by LL-37"
+        },
+        {
+          "cs": "Součet dvou látek bez humánních dat pro injekční podání",
+          "en": "The sum of two substances without human data for injected use"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "research_chemical",
+    "detail": {
+      "cs": "Není registrovaným léčivem nikde na světě. Klinicky se zkoušelo lokální podání na ránu, ale k registraci to nevedlo. Prodává se s označením „pouze pro výzkumné účely\".",
+      "en": "Not a registered medicine anywhere in the world. Topical wound application was tested clinically but did not lead to registration. It is sold labelled \"for research use only\"."
+    },
+    "wadaProhibited": true,
+    "wadaCategory": "S0 — neschválené látky",
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaný a k humánnímu použití se prodávat nesmí.\n\nStojí za zmínku, že pokud jde o vlastní tvorbu tohoto peptidu, existuje legální a levná cesta, jak ji podpořit: udržet dostatečnou hladinu vitaminu D. Ta se dá změřit a doplnit běžným přípravkem z lékárny.",
+      "en": "It is registered neither in Czechia nor in the European Union and may not be sold for human use.\n\nIt is worth noting that where the body's own production of this peptide is concerned, there is a legal and cheap way to support it: maintaining an adequate vitamin D level. That can be measured and corrected with an ordinary pharmacy product."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 97,
+    "glyph": "immune"
+  },
+  "sources": [
+    {
+      "title": "Přehled publikací k LL-37 na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=LL-37+cathelicidin",
+      "type": "pubmed"
+    },
+    {
+      "title": "Cathelicidin LL-37 and psoriasis — self-DNA complexes",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=LL-37+psoriasis+self-DNA+plasmacytoid",
+      "type": "pubmed"
+    },
+    {
+      "title": "Vitamin D regulation of the cathelicidin gene",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=vitamin+D+cathelicidin+antimicrobial+peptide",
+      "type": "pubmed"
+    },
+    {
+      "title": "Topical LL-37 in hard-to-heal venous leg ulcers",
+      "url": "https://clinicaltrials.gov/search?intr=LL-37",
+      "type": "clinicaltrials"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

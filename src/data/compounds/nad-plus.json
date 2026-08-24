@@ -23,7 +23,7 @@
     "discoveredBy": "Arthur Harden a William Young",
     "originalPurpose": {
       "cs": "Objeven při výzkumu kvašení jako látka nutná k tomu, aby kvasinkový výtažek zpracoval cukr. Nešlo o doplněk ani lék — byla to základní součást buněčného metabolismu, kterou má každá živá buňka.",
-      "en": "Discovered during fermentation research as a substance required for a yeast extract to process sugar. It was neither a supplement nor a drug — it is a basic component of cellular metabolism present in every living cell."
+      "en": "Discovered during fermentation research as a substance required for a yeast extract to process sugar. It was neither a supplement nor a drug: it is a basic component of cellular metabolism present in every living cell."
     },
     "milestones": [
       {
@@ -64,8 +64,8 @@
   "pharmacokinetics": {
     "halfLifeSource": "unknown",
     "halfLifeNote": {
-      "cs": "Mluvit o poločasu NAD+ je zavádějící. Není to lék, který se podá a pak z těla mizí — je to běžná součást metabolismu, kterou si tělo neustále vyrábí a spotřebovává, s obratem řádově v minutách. Podaný NAD+ se navíc z velké části rozkládá na menší stavební jednotky ještě dřív, než se dostane do buněk, a ty se pak uvnitř znovu skládají.\n\nPilotní studie ukázala, že během šestihodinové infuze se hladina v krvi nezměnila dřív než po dvou hodinách. To samo o sobě říká, že vztah mezi podanou dávkou a tím, co se děje uvnitř buněk, není přímočarý.",
-      "en": "Talking about a half-life for NAD+ is misleading. It is not a drug that is given and then disappears — it is a normal part of metabolism that the body continuously makes and consumes, with turnover on the order of minutes. Administered NAD+ is also largely broken down into smaller units before reaching cells, which then reassemble them inside.\n\nA pilot study showed that during a six-hour infusion the blood level did not change until after two hours. That alone says the relationship between the dose given and what happens inside cells is not straightforward."
+      "cs": "Mluvit o poločasu NAD+ je zavádějící. Není to lék, který se podá a pak z těla mizí: je to běžná součást metabolismu, kterou si tělo neustále vyrábí a spotřebovává, s obratem řádově v minutách. Podaný NAD+ se navíc z velké části rozkládá na menší stavební jednotky ještě dřív, než se dostane do buněk, a ty se pak uvnitř znovu skládají.\n\nPilotní studie ukázala, že během šestihodinové infuze se hladina v krvi nezměnila dřív než po dvou hodinách. To samo o sobě říká, že vztah mezi podanou dávkou a tím, co se děje uvnitř buněk, není přímočarý.",
+      "en": "Talking about a half-life for NAD+ is misleading. It is not a drug that is given and then disappears: it is a normal part of metabolism that the body continuously makes and consumes, with turnover on the order of minutes. Administered NAD+ is also largely broken down into smaller units before reaching cells, which then reassemble them inside.\n\nA pilot study showed that during a six-hour infusion the blood level did not change until after two hours. That alone says the relationship between the dose given and what happens inside cells is not straightforward."
     },
     "oralBioavailability": {
       "cs": "Podaný ústy se z velké části rozloží v trávicím traktu. To je hlavní argument zastánců nitrožilního podání — obchází trávení. Že se látka dostane do krve, ale ještě neznamená, že se dostane tam, kde má působit.",
@@ -79,8 +79,8 @@
   "evidence": {
     "grade": "C",
     "summary": {
-      "cs": "Že NAD+ je pro buněčný metabolismus nezbytný, je základní biochemie mimo jakoukoli pochybnost. To ale není totéž jako doklad, že jeho podání do žíly něčemu pomůže.\n\nHumánní data k nitrožilnímu podání jsou tenká: pilotní studie sledující metabolismus během infuze a menší práce o snášenlivosti. Jde o studie zaměřené na to, co se v těle děje a zda je podání snesitelné, ne na to, jestli přináší nějaký užitek. Účinky, kvůli kterým se infuze prodávají — více energie, zpomalení stárnutí, lepší soustředění — v kontrolovaných humánních studiích doloženy nejsou.\n\nJde o názorný příklad rozdílu mezi tím, že látka je v těle důležitá, a tím, že její dodání zvenčí něco změní.",
-      "en": "That NAD+ is essential to cellular metabolism is basic biochemistry beyond any doubt. That is not the same as evidence that putting it into a vein helps with anything.\n\nHuman data for intravenous use are thin: pilot studies tracking metabolism during infusion and smaller work on tolerability. These are studies of what happens in the body and whether administration is tolerable, not of whether it brings any benefit. The effects the infusions are sold for — more energy, slower ageing, better focus — are not documented in controlled human trials.\n\nIt is a clear illustration of the difference between a substance being important in the body and supplying it from outside changing anything."
+      "cs": "Že NAD+ je pro buněčný metabolismus nezbytný, je základní biochemie mimo jakoukoli pochybnost. To ale není totéž jako doklad, že jeho podání do žíly něčemu pomůže.\n\nHumánní data k nitrožilnímu podání jsou tenká: pilotní studie sledující metabolismus během infuze a menší práce o snášenlivosti. Jde o studie zaměřené na to, co se v těle děje a zda je podání snesitelné, ne na to, jestli přináší nějaký užitek. Účinky, kvůli kterým se infuze prodávají, více energie, zpomalení stárnutí, lepší soustředění — v kontrolovaných humánních studiích doloženy nejsou.\n\nJde o názorný příklad rozdílu mezi tím, že látka je v těle důležitá, a tím, že její dodání zvenčí něco změní.",
+      "en": "That NAD+ is essential to cellular metabolism is basic biochemistry beyond any doubt. That is not the same as evidence that putting it into a vein helps with anything.\n\nHuman data for intravenous use are thin: pilot studies tracking metabolism during infusion and smaller work on tolerability. These are studies of what happens in the body and whether administration is tolerable, not of whether it brings any benefit. The effects the infusions are sold for, more energy, slower ageing, better focus — are not documented in controlled human trials.\n\nIt is a clear illustration of the difference between a substance being important in the body and supplying it from outside changing anything."
     },
     "humanTrialCount": 3,
     "largestHumanTrialN": 30,
@@ -211,7 +211,7 @@
       },
       "verdict": "partially_supported",
       "explanation": {
-        "cs": "Do krve se skutečně dostane celá dávka, to je definice nitrožilního podání. Jenže vstřebatelnost do krve není totéž co dostupnost uvnitř buňky, kde NAD+ působí. Podaná molekula se z velké části rozloží na menší jednotky, které se teprve v buňce znovu skládají — což je stejná cesta, jakou fungují prekurzory podávané ústy.",
+        "cs": "Do krve se skutečně dostane celá dávka, to je definice nitrožilního podání. Jenže vstřebatelnost do krve není totéž co dostupnost uvnitř buňky, kde NAD+ působí. Podaná molekula se z velké části rozloží na menší jednotky, které se teprve v buňce znovu skládají, což je stejná cesta, jakou fungují prekurzory podávané ústy.",
         "en": "The whole dose does reach the blood; that is the definition of intravenous administration. But bioavailability to blood is not the same as availability inside the cell, where NAD+ acts. The administered molecule is largely broken into smaller units that are only reassembled inside the cell — the same route by which oral precursors work."
       }
     },
@@ -233,8 +233,8 @@
       },
       "verdict": "unsupported",
       "explanation": {
-        "cs": "Práce na hlodavcích ukázaly zlepšení některých ukazatelů, ale používaly jinou cestu podání a jiné látky (prekurzory). Přenést to na šestihodinovou infuzi u člověka není podložený krok — a humánní studie zaměřená na délku života neexistuje ani náhodou.",
-        "en": "Rodent work showed improvement in some markers, but used a different route and different substances (precursors). Transferring that to a six-hour infusion in humans is not a supported step — and a human lifespan study does not remotely exist."
+        "cs": "Práce na hlodavcích ukázaly zlepšení některých ukazatelů, ale používaly jinou cestu podání a jiné látky (prekurzory). Přenést to na šestihodinovou infuzi u člověka není podložený krok a humánní studie zaměřená na délku života neexistuje ani náhodou.",
+        "en": "Rodent work showed improvement in some markers, but used a different route and different substances (precursors). Transferring that to a six-hour infusion in humans is not a supported step and a human lifespan study does not remotely exist."
       }
     }
   ],
@@ -248,8 +248,8 @@
     ],
     "unit": "mg",
     "notes": {
-      "cs": "Dávkování na infuzních klinikách nevychází z klinických studií — žádná studie neurčila dávku, při které by byl doložen užitek. Pilotní práce používaly řádově stovky miligramů podávané pomalu po dobu hodin, a to se záměrem sledovat metabolismus, ne léčit.\n\nRozhodující je rychlost, ne jen množství. Nepříjemné pocity při infuzi rostou přímo s tím, jak rychle látka kape. Nitrožilní podání je navíc zdravotnický výkon, který patří do rukou zdravotníka — riziko se netýká jen látky, ale i sterility a zavedení kanyly.",
-      "en": "Dosing at infusion clinics does not derive from clinical trials — no study has established a dose at which benefit is documented. Pilot work used on the order of hundreds of milligrams given slowly over hours, and with the aim of tracking metabolism, not treating.\n\nRate matters, not just amount. Discomfort during infusion rises directly with how fast the substance runs in. Intravenous administration is also a medical procedure belonging in the hands of a healthcare professional — the risk concerns not only the substance but sterility and cannulation."
+      "cs": "Dávkování na infuzních klinikách nevychází z klinických studií, žádná studie neurčila dávku, při které by byl doložen užitek. Pilotní práce používaly řádově stovky miligramů podávané pomalu po dobu hodin, a to se záměrem sledovat metabolismus, ne léčit.\n\nRozhodující je rychlost, ne jen množství. Nepříjemné pocity při infuzi rostou přímo s tím, jak rychle látka kape. Nitrožilní podání je navíc zdravotnický výkon, který patří do rukou zdravotníka — riziko se netýká jen látky, ale i sterility a zavedení kanyly.",
+      "en": "Dosing at infusion clinics does not derive from clinical trials, no study has established a dose at which benefit is documented. Pilot work used on the order of hundreds of milligrams given slowly over hours, and with the aim of tracking metabolism, not treating.\n\nRate matters, not just amount. Discomfort during infusion rises directly with how fast the substance runs in. Intravenous administration is also a medical procedure belonging in the hands of a healthcare professional — the risk concerns not only the substance but sterility and cannulation."
     }
   },
   "cycling": {

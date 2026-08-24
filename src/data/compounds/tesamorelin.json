@@ -10,7 +10,7 @@
   "chemicalClass": "synthetic_peptide_analog",
   "classNote": {
     "cs": "Syntetický analog přirozeného hormonu GHRH o 44 aminokyselinách. Na začátek řetězce je navázána mastná kyselina, která ho chrání před rychlým rozpadem — proto se zde neuvádí jednopísmenná sekvence.",
-    "en": "A synthetic analog of the natural hormone GHRH, 44 amino acids long. A fatty acid is attached to the start of the chain to protect it from rapid breakdown — which is why no single-letter sequence is given here."
+    "en": "A synthetic analog of the natural hormone GHRH, 44 amino acids long. A fatty acid is attached to the start of the chain to protect it from rapid breakdown, which is why no single-letter sequence is given here."
   },
   "aminoAcidCount": 44,
   "molecularWeight": 5135.9,
@@ -53,8 +53,8 @@
     "halfLifeSource": "manufacturer_label",
     "halfLifeSourceCitation": "Souhrn údajů o přípravku Egrifta (FDA)",
     "halfLifeNote": {
-      "cs": "Poločas je velmi krátký, v řádu desítek minut. To ale neznamená krátké působení: tesamorelin nepůsobí sám, jen spouští výdej vlastního růstového hormonu z podvěsku mozkového. Odezní tedy rychle, ale následek — vyplavená dávka růstového hormonu — trvá déle.\n\nProto se podává jednou denně večer: napodobuje se tím přirozený noční vrchol výdeje růstového hormonu.",
-      "en": "The half-life is very short, on the order of tens of minutes. That does not mean short action: tesamorelin does not act by itself, it only triggers release of the body's own growth hormone from the pituitary. It clears quickly, but the consequence — the released growth hormone — lasts longer.\n\nThis is why it is given once daily in the evening: it mimics the natural nocturnal peak of growth hormone release."
+      "cs": "Poločas je velmi krátký, v řádu desítek minut. To ale neznamená krátké působení: tesamorelin nepůsobí sám, jen spouští výdej vlastního růstového hormonu z podvěsku mozkového. Odezní tedy rychle, ale následek, vyplavená dávka růstového hormonu — trvá déle.\n\nProto se podává jednou denně večer: napodobuje se tím přirozený noční vrchol výdeje růstového hormonu.",
+      "en": "The half-life is very short, on the order of tens of minutes. That does not mean short action: tesamorelin does not act by itself, it only triggers release of the body's own growth hormone from the pituitary. It clears quickly, but the consequence, the released growth hormone — lasts longer.\n\nThis is why it is given once daily in the evening: it mimics the natural nocturnal peak of growth hormone release."
     },
     "metabolism": {
       "cs": "Rozkládá se štěpením peptidové kostry jako běžná bílkovina.",
@@ -64,8 +64,8 @@
   "evidence": {
     "grade": "A",
     "summary": {
-      "cs": "V rámci své schválené indikace dobře doložený lék: randomizované studie s placebem, posouzení lékovou agenturou, změřené frekvence nežádoucích účinků. Doloženo je snížení nadbytečného břišního tuku u pacientů s HIV a lipodystrofií.\n\nDůležité je ale, na koho se ty důkazy vztahují. Studie probíhaly u lidí s konkrétním onemocněním a konkrétní příčinou hromadění tuku. Že by látka fungovala stejně u zdravého člověka, který chce zhubnout nebo zpomalit stárnutí, doloženo není — a právě k tomu se na šedém trhu prodává.",
-      "en": "Within its approved indication a well-documented drug: randomised placebo-controlled trials, drug agency assessment, measured adverse effect frequencies. What is documented is a reduction of excess abdominal fat in HIV patients with lipodystrophy.\n\nWhat matters is who that evidence applies to. The trials were run in people with a specific disease and a specific cause of fat accumulation. That the substance would work the same way in a healthy person wanting to lose weight or slow ageing is not documented — and that is exactly what it is sold for on the grey market."
+      "cs": "V rámci své schválené indikace dobře doložený lék: randomizované studie s placebem, posouzení lékovou agenturou, změřené frekvence nežádoucích účinků. Doloženo je snížení nadbytečného břišního tuku u pacientů s HIV a lipodystrofií.\n\nDůležité je ale, na koho se ty důkazy vztahují. Studie probíhaly u lidí s konkrétním onemocněním a konkrétní příčinou hromadění tuku. Že by látka fungovala stejně u zdravého člověka, který chce zhubnout nebo zpomalit stárnutí, doloženo není, a právě k tomu se na šedém trhu prodává.",
+      "en": "Within its approved indication a well-documented drug: randomised placebo-controlled trials, drug agency assessment, measured adverse effect frequencies. What is documented is a reduction of excess abdominal fat in HIV patients with lipodystrophy.\n\nWhat matters is who that evidence applies to. The trials were run in people with a specific disease and a specific cause of fat accumulation. That the substance would work the same way in a healthy person wanting to lose weight or slow ageing is not documented, and that is exactly what it is sold for on the grey market."
     },
     "humanTrialCount": 6,
     "largestHumanTrialN": 816,
@@ -109,8 +109,8 @@
     "tier": "R2",
     "reasons": [
       {
-        "cs": "Humánní bezpečnostní data existují a jsou dobrá — ale platí pro schválenou indikaci a sledovanou populaci pacientů s HIV.",
-        "en": "Human safety data exist and are good — but they apply to the approved indication and a monitored population of HIV patients."
+        "cs": "Humánní bezpečnostní data existují a jsou dobrá, ale platí pro schválenou indikaci a sledovanou populaci pacientů s HIV.",
+        "en": "Human safety data exist and are good, but they apply to the approved indication and a monitored population of HIV patients."
       },
       {
         "cs": "Použití, kvůli kterému se látka kupuje na šedém trhu (hubnutí, omlazení u zdravých lidí), nebylo zkoumáno vůbec.",
@@ -152,12 +152,12 @@
     ]
   },
   "mechanism": {
-    "cs": "Napodobuje hormon GHRH, kterým hypotalamus říká podvěsku mozkovému, aby vyplavil růstový hormon. Tesamorelin tedy sám žádný hormon nedodává — jen stiskne spínač, který v těle už je.\n\nTo má důsledek, který se často přehlíží: výdej zůstává pod kontrolou zpětné vazby. Když hladina růstového hormonu stoupne, tělo si samo přibrzdí. Proto se s tesamorelinem nedá dosáhnout takových hladin jako s podáním růstového hormonu zvenčí — a proto je také bezpečnější.",
-    "en": "It mimics GHRH, the hormone by which the hypothalamus tells the pituitary to release growth hormone. Tesamorelin therefore supplies no hormone itself — it only presses a switch the body already has.\n\nThis has an often-overlooked consequence: release stays under feedback control. When growth hormone rises, the body throttles itself. So tesamorelin cannot reach the levels achievable by giving growth hormone from outside — and that is also why it is safer."
+    "cs": "Napodobuje hormon GHRH, kterým hypotalamus říká podvěsku mozkovému, aby vyplavil růstový hormon. Tesamorelin tedy sám žádný hormon nedodává, jen stiskne spínač, který v těle už je.\n\nTo má důsledek, který se často přehlíží: výdej zůstává pod kontrolou zpětné vazby. Když hladina růstového hormonu stoupne, tělo si samo přibrzdí. Proto se s tesamorelinem nedá dosáhnout takových hladin jako s podáním růstového hormonu zvenčí, a proto je také bezpečnější.",
+    "en": "It mimics GHRH, the hormone by which the hypothalamus tells the pituitary to release growth hormone. Tesamorelin therefore supplies no hormone itself — it only presses a switch the body already has.\n\nThis has an often-overlooked consequence: release stays under feedback control. When growth hormone rises, the body throttles itself. So tesamorelin cannot reach the levels achievable by giving growth hormone from outside, and that is also why it is safer."
   },
   "mechanismSimple": {
-    "cs": "Řekne podvěsku mozkovému, aby vyplavil vlastní růstový hormon. Nedodává hormon zvenčí, jen zapne přepínač, který v těle už je — takže tělo si může říct dost, když je toho moc.",
-    "en": "It tells the pituitary to release the body's own growth hormone. It supplies no hormone from outside, only flips a switch already present — so the body can say enough when there is too much."
+    "cs": "Řekne podvěsku mozkovému, aby vyplavil vlastní růstový hormon. Nedodává hormon zvenčí, jen zapne přepínač, který v těle už je, takže tělo si může říct dost, když je toho moc.",
+    "en": "It tells the pituitary to release the body's own growth hormone. It supplies no hormone from outside, only flips a switch already present, so the body can say enough when there is too much."
   },
   "claimedUses": [
     {
@@ -194,7 +194,7 @@
   "mythsAndClaims": [
     {
       "claim": {
-        "cs": "Funguje na hubnutí i u zdravých lidí — je to přece schválený lék na břišní tuk.",
+        "cs": "Funguje na hubnutí i u zdravých lidí: je to přece schválený lék na břišní tuk.",
         "en": "It works for weight loss in healthy people too — after all it's an approved drug for belly fat."
       },
       "verdict": "unsupported",
@@ -230,8 +230,8 @@
       "en": "Given in the evening to mimic the natural nocturnal peak of growth hormone release."
     },
     "notes": {
-      "cs": "Uvedená dávka pochází z registračního dokumentu pro léčbu lipodystrofie u pacientů s HIV a předpokládá lékařský dohled s pravidelnou kontrolou hladiny cukru a IGF-1. Pro použití mimo tuto indikaci — hubnutí nebo omlazování u zdravého člověka — žádné ověřené dávkování neexistuje.\n\nKomunitní praxe přebírá registrační dávku 2 mg denně, případně ji dělí na 1 mg, a podává ji večer před spaním. Podklad pro to je jediný: že takové číslo stojí v dokumentu určeném pro někoho jiného.\n\nJak se to počítá u prášku z neregulovaného trhu: vialka 10 mg naředěná 2 ml bakteriostatické vody dá 5 mg/ml, tedy 0,05 mg na jeden dílek inzulinové stříkačky U-100. Dávka 2 mg je pak 40 dílků, dávka 1 mg 20 dílků.",
-      "en": "The dose given comes from the registration document for HIV lipodystrophy and assumes medical supervision with regular monitoring of blood sugar and IGF-1. For use outside that indication — weight loss or rejuvenation in a healthy person — no validated dosing exists.\n\nCommunity practice adopts the registration dose of 2 mg daily, or splits it to 1 mg, given in the evening before bed. The basis for this is a single one: that such a number appears in a document intended for somebody else.\n\nHow it is calculated with powder from the unregulated market: a 10 mg vial reconstituted with 2 ml of bacteriostatic water gives 5 mg/ml, i.e. 0.05 mg per mark on a U-100 insulin syringe. A 2 mg dose is then 40 marks, a 1 mg dose 20 marks."
+      "cs": "Uvedená dávka pochází z registračního dokumentu pro léčbu lipodystrofie u pacientů s HIV a předpokládá lékařský dohled s pravidelnou kontrolou hladiny cukru a IGF-1. Pro použití mimo tuto indikaci, hubnutí nebo omlazování u zdravého člověka — žádné ověřené dávkování neexistuje.\n\nKomunitní praxe přebírá registrační dávku 2 mg denně, případně ji dělí na 1 mg, a podává ji večer před spaním. Podklad pro to je jediný: že takové číslo stojí v dokumentu určeném pro někoho jiného.\n\nJak se to počítá u prášku z neregulovaného trhu: vialka 10 mg naředěná 2 ml bakteriostatické vody dá 5 mg/ml, tedy 0,05 mg na jeden dílek inzulinové stříkačky U-100. Dávka 2 mg je pak 40 dílků, dávka 1 mg 20 dílků.",
+      "en": "The dose given comes from the registration document for HIV lipodystrophy and assumes medical supervision with regular monitoring of blood sugar and IGF-1. For use outside that indication, weight loss or rejuvenation in a healthy person — no validated dosing exists.\n\nCommunity practice adopts the registration dose of 2 mg daily, or splits it to 1 mg, given in the evening before bed. The basis for this is a single one: that such a number appears in a document intended for somebody else.\n\nHow it is calculated with powder from the unregulated market: a 10 mg vial reconstituted with 2 ml of bacteriostatic water gives 5 mg/ml, i.e. 0.05 mg per mark on a U-100 insulin syringe. A 2 mg dose is then 40 marks, a 1 mg dose 20 marks."
     }
   },
   "cycling": {

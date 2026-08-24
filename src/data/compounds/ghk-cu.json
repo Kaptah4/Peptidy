@@ -53,8 +53,8 @@
       {
         "year": 2018,
         "event": {
-          "cs": "Rozsáhlé práce popisují, že peptid ovlivňuje aktivitu velkého množství genů. Tahle zjištění se stala základem tvrzení o omlazování — a zároveň nejčastěji přeceňovanou částí jeho literatury.",
-          "en": "Extensive work describes the peptide as influencing the activity of a large number of genes. These findings became the basis of rejuvenation claims — and also the most over-interpreted part of its literature."
+          "cs": "Rozsáhlé práce popisují, že peptid ovlivňuje aktivitu velkého množství genů. Tahle zjištění se stala základem tvrzení o omlazování a zároveň nejčastěji přeceňovanou částí jeho literatury.",
+          "en": "Extensive work describes the peptide as influencing the activity of a large number of genes. These findings became the basis of rejuvenation claims and also the most over-interpreted part of its literature."
         }
       }
     ],
@@ -186,7 +186,7 @@
       },
       {
         "cs": "U člověka s Wilsonovou chorobou, tedy dědičnou poruchou vylučování mědi, je podávání mědi zásadně nebezpečné. Onemocnění přitom nemusí být do dospělosti rozpoznáno.",
-        "en": "In someone with Wilson's disease — a hereditary defect in copper excretion — administering copper is fundamentally dangerous. And the condition may go unrecognised into adulthood."
+        "en": "In someone with Wilson's disease, a hereditary defect in copper excretion — administering copper is fundamentally dangerous. And the condition may go unrecognised into adulthood."
       },
       {
         "cs": "Podpora tvorby nových cév a růstu tkáně je u člověka s nepoznaným nádorem teoretickým rizikem.",
@@ -195,8 +195,8 @@
     ]
   },
   "mechanism": {
-    "cs": "GHK je krátký úsek, který se v těle uvolňuje při rozpadu kolagenu — tedy přesně tehdy, když je tkáň poškozená. Funguje proto jako signál: kde se objeví, tam je něco k opravě.\n\nSám o sobě toho moc nedělá. Klíčová je jeho schopnost pevně vázat měď a nosit ji tam, kde je potřeba. Měď je nutná pro enzym, který sešívá vlákna kolagenu a elastinu do pevné sítě; bez ní vzniká tkáň, která nedrží. GHK-Cu tedy nedodává stavební materiál, ale nástroj, kterým se materiál spojuje.\n\nKromě toho ovlivňuje rovnováhu mezi tvorbou a odbouráváním mezibuněčné hmoty a podporuje růst nových vlásečnic.\n\nHladina GHK v plazmě s věkem klesá zhruba na třetinu. Z toho vychází celá myšlenka doplňování — jenže z toho, že něčeho s věkem ubývá, neplyne, že doplnění vrátí funkci. Šedivění vlasů s věkem také postupuje a barvení vlasů nikoho neomladí.",
-    "en": "GHK is a short stretch released in the body when collagen breaks down — exactly when tissue is damaged. It therefore acts as a signal: where it appears, something needs repairing.\n\nOn its own it does little. What matters is its ability to bind copper tightly and carry it where it is needed. Copper is required by the enzyme that cross-links collagen and elastin fibres into a firm network; without it, tissue forms that does not hold. GHK-Cu therefore supplies not building material but the tool that joins the material together.\n\nBeyond that it influences the balance between formation and breakdown of the extracellular matrix and promotes the growth of new capillaries.\n\nPlasma GHK falls with age to roughly a third. The whole idea of replenishment rests on that — but the fact that something declines with age does not mean replacing it restores function. Hair also greys with age, and dyeing it rejuvenates nobody."
+    "cs": "GHK je krátký úsek, který se v těle uvolňuje při rozpadu kolagenu, tedy přesně tehdy, když je tkáň poškozená. Funguje proto jako signál: kde se objeví, tam je něco k opravě.\n\nSám o sobě toho moc nedělá. Klíčová je jeho schopnost pevně vázat měď a nosit ji tam, kde je potřeba. Měď je nutná pro enzym, který sešívá vlákna kolagenu a elastinu do pevné sítě; bez ní vzniká tkáň, která nedrží. GHK-Cu tedy nedodává stavební materiál, ale nástroj, kterým se materiál spojuje.\n\nKromě toho ovlivňuje rovnováhu mezi tvorbou a odbouráváním mezibuněčné hmoty a podporuje růst nových vlásečnic.\n\nHladina GHK v plazmě s věkem klesá zhruba na třetinu. Z toho vychází celá myšlenka doplňování, jenže z toho, že něčeho s věkem ubývá, neplyne, že doplnění vrátí funkci. Šedivění vlasů s věkem také postupuje a barvení vlasů nikoho neomladí.",
+    "en": "GHK is a short stretch released in the body when collagen breaks down: exactly when tissue is damaged. It therefore acts as a signal: where it appears, something needs repairing.\n\nOn its own it does little. What matters is its ability to bind copper tightly and carry it where it is needed. Copper is required by the enzyme that cross-links collagen and elastin fibres into a firm network; without it, tissue forms that does not hold. GHK-Cu therefore supplies not building material but the tool that joins the material together.\n\nBeyond that it influences the balance between formation and breakdown of the extracellular matrix and promotes the growth of new capillaries.\n\nPlasma GHK falls with age to roughly a third. The whole idea of replenishment rests on that, but the fact that something declines with age does not mean replacing it restores function. Hair also greys with age, and dyeing it rejuvenates nobody."
   },
   "mechanismSimple": {
     "cs": "Je to signál poškozené tkáně, který zároveň přináší měď — kov, bez kterého se kolagen a elastin nedají pevně propojit. Nedodává materiál, dodává nástroj. V kůži je jeho účinek doložený, injekčně o něm nic nevíme.",
@@ -268,7 +268,7 @@
       },
       "verdict": "contradicted",
       "explanation": {
-        "cs": "Peptid přirozený je, ale to není celá molekula. Podává se komplex s mědí, a měď je kov, u kterého je rozdíl mezi potřebným množstvím a škodlivým překvapivě malý.\n\nTělo si příjem mědi hlídá ve střevě — když je jí dost, vstřebá se jí méně. Injekce tuhle pojistku obejde úplně. Kolik mědi se opakovaným podáváním nastřádá, nikdo neměřil, a u člověka s nerozpoznanou dědičnou poruchou vylučování mědi jde o skutečné nebezpečí.\n\nNavíc platí obecné pravidlo: hladina GHK v těle je za normálních okolností nízká a stoupá cíleně jen tam, kde je poškození. Injekce ji zvedne všude.",
+        "cs": "Peptid přirozený je, ale to není celá molekula. Podává se komplex s mědí, a měď je kov, u kterého je rozdíl mezi potřebným množstvím a škodlivým překvapivě malý.\n\nTělo si příjem mědi hlídá ve střevě, když je jí dost, vstřebá se jí méně. Injekce tuhle pojistku obejde úplně. Kolik mědi se opakovaným podáváním nastřádá, nikdo neměřil, a u člověka s nerozpoznanou dědičnou poruchou vylučování mědi jde o skutečné nebezpečí.\n\nNavíc platí obecné pravidlo: hladina GHK v těle je za normálních okolností nízká a stoupá cíleně jen tam, kde je poškození. Injekce ji zvedne všude.",
         "en": "The peptide is natural, but it is not the whole molecule. What is administered is a complex with copper, and copper is a metal where the gap between the needed amount and the harmful amount is surprisingly small.\n\nThe body regulates copper intake in the gut — when there is enough, less is absorbed. An injection bypasses that safeguard entirely. How much copper accumulates with repeated administration has not been measured, and in someone with an unrecognised hereditary copper excretion defect it is a genuine danger.\n\nA general rule also applies: the body's GHK level is normally low and rises deliberately only where there is damage. An injection raises it everywhere."
       }
     }
@@ -320,8 +320,8 @@
     },
     "lightSensitive": true,
     "notes": {
-      "cs": "Vialky se často prodávají v mnohem větších gramážích než ostatní peptidy — 50 nebo 100 mg — protože se počítá i s přípravou domácí kosmetiky.\n\nDomácí míchání krému s GHK-Cu je něco jiného než domácí příprava injekce. V prvním případě jde o kosmetiku, kde je hlavním rizikem podráždění kůže a mikrobiální kontaminace přípravku. V druhém o podávání kovu do těla bez jakékoli kontroly množství.\n\nModré zabarvení je jediná vlastnost, kterou lze bez laboratoře ověřit — ale ověřuje jen přítomnost mědi, ne to, že je navázaná na správný peptid.",
-      "en": "Vials are often sold in much larger amounts than other peptides — 50 or 100 mg — because home cosmetic preparation is anticipated.\n\nMixing a GHK-Cu cream at home is a different matter from preparing an injection at home. The first is cosmetics, where the main risks are skin irritation and microbial contamination of the product. The second is administering a metal into the body with no control over the amount.\n\nThe blue colour is the only property verifiable without a laboratory — but it verifies only the presence of copper, not that it is bound to the right peptide."
+      "cs": "Vialky se často prodávají v mnohem větších gramážích než ostatní peptidy — 50 nebo 100 mg, protože se počítá i s přípravou domácí kosmetiky.\n\nDomácí míchání krému s GHK-Cu je něco jiného než domácí příprava injekce. V prvním případě jde o kosmetiku, kde je hlavním rizikem podráždění kůže a mikrobiální kontaminace přípravku. V druhém o podávání kovu do těla bez jakékoli kontroly množství.\n\nModré zabarvení je jediná vlastnost, kterou lze bez laboratoře ověřit, ale ověřuje jen přítomnost mědi, ne to, že je navázaná na správný peptid.",
+      "en": "Vials are often sold in much larger amounts than other peptides — 50 or 100 mg, because home cosmetic preparation is anticipated.\n\nMixing a GHK-Cu cream at home is a different matter from preparing an injection at home. The first is cosmetics, where the main risks are skin irritation and microbial contamination of the product. The second is administering a metal into the body with no control over the amount.\n\nThe blue colour is the only property verifiable without a laboratory, but it verifies only the presence of copper, not that it is bound to the right peptide."
     }
   },
   "sideEffects": {
@@ -353,16 +353,16 @@
     "serious": [],
     "frequencyDataSource": "case_reports",
     "onsetTiming": {
-      "cs": "Podráždění kůže se objevuje v prvních dnech používání. Následky spojené s mědí by se projevily až po delším opakovaném podávání — a nikdo je nesleduje.",
-      "en": "Skin irritation appears in the first days of use. Copper-related consequences would only appear after longer repeated administration — and nobody is monitoring them."
+      "cs": "Podráždění kůže se objevuje v prvních dnech používání. Následky spojené s mědí by se projevily až po delším opakovaném podávání a nikdo je nesleduje.",
+      "en": "Skin irritation appears in the first days of use. Copper-related consequences would only appear after longer repeated administration and nobody is monitoring them."
     },
     "reversibility": {
       "cs": "Podráždění kůže odezní po vysazení. Nahromaděná měď se z těla vylučuje pomalu, převážně žlučí.",
       "en": "Skin irritation resolves after stopping. Accumulated copper is excreted slowly, mainly in the bile."
     },
     "note": {
-      "cs": "Údaje o snášenlivosti pocházejí z kosmetického použití, kde se přípravky testují a nežádoucí reakce hlásí. Tam je bezpečnostní profil dobře známý: podráždění kůže, občas alergická reakce, nic závažného.\n\nPro injekční podávání neexistuje žádný sběr dat. Prázdný sloupec závažných účinků proto neznamená, že žádné nejsou — znamená, že by je nikdo nezaznamenal.\n\nCo v přehledech nežádoucích účinků obvykle chybí úplně, je měď. Následky jejího nadbytku se neprojeví jako reakce po injekci, ale postupně, měsíce až roky, jako potíže s játry nebo nervovým systémem. Takové souvislosti se bez cíleného sledování nepoznají.",
-      "en": "Tolerability data come from cosmetic use, where products are tested and adverse reactions reported. There the safety profile is well known: skin irritation, occasional allergic reaction, nothing serious.\n\nFor injected use there is no data collection at all. An empty serious-effects column therefore does not mean there are none — it means nobody would record them.\n\nWhat is usually missing entirely from adverse effect summaries is the copper. The consequences of excess do not show up as a reaction after an injection but gradually, over months to years, as liver or nervous system trouble. Such connections are not noticed without deliberate monitoring."
+      "cs": "Údaje o snášenlivosti pocházejí z kosmetického použití, kde se přípravky testují a nežádoucí reakce hlásí. Tam je bezpečnostní profil dobře známý: podráždění kůže, občas alergická reakce, nic závažného.\n\nPro injekční podávání neexistuje žádný sběr dat. Prázdný sloupec závažných účinků proto neznamená, že žádné nejsou: znamená, že by je nikdo nezaznamenal.\n\nCo v přehledech nežádoucích účinků obvykle chybí úplně, je měď. Následky jejího nadbytku se neprojeví jako reakce po injekci, ale postupně, měsíce až roky, jako potíže s játry nebo nervovým systémem. Takové souvislosti se bez cíleného sledování nepoznají.",
+      "en": "Tolerability data come from cosmetic use, where products are tested and adverse reactions reported. There the safety profile is well known: skin irritation, occasional allergic reaction, nothing serious.\n\nFor injected use there is no data collection at all. An empty serious-effects column therefore does not mean there are none: it means nobody would record them.\n\nWhat is usually missing entirely from adverse effect summaries is the copper. The consequences of excess do not show up as a reaction after an injection but gradually, over months to years, as liver or nervous system trouble. Such connections are not noticed without deliberate monitoring."
     }
   },
   "contraindications": {
@@ -520,7 +520,7 @@
       "relationship": "theoretical_synergy",
       "rationale": {
         "cs": "Obě látky se podílejí na hojení jinou cestou: BPC-157 na tvorbě cév a na buňkách šlach a vaziva, GHK-Cu na přestavbě mezibuněčné hmoty a zesíťování kolagenu. Na papíře na sebe navazují — jedna přivede stavitele, druhá dodá nástroj.\n\nJde ale výhradně o úvahu z mechanismů. Studie kombinace neexistuje u lidí ani u zvířat.\n\nStojí za zmínku, že obě látky podporují tvorbu nových cév. Kombinace tedy teoretickou obavu z podpory růstu nepoznaného nádoru nezmírňuje, ale zdvojuje.",
-        "en": "Both substances take part in healing by different routes: BPC-157 in vessel formation and on tendon and connective tissue cells, GHK-Cu in remodelling the extracellular matrix and cross-linking collagen. On paper they follow on from each other — one brings the builders, the other supplies the tool.\n\nBut this is purely mechanistic reasoning. No study of the combination exists in humans or animals.\n\nIt is worth noting that both promote new vessel growth. The combination therefore does not ease the theoretical concern about promoting an undetected tumour — it doubles it."
+        "en": "Both substances take part in healing by different routes: BPC-157 in vessel formation and on tendon and connective tissue cells, GHK-Cu in remodelling the extracellular matrix and cross-linking collagen. On paper they follow on from each other, one brings the builders, the other supplies the tool.\n\nBut this is purely mechanistic reasoning. No study of the combination exists in humans or animals.\n\nIt is worth noting that both promote new vessel growth. The combination therefore does not ease the theoretical concern about promoting an undetected tumour — it doubles it."
       },
       "humanDataExists": false,
       "addedRisks": [
@@ -567,7 +567,7 @@
     "wadaProhibited": false,
     "controlledSubstanceConcern": false,
     "czEuStatus": {
-      "cs": "V České republice i v celé Evropské unii je povolenou kosmetickou složkou a přípravky s ním se běžně prodávají. Kosmetický přípravek přitom musí mít doloženou bezpečnost, ne účinek.\n\nJako injekční přípravek registrovaný není a k humánnímu použití se prodávat nesmí. Rozdíl je v cestě podání, ne v látce — což je u této molekuly zdroj častého nedorozumění.",
+      "cs": "V České republice i v celé Evropské unii je povolenou kosmetickou složkou a přípravky s ním se běžně prodávají. Kosmetický přípravek přitom musí mít doloženou bezpečnost, ne účinek.\n\nJako injekční přípravek registrovaný není a k humánnímu použití se prodávat nesmí. Rozdíl je v cestě podání, ne v látce, což je u této molekuly zdroj častého nedorozumění.",
       "en": "In Czechia and across the European Union it is a permitted cosmetic ingredient and products containing it are sold routinely. A cosmetic product must have documented safety, not efficacy.\n\nAs an injectable it is not registered and may not be sold for human use. The difference lies in the route, not the substance — a frequent source of confusion with this molecule."
     }
   },

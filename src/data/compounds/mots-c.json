@@ -8,7 +8,7 @@
   "isPeptide": true,
   "chemicalClass": "natural_peptide",
   "classNote": {
-    "cs": "Přirozený peptid o šestnácti aminokyselinách s neobvyklým původem: není kódovaný v jádře buňky jako drtivá většina bílkovin, ale v mitochondriální DNA. Mitochondrie tedy nejen spalují energii, ale vysílají do zbytku buňky vlastní chemické zprávy — a tohle je jedna z nich.",
+    "cs": "Přirozený peptid o šestnácti aminokyselinách s neobvyklým původem: není kódovaný v jádře buňky jako drtivá většina bílkovin, ale v mitochondriální DNA. Mitochondrie tedy nejen spalují energii, ale vysílají do zbytku buňky vlastní chemické zprávy a tohle je jedna z nich.",
     "en": "A natural sixteen-amino-acid peptide with an unusual origin: it is not encoded in the cell nucleus like the vast majority of proteins, but in mitochondrial DNA. Mitochondria therefore do not merely burn energy — they send the rest of the cell chemical messages of their own, and this is one of them."
   },
   "sequence": "MRWQEMGYIFYPRKLR",
@@ -24,8 +24,8 @@
     "discoveredYear": 2015,
     "discoveredBy": "Changhan Lee a Pinchas Cohen, University of Southern California",
     "originalPurpose": {
-      "cs": "Nebyl vyvinut, byl objeven. Vznikl při hledání odpovědi na otázku, jestli mitochondriální DNA nekóduje kromě známých bílkovin i krátké peptidy s vlastní signální rolí. Ukázalo se, že ano — a MOTS-c byl jedním z prvních.",
-      "en": "It was not developed but discovered. It emerged from asking whether mitochondrial DNA encodes, besides the known proteins, short peptides with a signalling role of their own. It turned out that it does — and MOTS-c was among the first."
+      "cs": "Nebyl vyvinut, byl objeven. Vznikl při hledání odpovědi na otázku, jestli mitochondriální DNA nekóduje kromě známých bílkovin i krátké peptidy s vlastní signální rolí. Ukázalo se, že ano a MOTS-c byl jedním z prvních.",
+      "en": "It was not developed but discovered. It emerged from asking whether mitochondrial DNA encodes, besides the known proteins, short peptides with a signalling role of their own. It turned out that it does and MOTS-c was among the first."
     },
     "milestones": [
       {
@@ -149,7 +149,7 @@
       },
       {
         "cs": "Jediné humánní bezpečnostní údaje v této oblasti se týkají upraveného analogu, tedy jiné molekuly, a nebyly zveřejněny v podobě, ze které by se dalo vycházet.",
-        "en": "The only human safety data in this area concern a modified analog — a different molecule — and were not published in a form that could be relied on."
+        "en": "The only human safety data in this area concern a modified analog — a different molecule and were not published in a form that could be relied on."
       },
       {
         "cs": "Látka zasahuje do buněčného metabolismu na velmi obecné úrovni: aktivuje hlavní energetický spínač buňky a ovlivňuje výrobu stavebních kamenů DNA. Čím obecnější zásah, tím hůř se předvídají následky.",
@@ -162,8 +162,8 @@
     ],
     "knownSeriousEvents": [
       {
-        "cs": "Žádné závažné příhody u lidí nejsou zaznamenány — protože se podávání u lidí systematicky nesleduje.",
-        "en": "No serious events in humans are recorded — because human administration is not systematically monitored."
+        "cs": "Žádné závažné příhody u lidí nejsou zaznamenány, protože se podávání u lidí systematicky nesleduje.",
+        "en": "No serious events in humans are recorded, because human administration is not systematically monitored."
       }
     ],
     "requiresMedicalAdministration": false,
@@ -177,14 +177,14 @@
         "en": "Activating the AMPK energy switch is considered favourable in ageing biology, but it is an intervention in a regulatory system that has reasons for not sitting permanently in one position. Continuous activation has not been studied in humans."
       },
       {
-        "cs": "Peptid podaný pod kůži musí projít do nitra buňky, aby dělal to, co dělá přirozený MOTS-c. Jestli se tam dostane, není doloženo — a pokud ne, účinek podávání je něco jiného než účinek popsaný v základním výzkumu.",
-        "en": "A peptide injected under the skin must enter the cell interior to do what natural MOTS-c does. Whether it gets there is not documented — and if it does not, the effect of administration is something other than the effect described in basic research."
+        "cs": "Peptid podaný pod kůži musí projít do nitra buňky, aby dělal to, co dělá přirozený MOTS-c. Jestli se tam dostane, není doloženo a pokud ne, účinek podávání je něco jiného než účinek popsaný v základním výzkumu.",
+        "en": "A peptide injected under the skin must enter the cell interior to do what natural MOTS-c does. Whether it gets there is not documented and if it does not, the effect of administration is something other than the effect described in basic research."
       }
     ]
   },
   "mechanism": {
     "cs": "MOTS-c vzniká v mitochondriích a chová se jako zpráva o jejich stavu. Když buňka strádá — při hladovění, zátěži nebo nedostatku energie —, peptid se přesouvá do buněčného jádra a mění tam aktivitu genů zapojených do zvládání zátěže.\n\nHlavní popisované působení vede přes AMPK, což je hlavní energetický spínač buňky. AMPK se zapíná, když je energie málo, a přepíná buňku z režimu stavění do režimu spalování a úklidu. Je to táž dráha, kterou aktivuje hladovění, cvičení a mimo jiné i metformin.\n\nDruhá popsaná cesta je zásah do folátového cyklu a do výroby stavebních kamenů DNA. Tady je vhodné zpozornět: totéž místo je terčem některých protinádorových léků. U MOTS-c jde o mnohem jemnější zásah, ale mechanismus je příbuzný.\n\nZ toho plyne, proč se u této látky mluví o napodobení cvičení. Cvičení aktivuje AMPK a hladinu MOTS-c zvyšuje. Otázka, kterou tahle úvaha přeskakuje, zní, jestli je zvýšený MOTS-c příčinou přínosu cvičení, nebo jen jedním z mnoha jeho průvodních jevů. Zatím se neví.",
-    "en": "MOTS-c arises in mitochondria and behaves as a report on their state. When a cell is under strain — fasting, exertion or energy shortage — the peptide moves into the cell nucleus and there alters the activity of genes involved in coping with stress.\n\nThe main described action runs through AMPK, the cell's principal energy switch. AMPK turns on when energy is scarce and shifts the cell from building mode to burning and housekeeping mode. It is the same pathway activated by fasting, by exercise and, among other things, by metformin.\n\nThe second described route is interference with the folate cycle and the production of DNA building blocks. Here it is worth paying attention: the same site is targeted by certain anticancer drugs. With MOTS-c the intervention is far gentler, but the mechanism is related.\n\nHence the talk of mimicking exercise. Exercise activates AMPK and raises MOTS-c levels. The question this reasoning skips is whether raised MOTS-c is the cause of exercise's benefit or merely one of its many accompaniments. That is not yet known."
+    "en": "MOTS-c arises in mitochondria and behaves as a report on their state. When a cell is under strain, fasting, exertion or energy shortage — the peptide moves into the cell nucleus and there alters the activity of genes involved in coping with stress.\n\nThe main described action runs through AMPK, the cell's principal energy switch. AMPK turns on when energy is scarce and shifts the cell from building mode to burning and housekeeping mode. It is the same pathway activated by fasting, by exercise and, among other things, by metformin.\n\nThe second described route is interference with the folate cycle and the production of DNA building blocks. Here it is worth paying attention: the same site is targeted by certain anticancer drugs. With MOTS-c the intervention is far gentler, but the mechanism is related.\n\nHence the talk of mimicking exercise. Exercise activates AMPK and raises MOTS-c levels. The question this reasoning skips is whether raised MOTS-c is the cause of exercise's benefit or merely one of its many accompaniments. That is not yet known."
   },
   "mechanismSimple": {
     "cs": "Je to zpráva, kterou mitochondrie posílají zbytku buňky, když dojde energie — přepne buňku do režimu spalování a úklidu, podobně jako hladovění nebo cvičení. U myší to funguje pozoruhodně dobře. U lidí to nikdo nezkusil.",
@@ -238,7 +238,7 @@
       },
       "verdict": "unsupported",
       "explanation": {
-        "cs": "Obrat o napodobení cvičení pochází z původní vědecké práce a týkal se konkrétní věci: aktivace téže dráhy, kterou zapíná zátěž.\n\nCvičení ale nedělá jednu věc. Zvyšuje sílu, mění srdce a cévy, ovlivňuje kosti, spánek, náladu i to, jak tělo zachází s cukrem — a to všechno různými cestami, z nichž MOTS-c pokrývá jednu. Vyměnit trénink za injekci znamená ponechat si jeden dílek a zahodit zbytek.\n\nA především: u myší se zlepšila výkonnost, u lidí to nikdo neměřil. Věta „dá stejné výsledky jako trénink\" nemá u člověka ani jednu studii, o kterou by se opřela.",
+        "cs": "Obrat o napodobení cvičení pochází z původní vědecké práce a týkal se konkrétní věci: aktivace téže dráhy, kterou zapíná zátěž.\n\nCvičení ale nedělá jednu věc. Zvyšuje sílu, mění srdce a cévy, ovlivňuje kosti, spánek, náladu i to, jak tělo zachází s cukrem, a to všechno různými cestami, z nichž MOTS-c pokrývá jednu. Vyměnit trénink za injekci znamená ponechat si jeden dílek a zahodit zbytek.\n\nA především: u myší se zlepšila výkonnost, u lidí to nikdo neměřil. Věta „dá stejné výsledky jako trénink\" nemá u člověka ani jednu studii, o kterou by se opřela.",
         "en": "The phrase about mimicking exercise comes from the original scientific paper and referred to something specific: activation of the same pathway that exertion switches on.\n\nBut exercise does not do one thing. It builds strength, changes the heart and vessels, affects bone, sleep, mood and how the body handles sugar — all by different routes, of which MOTS-c covers one. Swapping training for an injection means keeping one piece and discarding the rest.\n\nAnd above all: performance improved in mice; in humans nobody has measured it. The sentence \"it gives the same results as training\" has not a single human study behind it."
       }
     },
@@ -282,7 +282,7 @@
       "en": "The time of day has no documented significance. Community practice favours dosing before training or fasted, arguing it mimics the natural rise during exertion. There is no basis for this."
     },
     "notes": {
-      "cs": "Uvedená čísla nepocházejí z žádné humánní studie, protože žádná neexistuje. Vznikla přepočtem dávek používaných u myší na lidskou hmotnost.\n\nTakový přepočet je u peptidů zvlášť nespolehlivý. Myš má jiný metabolismus, jiný povrch těla vůči hmotnosti a peptidy odbourává jinou rychlostí. Standardní přepočet mezi druhy tyhle rozdíly zohledňuje jen hrubě a u signálních molekul působících uvnitř buňky nebyl ověřen vůbec.\n\nJak se to dělá v praxi: vialka 10 mg naředěná 2 ml bakteriostatické vody dá 5 mg/ml, tedy 0,05 mg na jeden dílek inzulinové stříkačky U-100. Dávka 5 mg je pak 100 dílků, tedy celá stříkačka.\n\nA jedna poznámka, která je u této látky užitečnější než dávkovací číslo: neexistuje způsob, jak zjistit, jestli podání něco udělalo. Nemá měřitelný ukazatel jako IGF-1 u růstového hormonu ani okamžitý účinek jako PT-141. Zbývá subjektivní pocit — a ten je u látky s takovouhle pověstí obzvlášť nespolehlivý.",
+      "cs": "Uvedená čísla nepocházejí z žádné humánní studie, protože žádná neexistuje. Vznikla přepočtem dávek používaných u myší na lidskou hmotnost.\n\nTakový přepočet je u peptidů zvlášť nespolehlivý. Myš má jiný metabolismus, jiný povrch těla vůči hmotnosti a peptidy odbourává jinou rychlostí. Standardní přepočet mezi druhy tyhle rozdíly zohledňuje jen hrubě a u signálních molekul působících uvnitř buňky nebyl ověřen vůbec.\n\nJak se to dělá v praxi: vialka 10 mg naředěná 2 ml bakteriostatické vody dá 5 mg/ml, tedy 0,05 mg na jeden dílek inzulinové stříkačky U-100. Dávka 5 mg je pak 100 dílků, tedy celá stříkačka.\n\nA jedna poznámka, která je u této látky užitečnější než dávkovací číslo: neexistuje způsob, jak zjistit, jestli podání něco udělalo. Nemá měřitelný ukazatel jako IGF-1 u růstového hormonu ani okamžitý účinek jako PT-141. Zbývá subjektivní pocit a ten je u látky s takovouhle pověstí obzvlášť nespolehlivý.",
       "en": "The figures above come from no human study, because none exists. They arose by converting doses used in mice to human body weight.\n\nSuch conversion is especially unreliable for peptides. A mouse has a different metabolism, a different surface-to-mass ratio and degrades peptides at a different rate. Standard interspecies conversion accounts for these differences only crudely, and for signalling molecules acting inside the cell it has not been validated at all.\n\nHow it is done in practice: a 10 mg vial reconstituted with 2 ml of bacteriostatic water gives 5 mg/ml, i.e. 0.05 mg per mark on a U-100 insulin syringe. A 5 mg dose is then 100 marks, i.e. a full syringe.\n\nAnd one note more useful here than any dosing number: there is no way to tell whether a dose did anything. There is no measurable marker like IGF-1 for growth hormone, and no immediate effect like PT-141. What remains is subjective impression — particularly unreliable for a substance with this kind of reputation."
     }
   },
@@ -290,8 +290,8 @@
     "typicalDuration": "komunitní praxe uvádí čtyři až osm týdnů",
     "washout": "několik týdnů mezi kúrami",
     "notes": {
-      "cs": "Schémata kúr pocházejí z komunitní praxe a nemají oporu v datech, protože ta u lidí nejsou vůbec.\n\nZa zmínku stojí, že u zvířecích prací se podávalo většinou souvisle po dobu experimentu, ne v kúrách. Představa nasazení a pauzy tedy nepochází ani z výzkumu, na který se látka odvolává — je to zvyk přenesený z jiných peptidů.",
-      "en": "Course schemes come from community practice and have no basis in data, because in humans there are none at all.\n\nIt is worth noting that in animal work it was mostly given continuously for the duration of the experiment, not in courses. The idea of on-and-off cycling therefore does not come even from the research the substance appeals to — it is a habit carried over from other peptides."
+      "cs": "Schémata kúr pocházejí z komunitní praxe a nemají oporu v datech, protože ta u lidí nejsou vůbec.\n\nZa zmínku stojí, že u zvířecích prací se podávalo většinou souvisle po dobu experimentu, ne v kúrách. Představa nasazení a pauzy tedy nepochází ani z výzkumu, na který se látka odvolává: je to zvyk přenesený z jiných peptidů.",
+      "en": "Course schemes come from community practice and have no basis in data, because in humans there are none at all.\n\nIt is worth noting that in animal work it was mostly given continuously for the duration of the experiment, not in courses. The idea of on-and-off cycling therefore does not come even from the research the substance appeals to: it is a habit carried over from other peptides."
     }
   },
   "reconstitution": {
@@ -326,8 +326,8 @@
       "en": "Anecdotal reports mention injection site reactions, fatigue in the first days and, in some people, better exercise tolerance. None of this is verified and for none is the frequency known."
     },
     "note": {
-      "cs": "Pro MOTS-c u lidí neexistuje žádný zdroj frekvencí nežádoucích účinků. Žádné klinické studie s tímto peptidem, žádná hlášení po uvedení na trh — protože na trh uveden nebyl — a žádný registr.\n\nPrázdné sloupce neznamenají, že látka nežádoucí účinky nemá. Znamenají, že je nikdo nesledoval. To je u této aplikace samostatná informace a je něco jiného než údaj „nežádoucí účinky nebyly pozorovány\".\n\nU látky, která zasahuje do buněčného metabolismu na tak obecné úrovni, je tahle mezera obzvlášť podstatná. Následky zásahu do energetické regulace nebo do tvorby stavebních kamenů DNA se neprojeví jako reakce po injekci — projevily by se pomalu a nenápadně, tedy způsobem, který by bez cíleného sledování nikdo nespojil s příčinou.",
-      "en": "For MOTS-c in humans there is no source of adverse effect frequencies. No clinical trials of this peptide, no post-marketing reports — because it was never marketed — and no registry.\n\nThe empty columns do not mean the substance has no adverse effects. They mean nobody has monitored them. In this application that is a piece of information in its own right, and it differs from a statement that \"no adverse effects were observed\".\n\nFor a substance interfering with cell metabolism at such a general level, this gap matters particularly. Consequences of intervening in energy regulation or in the production of DNA building blocks would not show up as a reaction after an injection — they would appear slowly and inconspicuously, in a way nobody would connect to the cause without deliberate monitoring."
+      "cs": "Pro MOTS-c u lidí neexistuje žádný zdroj frekvencí nežádoucích účinků. Žádné klinické studie s tímto peptidem, žádná hlášení po uvedení na trh, protože na trh uveden nebyl a žádný registr.\n\nPrázdné sloupce neznamenají, že látka nežádoucí účinky nemá. Znamenají, že je nikdo nesledoval. To je u této aplikace samostatná informace a je něco jiného než údaj „nežádoucí účinky nebyly pozorovány\".\n\nU látky, která zasahuje do buněčného metabolismu na tak obecné úrovni, je tahle mezera obzvlášť podstatná. Následky zásahu do energetické regulace nebo do tvorby stavebních kamenů DNA se neprojeví jako reakce po injekci — projevily by se pomalu a nenápadně, tedy způsobem, který by bez cíleného sledování nikdo nespojil s příčinou.",
+      "en": "For MOTS-c in humans there is no source of adverse effect frequencies. No clinical trials of this peptide, no post-marketing reports, because it was never marketed and no registry.\n\nThe empty columns do not mean the substance has no adverse effects. They mean nobody has monitored them. In this application that is a piece of information in its own right, and it differs from a statement that \"no adverse effects were observed\".\n\nFor a substance interfering with cell metabolism at such a general level, this gap matters particularly. Consequences of intervening in energy regulation or in the production of DNA building blocks would not show up as a reaction after an injection — they would appear slowly and inconspicuously, in a way nobody would connect to the cause without deliberate monitoring."
     }
   },
   "contraindications": {
@@ -366,8 +366,8 @@
           "en": "People with diabetes"
         },
         "concern": {
-          "cs": "U zvířat látka zlepšuje citlivost na inzulin, což by u léčeného diabetika znamenalo riziko poklesu cukru pod bezpečnou mez. Že se to u člověka děje, doloženo není — ale ani že se to neděje.",
-          "en": "In animals the substance improves insulin sensitivity, which in a treated diabetic would mean a risk of blood sugar falling below a safe level. That this happens in a human is not documented — but neither is that it does not."
+          "cs": "U zvířat látka zlepšuje citlivost na inzulin, což by u léčeného diabetika znamenalo riziko poklesu cukru pod bezpečnou mez. Že se to u člověka děje, doloženo není, ale ani že se to neděje.",
+          "en": "In animals the substance improves insulin sensitivity, which in a treated diabetic would mean a risk of blood sugar falling below a safe level. That this happens in a human is not documented, but neither is that it does not."
         },
         "severity": "caution"
       },
@@ -388,7 +388,7 @@
           "en": "Pregnancy and breastfeeding"
         },
         "concern": {
-          "cs": "Žádná data. Zásah do folátového cyklu je v těhotenství obzvlášť citlivá oblast — právě kyselina listová je v tomto období klíčová pro vývoj nervové trubice.",
+          "cs": "Žádná data. Zásah do folátového cyklu je v těhotenství obzvlášť citlivá oblast: právě kyselina listová je v tomto období klíčová pro vývoj nervové trubice.",
           "en": "No data. Interfering with the folate cycle is a particularly sensitive area in pregnancy — folic acid is precisely what matters for neural tube development at that time."
         },
         "severity": "avoid"
@@ -461,7 +461,7 @@
       "partnerId": "nad-plus",
       "relationship": "theoretical_synergy",
       "rationale": {
-        "cs": "Obě látky se týkají energetického metabolismu buňky a obou hladina s věkem klesá. Na papíře jde o dvě strany téže mince: NAD+ je palivo pro reakce, které mitochondrie potřebují, MOTS-c je signál, kterým mitochondrie hlásí, jak na tom jsou.\n\nJde ale výhradně o úvahu z mechanismů. Studie kombinace neexistuje u lidí ani u zvířat, a u MOTS-c neexistuje humánní studie ani samostatně.\n\nSpojení dvou látek, u kterých se doufá, že fungují, nezvyšuje pravděpodobnost, že fungují — jen znásobuje nejistotu a náklady.",
+        "cs": "Obě látky se týkají energetického metabolismu buňky a obou hladina s věkem klesá. Na papíře jde o dvě strany téže mince: NAD+ je palivo pro reakce, které mitochondrie potřebují, MOTS-c je signál, kterým mitochondrie hlásí, jak na tom jsou.\n\nJde ale výhradně o úvahu z mechanismů. Studie kombinace neexistuje u lidí ani u zvířat, a u MOTS-c neexistuje humánní studie ani samostatně.\n\nSpojení dvou látek, u kterých se doufá, že fungují, nezvyšuje pravděpodobnost, že fungují, jen znásobuje nejistotu a náklady.",
         "en": "Both substances concern the cell's energy metabolism and both decline with age. On paper they are two sides of one coin: NAD+ is fuel for the reactions mitochondria need, MOTS-c is the signal by which mitochondria report their state.\n\nBut this is purely mechanistic reasoning. No study of the combination exists in humans or animals, and for MOTS-c no human study exists even on its own.\n\nCombining two substances one hopes work does not raise the probability that they work — it only multiplies the uncertainty and the cost."
       },
       "humanDataExists": false,
@@ -487,8 +487,8 @@
     "wadaCategory": "S0 — neschválené látky (jakákoli farmakologicky účinná látka bez schválení kteroukoli lékovou agenturou je pro sportovce zakázaná)",
     "controlledSubstanceConcern": false,
     "czEuStatus": {
-      "cs": "V České republice ani v Evropské unii není registrovaný a nesmí se prodávat k humánnímu použití.\n\nPro sportovce pod dopingovou kontrolou je podstatné, že kategorie zakázaných látek nezahrnuje jen jmenovitě uvedené položky. Vztahuje se i na jakoukoli farmakologicky účinnou látku, která nemá schválení žádné lékové agentury — a MOTS-c do téhle skupiny spadá.",
-      "en": "It is registered neither in Czechia nor in the European Union and may not be sold for human use.\n\nFor athletes under anti-doping testing it matters that the prohibited categories do not cover only named items. They also cover any pharmacologically active substance without approval from any drug agency — and MOTS-c falls into that group."
+      "cs": "V České republice ani v Evropské unii není registrovaný a nesmí se prodávat k humánnímu použití.\n\nPro sportovce pod dopingovou kontrolou je podstatné, že kategorie zakázaných látek nezahrnuje jen jmenovitě uvedené položky. Vztahuje se i na jakoukoli farmakologicky účinnou látku, která nemá schválení žádné lékové agentury a MOTS-c do téhle skupiny spadá.",
+      "en": "It is registered neither in Czechia nor in the European Union and may not be sold for human use.\n\nFor athletes under anti-doping testing it matters that the prohibited categories do not cover only named items. They also cover any pharmacologically active substance without approval from any drug agency and MOTS-c falls into that group."
     }
   },
   "pricing": {

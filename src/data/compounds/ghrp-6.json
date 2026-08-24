@@ -1,0 +1,603 @@
+{
+  "id": "ghrp-6",
+  "name": "GHRP-6",
+  "aliases": [
+    "growth hormone releasing peptide 6",
+    "hexapeptid GHRP-6",
+    "SKF-110679"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "synthetic_peptide_analog",
+  "classNote": {
+    "cs": "Syntetický hexapeptid, historicky první látka svého druhu — první uměle vytvořený peptid, který dokázal spustit výdej růstového hormonu. Obsahuje nepřirozené aminokyseliny, proto se zde neuvádí jednopísmenná sekvence.\n\nZ dnešního pohledu je zastaralý: novější látky téhož typu dělají totéž bez jeho vedlejších účinků. Zůstává ale zajímavý právě těmi vedlejšími účinky, protože ukazují, co se stane, když se receptor osloví bez ohledu na okolí.",
+    "en": "A synthetic hexapeptide, historically the first of its kind — the first artificial peptide able to trigger growth hormone release. It contains non-natural amino acids, so no single-letter sequence is given here.\n\nBy today's standards it is outdated: newer substances of the same type do the same thing without its side effects. It remains interesting precisely because of those side effects, which show what happens when a receptor is engaged without regard for its surroundings."
+  },
+  "aminoAcidCount": 6,
+  "molecularWeight": 873,
+  "categories": [
+    "gh_axis"
+  ],
+  "primaryCategory": "gh_axis",
+  "history": {
+    "discoveredYear": 1984,
+    "discoveredBy": "Cyril Bowers",
+    "originalPurpose": {
+      "cs": "Vznikl při hledání látky, která by dokázala spustit výdej růstového hormonu jinou cestou než GHRH. Byl to průlom: ukázal, že v mozku existuje druhá, do té doby neznámá páka.\n\nJejí objev vedl později k nalezení ghrelinu, tedy přirozeného hormonu, který tuhle páku ovládá. GHRP-6 tedy nebyl jen lék v přípravě — byl to nástroj, kterým se objevil celý jeden hormonální systém.",
+      "en": "It arose from the search for a substance that could trigger growth hormone release by a route other than GHRH. It was a breakthrough: it showed there is a second, until then unknown lever in the brain.\n\nThat discovery later led to finding ghrelin, the natural hormone controlling that lever. GHRP-6 was therefore not merely a drug in development — it was the tool by which an entire hormonal system was discovered."
+    },
+    "milestones": [
+      {
+        "year": 1984,
+        "event": {
+          "cs": "První popis. Ukázalo se, že spouští výdej růstového hormonu nezávisle na GHRH a že obě cesty se dají použít současně.",
+          "en": "First description. It was shown to trigger growth hormone release independently of GHRH, and that both routes can be used together."
+        }
+      },
+      {
+        "year": 1999,
+        "event": {
+          "cs": "Objeven ghrelin — přirozený hormon, který působí na tentýž receptor. Hledání jeho zdroje bylo motivováno právě existencí GHRP-6.",
+          "en": "Ghrelin was discovered — the natural hormone acting on the same receptor. The search for its source was motivated precisely by the existence of GHRP-6."
+        }
+      },
+      {
+        "year": 2000,
+        "event": {
+          "cs": "Farmaceutický vývoj ustává. Látka spolehlivě zvedala růstový hormon, ale zároveň kortizol, prolaktin a prudkou chuť k jídlu, což z ní dělalo nepoužitelný lék.",
+          "en": "Pharmaceutical development ceases. The substance reliably raised growth hormone, but also cortisol, prolactin and a fierce appetite — making it unusable as a drug."
+        }
+      },
+      {
+        "year": 2005,
+        "event": {
+          "cs": "Objevuje se na šedém trhu, kde se prodává dodnes — často právě kvůli tomu, co bylo pro lék překážkou: kvůli zvýšení chuti k jídlu.",
+          "en": "It appears on the grey market, where it is still sold today — often for exactly what disqualified it as a drug: the increase in appetite."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Farmaceutický vývoj skončil před čtvrtstoletím a nikdo v něm nepokračuje. Vědecky ale látka zůstává důležitá jako nástroj, kterým se odhalil ghrelinový systém.\n\nNa šedém trhu se drží hlavně kvůli ceně a kvůli tomu, že prudce zvyšuje chuť k jídlu, což část uživatelů považuje za účinek, ne za nežádoucí projev.",
+      "en": "Pharmaceutical development ended a quarter of a century ago and nobody is continuing it. Scientifically, though, the substance remains important as the tool that revealed the ghrelin system.\n\nOn the grey market it survives mainly on price and on the fact that it sharply increases appetite, which some users regard as the effect rather than a side effect."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeHours": 0.3,
+    "halfLifeRange": "přibližně 15 až 20 minut",
+    "halfLifeSource": "human_pk_study",
+    "halfLifeSourceCitation": "Farmakokinetická data z raných klinických studií",
+    "halfLifeNote": {
+      "cs": "Poločas kolem dvaceti minut je velmi krátký. Podání vytvoří jeden nárůst růstového hormonu, který během několika hodin odezní — stejně jako u ipamorelinu.\n\nRozdíl mezi oběma látkami tedy není v délce působení, ale v tom, na co všechno působí. Prudká chuť k jídlu nastupuje během deseti až dvaceti minut po podání a je natolik výrazná, že ji uživatelé popisují jako hlavní projev.\n\nZ krátkého poločasu plyne i praktický důsledek: veškeré účinky, příjemné i nepříjemné, jsou během několika hodin pryč.",
+      "en": "A half-life of around twenty minutes is very short. A dose produces a single growth hormone rise that subsides within hours — just as with ipamorelin.\n\nThe difference between the two substances is therefore not in duration but in what else they act on. A fierce appetite sets in ten to twenty minutes after dosing and is pronounced enough that users describe it as the main effect.\n\nThe short half-life also has a practical consequence: every effect, pleasant or not, is gone within hours."
+    },
+    "tmaxHours": 0.3,
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje. Peptid se v trávicím traktu rozloží.",
+      "en": "It does not work by mouth. The peptide is broken down in the digestive tract."
+    },
+    "metabolism": {
+      "cs": "Rozkládá se štěpením peptidové vazby. Nepřirozené aminokyseliny rozklad zpomalují natolik, aby látka po podkožním podání stihla zapůsobit.",
+      "en": "Broken down by peptide bond cleavage. Non-natural amino acids slow that enough for the substance to act after subcutaneous administration."
+    }
+  },
+  "evidence": {
+    "grade": "B",
+    "summary": {
+      "cs": "GHRP-6 má lepší humánní data než většina peptidů v tomhle katalogu, protože prošel řádným farmaceutickým výzkumem v době, kdy se hledal lék.\n\nCo je doloženo dobře: spolehlivě zvyšuje výdej růstového hormonu u lidí. Zároveň zvyšuje kortizol, prolaktin a chuť k jídlu, a právě tohle je změřené, opakovaně potvrzené a je to důvod, proč z něj lék nebyl.\n\nCo doloženo není: že by delší podávání vedlo k přírůstku svalové hmoty, úbytku tuku nebo zpomalení stárnutí. Žádná studie tyhle výsledky u GHRP-6 neměřila — stejně jako u ostatních sekretagogů.\n\nZa pozornost stojí, jak se u téhle látky změnil pohled na jeden a tentýž účinek. Prudké zvýšení chuti k jídlu bylo pro farmaceutickou firmu důvodem program zastavit; na šedém trhu je to prodejní argument pro lidi, kteří potřebují jíst víc.\n\nHodnocení „B\" tedy patří kvalitě dat o hormonálních účincích, ne důkazům o užitku.",
+      "en": "GHRP-6 has better human data than most peptides in this catalogue, because it went through proper pharmaceutical research back when a drug was being sought.\n\nWell documented: it reliably increases growth hormone release in humans. It also raises cortisol, prolactin and appetite, and that too is measured, repeatedly confirmed, and is why it never became a drug.\n\nNot documented: that longer administration leads to muscle gain, fat loss or slowed ageing. No study has measured those outcomes for GHRP-6 — as with the other secretagogues.\n\nIt is worth noting how the view of one and the same effect shifted. A sharp increase in appetite was reason enough for a pharmaceutical company to stop the programme; on the grey market it is a selling point for people who need to eat more.\n\nThe grade \"B\" therefore belongs to the quality of the hormonal data, not to evidence of benefit."
+    },
+    "humanTrialCount": 15,
+    "largestHumanTrialN": 100,
+    "findings": [
+      {
+        "claim": {
+          "cs": "U zdravých dobrovolníků zvýšilo podání hladinu růstového hormonu nezávisle na dráze GHRH; současné podání s GHRH dalo vyšší nárůst než každá látka samostatně.",
+          "en": "In healthy volunteers, administration raised growth hormone independently of the GHRH pathway; combined administration with GHRH gave a greater rise than either alone."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "positive",
+        "citation": "Rané klinické práce o synergii GHRP a GHRH."
+      },
+      {
+        "claim": {
+          "cs": "Podání zvyšuje kromě růstového hormonu i hladinu kortizolu a prolaktinu.",
+          "en": "Besides growth hormone, administration also raises cortisol and prolactin."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "negative",
+        "citation": "Hormonální profil GHRP-6 v klinických studiích."
+      },
+      {
+        "claim": {
+          "cs": "Podání vyvolává prudké zvýšení chuti k jídlu, které nastupuje během desítek minut.",
+          "en": "Administration produces a sharp increase in appetite beginning within tens of minutes."
+        },
+        "species": "human",
+        "studyType": "open_label",
+        "outcome": "mixed",
+        "citation": "Klinická pozorování účinku na chuť k jídlu."
+      },
+      {
+        "claim": {
+          "cs": "Objev látky vedl k identifikaci ghrelinu jako přirozeného hormonu působícího na tentýž receptor.",
+          "en": "The substance's discovery led to identifying ghrelin as the natural hormone acting on the same receptor."
+        },
+        "species": "human",
+        "studyType": "review",
+        "outcome": "positive",
+        "citation": "Přehledové práce k objevu ghrelinu."
+      }
+    ],
+    "replicationStatus": "independently_replicated"
+  },
+  "risk": {
+    "tier": "R2",
+    "reasons": [
+      {
+        "cs": "Humánní data z krátkodobého podávání existují a jsou slušná — látka prošla řádným farmaceutickým výzkumem.",
+        "en": "Human data from short-term administration exist and are decent — the substance went through proper pharmaceutical research."
+      },
+      {
+        "cs": "Vývoj skončil kvůli vedlejším účinkům, ne kvůli toxicitě. To je podstatný rozdíl oproti látkám staženým kvůli poškození.",
+        "en": "Development ended over side effects, not toxicity. That is an important difference from substances withdrawn for harm."
+      },
+      {
+        "cs": "Zvýšení kortizolu je u téhle látky doložené. Kortizol je stresový hormon a jeho opakované zvyšování jde proti většině cílů, kvůli kterým lidé sekretagogy berou.",
+        "en": "The rise in cortisol is documented here. Cortisol is a stress hormone and repeatedly raising it works against most of the goals people take secretagogues for."
+      },
+      {
+        "cs": "Dlouhodobé podávání nikdo nesledoval a data se týkají jednorázových nebo krátkých podání ve studiích.",
+        "en": "Nobody has monitored long-term administration, and the data concern single or short-term dosing in trials."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Ve studiích u lidí nebyla zaznamenána závažná příhoda přisouzená látce; sledování bylo krátké.",
+        "en": "No serious event attributed to the substance was recorded in human trials; follow-up was short."
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Opakované zvyšování kortizolu má u dlouhodobého podávání vlastní důsledky: zhoršenou citlivost na inzulin, horší spánek a úbytek svalové hmoty. Jsou to přesně opačné účinky, než jaké se od látky očekávají.",
+        "en": "Repeatedly raising cortisol has its own consequences with long-term use: worsened insulin sensitivity, poorer sleep and muscle loss. These are precisely the opposite of what the substance is taken for."
+      },
+      {
+        "cs": "Zvýšený prolaktin může u mužů způsobit potíže se sexuální funkcí a růst prsní žlázy. Je to doložený hormonální účinek, ne teoretická obava.",
+        "en": "Raised prolactin can cause sexual dysfunction and breast tissue growth in men. It is a documented hormonal effect, not a theoretical concern."
+      },
+      {
+        "cs": "Prudké zvýšení chuti k jídlu je u někoho žádoucí a u někoho ne. U člověka, který látku bere kvůli složení těla, jde přímo proti jeho cíli.",
+        "en": "A sharp increase in appetite is desirable for some and not for others. For someone taking it for body composition it works directly against the goal."
+      },
+      {
+        "cs": "Zvýšené IGF-1 nese stejnou teoretickou obavu u nepoznaného nádoru jako ostatní látky téhle skupiny.",
+        "en": "Raised IGF-1 carries the same theoretical concern with an undetected tumour as other substances in this class."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "GHRP-6 sedá na ghrelinový receptor v podvěsku mozkovém a spouští výdej růstového hormonu, stejnou cestou jako ipamorelin.\n\nRozdíl mezi oběma látkami je v přesnosti zásahu. Ghrelinový receptor sousedí s okruhy, které řídí chuť k jídlu, výdej kortizolu a prolaktinu. GHRP-6 je stará molekula a osloví je všechny; ipamorelin byl navržen tak, aby zasáhl jen ten jeden.\n\nProto se GHRP-6 popisuje jako špinavý sekretagog a ipamorelin jako čistý. Není to hodnocení kvality výroby, ale selektivity.\n\nCo z toho plyne prakticky: po podání GHRP-6 přijde během čtvrthodiny hlad, který uživatelé popisují jako nepřehlédnutelný. To je přesně to, co dělá ghrelin — hormon žaludku, jehož hlavní rolí je hlásit, že je čas jíst. GHRP-6 tedy nedělá nic zvláštního; napodobuje ghrelin věrněji než novější látky, včetně toho, co je na ghrelinu nepohodlné.",
+    "en": "GHRP-6 binds the ghrelin receptor in the pituitary and triggers growth hormone release, the same route as ipamorelin.\n\nThe difference lies in the precision of the hit. The ghrelin receptor neighbours circuits governing appetite and the release of cortisol and prolactin. GHRP-6 is an old molecule and engages them all; ipamorelin was designed to hit only the one.\n\nHence GHRP-6 is called a dirty secretagogue and ipamorelin a clean one. That is not a judgement about manufacturing quality but about selectivity.\n\nWhat this means in practice: within a quarter of an hour of dosing GHRP-6 comes a hunger users describe as impossible to ignore. That is exactly what ghrelin does — the stomach hormone whose main role is to announce that it is time to eat. GHRP-6 does nothing unusual; it mimics ghrelin more faithfully than newer substances, including the inconvenient parts."
+  },
+  "mechanismSimple": {
+    "cs": "Zmáčkne stejný spínač jako ipamorelin, ale méně přesně — kromě růstového hormonu zvedne i stresový hormon, prolaktin a prudkou chuť k jídlu. Napodobuje ghrelin věrněji, včetně toho nepohodlného.",
+    "en": "It flips the same switch as ipamorelin but less precisely — besides growth hormone it raises stress hormone, prolactin and a fierce appetite. It mimics ghrelin more faithfully, inconvenient parts included."
+  },
+  "claimedUses": [
+    {
+      "cs": "Zvýšení chuti k jídlu při nabírání hmotnosti",
+      "en": "Increased appetite when gaining weight"
+    },
+    {
+      "cs": "Přírůstek svalové hmoty",
+      "en": "Muscle mass gain"
+    },
+    {
+      "cs": "Rychlejší regenerace a hojení",
+      "en": "Faster recovery and healing"
+    },
+    {
+      "cs": "Zlepšení kvality spánku",
+      "en": "Improved sleep quality"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Zvýšení hladiny růstového hormonu",
+      "en": "Increased growth hormone levels"
+    },
+    {
+      "cs": "Prudké zvýšení chuti k jídlu",
+      "en": "Sharp increase in appetite"
+    },
+    {
+      "cs": "Zvýšení kortizolu a prolaktinu",
+      "en": "Raised cortisol and prolactin"
+    },
+    {
+      "cs": "Zvýšení IGF-1 při opakovaném podávání",
+      "en": "Raised IGF-1 with repeated administration"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Je levnější než ipamorelin a dělá to samé.",
+        "en": "It's cheaper than ipamorelin and does the same thing."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Na hlavní účinek — zvýšení růstového hormonu: je to pravda. Obě látky sedají na tentýž receptor a obě fungují.\n\nRozdíl je v tom, co se přidá navíc. GHRP-6 zvyšuje kortizol a prolaktin, ipamorelin ne. Kortizol je stresový hormon, který zhoršuje citlivost na inzulin a podporuje odbourávání svalu; prolaktin může u mužů způsobit potíže se sexuální funkcí.\n\nJe to tedy volba mezi nižší cenou a hormonálními účinky navíc. Pro někoho, kdo látku bere v krátké kúře a chce jíst víc, to může být přijatelné. Pro dlouhodobé podávání to přijatelné není a je to důvod, proč byl GHRP-6 nahrazen.",
+        "en": "For the main effect — raising growth hormone: it is true. Both substances bind the same receptor and both work.\n\nThe difference is what comes on top. GHRP-6 raises cortisol and prolactin, ipamorelin does not. Cortisol is a stress hormone that worsens insulin sensitivity and promotes muscle breakdown; prolactin can cause sexual dysfunction in men.\n\nSo it is a choice between a lower price and extra hormonal effects. For someone taking it in a short course wanting to eat more, that may be acceptable. For long-term use it is not, and it is why GHRP-6 was superseded."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Ten hlad po podání je důkaz, že to funguje.",
+        "en": "The hunger after dosing proves it's working."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Hlad je skutečně dobrým dokladem, že látka v těle působí: je to okamžitý, nepřehlédnutelný a mechanisticky očekávaný účinek. V tom se GHRP-6 liší od většiny peptidů v tomhle katalogu, u kterých není podle čeho poznat vůbec nic.\n\nZ hladu ale neplyne, že působí i to ostatní. Chuť k jídlu je řízena okruhy, které sousedí s tím, co spouští růstový hormon, ale nejsou totožné. Silný hlad tedy dokládá, že se peptid dostal na receptor a je aktivní, a to je víc, než se dá říct o většině ostatních látek. Nic víc ale nedokládá.\n\nMimochodem, právě tenhle účinek stojí za tím, proč se u nezkušených uživatelů GHRP-6 často vyhodnotí jako nejsilnější sekretagog. Nejnápadnější není totéž co nejúčinnější.",
+        "en": "Hunger really is good evidence that the substance is acting: it is an immediate, unmissable and mechanistically expected effect. In this GHRP-6 differs from most peptides in this catalogue, where there is nothing to judge by at all.\n\nBut hunger does not imply the rest is working. Appetite is governed by circuits neighbouring those that trigger growth hormone, not identical to them. Strong hunger therefore proves the peptide reached the receptor and is active — more than can be said for most other substances. It proves nothing beyond that.\n\nIncidentally, this effect is why inexperienced users often judge GHRP-6 the strongest secretagogue. Most noticeable is not the same as most effective."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "community_practice",
+    "route": [
+      "subcutaneous"
+    ],
+    "unit": "mcg",
+    "startingDose": "komunitní praxe uvádí 100 mcg na jedno podání",
+    "maintenanceDose": "100 až 200 mcg jednou až třikrát denně",
+    "maxReported": "300 mcg na jedno podání; vyšší dávky nezvyšují vzestup růstového hormonu úměrně, jen zesilují hlad",
+    "frequency": "jednou až třikrát denně",
+    "timing": {
+      "cs": "S odstupem od jídla, protože cukr a inzulin po jídle tlumí výdej růstového hormonu. U téhle látky je to ale ošemetné doporučení: hlad, který se dostaví do čtvrt hodiny, dodržet odstup výrazně ztěžuje.\n\nVečerní podání je pro tuhle látku problematičtější než u ostatních sekretagogů — kombinace hladu a zvýšeného kortizolu spánku neprospívá.",
+      "en": "Away from meals, since post-meal sugar and insulin blunt growth hormone release. With this substance that is an awkward recommendation: the hunger arriving within a quarter of an hour makes observing a gap considerably harder.\n\nEvening dosing is more problematic here than with other secretagogues — the combination of hunger and raised cortisol does sleep no favours."
+    },
+    "foodInteraction": {
+      "cs": "Jídlo před podáním tlumí očekávaný vzestup růstového hormonu. Po podání naopak přichází silný hlad, což je u téhle látky nejnápadnější projev.",
+      "en": "Food before dosing blunts the expected growth hormone rise. After dosing, by contrast, comes strong hunger, the substance's most conspicuous effect."
+    },
+    "notes": {
+      "cs": "Uvedená čísla pocházejí z komunitní praxe, ne z klinických studií, ty pracovaly s nitrožilním podáním v jednorázových dávkách.\n\nPlatí tu stejná fyziologická úvaha jako u ipamorelinu: zásoba růstového hormonu v podvěsku mozkovém je omezená a zvyšování dávky nad určitou mez nevede k většímu vyplavení. U GHRP-6 to ale znamená něco navíc — vyšší dávka nezvýší růstový hormon, zato zvýší hlad, kortizol a prolaktin. Zvyšovat dávku je tedy horší nápad než u novějších látek.\n\nPřepočet: vialka 5 mg naředěná 2 ml bakteriostatické vody dá 2,5 mg/ml, tedy 25 mcg na jeden dílek inzulinové stříkačky U-100. Dávka 100 mcg je pak 4 dílky.\n\nA jedna poznámka, kterou stojí za to zvážit ještě před nákupem: pokud je cílem složení těla, je zvýšení kortizolu a prudkého hladu spíš překážkou. Pokud je cílem jíst víc, je to celý smysl. GHRP-6 je látka, u které záleží na tom, co člověk chce, víc než u kterékoli jiné v téhle skupině.",
+      "en": "The figures above come from community practice, not clinical trials — those used intravenous single doses.\n\nThe same physiological reasoning applies as with ipamorelin: the pituitary's growth hormone store is limited and raising the dose beyond a point produces no greater release. With GHRP-6 that means something extra: a higher dose will not raise growth hormone but will raise hunger, cortisol and prolactin. Escalating is therefore a worse idea here than with newer substances.\n\nConversion: a 5 mg vial reconstituted with 2 ml of bacteriostatic water gives 2.5 mg/ml, i.e. 25 mcg per mark on a U-100 insulin syringe. A 100 mcg dose is then 4 marks.\n\nAnd one point worth weighing before buying: if the goal is body composition, raised cortisol and fierce hunger are an obstacle. If the goal is to eat more, that is the whole point. GHRP-6 is a substance where what a person actually wants matters more than for any other in this class."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "komunitní praxe uvádí osm až dvanáct týdnů",
+    "washout": "obvykle čtyři týdny",
+    "notes": {
+      "cs": "Cyklování se odůvodňuje obavou z otupení receptoru. Stejně jako u ipamorelinu to nikdo neměřil.\n\nU GHRP-6 je ale ještě jeden důvod k pauzám, který je věcnější: opakované zvyšování kortizolu má vlastní následky, které se hromadí — zhoršená citlivost na inzulin, horší spánek, úbytek svalu. Pauza tady tedy neřeší receptor, ale kortizol.",
+      "en": "Cycling is justified by concern over receptor blunting. As with ipamorelin, nobody has measured it.\n\nWith GHRP-6 there is another, more substantive reason for breaks: repeatedly raising cortisol has consequences of its own that accumulate — worsened insulin sensitivity, poorer sleep, muscle loss. Here a break addresses not the receptor but the cortisol."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      2,
+      5,
+      10
+    ],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce, chráněný před světlem.",
+      "en": "Powder in the refrigerator, protected from light."
+    },
+    "storageReconstituted": {
+      "cs": "Naředěný roztok v chladničce, chráněný před světlem. Údaje o stabilitě konkrétně pro tuhle látku publikované nejsou.",
+      "en": "The reconstituted solution refrigerated, protected from light. No stability data specific to this substance are published."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Postup je obvyklý: voda po stěně vialky, převalovat mezi prsty, netřepat.\n\nU téhle látky je jedna praktická výhoda, kterou většina peptidů nemá: rychlý a nepřehlédnutelný účinek na chuť k jídlu funguje jako hrubá kontrola, že ve vialce něco je. Není to důkaz čistoty ani správného množství, ale absence jakéhokoli hladu po podání je u GHRP-6 podezřelá.\n\nGHRP-2, GHRP-6 a hexarelin se prodávají ve stejně vypadajících vialkách a názvy se liší jedinou číslicí. Označení vialek je tu rozumné opatření.",
+      "en": "The procedure is the usual one: water down the vial wall, roll between the fingers, do not shake.\n\nThis substance has one practical advantage most peptides lack: the fast, unmissable effect on appetite works as a crude check that there is something in the vial. It is not proof of purity or of the right amount, but an absence of any hunger after dosing is suspicious with GHRP-6.\n\nGHRP-2, GHRP-6 and hexarelin are sold in identical-looking vials with names differing by one digit. Labelling the vials is a sensible precaution here."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [
+      {
+        "cs": "Prudké zvýšení chuti k jídlu",
+        "en": "Sharp increase in appetite"
+      }
+    ],
+    "common": [
+      {
+        "cs": "Návaly tepla a mravenčení krátce po podání",
+        "en": "Flushing and tingling shortly after dosing"
+      },
+      {
+        "cs": "Zarudnutí a svědění v místě vpichu",
+        "en": "Redness and itching at the injection site"
+      },
+      {
+        "cs": "Ospalost",
+        "en": "Drowsiness"
+      },
+      {
+        "cs": "Zadržování vody a otoky",
+        "en": "Water retention and swelling"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Brnění nebo necitlivost prstů",
+        "en": "Tingling or numbness in the fingers"
+      },
+      {
+        "cs": "Zvýšení hladiny cukru v krvi",
+        "en": "Raised blood sugar"
+      },
+      {
+        "cs": "Potíže se sexuální funkcí a citlivost prsní žlázy u mužů při zvýšeném prolaktinu",
+        "en": "Sexual dysfunction and breast tenderness in men with raised prolactin"
+      },
+      {
+        "cs": "Horší spánek při večerním podání",
+        "en": "Poorer sleep with evening dosing"
+      }
+    ],
+    "serious": [],
+    "frequencyDataSource": "anecdotal",
+    "onsetTiming": {
+      "cs": "Hlad, návaly a mravenčení nastupují během deseti až dvaceti minut po podání. Hlad je nejvýraznější v první hodině a pak slábne. Zadržování vody se objevuje po týdnech pravidelného podávání.",
+      "en": "Hunger, flushing and tingling begin ten to twenty minutes after dosing. The hunger peaks in the first hour and then eases. Water retention appears after weeks of regular use."
+    },
+    "reversibility": {
+      "cs": "Popsané účinky po vysazení odezní během jednoho dne, vzhledem ke krátkému poločasu.",
+      "en": "The described effects resolve within a day of stopping, given the short half-life."
+    },
+    "note": {
+      "cs": "Roztřídění podle frekvence vychází z anekdotických zpráv, ne z měřených dat. Výjimkou je hlad, zvýšený kortizol a prolaktin — ty byly ve studiích změřeny a jsou doložené.\n\nV klinických studiích byla snášenlivost při krátkodobém podání dobrá a závažné příhody zaznamenány nebyly. Ty studie ale sledovaly desítky lidí po dobu dnů.\n\nStojí za zopakování, že hormonální účinky uvedené výše nejsou domněnka. Zvýšení kortizolu a prolaktinu je hlavní důvod, proč farmaceutický vývoj skončil: je to změřený a opakovaně potvrzený nález.",
+      "en": "The frequency grouping comes from anecdotal reports, not measured data. The exception is hunger, raised cortisol and prolactin — those were measured in trials and are documented.\n\nIn clinical trials, short-term tolerability was good and no serious events were recorded. But those trials followed dozens of people for days.\n\nIt bears repeating that the hormonal effects above are not conjecture. The rise in cortisol and prolactin is the main reason pharmaceutical development ended, a measured and repeatedly confirmed finding."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Aktivní nádorové onemocnění",
+        "en": "Active malignancy"
+      },
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Nedospělý věk",
+        "en": "Minors"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Cukrovka nebo porucha glukózové tolerance",
+        "en": "Diabetes or impaired glucose tolerance"
+      },
+      {
+        "cs": "Zvýšený prolaktin nebo nádor podvěsku mozkového",
+        "en": "Raised prolactin or a pituitary tumour"
+      },
+      {
+        "cs": "Poruchy příjmu potravy v anamnéze",
+        "en": "History of an eating disorder"
+      },
+      {
+        "cs": "Nádor v anamnéze",
+        "en": "History of cancer"
+      },
+      {
+        "cs": "Úzkost, nespavost nebo stavy spojené se zvýšeným kortizolem",
+        "en": "Anxiety, insomnia or conditions involving raised cortisol"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Lidé s poruchou příjmu potravy v anamnéze",
+          "en": "People with a history of an eating disorder"
+        },
+        "concern": {
+          "cs": "Látka vyvolává prudký a obtížně ovladatelný hlad. U člověka se zkušeností s poruchou příjmu potravy je to zásah do oblasti, kde může způsobit víc škody než v jakékoli jiné skupině.",
+          "en": "The substance produces sharp, hard-to-control hunger. In someone with a history of an eating disorder that is an intervention in an area where it can do more harm than in any other group."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Cukrovka",
+          "en": "Diabetes"
+        },
+        "concern": {
+          "cs": "Zvýšený růstový hormon i kortizol působí proti inzulinu, takže se nepříznivý vliv na hladinu cukru u téhle látky sčítá ze dvou stran.",
+          "en": "Raised growth hormone and raised cortisol both counteract insulin, so the unfavourable effect on blood sugar adds up from two directions here."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Mladiství",
+          "en": "Adolescents"
+        },
+        "concern": {
+          "cs": "Osa růstového hormonu je v tomto věku plně funkční a její umělá stimulace nemá doložené opodstatnění.",
+          "en": "The growth hormone axis is fully functional at this age and stimulating it artificially has no documented justification."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Žádná data. Zvýšení prolaktinu je navíc v tomto období samostatný zásah do hormonální rovnováhy.",
+          "en": "No data. Raising prolactin is, in this period, an additional intervention in hormonal balance."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Léky na cukrovku",
+        "description": {
+          "cs": "Zvýšený růstový hormon a kortizol působí proti inzulinu. U člověka na antidiabeticích může být potřeba častější kontrola.",
+          "en": "Raised growth hormone and cortisol counteract insulin. Someone on diabetes medicines may need more frequent checks."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Kortikosteroidy",
+        "description": {
+          "cs": "Účinek na kortizol se sčítá. Kortikosteroidy zároveň tlumí výdej růstového hormonu, takže mohou očekávaný účinek oslabit.",
+          "en": "The effect on cortisol adds up. Corticosteroids also suppress growth hormone release, so they can blunt the expected effect."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Léky zvyšující prolaktin, například některá antipsychotika",
+        "description": {
+          "cs": "Účinky na prolaktin se sčítají, což může zesílit potíže se sexuální funkcí a růst prsní žlázy.",
+          "en": "Effects on prolactin add up, which can amplify sexual dysfunction and breast tissue growth."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Hlad, který se nedá zvládnout a vede k přejídání",
+        "en": "Hunger that cannot be managed and leads to overeating"
+      },
+      {
+        "cs": "Výtok z prsní bradavky nebo citlivost prsní žlázy",
+        "en": "Nipple discharge or breast tenderness"
+      },
+      {
+        "cs": "Trvalé brnění nebo slabost v rukou",
+        "en": "Persistent tingling or weakness in the hands"
+      },
+      {
+        "cs": "Výrazná žízeň a časté močení",
+        "en": "Marked thirst and frequent urination"
+      },
+      {
+        "cs": "Zhoršení spánku a úzkosti",
+        "en": "Worsening sleep and anxiety"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Prolaktin a ranní kortizol: u téhle látky jsou to ukazatele, které ji odlišují od novějších sekretagogů",
+        "en": "Prolactin and morning cortisol — with this substance these are the measures that set it apart from newer secretagogues"
+      },
+      {
+        "cs": "IGF-1 před zahájením a po několika týdnech",
+        "en": "IGF-1 before starting and after several weeks"
+      },
+      {
+        "cs": "Hladina cukru nalačno",
+        "en": "Fasting blood sugar"
+      },
+      {
+        "cs": "Skutečný příjem jídla, ne jen pocit — hlad z téhle látky se snadno podcení",
+        "en": "Actual food intake rather than feel — the hunger from this substance is easily underestimated"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "cjc-1295-dac",
+      "relationship": "community_practice",
+      "rationale": {
+        "cs": "Starší obdoba dvojice CJC-1295 s ipamorelinem. Fyziologická úvaha je stejná a doložená: současné podráždění dráhy GHRH a ghrelinové dráhy dá vyšší vyplavení růstového hormonu než součet obou samostatně. U GHRP-6 to bylo dokonce prokázáno v raných klinických studiích.\n\nCo se ale k vyššímu růstovému hormonu přidá, je to, co GHRP-6 přináší navíc: kortizol, prolaktin a hlad. U dvojice s ipamorelinem tenhle přívažek není.\n\nStudie téhle konkrétní kombinace u lidí neexistuje.",
+        "en": "An older counterpart to the CJC-1295 plus ipamorelin pairing. The physiological reasoning is the same and documented: stimulating the GHRH and ghrelin pathways at once releases more growth hormone than either alone. With GHRP-6 this was actually demonstrated in early clinical studies.\n\nBut what comes with the higher growth hormone is what GHRP-6 adds: cortisol, prolactin and hunger. The ipamorelin pairing has no such surcharge.\n\nNo study of this specific combination in humans exists."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Vyšší IGF-1, než jakého dosáhne kterákoli látka sama",
+          "en": "Higher IGF-1 than either substance achieves alone"
+        },
+        {
+          "cs": "Zvýšený kortizol a prolaktin, které dvojice s ipamorelinem nepřináší",
+          "en": "Raised cortisol and prolactin, which the ipamorelin pairing does not bring"
+        },
+        {
+          "cs": "Výraznější zadržování vody a otoky",
+          "en": "More pronounced water retention and swelling"
+        }
+      ]
+    },
+    {
+      "partnerId": "ipamorelin",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Obě látky sedají na tentýž ghrelinový receptor. Nejde o dvě páky, ale o dvě ruce na jedné.\n\nKombinace tedy nepřidává mechanismus — přidává jen to, čím se GHRP-6 od ipamorelinu liší, tedy kortizol, prolaktin a hlad. Kdo si k ipamorelinu přidá GHRP-6, v podstatě si vymění čistý sekretagog za špinavý a zaplatí za oba.",
+        "en": "Both substances bind the same ghrelin receptor. These are not two levers but two hands on one.\n\nThe combination therefore adds no mechanism — it adds only what distinguishes GHRP-6 from ipamorelin: cortisol, prolactin and hunger. Adding GHRP-6 to ipamorelin essentially swaps a clean secretagogue for a dirty one and pays for both."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Zdvojená stimulace téhož receptoru bez přidaného mechanismu",
+          "en": "Doubled stimulation of the same receptor with no added mechanism"
+        },
+        {
+          "cs": "Přidaný kortizol a prolaktin, kterých je ipamorelin prostý",
+          "en": "Added cortisol and prolactin, which ipamorelin is free of"
+        },
+        {
+          "cs": "Zdvojené náklady bez doloženého přínosu",
+          "en": "Doubled cost with no documented benefit"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "research_chemical",
+    "detail": {
+      "cs": "Není registrovaným léčivem nikde na světě. Farmaceutický vývoj skončil kolem roku 2000 kvůli vedlejším účinkům. Prodává se s označením „pouze pro výzkumné účely\".",
+      "en": "Not a registered medicine anywhere in the world. Pharmaceutical development ended around 2000 because of side effects. It is sold labelled \"for research use only\"."
+    },
+    "wadaProhibited": true,
+    "wadaCategory": "S2 — peptidové hormony, růstové faktory a příbuzné látky (sekretagogy růstového hormonu)",
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaný a k humánnímu použití se prodávat nesmí.\n\nPro sportovce pod dopingovou kontrolou platí zákaz stále, tedy i mimo soutěž.",
+      "en": "It is registered neither in Czechia nor in the European Union and may not be sold for human use.\n\nFor athletes under anti-doping testing the ban applies at all times, including out of competition."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 352,
+    "glyph": "gh_axis"
+  },
+  "sources": [
+    {
+      "title": "Přehled publikací k GHRP-6 na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=GHRP-6+growth+hormone+releasing+peptide",
+      "type": "pubmed"
+    },
+    {
+      "title": "Growth hormone-releasing peptides and the discovery of ghrelin",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=growth+hormone+releasing+peptides+ghrelin+discovery",
+      "type": "review"
+    },
+    {
+      "title": "WADA — seznam zakázaných látek",
+      "url": "https://www.wada-ama.org/en/prohibited-list",
+      "type": "regulatory"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

@@ -1,0 +1,568 @@
+{
+  "id": "glutathion-iv",
+  "name": "Glutathion (nitrožilní)",
+  "aliases": [
+    "glutathione IV",
+    "GSH",
+    "IV glutathion na zesvětlení pleti"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "natural_peptide",
+  "classNote": {
+    "cs": "Glutathion sám o sobě je tripeptid, který si tělo vyrábí a který je jeho hlavním vnitrobuněčným antioxidantem. Jako látka je běžný, potřebný a naprosto nesporný.\n\nTento záznam se ale netýká glutathionu jako látky. Týká se konkrétního přípravku: vysokodávkové nitrožilní infuze, obvykle kolem patnácti gramů, podávané kvůli zesvětlení pleti.\n\nRozdíl mezi látkou a přípravkem je tady zásadní a je to celý obsah téhle položky. Glutathion v jídle nebo v doplňku je jedna věc; patnáct gramů podaných do žíly na kosmetické klinice je věc úplně jiná.",
+    "en": "Glutathione itself is a tripeptide the body makes and its main intracellular antioxidant. As a substance it is commonplace, necessary and entirely uncontroversial.\n\nThis entry, however, is not about glutathione as a substance. It is about a specific product: a high-dose intravenous infusion, usually around fifteen grams, given to lighten skin.\n\nThe difference between substance and product is fundamental here and is the whole content of this entry. Glutathione in food or a supplement is one thing; fifteen grams into a vein at a cosmetic clinic is another entirely."
+  },
+  "aminoAcidCount": 3,
+  "molecularWeight": 307.3,
+  "categories": [
+    "cosmetic",
+    "immune"
+  ],
+  "primaryCategory": "cosmetic",
+  "history": {
+    "discoveredYear": 1888,
+    "discoveredBy": "Joseph de Rey-Pailhade",
+    "originalPurpose": {
+      "cs": "Objeven jako přirozená složka buněk, dlouho před tím, než někoho napadlo ho podávat. Jeho úloha antioxidantu a účast na odbourávání škodlivin je popsaná v učebnicích a nikdo ji nezpochybňuje.\n\nPoužití k zesvětlení pleti nevzniklo z výzkumu, ale z vedlejšího pozorování: pacientům, kterým se glutathion podával z jiných důvodů, u části světlala kůže.",
+      "en": "Discovered as a natural cell component long before anyone thought of administering it. Its role as an antioxidant and in detoxification is textbook material and undisputed.\n\nUse for skin lightening did not come from research but from a side observation: in some patients given glutathione for other reasons, the skin became lighter."
+    },
+    "milestones": [
+      {
+        "year": 2000,
+        "event": {
+          "cs": "Nitrožilní glutathion se rozšiřuje v jihovýchodní Asii jako kosmetický postup na zesvětlení pleti. Vzniká celé odvětví klinik nabízejících infuze.",
+          "en": "Intravenous glutathione spreads in Southeast Asia as a cosmetic skin-lightening procedure. An entire industry of clinics offering infusions emerges."
+        }
+      },
+      {
+        "year": 2011,
+        "event": {
+          "cs": "Filipínský lékový úřad vydává výslovné varování proti nitrožilnímu glutathionu na zesvětlení pleti. Uvádí hlášené případy závažného poškození kůže, ledvin a štítné žlázy i úmrtí.",
+          "en": "The Philippine drug agency issues an explicit warning against intravenous glutathione for skin lightening. It cites reported cases of severe skin, kidney and thyroid damage and deaths."
+        }
+      },
+      {
+        "year": 2019,
+        "event": {
+          "cs": "Světová zdravotnická organizace se v souvislosti s přípravky na zesvětlení pleti vyjadřuje k jejich zdravotním a společenským dopadům.",
+          "en": "The World Health Organization addresses the health and social impacts of skin-lightening products."
+        }
+      },
+      {
+        "year": 2023,
+        "event": {
+          "cs": "Nabídky infuzí se rozšiřují i do Evropy, obvykle mimo zdravotnická zařízení — v estetických salonech a wellness centrech.",
+          "en": "Infusion offerings spread into Europe as well, usually outside healthcare facilities: in aesthetic salons and wellness centres."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Nitrožilní glutathion k zesvětlení pleti není schválen nikde na světě. Neprobíhá žádný klinický program, který by tuhle indikaci zkoumal.\n\nNitrožilní glutathion jako takový se v malých dávkách zkoušel u některých onemocnění, například u Parkinsonovy nemoci, s nejednoznačnými výsledky. Ty dávky jsou ale řádově nižší než ty používané na klinikách krásy.",
+      "en": "Intravenous glutathione for skin lightening is approved nowhere in the world. No clinical programme is investigating that indication.\n\nIntravenous glutathione as such has been tried at low doses in some diseases, Parkinson's for instance, with ambiguous results. Those doses are an order of magnitude lower than those used at beauty clinics."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeHours": 0.2,
+    "halfLifeRange": "přibližně 10 minut v krevní plazmě",
+    "halfLifeSource": "human_pk_study",
+    "halfLifeSourceCitation": "Farmakokinetické práce k nitrožilnímu glutathionu",
+    "halfLifeNote": {
+      "cs": "Glutathion podaný do žíly mizí z krve během několika minut: je to jedna z nejrychleji odbourávaných látek v tomhle katalogu.\n\nA právě tady je jádro celého problému. Glutathion působí uvnitř buněk, ne v krvi. Buňky si ho vyrábějí samy z aminokyselin a hotový glutathion z krve dovnitř nepřijímají — musí se nejdřív rozložit na stavební kameny a ty se pak použijí k nové výrobě.\n\nPodat patnáct gramů do žíly tedy neznamená patnáct gramů uvnitř buněk. Znamená to velmi vysokou a velmi krátkou hladinu v krvi, po které následuje rozklad na aminokyseliny.\n\nZ toho plyne nepříjemná otázka, na kterou zastánci infuzí neodpovídají: pokud se hotový glutathion do buněk stejně nedostane, čím přesně by mělo zesvětlení pleti vznikat?",
+      "en": "Glutathione given into a vein disappears from the blood within minutes: it is one of the fastest-cleared substances in this catalogue.\n\nAnd here is the crux of the whole problem. Glutathione acts inside cells, not in the blood. Cells make it themselves from amino acids and do not take up finished glutathione from the blood — it must first be broken down into building blocks, which are then used to make it anew.\n\nGiving fifteen grams into a vein therefore does not mean fifteen grams inside cells. It means a very high and very brief blood level followed by breakdown into amino acids.\n\nFrom this follows an awkward question infusion proponents do not answer: if finished glutathione does not get into cells anyway, what exactly is supposed to produce the skin lightening?"
+    },
+    "oralBioavailability": {
+      "cs": "Po podání ústy se z velké části rozloží v trávicím traktu. Studie s dlouhodobým užíváním naznačují, že se přesto mohou zvýšit zásoby glutathionu v těle — pravděpodobně tím, že se dodají stavební kameny, ne hotová molekula.\n\nJe to méně dramatické než infuze a zároveň to lépe odpovídá tomu, jak glutathion v těle funguje.",
+      "en": "Taken by mouth it is largely broken down in the digestive tract. Studies of long-term use suggest body glutathione stores can nonetheless rise — probably by supplying building blocks rather than the finished molecule.\n\nThat is less dramatic than an infusion and fits better with how glutathione actually works in the body."
+    },
+    "metabolism": {
+      "cs": "Rychle se štěpí na aminokyseliny, ze kterých si buňky vyrábějí nový glutathion podle vlastní potřeby. Právě tahle vnitřní výroba, ne přísun zvenčí, určuje, kolik glutathionu buňka má.",
+      "en": "Rapidly cleaved into amino acids, from which cells make new glutathione according to their own needs. It is this internal production, not external supply, that determines how much glutathione a cell has."
+    }
+  },
+  "evidence": {
+    "grade": "C",
+    "summary": {
+      "cs": "Tady je potřeba oddělit tři různé věci.\n\nGlutathion jako látka v těle: nesporný, popsaný v učebnicích, hlavní vnitrobuněčný antioxidant. O tom se nikdo nepře.\n\nZesvětlení pleti glutathionem: existují malé studie s podáváním ústy a s pastilkami, které naznačují mírné zesvětlení. Jsou malé, krátké, často financované výrobcem a měřily rozdíly na hranici rozlišitelnosti. Pro nitrožilní podání ve vysokých dávkách řádná studie účinnosti neexistuje vůbec.\n\nBezpečnost vysokodávkových infuzí: tady data existují, jen jsou to hlášení poškození. Lékové úřady popsaly případy těžkých kožních reakcí, poškození ledvin, poruch štítné žlázy, infekcí z nesterilní přípravy a úmrtí.\n\nJe to neobvyklá kombinace: účinek nedoložený, poškození doložené. U většiny látek v tomhle katalogu chybí obojí.\n\nA ještě jedna věc, kterou je namístě říct nahlas. Tenhle záznam popisuje kosmetický zákrok, jehož cílem je zesvětlit pleť. Riziko se tu nepodstupuje kvůli zdraví ani kvůli výkonu, ale kvůli barvě kůže.",
+      "en": "Three different things must be separated here.\n\nGlutathione as a substance in the body: undisputed, textbook, the main intracellular antioxidant. Nobody argues about that.\n\nSkin lightening with glutathione: small studies of oral administration and lozenges exist that suggest mild lightening. They are small, short, often funded by the maker, and measured differences at the edge of detectability. For high-dose intravenous administration no proper efficacy study exists at all.\n\nSafety of high-dose infusions: here data do exist — they are reports of harm. Drug agencies have described cases of severe skin reactions, kidney damage, thyroid disorders, infections from non-sterile preparation, and deaths.\n\nIt is an unusual combination: effect undocumented, harm documented. For most substances in this catalogue both are missing.\n\nAnd one more thing worth saying out loud. This entry describes a cosmetic procedure whose purpose is to lighten skin. The risk here is not taken for health or performance, but for skin colour."
+    },
+    "humanTrialCount": 6,
+    "largestHumanTrialN": 60,
+    "findings": [
+      {
+        "claim": {
+          "cs": "Podávání ústy po dobu několika týdnů vedlo v malých studiích k mírnému zesvětlení pleti měřenému přístrojem; rozdíly byly malé.",
+          "en": "Oral administration over several weeks produced mild instrument-measured skin lightening in small studies; the differences were small."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "participantCount": 60,
+        "durationWeeks": 4,
+        "outcome": "mixed",
+        "citation": "Malé randomizované studie perorálního glutathionu na pigmentaci kůže."
+      },
+      {
+        "claim": {
+          "cs": "Lékové úřady popsaly u nitrožilního podávání k zesvětlení pleti případy těžkých kožních reakcí, poškození ledvin, poruch štítné žlázy a úmrtí.",
+          "en": "Drug agencies have described cases of severe skin reactions, kidney damage, thyroid disorders and deaths with intravenous administration for skin lightening."
+        },
+        "species": "human",
+        "studyType": "case_report",
+        "outcome": "negative",
+        "citation": "Varování filipínského lékového úřadu a související hlášení."
+      },
+      {
+        "claim": {
+          "cs": "Glutathion podaný do žíly se rozkládá během minut; buňky ho v hotové podobě nepřijímají a vyrábějí si vlastní z aminokyselin.",
+          "en": "Glutathione given into a vein breaks down within minutes; cells do not take it up intact and make their own from amino acids."
+        },
+        "species": "human",
+        "studyType": "review",
+        "outcome": "negative",
+        "citation": "Přehledové práce k metabolismu glutathionu."
+      },
+      {
+        "claim": {
+          "cs": "Pro nitrožilní podávání vysokých dávek k zesvětlení pleti neexistuje randomizovaná studie účinnosti.",
+          "en": "For high-dose intravenous administration for skin lightening no randomised efficacy trial exists."
+        },
+        "species": "human",
+        "studyType": "review",
+        "outcome": "negative",
+        "citation": "Rešerše publikované literatury k nitrožilnímu glutathionu v dermatologii."
+      }
+    ],
+    "replicationStatus": "not_replicated"
+  },
+  "risk": {
+    "tier": "R4",
+    "reasons": [
+      {
+        "cs": "Lékové úřady vydaly proti tomuhle použití výslovná varování na základě hlášených poškození, včetně úmrtí. To je v tomhle katalogu vzácné: u většiny látek jde o teoretické obavy, tady o zaznamenané případy.",
+        "en": "Drug agencies have issued explicit warnings against this use based on reported harm, including deaths. That is rare in this catalogue — for most substances the concerns are theoretical; here they are recorded cases."
+      },
+      {
+        "cs": "Podání do žíly obchází všechny bariéry těla. Cokoli, co je v infuzi navíc, nečistota, bakterie, částice — jde přímo do oběhu.",
+        "en": "Intravenous administration bypasses all the body's barriers. Anything extra in the infusion, impurity, bacteria, particles — goes straight into the circulation."
+      },
+      {
+        "cs": "Infuze se často podávají mimo zdravotnická zařízení, personálem bez zdravotnického vzdělání, z přípravků neznámého původu. Riziko tedy neplyne jen z látky, ale z celého způsobu podání.",
+        "en": "The infusions are often given outside healthcare facilities, by staff without medical training, from products of unknown origin. The risk therefore stems not only from the substance but from the whole manner of administration."
+      },
+      {
+        "cs": "Dávky používané na klinikách krásy jsou řádově vyšší než ty, které se zkoušely v lékařských studiích u nemocných.",
+        "en": "The doses used at beauty clinics are an order of magnitude higher than those tried in medical studies in patients."
+      },
+      {
+        "cs": "Účinek, kvůli kterému se riziko podstupuje, není u téhle formy podání doložen žádnou řádnou studií.",
+        "en": "The effect for which the risk is taken is not documented by any proper study for this route."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Těžké kožní reakce s odlučováním kůže — stavy ohrožující život",
+        "en": "Severe skin reactions with skin detachment — life-threatening conditions"
+      },
+      {
+        "cs": "Poškození ledvin",
+        "en": "Kidney damage"
+      },
+      {
+        "cs": "Poruchy funkce štítné žlázy",
+        "en": "Thyroid dysfunction"
+      },
+      {
+        "cs": "Infekce krevního řečiště z nesterilní přípravy nebo podání",
+        "en": "Bloodstream infection from non-sterile preparation or administration"
+      },
+      {
+        "cs": "Vzduchová embolie a další komplikace nitrožilního podání",
+        "en": "Air embolism and other complications of intravenous administration"
+      },
+      {
+        "cs": "Úmrtí hlášená v souvislosti s podáváním na kosmetických klinikách",
+        "en": "Deaths reported in connection with administration at cosmetic clinics"
+      }
+    ],
+    "requiresMedicalAdministration": true,
+    "theoreticalConcerns": [
+      {
+        "cs": "Zesvětlení pleti, pokud k němu dochází, znamená snížení ochranného pigmentu. Kůže s méně melaninem je citlivější na sluneční záření a hůř se před ním brání.",
+        "en": "Skin lightening, if it occurs, means less protective pigment. Skin with less melanin is more sensitive to sunlight and less able to defend against it."
+      },
+      {
+        "cs": "Glutathion se podílí na odbourávání léků a škodlivin. Dlouhodobé zásahy do jeho hladin mohou teoreticky ovlivnit, jak tělo zpracovává jiné látky.",
+        "en": "Glutathione participates in clearing drugs and toxins. Long-term interference with its levels could in theory affect how the body processes other substances."
+      },
+      {
+        "cs": "Opakované nitrožilní vstupy nesou vlastní rizika nezávislá na podávané látce: záněty žil, infekce, poškození cévy.",
+        "en": "Repeated intravenous access carries its own risks independent of the substance given: vein inflammation, infection, vessel damage."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Glutathion je hlavní antioxidant uvnitř buněk. Chrání je před poškozením a účastní se odbourávání škodlivin. To je nesporné a učebnicové.\n\nSouvislost s barvou kůže je nepřímá. Glutathion ovlivňuje enzym tyrozinázu, který je klíčový pro tvorbu melaninu, a podle laboratorních prací posouvá výrobu od tmavého eumelaninu k světlejšímu feomelaninu. V laboratorních podmínkách to funguje.\n\nMezi tím a infuzí do žíly ale leží překážka, kterou se nikomu nepodařilo obejít.\n\nGlutathion působí uvnitř buněk a buňky si ho vyrábějí samy. Hotový glutathion z krve dovnitř neberou, musí se nejdřív rozložit na aminokyseliny, které se pak použijí jako stavební materiál. Podaná infuze tedy nedoručí glutathion tam, kde by měl působit; doručí surovinu.\n\nA k tomu se přidává druhá překážka: glutathion podaný do žíly mizí z krve během minut.\n\nCo z toho plyne? Že mechanismus, kterým by měla infuze zesvětlovat pleť, není popsaný. Není zpochybněný — prostě chybí. A u zákroku, který nese doložená rizika včetně úmrtí, je absence mechanismu podstatná informace.",
+    "en": "Glutathione is the main antioxidant inside cells. It protects them from damage and participates in clearing toxins. That is undisputed and textbook.\n\nThe link to skin colour is indirect. Glutathione influences the enzyme tyrosinase, key to melanin production, and according to laboratory work shifts production from dark eumelanin towards lighter pheomelanin. In laboratory conditions it works.\n\nBut between that and an infusion into a vein lies an obstacle nobody has managed to get around.\n\nGlutathione acts inside cells and cells make it themselves. They do not take finished glutathione from the blood — it must first be broken into amino acids, which are then used as building material. An infusion therefore does not deliver glutathione where it should act; it delivers raw material.\n\nAnd a second obstacle is added: glutathione given into a vein disappears from the blood within minutes.\n\nWhat follows? That the mechanism by which an infusion should lighten skin is not described. It is not disproven: it is simply missing. And for a procedure carrying documented risks including death, the absence of a mechanism is important information."
+  },
+  "mechanismSimple": {
+    "cs": "Glutathion je důležitý antioxidant, který si buňky vyrábějí samy. Podaný do žíly ale zmizí z krve za pár minut a do buněk se v hotové podobě nedostane. Jak by měla infuze zesvětlovat pleť, tedy popsáno není, zatímco poškození po ní popsaná jsou, včetně úmrtí.",
+    "en": "Glutathione is an important antioxidant that cells make themselves. Given into a vein it vanishes from the blood in minutes and does not enter cells intact. How an infusion is supposed to lighten skin is therefore undescribed, while the harms following one are described, deaths included."
+  },
+  "claimedUses": [
+    {
+      "cs": "Zesvětlení pleti",
+      "en": "Skin lightening"
+    },
+    {
+      "cs": "Sjednocení tónu pleti a zmírnění pigmentových skvrn",
+      "en": "Evening skin tone and reducing pigmented spots"
+    },
+    {
+      "cs": "Odbourání škodlivin z těla",
+      "en": "Detoxification"
+    },
+    {
+      "cs": "Posílení imunity a zpomalení stárnutí",
+      "en": "Boosting immunity and slowing ageing"
+    },
+    {
+      "cs": "Podpora funkce jater",
+      "en": "Supporting liver function"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Mírné zesvětlení pleti v malých studiích s podáváním ústy",
+      "en": "Mild skin lightening in small studies of oral administration"
+    },
+    {
+      "cs": "Ovlivnění tvorby melaninu v laboratorních podmínkách",
+      "en": "Influence on melanin production in laboratory conditions"
+    },
+    {
+      "cs": "Žádný doložený účinek nitrožilního podávání na pigmentaci v řádné studii",
+      "en": "No documented effect of intravenous administration on pigmentation in a proper trial"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Glutathion je přirozený antioxidant z těla, takže infuze nemůže uškodit.",
+        "en": "Glutathione is a natural antioxidant from the body, so an infusion can't do harm."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Přirozený původ látky nevypovídá o bezpečnosti způsobu podání. Voda je také přirozená a nitrožilní podání velkého množství čisté vody by člověka zabilo.\n\nU téhle položky ale nejde jen o obecnou úvahu. Lékové úřady vydaly proti nitrožilnímu glutathionu na zesvětlení pleti výslovná varování a uvedly konkrétní hlášené následky: těžké kožní reakce s odlučováním kůže, poškození ledvin, poruchy štítné žlázy, infekce a úmrtí.\n\nČást těch následků nesouvisí s glutathionem samotným, ale s tím, co se do žíly dostane spolu s ním, a s tím, kdo a kde infuzi podává. To ale neznamená, že se dají ignorovat: je to popis toho, jak tenhle zákrok ve skutečnosti probíhá.",
+        "en": "A substance's natural origin says nothing about the safety of the route. Water is natural too, and a large intravenous volume of pure water would kill a person.\n\nWith this entry, though, it is not merely a general point. Drug agencies have issued explicit warnings against intravenous glutathione for skin lightening and listed specific reported consequences: severe skin reactions with skin detachment, kidney damage, thyroid disorders, infections and deaths.\n\nSome of those consequences stem not from glutathione itself but from what enters the vein alongside it, and from who administers the infusion and where. That does not make them ignorable: it is a description of how this procedure actually happens."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Infuze funguje lépe než tablety, protože se dostane přímo do krve.",
+        "en": "The infusion works better than tablets because it goes straight into the blood."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Tenhle argument předpokládá, že cílem je dostat glutathion do krve. Jenže glutathion v krvi nic nedělá — působí uvnitř buněk.\n\nA buňky hotový glutathion z krve nepřijímají. Rozloží se na aminokyseliny a ty pak buňka použije k výrobě vlastního glutathionu. Přesně to se děje i po podání ústy, jen pomaleji a bez jehly.\n\nParadoxně je tedy podání ústy z hlediska mechanismu logičtější: dodává stavební materiál, což je to, co buňky umějí využít. A právě u perorální formy existují ty malé studie naznačující mírné zesvětlení, zatímco u infuzí žádná není.",
+        "en": "This argument assumes the goal is to get glutathione into the blood. But glutathione does nothing in the blood — it acts inside cells.\n\nAnd cells do not take up finished glutathione from the blood. It is broken into amino acids, which the cell then uses to make its own glutathione. Exactly the same happens after oral administration, only more slowly and without a needle.\n\nParadoxically, oral administration is therefore more logical mechanistically: it supplies building material, which is what cells can use. And it is with the oral form that those small studies suggesting mild lightening exist, while for infusions there are none."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Dělá se to na klinikách roky, kdyby to bylo nebezpečné, už by se to zakázalo.",
+        "en": "Clinics have been doing it for years; if it were dangerous it would have been banned."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Zakázáno to bylo. Filipínský lékový úřad, tedy úřad země, kde je tenhle zákrok nejrozšířenější, vydal proti němu výslovné varování a opakovaně na něj upozorňuje.\n\nDůvod, proč se přesto provádí, není v tom, že by byl posouzen jako bezpečný. Je v tom, že se často provádí mimo zdravotnická zařízení, v salonech a wellness centrech, kde regulace léčiv nedosáhne tak snadno.\n\nA obecněji: rozšířenost zákroku nikdy nebyla dokladem jeho bezpečnosti. V kosmetickém odvětví platí zvlášť, že se postupy udržují, dokud je poptávka — hlášení nežádoucích účinků se přitom sbírají špatně, protože poškozený člověk často nespojí následek se zákrokem provedeným před měsíci.",
+        "en": "It was banned. The Philippine drug agency, the agency of the country where the procedure is most widespread — issued an explicit warning against it and repeatedly reiterates it.\n\nThe reason it continues is not that it was assessed as safe. It is that it is often performed outside healthcare facilities, in salons and wellness centres, where medicines regulation does not reach as easily.\n\nAnd more generally: how widespread a procedure is has never been evidence of its safety. In the cosmetic sector especially, practices persist as long as demand does, while adverse effect reporting is poor, because a harmed person often does not connect the consequence to a procedure done months earlier."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": false,
+    "suppressionReason": {
+      "cs": "Dávkování se zde neuvádí ze dvou důvodů.\n\nZa prvé, nitrožilní podání je zdravotnický výkon. Zavedení kanyly do žíly, příprava infuze a její podání vyžadují sterilní podmínky, odbornost a vybavení pro případ komplikace. Popsat dávku by znamenalo naznačit, že jde o něco, co se dá provést svépomocí, a právě tenhle předpoklad stojí za částí hlášených poškození.\n\nZa druhé, tenhle konkrétní přípravek je předmětem výslovných varování lékových úřadů a jeho účinek v této indikaci není doložen žádnou řádnou studií. Uvést dávkování by u zákroku bez doloženého přínosu a s doloženými riziky nedávalo smysl.\n\nCo se uvést dá: glutathion jako doplněk stravy k podávání ústy je běžně dostupný, nese nesrovnatelně nižší riziko a je to jediná forma, u které vůbec nějaké studie na pigmentaci existují.",
+      "en": "Dosing is not given here for two reasons.\n\nFirst, intravenous administration is a medical procedure. Placing a cannula in a vein, preparing an infusion and giving it require sterile conditions, expertise and equipment for complications. Stating a dose would imply this is something that can be done unaided, and that assumption is behind part of the reported harm.\n\nSecond, this particular product is the subject of explicit drug agency warnings and its effect in this indication is documented by no proper study. Giving dosing for a procedure with no documented benefit and documented risks would make no sense.\n\nWhat can be said: glutathione as an oral supplement is widely available, carries incomparably lower risk, and is the only form for which any pigmentation studies exist at all."
+    },
+    "dataAvailable": false,
+    "dataOrigin": "unknown",
+    "route": [
+      "intravenous"
+    ],
+    "unit": "mg",
+    "notes": {
+      "cs": "Pro pořádek k rozsahu, o kterém je řeč: na kosmetických klinikách se používají infuze obsahující řádově gramy, nejčastěji kolem patnácti. V lékařských studiích u nemocných, například u Parkinsonovy nemoci, se pracovalo s dávkami řádově nižšími.\n\nTen rozdíl je podstatný. Není to tak, že by se kosmetické použití drželo v mezích ověřených lékařskou praxí — pohybuje se výrazně nad nimi, a to bez studie, která by takové dávky odůvodnila.",
+      "en": "For the record on the scale involved: cosmetic clinics use infusions containing grams, most often around fifteen. Medical studies in patients: in Parkinson's disease, for instance, worked with doses an order of magnitude lower.\n\nThat difference matters. It is not that cosmetic use stays within limits validated by medical practice — it goes well beyond them, and without any study justifying such doses."
+    }
+  },
+  "cycling": {
+    "notes": {
+      "cs": "Na klinikách se nabízejí série infuzí, obvykle jednou až dvakrát týdně po dobu několika týdnů, s následnými udržovacími dávkami.\n\nToto schéma nevychází z žádných dat o účinnosti ani bezpečnosti. Vzniklo v komerční praxi a jeho délka odpovídá spíš tomu, po jaké době je zákazník ochoten posoudit výsledek, než tomu, co by se s pigmentací mohlo dít.\n\nOpakované nitrožilní vstupy přitom mají vlastní rizika, která s podávanou látkou nesouvisejí a s počtem infuzí rostou.",
+      "en": "Clinics offer series of infusions, usually once or twice weekly for several weeks, followed by maintenance doses.\n\nThis scheme rests on no data about efficacy or safety. It arose in commercial practice and its length reflects how long it takes a customer to judge a result rather than anything about pigmentation.\n\nRepeated intravenous access, meanwhile, has risks of its own unrelated to the substance given, and they grow with the number of infusions."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      600,
+      1200,
+      1500,
+      3000
+    ],
+    "diluent": "fyziologický roztok pro nitrožilní infuzi",
+    "storageLyophilized": {
+      "cs": "Prášek podle pokynů výrobce, obvykle chráněný před světlem. U přípravků z neregulovaných zdrojů není známa ani jejich skutečná jakost, natož historie skladování.",
+      "en": "Powder per the manufacturer's instructions, usually protected from light. For products from unregulated sources neither their actual quality nor their storage history is known."
+    },
+    "storageReconstituted": {
+      "cs": "Naředěná infuze se podává bezprostředně. Roztok pro nitrožilní podání se nesmí uchovávat — na rozdíl od podkožních injekcí tady neexistuje bezpečná lhůta, po kterou se dá odebírat opakovaně.",
+      "en": "The prepared infusion is given immediately. A solution for intravenous administration must not be stored — unlike with subcutaneous injections, there is no safe period here during which it can be drawn from repeatedly."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Tahle sekce se u nitrožilních přípravků liší od zbytku katalogu a je namístě říct proč.\n\nU podkožní injekce peptidu je nejhorším následkem nesterilní práce zánět v místě vpichu. U infuze jde všechno přímo do krevního oběhu: bakterie, částice, vzduch. Následkem není zánět, ale otrava krve nebo embolie.\n\nProto se příprava infuzí dělá ve zdravotnickém zařízení, za sterilních podmínek a personálem, který ví, co dělá. Není to formalita ani opatrnictví: je to rozdíl mezi bezpečným a nebezpečným zákrokem.\n\nČást hlášených poškození u nitrožilního glutathionu nemá s glutathionem nic společného. Souvisí s tím, že se infuze připravují a podávají v prostředí, které pro to není vybavené.",
+      "en": "This section differs from the rest of the catalogue for intravenous products, and it is worth saying why.\n\nWith a subcutaneous peptide injection, the worst consequence of poor sterile technique is inflammation at the injection site. With an infusion everything goes straight into the bloodstream: bacteria, particles, air. The consequence is not inflammation but blood poisoning or embolism.\n\nThat is why infusions are prepared in healthcare facilities, under sterile conditions, by staff who know what they are doing. It is neither a formality nor excessive caution: it is the difference between a safe and an unsafe procedure.\n\nSome of the reported harm with intravenous glutathione has nothing to do with glutathione. It stems from infusions being prepared and given in settings not equipped for it."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [
+      {
+        "cs": "Podráždění nebo zánět žíly v místě vpichu",
+        "en": "Irritation or inflammation of the vein at the puncture site"
+      },
+      {
+        "cs": "Nevolnost během infuze",
+        "en": "Nausea during the infusion"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Vyrážka a alergická reakce",
+        "en": "Rash and allergic reaction"
+      },
+      {
+        "cs": "Bolest břicha",
+        "en": "Abdominal pain"
+      },
+      {
+        "cs": "Zhoršení astmatu",
+        "en": "Worsening of asthma"
+      }
+    ],
+    "serious": [
+      {
+        "cs": "Těžké kožní reakce s odlučováním kůže — stavy ohrožující život",
+        "en": "Severe skin reactions with skin detachment — life-threatening conditions"
+      },
+      {
+        "cs": "Poškození ledvin",
+        "en": "Kidney damage"
+      },
+      {
+        "cs": "Porucha funkce štítné žlázy",
+        "en": "Thyroid dysfunction"
+      },
+      {
+        "cs": "Infekce krevního řečiště",
+        "en": "Bloodstream infection"
+      },
+      {
+        "cs": "Vzduchová embolie",
+        "en": "Air embolism"
+      }
+    ],
+    "frequencyDataSource": "case_reports",
+    "onsetTiming": {
+      "cs": "Reakce během infuze nebo krátce po ní. Těžké kožní reakce se mohou objevit s odstupem dnů. Následky infekce se projeví během hodin až dnů.",
+      "en": "Reactions during the infusion or shortly after. Severe skin reactions can appear days later. The consequences of infection show within hours to days."
+    },
+    "reversibility": {
+      "cs": "Mírné reakce odezní. Těžké kožní reakce, poškození ledvin a následky infekce mohou zanechat trvalé následky nebo skončit smrtí.",
+      "en": "Mild reactions resolve. Severe skin reactions, kidney damage and the consequences of infection can leave permanent damage or end in death."
+    },
+    "note": {
+      "cs": "Údaje pocházejí z hlášení nežádoucích účinků a z varování lékových úřadů, ne z klinických studií — ty pro tuhle indikaci neproběhly.\n\nTo má dva důsledky. Za prvé, frekvence nejsou známy: ví se, že se tyhle následky staly, ale ne jak často. Za druhé, hlášení zachycují jen zlomek skutečnosti, protože zákroky probíhají mimo zdravotnická zařízení, kde se nežádoucí účinky systematicky nehlásí.\n\nStojí za zdůraznění, že seznam závažných účinků u téhle položky není odvozený z mechanismu ani z teorie. Jsou to případy, které se staly a byly popsány.",
+      "en": "The figures come from adverse effect reports and drug agency warnings, not from clinical trials — none were run for this indication.\n\nThat has two consequences. First, frequencies are unknown: it is known these consequences happened, but not how often. Second, reports capture only a fraction of reality, because the procedures take place outside healthcare facilities where adverse effects are not systematically reported.\n\nIt is worth emphasising that the serious-effects list in this entry is not inferred from a mechanism or from theory. These are cases that happened and were described."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Podání mimo zdravotnické zařízení nebo osobou bez odpovídající kvalifikace",
+        "en": "Administration outside a healthcare facility or by an unqualified person"
+      },
+      {
+        "cs": "Známá přecitlivělost na složky přípravku",
+        "en": "Known hypersensitivity to the product's components"
+      },
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Onemocnění ledvin",
+        "en": "Kidney disease"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Astma",
+        "en": "Asthma"
+      },
+      {
+        "cs": "Onemocnění štítné žlázy",
+        "en": "Thyroid disease"
+      },
+      {
+        "cs": "Kožní onemocnění nebo léková alergie v anamnéze",
+        "en": "Skin disease or a history of drug allergy"
+      },
+      {
+        "cs": "Onemocnění jater",
+        "en": "Liver disease"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Kdokoli podstupující zákrok mimo zdravotnické zařízení",
+          "en": "Anyone undergoing the procedure outside a healthcare facility"
+        },
+        "concern": {
+          "cs": "Nitrožilní podání obchází všechny obranné bariéry těla. V prostředí bez sterilních podmínek a bez vybavení pro řešení komplikace je to nejrizikovější způsob, jakým se dá do těla cokoli dostat.",
+          "en": "Intravenous administration bypasses all the body's defensive barriers. In a setting without sterile conditions and without equipment for handling complications, it is the riskiest way anything can enter the body."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé s onemocněním ledvin",
+          "en": "People with kidney disease"
+        },
+        "concern": {
+          "cs": "Poškození ledvin patří mezi hlášené následky. U člověka, jehož ledviny už nefungují dobře, je zátěž vysokou dávkou nitrožilně podané látky nepřijatelná.",
+          "en": "Kidney damage is among the reported consequences. In someone whose kidneys already work poorly, the burden of a high intravenous dose is unacceptable."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Žádná data a kosmetický cíl, který v tomto období nemůže vyvážit žádné riziko.",
+          "en": "No data, and a cosmetic goal that in this period cannot outweigh any risk."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Léky odbourávané cestou glutathionu",
+        "description": {
+          "cs": "Glutathion se podílí na zpracování řady léků. Vysoké dávky by teoreticky mohly ovlivnit jejich hladiny, ale změřeno to nebylo.",
+          "en": "Glutathione participates in processing many drugs. High doses could in theory affect their levels, but this has not been measured."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "theoretical"
+      },
+      {
+        "with": "Protinádorová léčba",
+        "description": {
+          "cs": "Část protinádorových léků působí právě zvýšením oxidačního stresu v nádorových buňkách. Podávání antioxidantu ve vysokých dávkách by mohlo jít proti léčbě: u pacienta v onkologické péči je to otázka pro ošetřujícího lékaře, ne pro kosmetickou kliniku.",
+          "en": "Some cancer drugs act precisely by raising oxidative stress in tumour cells. Giving a high-dose antioxidant could work against the treatment — for a patient in oncological care that is a question for the treating physician, not a cosmetic clinic."
+        },
+        "severity": "high",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Vyrážka, puchýře nebo odlupování kůže — příznaky těžké kožní reakce vyžadující neodkladné ošetření",
+        "en": "Rash, blisters or peeling skin — signs of a severe skin reaction requiring urgent care"
+      },
+      {
+        "cs": "Horečka, třesavka nebo zhoršující se stav po infuzi — možná infekce krevního řečiště",
+        "en": "Fever, chills or deterioration after an infusion — possible bloodstream infection"
+      },
+      {
+        "cs": "Dušnost nebo bolest na hrudi během infuze",
+        "en": "Breathlessness or chest pain during the infusion"
+      },
+      {
+        "cs": "Výrazně snížené močení nebo otoky",
+        "en": "Markedly reduced urination or swelling"
+      },
+      {
+        "cs": "Zarudnutí, bolest a zatvrdnutí v průběhu žíly",
+        "en": "Redness, pain and hardening along the vein"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Ledvinné funkce, pokud už infuze proběhly",
+        "en": "Kidney function, if infusions have already taken place"
+      },
+      {
+        "cs": "Funkce štítné žlázy",
+        "en": "Thyroid function"
+      },
+      {
+        "cs": "Stav kůže a žil v místech vpichu",
+        "en": "The condition of the skin and veins at puncture sites"
+      },
+      {
+        "cs": "Ochrana před sluncem, pokud k zesvětlení pleti došlo — méně pigmentu znamená menší přirozenou ochranu",
+        "en": "Sun protection if lightening did occur — less pigment means less natural protection"
+      }
+    ]
+  },
+  "combinations": [],
+  "regulatory": {
+    "status": "not_for_human_use",
+    "detail": {
+      "cs": "Nitrožilní glutathion k zesvětlení pleti není schválen nikde na světě. Filipínský lékový úřad, tedy úřad země s největším rozšířením tohoto zákroku, proti němu vydal výslovné varování.\n\nGlutathion jako doplněk stravy k podávání ústy je běžně a legálně dostupný: to je jiná forma s nesrovnatelně nižším rizikem.\n\nNitrožilní glutathion v nízkých dávkách se zkoumal u některých onemocnění, ale ani tam nedošel k registraci.",
+      "en": "Intravenous glutathione for skin lightening is approved nowhere in the world. The Philippine drug agency, the agency of the country where the procedure is most widespread — has issued an explicit warning against it.\n\nGlutathione as an oral supplement is widely and legally available, a different form with incomparably lower risk.\n\nLow-dose intravenous glutathione has been studied in some diseases, but even there it did not reach registration."
+    },
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice není registrovaný přípravek s nitrožilním glutathionem pro kosmetické použití. Nabídky infuzí v estetických salonech a wellness centrech se pohybují mimo rámec, ve kterém se léčivé přípravky podávají.\n\nPodávání léčivých přípravků nitrožilně je zdravotní služba a smí ji poskytovat jen zdravotnické zařízení s odpovídajícím oprávněním. Salon, který nabízí infuzi, tuhle podmínku obvykle nesplňuje, a to je informace, kterou stojí za to znát dřív, než si člověk nechá zavést jehlu do žíly.",
+      "en": "No product with intravenous glutathione for cosmetic use is registered in Czechia. Infusion offerings in aesthetic salons and wellness centres fall outside the framework in which medicinal products are administered.\n\nGiving medicinal products intravenously is a healthcare service and may be provided only by a healthcare facility with the appropriate licence. A salon offering an infusion usually does not meet that condition — information worth having before letting anyone put a needle in your vein."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 35,
+    "glyph": "cosmetic"
+  },
+  "sources": [
+    {
+      "title": "Varování k nitrožilnímu glutathionu na zesvětlení pleti — filipínský lékový úřad",
+      "url": "https://www.fda.gov.ph/",
+      "type": "regulatory"
+    },
+    {
+      "title": "Glutathione for skin lightening a systematic review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=glutathione+skin+lightening+review",
+      "type": "review"
+    },
+    {
+      "title": "Přehled publikací ke glutathionu na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=glutathione+intravenous",
+      "type": "pubmed"
+    },
+    {
+      "title": "WHO — přípravky na zesvětlení pleti a jejich zdravotní dopady",
+      "url": "https://www.who.int/",
+      "type": "regulatory"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

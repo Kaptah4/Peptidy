@@ -51,8 +51,8 @@
   "pharmacokinetics": {
     "halfLifeSource": "unknown",
     "halfLifeNote": {
-      "cs": "Humánní farmakokinetická studie neexistuje. Poločas u člověka nikdo nezměřil. Podle obecných vlastností krátkých peptidů se dá čekat rozpad v řádu minut, ale to je odhad z chování podobných molekul, ne měření — a proto zde není uvedeno žádné číslo. Údaje o poločasu, které kolují v komunitních zdrojích, nemají doložitelný původ.",
-      "en": "No human pharmacokinetic study exists. Nobody has measured the half-life in humans. From the general behaviour of short peptides, breakdown within minutes would be expected, but that is an inference from similar molecules, not a measurement — which is why no figure is given here. Half-life values circulating in community sources have no traceable origin."
+      "cs": "Humánní farmakokinetická studie neexistuje. Poločas u člověka nikdo nezměřil. Podle obecných vlastností krátkých peptidů se dá čekat rozpad v řádu minut, ale to je odhad z chování podobných molekul, ne měření, a proto zde není uvedeno žádné číslo. Údaje o poločasu, které kolují v komunitních zdrojích, nemají doložitelný původ.",
+      "en": "No human pharmacokinetic study exists. Nobody has measured the half-life in humans. From the general behaviour of short peptides, breakdown within minutes would be expected, but that is an inference from similar molecules, not a measurement, which is why no figure is given here. Half-life values circulating in community sources have no traceable origin."
     },
     "oralBioavailability": {
       "cs": "Neměřeno. Jako krátký peptid by se v trávicím traktu s velkou pravděpodobností rozložil.",
@@ -202,7 +202,7 @@
     "unit": "mg",
     "frequency": "v komunitní praxi denně po dobu 10 až 20 dnů, pak pauza",
     "notes": {
-      "cs": "Žádné dávkování nevychází z humánní studie. Čísla, která kolují v komunitních zdrojích, nemají dohledatelný původ v publikované literatuře — nejsou odvozena z měření u člověka ani z registračního dokumentu, protože žádný neexistuje. Proto zde nejsou uvedena konkrétní čísla: opakovat je by znamenalo dodat jim váhu, kterou nemají.",
+      "cs": "Žádné dávkování nevychází z humánní studie. Čísla, která kolují v komunitních zdrojích, nemají dohledatelný původ v publikované literatuře: nejsou odvozena z měření u člověka ani z registračního dokumentu, protože žádný neexistuje. Proto zde nejsou uvedena konkrétní čísla: opakovat je by znamenalo dodat jim váhu, kterou nemají.",
       "en": "No dosing derives from a human study. The figures circulating in community sources have no traceable origin in the published literature — they are derived neither from measurement in humans nor from a registration document, because none exists. Specific numbers are therefore not given here: repeating them would lend them a weight they do not have."
     }
   },

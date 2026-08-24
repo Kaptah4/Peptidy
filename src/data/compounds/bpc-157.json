@@ -70,8 +70,8 @@
   "evidence": {
     "grade": "C",
     "summary": {
-      "cs": "Zvířecích prací jsou desítky a výsledky vypadají působivě: rychlejší hojení šlach, svalů, střeva, dokonce i nervů. Potíž je v tom, že drtivá většina pochází z jediné výzkumné skupiny v Záhřebu a nezávislé potvrzení chybí.\n\nU člověka prakticky nic. Proběhla studie u zánětlivého onemocnění střev, ale vývoj se zastavil a výsledky nevedly k pokračování. Žádná randomizovaná studie na hojení šlach nebo svalů u lidí neexistuje — přitom právě to je důvod, proč se látka užívá.\n\nStupeň C zde odráží, že humánní testování proběhlo — ale u zánětlivého onemocnění střev, ne u hojení šlach. Pro účel, kvůli kterému se látka dnes užívá, jsou data pouze zvířecí.\n\nTohle je názorný případ rozdílu mezi „vypadá to slibně u potkanů” a „víme, že to funguje u lidí”.",
-      "en": "There are dozens of animal studies and the results look impressive: faster healing of tendons, muscle, gut, even nerves. The trouble is that the overwhelming majority come from a single research group in Zagreb, with no independent confirmation.\n\nIn humans, practically nothing. A trial in inflammatory bowel disease was run, but development stopped and the results did not lead anywhere. No randomised trial on tendon or muscle healing in humans exists — yet that is precisely why people use it.\n\nGrade C here reflects that human testing did take place — but in inflammatory bowel disease, not in tendon healing. For the purpose the substance is used for today, the data are animal only.\n\nThis is a clear case of the difference between 'looks promising in rats' and 'we know it works in people'."
+      "cs": "Zvířecích prací jsou desítky a výsledky vypadají působivě: rychlejší hojení šlach, svalů, střeva, dokonce i nervů. Potíž je v tom, že drtivá většina pochází z jediné výzkumné skupiny v Záhřebu a nezávislé potvrzení chybí.\n\nU člověka prakticky nic. Proběhla studie u zánětlivého onemocnění střev, ale vývoj se zastavil a výsledky nevedly k pokračování. Žádná randomizovaná studie na hojení šlach nebo svalů u lidí neexistuje — přitom právě to je důvod, proč se látka užívá.\n\nStupeň C zde odráží, že humánní testování proběhlo, ale u zánětlivého onemocnění střev, ne u hojení šlach. Pro účel, kvůli kterému se látka dnes užívá, jsou data pouze zvířecí.\n\nTohle je názorný případ rozdílu mezi „vypadá to slibně u potkanů” a „víme, že to funguje u lidí”.",
+      "en": "There are dozens of animal studies and the results look impressive: faster healing of tendons, muscle, gut, even nerves. The trouble is that the overwhelming majority come from a single research group in Zagreb, with no independent confirmation.\n\nIn humans, practically nothing. A trial in inflammatory bowel disease was run, but development stopped and the results did not lead anywhere. No randomised trial on tendon or muscle healing in humans exists, yet that is precisely why people use it.\n\nGrade C here reflects that human testing did take place, but in inflammatory bowel disease, not in tendon healing. For the purpose the substance is used for today, the data are animal only.\n\nThis is a clear case of the difference between 'looks promising in rats' and 'we know it works in people'."
     },
     "humanTrialCount": 1,
     "findings": [
@@ -120,8 +120,8 @@
         "en": "Long-term effects are unknown, although the substance is routinely taken in repeated courses over years."
       },
       {
-        "cs": "Deklarovaný mechanismus zahrnuje podporu tvorby nových cév. To je při hojení žádoucí, ale je to zároveň proces, který využívají nádory k růstu — a co to znamená u člověka, nikdo nezkoumal.",
-        "en": "The claimed mechanism includes promoting new blood vessel formation. That is desirable in healing, but it is also a process tumours use to grow — and nobody has studied what this means in humans."
+        "cs": "Deklarovaný mechanismus zahrnuje podporu tvorby nových cév. To je při hojení žádoucí, ale je to zároveň proces, který využívají nádory k růstu a co to znamená u člověka, nikdo nezkoumal.",
+        "en": "The claimed mechanism includes promoting new blood vessel formation. That is desirable in healing, but it is also a process tumours use to grow and nobody has studied what this means in humans."
       },
       {
         "cs": "Léková agentura zařadila látku mezi ty, u nichž příprava v lékárně představuje závažné bezpečnostní riziko.",
@@ -141,7 +141,7 @@
       },
       {
         "cs": "Absence hlášených nežádoucích účinků je u látky mimo jakýkoli dohled slabý argument — chybí systém, kam by se hlásily.",
-        "en": "The absence of reported adverse effects is a weak argument for a substance under no oversight — there is no system to report to."
+        "en": "The absence of reported adverse effects is a weak argument for a substance under no oversight: there is no system to report to."
       }
     ]
   },
@@ -179,7 +179,7 @@
   "mythsAndClaims": [
     {
       "claim": {
-        "cs": "BPC-157 hojí šlachy — je to prokázané.",
+        "cs": "BPC-157 hojí šlachy: je to prokázané.",
         "en": "BPC-157 heals tendons — it's proven."
       },
       "verdict": "unsupported",
@@ -222,7 +222,7 @@
     ],
     "unit": "mcg",
     "notes": {
-      "cs": "Žádné dávkování nevychází z humánní studie. Čísla, která kolují v komunitních zdrojích, nemají původ v publikovaných datech — nejsou odvozena z měření u člověka ani z registračního dokumentu, protože žádný neexistuje. Proto zde nejsou uvedena: opakovat je by znamenalo dodat jim váhu, kterou nemají.\n\nRozšířená praxe podávat látku „do místa zranění” nemá oporu v žádné publikované práci u člověka a přidává riziko zavlečení infekce do poškozené tkáně.",
+      "cs": "Žádné dávkování nevychází z humánní studie. Čísla, která kolují v komunitních zdrojích, nemají původ v publikovaných datech: nejsou odvozena z měření u člověka ani z registračního dokumentu, protože žádný neexistuje. Proto zde nejsou uvedena: opakovat je by znamenalo dodat jim váhu, kterou nemají.\n\nRozšířená praxe podávat látku „do místa zranění” nemá oporu v žádné publikované práci u člověka a přidává riziko zavlečení infekce do poškozené tkáně.",
       "en": "No dosing derives from a human study. The figures circulating in community sources have no basis in published data — they are derived neither from measurement in humans nor from a registration document, because none exists. They are therefore not given here: repeating them would lend them a weight they do not have.\n\nThe widespread practice of injecting 'into the site of injury' has no support in any published human work and adds the risk of introducing infection into damaged tissue."
     }
   },
@@ -350,7 +350,7 @@
     "status": "research_chemical",
     "detail": {
       "cs": "Není registrovaným lékem nikde na světě. Americká léková agentura ho navíc zařadila mezi látky, u nichž příprava v lékárně představuje závažné bezpečnostní riziko — lékárny ho tedy nesmějí legálně připravovat ani na předpis.",
-      "en": "Not a registered medicine anywhere in the world. The US drug agency has additionally placed it among substances for which pharmacy compounding presents significant safety risks — so pharmacies may not legally prepare it, even on prescription."
+      "en": "Not a registered medicine anywhere in the world. The US drug agency has additionally placed it among substances for which pharmacy compounding presents significant safety risks, so pharmacies may not legally prepare it, even on prescription."
     },
     "wadaProhibited": false,
     "controlledSubstanceConcern": false,

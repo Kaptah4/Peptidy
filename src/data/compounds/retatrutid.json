@@ -91,7 +91,7 @@
   "evidence": {
     "grade": "B",
     "summary": {
-      "cs": "Humánní randomizované studie existují a jsou dobře udělané, ale končí u fáze 2 — tedy u stovek účastníků a nejvýše jednoho roku. To je dost na to, aby se dal odhadnout účinek, a málo na to, aby se poznaly méně časté nebo pozdní následky.\n\nČíslo, kvůli kterému se o látce mluví, je průměrný úbytek okolo 24 % tělesné hmotnosti za 48 týdnů při nejvyšší dávce. Je skutečné a pochází z řádné placebem kontrolované studie. Zároveň platí, že křivka hmotnosti na konci studie ještě klesala, takže se neví, kde by se zastavila, a že s dávkou rostla i míra nežádoucích účinků.\n\nCo chybí: data o tom, co se děje po prvním roce, výsledky u tisíců lidí, a jakákoli informace o dopadu na srdeční příhody a úmrtnost. Ta má přinést až probíhající fáze 3.",
+      "cs": "Humánní randomizované studie existují a jsou dobře udělané, ale končí u fáze 2, tedy u stovek účastníků a nejvýše jednoho roku. To je dost na to, aby se dal odhadnout účinek, a málo na to, aby se poznaly méně časté nebo pozdní následky.\n\nČíslo, kvůli kterému se o látce mluví, je průměrný úbytek okolo 24 % tělesné hmotnosti za 48 týdnů při nejvyšší dávce. Je skutečné a pochází z řádné placebem kontrolované studie. Zároveň platí, že křivka hmotnosti na konci studie ještě klesala, takže se neví, kde by se zastavila, a že s dávkou rostla i míra nežádoucích účinků.\n\nCo chybí: data o tom, co se děje po prvním roce, výsledky u tisíců lidí, a jakákoli informace o dopadu na srdeční příhody a úmrtnost. Ta má přinést až probíhající fáze 3.",
       "en": "Human randomised trials exist and are well conducted, but they stop at phase 2 — hundreds of participants and at most one year. That is enough to estimate the effect and too little to detect less common or late consequences.\n\nThe number everyone talks about is an average loss of around 24 % of body weight over 48 weeks at the highest dose. It is real and comes from a proper placebo-controlled trial. It is equally true that the weight curve was still falling at the end of the study, so where it would level off is unknown, and that adverse effects grew with the dose.\n\nWhat is missing: data on what happens after the first year, results in thousands of people, and any information on the impact on cardiac events and mortality. Those are only due from the ongoing phase 3."
     },
     "humanTrialCount": 5,
@@ -160,8 +160,8 @@
     "tier": "R2",
     "reasons": [
       {
-        "cs": "Humánní bezpečnostní data existují a pocházejí z řádných studií — ale končí u jednoho roku a několika set účastníků.",
-        "en": "Human safety data exist and come from proper trials — but they end at one year and a few hundred participants."
+        "cs": "Humánní bezpečnostní data existují a pocházejí z řádných studií, ale končí u jednoho roku a několika set účastníků.",
+        "en": "Human safety data exist and come from proper trials, but they end at one year and a few hundred participants."
       },
       {
         "cs": "Látka není nikde schválená. Nikdo tedy nezkontroloval výrobní jakost toho, co se prodává, a neexistuje způsob, jak zjistit, co je ve vialce.",
@@ -201,18 +201,18 @@
         "en": "In rodents, this class of substances produced thyroid C-cell tumours. This has not been confirmed in humans, but it is why related drugs are not recommended for people with certain hereditary tumour syndromes."
       },
       {
-        "cs": "Ztráta svalové hmoty tvoří u rychlého hubnutí významný podíl úbytku. Čím větší celkový úbytek, tím víc na tom záleží — a u této látky je úbytek největší, jaký byl kdy naměřen.",
-        "en": "Muscle loss makes up a significant share of rapid weight reduction. The larger the total loss, the more this matters — and with this substance the loss is the largest ever measured."
+        "cs": "Ztráta svalové hmoty tvoří u rychlého hubnutí významný podíl úbytku. Čím větší celkový úbytek, tím víc na tom záleží a u této látky je úbytek největší, jaký byl kdy naměřen.",
+        "en": "Muscle loss makes up a significant share of rapid weight reduction. The larger the total loss, the more this matters and with this substance the loss is the largest ever measured."
       }
     ]
   },
   "mechanism": {
-    "cs": "Retatrutid je jedna molekula, která napodobuje tři různé hormony najednou: GLP-1, GIP a glukagon.\n\nGLP-1 zpomaluje vyprazdňování žaludku a v mozku snižuje pocit hladu. GIP působí v tukové tkáni a zesiluje účinek na chuť k jídlu, přičemž zřejmě zmírňuje nevolnost. Obojí umí už tirzepatid.\n\nTřetí signál, glukagon, je novinka a míří na druhou stranu rovnice. Glukagon tělu říká, aby uvolňovalo zásoby a spalovalo víc — zvyšuje výdej energie a v játrech podporuje odbourávání tuku. Samotný glukagon by ale zvyšoval hladinu cukru, což je nežádoucí. Trik spočívá v tom, že silnější působení GLP-1 a GIP tento efekt přebije, takže výsledná bilance je snížení cukru navzdory glukagonové složce.\n\nDvě páky — jíst míň a vydat víc — jsou důvodem, proč jsou naměřená čísla vyšší než u předchozích léků. Jsou také důvodem, proč je látka náročnější: působí na víc systémů zároveň.",
-    "en": "Retatrutide is a single molecule mimicking three different hormones at once: GLP-1, GIP and glucagon.\n\nGLP-1 slows stomach emptying and reduces hunger in the brain. GIP acts in fat tissue and amplifies the appetite effect while apparently easing nausea. Tirzepatide already does both.\n\nThe third signal, glucagon, is the new part and aims at the other side of the equation. Glucagon tells the body to release stores and burn more — it raises energy expenditure and promotes fat breakdown in the liver. Glucagon alone would raise blood sugar, which is unwanted. The trick is that the stronger GLP-1 and GIP action overrides that, so the net balance is lower blood sugar despite the glucagon component.\n\nTwo levers — eat less and spend more — are why the measured numbers exceed those of earlier drugs. They are also why the substance is more demanding: it acts on more systems at once."
+    "cs": "Retatrutid je jedna molekula, která napodobuje tři různé hormony najednou: GLP-1, GIP a glukagon.\n\nGLP-1 zpomaluje vyprazdňování žaludku a v mozku snižuje pocit hladu. GIP působí v tukové tkáni a zesiluje účinek na chuť k jídlu, přičemž zřejmě zmírňuje nevolnost. Obojí umí už tirzepatid.\n\nTřetí signál, glukagon, je novinka a míří na druhou stranu rovnice. Glukagon tělu říká, aby uvolňovalo zásoby a spalovalo víc, zvyšuje výdej energie a v játrech podporuje odbourávání tuku. Samotný glukagon by ale zvyšoval hladinu cukru, což je nežádoucí. Trik spočívá v tom, že silnější působení GLP-1 a GIP tento efekt přebije, takže výsledná bilance je snížení cukru navzdory glukagonové složce.\n\nDvě páky — jíst míň a vydat víc, jsou důvodem, proč jsou naměřená čísla vyšší než u předchozích léků. Jsou také důvodem, proč je látka náročnější: působí na víc systémů zároveň.",
+    "en": "Retatrutide is a single molecule mimicking three different hormones at once: GLP-1, GIP and glucagon.\n\nGLP-1 slows stomach emptying and reduces hunger in the brain. GIP acts in fat tissue and amplifies the appetite effect while apparently easing nausea. Tirzepatide already does both.\n\nThe third signal, glucagon, is the new part and aims at the other side of the equation. Glucagon tells the body to release stores and burn more, it raises energy expenditure and promotes fat breakdown in the liver. Glucagon alone would raise blood sugar, which is unwanted. The trick is that the stronger GLP-1 and GIP action overrides that, so the net balance is lower blood sugar despite the glucagon component.\n\nTwo levers — eat less and spend more, are why the measured numbers exceed those of earlier drugs. They are also why the substance is more demanding: it acts on more systems at once."
   },
   "mechanismSimple": {
     "cs": "Zároveň tlumí hlad a zvyšuje spalování. Předchozí léky uměly jen to první, retatrutid k tomu přidává druhou páku — proto jsou naměřené úbytky největší, jaké kdy byly u léku na hubnutí zaznamenány.",
-    "en": "It suppresses hunger and increases burning at the same time. Earlier drugs did only the former; retatrutide adds a second lever — which is why the measured weight losses are the largest ever recorded for a weight-loss drug."
+    "en": "It suppresses hunger and increases burning at the same time. Earlier drugs did only the former; retatrutide adds a second lever, which is why the measured weight losses are the largest ever recorded for a weight-loss drug."
   },
   "claimedUses": [
     {
@@ -334,8 +334,8 @@
     },
     "lightSensitive": true,
     "notes": {
-      "cs": "Registrovaný lék této skupiny by přišel v hotovém peru s přesně odměřenou dávkou. Prášek k naředění je forma, ve které se retatrutid prodává právě proto, že o registrovaný lék nejde — a nikdy nešlo, takže tu neexistuje ani pero, se kterým by se dalo srovnávat.\n\nPostup je stejný jako u ostatních peptidů: voda se nechá stékat po stěně vialky, vialka se převaluje mezi prsty a netřepe, roztok má být čirý.\n\nPříklad převodu: vialka 10 mg naředěná 1 ml bakteriostatické vody dá koncentraci 10 mg/ml, tedy 0,1 mg na jeden dílek inzulinové stříkačky U-100. Dávka 2 mg je pak 20 dílků, dávka 4 mg 40 dílků. Při naředění 2 ml se všechna čísla zdvojnásobí — proto se počty dílků nedají přebírat od někoho jiného, jen spočítat z vlastního objemu.\n\nPři vysokých dávkách a malých objemech se snadno udělá řádová chyba. To je u této látky nejčastější zdroj předávkování — ne špatný odhad potřeby, ale špatný převod čísel. A na rozdíl od látek s krátkým poločasem se taková chyba nedá přečkat za den: retatrutid v těle zůstává týdny.",
-      "en": "A registered drug of this class would come in a ready pen with a precisely metered dose. Powder for reconstitution is the form retatrutide is sold in precisely because it is not a registered drug — and never was, so there is not even a pen to compare against.\n\nThe procedure is the same as for other peptides: the water is let run down the vial wall, the vial is rolled between the fingers and not shaken, and the solution should be clear.\n\nA worked conversion: a 10 mg vial reconstituted with 1 ml of bacteriostatic water gives 10 mg/ml, i.e. 0.1 mg per mark on a U-100 insulin syringe. A 2 mg dose is then 20 marks, a 4 mg dose 40 marks. Reconstituting with 2 ml doubles every number — which is why mark counts cannot be copied from someone else, only calculated from your own volume.\n\nAt high doses and small volumes an order-of-magnitude error is easy. With this substance that is the most common source of overdose — not misjudging the need, but miscalculating the conversion. And unlike short half-life substances, such an error cannot be waited out in a day: retatrutide stays in the body for weeks."
+      "cs": "Registrovaný lék této skupiny by přišel v hotovém peru s přesně odměřenou dávkou. Prášek k naředění je forma, ve které se retatrutid prodává právě proto, že o registrovaný lék nejde a nikdy nešlo, takže tu neexistuje ani pero, se kterým by se dalo srovnávat.\n\nPostup je stejný jako u ostatních peptidů: voda se nechá stékat po stěně vialky, vialka se převaluje mezi prsty a netřepe, roztok má být čirý.\n\nPříklad převodu: vialka 10 mg naředěná 1 ml bakteriostatické vody dá koncentraci 10 mg/ml, tedy 0,1 mg na jeden dílek inzulinové stříkačky U-100. Dávka 2 mg je pak 20 dílků, dávka 4 mg 40 dílků. Při naředění 2 ml se všechna čísla zdvojnásobí, proto se počty dílků nedají přebírat od někoho jiného, jen spočítat z vlastního objemu.\n\nPři vysokých dávkách a malých objemech se snadno udělá řádová chyba. To je u této látky nejčastější zdroj předávkování — ne špatný odhad potřeby, ale špatný převod čísel. A na rozdíl od látek s krátkým poločasem se taková chyba nedá přečkat za den: retatrutid v těle zůstává týdny.",
+      "en": "A registered drug of this class would come in a ready pen with a precisely metered dose. Powder for reconstitution is the form retatrutide is sold in precisely because it is not a registered drug and never was, so there is not even a pen to compare against.\n\nThe procedure is the same as for other peptides: the water is let run down the vial wall, the vial is rolled between the fingers and not shaken, and the solution should be clear.\n\nA worked conversion: a 10 mg vial reconstituted with 1 ml of bacteriostatic water gives 10 mg/ml, i.e. 0.1 mg per mark on a U-100 insulin syringe. A 2 mg dose is then 20 marks, a 4 mg dose 40 marks. Reconstituting with 2 ml doubles every number, which is why mark counts cannot be copied from someone else, only calculated from your own volume.\n\nAt high doses and small volumes an order-of-magnitude error is easy. With this substance that is the most common source of overdose — not misjudging the need, but miscalculating the conversion. And unlike short half-life substances, such an error cannot be waited out in a day: retatrutide stays in the body for weeks."
     }
   },
   "sideEffects": {
@@ -421,8 +421,8 @@
       "en": "Digestive symptoms resolve after stopping, but slowly — the substance takes weeks to clear. Consequences of dehydration or pancreatitis may not be reversible."
     },
     "note": {
-      "cs": "Frekvence pocházejí ze studií fáze 2, tedy z několika set účastníků. To stačí na zachycení běžných účinků, ne na ty, které se objeví u jednoho z tisíce. Právě takové obvykle vyplavou až ve fázi 3 a po uvedení na trh — a ta fáze zatím neproběhla.",
-      "en": "The frequencies come from phase 2 trials, i.e. a few hundred participants. That suffices to capture common effects, not those occurring in one in a thousand. Exactly those usually surface in phase 3 and after launch — and that stage has not happened yet."
+      "cs": "Frekvence pocházejí ze studií fáze 2, tedy z několika set účastníků. To stačí na zachycení běžných účinků, ne na ty, které se objeví u jednoho z tisíce. Právě takové obvykle vyplavou až ve fázi 3 a po uvedení na trh a ta fáze zatím neproběhla.",
+      "en": "The frequencies come from phase 2 trials, i.e. a few hundred participants. That suffices to capture common effects, not those occurring in one in a thousand. Exactly those usually surface in phase 3 and after launch and that stage has not happened yet."
     }
   },
   "contraindications": {
@@ -529,8 +529,8 @@
       {
         "with": "Léky s úzkým terapeutickým rozmezím podávané ústy",
         "description": {
-          "cs": "Zpomalené vyprazdňování žaludku mění rychlost vstřebávání. U léků, kde na hladině přesně záleží — například hormony štítné žlázy nebo léky proti srážení krve — to může znamenat rozdíl.",
-          "en": "Delayed stomach emptying changes absorption rate. For medicines where the level matters precisely — thyroid hormones or anticoagulants, for instance — that can make a difference."
+          "cs": "Zpomalené vyprazdňování žaludku mění rychlost vstřebávání. U léků, kde na hladině přesně záleží, například hormony štítné žlázy nebo léky proti srážení krve — to může znamenat rozdíl.",
+          "en": "Delayed stomach emptying changes absorption rate. For medicines where the level matters precisely, thyroid hormones or anticoagulants, for instance — that can make a difference."
         },
         "severity": "moderate",
         "evidenceBasis": "documented"
@@ -618,8 +618,8 @@
       "partnerId": "semaglutid",
       "relationship": "redundant",
       "rationale": {
-        "cs": "Semaglutid působí na receptor GLP-1, který retatrutid obsazuje také. Přidáním semaglutidu se tedy stimuluje stejná dráha dvakrát.\n\nDůvod, proč se kombinace v komunitní praxi objevuje — dojet zbytek balení z předchozí látky při přechodu — je pochopitelný, ale znamená překryv dvou látek s poločasem v řádu dnů, tedy sečtený účinek na několik týdnů.",
-        "en": "Semaglutide acts on the GLP-1 receptor, which retatrutide also occupies. Adding semaglutide therefore stimulates the same pathway twice.\n\nThe reason the combination appears in community practice — using up the rest of a previous substance while switching — is understandable, but it means an overlap of two substances with half-lives measured in days, i.e. an additive effect lasting weeks."
+        "cs": "Semaglutid působí na receptor GLP-1, který retatrutid obsazuje také. Přidáním semaglutidu se tedy stimuluje stejná dráha dvakrát.\n\nDůvod, proč se kombinace v komunitní praxi objevuje, dojet zbytek balení z předchozí látky při přechodu — je pochopitelný, ale znamená překryv dvou látek s poločasem v řádu dnů, tedy sečtený účinek na několik týdnů.",
+        "en": "Semaglutide acts on the GLP-1 receptor, which retatrutide also occupies. Adding semaglutide therefore stimulates the same pathway twice.\n\nThe reason the combination appears in community practice, using up the rest of a previous substance while switching — is understandable, but it means an overlap of two substances with half-lives measured in days, i.e. an additive effect lasting weeks."
       },
       "humanDataExists": false,
       "addedRisks": [
@@ -637,8 +637,8 @@
       "partnerId": "mk-677",
       "relationship": "avoid",
       "rationale": {
-        "cs": "MK-677 zvyšuje chuť k jídlu a zhoršuje citlivost na inzulin. Retatrutid dělá v obou případech pravý opak. Kombinace tedy pracuje sama proti sobě.\n\nV komunitní praxi se objevuje s odůvodněním, že MK-677 ochrání svalovou hmotu při hubnutí. Doloženo to není, a co doloženo je — zhoršení glukózové tolerance a zadržování vody u MK-677 — jde přímo proti důvodu, proč člověk retatrutid bere.",
-        "en": "MK-677 increases appetite and worsens insulin sensitivity. Retatrutide does the exact opposite in both respects. The combination therefore works against itself.\n\nIt appears in community practice with the rationale that MK-677 protects muscle mass during weight loss. That is not documented, and what is documented — worsened glucose tolerance and water retention from MK-677 — runs directly against the reason someone takes retatrutide."
+        "cs": "MK-677 zvyšuje chuť k jídlu a zhoršuje citlivost na inzulin. Retatrutid dělá v obou případech pravý opak. Kombinace tedy pracuje sama proti sobě.\n\nV komunitní praxi se objevuje s odůvodněním, že MK-677 ochrání svalovou hmotu při hubnutí. Doloženo to není, a co doloženo je, zhoršení glukózové tolerance a zadržování vody u MK-677 — jde přímo proti důvodu, proč člověk retatrutid bere.",
+        "en": "MK-677 increases appetite and worsens insulin sensitivity. Retatrutide does the exact opposite in both respects. The combination therefore works against itself.\n\nIt appears in community practice with the rationale that MK-677 protects muscle mass during weight loss. That is not documented, and what is documented, worsened glucose tolerance and water retention from MK-677 — runs directly against the reason someone takes retatrutide."
       },
       "humanDataExists": false,
       "addedRisks": [
@@ -680,7 +680,7 @@
   },
   "sources": [
     {
-      "title": "Triple-hormone-receptor agonist retatrutide for obesity — a phase 2 trial",
+      "title": "Triple-hormone-receptor agonist retatrutide for obesity a phase 2 trial",
       "url": "https://pubmed.ncbi.nlm.nih.gov/?term=retatrutide+obesity+phase+2",
       "type": "pubmed"
     },

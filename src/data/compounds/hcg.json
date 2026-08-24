@@ -11,7 +11,7 @@
   "isPeptide": true,
   "chemicalClass": "peptide_hormone",
   "classNote": {
-    "cs": "Přirozený lidský hormon bílkovinné povahy. Není to jeden řetězec, ale dvě spojené podjednotky doplněné cukernými řetězci — právě ty cukry mu dávají nezvykle dlouhou životnost v těle. Proto se zde neuvádí jednopísmenná sekvence: jednoduchý řetězec to není.",
+    "cs": "Přirozený lidský hormon bílkovinné povahy. Není to jeden řetězec, ale dvě spojené podjednotky doplněné cukernými řetězci: právě ty cukry mu dávají nezvykle dlouhou životnost v těle. Proto se zde neuvádí jednopísmenná sekvence: jednoduchý řetězec to není.",
     "en": "A natural human protein hormone. It is not a single chain but two joined subunits with attached sugar chains — those sugars give it an unusually long lifetime in the body. This is why no single-letter sequence is shown: it is not a simple chain."
   },
   "aminoAcidCount": 237,
@@ -52,7 +52,7 @@
       }
     ],
     "currentDevelopmentStatus": {
-      "cs": "Zavedený registrovaný lék s desítkami let používání v reprodukční medicíně. Mimo schválené indikace se hojně užívá k obnovení vlastní tvorby testosteronu po užívání anabolik — to je použití, které registrační dokument nezahrnuje, ale má aspoň jasný fyziologický základ.",
+      "cs": "Zavedený registrovaný lék s desítkami let používání v reprodukční medicíně. Mimo schválené indikace se hojně užívá k obnovení vlastní tvorby testosteronu po užívání anabolik: to je použití, které registrační dokument nezahrnuje, ale má aspoň jasný fyziologický základ.",
       "en": "An established registered medicine with decades of use in reproductive medicine. Outside approved indications it is widely used to restore the body's own testosterone production after anabolic steroid use — a use not covered by the registration document, but at least one with a clear physiological rationale."
     }
   },
@@ -62,12 +62,12 @@
     "halfLifeSource": "manufacturer_label",
     "halfLifeSourceCitation": "Souhrn údajů o přípravku (EMA)",
     "halfLifeNote": {
-      "cs": "Poločas kolem 30 hodin je na hormon neobvykle dlouhý a je to zásluha cukerných řetězců na molekule — ty ji chrání před odbouráním. Vlastní luteinizační hormon, který HCG napodobuje, vydrží v těle jen kolem hodiny.\n\nPraktický důsledek: po podání zůstává hladina zvýšená několik dní. Proto se také podává jen několikrát týdně, ne denně, a proto je detekovatelný v moči — na čemž stojí těhotenský test.",
-      "en": "A half-life of about 30 hours is unusually long for a hormone, thanks to the sugar chains on the molecule that shield it from breakdown. The body's own luteinising hormone, which HCG mimics, lasts only about an hour.\n\nThe practical consequence: levels stay raised for several days after a dose. That is why it is given a few times a week rather than daily, and why it is detectable in urine — which is what a pregnancy test relies on."
+      "cs": "Poločas kolem 30 hodin je na hormon neobvykle dlouhý a je to zásluha cukerných řetězců na molekule, ty ji chrání před odbouráním. Vlastní luteinizační hormon, který HCG napodobuje, vydrží v těle jen kolem hodiny.\n\nPraktický důsledek: po podání zůstává hladina zvýšená několik dní. Proto se také podává jen několikrát týdně, ne denně, a proto je detekovatelný v moči — na čemž stojí těhotenský test.",
+      "en": "A half-life of about 30 hours is unusually long for a hormone, thanks to the sugar chains on the molecule that shield it from breakdown. The body's own luteinising hormone, which HCG mimics, lasts only about an hour.\n\nThe practical consequence: levels stay raised for several days after a dose. That is why it is given a few times a week rather than daily, and why it is detectable in urine, which is what a pregnancy test relies on."
     },
     "oralBioavailability": {
-      "cs": "V tabletě ani v kapkách pod jazyk nefunguje. Jde o velkou bílkovinnou molekulu, která se v trávicím traktu rozloží. Přípravky na hubnutí prodávané jako kapky HCG proto nemohou fungovat už z principu — a mnohé žádné HCG ani neobsahují.",
-      "en": "It does not work as a tablet or as drops under the tongue. It is a large protein molecule broken down in the digestive tract. Weight-loss products sold as HCG drops therefore cannot work in principle — and many contain no HCG at all."
+      "cs": "V tabletě ani v kapkách pod jazyk nefunguje. Jde o velkou bílkovinnou molekulu, která se v trávicím traktu rozloží. Přípravky na hubnutí prodávané jako kapky HCG proto nemohou fungovat už z principu a mnohé žádné HCG ani neobsahují.",
+      "en": "It does not work as a tablet or as drops under the tongue. It is a large protein molecule broken down in the digestive tract. Weight-loss products sold as HCG drops therefore cannot work in principle and many contain no HCG at all."
     }
   },
   "evidence": {
@@ -123,8 +123,8 @@
         "en": "Adverse effects are known and their frequencies traceable in registration documents."
       },
       {
-        "cs": "Hlavní závažné riziko — nadměrná reakce vaječníků — se týká léčby neplodnosti a probíhá pod lékařským dohledem s kontrolami.",
-        "en": "The main serious risk — excessive ovarian response — concerns fertility treatment and occurs under medical supervision with monitoring."
+        "cs": "Hlavní závažné riziko, nadměrná reakce vaječníků — se týká léčby neplodnosti a probíhá pod lékařským dohledem s kontrolami.",
+        "en": "The main serious risk, excessive ovarian response — concerns fertility treatment and occurs under medical supervision with monitoring."
       }
     ],
     "knownSeriousEvents": [
@@ -152,8 +152,8 @@
         "en": "In men, long-term use also raises estradiol, because some of the increased testosterone is converted. Without monitoring this can cause breast tissue tenderness and water retention."
       },
       {
-        "cs": "Přípravky prodávané jako HCG kapky nebo tablety na hubnutí často žádné HCG neobsahují — což je z hlediska účinku vlastně vedlejší, protože ani skutečné HCG by touto cestou nefungovalo.",
-        "en": "Products sold as HCG drops or tablets for weight loss often contain no HCG at all — which for the effect is beside the point, since real HCG would not work by that route either."
+        "cs": "Přípravky prodávané jako HCG kapky nebo tablety na hubnutí často žádné HCG neobsahují, což je z hlediska účinku vlastně vedlejší, protože ani skutečné HCG by touto cestou nefungovalo.",
+        "en": "Products sold as HCG drops or tablets for weight loss often contain no HCG at all, which for the effect is beside the point, since real HCG would not work by that route either."
       }
     ]
   },
@@ -225,8 +225,8 @@
       },
       "verdict": "contradicted",
       "explanation": {
-        "cs": "Nefungují a nemohou. HCG je velká bílkovinná molekula, která se sliznicí nevstřebá a v trávicím traktu se rozloží. Navíc mnoho takových přípravků žádné HCG neobsahuje — což je vlastně jedno, protože i kdyby obsahovaly, touto cestou by se do krve nedostalo.",
-        "en": "They do not and cannot. HCG is a large protein molecule that is not absorbed through mucous membranes and is broken down in the digestive tract. Many such products also contain no HCG — which hardly matters, since even if they did, it would not reach the blood by that route."
+        "cs": "Nefungují a nemohou. HCG je velká bílkovinná molekula, která se sliznicí nevstřebá a v trávicím traktu se rozloží. Navíc mnoho takových přípravků žádné HCG neobsahuje, což je vlastně jedno, protože i kdyby obsahovaly, touto cestou by se do krve nedostalo.",
+        "en": "They do not and cannot. HCG is a large protein molecule that is not absorbed through mucous membranes and is broken down in the digestive tract. Many such products also contain no HCG, which hardly matters, since even if they did, it would not reach the blood by that route."
       }
     },
     {
@@ -236,8 +236,8 @@
       },
       "verdict": "unsupported",
       "explanation": {
-        "cs": "HCG napodobuje luteinizační hormon, který mají obě pohlaví. U mužů působí přímo na varlata a spouští tvorbu testosteronu — to je doložené a je to důvod jeho schválené indikace u mužů se sníženou funkcí pohlavních žláz.",
-        "en": "HCG mimics luteinising hormone, which both sexes have. In men it acts directly on the testes and triggers testosterone production — that is documented and is the basis of its approved indication in men with underactive sex glands."
+        "cs": "HCG napodobuje luteinizační hormon, který mají obě pohlaví. U mužů působí přímo na varlata a spouští tvorbu testosteronu: to je doložené a je to důvod jeho schválené indikace u mužů se sníženou funkcí pohlavních žláz.",
+        "en": "HCG mimics luteinising hormone, which both sexes have. In men it acts directly on the testes and triggers testosterone production: that is documented and is the basis of its approved indication in men with underactive sex glands."
       }
     }
   ],
@@ -253,8 +253,8 @@
     "maintenanceDose": "podle indikace se registrační dávky pohybují řádově od stovek do několika tisíc mezinárodních jednotek",
     "frequency": "podle indikace — jednorázově pro vyvolání ovulace, nebo několikrát týdně u dlouhodobé léčby",
     "notes": {
-      "cs": "HCG se dávkuje v mezinárodních jednotkách, ne v miligramech. Konkrétní dávka se u jednotlivých indikací liší řádově — od jednorázového podání k vyvolání ovulace až po opakované podávání u snížené funkce pohlavních žláz. Proto zde není uvedeno jedno číslo: bez určení indikace by nedávalo smysl a s ním patří do rukou lékaře, který sleduje hladiny.\n\nU použití po anabolicích, které registrační dokument nezahrnuje, žádné ověřené schéma neexistuje. Komunitní praxe pracuje s dávkami řádově 250 až 1 000 jednotek dvakrát až třikrát týdně po dobu několika týdnů, případně s vyššími dávkami krátkodobě. Tato čísla nepocházejí ze studie a jejich rozptyl je značný — což samo o sobě naznačuje, že se nikdo neopírá o měření.\n\nJak se to počítá: HCG se dodává jako prášek ve vialce označené počtem jednotek, například 5 000 IU. Po naředění 5 ml bakteriostatické vody vychází 1 000 IU/ml, tedy 10 jednotek HCG na jeden dílek inzulinové stříkačky U-100. Dávka 250 IU je pak 25 dílků. Pozor na dvojí význam slova jednotka: dílky na inzulinové stříkačce jsou jednotky inzulinu, ne jednotky HCG, a mezi oběma neexistuje žádný pevný vztah — platí jen ten, který si člověk sám vytvořil volbou objemu vody.\n\nRegistrovaný přípravek se ředí rozpouštědlem dodaným v balení a podává se celý; komunitní praxe ředí vyšším objemem právě proto, aby se z jedné vialky odebíralo opakovaně.",
-      "en": "HCG is dosed in international units, not milligrams. The actual dose differs by an order of magnitude between indications — from a single dose to trigger ovulation to repeated dosing in underactive sex glands. That is why no single figure is given here: without specifying the indication it would be meaningless, and with it, it belongs to a physician monitoring hormone levels.\n\nFor use after anabolic steroids, which the registration document does not cover, no validated scheme exists. Community practice works with doses on the order of 250 to 1,000 units two to three times weekly for several weeks, or higher doses short-term. These figures come from no study and their spread is wide — which itself suggests nobody is relying on measurement.\n\nHow it is calculated: HCG comes as a powder in a vial labelled with a number of units, for example 5,000 IU. Reconstituted with 5 ml of bacteriostatic water that gives 1,000 IU/ml, i.e. 10 units of HCG per mark on a U-100 insulin syringe. A 250 IU dose is then 25 marks. Beware the double meaning of the word unit: the marks on an insulin syringe are insulin units, not HCG units, and there is no fixed relationship between them — only the one a person creates by their choice of water volume.\n\nThe registered product is reconstituted with the solvent supplied in the pack and given in full; community practice uses a larger volume precisely so that one vial can be drawn from repeatedly."
+      "cs": "HCG se dávkuje v mezinárodních jednotkách, ne v miligramech. Konkrétní dávka se u jednotlivých indikací liší řádově, od jednorázového podání k vyvolání ovulace až po opakované podávání u snížené funkce pohlavních žláz. Proto zde není uvedeno jedno číslo: bez určení indikace by nedávalo smysl a s ním patří do rukou lékaře, který sleduje hladiny.\n\nU použití po anabolicích, které registrační dokument nezahrnuje, žádné ověřené schéma neexistuje. Komunitní praxe pracuje s dávkami řádově 250 až 1 000 jednotek dvakrát až třikrát týdně po dobu několika týdnů, případně s vyššími dávkami krátkodobě. Tato čísla nepocházejí ze studie a jejich rozptyl je značný, což samo o sobě naznačuje, že se nikdo neopírá o měření.\n\nJak se to počítá: HCG se dodává jako prášek ve vialce označené počtem jednotek, například 5 000 IU. Po naředění 5 ml bakteriostatické vody vychází 1 000 IU/ml, tedy 10 jednotek HCG na jeden dílek inzulinové stříkačky U-100. Dávka 250 IU je pak 25 dílků. Pozor na dvojí význam slova jednotka: dílky na inzulinové stříkačce jsou jednotky inzulinu, ne jednotky HCG, a mezi oběma neexistuje žádný pevný vztah — platí jen ten, který si člověk sám vytvořil volbou objemu vody.\n\nRegistrovaný přípravek se ředí rozpouštědlem dodaným v balení a podává se celý; komunitní praxe ředí vyšším objemem právě proto, aby se z jedné vialky odebíralo opakovaně.",
+      "en": "HCG is dosed in international units, not milligrams. The actual dose differs by an order of magnitude between indications — from a single dose to trigger ovulation to repeated dosing in underactive sex glands. That is why no single figure is given here: without specifying the indication it would be meaningless, and with it, it belongs to a physician monitoring hormone levels.\n\nFor use after anabolic steroids, which the registration document does not cover, no validated scheme exists. Community practice works with doses on the order of 250 to 1,000 units two to three times weekly for several weeks, or higher doses short-term. These figures come from no study and their spread is wide, which itself suggests nobody is relying on measurement.\n\nHow it is calculated: HCG comes as a powder in a vial labelled with a number of units, for example 5,000 IU. Reconstituted with 5 ml of bacteriostatic water that gives 1,000 IU/ml, i.e. 10 units of HCG per mark on a U-100 insulin syringe. A 250 IU dose is then 25 marks. Beware the double meaning of the word unit: the marks on an insulin syringe are insulin units, not HCG units, and there is no fixed relationship between them, only the one a person creates by their choice of water volume.\n\nThe registered product is reconstituted with the solvent supplied in the pack and given in full; community practice uses a larger volume precisely so that one vial can be drawn from repeatedly."
     }
   },
   "cycling": {
@@ -499,7 +499,7 @@
     "controlledSubstanceConcern": false,
     "czEuStatus": {
       "cs": "V České republice registrovaný léčivý přípravek vázaný na lékařský předpis, dostupný v lékárnách. Pro sportovce je podstatné, že u mužů jde o látku zakázanou WADA v soutěži i mimo ni — používá se totiž k maskování a k obnově po anabolicích.",
-      "en": "In Czechia a registered prescription-only medicine available in pharmacies. For athletes it matters that in men WADA prohibits it both in and out of competition — because it is used for masking and for recovery after anabolic steroids."
+      "en": "In Czechia a registered prescription-only medicine available in pharmacies. For athletes it matters that in men WADA prohibits it both in and out of competition, because it is used for masking and for recovery after anabolic steroids."
     }
   },
   "pricing": {

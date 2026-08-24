@@ -10,7 +10,7 @@
   "chemicalClass": "solvent",
   "classNote": {
     "cs": "Není to peptid ani účinná látka. Je to sterilní voda s přídavkem asi 0,9 % benzylalkoholu, který brání množení bakterií — proto se z vialky dá odebírat opakovaně po dobu týdnů.\n\nV katalogu je proto, že se objevuje v každé nabídce peptidů a že se běžně zaměňuje se sterilní vodou, se kterou není zaměnitelná. Rozdíl mezi nimi rozhoduje o tom, jestli je otevřená vialka po týdnu ještě použitelná, a v jednom případě rozhodoval o životě.",
-    "en": "It is neither a peptide nor an active substance. It is sterile water with about 0.9 % benzyl alcohol added, which prevents bacterial growth — which is why a vial can be drawn from repeatedly over weeks.\n\nIt is in this catalogue because it appears in every peptide listing and because it is routinely confused with sterile water, with which it is not interchangeable. The difference between them decides whether an opened vial is still usable a week later, and in one case it decided whether people lived."
+    "en": "It is neither a peptide nor an active substance. It is sterile water with about 0.9 % benzyl alcohol added, which prevents bacterial growth, which is why a vial can be drawn from repeatedly over weeks.\n\nIt is in this catalogue because it appears in every peptide listing and because it is routinely confused with sterile water, with which it is not interchangeable. The difference between them decides whether an opened vial is still usable a week later, and in one case it decided whether people lived."
   },
   "categories": [
     "ancillary"
@@ -46,8 +46,8 @@
       }
     ],
     "currentDevelopmentStatus": {
-      "cs": "Běžná zdravotnická pomůcka, v lékárnách i v nemocnicích. Není předmětem výzkumu — je to zavedený a pochopený prostředek.\n\nProblém není v látce, ale v tom, odkud pochází a jak se používá. Lahvička objednaná spolu s peptidy z internetu má se sterilní lékárenskou vodou společné jen jméno.",
-      "en": "An ordinary medical supply, in pharmacies and hospitals. It is not a subject of research — it is an established and understood product.\n\nThe problem is not with the substance but with where it comes from and how it is used. A bottle ordered together with peptides from the internet shares only its name with sterile pharmacy water."
+      "cs": "Běžná zdravotnická pomůcka, v lékárnách i v nemocnicích. Není předmětem výzkumu: je to zavedený a pochopený prostředek.\n\nProblém není v látce, ale v tom, odkud pochází a jak se používá. Lahvička objednaná spolu s peptidy z internetu má se sterilní lékárenskou vodou společné jen jméno.",
+      "en": "An ordinary medical supply, in pharmacies and hospitals. It is not a subject of research: it is an established and understood product.\n\nThe problem is not with the substance but with where it comes from and how it is used. A bottle ordered together with peptides from the internet shares only its name with sterile pharmacy water."
     }
   },
   "pharmacokinetics": {
@@ -113,8 +113,8 @@
         "en": "In an adult it is an established medical supply with a well-characterised safety profile and decades of routine use."
       },
       {
-        "cs": "Riziko nespočívá v látce samotné, ale v jejím původu. Lahvička z neregulovaného zdroje nemusí být sterilní ani obsahovat konzervant — a to se bez laboratoře nepozná.",
-        "en": "The risk lies not in the substance itself but in its source. A bottle from an unregulated source may be neither sterile nor contain preservative — and that cannot be told without a laboratory."
+        "cs": "Riziko nespočívá v látce samotné, ale v jejím původu. Lahvička z neregulovaného zdroje nemusí být sterilní ani obsahovat konzervant, a to se bez laboratoře nepozná.",
+        "en": "The risk lies not in the substance itself but in its source. A bottle from an unregulated source may be neither sterile nor contain preservative and that cannot be told without a laboratory."
       },
       {
         "cs": "U novorozenců je benzylalkohol doloženě nebezpečný. Tohle je jediná skutečná kontraindikace a je absolutní.",
@@ -135,7 +135,7 @@
     "theoreticalConcerns": [
       {
         "cs": "U velkých objemů, například při opakovaném podávání několika mililitrů denně, se množství benzylalkoholu sčítá. U běžného peptidového dávkování jde o desetiny mililitru a to je zanedbatelné.",
-        "en": "With large volumes — repeated administration of several millilitres daily, say — the benzyl alcohol adds up. At ordinary peptide doses it is tenths of a millilitre and negligible."
+        "en": "With large volumes, repeated administration of several millilitres daily, say — the benzyl alcohol adds up. At ordinary peptide doses it is tenths of a millilitre and negligible."
       },
       {
         "cs": "Alergie na benzylalkohol je vzácná, ale existuje. Projeví se reakcí v místě vpichu, kterou lze snadno přisoudit peptidu.",
@@ -148,12 +148,12 @@
     ]
   },
   "mechanism": {
-    "cs": "Benzylalkohol narušuje buněčnou stěnu bakterií a brání jim v množení. Nezabíjí je nutně všechny — proto bakteriostatická, nikoli baktericidní. Stačí to k tomu, aby se z opakovaně propichované lahvičky nestala živná půda.\n\nPro peptid je to důležité z praktického důvodu. Bez konzervantu by se naředěná vialka měla použít do několika hodin, protože každé propíchnutí jehlou zanáší dovnitř mikroby z povrchu zátky a z okolí. S konzervantem se dá odebírat týdny.\n\nJe ale potřeba rozlišit dvě různé věci, které se pletou. Konzervant řeší mikrobiální kontaminaci. Neřeší chemickou stabilitu peptidu — ta závisí na teplotě, světle, pH a na povaze molekuly. Vialka, která je po měsíci sterilní, může obsahovat peptid, který se mezitím rozložil.",
-    "en": "Benzyl alcohol disrupts the bacterial cell wall and prevents multiplication. It does not necessarily kill them all — hence bacteriostatic rather than bactericidal. That suffices to keep a repeatedly punctured bottle from becoming a culture medium.\n\nFor a peptide this matters for a practical reason. Without preservative, a reconstituted vial should be used within hours, because every needle puncture carries microbes in from the stopper surface and surroundings. With preservative it can be drawn from for weeks.\n\nBut two different things get confused. The preservative addresses microbial contamination. It does not address the peptide's chemical stability — that depends on temperature, light, pH and the nature of the molecule. A vial that is sterile after a month may contain a peptide that has degraded in the meantime."
+    "cs": "Benzylalkohol narušuje buněčnou stěnu bakterií a brání jim v množení. Nezabíjí je nutně všechny, proto bakteriostatická, nikoli baktericidní. Stačí to k tomu, aby se z opakovaně propichované lahvičky nestala živná půda.\n\nPro peptid je to důležité z praktického důvodu. Bez konzervantu by se naředěná vialka měla použít do několika hodin, protože každé propíchnutí jehlou zanáší dovnitř mikroby z povrchu zátky a z okolí. S konzervantem se dá odebírat týdny.\n\nJe ale potřeba rozlišit dvě různé věci, které se pletou. Konzervant řeší mikrobiální kontaminaci. Neřeší chemickou stabilitu peptidu — ta závisí na teplotě, světle, pH a na povaze molekuly. Vialka, která je po měsíci sterilní, může obsahovat peptid, který se mezitím rozložil.",
+    "en": "Benzyl alcohol disrupts the bacterial cell wall and prevents multiplication. It does not necessarily kill them all, hence bacteriostatic rather than bactericidal. That suffices to keep a repeatedly punctured bottle from becoming a culture medium.\n\nFor a peptide this matters for a practical reason. Without preservative, a reconstituted vial should be used within hours, because every needle puncture carries microbes in from the stopper surface and surroundings. With preservative it can be drawn from for weeks.\n\nBut two different things get confused. The preservative addresses microbial contamination. It does not address the peptide's chemical stability — that depends on temperature, light, pH and the nature of the molecule. A vial that is sterile after a month may contain a peptide that has degraded in the meantime."
   },
   "mechanismSimple": {
     "cs": "Voda s konzervantem, který brání množení bakterií — díky tomu se z jedné vialky dá odebírat opakovaně po týdny. Nezaručuje ale, že peptid uvnitř je pořád účinný; to je jiná otázka, kterou konzervant neřeší.",
-    "en": "Water with a preservative that prevents bacterial growth — which is what allows repeated withdrawal from one vial over weeks. It does not guarantee the peptide inside is still active; that is a separate question the preservative does not address."
+    "en": "Water with a preservative that prevents bacterial growth, which is what allows repeated withdrawal from one vial over weeks. It does not guarantee the peptide inside is still active; that is a separate question the preservative does not address."
   },
   "claimedUses": [
     {
@@ -179,8 +179,8 @@
       },
       "verdict": "contradicted",
       "explanation": {
-        "cs": "Nejsou totéž a rozdíl má praktické důsledky v obou směrech.\n\nSterilní voda je čistá voda bez mikrobů, bez jakéhokoli přídavku. Po prvním propíchnutí přestává být zaručeně sterilní a naředěný roztok by se měl použít bez odkladu. Používá se tam, kde konzervant vadí — u novorozenců, u velkých objemů, u některých registrovaných léků.\n\nBakteriostatická voda obsahuje benzylalkohol a snese opakovaný odběr po dobu zhruba čtyř týdnů.\n\nKdyby si někdo naředil peptid sterilní vodou a odebíral z něj měsíc, chová se, jako by měl konzervant, který tam není. Opačná záměna — bakteriostatická voda u novorozence — vedla v minulosti k úmrtím.",
-        "en": "They are not the same, and the difference has practical consequences in both directions.\n\nSterile water is pure water without microbes and without any additive. After the first puncture it is no longer guaranteed sterile, and the reconstituted solution should be used without delay. It is used where a preservative is unwanted — in newborns, with large volumes, with certain registered medicines.\n\nBacteriostatic water contains benzyl alcohol and tolerates repeated withdrawal for about four weeks.\n\nSomeone reconstituting a peptide with sterile water and drawing from it for a month is behaving as though it had a preservative it does not have. The opposite substitution — bacteriostatic water in a newborn — has caused deaths in the past."
+        "cs": "Nejsou totéž a rozdíl má praktické důsledky v obou směrech.\n\nSterilní voda je čistá voda bez mikrobů, bez jakéhokoli přídavku. Po prvním propíchnutí přestává být zaručeně sterilní a naředěný roztok by se měl použít bez odkladu. Používá se tam, kde konzervant vadí, u novorozenců, u velkých objemů, u některých registrovaných léků.\n\nBakteriostatická voda obsahuje benzylalkohol a snese opakovaný odběr po dobu zhruba čtyř týdnů.\n\nKdyby si někdo naředil peptid sterilní vodou a odebíral z něj měsíc, chová se, jako by měl konzervant, který tam není. Opačná záměna — bakteriostatická voda u novorozence, vedla v minulosti k úmrtím.",
+        "en": "They are not the same, and the difference has practical consequences in both directions.\n\nSterile water is pure water without microbes and without any additive. After the first puncture it is no longer guaranteed sterile, and the reconstituted solution should be used without delay. It is used where a preservative is unwanted, in newborns, with large volumes, with certain registered medicines.\n\nBacteriostatic water contains benzyl alcohol and tolerates repeated withdrawal for about four weeks.\n\nSomeone reconstituting a peptide with sterile water and drawing from it for a month is behaving as though it had a preservative it does not have. The opposite substitution — bacteriostatic water in a newborn, has caused deaths in the past."
       }
     },
     {
@@ -190,8 +190,8 @@
       },
       "verdict": "unsupported",
       "explanation": {
-        "cs": "Konzervant řeší jen jednu ze dvou věcí, které se s naředěnou vialkou dějí.\n\nBakterie se v ní nepomnoží — to je ta vyřešená část. Peptid se ale mezitím rozkládá vlastním tempem, které závisí na jeho stavbě, na teplotě, na světle a na tom, jak se s vialkou zachází. Krátké peptidy jsou obecně stabilnější, velké bílkoviny citlivější.\n\nÚdaj „vydrží 28 dní\" pochází z požadavků na konzervant, ne z měření stability konkrétní látky. U většiny peptidů ze šedého trhu žádné měření stability neexistuje vůbec.\n\nZ vialky, která je sterilní a přitom bez účinku, se nedá nic poznat — vypadá stejně jako první den.",
-        "en": "The preservative addresses only one of the two things happening in a reconstituted vial.\n\nBacteria will not multiply in it — that part is solved. But the peptide degrades at its own pace, depending on its structure, temperature, light and handling. Short peptides are generally more stable, large proteins more delicate.\n\nThe figure \"lasts 28 days\" comes from requirements on the preservative, not from stability measurements of a specific substance. For most grey-market peptides no stability measurement exists at all.\n\nA vial that is sterile yet inactive gives nothing away — it looks the same as on day one."
+        "cs": "Konzervant řeší jen jednu ze dvou věcí, které se s naředěnou vialkou dějí.\n\nBakterie se v ní nepomnoží: to je ta vyřešená část. Peptid se ale mezitím rozkládá vlastním tempem, které závisí na jeho stavbě, na teplotě, na světle a na tom, jak se s vialkou zachází. Krátké peptidy jsou obecně stabilnější, velké bílkoviny citlivější.\n\nÚdaj „vydrží 28 dní\" pochází z požadavků na konzervant, ne z měření stability konkrétní látky. U většiny peptidů ze šedého trhu žádné měření stability neexistuje vůbec.\n\nZ vialky, která je sterilní a přitom bez účinku, se nedá nic poznat — vypadá stejně jako první den.",
+        "en": "The preservative addresses only one of the two things happening in a reconstituted vial.\n\nBacteria will not multiply in it, that part is solved. But the peptide degrades at its own pace, depending on its structure, temperature, light and handling. Short peptides are generally more stable, large proteins more delicate.\n\nThe figure \"lasts 28 days\" comes from requirements on the preservative, not from stability measurements of a specific substance. For most grey-market peptides no stability measurement exists at all.\n\nA vial that is sterile yet inactive gives nothing away — it looks the same as on day one."
       }
     },
     {
@@ -210,15 +210,15 @@
     "displayDosing": false,
     "suppressionReason": {
       "cs": "Rozpouštědlo nemá dávkování — nepodává se samo o sobě a nemá žádný zamýšlený účinek na tělo. Množství, které se použije, se řídí tím, jakou koncentraci peptidu chce člověk mít, ne tím, kolik vody je bezpečné.\n\nPraktický návod, jaký objem zvolit u konkrétní látky, patří do sekce ředění u té látky, ne sem.",
-      "en": "A solvent has no dosing — it is not administered on its own and has no intended effect on the body. The amount used is governed by the peptide concentration wanted, not by how much water is safe.\n\nPractical guidance on what volume to choose for a given substance belongs in that substance's reconstitution section, not here."
+      "en": "A solvent has no dosing: it is not administered on its own and has no intended effect on the body. The amount used is governed by the peptide concentration wanted, not by how much water is safe.\n\nPractical guidance on what volume to choose for a given substance belongs in that substance's reconstitution section, not here."
     },
     "dataAvailable": false,
     "dataOrigin": "unknown",
     "route": [],
     "unit": "units",
     "notes": {
-      "cs": "Pro úplnost tři čísla, která se hodí znát: jeden mililitr bakteriostatické vody obsahuje zhruba 9 mg benzylalkoholu; běžná lahvička má 10 nebo 30 ml; a otevřená lahvička se má podle výrobců spotřebovat do 28 dní.\n\nDenní množství benzylalkoholu, které do těla vstoupí s peptidovou injekcí o objemu několika desetin mililitru, je řádově jednotky miligramů. To je zanedbatelné u dospělého a nepřijatelné u novorozence — a v tomhle rozdílu je celý obsah téhle položky.",
-      "en": "For completeness, three figures worth knowing: one millilitre of bacteriostatic water contains about 9 mg of benzyl alcohol; a typical bottle holds 10 or 30 ml; and an opened bottle should be used within 28 days according to manufacturers.\n\nThe daily amount of benzyl alcohol entering the body with a peptide injection of a few tenths of a millilitre is on the order of single milligrams. That is negligible in an adult and unacceptable in a newborn — and that difference is the whole content of this entry."
+      "cs": "Pro úplnost tři čísla, která se hodí znát: jeden mililitr bakteriostatické vody obsahuje zhruba 9 mg benzylalkoholu; běžná lahvička má 10 nebo 30 ml; a otevřená lahvička se má podle výrobců spotřebovat do 28 dní.\n\nDenní množství benzylalkoholu, které do těla vstoupí s peptidovou injekcí o objemu několika desetin mililitru, je řádově jednotky miligramů. To je zanedbatelné u dospělého a nepřijatelné u novorozence a v tomhle rozdílu je celý obsah téhle položky.",
+      "en": "For completeness, three figures worth knowing: one millilitre of bacteriostatic water contains about 9 mg of benzyl alcohol; a typical bottle holds 10 or 30 ml; and an opened bottle should be used within 28 days according to manufacturers.\n\nThe daily amount of benzyl alcohol entering the body with a peptide injection of a few tenths of a millilitre is on the order of single milligrams. That is negligible in an adult and unacceptable in a newborn and that difference is the whole content of this entry."
     }
   },
   "cycling": {
@@ -245,8 +245,8 @@
     "stabilityDaysReconstituted": 28,
     "lightSensitive": false,
     "notes": {
-      "cs": "Skladuje se při pokojové teplotě, nemusí do chladničky a nesmí zmrznout. Otevřená lahvička se podle výrobců spotřebuje do 28 dní — a je rozumné si datum otevření na ni napsat.\n\nPracovní postup, který se týká všech peptidů v tomhle katalogu: zátku otřít dezinfekcí a nechat oschnout, teprve pak propíchnout. Vodu nechat stékat po stěně vialky, ne stříkat přímo do prášku. Vialkou převalovat mezi prsty, netřepat. Prášek se má rozpustit sám během minut; když se nerozpouští, teplo ani třepání nepomůže, jen poškodí obsah.\n\nDvě věci, které se často podceňují. Za prvé, jehla se nemá do lahvičky vracet — každý vpich přenáší mikroby z povrchu. Za druhé, lahvička z neregulovaného zdroje nemusí obsahovat to, co je na štítku; existují nabídky, kde je v „bakteriostatické vodě\" jen voda. Sterilitu ani obsah konzervantu nelze doma ověřit.\n\nProto stojí za zvážení kupovat vodu odděleně od peptidů a raději v lékárně, kde je to běžná zdravotnická pomůcka.",
-      "en": "Stored at room temperature; it does not need refrigeration and must not freeze. An opened bottle should be used within 28 days per manufacturers — and it is sensible to write the opening date on it.\n\nA procedure that applies to every peptide in this catalogue: wipe the stopper with disinfectant and let it dry before puncturing. Let the water run down the vial wall rather than squirting it onto the powder. Roll the vial between the fingers, do not shake. The powder should dissolve on its own within minutes; if it does not, neither heat nor shaking will help — they will only damage the contents.\n\nTwo things often underestimated. First, a needle should not be returned into the bottle — every puncture carries microbes from the surface. Second, a bottle from an unregulated source may not contain what the label says; there are offerings where the \"bacteriostatic water\" is just water. Neither sterility nor preservative content can be verified at home.\n\nSo it is worth considering buying the water separately from the peptides, and preferably from a pharmacy, where it is an ordinary medical supply."
+      "cs": "Skladuje se při pokojové teplotě, nemusí do chladničky a nesmí zmrznout. Otevřená lahvička se podle výrobců spotřebuje do 28 dní a je rozumné si datum otevření na ni napsat.\n\nPracovní postup, který se týká všech peptidů v tomhle katalogu: zátku otřít dezinfekcí a nechat oschnout, teprve pak propíchnout. Vodu nechat stékat po stěně vialky, ne stříkat přímo do prášku. Vialkou převalovat mezi prsty, netřepat. Prášek se má rozpustit sám během minut; když se nerozpouští, teplo ani třepání nepomůže, jen poškodí obsah.\n\nDvě věci, které se často podceňují. Za prvé, jehla se nemá do lahvičky vracet — každý vpich přenáší mikroby z povrchu. Za druhé, lahvička z neregulovaného zdroje nemusí obsahovat to, co je na štítku; existují nabídky, kde je v „bakteriostatické vodě\" jen voda. Sterilitu ani obsah konzervantu nelze doma ověřit.\n\nProto stojí za zvážení kupovat vodu odděleně od peptidů a raději v lékárně, kde je to běžná zdravotnická pomůcka.",
+      "en": "Stored at room temperature; it does not need refrigeration and must not freeze. An opened bottle should be used within 28 days per manufacturers and it is sensible to write the opening date on it.\n\nA procedure that applies to every peptide in this catalogue: wipe the stopper with disinfectant and let it dry before puncturing. Let the water run down the vial wall rather than squirting it onto the powder. Roll the vial between the fingers, do not shake. The powder should dissolve on its own within minutes; if it does not, neither heat nor shaking will help, they will only damage the contents.\n\nTwo things often underestimated. First, a needle should not be returned into the bottle — every puncture carries microbes from the surface. Second, a bottle from an unregulated source may not contain what the label says; there are offerings where the \"bacteriostatic water\" is just water. Neither sterility nor preservative content can be verified at home.\n\nSo it is worth considering buying the water separately from the peptides, and preferably from a pharmacy, where it is an ordinary medical supply."
     }
   },
   "sideEffects": {
@@ -380,8 +380,8 @@
   "regulatory": {
     "status": "approved_drug",
     "detail": {
-      "cs": "Registrovaná zdravotnická pomůcka a součást lékopisu, běžně dostupná v lékárnách a nemocnicích. Používá se k ředění léků k injekčnímu podání.\n\nJe to jedna z mála položek v tomhle katalogu, u které je legální cesta k jejímu získání jednodušší než šedý trh — a zároveň bezpečnější, protože lahvička z lékárny má zaručenou sterilitu a obsah.",
-      "en": "A registered medical product and a pharmacopoeial item, routinely available in pharmacies and hospitals. It is used to reconstitute medicines for injection.\n\nIt is one of the few items in this catalogue where the legal route is simpler than the grey market — and safer too, because a pharmacy bottle has guaranteed sterility and contents."
+      "cs": "Registrovaná zdravotnická pomůcka a součást lékopisu, běžně dostupná v lékárnách a nemocnicích. Používá se k ředění léků k injekčnímu podání.\n\nJe to jedna z mála položek v tomhle katalogu, u které je legální cesta k jejímu získání jednodušší než šedý trh a zároveň bezpečnější, protože lahvička z lékárny má zaručenou sterilitu a obsah.",
+      "en": "A registered medical product and a pharmacopoeial item, routinely available in pharmacies and hospitals. It is used to reconstitute medicines for injection.\n\nIt is one of the few items in this catalogue where the legal route is simpler than the grey market and safer too, because a pharmacy bottle has guaranteed sterility and contents."
     },
     "approvedIndications": [
       {

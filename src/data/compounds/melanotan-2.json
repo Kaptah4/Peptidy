@@ -193,7 +193,7 @@
       "halted": true,
       "reason": {
         "cs": "Vývoj samotného melanotanu 2 jako léku byl opuštěn. Dál pokračoval jen příbuzný bremelanotid v jiné indikaci — ten registraci získal.",
-        "en": "Development of melanotan 2 itself as a medicine was abandoned. Only the related bremelanotide continued in a different indication — and that one gained approval."
+        "en": "Development of melanotan 2 itself as a medicine was abandoned. Only the related bremelanotide continued in a different indication and that one gained approval."
       }
     },
     "requiresMedicalAdministration": false,
@@ -283,7 +283,7 @@
       "verdict": "contradicted",
       "explanation": {
         "cs": "Bremelanotid je příbuzná, ale odlišná molekula, podávaná jednorázově v přesné dávce a jen v jedné indikaci. Melanotan 2 se používá opakovaně a dlouhodobě, což je přesně ten způsob podávání, který nikdy nebyl posouzen.",
-        "en": "Bremelanotide is a related but different molecule, given as a single dose at a precise amount and in one indication only. Melanotan 2 is used repeatedly and long-term — exactly the pattern of use that was never assessed."
+        "en": "Bremelanotide is a related but different molecule, given as a single dose at a precise amount and in one indication only. Melanotan 2 is used repeatedly and long-term: exactly the pattern of use that was never assessed."
       }
     }
   ],
