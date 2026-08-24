@@ -1,0 +1,586 @@
+{
+  "id": "melanotan-1",
+  "name": "Melanotan 1 (afamelanotid)",
+  "aliases": [
+    "afamelanotid",
+    "afamelanotide",
+    "Scenesse",
+    "MT-1",
+    "MT-I"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "synthetic_peptide_analog",
+  "classNote": {
+    "cs": "Syntetický analog hormonu alfa-MSH o třinácti aminokyselinách, s dvěma záměnami, které ho chrání před rychlým rozkladem. Obsahuje nepřirozené aminokyseliny, proto se zde neuvádí jednopísmenná sekvence.\n\nJe to jediná látka z melanotanové rodiny, která se stala schváleným lékem. To ale neznamená, že je schválené i to, k čemu se kupuje.",
+    "en": "A synthetic thirteen-amino-acid analog of the hormone alpha-MSH, with two substitutions protecting it from rapid breakdown. It contains non-natural amino acids, so no single-letter sequence is given here.\n\nIt is the only substance of the melanotan family to become an approved medicine. That does not mean what it is bought for is approved."
+  },
+  "aminoAcidCount": 13,
+  "molecularWeight": 1646.8,
+  "categories": [
+    "cosmetic"
+  ],
+  "primaryCategory": "cosmetic",
+  "history": {
+    "discoveredYear": 1980,
+    "discoveredBy": "University of Arizona",
+    "originalPurpose": {
+      "cs": "Vyvinut s cílem vyvolat ochranné ztmavnutí kůže bez slunění. Původní myšlenka byla lékařská: opálení bez ultrafialového záření by mohlo chránit lidi, kteří slunce nesnesou, i snížit riziko kožních nádorů.",
+      "en": "Developed to produce protective skin darkening without sun exposure. The original idea was medical: a tan without ultraviolet light could protect people who cannot tolerate sun and might lower skin cancer risk."
+    },
+    "milestones": [
+      {
+        "year": 1996,
+        "event": {
+          "cs": "Zkoušen u lidí s prokázaným ztmavnutím kůže po podání. Zároveň se ukázalo, že vedle pigmentace vyvolává i další účinky — a z jednoho z nich vznikl později PT-141.",
+          "en": "Tested in humans with demonstrated skin darkening after administration. It also turned out to produce other effects besides pigmentation — and PT-141 later arose from one of them."
+        }
+      },
+      {
+        "year": 2006,
+        "event": {
+          "cs": "Vývoj se zaměřil na erytropoetickou protoporfyrii — velmi vzácné dědičné onemocnění, při kterém způsobuje i krátký pobyt na slunci nesnesitelnou bolest kůže.",
+          "en": "Development focused on erythropoietic protoporphyria — a very rare inherited disease in which even brief sun exposure causes unbearable skin pain."
+        }
+      },
+      {
+        "year": 2014,
+        "event": {
+          "cs": "Schválen v Evropské unii pro tuto vzácnou indikaci, v podobě podkožního implantátu, který zavádí lékař.",
+          "en": "Approved in the European Union for that rare indication, as a subcutaneous implant inserted by a physician."
+        }
+      },
+      {
+        "year": 2019,
+        "event": {
+          "cs": "Schválen i ve Spojených státech, s podmínkou pravidelných kožních prohlídek u dermatologa po celou dobu léčby.",
+          "en": "Approved in the United States too, on condition of regular dermatological skin examinations throughout treatment."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Schválený lék v jedné velmi úzké indikaci, dostupný jako implantát podávaný ve specializovaných centrech.\n\nSoučasně se prodává na šedém trhu jako prostředek k opálení, ve formě prášku k injekci — tedy v jiné formě, v jiných dávkách a pro použití, které schváleno nebylo nikde. Rozdíl mezi těmito dvěma světy je u této látky obzvlášť ostrý.",
+      "en": "An approved medicine in one very narrow indication, available as an implant administered at specialist centres.\n\nAt the same time it is sold on the grey market as a tanning agent, as powder for injection — a different form, different doses, and a use approved nowhere. The gap between those two worlds is particularly sharp here."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeHours": 1,
+    "halfLifeRange": "přibližně 30 až 60 minut po podkožním podání; z implantátu se uvolňuje postupně po dobu zhruba dvou měsíců",
+    "halfLifeSource": "manufacturer_label",
+    "halfLifeSourceCitation": "Souhrn údajů o přípravku Scenesse",
+    "halfLifeNote": {
+      "cs": "Poločas samotné látky je krátký, v řádu desítek minut. Účinek ale trvá týdny, protože pigmentace není přímý účinek — je to důsledek. Peptid spustí tvorbu melaninu v kožních buňkách a ta pak pokračuje sama.\n\nRegistrovaná forma s tím pracuje chytře: implantát uvolňuje látku pomalu po dobu asi dvou měsíců, takže hladina zůstává nízká a stálá.\n\nInjekční podávání ze šedého trhu vytváří opak — vysoké špičky několikrát týdně. Právě z těch špiček pramení nevolnost, návaly a další účinky, které registrovaná forma nemá. Není to tedy tak, že by šlo o tutéž látku v jiném balení; jde o zcela jiný průběh hladiny.",
+      "en": "The substance's own half-life is short, tens of minutes. But the effect lasts weeks, because pigmentation is not a direct effect — it is a consequence. The peptide triggers melanin production in skin cells and that then continues on its own.\n\nThe registered form handles this cleverly: the implant releases the substance slowly over about two months, so levels stay low and steady.\n\nGrey-market injection produces the opposite — high peaks several times a week. Those peaks are the source of the nausea, flushing and other effects the registered form does not have. So this is not the same substance in different packaging; it is an entirely different concentration profile."
+    },
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje. Takzvané opalovací tablety obsahují něco úplně jiného — obvykle barviva, která zabarví kůži zvenčí.",
+      "en": "It does not work by mouth. So-called tanning tablets contain something else entirely — usually dyes that colour the skin from outside."
+    },
+    "metabolism": {
+      "cs": "Rozkládá se štěpením peptidové kostry. Záměny aminokyselin rozklad zpomalují oproti přirozenému alfa-MSH, jehož poločas se počítá na minuty.",
+      "en": "Broken down by cleavage of the peptide backbone. The amino acid substitutions slow that breakdown compared with natural alpha-MSH, whose half-life is measured in minutes."
+    }
+  },
+  "evidence": {
+    "grade": "A",
+    "summary": {
+      "cs": "U melanotanu 1 je nutné rozlišit dvě věci, mezi kterými je propast.\n\nSchválená indikace: u lidí s velmi vzácným dědičným onemocněním, při kterém způsobuje sluneční světlo silnou bolest kůže, podávání prokazatelně prodlužuje dobu, kterou snesou na slunci, a zlepšuje kvalitu života. Doloženo randomizovanými studiemi a posouzeno lékovými agenturami v Evropě i v USA. To je skutečné hodnocení „A\".\n\nPoužití k opálení: žádná studie u zdravých lidí, která by sledovala bezpečnost dlouhodobého opakovaného podávání kvůli kosmetickému účinku, neexistuje. Že látka kůži ztmaví, doloženo je — o tom nikdo nepochybuje. Že je to bezpečné dělat roky, doloženo není.\n\nRozdíl není jen v indikaci, ale i ve formě a dávkování. Registrovaný přípravek je implantát uvolňující malé množství po dva měsíce, podávaný lékařem, s povinnými dermatologickými kontrolami. Prášek ze šedého trhu se píchá několikrát týdně bez jakéhokoli sledování.\n\nA právě ty kontroly nejsou formalita: registrace je vyžaduje kvůli tomu, že látka způsobuje tmavnutí a zvětšování pigmentových znamének.",
+      "en": "With melanotan 1 two things separated by a chasm must be distinguished.\n\nThe approved indication: in people with a very rare inherited disease in which sunlight causes severe skin pain, administration demonstrably lengthens the time they can tolerate in the sun and improves quality of life. Documented by randomised trials and assessed by drug agencies in Europe and the US. That is a genuine grade \"A\".\n\nUse for tanning: no study in healthy people examining the safety of long-term repeated administration for a cosmetic effect exists. That the substance darkens skin is documented — nobody disputes it. That doing so for years is safe is not.\n\nThe difference is not only in indication but in form and dosing. The registered product is an implant releasing a small amount over two months, inserted by a physician, with mandatory dermatological checks. Grey-market powder is injected several times a week with no monitoring at all.\n\nAnd those checks are not a formality: the registration requires them because the substance causes darkening and enlargement of pigmented moles."
+    },
+    "humanTrialCount": 12,
+    "largestHumanTrialN": 168,
+    "findings": [
+      {
+        "claim": {
+          "cs": "U pacientů s erytropoetickou protoporfyrií prodloužilo podávání dobu, kterou snesou na přímém slunci, bez bolesti, a zlepšilo kvalitu života.",
+          "en": "In patients with erythropoietic protoporphyria, treatment lengthened the pain-free time tolerated in direct sunlight and improved quality of life."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "participantCount": 168,
+        "outcome": "positive",
+        "citation": "Registrační studie afamelanotidu u erytropoetické protoporfyrie."
+      },
+      {
+        "claim": {
+          "cs": "Podávání spolehlivě zvyšuje tvorbu melaninu a vede ke ztmavnutí kůže bez ultrafialového záření.",
+          "en": "Administration reliably increases melanin production and darkens the skin without ultraviolet light."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "positive",
+        "citation": "Rané klinické studie melanotanu 1."
+      },
+      {
+        "claim": {
+          "cs": "Během léčby dochází k tmavnutí a zvýraznění existujících pigmentových znamének; registrace proto vyžaduje pravidelné kožní prohlídky.",
+          "en": "During treatment existing pigmented moles darken and become more prominent; the registration therefore requires regular skin examinations."
+        },
+        "species": "human",
+        "studyType": "observational",
+        "outcome": "mixed",
+        "citation": "Souhrn údajů o přípravku a podmínky registrace."
+      },
+      {
+        "claim": {
+          "cs": "Na rozdíl od melanotanu 2 nevyvolává melanotan 1 výrazné účinky na sexuální vzrušení a nevolnost je u něj méně častá — je selektivnější vůči receptoru odpovědnému za pigmentaci.",
+          "en": "Unlike melanotan 2, melanotan 1 does not produce marked sexual arousal effects and nausea is less frequent — it is more selective for the receptor responsible for pigmentation."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "positive",
+        "citation": "Srovnávací farmakologické práce k analogům alfa-MSH."
+      }
+    ],
+    "replicationStatus": "independently_replicated"
+  },
+  "risk": {
+    "tier": "R4",
+    "reasons": [
+      {
+        "cs": "Látka způsobuje tmavnutí a zvětšování pigmentových znamének. To je doložený účinek, ne teoretická obava, a registrace kvůli němu vyžaduje pravidelné prohlídky u dermatologa.",
+        "en": "The substance causes darkening and enlargement of pigmented moles. That is a documented effect, not a theoretical concern, and the registration requires regular dermatological examinations because of it."
+      },
+      {
+        "cs": "Ztmavlé a změněné znaménko je přesně to, podle čeho se pozná melanom v raném stadiu. Látka tedy narušuje jediný spolehlivý způsob včasného záchytu nejnebezpečnějšího kožního nádoru.",
+        "en": "A darkened, altered mole is exactly what identifies an early melanoma. The substance therefore disrupts the one reliable means of catching the most dangerous skin cancer in time."
+      },
+      {
+        "cs": "Bezpečnostní data pocházejí od desítek pacientů s velmi vzácnou nemocí, léčených implantátem pod dohledem. Na zdravého člověka píchajícího si prášek kvůli opálení se nevztahují.",
+        "en": "The safety data come from dozens of patients with a very rare disease, treated with an implant under supervision. They do not apply to a healthy person injecting powder for a tan."
+      },
+      {
+        "cs": "Prášek ze šedého trhu se podává v jiné formě, jiných dávkách a s jiným průběhem hladiny než registrovaný přípravek. Schválení se na něj nevztahuje v žádném ohledu.",
+        "en": "Grey-market powder is given in a different form, at different doses and with a different concentration profile than the registered product. The approval does not extend to it in any respect."
+      },
+      {
+        "cs": "Ochranný účinek opálení je omezený a snadno se přecení. Ztmavnutí získané bez slunce svádí k delšímu pobytu na slunci, což je opak toho, co je pro kůži dobré.",
+        "en": "A tan's protective effect is limited and easily overestimated. Darkening obtained without sun invites longer sun exposure — the opposite of what is good for skin."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Tmavnutí a zvětšování pigmentových znamének vyžadující dermatologické sledování",
+        "en": "Darkening and enlargement of pigmented moles requiring dermatological monitoring"
+      },
+      {
+        "cs": "Případy melanomu popsané u lidí užívajících melanotan bez dohledu — příčinná souvislost prokázaná není, ale záchyt byl opožděný",
+        "en": "Cases of melanoma described in people using melanotan without supervision — causation is not proven, but detection was delayed"
+      },
+      {
+        "cs": "Reakce v místě implantátu a v místě vpichu",
+        "en": "Reactions at the implant and injection sites"
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Vztah mezi látkou a melanomem není objasněn. Melanotan podporuje tvorbu melaninu, ne množení pigmentových buněk, což by mluvilo ve prospěch bezpečnosti. Zároveň ale mění vzhled znamének natolik, že se sledování stává obtížným — a to je riziko samo o sobě.",
+        "en": "The relationship between the substance and melanoma is unresolved. Melanotan promotes melanin production, not multiplication of pigment cells, which would argue for safety. But it changes the appearance of moles enough to make monitoring difficult — and that is a risk in itself."
+      },
+      {
+        "cs": "U dlouhodobého podávání zdravému člověku nejsou žádná data. Registrační studie sledovaly pacienty léčené implantátem několikrát ročně, ne roky opakovaných injekcí.",
+        "en": "For long-term administration to a healthy person there are no data. The registration trials followed patients treated with an implant a few times a year, not years of repeated injections."
+      },
+      {
+        "cs": "Melanokortinové receptory se podílejí i na regulaci chuti k jídlu, krevního tlaku a zánětlivé odpovědi. Dlouhodobé opakované působení na tento systém u zdravých lidí zkoumáno nebylo.",
+        "en": "Melanocortin receptors also help regulate appetite, blood pressure and inflammatory responses. Long-term repeated action on this system in healthy people has not been studied."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Melanotan 1 napodobuje hormon alfa-MSH a působí na receptor MC1R v pigmentových buňkách kůže. Ten receptor je za normálních okolností spouštěn ultrafialovým zářením — je to způsob, jakým kůže odpovídá na slunce.\n\nPo jeho aktivaci se v pigmentových buňkách začne tvořit eumelanin, tmavý typ melaninu, který pohlcuje ultrafialové záření. Kůže tmavne stejným způsobem jako po slunění, jen bez samotného slunce.\n\nA v tom je jádro původní myšlenky: získat ochranný pigment bez poškození, které při opalování vzniká.\n\nRozdíl proti melanotanu 2 je v selektivitě. Melanotan 2 je menší a sedá i na příbuzné receptory, odkud pochází jeho vliv na chuť k jídlu a na sexuální vzrušení. Melanotan 1 je zaměřený víc na MC1R, takže má méně vedlejších účinků — ale zato právě ten, který je v téhle rodině nejproblematičtější.\n\nProtože pigmentace se netýká jen kůže, ale i pigmentových znamének. Ta ztmavnou také, zvýrazní se a mohou se zvětšit. Registrace proto ukládá dermatologické kontroly, a je to jediné rozumné opatření — ale funguje jen tehdy, když se doopravdy dělá.",
+    "en": "Melanotan 1 mimics the hormone alpha-MSH and acts on the MC1R receptor in skin pigment cells. That receptor is normally triggered by ultraviolet light — it is how skin responds to sun.\n\nOnce activated, pigment cells begin producing eumelanin, the dark type of melanin that absorbs ultraviolet light. The skin darkens the same way it does after sunbathing, only without the sun.\n\nAnd that is the core of the original idea: obtain protective pigment without the damage sunbathing causes.\n\nThe difference from melanotan 2 is selectivity. Melanotan 2 is smaller and also binds related receptors, which is where its effects on appetite and sexual arousal come from. Melanotan 1 is more focused on MC1R, so it has fewer side effects — but retains the one that is most problematic in this family.\n\nBecause pigmentation concerns not only skin but pigmented moles. Those darken too, become more prominent and can enlarge. The registration therefore mandates dermatological checks, and that is the only sensible measure — but it works only when it is actually done."
+  },
+  "mechanismSimple": {
+    "cs": "Napodobuje signál, kterým slunce říká kůži, aby ztmavla — takže opálení vznikne bez slunce. Problém je, že spolu s kůží tmavnou a mění se i pigmentová znaménka, tedy přesně to, podle čeho se pozná melanom.",
+    "en": "It mimics the signal by which the sun tells skin to darken — so a tan appears without sun. The problem is that along with the skin, pigmented moles darken and change too — exactly what identifies a melanoma."
+  },
+  "claimedUses": [
+    {
+      "cs": "Ochrana před sluncem u velmi vzácného dědičného onemocnění kůže",
+      "en": "Sun protection in a very rare inherited skin disease"
+    },
+    {
+      "cs": "Opálení bez slunění",
+      "en": "A tan without sunbathing"
+    },
+    {
+      "cs": "Ochrana před spálením",
+      "en": "Protection from sunburn"
+    },
+    {
+      "cs": "Prevence kožních nádorů",
+      "en": "Prevention of skin cancer"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Ztmavnutí kůže bez ultrafialového záření",
+      "en": "Skin darkening without ultraviolet light"
+    },
+    {
+      "cs": "Prodloužení doby snesitelné na slunci u pacientů s protoporfyrií",
+      "en": "Longer tolerable sun exposure in protoporphyria patients"
+    },
+    {
+      "cs": "Tmavnutí a zvýraznění pigmentových znamének",
+      "en": "Darkening and increased prominence of pigmented moles"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Je to schválený lék, takže na rozdíl od melanotanu 2 je bezpečný.",
+        "en": "It's an approved drug, so unlike melanotan 2 it's safe."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Schválení je skutečné a je to podstatný rozdíl proti melanotanu 2, který schválen není nikde. Ale to, co bylo schváleno, je něco jiného než to, co se kupuje.\n\nSchváleno bylo: podávání implantátu, který uvolňuje malé množství látky po dva měsíce, u pacientů s velmi vzácnou nemocí, ve specializovaném centru, s povinnými kožními prohlídkami u dermatologa.\n\nKupuje se: prášek k injekci, který si člověk píchá několikrát týdně kvůli opálení, bez jakéhokoli sledování.\n\nA je tu ještě jedna věc. Ty povinné dermatologické kontroly nejsou v registraci náhodou. Jsou tam proto, že látka mění vzhled pigmentových znamének — a schválení fakticky znamená „přínos převáží riziko, pokud se to sleduje\". Bez sledování se z podmíněného schválení nestává nepodmíněné.",
+        "en": "The approval is real and it is a meaningful difference from melanotan 2, which is approved nowhere. But what was approved is not what is being bought.\n\nApproved was: an implant releasing a small amount over two months, in patients with a very rare disease, at a specialist centre, with mandatory dermatological skin examinations.\n\nBought is: powder for injection, self-administered several times a week for a tan, with no monitoring at all.\n\nAnd one more thing. Those mandatory dermatological checks are not in the registration by accident. They are there because the substance changes the appearance of pigmented moles — and the approval effectively says \"benefit outweighs risk if this is monitored\". Without the monitoring, a conditional approval does not become an unconditional one."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Opálení chrání před sluncem, takže je to vlastně prevence rakoviny kůže.",
+        "en": "A tan protects from the sun, so it's really skin cancer prevention."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Opálení chrání, ale mnohem méně, než se obvykle myslí — odpovídá zhruba ochrannému faktoru mezi dvěma a čtyřmi. To je řádově méně než běžný opalovací krém.\n\nHlavní problém je ale jinde a je psychologický. Kdo má opálenou kůži bez toho, aby se spálil, chodí na slunce déle a bezstarostněji. Získaná ochrana je malá, prodloužená doba na slunci velká, a výsledná bilance může být horší než na začátku.\n\nA konečně: prevence kožních nádorů má doložené postupy — vyhýbání se poledními slunci, oděv, krém a pravidelná kontrola znamének. Látka, která znaménka ztmavuje a ztěžuje jejich sledování, nepatří mezi ně.",
+        "en": "A tan does protect, but far less than usually assumed — roughly equivalent to a sun protection factor between two and four. That is an order of magnitude less than ordinary sunscreen.\n\nThe main problem is elsewhere, and it is psychological. Someone with tanned skin who has not burned goes into the sun longer and more carelessly. The protection gained is small, the added sun exposure large, and the net balance can be worse than before.\n\nAnd finally: skin cancer prevention has documented measures — avoiding midday sun, clothing, sunscreen and regular mole checks. A substance that darkens moles and makes them harder to monitor is not among them."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Melanotan 1 nemá vedlejší účinky jako dvojka, takže je to lepší volba.",
+        "en": "Melanotan 1 doesn't have the side effects of the 2, so it's the better choice."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Co se týče nevolnosti, návalů a nechtěných účinků na vzrušení, je to pravda — melanotan 1 je selektivnější a tyhle potíže má výrazně mírnější.\n\nJenže hlavní riziko celé téhle rodiny nespočívá v nevolnosti. Spočívá v tom, co látky dělají s pigmentovými znaménky, a v tom se melanotan 1 od dvojky neliší — dělá přesně to, k čemu byl navržen, a dělá to spolehlivěji.\n\nLepší snášenlivost tedy znamená příjemnější používání, ne menší riziko toho, na čem záleží. V tomhle katalogu mají obě látky nejvyšší rizikový stupeň, a to ze stejného důvodu.",
+        "en": "On nausea, flushing and unwanted arousal effects it is true — melanotan 1 is more selective and these problems are markedly milder with it.\n\nBut the main risk of this whole family is not nausea. It lies in what these substances do to pigmented moles, and there melanotan 1 does not differ from the 2 — it does exactly what it was designed to do, and does it more reliably.\n\nBetter tolerability therefore means more pleasant use, not less of the risk that matters. In this catalogue both substances carry the highest risk tier, for the same reason."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "approved_label",
+    "route": [
+      "subcutaneous"
+    ],
+    "unit": "mg",
+    "startingDose": "registrovaná forma: implantát 16 mg zaváděný lékařem jednou za dva měsíce",
+    "maintenanceDose": "podle registrace nejvýše 4 implantáty ročně; komunitní praxe u injekční formy uvádí 0,5 až 1 mg dvakrát až třikrát týdně v zaváděcí fázi",
+    "maxReported": "1 mg denně v anekdotických zprávách",
+    "frequency": "registrovaná forma jednou za dva měsíce; injekční forma několikrát týdně",
+    "timing": {
+      "cs": "U injekční formy se v komunitní praxi volí podání večer, protože nevolnost a návaly se pak snáz přespí. Doložený význam denní doby to nemá.",
+      "en": "With the injectable form community practice favours evening dosing, because nausea and flushing are then easier to sleep through. The time of day has no documented significance."
+    },
+    "notes": {
+      "cs": "Registrovaná forma je podkožní implantát velikosti rýžového zrna, který zavádí lékař ve specializovaném centru. Uvolňuje látku pomalu po dva měsíce a jeho použití je vázáno na diagnózu a na pravidelné kožní prohlídky.\n\nJak se to dělá mimo lékárnu: na šedém trhu se melanotan 1 prodává jako lyofilizovaný prášek ve vialkách po 10 mg, ze kterého si člověk připravuje injekce. Schéma se dělí na zaváděcí fázi, kdy se podává několikrát týdně do dosažení požadovaného odstínu, a udržovací, kdy stačí jedna dávka týdně nebo řidčeji.\n\nPřepočet: vialka 10 mg naředěná 2 ml bakteriostatické vody dá 5 mg/ml, tedy 0,05 mg na jeden dílek inzulinové stříkačky U-100. Dávka 0,5 mg je pak 10 dílků.\n\nRozdíl mezi oběma způsoby není jen v pohodlí. Implantát drží nízkou stálou hladinu, injekce vytváří vysoké špičky — a právě ty způsobují nevolnost a návaly, které registrovaná forma nemá.\n\nA to nejdůležitější, co v žádném dávkovacím schématu ze šedého trhu nenajdete: registrace vyžaduje kožní prohlídku u dermatologa před zahájením a pak pravidelně po celou dobu. To není doporučení navíc, to je podmínka, za které bylo schválení uděleno.",
+      "en": "The registered form is a rice-grain-sized subcutaneous implant inserted by a physician at a specialist centre. It releases the substance slowly over two months and its use is tied to a diagnosis and to regular skin examinations.\n\nHow it is done outside a pharmacy: on the grey market melanotan 1 is sold as lyophilised powder in 10 mg vials from which injections are prepared. The scheme splits into a loading phase, dosing several times a week until the desired shade, and maintenance, where one dose a week or less suffices.\n\nConversion: a 10 mg vial reconstituted with 2 ml of bacteriostatic water gives 5 mg/ml, i.e. 0.05 mg per mark on a U-100 insulin syringe. A 0.5 mg dose is then 10 marks.\n\nThe difference between the two routes is not only convenience. The implant holds a low steady level, injections create high peaks — and it is those peaks that cause the nausea and flushing the registered form lacks.\n\nAnd the most important thing you will find in no grey-market dosing scheme: the registration requires a dermatological skin examination before starting and regularly throughout. That is not an extra recommendation, it is the condition on which approval was granted."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "registrovaná forma: nejvýše čtyři implantáty ročně; komunitní praxe uvádí zaváděcí fázi několika týdnů a poté udržovací dávky",
+    "washout": "u registrované formy je omezen počet implantátů za rok",
+    "notes": {
+      "cs": "Omezení na čtyři implantáty ročně v registraci není libovolné číslo — je to horní hranice expozice, u které bylo posouzeno, že přínos převáží riziko.\n\nKomunitní praxe s injekcemi tuhle hranici obvykle překračuje, aniž by si toho byla vědoma, protože se počítá v dávkách, ne v celkovém ročním množství.\n\nPo vysazení pigmentace postupně bledne během několika měsíců. Změny pigmentových znamének ale nemusí zmizet spolu s ní.",
+      "en": "The limit of four implants a year in the registration is not an arbitrary figure — it is the upper bound of exposure at which benefit was judged to outweigh risk.\n\nCommunity practice with injections usually exceeds that limit without realising it, because it counts in doses rather than total annual amount.\n\nAfter stopping, pigmentation fades gradually over several months. Changes to pigmented moles need not disappear with it."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      10
+    ],
+    "diluent": "registrovaná forma se neředí (implantát); prášek z neregulovaného trhu se ředí bakteriostatickou vodou",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce, chráněný před světlem.",
+      "en": "Powder in the refrigerator, protected from light."
+    },
+    "storageReconstituted": {
+      "cs": "Naředěný roztok v chladničce, chráněný před světlem. Údaje o stabilitě naředěného roztoku pro tuhle formu publikované nejsou.",
+      "en": "The reconstituted solution refrigerated, protected from light. No stability data for the reconstituted solution of this form are published."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Registrovaná forma se neředí vůbec — je to hotový implantát, který zavádí lékař.\n\nU prášku ze šedého trhu platí obvyklá pravidla: voda po stěně vialky, převalovat, netřepat.\n\nStojí za zmínku jedna praktická věc. Melanotan 1 a melanotan 2 se prodávají ve vialkách, které vypadají stejně, a názvy se liší jedinou číslicí. Přitom jde o látky s odlišnou selektivitou, jinými vedlejšími účinky a jiným dávkováním. Označit si vialky je u téhle dvojice víc než pořádkumilovnost.\n\nA pro úplnost: nezávislé rozbory vzorků melanotanu z internetových zdrojů opakovaně nacházely jiný obsah, než uváděl štítek — včetně případů, kdy byl v balení označeném jako melanotan 1 ve skutečnosti melanotan 2.",
+      "en": "The registered form is not reconstituted at all — it is a ready implant inserted by a physician.\n\nFor grey-market powder the usual rules apply: water down the vial wall, roll, do not shake.\n\nOne practical point is worth mentioning. Melanotan 1 and melanotan 2 are sold in identical-looking vials and their names differ by a single digit. Yet they are substances with different selectivity, different side effects and different dosing. Labelling the vials is, with this pair, more than tidiness.\n\nAnd for completeness: independent analyses of melanotan samples from internet sources have repeatedly found contents differing from the label — including cases where a package labelled melanotan 1 actually contained melanotan 2."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [
+      {
+        "cs": "Ztmavnutí kůže a zvýraznění pigmentových znamének",
+        "en": "Skin darkening and increased prominence of pigmented moles"
+      },
+      {
+        "cs": "Reakce v místě zavedení implantátu nebo vpichu",
+        "en": "Reactions at the implant or injection site"
+      }
+    ],
+    "common": [
+      {
+        "cs": "Bolest hlavy",
+        "en": "Headache"
+      },
+      {
+        "cs": "Nevolnost, u injekční formy výraznější",
+        "en": "Nausea, more pronounced with the injectable form"
+      },
+      {
+        "cs": "Návaly a zčervenání",
+        "en": "Flushing and reddening"
+      },
+      {
+        "cs": "Únava",
+        "en": "Fatigue"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Vznik nových pigmentových skvrn",
+        "en": "Appearance of new pigmented spots"
+      },
+      {
+        "cs": "Snížená chuť k jídlu",
+        "en": "Reduced appetite"
+      },
+      {
+        "cs": "Závrať",
+        "en": "Dizziness"
+      }
+    ],
+    "serious": [
+      {
+        "cs": "Změny pigmentových znamének, které mohou zakrýt nebo napodobit časný melanom",
+        "en": "Changes to pigmented moles that can mask or mimic an early melanoma"
+      }
+    ],
+    "frequencyDataSource": "clinical_trials",
+    "onsetTiming": {
+      "cs": "Nevolnost a návaly se u injekční formy objevují během první hodiny po podání. Ztmavnutí kůže nastupuje během několika dní a vrcholí po dvou až třech týdnech.",
+      "en": "With the injectable form nausea and flushing appear within the first hour after dosing. Skin darkening begins within days and peaks after two to three weeks."
+    },
+    "reversibility": {
+      "cs": "Ztmavnutí kůže po vysazení postupně bledne během několika měsíců. Změny pigmentových znamének ale nemusí být plně vratné a nová znaménka nezmizí.",
+      "en": "Skin darkening fades gradually over several months after stopping. Changes to pigmented moles may not be fully reversible, however, and new moles do not disappear."
+    },
+    "note": {
+      "cs": "Frekvence pocházejí z registračních studií u pacientů s protoporfyrií, léčených implantátem — je to dobrý zdroj, ale týká se jiné formy, jiné dávky a jiné skupiny lidí, než jaká látku užívá na šedém trhu.\n\nU injekční formy s několika dávkami týdně je nevolnost a návaly výrazně častější, protože hladina v krvi vyskočí místo aby zůstala nízká a stálá.\n\nA jedna položka v seznamu závažných účinků není nežádoucí účinek v obvyklém smyslu. Změna pigmentových znamének sama o sobě nikoho nepoškodí — nebezpečné je to, že znemožní rozpoznat melanom v době, kdy je ještě dobře léčitelný.",
+      "en": "The frequencies come from registration trials in protoporphyria patients treated with an implant — a good source, but concerning a different form, dose and group of people than those using the substance on the grey market.\n\nWith the injectable form and several doses a week, nausea and flushing are markedly more frequent, because blood levels spike instead of staying low and steady.\n\nAnd one item on the serious list is not an adverse effect in the ordinary sense. A change in pigmented moles harms nobody in itself — what is dangerous is that it prevents recognising a melanoma while it is still readily treatable."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Melanom v anamnéze nebo podezření na něj",
+        "en": "History of, or suspicion of, melanoma"
+      },
+      {
+        "cs": "Jiné nádorové onemocnění kůže",
+        "en": "Other skin cancer"
+      },
+      {
+        "cs": "Těžké onemocnění jater",
+        "en": "Severe liver disease"
+      },
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Velký počet pigmentových znamének",
+        "en": "A large number of pigmented moles"
+      },
+      {
+        "cs": "Melanom v rodinné anamnéze",
+        "en": "Family history of melanoma"
+      },
+      {
+        "cs": "Světlá pleť s pihami a sklonem ke spálení",
+        "en": "Fair, freckled skin prone to burning"
+      },
+      {
+        "cs": "Onemocnění ledvin nebo srdce",
+        "en": "Kidney or heart disease"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Lidé s mnoha znaménky nebo s melanomem v rodině",
+          "en": "People with many moles or a family history of melanoma"
+        },
+        "concern": {
+          "cs": "Právě u nich je pravidelná kontrola znamének nejdůležitější a právě jim ji tahle látka nejvíc znesnadňuje. Ztmavlá a změněná znaménka se posuzují hůř a rozdíl mezi neškodnou změnou a časným melanomem se stírá.",
+          "en": "These are exactly the people for whom regular mole checks matter most, and exactly the ones this substance most hinders. Darkened, altered moles are harder to assess and the difference between a harmless change and an early melanoma is blurred."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Zdraví lidé používající látku k opálení",
+          "en": "Healthy people using it for a tan"
+        },
+        "concern": {
+          "cs": "Pro tohle použití neexistují bezpečnostní data a chybí i to, co registrace u schválené indikace vyžaduje: dermatologický dohled. Přínos je přitom kosmetický, takže poměr přínosu a rizika vychází jinak než u pacienta, kterému slunce působí bolest.",
+          "en": "For this use there are no safety data, and what the registration requires in the approved indication is also missing: dermatological supervision. The benefit is cosmetic, so the benefit-risk balance comes out differently than for a patient for whom sunlight causes pain."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Žádná data. V těhotenství navíc dochází k přirozeným změnám pigmentace, které by se s účinkem látky mísily.",
+          "en": "No data. Pregnancy also brings natural pigmentation changes that would mix with the substance's effect."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Léky zvyšující citlivost kůže na světlo",
+        "description": {
+          "cs": "Některá antibiotika, léky proti akné a odvodňovací léky zvyšují citlivost na slunce. V kombinaci s falešným pocitem ochrany z opálení je to nepříznivé spojení.",
+          "en": "Some antibiotics, acne drugs and diuretics increase sun sensitivity. Combined with a false sense of protection from a tan, that is an unfavourable pairing."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "theoretical"
+      },
+      {
+        "with": "Melanotan 2",
+        "description": {
+          "cs": "Působí na stejnou skupinu receptorů. Kombinace nepřidává mechanismus, jen sčítá účinky včetně těch na pigmentová znaménka.",
+          "en": "It acts on the same receptor family. The combination adds no mechanism, only sums effects — including those on pigmented moles."
+        },
+        "severity": "high",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Znaménko, které mění tvar, okraje nebo barvu nerovnoměrně",
+        "en": "A mole changing shape, borders or colour unevenly"
+      },
+      {
+        "cs": "Nové znaménko, které vypadá jinak než ostatní",
+        "en": "A new mole that looks different from the others"
+      },
+      {
+        "cs": "Znaménko, které svědí, krvácí nebo se nehojí",
+        "en": "A mole that itches, bleeds or does not heal"
+      },
+      {
+        "cs": "Zežloutnutí kůže nebo očního bělma",
+        "en": "Yellowing of the skin or whites of the eyes"
+      },
+      {
+        "cs": "Silná nevolnost nebo bušení srdce po podání",
+        "en": "Severe nausea or palpitations after dosing"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Kožní prohlídka u dermatologa před zahájením a pak pravidelně — u registrované formy je to podmínka schválení, ne doporučení",
+        "en": "A dermatological skin examination before starting and regularly thereafter — with the registered form this is a condition of approval, not a recommendation"
+      },
+      {
+        "cs": "Fotodokumentace znamének před zahájením, aby bylo s čím srovnávat",
+        "en": "Photographic documentation of moles before starting, so there is something to compare against"
+      },
+      {
+        "cs": "Celkové množství podané za rok, ne jen jednotlivá dávka",
+        "en": "The total amount given per year, not just the individual dose"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "melanotan-2",
+      "relationship": "avoid",
+      "rationale": {
+        "cs": "Obě látky jsou analogy téhož hormonu a působí na stejnou skupinu receptorů. Kombinace nepřidává nový mechanismus — jen sčítá množství.\n\nSečte se přitom právě to, co je u téhle rodiny nejproblematičtější: působení na pigmentová znaménka. K tomu se přidají vedlejší účinky melanotanu 2, kterých se melanotan 1 svou selektivitou zbavil.\n\nJediný důvod, proč se kombinace v praxi objevuje, je záměna. Vialky vypadají stejně a názvy se liší jedinou číslicí.",
+        "en": "Both substances are analogs of the same hormone acting on the same receptor family. The combination adds no new mechanism — it only sums quantity.\n\nAnd what sums is precisely what is most problematic in this family: the action on pigmented moles. On top of that come melanotan 2's side effects, which melanotan 1's selectivity had removed.\n\nThe only reason the combination appears in practice is mix-ups. The vials look identical and the names differ by one digit."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Sečtené působení na pigmentová znaménka bez přidaného mechanismu",
+          "en": "Additive action on pigmented moles with no added mechanism"
+        },
+        {
+          "cs": "Návrat nevolnosti, návalů a účinků na vzrušení, kterých se melanotan 1 zbavil",
+          "en": "Return of the nausea, flushing and arousal effects melanotan 1 had shed"
+        },
+        {
+          "cs": "Celková expozice, kterou nelze odhadnout ani přibližně",
+          "en": "A total exposure that cannot be estimated even approximately"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "approved_drug",
+    "detail": {
+      "cs": "Registrovaný lék na předpis v Evropské unii i v USA, v jediné velmi úzké indikaci a výhradně ve formě podkožního implantátu podávaného ve specializovaném centru.\n\nSoučástí schválení jsou povinné kožní prohlídky u dermatologa. Jde tedy o schválení podmíněné dohledem — což je informace, která se při prodeji prášku k injekci neuvádí.\n\nPoužití k opálení není schváleno nikde.",
+      "en": "A registered prescription medicine in the European Union and the US, in one very narrow indication and exclusively as a subcutaneous implant administered at a specialist centre.\n\nMandatory dermatological skin examinations are part of the approval. It is therefore an approval conditional on supervision — information not mentioned when powder for injection is sold.\n\nUse for tanning is approved nowhere."
+    },
+    "approvedIndications": [
+      {
+        "cs": "Prevence kožních reakcí na světlo u dospělých s erytropoetickou protoporfyrií",
+        "en": "Prevention of phototoxicity in adults with erythropoietic protoporphyria"
+      }
+    ],
+    "approvedIn": [
+      "EU",
+      "US"
+    ],
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V Evropské unii registrovaný, ale s omezenou dostupností — podává se ve specializovaných centrech pacientům s doloženou diagnózou.\n\nPrášek nabízený na internetu k opalování s tímto přípravkem nesouvisí. Prodej k humánnímu použití je nelegální a v několika evropských zemích vydaly zdravotnické úřady k melanotanu výslovná varování, mimo jiné kvůli změnám pigmentových znamének a kvůli tomu, co bylo ve vzorcích nalezeno.",
+      "en": "Registered in the European Union but with limited availability — administered at specialist centres to patients with a documented diagnosis.\n\nPowder offered online for tanning is unrelated to that product. Sale for human use is illegal, and health authorities in several European countries have issued explicit warnings about melanotan, among other things because of changes to pigmented moles and because of what has been found in samples."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 271,
+    "glyph": "cosmetic"
+  },
+  "sources": [
+    {
+      "title": "Afamelanotide for erythropoietic protoporphyria — randomised trials",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=afamelanotide+erythropoietic+protoporphyria",
+      "type": "pubmed"
+    },
+    {
+      "title": "EMA — Scenesse, informace o přípravku",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/scenesse",
+      "type": "regulatory"
+    },
+    {
+      "title": "Melanotan use and changes in melanocytic naevi — case reports",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=melanotan+melanocytic+naevi+melanoma+case",
+      "type": "pubmed"
+    },
+    {
+      "title": "Přehled publikací k afamelanotidu na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=afamelanotide",
+      "type": "pubmed"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

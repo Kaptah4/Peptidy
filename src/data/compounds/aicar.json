@@ -1,0 +1,575 @@
+{
+  "id": "aicar",
+  "name": "AICAR",
+  "aliases": [
+    "acadesin",
+    "acadesine",
+    "AICA ribonukleotid",
+    "ZMP"
+  ],
+  "isPeptide": false,
+  "chemicalClass": "nucleoside_analog",
+  "classNote": {
+    "cs": "Není to peptid. AICAR je analog nukleosidu — molekula příbuzná stavebním kamenům DNA a RNA, konkrétně meziproduktu, který v těle vzniká při výrobě purinových bází.\n\nV peptidových nabídkách se objevuje proto, že se prodává na stejných místech a používá se ke stejnému účelu jako mitochondriální peptidy: ke zvýšení vytrvalosti. Chemicky s nimi ale nemá společného nic a jeho zařazení mezi peptidy je čistě obchodní.\n\nRozdíl je praktický: metabolizuje se jinak, vylučuje se jinak a jeho rizika plynou z jiných dějů než u peptidů.",
+    "en": "It is not a peptide. AICAR is a nucleoside analog — a molecule related to the building blocks of DNA and RNA, specifically to an intermediate formed in the body during purine base synthesis.\n\nIt appears in peptide listings because it is sold in the same places and used for the same purpose as mitochondrial peptides: to increase endurance. Chemically it has nothing in common with them, and its placement among peptides is purely commercial.\n\nThe difference is practical: it is metabolised differently, excreted differently, and its risks arise from different processes than a peptide's."
+  },
+  "molecularWeight": 258.2,
+  "categories": [
+    "mitochondrial",
+    "metabolic"
+  ],
+  "primaryCategory": "mitochondrial",
+  "history": {
+    "discoveredYear": 1980,
+    "discoveredBy": "výzkum ochrany srdečního svalu",
+    "originalPurpose": {
+      "cs": "Vyvíjen jako lék, který by chránil srdeční sval během operace, kdy je přechodně bez přívodu krve. Myšlenka byla, že látka pomůže buňkám lépe hospodařit s energií v době nedostatku kyslíku.",
+      "en": "Developed as a drug to protect heart muscle during surgery, when it is temporarily without blood supply. The idea was that the substance would help cells manage energy better during oxygen shortage."
+    },
+    "milestones": [
+      {
+        "year": 1995,
+        "event": {
+          "cs": "První velké klinické studie u pacientů podstupujících srdeční operaci. Výsledky byly nadějné, ale nejednoznačné.",
+          "en": "First large clinical trials in patients undergoing cardiac surgery. The results were promising but ambiguous."
+        }
+      },
+      {
+        "year": 2008,
+        "event": {
+          "cs": "Publikován pokus, který látku proslavil: netrénované myši, které dostávaly AICAR, uběhly o zhruba 44 % delší vzdálenost než myši bez něj. Vznikl termín cvičení v tabletě a s ním obrovský zájem ve sportu.",
+          "en": "The experiment that made it famous was published: untrained mice given AICAR ran roughly 44 % further than mice without it. The term exercise in a pill was born, along with enormous interest in sport."
+        }
+      },
+      {
+        "year": 2009,
+        "event": {
+          "cs": "Zařazen na seznam zakázaných dopingových látek. Byl to jeden z prvních případů, kdy se látka na seznam dostala ještě předtím, než byl u lidí prokázán jakýkoli účinek na výkonnost.",
+          "en": "Placed on the list of prohibited doping substances. It was one of the first cases of a substance being listed before any performance effect had been demonstrated in humans."
+        }
+      },
+      {
+        "year": 2013,
+        "event": {
+          "cs": "Rozsáhlá studie u více než tří tisíc pacientů po srdeční operaci nedosáhla svého cíle. Vývoj v této indikaci skončil.",
+          "en": "A large trial in over three thousand patients after cardiac surgery missed its endpoint. Development in that indication ended."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Klinický vývoj skončil neúspěchem v největší studii, jaká s látkou proběhla. Nikde není schválená a žádný nový program neběží.\n\nNa šedém trhu se prodává jako prostředek na vytrvalost, opřený o jediný pokus na myších z roku 2008. Ten pokus byl skutečný a jeho výsledek pozoruhodný — ale u lidí ho nikdo nezopakoval.",
+      "en": "Clinical development ended in failure in the largest trial ever run with the substance. It is approved nowhere and no new programme is running.\n\nOn the grey market it is sold as an endurance agent, resting on a single 2008 mouse experiment. That experiment was real and its result remarkable — but nobody has repeated it in humans."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeHours": 1,
+    "halfLifeRange": "přibližně 1 hodina po nitrožilním podání",
+    "halfLifeSource": "human_pk_study",
+    "halfLifeSourceCitation": "Farmakokinetická data z klinických studií acadesinu",
+    "halfLifeNote": {
+      "cs": "Poločas kolem hodiny je krátký, ale hlavní problém téhle látky leží jinde.\n\nAICAR se ústy prakticky nevstřebává — do krve se dostane jen pár procent podaného množství. V klinických studiích se proto podával nitrožilní infuzí po celou dobu operace, v dávkách přepočtených na hmotnost a čas.\n\nTo je zásadní pro posouzení toho, co se prodává. Aby se ústy dosáhlo hladin, jaké byly v myších pokusech, musely by se polykat gramy denně, a i tak by nebylo jisté, kolik se vstřebá. Ceny na šedém trhu tomu odpovídají — účinné dávkování ústy je prakticky nedostupné.\n\nA ještě jedna vlastnost, která se často přehlíží: samotný AICAR není účinnou látkou. Musí se v buňce přeměnit na ZMP, což je ta molekula, která napodobuje signál nedostatku energie. Kolik se ho z podaného množství přemění, u člověka nikdo neměřil.",
+      "en": "A half-life of about an hour is short, but this substance's main problem lies elsewhere.\n\nAICAR is barely absorbed by mouth — only a few percent of the amount given reaches the blood. In clinical trials it was therefore given by intravenous infusion throughout surgery, at doses scaled to weight and time.\n\nThat matters for judging what is being sold. To reach by mouth the levels seen in the mouse experiments, grams a day would have to be swallowed, and even then how much is absorbed would be uncertain. Grey-market prices reflect this — effective oral dosing is practically unattainable.\n\nAnd one more often-overlooked property: AICAR itself is not the active substance. It must be converted inside the cell into ZMP, the molecule that mimics the energy-shortage signal. How much of a given amount converts has never been measured in humans."
+    },
+    "oralBioavailability": {
+      "cs": "Velmi nízká, řádově jednotky procent. To je nejzávažnější praktická překážka celé látky: aby se ústy dosáhlo hladin z myších pokusů, bylo by potřeba polykat gramy denně.\n\nVe všech klinických studiích se podával nitrožilně, právě proto.",
+      "en": "Very low, on the order of a few percent. That is the substance's most serious practical obstacle: reaching by mouth the levels of the mouse experiments would require swallowing grams a day.\n\nIn all clinical trials it was given intravenously, for exactly that reason."
+    },
+    "metabolism": {
+      "cs": "V buňce se mění na ZMP, které napodobuje AMP a spouští energetický spínač AMPK. Odbourává se dál cestou purinového metabolismu na inosin, hypoxantin a nakonec na kyselinu močovou — z čehož plyne jeho hlavní doložený nežádoucí účinek.",
+      "en": "Inside the cell it is converted to ZMP, which mimics AMP and triggers the AMPK energy switch. It is further broken down along the purine pathway to inosine, hypoxanthine and finally uric acid — which is where its main documented adverse effect comes from."
+    }
+  },
+  "evidence": {
+    "grade": "B",
+    "summary": {
+      "cs": "AICAR je zvláštní případ: má rozsáhlá humánní data, jen se netýkají toho, kvůli čemu se kupuje — a ta, která existují, vyšla nepříznivě.\n\nCo je doloženo u zvířat: myši, které dostávaly AICAR bez tréninku, uběhly výrazně delší vzdálenost než myši bez něj. Ten pokus z roku 2008 je skutečný, byl publikován v předním časopise a je základem veškerého zájmu o látku.\n\nCo je doloženo u lidí: v největší klinické studii, u více než tří tisíc pacientů po srdeční operaci, látka nesplnila stanovený cíl. Dřívější menší studie byly nadějné, ale velká studie je nepotvrdila. Tohle je situace, která se v tomhle katalogu opakuje často a je poučná pokaždé.\n\nCo doloženo není vůbec: účinek na výkonnost u lidí. Neexistuje jediná studie, která by u člověka měřila vytrvalost před podáváním AICAR a po něm.\n\nA k tomu praktická překážka, která se v diskusích ztrácí: u myší se podávalo nitrožilně nebo v dávkách přepočtených na hmotnost, které jsou u člověka při podání ústy prakticky nedosažitelné.",
+      "en": "AICAR is a peculiar case: it has extensive human data, only they do not concern what it is bought for — and those that exist came out unfavourably.\n\nDocumented in animals: mice given AICAR without training ran markedly further than mice without it. That 2008 experiment is real, was published in a leading journal, and is the basis of all interest in the substance.\n\nDocumented in humans: in the largest clinical trial, in over three thousand patients after cardiac surgery, the substance missed its endpoint. Earlier smaller trials were promising, but the large one did not confirm them. This situation recurs often in this catalogue and is instructive every time.\n\nNot documented at all: any effect on performance in humans. Not a single study has measured endurance in a person before and after AICAR.\n\nPlus a practical obstacle lost in the discussions: in mice it was given intravenously or at weight-scaled doses that are practically unattainable orally in a human."
+    },
+    "humanTrialCount": 8,
+    "largestHumanTrialN": 3080,
+    "findings": [
+      {
+        "claim": {
+          "cs": "Netrénované myši, které dostávaly AICAR po dobu čtyř týdnů, uběhly v testu vytrvalosti přibližně o 44 % delší vzdálenost než kontrolní skupina.",
+          "en": "Untrained mice given AICAR for four weeks ran roughly 44 % further in an endurance test than controls."
+        },
+        "species": "mouse",
+        "studyType": "animal",
+        "durationWeeks": 4,
+        "outcome": "positive",
+        "citation": "Práce o AMPK a vytrvalosti, Cell, 2008."
+      },
+      {
+        "claim": {
+          "cs": "U více než tří tisíc pacientů po operaci bypassu nesnížilo podávání výskyt úmrtí, infarktu ani srdečního selhání oproti placebu.",
+          "en": "In over three thousand patients after bypass surgery, treatment did not reduce death, infarction or heart failure compared with placebo."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "participantCount": 3080,
+        "outcome": "negative",
+        "citation": "Studie fáze 3 acadesinu u kardiochirurgických pacientů, 2013."
+      },
+      {
+        "claim": {
+          "cs": "Podávání zvyšuje hladinu kyseliny močové v krvi, protože se látka odbourává cestou purinového metabolismu.",
+          "en": "Administration raises blood uric acid, because the substance is broken down along the purine pathway."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "negative",
+        "citation": "Bezpečnostní data z klinických studií acadesinu."
+      },
+      {
+        "claim": {
+          "cs": "V buňkách aktivuje AICAR energetický spínač AMPK, tedy tutéž dráhu, kterou aktivuje cvičení, hladovění a metformin.",
+          "en": "In cells AICAR activates the AMPK energy switch — the same pathway activated by exercise, fasting and metformin."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "positive",
+        "citation": "Mechanistické práce k aktivaci AMPK."
+      },
+      {
+        "claim": {
+          "cs": "Vstřebávání po podání ústy je velmi nízké; ve všech klinických studiích se látka podávala nitrožilně.",
+          "en": "Absorption after oral administration is very low; in all clinical trials the substance was given intravenously."
+        },
+        "species": "human",
+        "studyType": "observational",
+        "outcome": "negative",
+        "citation": "Farmakokinetická data z klinického programu."
+      }
+    ],
+    "replicationStatus": "independently_replicated"
+  },
+  "risk": {
+    "tier": "R3",
+    "reasons": [
+      {
+        "cs": "Humánní bezpečnostní data existují a jsou rozsáhlá — z klinických studií na tisících pacientů. Vztahují se ale k nitrožilnímu podání během operace, ne k dlouhodobému užívání zdravým člověkem.",
+        "en": "Human safety data exist and are extensive — from clinical trials in thousands of patients. But they concern intravenous administration during surgery, not long-term use by a healthy person."
+      },
+      {
+        "cs": "Zvýšení kyseliny močové je doložený účinek. U člověka se sklonem ke dně nebo s ledvinovými kameny to není okrajová poznámka.",
+        "en": "Raised uric acid is a documented effect. In someone prone to gout or kidney stones that is not a marginal note."
+      },
+      {
+        "cs": "Látka zasahuje do purinového metabolismu, tedy do dějů souvisejících se stavbou DNA. Dlouhodobé následky u zdravého člověka nikdo nesledoval.",
+        "en": "The substance interferes with purine metabolism, i.e. with processes tied to DNA construction. Nobody has monitored the long-term consequences in a healthy person."
+      },
+      {
+        "cs": "Prodávaný prášek nepodléhá kontrole a u látky, u níž je potřeba velké množství, je otázka čistoty naléhavější než u peptidů podávaných v mikrogramech.",
+        "en": "The powder sold is subject to no control, and for a substance needing large quantities the purity question is more pressing than for peptides dosed in micrograms."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Zvýšení kyseliny močové s možným vyvoláním záchvatu dny",
+        "en": "Raised uric acid with possible precipitation of a gout attack"
+      },
+      {
+        "cs": "V klinických studiích nebyly zaznamenány závažné příhody nad rámec očekávaného u sledované populace",
+        "en": "In clinical trials no serious events beyond those expected in the studied population were recorded"
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Trvalá aktivace energetického spínače AMPK je zásah do regulace, která má důvod, proč nestojí trvale v jedné poloze. Signalizuje buňce nedostatek energie i tehdy, když žádný není.",
+        "en": "Continuous activation of the AMPK energy switch is an intervention in a regulatory system that has reasons for not sitting permanently in one position. It signals energy shortage to a cell even when there is none."
+      },
+      {
+        "cs": "Vliv na purinový metabolismus se dotýká výroby stavebních kamenů DNA. U dlouhodobého podávání nikdo nezkoumal, co to znamená.",
+        "en": "The effect on purine metabolism touches the production of DNA building blocks. Nobody has examined what that means with long-term use."
+      },
+      {
+        "cs": "AMPK má v biologii nádorů dvojznačnou roli — v některých souvislostech růstu brání, v jiných pomáhá buňce přežít nedostatek. Co znamená jeho trvalá aktivace u zdravého člověka, není známo.",
+        "en": "AMPK has an ambiguous role in cancer biology — in some contexts it hinders growth, in others it helps a cell survive shortage. What its continuous activation means in a healthy person is unknown."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Buňka pozná, že jí dochází energie, podle poměru mezi ATP a AMP. Když AMP přibývá, aktivuje se AMPK — hlavní energetický spínač, který přepne buňku z režimu stavění do režimu spalování: začne se využívat tuk, zvyšuje se příjem glukózy a spouští se tvorba nových mitochondrií.\n\nAICAR se v buňce mění na ZMP, molekulu, která AMP natolik připomíná, že AMPK zapne. Buňka tedy dostane zprávu, že energie dochází, i když nedochází.\n\nOdtud pochází přezdívka cvičení v tabletě. Cvičení aktivuje AMPK, protože sval energii skutečně spotřebovává; AICAR tentýž spínač zapne bez pohybu.\n\nSlabé místo té úvahy je stejné jako u ostatních látek napodobujících cvičení. Zátěž nedělá jednu věc — mění srdce a cévy, kosti, nervovou soustavu, spánek i to, jak tělo zachází s cukrem. AMPK je jeden z mnoha dílků a napodobit ho neznamená získat zbytek.\n\nA je tu ještě jedna nepříjemná okolnost: ta samá dráha, kterou AICAR zapíná, se z těla odbourává na kyselinu močovou. Nejde tedy jen o energetický signál, ale i o zásah do metabolismu purinů — se všemi následky, které z toho plynou.",
+    "en": "A cell senses that it is running out of energy from the ratio between ATP and AMP. As AMP builds up, AMPK activates — the master energy switch that shifts the cell from building mode to burning mode: fat is mobilised, glucose uptake rises and new mitochondria begin forming.\n\nAICAR is converted inside the cell into ZMP, a molecule resembling AMP closely enough to switch AMPK on. The cell thus receives a message that energy is running out when it is not.\n\nHence the nickname exercise in a pill. Exercise activates AMPK because muscle genuinely consumes energy; AICAR flips the same switch without movement.\n\nThe weak point of that reasoning is the same as for other exercise mimetics. Exertion does not do one thing — it changes the heart and vessels, bone, the nervous system, sleep and how the body handles sugar. AMPK is one piece among many, and mimicking it does not deliver the rest.\n\nAnd one further awkward circumstance: the very pathway AICAR switches on is cleared from the body as uric acid. So this is not only an energy signal but an intervention in purine metabolism — with all the consequences that follow."
+  },
+  "mechanismSimple": {
+    "cs": "Napodobí v buňce signál, že dochází energie, takže se zapne stejný spínač jako při cvičení — tělo začne spalovat tuk a tvořit mitochondrie. U myší to zvýšilo vytrvalost bez tréninku. U lidí to nikdo neměřil a nejrozsáhlejší studie, která s látkou proběhla, cíle nedosáhla.",
+    "en": "It mimics the cell's signal that energy is running out, flipping the same switch as exercise — the body starts burning fat and building mitochondria. In mice it increased endurance without training. In humans nobody has measured it, and the largest trial ever run with the substance missed its endpoint."
+  },
+  "claimedUses": [
+    {
+      "cs": "Zvýšení vytrvalosti bez tréninku",
+      "en": "Increased endurance without training"
+    },
+    {
+      "cs": "Spalování tuku",
+      "en": "Fat burning"
+    },
+    {
+      "cs": "Zlepšení citlivosti na inzulin",
+      "en": "Improved insulin sensitivity"
+    },
+    {
+      "cs": "Ochrana srdečního svalu",
+      "en": "Protection of heart muscle"
+    },
+    {
+      "cs": "Zpomalení stárnutí",
+      "en": "Slowing ageing"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Zvýšení vytrvalosti u netrénovaných myší",
+      "en": "Increased endurance in untrained mice"
+    },
+    {
+      "cs": "Aktivace energetického spínače AMPK v buňkách",
+      "en": "Activation of the AMPK energy switch in cells"
+    },
+    {
+      "cs": "Zvýšení hladiny kyseliny močové v krvi u lidí",
+      "en": "Raised blood uric acid in humans"
+    },
+    {
+      "cs": "Žádný doložený přínos u pacientů po srdeční operaci",
+      "en": "No demonstrated benefit in patients after cardiac surgery"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Je to cvičení v tabletě — myši uběhly o 44 % víc bez tréninku.",
+        "en": "It's exercise in a pill — mice ran 44 % further without training."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Ten pokus je skutečný a číslo sedí. Tři věci se ale při jeho převzetí ztrácejí.\n\nZa prvé, myš není člověk a u lidí to nikdo nezměřil. Za osmnáct let od publikace neproběhla jediná studie, která by u člověka porovnala vytrvalost před podáváním a po něm.\n\nZa druhé, dávky. Myši dostávaly množství přepočtené na hmotnost, kterých se u člověka při podání ústy prakticky nedá dosáhnout, protože se vstřebá jen pár procent.\n\nZa třetí, i kdyby to fungovalo, cvičení dělá mnohem víc než jednu věc. Napodobit jeden ze signálů neznamená získat účinek zátěže na srdce, kosti, spánek nebo náladu.\n\nA nakonec něco, co samotný pokus zastiňuje: největší humánní studie s touhle látkou, u tří tisíc pacientů, svého cíle nedosáhla.",
+        "en": "The experiment is real and the number is right. But three things get lost in the retelling.\n\nFirst, a mouse is not a human and nobody has measured it in humans. In the eighteen years since publication not one study has compared a person's endurance before and after administration.\n\nSecond, the doses. The mice received weight-scaled amounts that are practically unattainable orally in a human, because only a few percent is absorbed.\n\nThird, even if it worked, exercise does far more than one thing. Mimicking one of its signals does not deliver exertion's effects on the heart, bones, sleep or mood.\n\nAnd finally something the experiment overshadows: the largest human trial with this substance, in three thousand patients, missed its endpoint."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Je zakázaný ve sportu, takže musí fungovat.",
+        "en": "It's banned in sport, so it must work."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Tenhle argument se objevuje u řady látek v tomhle katalogu a stojí za to ho jednou pořádně rozebrat.\n\nAntidopingové seznamy nevznikají na základě prokázané účinnosti. Zařazuje se to, co má věrohodný mechanismus zlepšení výkonu, co je detekovatelné a co se používá — často preventivně, dřív než jsou nějaká data.\n\nAICAR je toho učebnicový příklad: na seznam se dostal rok po zveřejnění myší studie, tedy v době, kdy u lidí nebylo změřeno vůbec nic. Zákaz tam byl dřív než jakýkoli doklad účinku.\n\nZ hlediska sportovce to nic nemění — zákaz platí a látka je v moči detekovatelná. Ale jako argument pro účinnost to neobstojí.",
+        "en": "This argument appears with several substances in this catalogue and deserves taking apart properly once.\n\nAnti-doping lists are not built on demonstrated efficacy. What gets listed is what has a plausible performance-enhancing mechanism, is detectable and is being used — often pre-emptively, before any data exist.\n\nAICAR is a textbook case: it was listed a year after the mouse study was published, at a time when nothing at all had been measured in humans. The ban preceded any evidence of effect.\n\nFor an athlete that changes nothing — the ban applies and the substance is detectable in urine. But as an argument for efficacy it does not hold."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Beru ho ústy v kapslích, funguje to stejně.",
+        "en": "I take it orally in capsules, it works the same."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Vstřebávání po podání ústy je velmi nízké, řádově jednotky procent. To není domněnka — je to důvod, proč se ve všech klinických studiích podával nitrožilně, infuzí trvající hodiny.\n\nAby se ústy dosáhlo hladin z myších pokusů, musely by se polykat gramy denně. Při ceně, za jakou se látka prodává, to je pro většinu lidí nedostupné, takže se v praxi užívají dávky, které nemají šanci nic udělat.\n\nParadoxně je tohle asi nejlepší zpráva o bezpečnosti téhle látky: většina toho, co se ústy užije, se prostě nevstřebá.",
+        "en": "Oral absorption is very low, a few percent. That is not a guess — it is why all clinical trials gave it intravenously, by infusions lasting hours.\n\nTo reach by mouth the levels of the mouse experiments, grams a day would have to be swallowed. At the price the substance sells for that is out of reach for most people, so in practice doses are taken that have no chance of doing anything.\n\nParadoxically this is probably the best safety news about the substance: most of what is swallowed simply is not absorbed."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "human_trials",
+    "route": [
+      "intravenous",
+      "subcutaneous",
+      "oral"
+    ],
+    "unit": "mg",
+    "startingDose": "v klinických studiích nitrožilní infuze v dávce přepočtené na hmotnost a čas, po dobu operace",
+    "maintenanceDose": "komunitní praxe uvádí 50 až 100 mg podkožně denně, nebo stovky miligramů až gramy ústy",
+    "maxReported": "500 mg denně podkožně v anekdotických zprávách",
+    "frequency": "denně po dobu kúry",
+    "timing": {
+      "cs": "Komunitní praxe volí podání před tréninkem, s odůvodněním, že se tím zesílí účinek zátěže na tutéž dráhu. Doložené to není.",
+      "en": "Community practice favours dosing before training, arguing it amplifies exertion's effect on the same pathway. This is not documented."
+    },
+    "notes": {
+      "cs": "Dávkování z klinických studií se sem přenést nedá: šlo o nitrožilní infuzi během operace, řízenou podle hmotnosti a času, v nemocničním prostředí. S užíváním kvůli vytrvalosti to nemá společného nic.\n\nČísla používaná v komunitní praxi vznikla přepočtem z myších dávek a naráží na tvrdou překážku, kterou nelze obejít: velmi nízké vstřebávání po podání ústy. Aby se dosáhlo hladin z myších pokusů, bylo by potřeba polykat gramy denně.\n\nPřepočet pro podkožní podání: vialka 50 mg naředěná 1 ml bakteriostatické vody dá 50 mg/ml, tedy 0,5 mg na jeden dílek inzulinové stříkačky U-100. Dávka 50 mg je pak celá stříkačka.\n\nA právě tady je vidět praktický problém. U peptidů se pracuje s mikrogramy a jedna vialka vydrží týdny. U AICAR jsou potřeba desítky až stovky miligramů denně, takže spotřeba i cena jsou úplně jinde. To je hlavní důvod, proč se v praxi užívají dávky výrazně nižší než ty, které by podle myších dat měly něco dělat.",
+      "en": "The clinical trial dosing cannot be carried over: it was an intravenous infusion during surgery, governed by weight and time, in a hospital. It has nothing in common with taking it for endurance.\n\nThe figures used in community practice arose by converting mouse doses and run into a hard obstacle that cannot be worked around: very low oral absorption. Reaching the levels of the mouse experiments would require swallowing grams a day.\n\nConversion for subcutaneous use: a 50 mg vial reconstituted with 1 ml of bacteriostatic water gives 50 mg/ml, i.e. 0.5 mg per mark on a U-100 insulin syringe. A 50 mg dose is then a full syringe.\n\nAnd here the practical problem shows. With peptides one works in micrograms and a vial lasts weeks. With AICAR tens to hundreds of milligrams a day are needed, so consumption and cost are in a different league. That is the main reason doses far below those the mouse data suggest are used in practice."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "komunitní praxe uvádí čtyři až osm týdnů",
+    "washout": "několik týdnů mezi kúrami",
+    "notes": {
+      "cs": "Schémata kúr pocházejí z komunitní praxe. Ve zvířecích pracích se podávalo souvisle po dobu experimentu, obvykle čtyři týdny.\n\nU látky zvyšující kyselinu močovou má pauza jeden věcný smysl, který se obvykle neuvádí: dává tělu čas hladinu srovnat. U člověka se sklonem ke dně je to podstatnější než jakákoli úvaha o otupení receptoru.",
+      "en": "Course schemes come from community practice. In animal work it was given continuously for the duration of the experiment, usually four weeks.\n\nWith a substance that raises uric acid, a break has one real purpose usually left unmentioned: it gives the body time to normalise the level. In someone prone to gout that matters more than any reasoning about receptor blunting."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      50,
+      100,
+      500
+    ],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce, chráněný před světlem. Jde o malou molekulu, tedy stabilnější než peptidy.",
+      "en": "Powder in the refrigerator, protected from light. It is a small molecule and therefore more stable than peptides."
+    },
+    "storageReconstituted": {
+      "cs": "Naředěný roztok v chladničce. Malá molekula bývá v roztoku stabilnější než peptid, ale konkrétní údaje pro tuhle formu publikované nejsou.",
+      "en": "The reconstituted solution refrigerated. A small molecule tends to be more stable in solution than a peptide, but no specific data for this form are published."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "AICAR není peptid, takže obvyklá opatrnost s třepáním a pěněním tu není potřeba — malá molekula se mechanickým namáháním nepoškodí.\n\nPraktický rozdíl je jinde: v množství. Zatímco peptidy se podávají v mikrogramech a vialka vydrží týdny, u AICAR jde o desítky až stovky miligramů denně. Vialky proto bývají velké a spotřebují se rychle.\n\nPři přípravě roztoku se u větších množství naráží na rozpustnost. Prášek, který se nechce rozpustit, není nutně vadný — u této látky to může znamenat jen, že je vody málo.\n\nA jedna poznámka k formě: prodává se i jako prášek k polykání. Vzhledem k velmi nízkému vstřebávání je tahle cesta hlavně dražší způsob, jak nic nezískat.",
+      "en": "AICAR is not a peptide, so the usual caution about shaking and foaming is unnecessary — a small molecule is not damaged by mechanical stress.\n\nThe practical difference lies elsewhere: in quantity. Where peptides are dosed in micrograms and a vial lasts weeks, AICAR means tens to hundreds of milligrams daily. Vials are therefore large and used up fast.\n\nWith larger amounts, solubility becomes an issue when preparing a solution. Powder that will not dissolve is not necessarily faulty — with this substance it may simply mean there is not enough water.\n\nAnd a note on form: it is also sold as a powder to swallow. Given the very low absorption, that route is mainly a more expensive way to get nothing."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [
+      {
+        "cs": "Zvýšení hladiny kyseliny močové v krvi",
+        "en": "Raised blood uric acid"
+      },
+      {
+        "cs": "Reakce v místě vpichu",
+        "en": "Injection site reactions"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Bolest hlavy",
+        "en": "Headache"
+      },
+      {
+        "cs": "Nevolnost",
+        "en": "Nausea"
+      },
+      {
+        "cs": "Zažívací potíže při podání ústy",
+        "en": "Digestive discomfort with oral administration"
+      }
+    ],
+    "serious": [
+      {
+        "cs": "Záchvat dny u člověka se sklonem k ní",
+        "en": "A gout attack in someone prone to it"
+      }
+    ],
+    "frequencyDataSource": "clinical_trials",
+    "onsetTiming": {
+      "cs": "Zvýšení kyseliny močové nastupuje během podávání a upravuje se po vysazení. Záchvat dny se u disponovaného člověka může objevit během dní.",
+      "en": "The rise in uric acid begins during administration and normalises after stopping. A gout attack can appear within days in a susceptible person."
+    },
+    "reversibility": {
+      "cs": "Hladina kyseliny močové se po vysazení upraví. Následky proběhlého záchvatu dny nebo ledvinových kamenů vratné být nemusí.",
+      "en": "Uric acid normalises after stopping. The consequences of a gout attack or kidney stones may not be reversible."
+    },
+    "note": {
+      "cs": "Frekvence pocházejí z klinických studií na tisících pacientů — v tomhle katalogu je to výjimečně dobrý zdroj.\n\nTa data se ale týkají nitrožilního podávání během operace, tedy krátkodobé expozice u nemocných pod dohledem. Na dlouhodobé užívání zdravým člověkem se nevztahují.\n\nZvýšení kyseliny močové je přitom účinek, který se u dlouhodobého podávání může projevit jinak než u jednorázové infuze. U člověka se sklonem ke dně nebo s ledvinovými kameny je to konkrétní a předvídatelné riziko — na rozdíl od většiny obav v tomhle katalogu.",
+      "en": "The frequencies come from clinical trials in thousands of patients — an exceptionally good source for this catalogue.\n\nBut those data concern intravenous administration during surgery, i.e. short-term exposure in monitored patients. They do not apply to long-term use by a healthy person.\n\nThe rise in uric acid, meanwhile, may manifest differently with long-term use than with a single infusion. In someone prone to gout or kidney stones it is a concrete and predictable risk — unlike most concerns in this catalogue."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Dna nebo opakované záchvaty dny",
+        "en": "Gout or recurrent gout attacks"
+      },
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Závažné onemocnění ledvin",
+        "en": "Severe kidney disease"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Zvýšená hladina kyseliny močové bez příznaků",
+        "en": "Raised uric acid without symptoms"
+      },
+      {
+        "cs": "Ledvinové kameny v anamnéze",
+        "en": "History of kidney stones"
+      },
+      {
+        "cs": "Aktivní nádorové onemocnění",
+        "en": "Active malignancy"
+      },
+      {
+        "cs": "Sportovní zátěž pod dopingovou kontrolou",
+        "en": "Competitive sport under anti-doping testing"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Lidé se dnou nebo se zvýšenou kyselinou močovou",
+          "en": "People with gout or raised uric acid"
+        },
+        "concern": {
+          "cs": "Zvýšení kyseliny močové je doložený účinek plynoucí přímo z toho, jak se látka odbourává. U disponovaného člověka je vyvolání záchvatu předvídatelný následek, ne vzdálená možnost.",
+          "en": "Raised uric acid is a documented effect following directly from how the substance is broken down. In a susceptible person, precipitating an attack is a predictable consequence, not a remote possibility."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Sportovci pod dopingovou kontrolou",
+          "en": "Athletes under anti-doping testing"
+        },
+        "concern": {
+          "cs": "Látka je na seznamu zakázaných látek a je v moči detekovatelná. Sankce následuje bez ohledu na to, jestli měla nějaký účinek — a u téhle látky je pravděpodobné, že neměla.",
+          "en": "The substance is on the prohibited list and detectable in urine. A sanction follows regardless of whether it had any effect — and with this substance it probably had none."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Žádná data. Zásah do purinového metabolismu, tedy do výroby stavebních kamenů DNA, je v době vývoje plodu obzvlášť citlivá oblast.",
+          "en": "No data. Interfering with purine metabolism — the production of DNA building blocks — is a particularly sensitive area during fetal development."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Léky snižující kyselinu močovou",
+        "description": {
+          "cs": "AICAR působí opačným směrem a může jejich účinek oslabit. U léčené dny je to praktický problém.",
+          "en": "AICAR acts in the opposite direction and can weaken their effect. In treated gout that is a practical problem."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Metformin a další látky aktivující AMPK",
+        "description": {
+          "cs": "Působí na tutéž dráhu. Součet je teoreticky možný, ale nebyl zkoumán.",
+          "en": "They act on the same pathway. Addition is theoretically possible but has not been studied."
+        },
+        "severity": "low",
+        "evidenceBasis": "theoretical"
+      },
+      {
+        "with": "Odvodňovací léky",
+        "description": {
+          "cs": "Některá diuretika sama zvyšují kyselinu močovou. Účinky se sčítají.",
+          "en": "Some diuretics themselves raise uric acid. The effects add up."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Náhlá silná bolest a otok kloubu, nejčastěji palce u nohy — možný záchvat dny",
+        "en": "Sudden severe pain and swelling in a joint, most often the big toe — possible gout attack"
+      },
+      {
+        "cs": "Bolest v zádech nebo v boku s krví v moči — možné ledvinové kameny",
+        "en": "Back or flank pain with blood in the urine — possible kidney stones"
+      },
+      {
+        "cs": "Výrazně snížené močení",
+        "en": "Markedly reduced urination"
+      },
+      {
+        "cs": "Zhoršující se zánět v místě vpichu",
+        "en": "Worsening inflammation at the injection site"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Kyselina močová v krvi — u téhle látky nejdůležitější ukazatel",
+        "en": "Blood uric acid — the most important measure with this substance"
+      },
+      {
+        "cs": "Ledvinné funkce",
+        "en": "Kidney function"
+      },
+      {
+        "cs": "Objektivní ukazatele výkonnosti, ne pocit — jinak se účinek od tréninkového pokroku nerozliší",
+        "en": "Objective performance measures rather than feel — otherwise the effect cannot be told from training progress"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "mots-c",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Obě látky aktivují tentýž energetický spínač AMPK, jen jinou cestou. Nejde tedy o dva mechanismy, ale o dvě ruce na téže páce.\n\nKombinace se v komunitní praxi objevuje s odůvodněním, že se doplňují. Doplňovaly by se, kdyby každá zapínala jiný systém — ale zapínají stejný.\n\nA k tomu praktická okolnost: ani u jedné z nich neexistuje humánní studie účinku na výkonnost. Spojit dvě látky, u nichž se přínos nikdy neměřil, nezvyšuje pravděpodobnost, že se dostaví.",
+        "en": "Both substances activate the same AMPK energy switch, just by different routes. So these are not two mechanisms but two hands on one lever.\n\nThe combination appears in community practice with the rationale that they complement each other. They would complement each other if each switched on a different system — but they switch on the same one.\n\nPlus a practical circumstance: neither has a human study of any effect on performance. Combining two substances whose benefit was never measured does not raise the probability that it appears."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Zdvojená aktivace téže dráhy bez přidaného mechanismu",
+          "en": "Doubled activation of the same pathway with no added mechanism"
+        },
+        {
+          "cs": "Při potížích nelze určit, která z látek je způsobila",
+          "en": "If problems arise, it is impossible to tell which substance caused them"
+        },
+        {
+          "cs": "Výrazné náklady bez měřitelného výsledku",
+          "en": "Substantial cost with no measurable result"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "research_chemical",
+    "detail": {
+      "cs": "Není registrovaným léčivem nikde na světě. Klinický vývoj skončil neúspěchem ve fázi 3 a nikdo v něm nepokračoval. Prodává se s označením „pouze pro výzkumné účely\".",
+      "en": "Not a registered medicine anywhere in the world. Clinical development ended in phase 3 failure and nobody continued it. It is sold labelled \"for research use only\"."
+    },
+    "wadaProhibited": true,
+    "wadaCategory": "S4 — hormonální a metabolické modulátory (zakázáno stále, v soutěži i mimo ni)",
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaný a k humánnímu použití se prodávat nesmí.\n\nPro sportovce platí zákaz stále, tedy i mimo soutěž, a látka je v moči detekovatelná. Zajímavé je, že na seznam se dostala rok po zveřejnění myší studie — tedy dřív, než u lidí kdokoli cokoli změřil.",
+      "en": "It is registered neither in Czechia nor in the European Union and may not be sold for human use.\n\nFor athletes the ban applies at all times, including out of competition, and the substance is detectable in urine. Notably, it was listed a year after the mouse study was published — before anyone had measured anything in humans."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 212,
+    "glyph": "mitochondrial"
+  },
+  "sources": [
+    {
+      "title": "AMPK and PPARdelta agonists are exercise mimetics",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=AICAR+exercise+mimetics+AMPK+PPAR+delta",
+      "type": "pubmed"
+    },
+    {
+      "title": "Acadesine in coronary artery bypass surgery — phase 3 trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=acadesine+coronary+artery+bypass+trial",
+      "type": "pubmed"
+    },
+    {
+      "title": "Přehled publikací k AICAR na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=AICAR+acadesine",
+      "type": "pubmed"
+    },
+    {
+      "title": "WADA — seznam zakázaných látek",
+      "url": "https://www.wada-ama.org/en/prohibited-list",
+      "type": "regulatory"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

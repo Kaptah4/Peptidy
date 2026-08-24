@@ -1,0 +1,594 @@
+{
+  "id": "oxytocin",
+  "name": "Oxytocin",
+  "aliases": [
+    "Syntocinon",
+    "Pitocin",
+    "hormon lásky"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "peptide_hormone",
+  "classNote": {
+    "cs": "Přirozený hormon o devíti aminokyselinách, tvořený v hypotalamu a vyplavovaný ze zadního laloku podvěsku mozkového. Dvě aminokyseliny cysteinu jsou spojené můstkem, takže molekula tvoří kroužek s krátkým ocáskem.\n\nByl to vůbec první peptidový hormon, který se podařilo uměle vyrobit — v roce 1953, za což byla udělena Nobelova cena. V tomhle katalogu je tedy nejstarším syntetickým peptidem.",
+    "en": "A natural nine-amino-acid hormone made in the hypothalamus and released from the posterior pituitary. Two cysteine residues are joined by a bridge, so the molecule forms a ring with a short tail.\n\nIt was the very first peptide hormone to be synthesised artificially — in 1953, work that earned a Nobel Prize. In this catalogue it is therefore the oldest synthetic peptide."
+  },
+  "sequence": "CYIQNCPLG",
+  "aminoAcidCount": 9,
+  "molecularWeight": 1007.2,
+  "categories": [
+    "reproductive"
+  ],
+  "primaryCategory": "reproductive",
+  "history": {
+    "discoveredYear": 1906,
+    "discoveredBy": "Henry Dale",
+    "originalPurpose": {
+      "cs": "Objeven jako látka z podvěsku mozkového, která vyvolává stahy dělohy. Odtud i jméno — z řeckého „rychlý porod\". Celé jeho lékařské využití z tohohle pozorování vychází dodnes.",
+      "en": "Discovered as a pituitary substance that causes uterine contractions. Hence its name — from the Greek for \"swift birth\". Its entire medical use still derives from that observation."
+    },
+    "milestones": [
+      {
+        "year": 1953,
+        "event": {
+          "cs": "První umělá výroba peptidového hormonu v historii. Otevřela cestu ke všem syntetickým peptidům, které jsou v tomhle katalogu.",
+          "en": "The first artificial synthesis of a peptide hormone in history. It opened the way to every synthetic peptide in this catalogue."
+        }
+      },
+      {
+        "year": 1960,
+        "event": {
+          "cs": "Zavedení do porodnictví jako standardní lék k vyvolání a posílení kontrakcí a k zástavě poporodního krvácení. V téhle roli patří dodnes k nejpoužívanějším lékům na světě.",
+          "en": "Introduced into obstetrics as a standard drug to induce and strengthen contractions and to stop postpartum bleeding. In that role it remains among the most used medicines in the world."
+        }
+      },
+      {
+        "year": 2005,
+        "event": {
+          "cs": "Publikován pokus, v němž oxytocin podaný do nosu zvýšil ochotu lidí důvěřovat druhým. Odstartoval vlnu stovek studií o vlivu na sociální chování a přinesl přezdívku hormon lásky.",
+          "en": "An experiment was published in which oxytocin given nasally increased people's willingness to trust others. It launched a wave of hundreds of studies on social behaviour and produced the nickname the love hormone."
+        }
+      },
+      {
+        "year": 2021,
+        "event": {
+          "cs": "Rozsáhlá studie u dětí s autismem, dostatečně velká na to, aby dala spolehlivou odpověď, žádný přínos nezjistila. Byla to jedna z nejdůležitějších ran celé vlně výzkumu sociálních účinků.",
+          "en": "A large trial in children with autism, big enough to give a reliable answer, found no benefit. It was one of the most important blows to the whole wave of social-effects research."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "V porodnictví nenahraditelný a plně zavedený lék. Ve výzkumu sociálních účinků naopak nastalo výrazné vystřízlivění: po dvou desetiletích nadějí a stovkách malých studií velké a dobře udělané studie přínos nepotvrdily.\n\nJe to jeden z nejnázornějších příkladů situace, kdy se z mnoha malých pozitivních výsledků nakonec nestal skutečný účinek.",
+      "en": "In obstetrics an irreplaceable and fully established drug. In social-effects research, by contrast, a marked sobering has occurred: after two decades of hope and hundreds of small studies, large well-conducted trials did not confirm benefit.\n\nIt is one of the clearest examples of many small positive results failing to add up to a real effect."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeHours": 0.1,
+    "halfLifeRange": "přibližně 1 až 6 minut v krvi",
+    "halfLifeSource": "manufacturer_label",
+    "halfLifeSourceCitation": "Souhrny údajů o přípravcích s oxytocinem",
+    "halfLifeNote": {
+      "cs": "Poločas v krvi jsou jednotky minut — je to jedna z nejrychleji mizejících látek v celém katalogu. V porodnictví se proto podává nepřetržitou infuzí, jejíž rychlost se dá okamžitě upravit. To je vlastnost, kterou lékaři cení: účinek se dá zastavit prakticky ihned.\n\nU podání do nosu, kvůli kterému je látka na šedém trhu, je zásadní jiná otázka: kolik se ho dostane do mozku. Odpověď není jednoznačná. Měření mozkomíšního moku po podání do nosu ukazují jen mírné zvýšení a probíhá spor, jestli je to dost na to, aby to vysvětlilo popisované účinky na chování.\n\nTahle nejistota je podstatná. Kdyby se do mozku dostávalo jen zanedbatelné množství, byly by popisované sociální účinky spíš očekáváním než působením látky — což by odpovídalo tomu, jak dopadly velké studie.",
+      "en": "The blood half-life is a few minutes — it is one of the fastest-disappearing substances in this catalogue. In obstetrics it is therefore given by continuous infusion whose rate can be adjusted instantly. Clinicians value that property: the effect can be stopped almost immediately.\n\nFor nasal administration, the reason the substance is on the grey market, a different question is crucial: how much reaches the brain. The answer is not clear-cut. Measurements of cerebrospinal fluid after nasal dosing show only a modest rise, and there is debate about whether that suffices to explain the described behavioural effects.\n\nThat uncertainty matters. If only a negligible amount reached the brain, the described social effects would be expectation rather than the substance's action — which would fit how the large trials turned out."
+    },
+    "routeSpecific": [
+      {
+        "route": "intravenous",
+        "halfLifeHours": 0.1,
+        "bioavailability": "úplná; v porodnictví se podává řízenou infuzí"
+      },
+      {
+        "route": "intranasal",
+        "bioavailability": "sporná; měření naznačují jen mírné zvýšení hladiny v mozkomíšním moku"
+      }
+    ],
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje. Peptid se v trávicím traktu rozloží.",
+      "en": "It does not work by mouth. The peptide is broken down in the digestive tract."
+    },
+    "metabolism": {
+      "cs": "Rozkládá se enzymem oxytocinázou v játrech, ledvinách a v těhotenství i v placentě. Právě rychlý rozklad je důvodem krátkého poločasu.",
+      "en": "Broken down by the enzyme oxytocinase in the liver, kidneys and, in pregnancy, the placenta. That rapid breakdown is the reason for the short half-life."
+    }
+  },
+  "evidence": {
+    "grade": "A",
+    "summary": {
+      "cs": "U oxytocinu je nutné oddělit dvě zcela odlišné oblasti a hodnocení „A\" patří jen jedné z nich.\n\nV porodnictví jde o jeden z nejlépe doložených léků vůbec. Desetiletí používání, desítky tisíc pacientek, jasně popsané účinky, dávkování i rizika. Bez něj by moderní porodnictví vypadalo jinak.\n\nVe vlivu na sociální chování je situace opačná a je poučná. Od roku 2005 vyšly stovky studií, které popisovaly, že oxytocin podaný do nosu zvyšuje důvěru, zlepšuje čtení emocí a posiluje vazbu. Byly to většinou malé studie s desítkami účastníků.\n\nKdyž se pak provedly velké a metodicky přísné studie, přínos se nepotvrdil. Nejvýznamnější z nich, u dětí s autismem, zahrnula téměř tři sta účastníků a rozdíl proti placebu nenašla.\n\nNásledné rozbory ukázaly, proč se to stalo: malé studie s pozitivním výsledkem se publikují snáz než malé studie s výsledkem nulovým. Vzniká tak literatura, která vypadá přesvědčivě, i když skutečný účinek je malý nebo žádný.\n\nJe to nejlepší příklad v celém katalogu, proč počet studií nenahradí jejich velikost.",
+      "en": "With oxytocin two entirely different areas must be separated, and the grade \"A\" belongs to only one of them.\n\nIn obstetrics it is among the best-documented drugs of all. Decades of use, tens of thousands of patients, clearly described effects, dosing and risks. Without it modern obstetrics would look different.\n\nIn social behaviour the situation is the opposite, and instructive. Since 2005 hundreds of studies have reported that nasal oxytocin increases trust, improves reading of emotions and strengthens bonding. Most were small studies with dozens of participants.\n\nWhen large, methodologically rigorous trials were then run, the benefit was not confirmed. The most significant, in children with autism, enrolled nearly three hundred participants and found no difference from placebo.\n\nSubsequent analyses showed why: small studies with a positive result are published more easily than small studies with a null one. The resulting literature looks convincing even when the real effect is small or absent.\n\nIt is the best example in this catalogue of why the number of studies cannot substitute for their size."
+    },
+    "humanTrialCount": 100,
+    "largestHumanTrialN": 290,
+    "findings": [
+      {
+        "claim": {
+          "cs": "Nitrožilní podání spolehlivě vyvolává a posiluje děložní stahy; je to zavedený postup k vyvolání porodu a k zástavě poporodního krvácení.",
+          "en": "Intravenous administration reliably induces and strengthens uterine contractions; it is an established procedure for inducing labour and stopping postpartum bleeding."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "positive",
+        "citation": "Registrační dokumentace a porodnická doporučení."
+      },
+      {
+        "claim": {
+          "cs": "U dětí s autismem nezlepšilo podávání do nosu po dobu 24 týdnů sociální dovednosti oproti placebu.",
+          "en": "In children with autism, nasal administration for 24 weeks did not improve social skills compared with placebo."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "participantCount": 290,
+        "durationWeeks": 24,
+        "outcome": "negative",
+        "citation": "Velká randomizovaná studie oxytocinu u autismu, New England Journal of Medicine, 2021."
+      },
+      {
+        "claim": {
+          "cs": "Rané malé studie popisovaly zvýšení důvěry a lepší rozpoznávání emocí po podání do nosu; souhrnné analýzy s ohledem na velikost studií pak účinek nepotvrdily.",
+          "en": "Early small studies reported increased trust and better emotion recognition after nasal dosing; pooled analyses accounting for study size then failed to confirm the effect."
+        },
+        "species": "human",
+        "studyType": "meta_analysis",
+        "outcome": "mixed",
+        "citation": "Souhrnné analýzy studií intranazálního oxytocinu a sociálního chování."
+      },
+      {
+        "claim": {
+          "cs": "Podání do nosu vede jen k mírnému zvýšení hladiny v mozkomíšním moku; je sporné, zda dostatečnému k vysvětlení popisovaných účinků.",
+          "en": "Nasal administration produces only a modest rise in cerebrospinal fluid levels; whether that suffices to explain the described effects is disputed."
+        },
+        "species": "human",
+        "studyType": "observational",
+        "outcome": "mixed",
+        "citation": "Měření hladin oxytocinu v mozkomíšním moku po intranazálním podání."
+      },
+      {
+        "claim": {
+          "cs": "Při porodnickém podávání vysokých dávek ve velkých objemech tekutin může vzniknout těžké snížení hladiny sodíku v krvi.",
+          "en": "With obstetric administration of high doses in large fluid volumes, severe lowering of blood sodium can occur."
+        },
+        "species": "human",
+        "studyType": "case_report",
+        "outcome": "negative",
+        "citation": "Případové práce k hyponatremii při podávání oxytocinu."
+      }
+    ],
+    "replicationStatus": "independently_replicated"
+  },
+  "risk": {
+    "tier": "R2",
+    "reasons": [
+      {
+        "cs": "V porodnictví jde o lék s výborně popsaným bezpečnostním profilem — ale podává se v nemocnici, řízenou infuzí a za sledování matky i plodu.",
+        "en": "In obstetrics it is a drug with an excellently characterised safety profile — but it is given in hospital, by controlled infusion, with monitoring of both mother and baby."
+      },
+      {
+        "cs": "Ten profil se nevztahuje na podávání do nosu bez dohledu, které je důvodem, proč je látka na šedém trhu.",
+        "en": "That profile does not apply to unsupervised nasal use, which is why the substance is on the grey market."
+      },
+      {
+        "cs": "Oxytocin má vedle působení na dělohu i vliv na hospodaření s vodou. Při vyšších dávkách zadržuje vodu a může snížit hladinu sodíku v krvi — to je doložený a v porodnictví hlídaný problém.",
+        "en": "Besides acting on the uterus, oxytocin influences water handling. At higher doses it retains water and can lower blood sodium — a documented problem watched for in obstetrics."
+      },
+      {
+        "cs": "U těhotné ženy je nekontrolované podání nebezpečné: může vyvolat předčasné stahy nebo nadměrné dráždění dělohy s ohrožením plodu.",
+        "en": "In a pregnant woman uncontrolled administration is dangerous: it can trigger premature contractions or excessive uterine stimulation endangering the baby."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Nadměrné dráždění dělohy s ohrožením plodu při porodnickém použití",
+        "en": "Excessive uterine stimulation endangering the baby in obstetric use"
+      },
+      {
+        "cs": "Těžké snížení hladiny sodíku v krvi s křečemi při vysokých dávkách a velkých objemech tekutin",
+        "en": "Severe lowering of blood sodium with seizures at high doses and large fluid volumes"
+      },
+      {
+        "cs": "Pokles krevního tlaku a poruchy srdečního rytmu při rychlém nitrožilním podání",
+        "en": "Blood pressure drop and heart rhythm disturbances with rapid intravenous administration"
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Opakované podávání do nosu po delší dobu nebylo systematicky zkoumáno. Studie sociálních účinků pracovaly s jednorázovými dávkami nebo s podáváním po týdny, ne po měsíce.",
+        "en": "Repeated nasal administration over longer periods has not been systematically studied. The social-effects trials used single doses or dosing over weeks, not months."
+      },
+      {
+        "cs": "Oxytocinové receptory se s opakovanou stimulací mohou otupit. Co by to znamenalo pro vlastní vyplavování oxytocinu, u lidí nikdo nesledoval.",
+        "en": "Oxytocin receptors can become blunted with repeated stimulation. What that would mean for the body's own oxytocin release has not been monitored in humans."
+      },
+      {
+        "cs": "Popisované sociální účinky nejsou vždy příznivé. Část studií zaznamenala, že látka zvyšuje důvěru vůči vlastní skupině a zároveň nedůvěru vůči cizím — což je zjištění, které se v propagaci neobjevuje.",
+        "en": "The described social effects are not always favourable. Some studies found the substance increases trust towards one's own group while increasing distrust of outsiders — a finding that never appears in promotion."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Oxytocin se tvoří v hypotalamu a působí ze dvou různých míst, což je klíč k pochopení celého zmatku kolem něj.\n\nJako hormon se vyplavuje do krve ze zadního laloku podvěsku mozkového. Odtud působí na dělohu, kde vyvolává stahy, a na mléčnou žlázu, kde spouští vypuzení mléka. Tohle je dobře prozkoumaná část a stojí na ní všechno lékařské použití.\n\nJako přenašeč v mozku působí přímo v nervové tkáni, na okruhy spojené s vazbou, důvěrou a rozpoznáváním druhých. Tahle část je základem představy o hormonu lásky.\n\nA právě mezi těmi dvěma rolemi je problém, který se často přehlíží. Oxytocin v krvi a oxytocin v mozku jsou oddělené systémy. Hematoencefalická bariéra propouští jen zlomek a měření hladiny v krvi nevypovídá o tom, co se děje v mozku.\n\nPodání do nosu je pokus bariéru obejít cestou podél čichových nervů. Že se tudy něco dostane, doloženo je; že se toho dostane dost, sporné zůstává. A právě tahle nejasnost je nejlepším vysvětlením, proč se sociální účinky nepodařilo potvrdit ve velkých studiích.",
+    "en": "Oxytocin is made in the hypothalamus and acts from two different places, which is the key to the confusion surrounding it.\n\nAs a hormone it is released into the blood from the posterior pituitary. From there it acts on the uterus, causing contractions, and on the mammary gland, triggering milk ejection. This part is well studied and all medical use rests on it.\n\nAs a transmitter in the brain it acts directly in nerve tissue, on circuits linked to bonding, trust and recognising others. This part underlies the love hormone idea.\n\nAnd between those two roles lies an often-overlooked problem. Oxytocin in the blood and oxytocin in the brain are separate systems. The blood-brain barrier lets only a fraction through, and measuring blood levels says nothing about what happens in the brain.\n\nNasal administration is an attempt to bypass the barrier along the olfactory nerves. That something gets through is documented; whether enough does remains disputed. And that uncertainty is the best explanation of why the social effects could not be confirmed in large trials."
+  },
+  "mechanismSimple": {
+    "cs": "Jako hormon spouští stahy dělohy a vypuzení mléka — v tom je to nenahraditelný lék. V mozku působí i na okruhy vazby a důvěry, odtud přezdívka hormon lásky. Problém je, že oxytocin z injekce nebo ze spreje se do mozku dostane jen zčásti — a velké studie u lidí sociální účinky nepotvrdily.",
+    "en": "As a hormone it triggers uterine contractions and milk ejection — in that role it is an irreplaceable medicine. In the brain it also acts on bonding and trust circuits, hence the love hormone nickname. The problem is that oxytocin from an injection or spray reaches the brain only partly — and large human trials did not confirm the social effects."
+  },
+  "claimedUses": [
+    {
+      "cs": "Vyvolání a posílení porodních stahů",
+      "en": "Inducing and strengthening labour contractions"
+    },
+    {
+      "cs": "Zástava poporodního krvácení",
+      "en": "Stopping postpartum bleeding"
+    },
+    {
+      "cs": "Zlepšení sociálních dovedností a empatie",
+      "en": "Improving social skills and empathy"
+    },
+    {
+      "cs": "Posílení partnerské vazby a důvěry",
+      "en": "Strengthening partner bonding and trust"
+    },
+    {
+      "cs": "Zmírnění sociální úzkosti",
+      "en": "Reducing social anxiety"
+    },
+    {
+      "cs": "Podpora u autismu",
+      "en": "Support in autism"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Vyvolání stahů dělohy",
+      "en": "Induction of uterine contractions"
+    },
+    {
+      "cs": "Vypuzení mléka z mléčné žlázy",
+      "en": "Milk ejection from the mammary gland"
+    },
+    {
+      "cs": "Zadržování vody a snížení hladiny sodíku při vyšších dávkách",
+      "en": "Water retention and lowered sodium at higher doses"
+    },
+    {
+      "cs": "Žádné doložené zlepšení sociálních dovedností ve velkých studiích",
+      "en": "No demonstrated improvement in social skills in large trials"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Je to hormon lásky — sprej do nosu zlepší vztah a sblíží lidi.",
+        "en": "It's the love hormone — a nasal spray improves relationships and brings people closer."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Přezdívka vznikla ze studií, které skutečně proběhly a skutečně popisovaly zvýšenou důvěru po podání do nosu. Byly to ale malé studie a jejich výsledky se ve velkých a přísně vedených studiích nepotvrdily.\n\nDůvod, proč se to stalo, je poučný sám o sobě. Malá studie s pozitivním výsledkem se publikuje snadno; malá studie s výsledkem nulovým často nikoli. Když se pak takových studií nashromáždí sto, vypadá literatura přesvědčivě, přestože skutečný účinek může být nulový.\n\nA ještě jedna věc se v přezdívce ztrácí: část studií zjistila, že látka zvyšuje důvěru vůči vlastní skupině a zároveň nedůvěru vůči lidem zvenčí. Hormon lásky je tedy přinejlepším nepřesné pojmenování.",
+        "en": "The nickname came from studies that really were run and really did report increased trust after nasal dosing. But they were small studies, and their results were not confirmed in large, rigorously conducted trials.\n\nWhy that happened is instructive in itself. A small study with a positive result is published easily; a small study with a null one often is not. Once a hundred such studies accumulate, the literature looks convincing even though the real effect may be zero.\n\nAnd one more thing gets lost in the nickname: some studies found the substance increases trust towards one's own group while increasing distrust of outsiders. Love hormone is, at best, an inaccurate name."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Je to schválený lék, takže sprej do nosu je bezpečný.",
+        "en": "It's an approved drug, so a nasal spray is safe."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Bezpečnostní profil oxytocinu je opravdu výborně popsaný — ale pro nitrožilní podání v nemocnici, v konkrétních dávkách, za sledování matky i dítěte a s možností infuzi okamžitě zastavit.\n\nDávky používané do nosu jsou výrazně nižší a akutní riziko je u nich menší. Co ale chybí, jsou data o opakovaném podávání po měsíce, protože žádná studie takhle dlouho neběžela.\n\nA je tu ještě jedna okolnost, kterou stojí za to zmínit: nosní sprej s oxytocinem byl kdysi registrovaný na podporu kojení a v řadě zemí byl z trhu stažen. Ne kvůli nebezpečnosti, ale protože se přínos nepotvrdil.",
+        "en": "Oxytocin's safety profile really is excellently characterised — but for intravenous administration in hospital, at specific doses, with monitoring of mother and baby and the ability to stop the infusion instantly.\n\nNasal doses are far lower and their acute risk is smaller. What is missing is data on repeated administration over months, because no study ran that long.\n\nAnd one more circumstance is worth mentioning: an oxytocin nasal spray was once registered to support breastfeeding and was withdrawn in many countries. Not because it was dangerous, but because the benefit was not confirmed."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Stovky studií nemůžou být všechny špatně.",
+        "en": "Hundreds of studies can't all be wrong."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Můžou — a oxytocin je toho nejlepším příkladem v celém tomhle katalogu.\n\nNejde o to, že by studie byly podvodné nebo špatně provedené. Jde o to, že malé studie mají velký rozptyl výsledků a že se z nich publikují přednostně ty, které něco našly. Vzniká tak obraz, který vypadá jako sto nezávislých potvrzení, ale ve skutečnosti je to výběr.\n\nProti tomu pomáhá jediné: velká studie s předem stanoveným cílem, dostatečným počtem účastníků a zveřejněným plánem — tedy taková, kterou nelze po skončení přizpůsobit tomu, co vyšlo. U oxytocinu se taková studie udělala a dopadla negativně.\n\nZ toho plyne obecné pravidlo, které se hodí i na ostatní látky v tomhle katalogu: jedna velká dobře udělaná studie váží víc než sto malých.",
+        "en": "They can — and oxytocin is the best example of it in this whole catalogue.\n\nIt is not that the studies were fraudulent or badly done. It is that small studies vary widely and that those finding something are published preferentially. The result looks like a hundred independent confirmations but is actually a selection.\n\nOnly one thing counters that: a large trial with a prespecified endpoint, enough participants and a published protocol — one that cannot be adjusted afterwards to fit what came out. For oxytocin such a trial was run and it came out negative.\n\nA general rule follows that applies to other substances in this catalogue too: one large, well-conducted trial outweighs a hundred small ones."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "human_trials",
+    "route": [
+      "intranasal",
+      "intravenous",
+      "intramuscular"
+    ],
+    "unit": "IU",
+    "startingDose": "ve studiích sociálních účinků 24 IU do nosu jednorázově",
+    "maintenanceDose": "24 IU do nosu; ve studiích u autismu se podávalo dvakrát denně",
+    "maxReported": "48 IU denně ve studiích",
+    "frequency": "jednou až dvakrát denně u nosní formy",
+    "timing": {
+      "cs": "Ve studiích se podávalo zhruba 30 až 45 minut před sledovanou situací, protože se předpokládá, že tak dlouho trvá, než se látka dostane k mozku.",
+      "en": "In trials it was given about 30 to 45 minutes before the situation being studied, on the assumption that this is how long it takes to reach the brain."
+    },
+    "notes": {
+      "cs": "Porodnické dávkování se zde neuvádí záměrně. Podává se řízenou infuzí, jejíž rychlost se upravuje podle sledování stahů a stavu plodu — je to klinický výkon, ne číslo, které by dávalo smysl vypsat.\n\nUvedená čísla se týkají nosní formy použité ve studiích sociálních účinků. Dávka 24 IU se v téhle oblasti stala nepsaným standardem, ale nevznikla měřením — vychází z původních prací a přebírala se dál.\n\nZa zmínku stojí jednotky. Oxytocin se dávkuje v mezinárodních jednotkách, ne v miligramech; 1 IU odpovídá přibližně 1,7 mikrogramu. Prášek ze šedého trhu bývá označen v miligramech, takže přepočet na jednotky používané ve studiích je další místo, kde vzniká chyba.\n\nA nakonec to podstatné: velká studie u autismu podávala 24 IU dvakrát denně po dobu 24 týdnů a rozdíl proti placebu nenašla. Dávkování tedy není to, co u téhle látky rozhoduje.",
+      "en": "Obstetric dosing is deliberately not given here. It is administered by controlled infusion whose rate is adjusted according to monitoring of contractions and the baby's condition — a clinical procedure, not a number it would make sense to print.\n\nThe figures above concern the nasal form used in social-effects trials. The 24 IU dose became an unwritten standard in that field, but it did not arise from measurement — it comes from the original papers and was carried forward.\n\nUnits deserve a mention. Oxytocin is dosed in international units, not milligrams; 1 IU is roughly 1.7 micrograms. Grey-market powder tends to be labelled in milligrams, so converting to the units used in trials is another place errors arise.\n\nAnd finally the essential point: the large autism trial gave 24 IU twice daily for 24 weeks and found no difference from placebo. Dosing is therefore not what decides matters with this substance."
+    }
+  },
+  "cycling": {
+    "notes": {
+      "cs": "V porodnictví se podává jednorázově nebo po dobu porodu, takže cyklování nedává smysl.\n\nU nosní formy studie pracovaly buď s jednorázovým podáním, nebo s podáváním po týdny. Delší schémata z komunitní praxe nemají oporu v datech a nikdo nesledoval, co dlouhodobé opakované podávání dělá s vlastní tvorbou hormonu.",
+      "en": "In obstetrics it is given once or for the duration of labour, so cycling makes no sense.\n\nWith the nasal form, trials used either a single dose or dosing over weeks. Longer schemes from community practice have no basis in data, and nobody has monitored what long-term repeated administration does to the body's own hormone production."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      2,
+      5,
+      10
+    ],
+    "diluent": "registrovaný přípravek se dodává jako hotový roztok; prášek z neregulovaného trhu se ředí bakteriostatickou vodou nebo fyziologickým roztokem pro nosní podání",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce, chráněný před světlem.",
+      "en": "Powder in the refrigerator, protected from light."
+    },
+    "storageReconstituted": {
+      "cs": "Naředěný roztok v chladničce. Registrovaný přípravek pro injekční podání má lhůtu v příbalové informaci; pro doma připravený nosní sprej žádná ověřená lhůta neexistuje.",
+      "en": "The reconstituted solution refrigerated. The registered injectable has a period in its package leaflet; for a home-made nasal spray no validated period exists."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Registrovaný přípravek je hotový roztok v ampuli, určený k nitrožilnímu nebo nitrosvalovému podání v nemocnici.\n\nCo následuje, se týká prášku ze šedého trhu, ze kterého si uživatelé připravují nosní sprej. Kromě obvyklých pravidel — voda po stěně, netřepat, v chladu — je tu specifický problém s jednotkami. Prášek bývá označen v miligramech, zatímco všechna literatura pracuje s mezinárodními jednotkami. Přepočet 1 IU ≈ 1,7 mikrogramu znamená, že vialka označená 2 mg obsahuje zhruba 1 200 IU.\n\nPro domácí nosní sprej platí totéž co u semaxu a selanku: fyziologický roztok neobsahuje konzervant a rozprašovač se opakovaně dotýká sliznice.\n\nA připomínka, která je nad rámec techniky: velká studie s touhle formou a s touhle dávkou účinek nepotvrdila. Pečlivá příprava tedy neřeší to hlavní.",
+      "en": "The registered product is a ready solution in an ampoule for intravenous or intramuscular administration in hospital.\n\nWhat follows concerns grey-market powder from which users make a nasal spray. Besides the usual rules — water down the wall, do not shake, keep cold — there is a specific problem with units. The powder tends to be labelled in milligrams while all the literature works in international units. The conversion of 1 IU ≈ 1.7 micrograms means a vial labelled 2 mg contains roughly 1,200 IU.\n\nFor a home nasal spray the same applies as for semax and selank: saline contains no preservative and the pump repeatedly touches the mucosa.\n\nAnd a reminder beyond technique: a large trial with this form and this dose did not confirm an effect. Careful preparation therefore does not address the main issue."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [
+      {
+        "cs": "Podráždění nosní sliznice při nosním podání",
+        "en": "Nasal irritation with nasal administration"
+      },
+      {
+        "cs": "Bolest hlavy",
+        "en": "Headache"
+      },
+      {
+        "cs": "Nevolnost",
+        "en": "Nausea"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Návaly a zčervenání",
+        "en": "Flushing and reddening"
+      },
+      {
+        "cs": "Ospalost",
+        "en": "Drowsiness"
+      },
+      {
+        "cs": "Bolesti břicha nebo křeče v podbřišku",
+        "en": "Abdominal pain or cramping in the lower abdomen"
+      }
+    ],
+    "serious": [
+      {
+        "cs": "Těžké snížení hladiny sodíku v krvi s křečemi — při vysokých dávkách a velkých objemech tekutin",
+        "en": "Severe lowering of blood sodium with seizures — at high doses and large fluid volumes"
+      },
+      {
+        "cs": "Nadměrné dráždění dělohy u těhotné ženy",
+        "en": "Excessive uterine stimulation in a pregnant woman"
+      },
+      {
+        "cs": "Pokles krevního tlaku a poruchy srdečního rytmu při rychlém nitrožilním podání",
+        "en": "Blood pressure drop and heart rhythm disturbances with rapid intravenous administration"
+      }
+    ],
+    "frequencyDataSource": "clinical_trials",
+    "onsetTiming": {
+      "cs": "Účinky nosní formy se popisují během 30 až 45 minut a odeznívají během hodin. Závažné příhody se týkají porodnického podávání a nastupují během podávání infuze.",
+      "en": "Effects of the nasal form are described within 30 to 45 minutes and subside within hours. Serious events concern obstetric use and arise during the infusion."
+    },
+    "reversibility": {
+      "cs": "Vzhledem k poločasu v řádu minut účinky po ukončení podávání rychle odezní. Právě proto je látka v porodnictví dobře ovladatelná.",
+      "en": "Given a half-life measured in minutes, the effects subside quickly once administration stops. That is precisely why the substance is easy to control in obstetrics."
+    },
+    "note": {
+      "cs": "Frekvence pocházejí z klinických studií a z desetiletí porodnického používání — je to zdroj nejvyšší kvality.\n\nZávažné účinky uvedené výše se ale téměř výhradně týkají nitrožilního podání vysokých dávek v porodnictví. U nosní formy v dávkách používaných ve studiích byla snášenlivost dobrá a hlášené problémy mírné.\n\nCo chybí i tady: data o opakovaném podávání po měsíce. Nejdelší studie s nosní formou trvala 24 týdnů a byla to zároveň ta, která nezjistila přínos.",
+      "en": "The frequencies come from clinical trials and decades of obstetric use — a source of the highest quality.\n\nBut the serious effects listed above concern almost exclusively intravenous high-dose obstetric administration. With the nasal form at trial doses, tolerability was good and reported problems mild.\n\nWhat is missing even here: data on repeated administration over months. The longest nasal-form trial ran 24 weeks and was also the one that found no benefit."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Těhotenství mimo porodnickou indikaci pod lékařským dohledem",
+        "en": "Pregnancy, outside an obstetric indication under medical supervision"
+      },
+      {
+        "cs": "Stavy, kdy je porod vaginální cestou nevhodný — patří výhradně do rukou lékaře",
+        "en": "Conditions in which vaginal delivery is inappropriate — a matter exclusively for a physician"
+      },
+      {
+        "cs": "Známá přecitlivělost na látku",
+        "en": "Known hypersensitivity to the substance"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Onemocnění srdce",
+        "en": "Heart disease"
+      },
+      {
+        "cs": "Onemocnění ledvin nebo porucha hospodaření s vodou a solemi",
+        "en": "Kidney disease or a disorder of water and salt balance"
+      },
+      {
+        "cs": "Epilepsie",
+        "en": "Epilepsy"
+      },
+      {
+        "cs": "Užívání léků snižujících hladinu sodíku",
+        "en": "Use of medicines that lower sodium"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Těhotné ženy",
+          "en": "Pregnant women"
+        },
+        "concern": {
+          "cs": "Podávání mimo nemocniční prostředí může vyvolat stahy dělohy a ohrozit těhotenství i plod. Právě k tomuhle účelu byl oxytocin vyvinut a v této skupině je to nejzávažnější riziko celého katalogu.",
+          "en": "Administration outside a hospital setting can trigger uterine contractions and endanger both pregnancy and baby. This is exactly what oxytocin was developed for, and in this group it is the gravest risk in the whole catalogue."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Děti a dospívající",
+          "en": "Children and adolescents"
+        },
+        "concern": {
+          "cs": "Podávání dětem bylo zkoumáno u autismu ve velké studii a přínos nezjistila. Podávat je tedy dítěti znamená vystavit ho látce bez doloženého přínosu a s neznámými dlouhodobými účinky na vyvíjející se mozek.",
+          "en": "Administration to children was studied in autism in a large trial that found no benefit. Giving it to a child therefore means exposing them to a substance with no documented benefit and unknown long-term effects on a developing brain."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé s onemocněním ledvin nebo srdce",
+          "en": "People with kidney or heart disease"
+        },
+        "concern": {
+          "cs": "Oxytocin zadržuje vodu a při vyšších dávkách snižuje hladinu sodíku. U člověka s narušeným hospodařením s tekutinami je to reálné riziko.",
+          "en": "Oxytocin retains water and at higher doses lowers sodium. In someone with disturbed fluid balance that is a real risk."
+        },
+        "severity": "caution"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Léky snižující hladinu sodíku, zejména některá diuretika a antidepresiva",
+        "description": {
+          "cs": "Účinky na hladinu sodíku se mohou sčítat. Těžká hyponatremie je stav s křečemi a poruchou vědomí.",
+          "en": "Effects on sodium levels can add up. Severe hyponatraemia is a state with seizures and impaired consciousness."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Prostaglandiny a další látky používané v porodnictví",
+        "description": {
+          "cs": "Účinek na dělohu se zesiluje. Kombinace patří výhradně do rukou lékaře.",
+          "en": "The effect on the uterus is amplified. The combination belongs exclusively to a physician."
+        },
+        "severity": "high",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Velké objemy tekutin",
+        "description": {
+          "cs": "Není to interakce s lékem, ale s okolností. Oxytocin ve vyšších dávkách brání vylučování vody, takže při velkém příjmu tekutin může hladina sodíku prudce klesnout.",
+          "en": "Not an interaction with a drug but with a circumstance. At higher doses oxytocin prevents water excretion, so with a large fluid intake sodium can fall sharply."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Bolest hlavy se zmateností, nevolností nebo křečemi — možné snížení hladiny sodíku",
+        "en": "Headache with confusion, nausea or seizures — possible lowered sodium"
+      },
+      {
+        "cs": "Křeče v podbřišku nebo stahy dělohy",
+        "en": "Cramping in the lower abdomen or uterine contractions"
+      },
+      {
+        "cs": "Bušení srdce nebo pokles tlaku",
+        "en": "Palpitations or a drop in blood pressure"
+      },
+      {
+        "cs": "Otok obličeje nebo dušnost",
+        "en": "Facial swelling or breathlessness"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Hladina sodíku v krvi při opakovaném podávání vyšších dávek",
+        "en": "Blood sodium with repeated higher-dose administration"
+      },
+      {
+        "cs": "Příjem tekutin, pokud se látka podává opakovaně",
+        "en": "Fluid intake, if the substance is given repeatedly"
+      },
+      {
+        "cs": "Stav nosní sliznice při nosním podání",
+        "en": "The condition of the nasal mucosa with nasal administration"
+      }
+    ]
+  },
+  "combinations": [],
+  "regulatory": {
+    "status": "approved_drug",
+    "detail": {
+      "cs": "Registrovaný lék na předpis v Evropské unii i jinde, ve formě injekčního roztoku pro nemocniční použití v porodnictví. Patří na seznam základních léků Světové zdravotnické organizace.\n\nNosní sprej s oxytocinem byl kdysi registrovaný na podporu kojení, ale v řadě zemí byl stažen — ne kvůli bezpečnosti, ale protože se přínos nepotvrdil.\n\nPoužití pro sociální účinky není schváleno nikde.",
+      "en": "A registered prescription medicine in the European Union and elsewhere, as an injectable solution for hospital use in obstetrics. It is on the World Health Organization's list of essential medicines.\n\nAn oxytocin nasal spray was once registered to support breastfeeding but was withdrawn in many countries — not for safety reasons, but because the benefit was not confirmed.\n\nUse for social effects is approved nowhere."
+    },
+    "approvedIndications": [
+      {
+        "cs": "Vyvolání a posílení děložních stahů při porodu",
+        "en": "Inducing and strengthening uterine contractions in labour"
+      },
+      {
+        "cs": "Prevence a léčba poporodního krvácení",
+        "en": "Prevention and treatment of postpartum bleeding"
+      }
+    ],
+    "approvedIn": [
+      "EU",
+      "CZ",
+      "US"
+    ],
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice je registrovaný jako injekční přípravek pro nemocniční použití, dostupný na předpis. Nosní sprej registrovaný není.\n\nNabídky prášku ze šedého trhu se registrované jakosti ani schválené indikace netýkají. U látky, která dokáže vyvolat děložní stahy, je navíc namístě zvláštní opatrnost ohledně toho, kdo k ní má přístup.",
+      "en": "In Czechia it is registered as an injectable for hospital use, available on prescription. A nasal spray is not registered.\n\nGrey-market powder offerings relate neither to registered quality nor to an approved indication. And with a substance capable of triggering uterine contractions, particular care about who has access to it is warranted."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 157,
+    "glyph": "reproductive"
+  },
+  "sources": [
+    {
+      "title": "Intranasal oxytocin in children with autism spectrum disorder",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=intranasal+oxytocin+autism+randomized+trial",
+      "type": "pubmed"
+    },
+    {
+      "title": "Přehled publikací k oxytocinu na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=oxytocin",
+      "type": "pubmed"
+    },
+    {
+      "title": "EMA — informace o přípravcích s oxytocinem",
+      "url": "https://www.ema.europa.eu/en/medicines",
+      "type": "regulatory"
+    },
+    {
+      "title": "Intranasal oxytocin and social behaviour — meta-analytic review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=intranasal+oxytocin+social+behavior+meta-analysis",
+      "type": "review"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

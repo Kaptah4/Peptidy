@@ -430,7 +430,8 @@
       "cs": "Není registrovaným léčivem nikde na světě a neprobíhá s ním žádný klinický program. Prodává se s označením „pouze pro výzkumné účely\".",
       "en": "Not a registered medicine anywhere in the world, and no clinical programme is under way with it. It is sold labelled \"for research use only\"."
     },
-    "wadaProhibited": false,
+    "wadaProhibited": true,
+    "wadaCategory": "S0 — neschválené látky",
     "controlledSubstanceConcern": false,
     "czEuStatus": {
       "cs": "V České republice ani v Evropské unii není registrovaný a nesmí se prodávat k humánnímu použití.\n\nPro srovnání stojí za zmínku, že u nespavosti existují registrované léky i nelékové postupy s doloženou účinností. DSIP mezi ně nepatří a nikdy nepatřil.",

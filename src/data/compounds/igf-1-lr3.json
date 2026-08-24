@@ -1,0 +1,598 @@
+{
+  "id": "igf-1-lr3",
+  "name": "IGF-1 LR3",
+  "aliases": [
+    "Long R3 IGF-1",
+    "LR3",
+    "dlouhý IGF-1"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "growth_factor",
+  "classNote": {
+    "cs": "Upravená verze lidského růstového faktoru IGF-1. Má 83 aminokyselin místo původních 70 — je prodloužená o třináct aminokyselin na začátku a má jednu záměnu uprostřed.\n\nObě úpravy mají jediný účel: zabránit tomu, aby se molekula navázala na vazebné bílkoviny, které v krvi přirozený IGF-1 zachycují a drží v neaktivní podobě. Výsledkem je látka, která působí mnohem déle a silněji než hormon, ze kterého vznikla.\n\nA teď to podstatné: tahle úprava nevznikla pro léčbu. Vznikla proto, aby se lépe pěstovaly buňky v laboratorních nádobách.",
+    "en": "A modified version of the human growth factor IGF-1. It has 83 amino acids instead of the original 70 — extended by thirteen at the start, with one substitution in the middle.\n\nBoth modifications have a single purpose: to stop the molecule binding the carrier proteins that capture natural IGF-1 in the blood and hold it inactive. The result is a substance that acts far longer and more strongly than the hormone it came from.\n\nAnd now the crucial part: this modification was not created for treatment. It was created to grow cells better in laboratory vessels."
+  },
+  "aminoAcidCount": 83,
+  "molecularWeight": 9111,
+  "categories": [
+    "muscle",
+    "gh_axis"
+  ],
+  "primaryCategory": "muscle",
+  "history": {
+    "discoveredYear": 1993,
+    "discoveredBy": "biotechnologický průmysl",
+    "originalPurpose": {
+      "cs": "Vyvinut jako přísada do živných médií pro pěstování buněk v bioreaktorech. Buněčné kultury potřebují růstové faktory a přirozený IGF-1 se v médiu rychle znehodnotí; upravená verze vydrží déle a působí silněji, takže se ho spotřebuje méně.\n\nCílem tedy nebyl lidský organismus, ale nádoba s buňkami. Tomu odpovídá i všechno, co o látce víme.",
+      "en": "Developed as an additive to growth media for culturing cells in bioreactors. Cell cultures need growth factors, and natural IGF-1 degrades quickly in medium; the modified version lasts longer and acts more strongly, so less is needed.\n\nThe target was therefore not a human body but a vessel of cells. Everything known about the substance reflects that."
+    },
+    "milestones": [
+      {
+        "year": 1993,
+        "event": {
+          "cs": "Popsán jako reagencie pro buněčné kultury. Publikace se týkají účinnosti v médiu, ne v organismu.",
+          "en": "Described as a cell culture reagent. The publications concern its effectiveness in medium, not in an organism."
+        }
+      },
+      {
+        "year": 2000,
+        "event": {
+          "cs": "Objevuje se v kulturistice. Argument zněl, že IGF-1 zprostředkovává většinu účinků růstového hormonu, takže je logičtější podávat rovnou jeho — a v silnější formě.",
+          "en": "It appears in bodybuilding. The argument was that IGF-1 mediates most of growth hormone's effects, so it is more logical to give it directly — and in a stronger form."
+        }
+      },
+      {
+        "year": 2005,
+        "event": {
+          "cs": "Zařazen na seznam zakázaných dopingových látek. Zůstává tam dodnes.",
+          "en": "Placed on the list of prohibited doping substances. It remains there."
+        }
+      },
+      {
+        "year": 2015,
+        "event": {
+          "cs": "Rozsáhlé sledování populací potvrzuje, že vyšší hladiny IGF-1 v krvi se pojí s vyšším rizikem několika častých nádorů. Jde o pozorování hladin vlastního hormonu, ne o podávání — ale mechanismus je stejný.",
+          "en": "Large population studies confirm that higher blood IGF-1 levels are associated with higher risk of several common cancers. These are observations of the body's own hormone, not of administration — but the mechanism is the same."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Není a nikdy nebyl předmětem klinického vývoje pro lidi. Neexistuje jediná humánní studie s touhle molekulou — ani fáze 1, ani bezpečnostní.\n\nProdává se jako reagencie pro laboratorní použití a v téhle podobě je legálně dostupný. Kupující ale nekupuje látku určenou pro tělo; kupuje přísadu do buněčného média.\n\nPro úplnost: registrovaný lék s přirozeným IGF-1 existuje — používá se u dětí s velmi vzácnou poruchou růstu a podává se pod přísným dohledem kvůli riziku těžké hypoglykemie. Je to jiná molekula s jiným chováním a jeho existence o LR3 nevypovídá nic.",
+      "en": "It is not and never has been the subject of clinical development for humans. Not a single human study of this molecule exists — no phase 1, no safety study.\n\nIt is sold as a laboratory reagent and in that form is legally available. But a buyer is not buying a substance intended for the body; they are buying a cell medium additive.\n\nFor completeness: a registered medicine with natural IGF-1 does exist — used in children with a very rare growth disorder and given under strict supervision because of the risk of severe hypoglycaemia. It is a different molecule with different behaviour, and its existence says nothing about LR3."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeHours": 24,
+    "halfLifeRange": "odhadem 20 až 30 hodin, proti 10 až 20 minutám u přirozeného IGF-1",
+    "halfLifeSource": "estimated",
+    "halfLifeSourceCitation": "Odhad z chování molekuly v laboratorních podmínkách; humánní farmakokinetická studie neexistuje",
+    "halfLifeNote": {
+      "cs": "Rozdíl proti přirozenému IGF-1 je tady zásadní a je celým smyslem úpravy.\n\nPřirozený IGF-1 koluje v krvi navázaný na vazebné bílkoviny. Volného, tedy účinného, je z něj v každém okamžiku jen zlomek a poločas volné frakce se počítá na minuty. Ta vazba není nedokonalost — je to pojistka, díky které tělo uvolňuje růstový signál tam a tehdy, kde je potřeba.\n\nLR3 byl navržen tak, aby se vazebným bílkovinám vyhnul. Nemá tedy žádnou pojistku a působí volně po dobu, kterou lze odhadovat na dvacet a více hodin.\n\nUvedené číslo je právě jen odhad. Humánní farmakokinetická studie s touhle molekulou nikdy neproběhla, protože pro lidi nebyla určena. Z toho plyne, že se nedá spolehlivě říct ani to, jak dlouho po podání trvá riziko poklesu cukru — a to je u této látky ta nejpraktičtější otázka.",
+      "en": "The difference from natural IGF-1 is fundamental here and is the entire point of the modification.\n\nNatural IGF-1 circulates bound to carrier proteins. Only a fraction is free — that is, active — at any moment, and the free fraction's half-life is measured in minutes. That binding is not an imperfection; it is a safeguard by which the body releases the growth signal where and when it is needed.\n\nLR3 was designed to evade the carrier proteins. It therefore has no safeguard and acts freely for a period estimable at twenty hours or more.\n\nThat figure is only an estimate. No human pharmacokinetic study of this molecule was ever run, because it was not meant for humans. It follows that not even how long the risk of a blood sugar drop lasts after a dose can be stated reliably — and that is the most practical question with this substance."
+    },
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje. Jde o bílkovinu o 83 aminokyselinách.",
+      "en": "It does not work by mouth. It is an 83-amino-acid protein."
+    },
+    "metabolism": {
+      "cs": "Rozkládá se štěpením bílkoviny. Bez vazby na nosné bílkoviny se ale z oběhu ztrácí jinou cestou a jinou rychlostí než přirozený IGF-1 — jak přesně, u člověka změřeno nebylo.",
+      "en": "Broken down by protein cleavage. Without carrier protein binding, however, it leaves the circulation by a different route and at a different rate than natural IGF-1 — exactly how has not been measured in humans."
+    }
+  },
+  "evidence": {
+    "grade": "E",
+    "summary": {
+      "cs": "Pro IGF-1 LR3 neexistuje jediná humánní studie. Ani malá, ani špatná, ani stará. Žádná.\n\nCo existuje: práce o účinnosti látky v buněčných kulturách, tedy přesně to, k čemu byla vyrobena. V nádobě s buňkami funguje spolehlivě — podporuje jejich růst a dělení lépe než přirozený IGF-1.\n\nCo se z toho vyvozuje: že totéž udělá se svalovými buňkami v těle. Tenhle krok nikdo neudělal ani u zvířat, natož u lidí.\n\nCo je naopak u lidí doloženo, ale jiným způsobem: souvislost mezi vysokými hladinami vlastního IGF-1 a rizikem nádorů. Rozsáhlá pozorování populací opakovaně ukazují, že lidé s vyšším IGF-1 mají vyšší výskyt nádoru prostaty, prsu a tlustého střeva. Zrcadlově platí, že lidé s vrozeně chybějícím působením IGF-1 nádory prakticky nedostávají.\n\nJe to nezvyklá situace: nejlepší humánní data, která k této molekule máme, se netýkají účinku, ale rizika. Účinek doložený není a riziko ano.",
+      "en": "For IGF-1 LR3 not a single human study exists. Not a small one, not a bad one, not an old one. None.\n\nWhat exists: work on the substance's effectiveness in cell cultures, exactly what it was made for. In a vessel of cells it works reliably — supporting growth and division better than natural IGF-1.\n\nWhat is inferred from that: that it will do the same to muscle cells in a body. Nobody has taken that step even in animals, let alone humans.\n\nWhat is documented in humans, though in a different way: the association between high levels of one's own IGF-1 and cancer risk. Large population studies repeatedly show that people with higher IGF-1 have more prostate, breast and colon cancer. Mirror-image, people congenitally lacking IGF-1 signalling essentially do not get cancer.\n\nIt is an unusual situation: the best human data on this molecule concern not its effect but its risk. The effect is undocumented and the risk is not."
+    },
+    "humanTrialCount": 3,
+    "findings": [
+      {
+        "claim": {
+          "cs": "Vyšší hladiny IGF-1 v krvi se v rozsáhlých populačních sledováních pojí s vyšším rizikem nádoru prostaty, prsu a tlustého střeva.",
+          "en": "Higher blood IGF-1 levels are associated in large population studies with higher risk of prostate, breast and colon cancer."
+        },
+        "species": "human",
+        "studyType": "observational",
+        "outcome": "negative",
+        "citation": "Souhrnné analýzy prospektivních kohortových studií hladin IGF-1 a výskytu nádorů."
+      },
+      {
+        "claim": {
+          "cs": "Lidé s vrozeným chyběním působení růstového hormonu a IGF-1 mají mimořádně nízký výskyt nádorů a cukrovky.",
+          "en": "People with congenital absence of growth hormone and IGF-1 signalling have exceptionally low rates of cancer and diabetes."
+        },
+        "species": "human",
+        "studyType": "observational",
+        "outcome": "mixed",
+        "citation": "Dlouhodobé sledování kohorty s Laronovým syndromem."
+      },
+      {
+        "claim": {
+          "cs": "Podávání přirozeného IGF-1 jako registrovaného léku u dětí s velmi vzácnou poruchou růstu vyžaduje podávání s jídlem a sledování kvůli riziku těžké hypoglykemie.",
+          "en": "Administration of natural IGF-1 as a registered medicine in children with a very rare growth disorder requires dosing with food and monitoring because of the risk of severe hypoglycaemia."
+        },
+        "species": "human",
+        "studyType": "observational",
+        "outcome": "mixed",
+        "citation": "Souhrn údajů o přípravku s mekaserminem."
+      },
+      {
+        "claim": {
+          "cs": "V buněčných kulturách podporuje LR3 růst a dělení buněk účinněji než přirozený IGF-1, protože se neváže na vazebné bílkoviny.",
+          "en": "In cell cultures LR3 supports cell growth and division more effectively than natural IGF-1, because it does not bind carrier proteins."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "positive",
+        "citation": "Práce popisující Long R3 IGF-1 jako přísadu do živných médií."
+      }
+    ],
+    "replicationStatus": "not_replicated"
+  },
+  "risk": {
+    "tier": "R4",
+    "reasons": [
+      {
+        "cs": "IGF-1 je nejsilnější růstový signál v těle. Nerozlišuje, které buňky mají růst — působí na všechny, které mají jeho receptor, včetně těch, které by růst neměly.",
+        "en": "IGF-1 is the body's strongest growth signal. It does not distinguish which cells should grow — it acts on all that carry its receptor, including those that should not."
+      },
+      {
+        "cs": "Souvislost mezi vysokým IGF-1 a rizikem několika častých nádorů je u lidí doložena rozsáhlými pozorováními. To není teoretická obava odvozená z mechanismu — je to změřený vztah.",
+        "en": "The association between high IGF-1 and the risk of several common cancers is documented in humans by large observational studies. This is not a theoretical concern inferred from a mechanism — it is a measured relationship."
+      },
+      {
+        "cs": "Molekula je záměrně zbavená pojistky, kterou tělo u vlastního IGF-1 používá. Vazba na nosné bílkoviny reguluje, kolik hormonu je kdy účinné; LR3 tuhle regulaci obchází.",
+        "en": "The molecule is deliberately stripped of the safeguard the body uses for its own IGF-1. Carrier protein binding regulates how much hormone is active at any time; LR3 bypasses that regulation."
+      },
+      {
+        "cs": "Hrozí těžká hypoglykemie. IGF-1 ve vysokých koncentracích působí i na inzulinový receptor, takže dokáže srazit hladinu cukru — u látky s poločasem v řádu dní bez možnosti to zvrátit.",
+        "en": "Severe hypoglycaemia is a real risk. At high concentrations IGF-1 also acts on the insulin receptor and can drive blood sugar down — with a substance whose half-life is measured in days and no way to reverse it."
+      },
+      {
+        "cs": "Nikdy neproběhla humánní studie. Nejde tedy o látku s nedostatečnými daty, ale o látku bez jakýchkoli dat pro tenhle způsob použití.",
+        "en": "No human study has ever been run. This is therefore not a substance with insufficient data but one with no data at all for this use."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Těžká hypoglykemie s poruchou vědomí",
+        "en": "Severe hypoglycaemia with impaired consciousness"
+      },
+      {
+        "cs": "Zvětšení vnitřních orgánů při dlouhodobém podávání",
+        "en": "Enlargement of internal organs with long-term administration"
+      },
+      {
+        "cs": "Nevratné zvětšení rukou, nohou a rysů obličeje",
+        "en": "Irreversible enlargement of hands, feet and facial features"
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Podpora růstu nepoznaného nádoru je hlavní obava. IGF-1 nejen že podporuje dělení buněk, on také brání jejich zániku — tedy vypíná mechanismus, kterým se tělo poškozených buněk zbavuje.",
+        "en": "Promoting growth of an undetected tumour is the main concern. IGF-1 not only promotes cell division, it also prevents cell death — switching off the mechanism by which the body disposes of damaged cells."
+      },
+      {
+        "cs": "Růst nerozlišuje mezi svalem a jinou tkání. Zvětšení srdečního svalu a vnitřních orgánů je u nadbytku růstových signálů popsané a nejde o kosmetickou záležitost.",
+        "en": "Growth does not distinguish muscle from other tissue. Enlargement of the heart muscle and internal organs is described with excess growth signalling and is not a cosmetic matter."
+      },
+      {
+        "cs": "Reakce na cizí bílkovinu. LR3 není lidská molekula v původní podobě a při opakovaném podávání se proti ní mohou vytvořit protilátky. Co to způsobí, není známo.",
+        "en": "Reaction to a foreign protein. LR3 is not a human molecule in its original form, and repeated administration can raise antibodies against it. What that would cause is unknown."
+      },
+      {
+        "cs": "Prášek určený do buněčného média nemá požadavky na čistotu, jaké se kladou na injekční přípravky pro lidi. Nečistoty, které v nádobě s buňkami nevadí, mohou v těle vyvolat reakci.",
+        "en": "Powder intended for cell medium does not meet the purity requirements set for human injectables. Impurities that do not matter in a vessel of cells can provoke a reaction in a body."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "IGF-1 je růstový faktor, přes který působí většina účinků růstového hormonu. Tvoří se hlavně v játrech a je to on, kdo dává buňkám pokyn růst a dělit se.\n\nZ hlediska svalů dělá dvě věci: podporuje zvětšování stávajících svalových vláken a aktivuje takzvané satelitní buňky, ze kterých mohou vznikat nová jádra ve svalu. Právě druhý účinek je důvodem, proč o něj v kulturistice takový zájem — nabízí něco, co běžný trénink dělá pomalu.\n\nAby to celé bylo pod kontrolou, tělo drží IGF-1 na uzdě vazebnými bílkovinami. Volný, účinný IGF-1 tvoří jen malý zlomek toho, co v krvi koluje, a jeho množství se řídí podle potřeby. Tenhle mechanismus je stejně důležitý jako hormon sám.\n\nLR3 je verze, u které byla tahle uzda odstraněna záměrně — proto vznikl, protože v laboratorní nádobě je regulace na obtíž.\n\nA právě v tom je jádro problému. Signál k růstu a dělení, který nikde nenaráží na regulaci, dostávají všechny buňky s příslušným receptorem. Sval ano. Ale také buňky, které mají poškozenou DNA a měly by zaniknout.",
+    "en": "IGF-1 is the growth factor through which most of growth hormone's effects work. It is made mainly in the liver and it is what tells cells to grow and divide.\n\nFor muscle it does two things: it supports enlargement of existing muscle fibres and activates so-called satellite cells, from which new nuclei can form in muscle. It is the second effect that makes it so sought after in bodybuilding — it offers something ordinary training does slowly.\n\nTo keep all this under control, the body reins IGF-1 in with carrier proteins. Free, active IGF-1 is only a small fraction of what circulates, and its amount is regulated as needed. That mechanism matters as much as the hormone itself.\n\nLR3 is a version from which this rein was deliberately removed — that is why it was created, because in a laboratory vessel regulation is a nuisance.\n\nAnd there lies the core of the problem. A growth and division signal that meets no regulation anywhere reaches every cell carrying the receptor. Muscle, yes. But also cells with damaged DNA that ought to die."
+  },
+  "mechanismSimple": {
+    "cs": "Je to nejsilnější růstový signál v těle, upravený tak, aby ho nešlo přibrzdit. Tělo vlastní IGF-1 drží na uzdě vazebnými bílkovinami — LR3 je navržený, aby jim unikl. Sval roste, ale roste všechno, co má příslušný receptor. Vyroben byl pro buňky v laboratorní nádobě, ne pro lidi.",
+    "en": "It is the body's strongest growth signal, modified so it cannot be reined in. The body keeps its own IGF-1 in check with carrier proteins — LR3 is designed to evade them. Muscle grows, but so does everything carrying the receptor. It was made for cells in a laboratory vessel, not for people."
+  },
+  "claimedUses": [
+    {
+      "cs": "Přírůstek svalové hmoty",
+      "en": "Muscle mass gain"
+    },
+    {
+      "cs": "Rychlejší regenerace po tréninku",
+      "en": "Faster recovery after training"
+    },
+    {
+      "cs": "Zvýšení počtu svalových buněk, ne jen jejich objemu",
+      "en": "Increasing the number of muscle cells, not just their size"
+    },
+    {
+      "cs": "Hojení zranění",
+      "en": "Healing of injuries"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Podpora růstu a dělení buněk v buněčných kulturách",
+      "en": "Support of cell growth and division in cell cultures"
+    },
+    {
+      "cs": "Snížení hladiny cukru v krvi působením na inzulinový receptor",
+      "en": "Lowering of blood sugar through action on the insulin receptor"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "IGF-1 zprostředkovává účinky růstového hormonu, takže je logičtější podávat rovnou jeho.",
+        "en": "IGF-1 mediates growth hormone's effects, so it's more logical to give it directly."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "První část je pravda. Druhá přehlíží, proč tělo pracuje oklikou.\n\nRůstový hormon působí přes IGF-1, ale ne rovnoměrně a ne neomezeně. Množství IGF-1, které se v odpověď vytvoří, je regulované, a to, kolik z něj je volné a účinné, řídí vazebné bílkoviny. Ta oklika je způsob, jak tělo drží růstový signál v mezích.\n\nPodat rovnou IGF-1, a navíc ve formě, která se vazebným bílkovinám vyhne, znamená obejít obě úrovně regulace najednou. Není to zkratka k témuž výsledku, je to jiná situace — taková, jaká v těle nikdy nenastává.\n\nMimochodem: přesně tohle je i důvod, proč jsou sekretagogy růstového hormonu z hlediska rizika mírnější než hormon a hormon mírnější než LR3.",
+        "en": "The first part is true. The second overlooks why the body works by a detour.\n\nGrowth hormone acts through IGF-1, but neither uniformly nor without limit. The amount of IGF-1 produced in response is regulated, and how much of it is free and active is governed by carrier proteins. That detour is how the body keeps the growth signal within bounds.\n\nGiving IGF-1 directly, and in a form that evades the carrier proteins, means bypassing both levels of regulation at once. It is not a shortcut to the same result; it is a different situation — one that never occurs in the body.\n\nIncidentally: this is exactly why growth hormone secretagogues are milder in risk than the hormone, and the hormone milder than LR3."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Riziko rakoviny je jen teoretické, u lidí to nikdo neprokázal.",
+        "en": "The cancer risk is only theoretical; nobody has proven it in humans."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "U většiny látek v tomhle katalogu je obava z nádorů skutečně jen teoretická, odvozená z mechanismu. U IGF-1 to neplatí.\n\nRozsáhlá sledování populací opakovaně ukázala, že lidé s vyššími hladinami IGF-1 v krvi mají vyšší výskyt nádoru prostaty, prsu a tlustého střeva. Nejde o jednu studii, ale o souhrnné analýzy desítek prací a statisíců lidí.\n\nDruhý zdroj přichází z opačné strany. Lidé s vrozenou poruchou, u níž IGF-1 prakticky nepůsobí, nádory téměř nedostávají. Sledování takové skupiny po desítky let patří k nejsilnějším dokladům v celé biologii stárnutí.\n\nCo je pravda: nikdo neprovedl studii, kde by se lidem podával LR3 a sledoval se výskyt nádorů. Taková studie by ale byla neetická právě proto, že se ví, co se čeká.\n\nTvrzení „neprokázáno u lidí\" je tedy technicky správné a věcně zavádějící.",
+        "en": "For most substances in this catalogue the cancer concern really is theoretical, inferred from a mechanism. For IGF-1 that does not hold.\n\nLarge population studies have repeatedly shown that people with higher blood IGF-1 have more prostate, breast and colon cancer. This is not one study but pooled analyses of dozens of papers and hundreds of thousands of people.\n\nA second source comes from the opposite direction. People with a congenital defect in which IGF-1 barely acts almost never get cancer. Following such a group for decades is among the strongest evidence in the whole biology of ageing.\n\nWhat is true: nobody has run a study giving people LR3 and tracking cancer incidence. Such a study would be unethical precisely because what to expect is known.\n\nThe claim \"not proven in humans\" is therefore technically correct and substantively misleading."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Píchá se lokálně do svalu, takže působí jen tam.",
+        "en": "It's injected locally into the muscle, so it only acts there."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Představa cíleného růstu jedné svalové partie po místním podání je v kulturistice rozšířená a mechanismus ji nepodporuje.\n\nLátka se z místa vpichu vstřebá do krve a rozšíří se po těle jako každá jiná. U molekuly s poločasem odhadovaným na desítky hodin je jakýkoli místní účinek dávno přehlušen celkovým.\n\nU přirozeného IGF-1 by ještě šlo argumentovat, že se rychle naváže a zůstane v okolí. LR3 byl ale záměrně upraven tak, aby se nenavázal — právě to z něj dělá látku, která působí všude a dlouho.",
+        "en": "The idea of targeted growth in one muscle group after local injection is widespread in bodybuilding and the mechanism does not support it.\n\nThe substance is absorbed from the injection site into the blood and spreads through the body like any other. With a molecule whose half-life is estimated in tens of hours, any local effect is long since drowned out by the systemic one.\n\nFor natural IGF-1 one could still argue it binds quickly and stays nearby. But LR3 was deliberately modified not to bind — which is exactly what makes it a substance that acts everywhere and for a long time."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Existuje registrovaný lék s IGF-1, takže je to prověřená látka.",
+        "en": "There's a registered IGF-1 medicine, so it's a proven substance."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Registrovaný lék obsahuje přirozený IGF-1, ne LR3. Jsou to dvě různé molekuly s odlišným chováním — jedna se váže na nosné bílkoviny, druhá byla upravena, aby se nevázala.\n\nA způsob, jakým se ten lék používá, je sám o sobě výmluvný. Podává se dětem s velmi vzácnou poruchou, dvakrát denně a vždy s jídlem, protože bez jídla hrozí těžký pokles cukru. Léčba probíhá pod dohledem specialisty s pravidelnými kontrolami.\n\nTakhle vypadá podávání přirozeného IGF-1 v kontrolovaných podmínkách. LR3 působí déle, silněji a bez regulace, podává se bez dohledu a bez měření čehokoli.",
+        "en": "The registered medicine contains natural IGF-1, not LR3. They are two different molecules with different behaviour — one binds carrier proteins, the other was modified not to.\n\nAnd how that medicine is used is telling in itself. It is given to children with a very rare disorder, twice daily and always with food, because without food a severe blood sugar drop is a risk. Treatment runs under specialist supervision with regular checks.\n\nThat is what giving natural IGF-1 looks like under controlled conditions. LR3 acts longer, more strongly and without regulation, is given without supervision and without measuring anything."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "community_practice",
+    "route": [
+      "subcutaneous",
+      "intramuscular"
+    ],
+    "unit": "mcg",
+    "startingDose": "komunitní praxe uvádí 20 až 50 mcg denně",
+    "maintenanceDose": "50 až 100 mcg denně po dobu kúry",
+    "maxReported": "150 mcg denně v anekdotických zprávách",
+    "frequency": "jednou denně, kúra obvykle čtyři týdny",
+    "timing": {
+      "cs": "Komunitní praxe volí podání po tréninku nebo s jídlem obsahujícím sacharidy — druhé opatření má snížit riziko poklesu cukru. To riziko je reálné a opatření samo o sobě rozumné, ale u látky s poločasem v řádu dní nestačí, protože účinek trvá mnohem déle než jedno jídlo.",
+      "en": "Community practice favours dosing after training or with a carbohydrate-containing meal — the latter to reduce the risk of a blood sugar drop. That risk is real and the measure sensible in itself, but with a half-life measured in days it does not suffice, because the effect lasts far longer than one meal."
+    },
+    "foodInteraction": {
+      "cs": "Podání nalačno zvyšuje riziko hypoglykemie. U registrovaného léku s přirozeným IGF-1 je podání s jídlem povinné a je to nejdůležitější bezpečnostní pravidlo celé léčby.",
+      "en": "Dosing while fasted raises the risk of hypoglycaemia. With the registered natural IGF-1 medicine, dosing with food is mandatory and is the single most important safety rule of that treatment."
+    },
+    "notes": {
+      "cs": "Žádné z uvedených čísel nepochází ze studie. Neexistuje humánní farmakokinetická práce, ze které by se dala odvodit ani orientační dávka.\n\nČísla používaná v komunitní praxi vznikla přepočtem z dávek přirozeného IGF-1 s hrubou úpravou na vyšší účinnost LR3. Ten přepočet nemá oporu v měření a nezohledňuje to podstatné: že LR3 nepodléhá regulaci vazebnými bílkovinami, takže vztah mezi dávkou a účinkem je jiný, ne jen posunutý.\n\nPřepočet na stříkačku: vialka 1 mg naředěná 1 ml bakteriostatické vody dá 1 000 mcg/ml, tedy 10 mcg na jeden dílek inzulinové stříkačky U-100. Dávka 50 mcg je pak 5 dílků. Objem je velmi malý a chyba o jeden dílek znamená dvacet procent dávky — což je u téhle látky výrazně horší než u jiných.\n\nA praktická poznámka, která je důležitější než jakékoli číslo: příznaky nízkého cukru — třes, pocení, zmatenost, hlad — je potřeba znát dřív, než se podá první dávka. U látky, která působí dvacet a více hodin, je pokles cukru možný i dlouho po podání a spánkem se dá snadno přehlédnout.",
+      "en": "None of the figures above comes from a study. There is no human pharmacokinetic work from which even an approximate dose could be derived.\n\nThe figures used in community practice arose by converting doses of natural IGF-1 with a rough adjustment for LR3's greater potency. That conversion has no basis in measurement and ignores the essential point: LR3 is not subject to carrier protein regulation, so the dose-effect relationship is different in kind, not merely shifted.\n\nSyringe conversion: a 1 mg vial reconstituted with 1 ml of bacteriostatic water gives 1,000 mcg/ml, i.e. 10 mcg per mark on a U-100 insulin syringe. A 50 mcg dose is then 5 marks. The volume is very small and an error of one mark means twenty percent of the dose — considerably worse here than with other substances.\n\nAnd a practical note more important than any number: the signs of low blood sugar — trembling, sweating, confusion, hunger — need to be known before the first dose is given. With a substance acting twenty hours or more, a sugar drop is possible long after dosing and can easily be slept through."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "komunitní praxe uvádí čtyři týdny",
+    "washout": "obvykle stejně dlouhá pauza",
+    "notes": {
+      "cs": "Krátké kúry se odůvodňují obavou z trvale zvýšeného růstového signálu a jsou v tomhle případě rozumnější než souvislé podávání — jen ne z důvodu, který se obvykle uvádí.\n\nBěžné odůvodnění zní, že delší podávání otupí receptor. Skutečný důvod je jiný a vážnější: čím delší je expozice nejsilnějšímu růstovému signálu v těle, tím větší je riziko, které se nedá měřit ani pozorovat, dokud se neprojeví.\n\nPauza navíc u téhle látky trvá déle, než se zdá. Poločas odhadovaný na dvacet a více hodin znamená, že po posledním podání látka v těle ještě několik dní působí.",
+      "en": "Short courses are justified by concern over a persistently raised growth signal and are, in this case, more sensible than continuous use — just not for the reason usually given.\n\nThe common justification is that longer use blunts the receptor. The real reason is different and graver: the longer the exposure to the body's strongest growth signal, the greater a risk that can be neither measured nor observed until it manifests.\n\nA break also lasts longer here than it seems. A half-life estimated at twenty hours or more means the substance keeps acting for several days after the last dose."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      0.1,
+      1
+    ],
+    "diluent": "bakteriostatická voda; část dodavatelů doporučuje kyselý roztok kvůli rozpustnosti",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce nebo v mrazáku, chráněný před světlem. Jde o poměrně velkou bílkovinu, tedy citlivější než krátké peptidy.",
+      "en": "Powder refrigerated or frozen, protected from light. It is a fairly large protein and therefore more delicate than short peptides."
+    },
+    "storageReconstituted": {
+      "cs": "Po naředění vždy v chladničce, netřepat. Údaje o stabilitě naředěného roztoku pro humánní použití neexistují — publikované údaje se týkají použití v buněčných kulturách.",
+      "en": "Always refrigerated after reconstitution, do not shake. No stability data for the reconstituted solution for human use exist — the published figures concern use in cell cultures."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "U téhle látky se do sekce o ředění musí dostat něco, co s technikou nesouvisí: to, co se ředí, je laboratorní chemikálie.\n\nProdukt označený jako Long R3 IGF-1 je určen do buněčného média. Požadavky na čistotu, na obsah bakteriálních zbytků a na to, co ve výrobku smí zůstat, jsou u takového produktu nastavené pro nádobu s buňkami — kde nezáleží na tom, jestli výrobek obsahuje stopy látek, které by v lidském těle vyvolaly zánětlivou reakci.\n\nTechnicky pak platí obvyklá pravidla: voda po stěně, převalovat, netřepat, v chladničce. Část dodavatelů doporučuje kyselý roztok, protože se molekula v neutrální vodě hůř rozpouští — což je samo o sobě připomínka, že jde o produkt s jinými nároky než běžný peptid.\n\nVialky bývají velmi malé, 0,1 nebo 1 mg, takže se pracuje s objemy, kde se snadno chybuje.",
+      "en": "For this substance, something unrelated to technique must appear in the reconstitution section: what is being reconstituted is a laboratory chemical.\n\nA product labelled Long R3 IGF-1 is intended for cell medium. The requirements on purity, on bacterial residues and on what may remain in the product are set for a vessel of cells — where it does not matter whether the product contains traces of substances that would provoke an inflammatory reaction in a human body.\n\nTechnically the usual rules then apply: water down the wall, roll, do not shake, refrigerate. Some suppliers recommend an acidic solution because the molecule dissolves poorly in neutral water — itself a reminder that this is a product with different requirements from an ordinary peptide.\n\nVials tend to be very small, 0.1 or 1 mg, so the volumes worked with are ones where mistakes come easily."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [],
+    "uncommon": [],
+    "serious": [],
+    "frequencyDataSource": "none",
+    "onsetTiming": {
+      "cs": "Anekdotické zprávy zmiňují především příznaky nízkého cukru — hlad, třes, pocení, mlhu v hlavě — v hodinách po podání. Dále bolest kloubů, otoky a brnění prstů. Nic z toho není měřeno a četnost není známa.",
+      "en": "Anecdotal reports mention above all signs of low blood sugar — hunger, trembling, sweating, mental fog — in the hours after dosing. Also joint pain, swelling and tingling fingers. None of this is measured and no frequency is known."
+    },
+    "note": {
+      "cs": "Pro IGF-1 LR3 u lidí neexistuje žádný zdroj frekvencí nežádoucích účinků. Žádná klinická studie, žádná hlášení po uvedení na trh, žádný registr — látka nikdy nebyla určena pro lidi.\n\nPrázdné sloupce tedy neznamenají, že látka nežádoucí účinky nemá. U molekuly, která odstraňuje regulaci nejsilnějšího růstového signálu v těle, je předpoklad nepřítomnosti účinků obzvlášť nepravděpodobný.\n\nJedno srovnání to osvětlí. U registrovaného léku s přirozeným IGF-1, který se podává pod dohledem a s jídlem, jsou nejčastějšími hlášenými problémy právě hypoglykemie, zvětšení mandlí, bolesti hlavy a otoky. LR3 působí déle a silněji a podává se bez dohledu.\n\nA to podstatné nakonec: nejzávažnější riziko téhle látky se neprojeví jako nežádoucí účinek po injekci. Projeví se za roky, jako nádor, u kterého nikdo nebude vědět, odkud se vzal.",
+      "en": "For IGF-1 LR3 in humans there is no source of adverse effect frequencies. No clinical trial, no post-marketing reporting, no registry — the substance was never intended for humans.\n\nThe empty columns therefore do not mean it has no adverse effects. For a molecule that removes the regulation of the body's strongest growth signal, assuming an absence of effects is especially implausible.\n\nOne comparison illuminates this. For the registered natural IGF-1 medicine, given under supervision and with food, the most commonly reported problems are precisely hypoglycaemia, tonsillar enlargement, headaches and swelling. LR3 acts longer and more strongly and is given without supervision.\n\nAnd the essential point last: this substance's gravest risk will not appear as an adverse effect after an injection. It will appear years later, as a tumour nobody will know the origin of."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Nádorové onemocnění, aktivní i v anamnéze",
+        "en": "Cancer, active or in the past"
+      },
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Nedospělý věk",
+        "en": "Minors"
+      },
+      {
+        "cs": "Diabetická retinopatie v pokročilém stadiu",
+        "en": "Advanced diabetic retinopathy"
+      },
+      {
+        "cs": "Cukrovka léčená inzulinem",
+        "en": "Diabetes treated with insulin"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Nádor v rodinné anamnéze",
+        "en": "Family history of cancer"
+      },
+      {
+        "cs": "Onemocnění srdce",
+        "en": "Heart disease"
+      },
+      {
+        "cs": "Sklon k nízkému cukru nebo nepravidelné jídlo",
+        "en": "A tendency to low blood sugar or irregular eating"
+      },
+      {
+        "cs": "Sportovní zátěž pod dopingovou kontrolou",
+        "en": "Competitive sport under anti-doping testing"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Kdokoli s nádorem v anamnéze nebo v rodině",
+          "en": "Anyone with a personal or family history of cancer"
+        },
+        "concern": {
+          "cs": "IGF-1 podporuje dělení buněk a brání jejich zániku. Souvislost vysokých hladin s výskytem nádorů je u lidí doložena rozsáhlými pozorováními. U téhle látky nejde o teoretickou obavu, ale o změřený vztah.",
+          "en": "IGF-1 promotes cell division and prevents cell death. The association of high levels with cancer incidence is documented in humans by large observational studies. With this substance it is not a theoretical concern but a measured relationship."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé s cukrovkou nebo užívající inzulin",
+          "en": "People with diabetes or taking insulin"
+        },
+        "concern": {
+          "cs": "IGF-1 ve vysokých koncentracích působí i na inzulinový receptor. Spolu s inzulinem hrozí těžký pokles cukru a u látky s poločasem v řádu dní se s tím nedá nic dělat.",
+          "en": "At high concentrations IGF-1 also acts on the insulin receptor. Together with insulin a severe blood sugar drop is a risk, and with a half-life measured in days nothing can be done about it."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Mladiství",
+          "en": "Adolescents"
+        },
+        "concern": {
+          "cs": "Podávání nejsilnějšího růstového signálu tělu, které roste samo, je zásah bez jakéhokoli podkladu a s nepředvídatelnými následky pro kostru i vnitřní orgány.",
+          "en": "Giving the strongest growth signal to a body that is already growing is an intervention with no basis whatsoever and unpredictable consequences for both skeleton and internal organs."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Žádná data a zásah do růstových signálů v době vývoje plodu.",
+          "en": "No data, and it interferes with growth signalling during fetal development."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Inzulin",
+        "description": {
+          "cs": "Působení se sčítá na inzulinovém receptoru. Riziko těžké hypoglykemie je zde nejvyšší ze všech kombinací v tomhle katalogu.",
+          "en": "The actions add up at the insulin receptor. The risk of severe hypoglycaemia here is the highest of any combination in this catalogue."
+        },
+        "severity": "high",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Perorální antidiabetika",
+        "description": {
+          "cs": "Zesílení účinku na snížení cukru. Dávky by musely být upraveny, ale u nesledovaného podávání není podle čeho.",
+          "en": "The glucose-lowering effect is amplified. Doses would need adjusting, but with unmonitored use there is nothing to adjust by."
+        },
+        "severity": "high",
+        "evidenceBasis": "theoretical"
+      },
+      {
+        "with": "Růstový hormon",
+        "description": {
+          "cs": "Růstový hormon zvyšuje tvorbu vlastního IGF-1. Kombinace tedy znamená zvýšení růstového signálu ze dvou stran zároveň, včetně zdvojení rizika.",
+          "en": "Growth hormone increases production of one's own IGF-1. The combination therefore raises the growth signal from two directions at once, doubling the risk with it."
+        },
+        "severity": "high",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Třes, pocení, zmatenost nebo silný hlad — příznaky nízkého cukru, které vyžadují okamžitý příjem cukru",
+        "en": "Trembling, sweating, confusion or intense hunger — signs of low blood sugar requiring immediate sugar intake"
+      },
+      {
+        "cs": "Bušení srdce, dušnost nebo otoky",
+        "en": "Palpitations, breathlessness or swelling"
+      },
+      {
+        "cs": "Jakákoli nová bulka nebo rychle rostoucí útvar",
+        "en": "Any new lump or rapidly growing mass"
+      },
+      {
+        "cs": "Zhoršení vidění",
+        "en": "Deterioration of vision"
+      },
+      {
+        "cs": "Trvalé brnění a slabost v rukou",
+        "en": "Persistent tingling and weakness in the hands"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Hladina cukru v krvi — u téhle látky je to jediný ukazatel, který dokáže varovat včas",
+        "en": "Blood glucose — with this substance the only measure capable of warning in time"
+      },
+      {
+        "cs": "IGF-1 v krvi, i když běžné testy modifikovanou molekulu nemusí zachytit správně",
+        "en": "Blood IGF-1, though ordinary assays may not measure the modified molecule correctly"
+      },
+      {
+        "cs": "Preventivní onkologické prohlídky odpovídající věku a rodinné anamnéze",
+        "en": "Cancer screening appropriate to age and family history"
+      },
+      {
+        "cs": "Vyšetření srdce při delším podávání",
+        "en": "Cardiac examination with longer use"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "hgh",
+      "relationship": "avoid",
+      "rationale": {
+        "cs": "Růstový hormon působí z velké části právě tím, že zvyšuje tvorbu IGF-1. Kombinace tedy znamená podávat IGF-1 přímo a zároveň nutit tělo, aby si ho vyrábělo víc.\n\nJe to nejrozšířenější kombinace v kulturistice a zároveň ta, u které se sčítá to nejzávažnější riziko celého katalogu. Ke známým následkům nadbytku růstového hormonu — zvětšení orgánů, zhoršení glukózové tolerance, nevratné změny kostry — se přidává neregulovaný růstový signál z LR3.\n\nA k tomu jedna praktická past: růstový hormon zvyšuje hladinu cukru, LR3 ji snižuje. Výsledek u konkrétního člověka není předvídatelný a hypoglykemie může přijít nečekaně, ve chvíli, kdy se čeká opak.",
+        "en": "Growth hormone acts largely by increasing IGF-1 production. The combination therefore means giving IGF-1 directly while also forcing the body to make more of it.\n\nIt is the most widespread combination in bodybuilding and the one where the gravest risk in this whole catalogue adds up. To the known consequences of growth hormone excess — organ enlargement, worsened glucose tolerance, irreversible skeletal changes — an unregulated growth signal from LR3 is added.\n\nAnd one practical trap: growth hormone raises blood sugar, LR3 lowers it. The result in an individual is unpredictable, and hypoglycaemia can arrive unexpectedly, at a moment when the opposite is expected."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Sečtený růstový signál ze dvou stran, s odpovídajícím nárůstem rizika u nepoznaného nádoru",
+          "en": "Additive growth signalling from two directions, with a corresponding rise in risk with an undetected tumour"
+        },
+        {
+          "cs": "Nepředvídatelný vliv na hladinu cukru — jedna látka ji zvyšuje, druhá snižuje",
+          "en": "Unpredictable effect on blood sugar — one substance raises it, the other lowers it"
+        },
+        {
+          "cs": "Zvětšení srdečního svalu a vnitřních orgánů",
+          "en": "Enlargement of the heart muscle and internal organs"
+        },
+        {
+          "cs": "Nevratné změny tvaru rukou, nohou a obličeje",
+          "en": "Irreversible changes to the shape of hands, feet and face"
+        }
+      ]
+    },
+    {
+      "partnerId": "mk-677",
+      "relationship": "avoid",
+      "rationale": {
+        "cs": "MK-677 zvyšuje výdej vlastního růstového hormonu a s ním i tvorbu IGF-1. Přidat k tomu IGF-1 přímo znamená totéž co u růstového hormonu, jen oklikou.\n\nK tomu se sčítá zhoršení citlivosti na inzulin z MK-677, které je doložené měřením, a působení LR3 na inzulinový receptor. Výsledný vliv na hladinu cukru je nepředvídatelný a u obou látek trvá dlouho.",
+        "en": "MK-677 increases release of one's own growth hormone and with it IGF-1 production. Adding IGF-1 directly amounts to the same as with growth hormone, just by a detour.\n\nOn top of that, MK-677's documented worsening of insulin sensitivity adds to LR3's action on the insulin receptor. The resulting effect on blood sugar is unpredictable, and with both substances it lasts a long time."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Zdvojený růstový signál a s ním spojené riziko",
+          "en": "Doubled growth signalling and the risk that comes with it"
+        },
+        {
+          "cs": "Protichůdný a nepředvídatelný vliv na hladinu cukru",
+          "en": "Opposing and unpredictable effects on blood sugar"
+        },
+        {
+          "cs": "Výrazné zadržování vody a otoky",
+          "en": "Marked water retention and swelling"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "not_for_human_use",
+    "detail": {
+      "cs": "Není a nikdy nebyl léčivem. Prodává se jako reagencie pro laboratorní použití, tedy jako chemikálie do buněčného média.\n\nOznačení „pouze pro výzkumné účely\" tady na rozdíl od jiných látek v katalogu není obcházení předpisů — je to popis skutečného účelu, ke kterému byla látka vyrobena.",
+      "en": "It is not and never was a medicine. It is sold as a laboratory reagent, a chemical for cell medium.\n\nUnlike with other substances in this catalogue, the label \"for research use only\" here is not a way around regulation — it is a description of the actual purpose the substance was made for."
+    },
+    "wadaProhibited": true,
+    "wadaCategory": "S2 — peptidové hormony, růstové faktory a příbuzné látky (zakázáno stále, v soutěži i mimo ni)",
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaný léčivý přípravek s touhle látkou a k humánnímu použití se prodávat nesmí.\n\nProdej jako laboratorní chemikálie legální je — a je to důvod, proč je látka snadno dostupná. Dostupnost tu nemá s posouzením bezpečnosti nic společného.\n\nPro sportovce platí zákaz stále, tedy i mimo soutěž.",
+      "en": "No medicinal product containing this substance is registered in Czechia or the European Union, and it may not be sold for human use.\n\nSale as a laboratory chemical is legal — which is why the substance is easily available. That availability has nothing to do with any safety assessment.\n\nFor athletes the ban applies at all times, including out of competition."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 356,
+    "glyph": "muscle"
+  },
+  "sources": [
+    {
+      "title": "Insulin-like growth factor 1 and cancer risk — pooled analysis of prospective studies",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=IGF-1+cancer+risk+pooled+analysis+prospective",
+      "type": "pubmed"
+    },
+    {
+      "title": "Growth hormone receptor deficiency and cancer — Laron syndrome cohort",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Laron+syndrome+cancer+diabetes+cohort",
+      "type": "pubmed"
+    },
+    {
+      "title": "Přehled publikací k IGF-1 na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=insulin-like+growth+factor+1",
+      "type": "pubmed"
+    },
+    {
+      "title": "WADA — seznam zakázaných látek",
+      "url": "https://www.wada-ama.org/en/prohibited-list",
+      "type": "regulatory"
+    }
+  ],
+  "lastVerified": "2026-08-24",
+  "contentComplete": true
+}

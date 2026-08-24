@@ -1,0 +1,524 @@
+{
+  "id": "kpv",
+  "name": "KPV",
+  "aliases": [
+    "lysin-prolin-valin",
+    "alfa-MSH(11-13)",
+    "tripeptid KPV"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "natural_peptide",
+  "classNote": {
+    "cs": "Tripeptid tvořený třemi aminokyselinami — je to poslední úsek hormonu alfa-MSH, tedy téže molekuly, ze které vychází melanotan.\n\nZ původního hormonu ale zbylo právě to, co nemá nic společného s pigmentací. KPV nedokáže obsadit receptor, který způsobuje tmavnutí kůže; zůstala mu jen protizánětlivá část působení. To je rozdíl, který stojí za zdůraznění: příbuznost s melanotanem je chemická, ne funkční.",
+    "en": "A tripeptide of three amino acids — the final stretch of the hormone alpha-MSH, the same molecule melanotan derives from.\n\nBut what remains of the original hormone is precisely the part with nothing to do with pigmentation. KPV cannot occupy the receptor that causes skin darkening; only the anti-inflammatory part of the action remains. That difference is worth emphasising: the kinship with melanotan is chemical, not functional."
+  },
+  "sequence": "KPV",
+  "aminoAcidCount": 3,
+  "molecularWeight": 342.4,
+  "categories": [
+    "immune",
+    "repair"
+  ],
+  "primaryCategory": "immune",
+  "history": {
+    "discoveredYear": 1990,
+    "discoveredBy": "výzkum protizánětlivého působení alfa-MSH",
+    "originalPurpose": {
+      "cs": "Vznikl při hledání odpovědi na otázku, která část hormonu alfa-MSH je odpovědná za jeho protizánětlivé působení. Ukázalo se, že stačí poslední tři aminokyseliny — a to byl praktický objev, protože krátký peptid je levný, stabilní a snadno se s ním pracuje.",
+      "en": "It arose from asking which part of the hormone alpha-MSH is responsible for its anti-inflammatory action. Three amino acids at the end turned out to suffice — a practical discovery, because a short peptide is cheap, stable and easy to work with."
+    },
+    "milestones": [
+      {
+        "year": 1990,
+        "event": {
+          "cs": "Popsáno, že tripeptid si zachovává protizánětlivé působení celého hormonu, ale bez jeho vlivu na pigmentaci.",
+          "en": "It was described that the tripeptide retains the whole hormone's anti-inflammatory action but without its effect on pigmentation."
+        }
+      },
+      {
+        "year": 2010,
+        "event": {
+          "cs": "Zvířecí modely zánětlivého onemocnění střev ukázaly zmírnění zánětu po podání. Zajímavé bylo, že fungovalo i podání ústy — u peptidů neobvyklé.",
+          "en": "Animal models of inflammatory bowel disease showed reduced inflammation after administration. Notably, oral administration worked too — unusual for a peptide."
+        }
+      },
+      {
+        "year": 2014,
+        "event": {
+          "cs": "Práce s nosiči, které měly peptid dopravit přímo do zanícené střevní sliznice. Šlo o pokus posunout ho k použitelnému léku.",
+          "en": "Work on carriers to deliver the peptide directly to inflamed intestinal lining. It was an attempt to move it towards a usable medicine."
+        }
+      },
+      {
+        "year": 2020,
+        "event": {
+          "cs": "Objevuje se na šedém trhu, hlavně jako prostředek na střevní potíže a na záněty kůže. Klinický vývoj přitom nikdy nezačal.",
+          "en": "It appears on the grey market, mainly as a remedy for gut problems and skin inflammation. Clinical development, meanwhile, never began."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Předmětem akademického výzkumu na zvířatech, bez klinického vývoje. Není nikde registrovaný a nikdy neproběhla humánní studie.\n\nZajímavá je otázka, proč ne. Peptid je levný a nepatentovatelný v původní podobě, což pro farmaceutickou firmu znamená, že se rozsáhlá klinická studie nevyplatí. To je běžný důvod, proč slibné jednoduché molekuly zůstávají neotestované — a je dobré ho odlišit od situace, kdy látka testy neprošla.",
+      "en": "A subject of academic animal research, with no clinical development. It is registered nowhere and no human study has ever been run.\n\nThe question of why not is interesting. The peptide is cheap and unpatentable in its original form, which for a pharmaceutical company means a large clinical trial does not pay. That is a common reason promising simple molecules stay untested — and it is worth distinguishing from a substance having failed its tests."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeSource": "animal_pk_study",
+    "halfLifeRange": "u hlodavců řádově desítky minut",
+    "halfLifeSourceCitation": "Farmakokinetické práce na hlodavcích",
+    "halfLifeNote": {
+      "cs": "Humánní farmakokinetická studie neexistuje. U hlodavců se peptid z krve ztrácí během desítek minut, což je u tripeptidu očekávané.\n\nJedna vlastnost ho ale odlišuje od většiny peptidů v katalogu: prolin uprostřed řetězce brání štěpení peptidázami natolik, že látka přežije i průchod trávicím traktem. Zvířecí práce s podáním ústy proto ukazovaly účinek — což je u peptidů výjimka, ne pravidlo.\n\nPro použití u střevního zánětu je to zvlášť příhodné: peptid nemusí do krve, protože cílem je sama střevní sliznice. Tvrzení, že KPV podaný ústy působí na střevo, tedy má na rozdíl od podobných tvrzení u jiných peptidů podklad — byť zvířecí.",
+      "en": "No human pharmacokinetic study exists. In rodents the peptide leaves the blood within tens of minutes, as expected for a tripeptide.\n\nOne property sets it apart from most peptides in this catalogue: the proline in the middle of the chain resists peptidase cleavage enough for the substance to survive passage through the digestive tract. Animal work with oral administration therefore showed an effect — an exception among peptides, not the rule.\n\nFor use in gut inflammation that is particularly convenient: the peptide need not reach the blood at all, because the target is the intestinal lining itself. So the claim that oral KPV acts on the gut does, unlike similar claims for other peptides, have a basis — albeit an animal one."
+    },
+    "oralBioavailability": {
+      "cs": "Na rozdíl od většiny peptidů v katalogu má podání ústy oporu ve zvířecích pracích. Nejde o to, že by se peptid dobře vstřebával do krve — spíš o to, že přežije natolik, aby dosáhl střevní sliznice, která je u střevního zánětu cílem.\n\nPro účinky mimo střevo, například na kůži nebo na klouby, tenhle argument neplatí.",
+      "en": "Unlike most peptides in this catalogue, oral administration has support in animal work. It is not that the peptide is well absorbed into the blood — rather that it survives enough to reach the intestinal lining, which in gut inflammation is the target.\n\nFor effects outside the gut, on skin or joints say, this argument does not hold."
+    },
+    "routeSpecific": [
+      {
+        "route": "oral",
+        "bioavailability": "peptid přežívá v trávicím traktu natolik, aby dosáhl střevní sliznice; podíl vstřebaný do krve je nízký"
+      },
+      {
+        "route": "topical",
+        "bioavailability": "malá molekula proniká kůží lépe než větší peptidy; údaje u člověka chybí"
+      }
+    ],
+    "metabolism": {
+      "cs": "Rozkládá se na jednotlivé aminokyseliny. Prolin uprostřed řetězce rozklad zpomaluje.",
+      "en": "Broken down into individual amino acids. The proline in the middle of the chain slows that breakdown."
+    }
+  },
+  "evidence": {
+    "grade": "D",
+    "summary": {
+      "cs": "Veškerá data o KPV pocházejí ze zvířat a z buněčných kultur. Humánní studie neproběhla žádná — ani malá, ani otevřená.\n\nCo je doloženo: v modelech zánětlivého onemocnění střev u myší podávání zmírňuje zánět, a to i při podání ústy. V buněčných kulturách peptid tlumí zánětlivou signalizaci přes dráhu, která je ústřední pro většinu zánětlivých onemocnění. Účinek je opakovaně potvrzený a mechanisticky srozumitelný.\n\nCo doloženo není: jakýkoli účinek u člověka. Ani u střevního zánětu, ani u kožních potíží, ani u čehokoli jiného.\n\nStojí za to být férový v tom, proč data chybí. Nejde o látku, která by v testech propadla — testy prostě neproběhly. Krátký nepatentovatelný peptid nemá kdo zaplatit klinickou studii za stovky milionů. To ale neznamená, že by fungoval; znamená to jen, že se to neví.\n\nA jedna věc mluví ve prospěch opatrnosti: zvířecí modely střevního zánětu jsou notoricky nespolehlivé. Řada látek, které v nich fungovaly, u lidí selhala.",
+      "en": "All data on KPV come from animals and cell cultures. No human study has been run — not a small one, not an open-label one.\n\nDocumented: in mouse models of inflammatory bowel disease, administration reduces inflammation, including when given orally. In cell cultures the peptide dampens inflammatory signalling through a pathway central to most inflammatory diseases. The effect is repeatedly confirmed and mechanistically comprehensible.\n\nNot documented: any effect in a human. Not in gut inflammation, not in skin problems, not in anything else.\n\nIt is worth being fair about why the data are missing. This is not a substance that failed its tests — the tests simply never happened. Nobody will pay hundreds of millions for a clinical trial of a short unpatentable peptide. That does not mean it works, though; it only means nobody knows.\n\nAnd one thing argues for caution: animal models of gut inflammation are notoriously unreliable. Many substances that worked in them failed in humans."
+    },
+    "humanTrialCount": 0,
+    "findings": [
+      {
+        "claim": {
+          "cs": "U myší se zánětlivým onemocněním střev zmírnilo podávání zánět sliznice a zlepšilo klinické ukazatele.",
+          "en": "In mice with inflammatory bowel disease, administration reduced mucosal inflammation and improved clinical measures."
+        },
+        "species": "mouse",
+        "studyType": "animal",
+        "outcome": "positive",
+        "citation": "Zvířecí modely kolitidy s podáváním KPV."
+      },
+      {
+        "claim": {
+          "cs": "Podání ústy bylo u myší účinné, což je u peptidů neobvyklé — tripeptid s prolinem přežije trávicí trakt.",
+          "en": "Oral administration was effective in mice, unusual for a peptide — a proline-containing tripeptide survives the digestive tract."
+        },
+        "species": "mouse",
+        "studyType": "animal",
+        "outcome": "positive",
+        "citation": "Práce s perorálním podáním KPV u experimentální kolitidy."
+      },
+      {
+        "claim": {
+          "cs": "V buněčných kulturách tlumí KPV zánětlivou signalizaci přes dráhu NF-kappaB a snižuje tvorbu zánětlivých působků.",
+          "en": "In cell cultures KPV dampens inflammatory signalling through the NF-kappaB pathway and reduces production of inflammatory mediators."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "positive",
+        "citation": "Mechanistické práce k protizánětlivému působení KPV."
+      },
+      {
+        "claim": {
+          "cs": "Na rozdíl od celého hormonu alfa-MSH nevyvolává KPV pigmentační odpověď, protože nedokáže obsadit příslušný receptor.",
+          "en": "Unlike the whole alpha-MSH hormone, KPV produces no pigmentation response, because it cannot occupy the relevant receptor."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "positive",
+        "citation": "Srovnávací práce k působení fragmentů alfa-MSH."
+      },
+      {
+        "claim": {
+          "cs": "V modelech kožního zánětu zmírnilo lokální podání zánětlivé projevy.",
+          "en": "In skin inflammation models, topical administration reduced inflammatory signs."
+        },
+        "species": "mouse",
+        "studyType": "animal",
+        "outcome": "positive",
+        "citation": "Zvířecí modely kožního zánětu s lokálním podáním KPV."
+      }
+    ],
+    "replicationStatus": "independently_replicated"
+  },
+  "risk": {
+    "tier": "R3",
+    "reasons": [
+      {
+        "cs": "Pro podávání KPV lidem neexistují žádná bezpečnostní data. Ani z jednorázového podání, ani krátkodobá.",
+        "en": "For giving KPV to humans there are no safety data at all. Not from a single dose, not short-term."
+      },
+      {
+        "cs": "Zvířecí práce popisují dobrou snášenlivost a peptid je krátký, tedy pravděpodobně málo imunogenní. To jsou příznivé okolnosti, ne doklad bezpečnosti.",
+        "en": "Animal work describes good tolerability, and the peptide is short and therefore likely of low immunogenicity. These are favourable circumstances, not evidence of safety."
+      },
+      {
+        "cs": "Tlumení zánětu je zásah do obrany. Zánět je nepříjemný, ale je to způsob, jak se tělo brání infekci a jak řeší poškození.",
+        "en": "Dampening inflammation is an intervention in defence. Inflammation is unpleasant, but it is how the body fights infection and resolves damage."
+      },
+      {
+        "cs": "Střevní potíže, kvůli kterým se KPV nejčastěji kupuje, mívají příčinu, kterou je potřeba najít. Zakrytí příznaku znamená odklad.",
+        "en": "The gut problems KPV is most often bought for usually have a cause that needs finding. Masking a symptom means delay."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Žádné závažné příhody u lidí nejsou zaznamenány — protože podávání u lidí nikdo nesleduje.",
+        "en": "No serious events in humans are recorded — because nobody monitors human use."
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Dlouhodobé tlumení zánětlivé odpovědi může teoreticky zhoršit schopnost zvládat infekce. U léků tlumících zánět je to doložený a sledovaný problém; u KPV nikdo nezkoumal, jestli je jeho působení dost silné na to, aby k tomu došlo.",
+        "en": "Long-term dampening of the inflammatory response could in theory impair the ability to handle infections. With anti-inflammatory drugs this is a documented and monitored problem; for KPV nobody has examined whether its action is strong enough to cause it."
+      },
+      {
+        "cs": "Střevní příznaky bývají prvním projevem onemocnění, která vyžadují diagnózu — zánětlivého onemocnění střev, celiakie, v pozdějším věku i nádoru. Podávání protizánětlivé látky bez vyšetření může průběh zamlžit.",
+        "en": "Gut symptoms are often the first sign of conditions requiring diagnosis — inflammatory bowel disease, coeliac disease, and at a later age cancer. Taking an anti-inflammatory substance without investigation can obscure the picture."
+      },
+      {
+        "cs": "U zánětlivého onemocnění střev existuje účinná léčba, jejíž odklad má následky. Nezvládnutý zánět poškozuje střevo trvale.",
+        "en": "For inflammatory bowel disease effective treatment exists, and delaying it has consequences. Uncontrolled inflammation damages the bowel permanently."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Zánětlivá odpověď se v buňce spouští přes dráhu, které se říká NF-kappaB. Je to jakýsi hlavní vypínač: když se zapne, buňka začne vyrábět zánětlivé působky, které přivolají imunitní buňky a rozjedou celý děj.\n\nKPV tenhle vypínač tlumí. Nezasahuje do jedné konkrétní zánětlivé látky, ale do místa, kde se o zánětu rozhoduje. Proto je jeho popisované působení široké — snižuje najednou několik zánětlivých působků.\n\nZajímavý je jeho původ. Alfa-MSH, hormon, ze kterého pochází, má dvě oddělitelné role: řídí tvorbu pigmentu a tlumí zánět. KPV je ta část, která zbyla po odstranění první role — nedokáže obsadit receptor odpovědný za tmavnutí kůže.\n\nJe to zrcadlový případ PT-141. Ten vznikl z melanotanu odstraněním pigmentace a ponecháním účinku na vzrušení; KPV vznikl odstraněním pigmentace a ponecháním protizánětlivého působení. Tři látky z jednoho hormonu, každá s jinou částí jeho působení.\n\nA pro střevo je podstatné ještě něco. Peptid nemusí do krve — cílem je sliznice, ke které se dostane přímo. To je důvod, proč zvířecí práce s podáním ústy fungovaly.",
+    "en": "The inflammatory response is triggered in a cell through a pathway called NF-kappaB. It is a kind of master switch: when it turns on, the cell starts producing inflammatory mediators that summon immune cells and set the whole process going.\n\nKPV dampens that switch. It does not target one particular inflammatory substance but the place where inflammation is decided. Hence the breadth of its described action — it lowers several inflammatory mediators at once.\n\nIts origin is interesting. Alpha-MSH, the hormone it comes from, has two separable roles: governing pigment production and dampening inflammation. KPV is the part left after removing the first — it cannot occupy the receptor responsible for skin darkening.\n\nIt is the mirror case of PT-141. That arose from melanotan by removing pigmentation and keeping the arousal effect; KPV arose by removing pigmentation and keeping the anti-inflammatory action. Three substances from one hormone, each with a different part of its action.\n\nAnd for the gut one more thing matters. The peptide need not reach the blood — the target is the lining, which it reaches directly. That is why the animal work with oral administration succeeded."
+  },
+  "mechanismSimple": {
+    "cs": "Tlumí hlavní vypínač zánětu v buňce, takže nesnižuje jednu zánětlivou látku, ale několik najednou. Pochází ze stejného hormonu jako melanotan, ale zbyla mu jen protizánětlivá část — kůži netmaví. Funguje to u myší; u lidí to nikdo nezkoušel.",
+    "en": "It dampens the cell's master switch for inflammation, so it lowers not one inflammatory substance but several at once. It comes from the same hormone as melanotan, but only the anti-inflammatory part remains — it does not darken skin. It works in mice; nobody has tried it in humans."
+  },
+  "claimedUses": [
+    {
+      "cs": "Zánětlivé onemocnění střev a střevní potíže",
+      "en": "Inflammatory bowel disease and gut problems"
+    },
+    {
+      "cs": "Zánětlivá onemocnění kůže — ekzém, akné, lupénka",
+      "en": "Inflammatory skin conditions — eczema, acne, psoriasis"
+    },
+    {
+      "cs": "Propustné střevo",
+      "en": "Leaky gut"
+    },
+    {
+      "cs": "Hojení ran",
+      "en": "Wound healing"
+    },
+    {
+      "cs": "Snížení celkového zánětu v těle",
+      "en": "Reducing overall inflammation in the body"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Zmírnění zánětu střevní sliznice u myší",
+      "en": "Reduced intestinal inflammation in mice"
+    },
+    {
+      "cs": "Tlumení zánětlivé signalizace v buněčných kulturách",
+      "en": "Dampening of inflammatory signalling in cell cultures"
+    },
+    {
+      "cs": "Zmírnění kožního zánětu u zvířecích modelů",
+      "en": "Reduced skin inflammation in animal models"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Je to přirozený protizánětlivý peptid, takže bezpečnější než léky na zánět.",
+        "en": "It's a natural anti-inflammatory peptide, so safer than anti-inflammatory drugs."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Srovnání vychází ve prospěch KPV jen proto, že o něm nic nevíme. Protizánětlivé léky mají popsané nežádoucí účinky, protože je někdo měřil na tisících lidí; u KPV nikdo neměřil nic.\n\nJe pravda, že tripeptid složený z běžných aminokyselin je nepravděpodobným kandidátem na těžkou toxicitu. Ale mechanismus, kterým má působit — tlumení hlavního zánětlivého vypínače — je stejný, na kterém stojí i některé silné protizánětlivé léky. Kdyby látka fungovala dost dobře na to, aby pomohla, působila by dost silně na to, aby mohla uškodit.\n\nMírnější účinek a mírnější rizika jdou obvykle ruku v ruce.",
+        "en": "The comparison favours KPV only because nothing is known about it. Anti-inflammatory drugs have described adverse effects because someone measured them in thousands of people; for KPV nobody measured anything.\n\nIt is true that a tripeptide of ordinary amino acids is an unlikely candidate for severe toxicity. But the mechanism by which it should act — dampening the master inflammatory switch — is the same one some potent anti-inflammatory drugs rest on. If the substance worked well enough to help, it would act strongly enough to be able to harm.\n\nA gentler effect and gentler risks usually go together."
+      }
+    },
+    {
+      "claim": {
+        "cs": "U peptidů podání ústy nefunguje, ale u KPV ano.",
+        "en": "Oral administration doesn't work for peptides, but it does for KPV."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Tady je výjimka, která má podklad — což je u peptidů vzácné a stojí za to to říct.\n\nTripeptid s prolinem uprostřed je vůči trávicím enzymům odolnější než delší peptidy a zvířecí práce s podáním ústy skutečně účinek u střevního zánětu ukazovaly. Podstatné je, proč: peptid se nemusí dostat do krve, protože cílem je sama střevní sliznice, kterou při průchodu míjí.\n\nZ toho ale plyne i mez tohoto argumentu. Pro účinek na kůži, klouby nebo na cokoli mimo trávicí trakt by se peptid do krve dostat musel, a tam už podklad chybí.\n\nSprávné znění tedy zní: u střevních potíží podání ústy podklad má, u ostatních použití ne.",
+        "en": "Here is an exception with a basis — rare among peptides and worth stating.\n\nA tripeptide with a proline in the middle resists digestive enzymes better than longer peptides, and animal work with oral administration really did show an effect in gut inflammation. What matters is why: the peptide need not reach the blood, because the target is the intestinal lining it passes on its way through.\n\nBut the limit of the argument follows from the same fact. For an effect on skin, joints or anything outside the digestive tract the peptide would have to reach the blood, and there the basis is missing.\n\nThe accurate wording is therefore: for gut problems oral use has a basis, for other uses it does not."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Když nemá žádné hlášené nežádoucí účinky, je bezpečné to zkusit.",
+        "en": "Since it has no reported side effects, it's safe to try."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Nejsou žádná hlášení, protože není kdo by je sbíral. To je u všech látek z šedého trhu stejné a u KPV to platí bez výjimky.\n\nU střevních potíží je ale ještě jedno riziko, které s bezpečností látky nesouvisí vůbec. Vytrvalé střevní příznaky — průjem, krev ve stolici, hubnutí, bolesti — mohou být první projev onemocnění, které potřebuje diagnózu a léčbu. Zánětlivé onemocnění střev se dá dobře léčit, ale nezvládnutý zánět poškozuje střevo trvale.\n\nČas strávený zkoušením látky bez doloženého účinku je v takové situaci to nejdražší, co se dá ztratit.",
+        "en": "There are no reports because there is nobody to collect them. That is the same for all grey-market substances and holds for KPV without exception.\n\nWith gut problems there is one further risk that has nothing to do with the substance's safety. Persistent gut symptoms — diarrhoea, blood in the stool, weight loss, pain — can be the first sign of a condition needing diagnosis and treatment. Inflammatory bowel disease is very treatable, but uncontrolled inflammation damages the bowel permanently.\n\nTime spent trying a substance of undocumented effect is, in that situation, the most expensive thing to lose."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "animal_extrapolation",
+    "route": [
+      "subcutaneous",
+      "oral",
+      "topical"
+    ],
+    "unit": "mg",
+    "startingDose": "komunitní praxe uvádí 200 až 500 mcg podkožně, nebo 500 mcg až 1 mg ústy",
+    "maintenanceDose": "500 mcg denně po dobu kúry",
+    "maxReported": "1 mg denně",
+    "frequency": "jednou denně, kúra obvykle čtyři týdny",
+    "timing": {
+      "cs": "Při podání ústy se v komunitní praxi volí nalačno, aby peptid dorazil do střeva bez potravy. Doložené to není, ale úvaha odpovídá tomu, jak se látka má chovat.",
+      "en": "For oral use, community practice favours a fasted state so the peptide reaches the gut without food. This is not documented, but the reasoning matches how the substance is supposed to behave."
+    },
+    "notes": {
+      "cs": "Žádné z uvedených čísel nepochází z humánní studie, protože žádná neexistuje. Vznikla přepočtem z dávek použitých u myší.\n\nU cesty podání je ale rozdíl, který stojí za pozornost a který u jiných peptidů neplatí. Pro střevní potíže má podání ústy zvířecí podklad — peptid se dostane ke sliznici, aniž by musel do krve. Pro potíže mimo trávicí trakt takový podklad chybí a podkožní podání je odhad.\n\nPřepočet pro podkožní podání: vialka 10 mg naředěná 2 ml bakteriostatické vody dá 5 mg/ml, tedy 0,05 mg na jeden dílek inzulinové stříkačky U-100. Dávka 500 mcg je pak 10 dílků.\n\nPro podání ústy se prášek rozpouští ve vodě a pije. Tady se často zapomíná, že prášek určený k injekčnímu podání je balen jako sterilní, ale ne jako potravina — a že kupující nemá, jak ověřit, co v něm je.\n\nA jedna praktická poznámka, která je u střevních potíží užitečnější než dávka: pokud jsou v obraze krev ve stolici, hubnutí, noční průjmy nebo horečka, patří to k lékaři, a to bez odkladu.",
+      "en": "None of the figures above comes from a human study, because none exists. They arose by converting doses used in mice.\n\nThe route, though, involves a distinction worth noting that does not apply to other peptides. For gut problems, oral administration has an animal basis — the peptide reaches the lining without needing to enter the blood. For problems outside the digestive tract that basis is absent, and subcutaneous dosing is guesswork.\n\nConversion for subcutaneous use: a 10 mg vial reconstituted with 2 ml of bacteriostatic water gives 5 mg/ml, i.e. 0.05 mg per mark on a U-100 insulin syringe. A 500 mcg dose is then 10 marks.\n\nFor oral use the powder is dissolved in water and drunk. It is often forgotten here that powder meant for injection is packaged as sterile but not as food — and that a buyer has no way to verify what is in it.\n\nAnd a practical note more useful than any dose where gut problems are concerned: if blood in the stool, weight loss, night-time diarrhoea or fever are in the picture, that belongs with a doctor, without delay."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "komunitní praxe uvádí čtyři až osm týdnů",
+    "washout": "několik týdnů mezi kúrami",
+    "notes": {
+      "cs": "Schémata kúr pocházejí z komunitní praxe a nemají oporu v datech.\n\nU protizánětlivé látky má pauza ale jeden věcný smysl: umožní zjistit, jestli potíže ustoupily, nebo jestli je látka jen tlumila. U střevních obtíží je to podstatný rozdíl — a v případě, že se po vysazení vrátí, je to informace, se kterou je namístě jít k lékaři.",
+      "en": "Course schemes come from community practice and have no basis in data.\n\nWith an anti-inflammatory substance a break does have one real purpose: it reveals whether the problem has resolved or was merely being suppressed. With gut complaints that is an important distinction — and if they return after stopping, that is information worth taking to a doctor."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      5,
+      10
+    ],
+    "diluent": "bakteriostatická voda pro injekční podání; pro podání ústy se prášek rozpouští ve vodě",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce, chráněný před světlem. Tripeptid je v suchém stavu poměrně stabilní.",
+      "en": "Powder in the refrigerator, protected from light. A tripeptide is fairly stable in the dry state."
+    },
+    "storageReconstituted": {
+      "cs": "Naředěný roztok v chladničce. Údaje o stabilitě publikované nejsou; krátké peptidy bývají v roztoku stabilnější než velké bílkoviny.",
+      "en": "The reconstituted solution refrigerated. No stability data are published; short peptides tend to be more stable in solution than large proteins."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Postup je stejný jako u ostatních peptidů: voda po stěně vialky, převalovat mezi prsty, netřepat.\n\nU KPV je navíc obvyklé podání ústy, kde se prášek rozpouští ve vodě a vypije. Bakteriostatická voda se pro tenhle účel nehodí — pro pití není určena a konzervant v ní k tomu není zamýšlen. Pro perorální podání se používá běžná pitná voda a připravuje se čerstvě.\n\nStejně jako u ostatních krátkých a levných peptidů platí, že se obsah vialky nedá ověřit. U KPV to nemá ani nepřímé vodítko: látka nemá barvu, nemá okamžitý účinek a nemá měřitelný ukazatel.",
+      "en": "The procedure is the same as for other peptides: water down the vial wall, roll between the fingers, do not shake.\n\nWith KPV oral use is also common, where the powder is dissolved in water and drunk. Bacteriostatic water is unsuitable for that — it is not intended for drinking and its preservative was not meant for it. For oral use ordinary drinking water is used and prepared fresh.\n\nAs with other short, cheap peptides, the vial's contents cannot be verified. For KPV there is not even an indirect clue: the substance has no colour, no immediate effect and no measurable marker."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [],
+    "uncommon": [],
+    "serious": [],
+    "frequencyDataSource": "none",
+    "onsetTiming": {
+      "cs": "Anekdotické zprávy zmiňují reakci v místě vpichu a u podání ústy občasné nadýmání. Nic z toho není ověřeno a četnost není známa.",
+      "en": "Anecdotal reports mention injection site reactions and, with oral use, occasional bloating. None of this is verified and no frequency is known."
+    },
+    "note": {
+      "cs": "Pro KPV u lidí neexistuje žádný zdroj frekvencí nežádoucích účinků — žádné klinické studie, žádná hlášení, žádný registr.\n\nZvířecí práce popisují dobrou snášenlivost i při vyšších dávkách a krátký peptid z běžných aminokyselin je nepravděpodobným kandidátem na výraznou toxicitu. To jsou příznivé okolnosti, ne data.\n\nPrázdné sloupce tedy znamenají, že nikdo nic neměřil. U protizánětlivé látky je přitom nejzajímavější otázka právě ta, kterou by měření zodpovědělo: jestli tlumení zánětu není natolik silné, aby zhoršilo schopnost zvládat infekce.",
+      "en": "For KPV in humans there is no source of adverse effect frequencies — no clinical trials, no reporting, no registry.\n\nAnimal work describes good tolerability even at higher doses, and a short peptide of ordinary amino acids is an unlikely candidate for marked toxicity. These are favourable circumstances, not data.\n\nThe empty columns therefore mean nobody measured anything. And for an anti-inflammatory substance the most interesting question is precisely the one measurement would answer: whether the dampening of inflammation is strong enough to impair the ability to handle infections."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Probíhající infekce",
+        "en": "Ongoing infection"
+      },
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Nediagnostikované střevní potíže",
+        "en": "Undiagnosed gut symptoms"
+      },
+      {
+        "cs": "Léčba tlumící imunitu",
+        "en": "Immunosuppressive treatment"
+      },
+      {
+        "cs": "Zánětlivé onemocnění střev v aktivní fázi bez lékařského dohledu",
+        "en": "Active inflammatory bowel disease without medical supervision"
+      },
+      {
+        "cs": "Sklon k opakovaným infekcím",
+        "en": "A tendency to recurrent infections"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Lidé s nediagnostikovanými střevními potížemi",
+          "en": "People with undiagnosed gut symptoms"
+        },
+        "concern": {
+          "cs": "Vytrvalé střevní příznaky mohou být prvním projevem onemocnění vyžadujícího diagnózu — zánětlivého onemocnění střev, celiakie, ve vyšším věku i nádoru. Tlumení příznaku bez vyšetření znamená odklad, který u těchto onemocnění není bez následků.",
+          "en": "Persistent gut symptoms can be the first sign of a condition requiring diagnosis — inflammatory bowel disease, coeliac disease, and at a later age cancer. Suppressing a symptom without investigation means a delay that, with these conditions, is not without consequence."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé s aktivním zánětlivým onemocněním střev",
+          "en": "People with active inflammatory bowel disease"
+        },
+        "concern": {
+          "cs": "Pro tohle onemocnění existuje léčba s doloženou účinností. Nahrazovat ji nebo odkládat kvůli látce bez humánních dat znamená riskovat trvalé poškození střeva.",
+          "en": "For this disease there is treatment with documented efficacy. Replacing or delaying it for a substance without human data risks permanent bowel damage."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Žádná data. Zásah do zánětlivé odpovědi je v těhotenství citlivá oblast.",
+          "en": "No data. Interfering with the inflammatory response is a sensitive area in pregnancy."
+        },
+        "severity": "no_data"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Léky tlumící imunitu a biologická léčba",
+        "description": {
+          "cs": "Působí ve stejném směru. Součet by teoreticky mohl zvýšit náchylnost k infekcím; změřeno to nebylo.",
+          "en": "They act in the same direction. The sum could in theory increase susceptibility to infection; this has not been measured."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "theoretical"
+      },
+      {
+        "with": "Kortikosteroidy",
+        "description": {
+          "cs": "Rovněž tlumí zánět, byť jinou cestou. Součet nebyl zkoumán.",
+          "en": "They also dampen inflammation, by a different route. The combination has not been studied."
+        },
+        "severity": "low",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Horečka nebo příznaky infekce",
+        "en": "Fever or signs of infection"
+      },
+      {
+        "cs": "Krev ve stolici, noční průjmy nebo hubnutí — patří k lékaři bez ohledu na užívání látky",
+        "en": "Blood in the stool, night-time diarrhoea or weight loss — these belong with a doctor regardless of any substance"
+      },
+      {
+        "cs": "Zhoršující se bolest břicha",
+        "en": "Worsening abdominal pain"
+      },
+      {
+        "cs": "Vyrážka nebo zhoršující se zánět v místě vpichu",
+        "en": "Rash or worsening inflammation at the injection site"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Průběh potíží zaznamenávaný i v pauze mezi kúrami",
+        "en": "The course of symptoms recorded during breaks between courses too"
+      },
+      {
+        "cs": "Zánětlivé ukazatele v krvi a ve stolici, pokud je pro ně důvod",
+        "en": "Inflammatory markers in blood and stool, where there is reason for them"
+      },
+      {
+        "cs": "Četnost infekcí při delším podávání",
+        "en": "Frequency of infections with longer use"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "bpc-157",
+      "relationship": "community_practice",
+      "rationale": {
+        "cs": "Běžná dvojice u střevních potíží. Odůvodnění zní, že BPC-157 podporuje hojení sliznice a KPV tlumí zánět, takže se doplňují — jeden opravuje, druhý uklidňuje.\n\nMechanismy si skutečně neodporují a obě látky mají zvířecí data u střevního poškození. Tím ale doložitelná část končí: studie kombinace neexistuje u lidí ani u zvířat a ani jedna z látek nemá humánní studii samostatně.\n\nStojí za zmínku, že se obě prodávají i v hotových směsích. To není doklad, že kombinace funguje.",
+        "en": "A common pairing for gut problems. The rationale is that BPC-157 supports mucosal healing while KPV dampens inflammation, so they complement each other — one repairs, the other calms.\n\nThe mechanisms genuinely do not conflict and both substances have animal data in gut injury. That is where the documentable part ends: no study of the combination exists in humans or animals, and neither substance has a human study on its own.\n\nIt is worth noting that both are also sold in ready-made blends. That is not evidence the combination works."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Součet dvou látek bez humánních dat",
+          "en": "The sum of two substances without human data"
+        },
+        {
+          "cs": "Při potížích nelze určit, která z látek je způsobila",
+          "en": "If problems arise, it is impossible to tell which substance caused them"
+        },
+        {
+          "cs": "Silnější tlumení příznaků znamená i větší riziko, že se odloží diagnóza",
+          "en": "Stronger symptom suppression also means a greater risk of delaying a diagnosis"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "research_chemical",
+    "detail": {
+      "cs": "Není registrovaným léčivem nikde na světě a neprobíhá s ním klinický vývoj. Prodává se s označením „pouze pro výzkumné účely\".\n\nJako kosmetická složka se v některých přípravcích objevuje, protože krátké peptidy tohoto typu se v kosmetice používají běžně.",
+      "en": "Not a registered medicine anywhere in the world, and no clinical development is under way. It is sold labelled \"for research use only\".\n\nAs a cosmetic ingredient it does appear in some products, since short peptides of this kind are commonly used in cosmetics."
+    },
+    "wadaProhibited": true,
+    "wadaCategory": "S0 — neschválené látky",
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaný a k humánnímu použití se prodávat nesmí.\n\nPro sportovce pod dopingovou kontrolou platí, že kategorie zakázaných látek zahrnuje i jakoukoli farmakologicky účinnou látku bez schválení kteroukoli lékovou agenturou.",
+      "en": "It is registered neither in Czechia nor in the European Union and may not be sold for human use.\n\nFor athletes under anti-doping testing, the prohibited categories include any pharmacologically active substance without approval from any drug agency."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 217,
+    "glyph": "immune"
+  },
+  "sources": [
+    {
+      "title": "Přehled publikací ke KPV na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=KPV+tripeptide+anti-inflammatory",
+      "type": "pubmed"
+    },
+    {
+      "title": "Oral KPV in experimental colitis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=KPV+colitis+oral+delivery",
+      "type": "pubmed"
+    },
+    {
+      "title": "Anti-inflammatory actions of alpha-MSH and its C-terminal tripeptide",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=alpha-MSH+KPV+anti-inflammatory+tripeptide",
+      "type": "review"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}
