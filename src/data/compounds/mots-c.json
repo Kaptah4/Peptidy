@@ -1,0 +1,526 @@
+{
+  "id": "mots-c",
+  "name": "MOTS-c",
+  "aliases": [
+    "mitochondriální peptid MOTS-c",
+    "MOTSc"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "natural_peptide",
+  "classNote": {
+    "cs": "Přirozený peptid o šestnácti aminokyselinách s neobvyklým původem: není kódovaný v jádře buňky jako drtivá většina bílkovin, ale v mitochondriální DNA. Mitochondrie tedy nejen spalují energii, ale vysílají do zbytku buňky vlastní chemické zprávy — a tohle je jedna z nich.",
+    "en": "A natural sixteen-amino-acid peptide with an unusual origin: it is not encoded in the cell nucleus like the vast majority of proteins, but in mitochondrial DNA. Mitochondria therefore do not merely burn energy — they send the rest of the cell chemical messages of their own, and this is one of them."
+  },
+  "sequence": "MRWQEMGYIFYPRKLR",
+  "aminoAcidCount": 16,
+  "molecularWeight": 2174,
+  "categories": [
+    "mitochondrial",
+    "metabolic",
+    "longevity"
+  ],
+  "primaryCategory": "mitochondrial",
+  "history": {
+    "discoveredYear": 2015,
+    "discoveredBy": "Changhan Lee a Pinchas Cohen, University of Southern California",
+    "originalPurpose": {
+      "cs": "Nebyl vyvinut, byl objeven. Vznikl při hledání odpovědi na otázku, jestli mitochondriální DNA nekóduje kromě známých bílkovin i krátké peptidy s vlastní signální rolí. Ukázalo se, že ano — a MOTS-c byl jedním z prvních.",
+      "en": "It was not developed but discovered. It emerged from asking whether mitochondrial DNA encodes, besides the known proteins, short peptides with a signalling role of their own. It turned out that it does — and MOTS-c was among the first."
+    },
+    "milestones": [
+      {
+        "year": 2015,
+        "event": {
+          "cs": "První popis. U myší podávání zabránilo přibývání na váze při vysokotučné stravě a zlepšilo citlivost na inzulin. Autoři tehdy použili obrat, že peptid napodobuje účinky cvičení.",
+          "en": "First description. In mice, administration prevented weight gain on a high-fat diet and improved insulin sensitivity. The authors used the phrase that the peptide mimics the effects of exercise."
+        }
+      },
+      {
+        "year": 2018,
+        "event": {
+          "cs": "Zjištěno, že hladina MOTS-c v krvi s věkem klesá a že určitá varianta jeho genu je u japonské populace spojena s vyšší pravděpodobností dožití vysokého věku.",
+          "en": "It was found that blood MOTS-c levels fall with age and that a particular variant of its gene is associated in a Japanese population with a higher likelihood of reaching an advanced age."
+        }
+      },
+      {
+        "year": 2021,
+        "event": {
+          "cs": "U starých myší zlepšilo podávání fyzickou výkonnost a pohyblivost. Tahle práce je nejcitovanějším podkladem pro tvrzení o omlazení.",
+          "en": "In old mice, administration improved physical performance and mobility. This paper is the most cited basis for rejuvenation claims."
+        }
+      },
+      {
+        "year": 2022,
+        "event": {
+          "cs": "Biotechnologická firma dokončila rané klinické studie s upraveným analogem MOTS-c u metabolického onemocnění. Výsledky nebyly takové, aby program pokračoval, a vývoj skončil.",
+          "en": "A biotechnology company completed early clinical trials of a modified MOTS-c analog in metabolic disease. The results were not such that the programme continued, and development ended."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Předmětem akademického výzkumu, ale bez pokračujícího klinického vývoje. Jediný pokus dostat látku k lékovému schválení pracoval s upraveným analogem, ne s peptidem samotným, a nevedl k pokračování.\n\nNa šedém trhu se prodává jako prostředek proti stárnutí a pro zlepšení výkonnosti. Tvrzení, která to doprovázejí, se opírají výhradně o pokusy na myších.",
+      "en": "A subject of academic research but with no continuing clinical development. The single attempt to bring it to drug approval used a modified analog rather than the peptide itself and did not lead to continuation.\n\nOn the grey market it is sold as an anti-ageing and performance agent. The claims accompanying it rest entirely on experiments in mice."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeSource": "unknown",
+    "halfLifeNote": {
+      "cs": "Pro podávání MOTS-c u lidí není publikovaná žádná farmakokinetická studie. Neví se, jak rychle mizí z krve, kolik ho dorazí do svalu nebo jater, a už vůbec ne, jestli se dostane dovnitř buněk k mitochondriím, kde by měl působit.\n\nTa poslední otázka je u této látky zásadnější než u ostatních. MOTS-c v těle nevzniká v krvi, ale uvnitř buňky, a působí uvnitř buňky — část jeho popisovaného účinku dokonce spočívá v přesunu do buněčného jádra. Peptid podaný pod kůži musí urazit cestu, kterou přirozený MOTS-c nikdy nepodniká.\n\nProto se u této látky nezobrazuje graf hladiny v čase. Nešlo by o model, ale o odhad postavený na odhadu.",
+      "en": "No pharmacokinetic study of MOTS-c administration in humans is published. It is unknown how fast it disappears from the blood, how much reaches muscle or liver, and least of all whether it gets inside cells to the mitochondria where it is supposed to act.\n\nThat last question matters more here than for other substances. In the body MOTS-c does not arise in the blood but inside the cell, and it acts inside the cell — part of its described effect even consists of moving into the cell nucleus. A peptide injected under the skin must travel a route natural MOTS-c never takes.\n\nThis is why no concentration-over-time chart is shown for this substance. It would not be a model but an estimate built on an estimate."
+    },
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje. Peptid o šestnácti aminokyselinách se v trávicím traktu rozloží.",
+      "en": "It does not work by mouth. A sixteen-amino-acid peptide is broken down in the digestive tract."
+    },
+    "metabolism": {
+      "cs": "Rozkládá se peptidázami v krvi a tkáních. U hlodavců se z krve ztrácí rychle, což je u peptidu této velikosti očekávané.",
+      "en": "Broken down by peptidases in blood and tissues. In rodents it disappears from the blood rapidly, which is expected for a peptide of this size."
+    }
+  },
+  "evidence": {
+    "grade": "C",
+    "summary": {
+      "cs": "MOTS-c je dobrý příklad látky, u které je základní věda zajímavá a použití u lidí zatím spočívá na naději.\n\nCo je doloženo dobře: peptid v těle existuje, pochází z mitochondriální DNA, jeho hladina s věkem klesá a u zvířat podávání zlepšuje citlivost na inzulin, brání přibývání na váze při tučné stravě a u starých myší zvyšuje pohyblivost. Objev sám o sobě změnil představu o tom, co mitochondrie dělají.\n\nCo je doloženo u lidí: že hladina souvisí s věkem a tělesnou zdatností, a že určitá genetická varianta se v japonské populaci pojí s dožitím vyššího věku. To jsou pozorování, ne pokusy — ukazují souvislost, ne příčinu.\n\nCo doloženo není: cokoli o účincích podávání MOTS-c člověku. Neexistuje jediná klinická studie s tímto peptidem. Jediný klinický program v této oblasti pracoval s upraveným analogem, dostal se do rané fáze a skončil, aniž by přinesl přesvědčivý výsledek.\n\nRozdíl mezi „hladina klesá s věkem\" a „doplnění pomůže\" je přitom přesně ten druh mezery, kterou tahle aplikace sleduje. Klesající hladina může být příčina stárnutí, důsledek stárnutí, nebo prostě průvodní jev.",
+      "en": "MOTS-c is a good example of a substance where the basic science is interesting and human use so far rests on hope.\n\nWell documented: the peptide exists in the body, comes from mitochondrial DNA, its level falls with age, and in animals administration improves insulin sensitivity, prevents weight gain on a fatty diet and increases mobility in old mice. The discovery itself changed the view of what mitochondria do.\n\nDocumented in humans: that the level relates to age and physical fitness, and that a particular genetic variant is associated in a Japanese population with reaching an older age. These are observations, not experiments — they show association, not cause.\n\nNot documented: anything about the effects of giving MOTS-c to a person. Not a single clinical trial of this peptide exists. The only clinical programme in this area used a modified analog, reached an early phase and ended without a convincing result.\n\nThe gap between \"levels fall with age\" and \"replacing them helps\" is exactly the kind this application tracks. A falling level may be a cause of ageing, a consequence of ageing, or simply an accompaniment."
+    },
+    "humanTrialCount": 2,
+    "largestHumanTrialN": 40,
+    "findings": [
+      {
+        "claim": {
+          "cs": "U myší podávání zabránilo přibývání na váze při vysokotučné stravě a zlepšilo citlivost na inzulin.",
+          "en": "In mice, administration prevented weight gain on a high-fat diet and improved insulin sensitivity."
+        },
+        "species": "mouse",
+        "studyType": "animal",
+        "outcome": "positive",
+        "citation": "Původní popis MOTS-c, Cell Metabolism, 2015."
+      },
+      {
+        "claim": {
+          "cs": "U starých myší zlepšilo podávání fyzickou výkonnost, chůzi a zvládání zátěže.",
+          "en": "In old mice, administration improved physical performance, gait and exercise capacity."
+        },
+        "species": "mouse",
+        "studyType": "animal",
+        "outcome": "positive",
+        "citation": "Práce k vlivu MOTS-c na fyzickou výkonnost stárnoucích myší, 2021."
+      },
+      {
+        "claim": {
+          "cs": "Hladina MOTS-c v krvi u lidí klesá s věkem a stoupá po fyzické zátěži.",
+          "en": "Blood MOTS-c levels in humans fall with age and rise after physical exercise."
+        },
+        "species": "human",
+        "studyType": "observational",
+        "participantCount": 40,
+        "outcome": "positive",
+        "citation": "Observační měření hladin MOTS-c u lidí různého věku a po zátěži."
+      },
+      {
+        "claim": {
+          "cs": "Určitá varianta genu pro MOTS-c je v japonské populaci spojena s vyšší pravděpodobností dožití vysokého věku a s nižším rizikem cukrovky u mužů.",
+          "en": "A particular MOTS-c gene variant is associated in a Japanese population with a higher likelihood of reaching an advanced age and lower diabetes risk in men."
+        },
+        "species": "human",
+        "studyType": "observational",
+        "outcome": "positive",
+        "citation": "Genetická asociační studie varianty K14Q v japonské populaci."
+      },
+      {
+        "claim": {
+          "cs": "Upravený analog MOTS-c prošel ranou klinickou studií u metabolického onemocnění; výsledky nevedly k pokračování vývoje.",
+          "en": "A modified MOTS-c analog went through an early clinical trial in metabolic disease; the results did not lead to continued development."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "mixed",
+        "citation": "Klinický program analogu MOTS-c, fáze 1, ukončený 2022."
+      }
+    ],
+    "replicationStatus": "independently_replicated"
+  },
+  "risk": {
+    "tier": "R3",
+    "reasons": [
+      {
+        "cs": "Pro podávání MOTS-c lidem neexistují žádná bezpečnostní data. Ani krátkodobá, ani z jednorázového podání.",
+        "en": "For giving MOTS-c to humans there are no safety data at all. Not short-term, not from a single dose."
+      },
+      {
+        "cs": "Jediné humánní bezpečnostní údaje v této oblasti se týkají upraveného analogu, tedy jiné molekuly, a nebyly zveřejněny v podobě, ze které by se dalo vycházet.",
+        "en": "The only human safety data in this area concern a modified analog — a different molecule — and were not published in a form that could be relied on."
+      },
+      {
+        "cs": "Látka zasahuje do buněčného metabolismu na velmi obecné úrovni: aktivuje hlavní energetický spínač buňky a ovlivňuje výrobu stavebních kamenů DNA. Čím obecnější zásah, tím hůř se předvídají následky.",
+        "en": "The substance interferes with cell metabolism at a very general level: it activates the cell's main energy switch and influences the production of DNA building blocks. The more general the intervention, the harder its consequences are to predict."
+      },
+      {
+        "cs": "Dlouhodobé účinky jsou zcela neznámé a u látky prodávané k trvalému užívání proti stárnutí je to podstatná neznámá.",
+        "en": "Long-term effects are entirely unknown, and for a substance sold for continuous anti-ageing use that is a significant unknown."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Žádné závažné příhody u lidí nejsou zaznamenány — protože se podávání u lidí systematicky nesleduje.",
+        "en": "No serious events in humans are recorded — because human administration is not systematically monitored."
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Zásah do folátového cyklu a do tvorby stavebních kamenů DNA je mechanismus, na kterém stojí i některé protinádorové léky a léky proti autoimunitním chorobám. U těch je to žádoucí zásah do dělících se buněk — u zdravého člověka není jasné, co znamená.",
+        "en": "Interfering with the folate cycle and with production of DNA building blocks is the mechanism behind certain anticancer and antirheumatic drugs. There it is a deliberate hit on dividing cells — in a healthy person it is unclear what it means."
+      },
+      {
+        "cs": "Aktivace energetického spínače AMPK je v biologii stárnutí považována za příznivou, ale je to zásah do regulace, která má důvod, proč nestojí trvale v jedné poloze. Trvalá aktivace nebyla u lidí zkoumána.",
+        "en": "Activating the AMPK energy switch is considered favourable in ageing biology, but it is an intervention in a regulatory system that has reasons for not sitting permanently in one position. Continuous activation has not been studied in humans."
+      },
+      {
+        "cs": "Peptid podaný pod kůži musí projít do nitra buňky, aby dělal to, co dělá přirozený MOTS-c. Jestli se tam dostane, není doloženo — a pokud ne, účinek podávání je něco jiného než účinek popsaný v základním výzkumu.",
+        "en": "A peptide injected under the skin must enter the cell interior to do what natural MOTS-c does. Whether it gets there is not documented — and if it does not, the effect of administration is something other than the effect described in basic research."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "MOTS-c vzniká v mitochondriích a chová se jako zpráva o jejich stavu. Když buňka strádá — při hladovění, zátěži nebo nedostatku energie —, peptid se přesouvá do buněčného jádra a mění tam aktivitu genů zapojených do zvládání zátěže.\n\nHlavní popisované působení vede přes AMPK, což je hlavní energetický spínač buňky. AMPK se zapíná, když je energie málo, a přepíná buňku z režimu stavění do režimu spalování a úklidu. Je to táž dráha, kterou aktivuje hladovění, cvičení a mimo jiné i metformin.\n\nDruhá popsaná cesta je zásah do folátového cyklu a do výroby stavebních kamenů DNA. Tady je vhodné zpozornět: totéž místo je terčem některých protinádorových léků. U MOTS-c jde o mnohem jemnější zásah, ale mechanismus je příbuzný.\n\nZ toho plyne, proč se u této látky mluví o napodobení cvičení. Cvičení aktivuje AMPK a hladinu MOTS-c zvyšuje. Otázka, kterou tahle úvaha přeskakuje, zní, jestli je zvýšený MOTS-c příčinou přínosu cvičení, nebo jen jedním z mnoha jeho průvodních jevů. Zatím se neví.",
+    "en": "MOTS-c arises in mitochondria and behaves as a report on their state. When a cell is under strain — fasting, exertion or energy shortage — the peptide moves into the cell nucleus and there alters the activity of genes involved in coping with stress.\n\nThe main described action runs through AMPK, the cell's principal energy switch. AMPK turns on when energy is scarce and shifts the cell from building mode to burning and housekeeping mode. It is the same pathway activated by fasting, by exercise and, among other things, by metformin.\n\nThe second described route is interference with the folate cycle and the production of DNA building blocks. Here it is worth paying attention: the same site is targeted by certain anticancer drugs. With MOTS-c the intervention is far gentler, but the mechanism is related.\n\nHence the talk of mimicking exercise. Exercise activates AMPK and raises MOTS-c levels. The question this reasoning skips is whether raised MOTS-c is the cause of exercise's benefit or merely one of its many accompaniments. That is not yet known."
+  },
+  "mechanismSimple": {
+    "cs": "Je to zpráva, kterou mitochondrie posílají zbytku buňky, když dojde energie — přepne buňku do režimu spalování a úklidu, podobně jako hladovění nebo cvičení. U myší to funguje pozoruhodně dobře. U lidí to nikdo nezkusil.",
+    "en": "It is the message mitochondria send the rest of the cell when energy runs low — it shifts the cell into burning and housekeeping mode, much as fasting or exercise does. In mice it works remarkably well. In humans nobody has tried."
+  },
+  "claimedUses": [
+    {
+      "cs": "Zpomalení stárnutí",
+      "en": "Slowing ageing"
+    },
+    {
+      "cs": "Zlepšení citlivosti na inzulin a metabolického zdraví",
+      "en": "Improved insulin sensitivity and metabolic health"
+    },
+    {
+      "cs": "Zvýšení fyzické výkonnosti a vytrvalosti",
+      "en": "Increased physical performance and endurance"
+    },
+    {
+      "cs": "Úbytek tuku bez omezení jídla",
+      "en": "Fat loss without eating less"
+    },
+    {
+      "cs": "Zlepšení funkce mitochondrií",
+      "en": "Improved mitochondrial function"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Zlepšení citlivosti na inzulin u myší",
+      "en": "Improved insulin sensitivity in mice"
+    },
+    {
+      "cs": "Zabránění přibývání na váze při tučné stravě u myší",
+      "en": "Prevention of weight gain on a fatty diet in mice"
+    },
+    {
+      "cs": "Zlepšení fyzické výkonnosti u starých myší",
+      "en": "Improved physical performance in old mice"
+    },
+    {
+      "cs": "Aktivace energetického spínače AMPK",
+      "en": "Activation of the AMPK energy switch"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Je to cvičení v injekci — dá stejné výsledky jako trénink.",
+        "en": "It's exercise in an injection — it gives the same results as training."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Obrat o napodobení cvičení pochází z původní vědecké práce a týkal se konkrétní věci: aktivace téže dráhy, kterou zapíná zátěž.\n\nCvičení ale nedělá jednu věc. Zvyšuje sílu, mění srdce a cévy, ovlivňuje kosti, spánek, náladu i to, jak tělo zachází s cukrem — a to všechno různými cestami, z nichž MOTS-c pokrývá jednu. Vyměnit trénink za injekci znamená ponechat si jeden dílek a zahodit zbytek.\n\nA především: u myší se zlepšila výkonnost, u lidí to nikdo neměřil. Věta „dá stejné výsledky jako trénink\" nemá u člověka ani jednu studii, o kterou by se opřela.",
+        "en": "The phrase about mimicking exercise comes from the original scientific paper and referred to something specific: activation of the same pathway that exertion switches on.\n\nBut exercise does not do one thing. It builds strength, changes the heart and vessels, affects bone, sleep, mood and how the body handles sugar — all by different routes, of which MOTS-c covers one. Swapping training for an injection means keeping one piece and discarding the rest.\n\nAnd above all: performance improved in mice; in humans nobody has measured it. The sentence \"it gives the same results as training\" has not a single human study behind it."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Hladina klesá s věkem, takže doplnění musí pomáhat.",
+        "en": "Levels fall with age, so replacing it must help."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Tahle úvaha se v oblasti látek proti stárnutí opakuje tak často, že stojí za to ji pojmenovat. To, že něčeho s věkem ubývá, může znamenat tři různé věci: že úbytek stárnutí způsobuje, že je stárnutím způsoben, nebo že s ním jen souvisí, aniž by v tom hrál roli.\n\nRozlišit je lze jedině pokusem — doplnit látku a sledovat, co se stane. Přesně to u MOTS-c u lidí chybí.\n\nPoznámka pro srovnání: hladina růstového hormonu s věkem také klesá, jeho doplňování u zdravých lidí bylo zkoumáno důkladně, a výsledek nevyšel příznivě. Sama skutečnost poklesu tedy nic nezaručuje.",
+        "en": "This reasoning recurs so often in the anti-ageing field that it deserves naming. That something declines with age can mean three different things: that the decline causes ageing, that it is caused by ageing, or that it merely accompanies ageing without playing a role.\n\nOnly an experiment can distinguish them — replace the substance and see what happens. That is exactly what is missing for MOTS-c in humans.\n\nA comparison: growth hormone levels also fall with age, its replacement in healthy people has been studied thoroughly, and the result was not favourable. The fact of a decline alone guarantees nothing."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Je to přirozený peptid z vlastních mitochondrií, takže je bezpečný.",
+        "en": "It's a natural peptide from your own mitochondria, so it's safe."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Přirozený původ o bezpečnosti podávání nevypovídá — rozhoduje koncentrace, doba a místo.\n\nU MOTS-c je to zvlášť názorné. Přirozený MOTS-c vzniká uvnitř buňky a působí uvnitř buňky, v reakci na konkrétní stav. Injekce ho dostane do krve, tedy někam, kde se za normálních okolností nachází jen v malém množství, a to trvale, bez ohledu na to, jestli buňka nějakou zprávu potřebuje.\n\nPodávat signální molekulu zvenčí znamená posílat zprávu bez ohledu na to, jestli je pravdivá.",
+        "en": "Natural origin says nothing about the safety of administration — concentration, duration and location decide.\n\nWith MOTS-c this is particularly clear. Natural MOTS-c arises inside the cell and acts inside the cell, in response to a specific state. An injection puts it into the blood, where under normal circumstances it is present only in small amounts, and does so continuously, regardless of whether the cell needs any message.\n\nAdministering a signalling molecule from outside means sending the message regardless of whether it is true."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "animal_extrapolation",
+    "route": [
+      "subcutaneous"
+    ],
+    "unit": "mg",
+    "startingDose": "komunitní praxe uvádí 5 až 10 mg podkožně",
+    "maintenanceDose": "10 mg dvakrát až třikrát týdně, nebo denně po dobu kúry",
+    "maxReported": "30 mg týdně v anekdotických zprávách",
+    "frequency": "denně nebo několikrát týdně, kúra obvykle několik týdnů",
+    "timing": {
+      "cs": "Denní doba nemá doložený význam. Komunitní praxe volí podání před tréninkem nebo nalačno, s odůvodněním, že se tím napodobí přirozený vzestup při zátěži. Podklad to nemá.",
+      "en": "The time of day has no documented significance. Community practice favours dosing before training or fasted, arguing it mimics the natural rise during exertion. There is no basis for this."
+    },
+    "notes": {
+      "cs": "Uvedená čísla nepocházejí z žádné humánní studie, protože žádná neexistuje. Vznikla přepočtem dávek používaných u myší na lidskou hmotnost.\n\nTakový přepočet je u peptidů zvlášť nespolehlivý. Myš má jiný metabolismus, jiný povrch těla vůči hmotnosti a peptidy odbourává jinou rychlostí. Standardní přepočet mezi druhy tyhle rozdíly zohledňuje jen hrubě a u signálních molekul působících uvnitř buňky nebyl ověřen vůbec.\n\nJak se to dělá v praxi: vialka 10 mg naředěná 2 ml bakteriostatické vody dá 5 mg/ml, tedy 0,05 mg na jeden dílek inzulinové stříkačky U-100. Dávka 5 mg je pak 100 dílků, tedy celá stříkačka.\n\nA jedna poznámka, která je u této látky užitečnější než dávkovací číslo: neexistuje způsob, jak zjistit, jestli podání něco udělalo. Nemá měřitelný ukazatel jako IGF-1 u růstového hormonu ani okamžitý účinek jako PT-141. Zbývá subjektivní pocit — a ten je u látky s takovouhle pověstí obzvlášť nespolehlivý.",
+      "en": "The figures above come from no human study, because none exists. They arose by converting doses used in mice to human body weight.\n\nSuch conversion is especially unreliable for peptides. A mouse has a different metabolism, a different surface-to-mass ratio and degrades peptides at a different rate. Standard interspecies conversion accounts for these differences only crudely, and for signalling molecules acting inside the cell it has not been validated at all.\n\nHow it is done in practice: a 10 mg vial reconstituted with 2 ml of bacteriostatic water gives 5 mg/ml, i.e. 0.05 mg per mark on a U-100 insulin syringe. A 5 mg dose is then 100 marks, i.e. a full syringe.\n\nAnd one note more useful here than any dosing number: there is no way to tell whether a dose did anything. There is no measurable marker like IGF-1 for growth hormone, and no immediate effect like PT-141. What remains is subjective impression — particularly unreliable for a substance with this kind of reputation."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "komunitní praxe uvádí čtyři až osm týdnů",
+    "washout": "několik týdnů mezi kúrami",
+    "notes": {
+      "cs": "Schémata kúr pocházejí z komunitní praxe a nemají oporu v datech, protože ta u lidí nejsou vůbec.\n\nZa zmínku stojí, že u zvířecích prací se podávalo většinou souvisle po dobu experimentu, ne v kúrách. Představa nasazení a pauzy tedy nepochází ani z výzkumu, na který se látka odvolává — je to zvyk přenesený z jiných peptidů.",
+      "en": "Course schemes come from community practice and have no basis in data, because in humans there are none at all.\n\nIt is worth noting that in animal work it was mostly given continuously for the duration of the experiment, not in courses. The idea of on-and-off cycling therefore does not come even from the research the substance appeals to — it is a habit carried over from other peptides."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      5,
+      10
+    ],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce, chráněný před světlem.",
+      "en": "Powder in the refrigerator, protected from light."
+    },
+    "storageReconstituted": {
+      "cs": "Naředěný roztok v chladničce, chráněný před světlem. Údaje o stabilitě publikované nejsou.",
+      "en": "The reconstituted solution refrigerated, protected from light. No stability data are published."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Postup je stejný jako u ostatních peptidů: voda po stěně vialky, převalování mezi prsty, netřepat.\n\nU MOTS-c je namístě zdůraznit jednu věc, která se ověřit nedá. Peptid o šestnácti aminokyselinách je pro dodavatele poměrně náročný na výrobu a čistotu, ale pro kupujícího je nerozeznatelný od čehokoli jiného bílého prášku. Nemá barvu jako GHK-Cu, nemá okamžitý účinek jako PT-141 a nemá měřitelný ukazatel jako růstový hormon.\n\nJinými slovy: u téhle látky neexistuje jediný způsob, jak si ověřit, že ve vialce je to, co má být.",
+      "en": "The procedure is the same as for other peptides: water down the vial wall, roll between the fingers, do not shake.\n\nWith MOTS-c one point that cannot be verified deserves emphasis. A sixteen-amino-acid peptide is fairly demanding for a supplier to make purely, but for a buyer it is indistinguishable from any other white powder. It has no colour like GHK-Cu, no immediate effect like PT-141 and no measurable marker like growth hormone.\n\nIn other words: with this substance there is not a single way to verify that the vial contains what it should."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [],
+    "uncommon": [],
+    "serious": [],
+    "frequencyDataSource": "none",
+    "onsetTiming": {
+      "cs": "Anekdotické zprávy zmiňují reakci v místě vpichu, únavu v prvních dnech a u části lidí lepší toleranci zátěže. Nic z toho není ověřené a u ničeho není známa četnost.",
+      "en": "Anecdotal reports mention injection site reactions, fatigue in the first days and, in some people, better exercise tolerance. None of this is verified and for none is the frequency known."
+    },
+    "note": {
+      "cs": "Pro MOTS-c u lidí neexistuje žádný zdroj frekvencí nežádoucích účinků. Žádné klinické studie s tímto peptidem, žádná hlášení po uvedení na trh — protože na trh uveden nebyl — a žádný registr.\n\nPrázdné sloupce neznamenají, že látka nežádoucí účinky nemá. Znamenají, že je nikdo nesledoval. To je u této aplikace samostatná informace a je něco jiného než údaj „nežádoucí účinky nebyly pozorovány\".\n\nU látky, která zasahuje do buněčného metabolismu na tak obecné úrovni, je tahle mezera obzvlášť podstatná. Následky zásahu do energetické regulace nebo do tvorby stavebních kamenů DNA se neprojeví jako reakce po injekci — projevily by se pomalu a nenápadně, tedy způsobem, který by bez cíleného sledování nikdo nespojil s příčinou.",
+      "en": "For MOTS-c in humans there is no source of adverse effect frequencies. No clinical trials of this peptide, no post-marketing reports — because it was never marketed — and no registry.\n\nThe empty columns do not mean the substance has no adverse effects. They mean nobody has monitored them. In this application that is a piece of information in its own right, and it differs from a statement that \"no adverse effects were observed\".\n\nFor a substance interfering with cell metabolism at such a general level, this gap matters particularly. Consequences of intervening in energy regulation or in the production of DNA building blocks would not show up as a reaction after an injection — they would appear slowly and inconspicuously, in a way nobody would connect to the cause without deliberate monitoring."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Aktivní nádorové onemocnění",
+        "en": "Active malignancy"
+      },
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Cukrovka léčená inzulinem nebo léky snižujícími cukr",
+        "en": "Diabetes treated with insulin or glucose-lowering drugs"
+      },
+      {
+        "cs": "Nádor v anamnéze",
+        "en": "History of cancer"
+      },
+      {
+        "cs": "Užívání léků zasahujících do folátového cyklu",
+        "en": "Use of drugs interfering with the folate cycle"
+      },
+      {
+        "cs": "Sportovní zátěž pod dopingovou kontrolou",
+        "en": "Competitive sport under anti-doping testing"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Lidé s cukrovkou",
+          "en": "People with diabetes"
+        },
+        "concern": {
+          "cs": "U zvířat látka zlepšuje citlivost na inzulin, což by u léčeného diabetika znamenalo riziko poklesu cukru pod bezpečnou mez. Že se to u člověka děje, doloženo není — ale ani že se to neděje.",
+          "en": "In animals the substance improves insulin sensitivity, which in a treated diabetic would mean a risk of blood sugar falling below a safe level. That this happens in a human is not documented — but neither is that it does not."
+        },
+        "severity": "caution"
+      },
+      {
+        "population": {
+          "cs": "Onkologická anamnéza",
+          "en": "History of cancer"
+        },
+        "concern": {
+          "cs": "Zásah do tvorby stavebních kamenů DNA se dotýká dělících se buněk. U léků s příbuzným mechanismem je to zamýšlený účinek; u MOTS-c není známo, co znamená.",
+          "en": "Interfering with production of DNA building blocks touches dividing cells. In drugs with a related mechanism that is the intended effect; with MOTS-c what it means is unknown."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Žádná data. Zásah do folátového cyklu je v těhotenství obzvlášť citlivá oblast — právě kyselina listová je v tomto období klíčová pro vývoj nervové trubice.",
+          "en": "No data. Interfering with the folate cycle is a particularly sensitive area in pregnancy — folic acid is precisely what matters for neural tube development at that time."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Léky zasahující do folátového cyklu, například metotrexát",
+        "description": {
+          "cs": "Působí na příbuzné místo v metabolismu. Jak se účinky sčítají nebo ruší, není známo, ale u léku s úzkým bezpečnostním rozmezím je to důvod ke zvýšené opatrnosti.",
+          "en": "They act on a related point in metabolism. How the effects add or cancel is unknown, but with a drug of narrow safety margin that is reason for extra caution."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "theoretical"
+      },
+      {
+        "with": "Metformin a další léky aktivující AMPK",
+        "description": {
+          "cs": "Působí na tutéž dráhu. Součet je teoreticky možný, ale nebyl zkoumán.",
+          "en": "They act on the same pathway. Addition is theoretically possible but has not been studied."
+        },
+        "severity": "low",
+        "evidenceBasis": "theoretical"
+      },
+      {
+        "with": "Inzulin a léky snižující hladinu cukru",
+        "description": {
+          "cs": "Pokud látka u člověka zlepšuje citlivost na inzulin jako u myší, mohlo by to zesílit účinek antidiabetik.",
+          "en": "If the substance improves insulin sensitivity in humans as it does in mice, it could amplify the effect of diabetes medicines."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Příznaky nízké hladiny cukru — třes, pocení, zmatenost",
+        "en": "Signs of low blood sugar — trembling, sweating, confusion"
+      },
+      {
+        "cs": "Neobvyklá únava, dušnost nebo bledost",
+        "en": "Unusual fatigue, breathlessness or pallor"
+      },
+      {
+        "cs": "Vředy v ústech nebo opakované infekce — možný zásah do dělení rychle se obnovujících buněk",
+        "en": "Mouth ulcers or recurrent infections — possible interference with the division of rapidly renewing cells"
+      },
+      {
+        "cs": "Zhoršující se zánět v místě vpichu",
+        "en": "Worsening inflammation at the injection site"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Glykémie, zejména u člověka léčeného pro cukrovku",
+        "en": "Blood glucose, especially in someone treated for diabetes"
+      },
+      {
+        "cs": "Krevní obraz při delším podávání, vzhledem k zásahu do folátového cyklu",
+        "en": "Blood count with longer use, given the interference with the folate cycle"
+      },
+      {
+        "cs": "Objektivní ukazatele výkonnosti místo pocitu — u této látky není žádný jiný způsob, jak poznat, jestli něco dělá",
+        "en": "Objective performance measures rather than feel — with this substance there is no other way to tell whether it does anything"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "nad-plus",
+      "relationship": "theoretical_synergy",
+      "rationale": {
+        "cs": "Obě látky se týkají energetického metabolismu buňky a obou hladina s věkem klesá. Na papíře jde o dvě strany téže mince: NAD+ je palivo pro reakce, které mitochondrie potřebují, MOTS-c je signál, kterým mitochondrie hlásí, jak na tom jsou.\n\nJde ale výhradně o úvahu z mechanismů. Studie kombinace neexistuje u lidí ani u zvířat, a u MOTS-c neexistuje humánní studie ani samostatně.\n\nSpojení dvou látek, u kterých se doufá, že fungují, nezvyšuje pravděpodobnost, že fungují — jen znásobuje nejistotu a náklady.",
+        "en": "Both substances concern the cell's energy metabolism and both decline with age. On paper they are two sides of one coin: NAD+ is fuel for the reactions mitochondria need, MOTS-c is the signal by which mitochondria report their state.\n\nBut this is purely mechanistic reasoning. No study of the combination exists in humans or animals, and for MOTS-c no human study exists even on its own.\n\nCombining two substances one hopes work does not raise the probability that they work — it only multiplies the uncertainty and the cost."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Součet dvou látek, u nichž chybí humánní data o dlouhodobém podávání",
+          "en": "The sum of two substances lacking human data on long-term administration"
+        },
+        {
+          "cs": "Při potížích nelze určit, která z látek je způsobila",
+          "en": "If problems arise, it is impossible to tell which substance caused them"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "research_chemical",
+    "detail": {
+      "cs": "Není registrovaným léčivem nikde na světě a neprobíhá s ním žádný klinický program. Prodává se s označením „pouze pro výzkumné účely\".",
+      "en": "Not a registered medicine anywhere in the world, and no clinical programme is under way with it. It is sold labelled \"for research use only\"."
+    },
+    "wadaProhibited": true,
+    "wadaCategory": "S0 — neschválené látky (jakákoli farmakologicky účinná látka bez schválení kteroukoli lékovou agenturou je pro sportovce zakázaná)",
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaný a nesmí se prodávat k humánnímu použití.\n\nPro sportovce pod dopingovou kontrolou je podstatné, že kategorie zakázaných látek nezahrnuje jen jmenovitě uvedené položky. Vztahuje se i na jakoukoli farmakologicky účinnou látku, která nemá schválení žádné lékové agentury — a MOTS-c do téhle skupiny spadá.",
+      "en": "It is registered neither in Czechia nor in the European Union and may not be sold for human use.\n\nFor athletes under anti-doping testing it matters that the prohibited categories do not cover only named items. They also cover any pharmacologically active substance without approval from any drug agency — and MOTS-c falls into that group."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 175,
+    "glyph": "mitochondrial"
+  },
+  "sources": [
+    {
+      "title": "The mitochondrial-derived peptide MOTS-c promotes metabolic homeostasis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=MOTS-c+mitochondrial+derived+peptide+metabolic+homeostasis",
+      "type": "pubmed"
+    },
+    {
+      "title": "Přehled publikací k MOTS-c na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=MOTS-c",
+      "type": "pubmed"
+    },
+    {
+      "title": "Klinické studie s analogy mitochondriálních peptidů",
+      "url": "https://clinicaltrials.gov/search?intr=MOTS-c",
+      "type": "clinicaltrials"
+    },
+    {
+      "title": "WADA — seznam zakázaných látek",
+      "url": "https://www.wada-ama.org/en/prohibited-list",
+      "type": "regulatory"
+    }
+  ],
+  "lastVerified": "2026-08-24",
+  "contentComplete": true
+}

@@ -1,0 +1,792 @@
+{
+  "id": "hgh",
+  "name": "Růstový hormon (somatropin)",
+  "aliases": [
+    "HGH",
+    "somatropin",
+    "hGH 191AA",
+    "lidský růstový hormon",
+    "Genotropin",
+    "Norditropin"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "peptide_hormone",
+  "classNote": {
+    "cs": "Bílkovina o 191 aminokyselinách, tedy nikoli krátký peptid, ale plnohodnotný hormon. Vyrábí se biotechnologicky, geneticky upravenými bakteriemi nebo buňkami, a je totožný s hormonem, který produkuje lidský podvěsek mozkový.\n\nOznačení „191AA\" v nabídkách odkazuje právě na tuhle shodu. Rozdíl proti sekretagogům je zásadní: ty pobízejí tělo k vlastní produkci, tohle je hormon sám.",
+    "en": "A 191-amino-acid protein — not a short peptide but a full hormone. It is produced biotechnologically by genetically modified bacteria or cells and is identical to the hormone made by the human pituitary.\n\nThe designation \"191AA\" in listings refers to exactly that identity. The difference from secretagogues is fundamental: those prompt the body's own production, this is the hormone itself."
+  },
+  "aminoAcidCount": 191,
+  "molecularWeight": 22124,
+  "categories": [
+    "gh_axis",
+    "muscle",
+    "metabolic"
+  ],
+  "primaryCategory": "gh_axis",
+  "history": {
+    "discoveredYear": 1956,
+    "discoveredBy": "Choh Hao Li a kolegové",
+    "originalPurpose": {
+      "cs": "Určen pro děti, které kvůli nedostatku vlastního růstového hormonu nerostly. Šlo o náhradu chybějícího hormonu, ne o zlepšování zdravých.",
+      "en": "Intended for children who were not growing due to a lack of their own growth hormone. It was replacement of a missing hormone, not enhancement of the healthy."
+    },
+    "milestones": [
+      {
+        "year": 1958,
+        "event": {
+          "cs": "První podání dítěti. Hormon se tehdy získával z podvěsků mozkových zemřelých dárců — jinak se získat nedal a na jedno dítě ho bylo potřeba obrovské množství.",
+          "en": "First administration to a child. The hormone was then extracted from the pituitaries of deceased donors — there was no other source, and treating one child required an enormous quantity."
+        }
+      },
+      {
+        "year": 1985,
+        "event": {
+          "cs": "Podávání hormonu z lidských dárců bylo náhle zastaveno. U léčených se začala objevovat Creutzfeldtova-Jakobova nemoc — smrtelné onemocnění mozku přenesené v přípravku. Nemoc propukala i po dvaceti a více letech od podání.\n\nTéhož roku byl schválen rekombinantní hormon vyráběný biotechnologicky, čímž se problém přenosu vyřešil.",
+          "en": "Administration of donor-derived hormone was abruptly halted. Creutzfeldt-Jakob disease began appearing in treated patients — a fatal brain disease transmitted in the preparation. It broke out even twenty or more years after administration.\n\nThe same year, biotechnologically produced recombinant hormone was approved, resolving the transmission problem."
+        }
+      },
+      {
+        "year": 1990,
+        "event": {
+          "cs": "Publikována malá studie u dvanácti starších mužů: po šesti měsících podávání jim přibylo asi 9 % beztukové hmoty a ubylo 14 % tuku. Tahle jediná práce odstartovala celé odvětví omlazování růstovým hormonem — přestože ve stejné studii nedošlo ke zlepšení svalové síly ani výkonnosti.",
+          "en": "A small study in twelve older men was published: after six months of administration they gained about 9 % lean mass and lost 14 % fat. That single paper launched the entire growth hormone rejuvenation industry — even though in the same study there was no improvement in muscle strength or performance."
+        }
+      },
+      {
+        "year": 2003,
+        "event": {
+          "cs": "Časopis, který studii z roku 1990 otiskl, zveřejnil komentář vymezující se proti tomu, jak se jejími výsledky argumentuje. Autor původní práce sám opakovaně upozorňoval, že jeho zjištění se na zdravé lidi vztahovat nemá.",
+          "en": "The journal that published the 1990 study issued a commentary distancing itself from how its results were being used. The original author himself repeatedly pointed out that his findings were not meant to apply to healthy people."
+        }
+      },
+      {
+        "year": 2007,
+        "event": {
+          "cs": "Souhrnná analýza studií u zdravých starších lidí potvrdila mírné změny složení těla, ale žádné zlepšení síly ani funkce — a výrazně vyšší výskyt nežádoucích účinků oproti placebu.",
+          "en": "A pooled analysis of trials in healthy older people confirmed modest body composition changes but no improvement in strength or function — and markedly more adverse effects than placebo."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Registrovaný lék s jasně vymezenými indikacemi, dostupný pouze na předpis a u nás vázaný na specializovaná pracoviště. Vývoj pokračuje směrem k formám podávaným jednou týdně místo denně.\n\nSoučasně jde o jednu z nejrozšířenějších látek na černém trhu, kde se prodává k hubnutí, budování svalů a omlazování. To jsou použití, pro která nebyl schválen nikde a u kterých data buď chybí, nebo vycházejí nepříznivě.",
+      "en": "A registered medicine with clearly defined indications, available only on prescription and, here, restricted to specialist centres. Development continues towards once-weekly rather than daily forms.\n\nAt the same time it is one of the most widespread substances on the black market, sold for weight loss, muscle building and rejuvenation. Those are uses for which it was approved nowhere and where the data are either missing or unfavourable."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeHours": 3,
+    "halfLifeRange": "2 až 4 hodiny po podkožním podání",
+    "halfLifeSource": "manufacturer_label",
+    "halfLifeSourceCitation": "Souhrny údajů o přípravcích se somatropinem (EMA, FDA)",
+    "halfLifeNote": {
+      "cs": "Poločas po podkožním podání jsou zhruba tři hodiny, ale to číslo samo o sobě mate. Hormon totiž nepůsobí přímo — většinu jeho účinků zprostředkuje IGF-1, který se tvoří v játrech a v krvi zůstává mnohem déle.\n\nProto platí, že hormon zmizí za půl dne, zatímco jeho následek trvá dny. Měřit hladinu růstového hormonu má u dlouhodobého podávání malou cenu; smysluplný ukazatel je IGF-1.\n\nZ krátkého poločasu plyne i schéma podávání: registrované přípravky se píchají jednou denně večer, aby se napodobil noční vrchol. Nepřetržité zvýšení hladiny, které vzniká při vysokých dávkách několikrát denně, je stav, jaký v přirozené fyziologii nenastává — a právě on stojí za většinou nežádoucích účinků.",
+      "en": "The half-life after subcutaneous administration is about three hours, but that number alone is misleading. The hormone does not act directly — most of its effects are mediated by IGF-1, produced in the liver and persisting in the blood far longer.\n\nSo the hormone disappears within half a day while its consequence lasts days. Measuring growth hormone levels is of little use with long-term administration; the meaningful marker is IGF-1.\n\nThe short half-life also dictates the dosing scheme: registered products are injected once daily in the evening to mimic the nocturnal peak. The continuous elevation produced by high doses several times a day is a state that does not occur in natural physiology — and it is behind most of the adverse effects."
+    },
+    "tmaxHours": 4,
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje vůbec. Bílkovina o 191 aminokyselinách se v žaludku rozloží stejně jako maso.\n\nPřípravky prodávané jako „HGH v tabletách\", spreji nebo pod jazyk žádný růstový hormon do těla nedostanou. Obvykle obsahují aminokyseliny nebo bylinné výtažky s tvrzením, že podpoří vlastní produkci; doloženo to není.",
+      "en": "It does not work by mouth at all. A 191-amino-acid protein is broken down in the stomach just like meat.\n\nProducts sold as \"HGH tablets\", sprays or sublingual forms deliver no growth hormone into the body. They usually contain amino acids or herbal extracts with a claim of supporting the body's own production; this is not documented."
+    },
+    "metabolism": {
+      "cs": "Odbourává se v játrech a ledvinách štěpením bílkoviny. Účinek zprostředkuje IGF-1 tvořený v játrech.",
+      "en": "Cleared in the liver and kidneys by protein breakdown. The effect is mediated by IGF-1 produced in the liver."
+    }
+  },
+  "evidence": {
+    "grade": "A",
+    "summary": {
+      "cs": "Jedna z nejlépe prozkoumaných látek v tomto katalogu — a zároveň jedna z těch, u kterých se důkazy nejčastěji zneužívají.\n\nCo je doloženo důkladně: u dětí a dospělých se skutečným nedostatkem růstového hormonu podávání funguje. Děti rostou, dospělým se mění složení těla, zlepšuje se kvalita života a upravují se hodnoty, které byly nemocí posunuté. Tohle stojí na desítkách randomizovaných studií a na registračních datech.\n\nCo je doloženo u zdravých lidí: podávání zvýší podíl beztukové hmoty a sníží tuk. Zní to jako potvrzení všech nadějí, jenže souhrnná analýza studií u zdravých starších lidí přidala dvě zjištění, která se v propagaci neobjevují. Za prvé, svalová síla ani tělesná funkce se nezlepšily — přibylo hlavně vody a nesvalové beztukové hmoty. Za druhé, nežádoucí účinky byly výrazně častější než u placeba.\n\nCo doloženo není vůbec: že by podávání zdravým lidem prodloužilo život nebo zpomalilo stárnutí. Studie, které by tohle měřily, neexistují. Data ze zvířat a od lidí s vrozeně sníženým působením růstového hormonu naznačují spíš opak — méně signálu z téhle osy se pojí s delším životem.",
+      "en": "One of the best-studied substances in this catalogue — and also one whose evidence is most often misused.\n\nThoroughly documented: in children and adults with genuine growth hormone deficiency, administration works. Children grow, adults' body composition changes, quality of life improves and values displaced by the disease normalise. This rests on dozens of randomised trials and on registration data.\n\nDocumented in healthy people: administration raises lean mass and lowers fat. That sounds like confirmation of every hope, but a pooled analysis of trials in healthy older people added two findings that never appear in promotion. First, muscle strength and physical function did not improve — what increased was mainly water and non-muscle lean mass. Second, adverse effects were markedly more frequent than with placebo.\n\nNot documented at all: that giving it to healthy people extends life or slows ageing. Studies measuring that do not exist. Data from animals and from people with congenitally reduced growth hormone signalling suggest the opposite — less signalling through this axis is associated with longer life."
+    },
+    "humanTrialCount": 60,
+    "largestHumanTrialN": 2000,
+    "findings": [
+      {
+        "claim": {
+          "cs": "U dětí s prokázaným nedostatkem růstového hormonu podávání obnovuje růst a umožňuje dosáhnout výšky blízké očekávané.",
+          "en": "In children with proven growth hormone deficiency, administration restores growth and allows a height close to the expected one."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "positive",
+        "citation": "Registrační data a dlouhodobé registry léčby somatropinem u dětí."
+      },
+      {
+        "claim": {
+          "cs": "U dospělých s nedostatkem růstového hormonu zlepšuje podávání složení těla, hustotu kostí a kvalitu života.",
+          "en": "In adults with growth hormone deficiency, administration improves body composition, bone density and quality of life."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "positive",
+        "citation": "Registrační studie pro indikaci deficitu růstového hormonu u dospělých."
+      },
+      {
+        "claim": {
+          "cs": "U zdravých starších lidí zvýšilo podávání beztukovou hmotu a snížilo tuk, ale nezlepšilo svalovou sílu ani tělesnou funkci. Nežádoucí účinky byly výrazně častější než u placeba.",
+          "en": "In healthy older people, administration increased lean mass and reduced fat but did not improve muscle strength or physical function. Adverse effects were markedly more frequent than with placebo."
+        },
+        "species": "human",
+        "studyType": "meta_analysis",
+        "participantCount": 220,
+        "outcome": "mixed",
+        "citation": "Souhrnná analýza randomizovaných studií růstového hormonu u zdravých starších osob, Annals of Internal Medicine, 2007."
+      },
+      {
+        "claim": {
+          "cs": "Podávání hormonu získávaného z lidských dárců vedlo u části léčených k přenosu Creutzfeldtovy-Jakobovy nemoci, s propuknutím i po desítkách let.",
+          "en": "Administration of donor-derived hormone transmitted Creutzfeldt-Jakob disease to some recipients, with onset even decades later."
+        },
+        "species": "human",
+        "studyType": "observational",
+        "outcome": "negative",
+        "citation": "Sledování kohort léčených hypofyzárním růstovým hormonem před rokem 1985."
+      },
+      {
+        "claim": {
+          "cs": "U lidí s vrozeně sníženou citlivostí na růstový hormon je pozorován výrazně nižší výskyt cukrovky a nádorů.",
+          "en": "In people with congenitally reduced growth hormone sensitivity, markedly lower rates of diabetes and cancer are observed."
+        },
+        "species": "human",
+        "studyType": "observational",
+        "outcome": "mixed",
+        "citation": "Dlouhodobé sledování kohorty s Laronovým syndromem."
+      }
+    ],
+    "replicationStatus": "independently_replicated"
+  },
+  "risk": {
+    "tier": "R2",
+    "reasons": [
+      {
+        "cs": "Jako registrovaný lék má výborně popsaný bezpečnostní profil — ale ten platí pro dávky a populaci, pro které byl schválen: pro léčbu nedostatku hormonu pod lékařským dohledem.",
+        "en": "As a registered medicine it has an excellently characterised safety profile — but that applies to the doses and population it was approved for: treating hormone deficiency under medical supervision."
+      },
+      {
+        "cs": "Dávky používané mimo lékařský dohled bývají několikanásobně vyšší než léčebné. Právě v tomhle pásmu se objevují závažné nežádoucí účinky, které při náhradní léčbě prakticky nejsou.",
+        "en": "Doses used outside medical supervision are typically several times higher than therapeutic ones. It is in that range that the serious adverse effects appear which barely occur with replacement therapy."
+      },
+      {
+        "cs": "Účinky jsou vratné jen zčásti. Zvětšení rukou, nohou, čelisti a vnitřních orgánů při dlouhodobém nadbytku už neustoupí.",
+        "en": "The effects are only partly reversible. Enlargement of hands, feet, jaw and internal organs from long-term excess does not recede."
+      },
+      {
+        "cs": "Padělky jsou u této látky pravidlem, ne výjimkou. Na černém trhu se prodává buď zlomek deklarovaného množství, nebo úplně jiná látka.",
+        "en": "Counterfeits are the rule here, not the exception. What is sold on the black market is either a fraction of the stated amount or a completely different substance."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Akromegalie — nevratné zvětšení rukou, nohou, rysů obličeje a vnitřních orgánů při dlouhodobém nadbytku",
+        "en": "Acromegaly — irreversible enlargement of hands, feet, facial features and internal organs from long-term excess"
+      },
+      {
+        "cs": "Cukrovka a porucha glukózové tolerance",
+        "en": "Diabetes and impaired glucose tolerance"
+      },
+      {
+        "cs": "Zvětšení srdečního svalu a srdeční selhání při dlouhodobých vysokých dávkách",
+        "en": "Enlargement of the heart muscle and heart failure with long-term high doses"
+      },
+      {
+        "cs": "Nitrolební hypertenze — zvýšený tlak v mozku s bolestí hlavy a poruchou vidění",
+        "en": "Intracranial hypertension — raised pressure in the brain with headache and visual disturbance"
+      },
+      {
+        "cs": "Přenos Creutzfeldtovy-Jakobovy nemoci u přípravků z lidských dárců, historicky",
+        "en": "Transmission of Creutzfeldt-Jakob disease from donor-derived preparations, historically"
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Vztah mezi růstovým hormonem a nádory je oboustranně nejasný, ale vážný. IGF-1 podporuje dělení buněk a brání jejich zániku. U léčených dětí se dlouhodobě sleduje výskyt nádorů; u zdravých dospělých na vysokých dávkách takové sledování neexistuje.",
+        "en": "The relationship between growth hormone and cancer is unclear in both directions, but serious. IGF-1 promotes cell division and prevents cell death. Treated children are monitored long-term for cancer incidence; for healthy adults on high doses no such monitoring exists."
+      },
+      {
+        "cs": "Pozorování u lidí i zvířat s vrozeně sníženým působením růstového hormonu ukazují nižší výskyt nádorů a cukrovky a v některých případech delší život. To je nepohodlný nález pro představu, že doplňování hormonu stárnutí zpomaluje.",
+        "en": "Observations in humans and animals with congenitally reduced growth hormone signalling show lower rates of cancer and diabetes and, in some cases, longer life. That is an inconvenient finding for the idea that supplementing the hormone slows ageing."
+      },
+      {
+        "cs": "Dlouhodobé podávání zvenčí utlumí vlastní produkci. Jak rychle a zda úplně se obnoví po vysazení u zdravého dospělého, není dobře popsáno.",
+        "en": "Long-term administration from outside suppresses the body's own production. How quickly, and whether fully, it recovers after stopping in a healthy adult is not well described."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Růstový hormon se tvoří v podvěsku mozkovém a vyplavuje se v nárazech, převážně v noci. Působí dvěma cestami.\n\nPřímo ovlivňuje tukovou tkáň — podporuje uvolňování tuku ze zásob — a působí proti inzulinu, takže zvyšuje hladinu cukru v krvi. To je jeho původní role: v době hladovění zajistit, aby tělo sáhlo po tuku a šetřilo bílkovinu.\n\nNepřímo, a to je většina účinků na růst tkání, působí přes IGF-1. Ten se tvoří hlavně v játrech jako odpověď na růstový hormon a je to on, kdo dává buňkám signál k dělení a růstu.\n\nZ téhle dvojkolejnosti plyne většina toho, co se u růstového hormonu děje. Přírůstek beztukové hmoty je zčásti skutečná tkáň a zčásti zadržená voda. Zvýšení cukru v krvi není nežádoucí účinek přidaný navrch, ale přímý důsledek toho, jak hormon funguje. A rozšíření rukou, nohou a rysů obličeje při nadbytku je totéž, co u dítěte způsobí růst — jen v době, kdy už se růstové štěrbiny uzavřely a růst do délky není možný.",
+    "en": "Growth hormone is made in the pituitary and released in bursts, mostly at night. It acts by two routes.\n\nDirectly it affects fat tissue — promoting release of fat from stores — and works against insulin, raising blood sugar. That is its original role: during fasting, to make the body reach for fat and spare protein.\n\nIndirectly, and this accounts for most of the tissue growth effects, it acts through IGF-1. This is produced mainly in the liver in response to growth hormone, and it is IGF-1 that signals cells to divide and grow.\n\nMost of what happens with growth hormone follows from this dual track. The gain in lean mass is partly real tissue and partly retained water. Raised blood sugar is not an adverse effect bolted on, but a direct consequence of how the hormone works. And the broadening of hands, feet and facial features in excess is the same thing that makes a child grow — only at a time when the growth plates have closed and lengthwise growth is no longer possible."
+  },
+  "mechanismSimple": {
+    "cs": "Je to hormon samotný, ne látka, která ho pobízí. Uvolňuje tuk ze zásob, působí proti inzulinu a přes IGF-1 dává tkáním signál růst. U člověka, kterému chybí, to léčí nemoc. U zdravého to složení těla trochu změní, ale sílu ani výkon nezlepší — a v dávkách nad léčebné mění tvar rukou, nohou a obličeje nevratně.",
+    "en": "It is the hormone itself, not a substance that prompts it. It releases fat from stores, works against insulin and, through IGF-1, tells tissues to grow. In someone lacking it, this treats a disease. In a healthy person it shifts body composition slightly but improves neither strength nor performance — and above therapeutic doses it irreversibly changes the shape of hands, feet and face."
+  },
+  "claimedUses": [
+    {
+      "cs": "Léčba prokázaného nedostatku růstového hormonu u dětí a dospělých",
+      "en": "Treatment of proven growth hormone deficiency in children and adults"
+    },
+    {
+      "cs": "Přírůstek svalové hmoty a úbytek tuku u zdravých",
+      "en": "Muscle gain and fat loss in the healthy"
+    },
+    {
+      "cs": "Zpomalení stárnutí",
+      "en": "Slowing ageing"
+    },
+    {
+      "cs": "Rychlejší hojení zranění",
+      "en": "Faster healing of injuries"
+    },
+    {
+      "cs": "Zlepšení kvality spánku a pleti",
+      "en": "Improved sleep and skin quality"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Obnovení růstu u dětí s nedostatkem hormonu",
+      "en": "Restoration of growth in children with hormone deficiency"
+    },
+    {
+      "cs": "Zvýšení beztukové hmoty a snížení tuku — u zdravých bez zlepšení síly a funkce",
+      "en": "Increased lean mass and reduced fat — in healthy people without improvement in strength or function"
+    },
+    {
+      "cs": "Zvýšení hladiny IGF-1",
+      "en": "Increased IGF-1 levels"
+    },
+    {
+      "cs": "Zadržování vody a zhoršení citlivosti na inzulin",
+      "en": "Water retention and worsened insulin sensitivity"
+    },
+    {
+      "cs": "Zvětšení rukou, nohou a rysů obličeje při dlouhodobém nadbytku",
+      "en": "Enlargement of hands, feet and facial features with long-term excess"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Studie prokázala, že růstový hormon omladí o dvacet let.",
+        "en": "A study proved growth hormone reverses ageing by twenty years."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Tohle tvrzení má konkrétní původ: studii z roku 1990 na dvanácti mužích, kde po šesti měsících přibylo asi 9 % beztukové hmoty. Autor v článku napsal, že rozsah změn odpovídá tomu, co se ztratí za deset až dvacet let stárnutí. Z téhle jediné věty vzniklo celé odvětví.\n\nCo se v propagaci neuvádí: ve stejné studii se nezlepšila svalová síla ani výkonnost. Změřilo se složení těla, ne funkce. Podobnost s mladším tělem byla podobnost na váze a v měření, ne ve schopnostech.\n\nPozdější souhrnná analýza to potvrdila u většího počtu lidí a přidala druhou půlku obrázku: nežádoucí účinky byly výrazně častější než u placeba. Autor původní studie i časopis, který ji otiskl, se proti způsobu, jakým se výsledky používají, veřejně vymezili.",
+        "en": "This claim has a specific origin: a 1990 study in twelve men where six months produced about 9 % more lean mass. The author wrote that the magnitude of change matched what is lost over ten to twenty years of ageing. An entire industry grew out of that single sentence.\n\nWhat promotion omits: in the same study, muscle strength and performance did not improve. Body composition was measured, not function. The resemblance to a younger body was a resemblance on the scales and in measurements, not in capability.\n\nA later pooled analysis confirmed this in more people and added the other half of the picture: adverse effects were markedly more frequent than with placebo. Both the original author and the journal that published it publicly objected to how the results were being used."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Je to přirozený hormon, který tělu s věkem ubývá — jen ho doplňuji.",
+        "en": "It's a natural hormone that declines with age — I'm just replacing it."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Že hladina s věkem klesá, je pravda. Že jde o nedostatek, který je třeba doplnit, nikoli.\n\nSkutečný nedostatek růstového hormonu je nemoc s příčinou — poškozením podvěsku mozkového, nádorem, vrozenou vadou — a diagnostikuje se stimulačními testy, ne měřením jednoho odběru. Postupný pokles ve stáří je něco jiného: děje se u všech, je součástí normálního průběhu a není zřejmé, že je to porucha, kterou je dobré napravit.\n\nDoplňuje se navíc většinou tak, že výsledná hladina překročí i tu, kterou měl dotyčný ve dvaceti. To už není doplnění chybějícího, ale nadbytek — a právě nadbytek stojí za nevratnými změnami.",
+        "en": "That levels decline with age is true. That this is a deficiency needing replacement is not.\n\nGenuine growth hormone deficiency is a disease with a cause — pituitary damage, a tumour, a congenital defect — and is diagnosed with stimulation tests, not a single blood draw. The gradual decline in old age is a different thing: it happens to everyone, is part of the normal course, and it is not obvious that it is a fault worth correcting.\n\nMoreover, replacement is usually done so that the resulting level exceeds even what the person had at twenty. That is no longer replacing what is missing but creating excess — and it is excess that causes the irreversible changes."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Sekretagogy jsou jen slabší náhražka, hormon je to pravé.",
+        "en": "Secretagogues are just a weaker substitute; the hormone is the real thing."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Ohledně síly účinku to platí. Injekce hormonu dosáhne hladin, na které sekretagogy nedosáhnou, protože nejsou omezené zásobou v podvěsku mozkovém ani zpětnou vazbou.\n\nZ toho ale neplyne, že je to lepší volba. Právě neexistence stropu je důvod, proč jsou u hormonu možné nevratné následky, které u sekretagogů popsané nejsou. Zpětná vazba není překážka, kterou je dobré obejít — je to pojistka.\n\nSprávné srovnání tedy nezní „slabší versus silnější\", ale „omezené shora versus neomezené\".",
+        "en": "On potency, this holds. Injecting the hormone reaches levels secretagogues cannot, because it is limited neither by the pituitary's store nor by feedback.\n\nIt does not follow that it is the better choice. The absence of a ceiling is precisely why irreversible consequences are possible with the hormone that are not described for secretagogues. Feedback is not an obstacle worth bypassing — it is a safeguard.\n\nThe right comparison is therefore not \"weaker versus stronger\" but \"capped versus uncapped\"."
+      }
+    },
+    {
+      "claim": {
+        "cs": "HGH v tabletách nebo spreji funguje stejně a je bezpečnější.",
+        "en": "HGH in tablets or spray works the same and is safer."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Bílkovina o 191 aminokyselinách se v žaludku rozloží na aminokyseliny. Do krve se v nezměněné podobě nedostane nic — tohle není otázka horší vstřebatelnosti, ale nemožnosti.\n\nPřípravky prodávané pod tímto názvem obvykle obsahují aminokyseliny nebo bylinné výtažky a tvrdí, že podporují vlastní produkci hormonu. Doloženo to není. Jsou skutečně bezpečnější, ale hlavně proto, že nedělají nic.",
+        "en": "A 191-amino-acid protein is broken down into amino acids in the stomach. Nothing reaches the blood intact — this is not a matter of poorer absorption but of impossibility.\n\nProducts sold under this name usually contain amino acids or herbal extracts and claim to support the body's own production. That is not documented. They are indeed safer, but mainly because they do nothing."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "approved_label",
+    "route": [
+      "subcutaneous"
+    ],
+    "unit": "IU",
+    "startingDose": "u dospělých s prokázaným nedostatkem se zahajuje nízko, řádově 0,15 až 0,3 mg denně (přibližně 0,45 až 0,9 IU)",
+    "maintenanceDose": "léčebná dávka u dospělých se řídí hladinou IGF-1, obvykle do 1 mg denně (přibližně 3 IU)",
+    "maxReported": "v komunitní praxi se uvádějí 4 až 10 IU denně, tedy několikanásobek léčebné dávky",
+    "titrationSchedule": "u léčby se dávka zvyšuje pozvolna podle IGF-1 a snášenlivosti, ne podle pocitu",
+    "frequency": "jednou denně, večer",
+    "timing": {
+      "cs": "Večer před spaním, aby se napodobil přirozený noční vrchol. Rozdělování do několika dávek denně, běžné v komunitní praxi, tenhle rytmus stírá.",
+      "en": "In the evening before bed, to mimic the natural nocturnal peak. Splitting into several doses a day, common in community practice, erases that rhythm."
+    },
+    "foodInteraction": {
+      "cs": "Sacharidy a inzulin tlumí působení růstového hormonu na uvolňování tuku. Odtud pochází komunitní zvyk podávat ho s odstupem od jídla.",
+      "en": "Carbohydrates and insulin blunt growth hormone's effect on fat release. Hence the community habit of injecting it away from meals."
+    },
+    "notes": {
+      "cs": "Nejprve k jednotkám, protože jsou u této látky zdrojem trvalého zmatku. Růstový hormon se udává v miligramech i v mezinárodních jednotkách a platí přepočet 1 mg ≈ 3 IU. Vialka označená „10 IU\" tedy obsahuje zhruba 3,3 mg. Kdo si tenhle přepočet neuvědomí, může se splést trojnásobně.\n\nLéčebné dávkování se řídí hladinou IGF-1, ne pocitem ani hmotností. Cílem je dostat hodnotu do pásma odpovídajícího věku, ne co nejvýš.\n\nJak se to dělá mimo lékárnu: dávky uváděné v komunitní praxi — 4 až 10 IU denně — jsou několikanásobkem léčebných. V tomhle pásmu se objevuje otok rukou, syndrom karpálního tunelu, bolesti kloubů a zhoršení glukózové tolerance, a to spolehlivě, ne výjimečně. Změny tvaru rukou, nohou a obličeje přicházejí po letech a už nezmizí.\n\nPřepočet na stříkačku: vialka 10 IU naředěná 1 ml bakteriostatické vody dá 10 IU/ml, tedy 0,1 IU na jeden dílek inzulinové stříkačky U-100. Dávka 2 IU je pak 20 dílků. Pozor: dílky na stříkačce jsou jednotky inzulinu, ne jednotky růstového hormonu — vztah mezi nimi vytváří teprve zvolený objem vody.",
+      "en": "First a word on units, because they are a permanent source of confusion here. Growth hormone is stated both in milligrams and in international units, with a conversion of 1 mg ≈ 3 IU. A vial labelled \"10 IU\" therefore contains roughly 3.3 mg. Anyone unaware of this conversion can be off by a factor of three.\n\nTherapeutic dosing is guided by IGF-1 levels, not by feel or body weight. The goal is to bring the value into the age-appropriate range, not as high as possible.\n\nHow it is done outside a pharmacy: the doses cited in community practice — 4 to 10 IU daily — are several times therapeutic ones. In that range, hand swelling, carpal tunnel syndrome, joint pain and worsened glucose tolerance appear reliably, not exceptionally. Changes to the shape of hands, feet and face come after years and do not go away.\n\nSyringe conversion: a 10 IU vial reconstituted with 1 ml of bacteriostatic water gives 10 IU/ml, i.e. 0.1 IU per mark on a U-100 insulin syringe. A 2 IU dose is then 20 marks. Note: the marks on the syringe are insulin units, not growth hormone units — the relationship between them is created only by the chosen water volume."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "léčebné podávání je dlouhodobé a souvislé; komunitní praxe uvádí kúry tří až šesti měsíců",
+    "washout": "v komunitní praxi několik měsíců",
+    "notes": {
+      "cs": "U léčby nedostatku se necykluje — chybějící hormon se doplňuje trvale, stejně jako se trvale doplňuje hormon štítné žlázy.\n\nV komunitní praxi se cykluje ze dvou důvodů: kvůli ceně a kvůli obavě z útlumu vlastní produkce. Ta obava má opodstatnění, i když přesná data u zdravých dospělých chybí.\n\nDruhá věc, která se v diskusích o kúrách ztrácí: nevratné změny nevznikají za jednu kúru, ale postupným součtem. Kdo opakuje kúry roky, dostane se ke stejnému výsledku jako při souvislém podávání, jen pomaleji.",
+      "en": "Deficiency treatment is not cycled — a missing hormone is replaced continuously, just as thyroid hormone is.\n\nCommunity practice cycles for two reasons: cost, and fear of suppressing the body's own production. That fear has a basis, though precise data in healthy adults are lacking.\n\nA second thing lost in discussions about cycles: irreversible changes do not arise from one course but from gradual accumulation. Someone repeating courses for years arrives at the same result as continuous use, only more slowly."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      10,
+      12,
+      16,
+      36
+    ],
+    "diluent": "registrované přípravky se dodávají s vlastním rozpouštědlem nebo jako hotový roztok v peru; přípravky z neregulovaného trhu se ředí bakteriostatickou vodou",
+    "storageLyophilized": {
+      "cs": "Registrovaný přípravek podle pokynů výrobce, obvykle v chladničce při 2 až 8 °C, chráněný před světlem a mrazem. Zmrznutí přípravek znehodnotí.",
+      "en": "The registered product per the manufacturer's instructions, usually refrigerated at 2 to 8 °C, protected from light and freezing. Freezing ruins the product."
+    },
+    "storageReconstituted": {
+      "cs": "Po naředění vždy v chladničce. U registrovaného přípravku platí lhůta z příbalové informace, obvykle několik týdnů. Růstový hormon je velká bílkovina a je citlivější na teplo a mechanické namáhání než krátké peptidy — nesmí se třepat.",
+      "en": "Always refrigerated after reconstitution. For the registered product the period in the package leaflet applies, usually a few weeks. Growth hormone is a large protein and is more sensitive to heat and mechanical stress than short peptides — it must not be shaken."
+    },
+    "stabilityDaysReconstituted": 28,
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Registrované přípravky přicházejí buď jako hotový roztok v peru, nebo jako prášek s vlastním rozpouštědlem a přesným návodem. V obou případech odpadá počítání.\n\nCo následuje, se týká přípravků z neregulovaného trhu. Voda se přidává pomalu po stěně, vialka se převaluje mezi prsty. U růstového hormonu na tom záleží víc než u krátkých peptidů: velká bílkovina se při prudkém třepání a pěnění poškodí a ztratí účinek, aniž by to bylo na roztoku vidět.\n\nJe tu ale ještě jedna vrstva problému, kterou žádný správný postup neřeší. Růstový hormon je jedna z nejčastěji padělaných látek vůbec — jednak je drahý, jednak se jeho účinek projeví pomalu a nenápadně, takže se padělek dlouho nepozná. Rozbory vzorků z černého trhu opakovaně nacházejí zlomek deklarovaného množství nebo úplně jinou látku. Zadržená voda a otoky, které kupující považuje za důkaz, že přípravek funguje, umí způsobit i jiné a levnější látky.\n\nHistorická poznámka, která do téhle sekce patří: do roku 1985 se hormon získával z podvěsků mozkových zemřelých a přenášel smrtelné onemocnění mozku. Je to nejsilnější doklad toho, proč u biologických přípravků záleží na tom, odkud pocházejí.",
+      "en": "Registered products come either as a ready solution in a pen or as powder with its own solvent and precise instructions. Either way, no calculation is needed.\n\nWhat follows concerns products from the unregulated market. Water is added slowly down the wall and the vial is rolled between the fingers. With growth hormone this matters more than with short peptides: a large protein is damaged by vigorous shaking and foaming and loses activity without the solution looking any different.\n\nThere is a further layer of problem that no correct technique addresses. Growth hormone is among the most counterfeited substances of all — it is expensive, and its effect appears slowly and subtly, so a fake goes unnoticed for a long time. Analyses of black-market samples repeatedly find a fraction of the stated amount or an entirely different substance. Retained water and swelling, which a buyer takes as proof that the product works, can be produced by other and cheaper substances too.\n\nA historical note that belongs in this section: until 1985 the hormone was extracted from the pituitaries of the deceased and transmitted a fatal brain disease. It is the strongest demonstration of why, with biological preparations, the source matters."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [
+      {
+        "cs": "Zadržování vody a otoky, zejména rukou a kotníků",
+        "en": "Water retention and swelling, especially of the hands and ankles"
+      },
+      {
+        "cs": "Bolest kloubů a svalů",
+        "en": "Joint and muscle pain"
+      }
+    ],
+    "common": [
+      {
+        "cs": "Brnění a necitlivost prstů, syndrom karpálního tunelu",
+        "en": "Tingling and numbness in the fingers, carpal tunnel syndrome"
+      },
+      {
+        "cs": "Zvýšení hladiny cukru v krvi",
+        "en": "Increased blood sugar"
+      },
+      {
+        "cs": "Bolest hlavy",
+        "en": "Headache"
+      },
+      {
+        "cs": "Reakce v místě vpichu a úbytek podkožního tuku při opakovaném podání do stejného místa",
+        "en": "Injection site reactions and loss of subcutaneous fat with repeated injection at the same spot"
+      },
+      {
+        "cs": "Zvětšení prsní žlázy u mužů",
+        "en": "Breast tissue enlargement in men"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Vznik cukrovky 2. typu",
+        "en": "Onset of type 2 diabetes"
+      },
+      {
+        "cs": "Nitrolební hypertenze — bolest hlavy s poruchou vidění",
+        "en": "Intracranial hypertension — headache with visual disturbance"
+      },
+      {
+        "cs": "Snížení funkce štítné žlázy",
+        "en": "Reduced thyroid function"
+      },
+      {
+        "cs": "Bolest a otok v místě, kde už dřív probíhalo onemocnění kloubu",
+        "en": "Pain and swelling at a site of pre-existing joint disease"
+      }
+    ],
+    "serious": [
+      {
+        "cs": "Akromegalie při dlouhodobém nadbytku — nevratné zvětšení rukou, nohou, čelisti a vnitřních orgánů",
+        "en": "Acromegaly with long-term excess — irreversible enlargement of hands, feet, jaw and internal organs"
+      },
+      {
+        "cs": "Zvětšení srdečního svalu a srdeční selhání",
+        "en": "Enlargement of the heart muscle and heart failure"
+      },
+      {
+        "cs": "Skluz hlavice stehenní kosti u rostoucích dětí",
+        "en": "Slipped capital femoral epiphysis in growing children"
+      },
+      {
+        "cs": "Zánět slinivky břišní",
+        "en": "Pancreatitis"
+      }
+    ],
+    "frequencyDataSource": "clinical_trials",
+    "onsetTiming": {
+      "cs": "Otoky a bolesti kloubů se objevují v prvních týdnech a u léčebných dávek často po čase slábnou. U dávek nad léčebné neslábnou, ale narůstají. Změny tvaru kostí a rysů obličeje přicházejí po letech.",
+      "en": "Swelling and joint pain appear in the first weeks and, at therapeutic doses, often ease with time. Above therapeutic doses they do not ease but increase. Changes to bone shape and facial features come after years."
+    },
+    "reversibility": {
+      "cs": "Otoky, bolesti kloubů a brnění po snížení dávky nebo vysazení odezní. Zhoršení glukózové tolerance nemusí být plně vratné. Zvětšení kostí, chrupavek a vnitřních orgánů je nevratné — to je nejdůležitější rozdíl oproti většině ostatních látek v tomto katalogu.",
+      "en": "Swelling, joint pain and tingling resolve after a dose reduction or stopping. Worsened glucose tolerance may not fully reverse. Enlargement of bones, cartilage and internal organs is irreversible — the most important difference from most other substances in this catalogue."
+    },
+    "note": {
+      "cs": "Frekvence pocházejí z registračních studií a z dlouhodobých registrů, tedy z nejlepších dostupných zdrojů — ale vztahují se k léčebným dávkám u lidí s nedostatkem hormonu.\n\nU dávek používaných mimo lékařský dohled, které bývají několikanásobné, je výskyt nežádoucích účinků podstatně vyšší. Odhadovat, o kolik, není z registračních dat možné; existuje k tomu jen literatura o akromegalii, tedy o onemocnění z nadbytku vlastního hormonu, a ta popisuje přesně tytéž potíže.",
+      "en": "The frequencies come from registration trials and long-term registries — the best available sources — but they apply to therapeutic doses in people with hormone deficiency.\n\nAt the doses used outside medical supervision, typically several times higher, adverse effects are substantially more frequent. How much more cannot be estimated from registration data; the only relevant literature is on acromegaly, the disease of the body's own hormone excess, and it describes exactly the same problems."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Aktivní nádorové onemocnění",
+        "en": "Active malignancy"
+      },
+      {
+        "cs": "Akutní kritický stav — po velké operaci, při vícečetném poranění nebo akutním selhání dýchání",
+        "en": "Acute critical illness — after major surgery, multiple trauma or acute respiratory failure"
+      },
+      {
+        "cs": "Diabetická retinopatie v pokročilém stadiu",
+        "en": "Advanced diabetic retinopathy"
+      },
+      {
+        "cs": "Uzavřené růstové štěrbiny u dětí léčených pro poruchu růstu",
+        "en": "Closed growth plates in children treated for a growth disorder"
+      },
+      {
+        "cs": "Těhotenství",
+        "en": "Pregnancy"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Cukrovka nebo porucha glukózové tolerance",
+        "en": "Diabetes or impaired glucose tolerance"
+      },
+      {
+        "cs": "Nádor v anamnéze",
+        "en": "History of cancer"
+      },
+      {
+        "cs": "Onemocnění srdce",
+        "en": "Heart disease"
+      },
+      {
+        "cs": "Nedostatečně léčená porucha štítné žlázy nebo nadledvin",
+        "en": "Inadequately treated thyroid or adrenal disorder"
+      },
+      {
+        "cs": "Syndrom spánkové apnoe",
+        "en": "Sleep apnoea syndrome"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Zdraví dospělí bez prokázaného nedostatku",
+          "en": "Healthy adults without proven deficiency"
+        },
+        "concern": {
+          "cs": "Doložený přínos je omezen na změnu složení těla bez zlepšení síly a funkce, zatímco nežádoucí účinky jsou v randomizovaných studiích výrazně častější než u placeba. Poměr přínosu a rizika u téhle skupiny vychází nepříznivě — to není opatrnický názor, ale výsledek souhrnné analýzy.",
+          "en": "The documented benefit is limited to a change in body composition without improvement in strength or function, while adverse effects are markedly more frequent than placebo in randomised trials. The benefit-risk balance in this group is unfavourable — that is not a cautious opinion but the result of a pooled analysis."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Onkologická anamnéza",
+          "en": "History of cancer"
+        },
+        "concern": {
+          "cs": "IGF-1 podporuje dělení buněk a brání jejich zániku. U aktivního nádoru je podávání kontraindikováno, u nádoru v anamnéze vyžaduje rozvahu specialisty.",
+          "en": "IGF-1 promotes cell division and prevents cell death. With active cancer, administration is contraindicated; with a cancer history it requires specialist judgement."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé s cukrovkou",
+          "en": "People with diabetes"
+        },
+        "concern": {
+          "cs": "Růstový hormon působí přímo proti inzulinu. Zhoršení kompenzace je pravidlem, ne výjimkou, a dávky antidiabetik je nutné upravovat.",
+          "en": "Growth hormone works directly against insulin. Worsened control is the rule, not the exception, and diabetes medicine doses must be adjusted."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Mladiství a mladí dospělí",
+          "en": "Adolescents and young adults"
+        },
+        "concern": {
+          "cs": "Před uzavřením růstových štěrbin může podávání způsobit nadměrný růst do délky a poškození kyčelního kloubu. U mladých lidí s plně funkční osou navíc není co doplňovat.",
+          "en": "Before the growth plates close, administration can cause excessive lengthwise growth and hip joint damage. In young people with a fully functioning axis there is also nothing to replace."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Kontraindikováno. Hormonální osa je v těhotenství sama výrazně změněná a zásah do ní není namístě.",
+          "en": "Contraindicated. The hormonal axis is itself markedly altered in pregnancy and interfering with it is not appropriate."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Inzulin a perorální antidiabetika",
+        "description": {
+          "cs": "Růstový hormon působí proti inzulinu, takže potřeba antidiabetik roste. U léčeného diabetika je nutná úprava dávek a častější kontroly.",
+          "en": "Growth hormone counteracts insulin, so the need for diabetes medicines rises. In a treated diabetic, dose adjustment and more frequent checks are needed."
+        },
+        "severity": "high",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Kortikosteroidy",
+        "description": {
+          "cs": "Růstový hormon ovlivňuje přeměnu kortizolu v těle a může odhalit dosud skrytou nedostatečnost nadledvin. U člověka na náhradě je obvykle potřeba dávku zvýšit.",
+          "en": "Growth hormone affects cortisol conversion in the body and can unmask previously hidden adrenal insufficiency. Someone on replacement usually needs a dose increase."
+        },
+        "severity": "high",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Hormony štítné žlázy",
+        "description": {
+          "cs": "Podávání může odhalit dosud nepoznanou sníženou funkci štítné žlázy nebo změnit potřebu náhrady.",
+          "en": "Administration can unmask previously unrecognised low thyroid function or change the replacement requirement."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Estrogeny podávané ústy",
+        "description": {
+          "cs": "Snižují tvorbu IGF-1 v játrech, takže při jejich užívání je potřeba vyšší dávka hormonu ke stejnému účinku.",
+          "en": "They reduce IGF-1 production in the liver, so a higher hormone dose is needed for the same effect while taking them."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Bolest hlavy se zhoršujícím se nebo dvojitým viděním, zvracení — možné zvýšení nitrolebního tlaku",
+        "en": "Headache with worsening or double vision, vomiting — possible raised intracranial pressure"
+      },
+      {
+        "cs": "Výrazná žízeň, časté močení, únava — možné zhoršení glukózové tolerance",
+        "en": "Marked thirst, frequent urination, fatigue — possible worsening of glucose tolerance"
+      },
+      {
+        "cs": "Trvalé brnění a slabost v rukou, které neustupují po ránu",
+        "en": "Persistent tingling and weakness in the hands that do not ease by morning"
+      },
+      {
+        "cs": "Dušnost, otoky nohou, bušení srdce",
+        "en": "Breathlessness, leg swelling, palpitations"
+      },
+      {
+        "cs": "Pozorovaná změna tvaru rukou, nohou nebo rysů obličeje",
+        "en": "Noticed change in the shape of hands, feet or facial features"
+      },
+      {
+        "cs": "Silná bolest v nadbřišku vystřelující do zad",
+        "en": "Severe upper abdominal pain radiating to the back"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "IGF-1 — hlavní ukazatel, podle kterého se řídí i léčebné dávkování",
+        "en": "IGF-1 — the main marker, which also guides therapeutic dosing"
+      },
+      {
+        "cs": "Hladina cukru nalačno a glykovaný hemoglobin",
+        "en": "Fasting blood sugar and glycated haemoglobin"
+      },
+      {
+        "cs": "Funkce štítné žlázy",
+        "en": "Thyroid function"
+      },
+      {
+        "cs": "Krevní tlak a v případě delšího podávání i vyšetření srdce",
+        "en": "Blood pressure and, with longer use, a cardiac examination"
+      },
+      {
+        "cs": "Otoky, obvod prstů, příznaky útlaku nervů v zápěstí",
+        "en": "Swelling, finger circumference, signs of nerve compression in the wrist"
+      },
+      {
+        "cs": "Preventivní onkologické prohlídky odpovídající věku",
+        "en": "Age-appropriate cancer screening"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "ipamorelin",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Ipamorelin pobízí podvěsek mozkový, aby vyplavil vlastní růstový hormon. Podávání hormonu zvenčí ale tuhle vlastní produkci zpětnou vazbou utlumí — podvěsek dostává signál, že hormonu je dost.\n\nKombinace tedy tlačí na páku, kterou už podávaný hormon sám vyřadil z provozu. Čím vyšší dávka hormonu, tím menší prostor pro cokoli, co se snaží vyvolat vlastní vyplavení.\n\nPřidávají se přitom náklady a nežádoucí účinky obou látek.",
+        "en": "Ipamorelin prompts the pituitary to release the body's own growth hormone. But administering the hormone from outside suppresses that production by feedback — the pituitary is told there is enough.\n\nThe combination therefore pushes a lever that the administered hormone has already taken out of service. The higher the hormone dose, the less room for anything trying to trigger endogenous release.\n\nMeanwhile the cost and adverse effects of both substances add up."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Sečtené zadržování vody, otoky a bolesti kloubů",
+          "en": "Additive water retention, swelling and joint pain"
+        },
+        {
+          "cs": "Zhoršení citlivosti na inzulin z obou stran",
+          "en": "Worsened insulin sensitivity from both sides"
+        },
+        {
+          "cs": "Náklady navíc za látku, jejíž mechanismus je podávaným hormonem utlumen",
+          "en": "Extra cost for a substance whose mechanism the administered hormone suppresses"
+        }
+      ]
+    },
+    {
+      "partnerId": "cjc-1295-dac",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Stejná úvaha jako u ipamorelinu, jen z druhé strany. CJC-1295 s DAC napodobuje GHRH, tedy pokyn k vyplavení vlastního hormonu. Zvenčí podávaný růstový hormon tenhle pokyn přebíjí zpětnou vazbou.\n\nDvě látky tu dělají totéž, jen jedna přímo a druhá oklikou, která je zablokovaná.",
+        "en": "The same reasoning as with ipamorelin, from the other side. CJC-1295 with DAC mimics GHRH, the instruction to release the body's own hormone. Externally administered growth hormone overrides that instruction by feedback.\n\nTwo substances do the same thing here, one directly and the other by a detour that is blocked."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Vyšší IGF-1, než jakého dosáhne kterákoli látka sama",
+          "en": "Higher IGF-1 than either substance achieves alone"
+        },
+        {
+          "cs": "Sečtené zadržování vody a otoky",
+          "en": "Additive water retention and swelling"
+        }
+      ]
+    },
+    {
+      "partnerId": "mk-677",
+      "relationship": "avoid",
+      "rationale": {
+        "cs": "MK-677 zhoršuje citlivost na inzulin a zvyšuje hladinu cukru, což je u něj doloženo měřením. Růstový hormon dělá totéž a je to jeho základní vlastnost, ne vedlejší účinek.\n\nSpojením obou vzniká situace, kdy proti inzulinu působí dvě látky současně a nepřetržitě. U člověka s hraniční glukózovou tolerancí je to nejrychlejší cesta k tomu, aby se z hraniční stala zjevná.\n\nK tomu se sčítá zadržování vody, které je u obou látek výrazné, a hlad z MK-677, který jde proti důvodu, proč lidé růstový hormon berou.",
+        "en": "MK-677 worsens insulin sensitivity and raises blood sugar, which is documented by measurement. Growth hormone does the same, and for it this is a core property, not a side effect.\n\nCombining them creates a situation where two substances act against insulin simultaneously and continuously. In someone with borderline glucose tolerance, that is the fastest route from borderline to overt.\n\nAdded to this is water retention, marked with both, and hunger from MK-677, which works against the reason people take growth hormone."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Sečtené a nepřetržité působení proti inzulinu, s reálným rizikem vzniku cukrovky",
+          "en": "Additive and continuous action against insulin, with a real risk of developing diabetes"
+        },
+        {
+          "cs": "Výrazné zadržování vody a otoky, u části lidí až s útlakem nervů v zápěstí",
+          "en": "Marked water retention and swelling, in some people up to nerve compression at the wrist"
+        },
+        {
+          "cs": "Zvýšená chuť k jídlu, která jde proti zamýšlenému účinku",
+          "en": "Increased appetite working against the intended effect"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "approved_drug",
+    "detail": {
+      "cs": "Registrovaný lék na lékařský předpis. Indikace jsou úzce vymezené a vázané na doložený nedostatek hormonu nebo na konkrétní vrozená onemocnění. Použití k budování svalů, hubnutí a omlazování schváleno není nikde.",
+      "en": "A registered prescription medicine. Its indications are narrowly defined and tied to documented hormone deficiency or specific congenital conditions. Use for muscle building, weight loss and rejuvenation is approved nowhere."
+    },
+    "approvedIndications": [
+      {
+        "cs": "Nedostatek růstového hormonu u dětí i dospělých",
+        "en": "Growth hormone deficiency in children and adults"
+      },
+      {
+        "cs": "Turnerův syndrom",
+        "en": "Turner syndrome"
+      },
+      {
+        "cs": "Prader-Williho syndrom",
+        "en": "Prader-Willi syndrome"
+      },
+      {
+        "cs": "Porucha růstu u dětí narozených malých vzhledem k délce těhotenství",
+        "en": "Growth failure in children born small for gestational age"
+      },
+      {
+        "cs": "Porucha růstu při chronickém onemocnění ledvin u dětí",
+        "en": "Growth failure in chronic kidney disease in children"
+      }
+    ],
+    "approvedIn": [
+      "EU",
+      "CZ",
+      "US"
+    ],
+    "wadaProhibited": true,
+    "wadaCategory": "S2 — peptidové hormony, růstové faktory a příbuzné látky (zakázáno stále, v soutěži i mimo ni)",
+    "controlledSubstanceConcern": true,
+    "czEuStatus": {
+      "cs": "V České republice je registrovaným léčivým přípravkem na předpis; léčba je vázaná na specializovaná pracoviště a hrazená jen u schválených indikací.\n\nDržení a prodej mimo tento rámec je nakládáním s léčivem bez oprávnění. V řadě zemí je růstový hormon navíc zařazen mezi látky se zvláštním režimem právě kvůli zneužívání ve sportu a v kulturistice — v USA je jeho distribuce k jinému než schválenému účelu trestným činem podle zvláštního ustanovení.\n\nPro sportovce pod dopingovou kontrolou platí zákaz stále a existují testy, které rozliší podávaný hormon od vlastního.",
+      "en": "In Czechia it is a registered prescription medicine; treatment is restricted to specialist centres and reimbursed only for approved indications.\n\nPossessing and selling it outside that framework is unauthorised handling of a medicinal product. In many countries growth hormone is additionally placed under a special regime precisely because of abuse in sport and bodybuilding — in the US, distributing it for other than approved purposes is a criminal offence under a specific provision.\n\nFor athletes under anti-doping testing the ban applies at all times, and tests exist that distinguish administered hormone from the body's own."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 281,
+    "glyph": "gh_axis"
+  },
+  "sources": [
+    {
+      "title": "Systematic review: the safety and efficacy of growth hormone in the healthy elderly",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=growth+hormone+healthy+elderly+systematic+review",
+      "type": "review"
+    },
+    {
+      "title": "Effects of human growth hormone in men over 60 years old",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Rudman+human+growth+hormone+men+over+60",
+      "type": "pubmed"
+    },
+    {
+      "title": "EMA — informace o přípravcích se somatropinem",
+      "url": "https://www.ema.europa.eu/en/medicines",
+      "type": "regulatory"
+    },
+    {
+      "title": "Creutzfeldt-Jakob disease in recipients of pituitary growth hormone",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Creutzfeldt-Jakob+pituitary+growth+hormone+recipients",
+      "type": "pubmed"
+    },
+    {
+      "title": "WADA — seznam zakázaných látek",
+      "url": "https://www.wada-ama.org/en/prohibited-list",
+      "type": "regulatory"
+    }
+  ],
+  "lastVerified": "2026-08-24",
+  "contentComplete": true
+}

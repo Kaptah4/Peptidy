@@ -1,0 +1,584 @@
+{
+  "id": "thymosin-alpha-1",
+  "name": "Thymosin alfa-1",
+  "aliases": [
+    "Tα1",
+    "thymalfasin",
+    "Zadaxin",
+    "thymosin alpha 1"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "natural_peptide",
+  "classNote": {
+    "cs": "Přirozený peptid o 28 aminokyselinách, který se v těle tvoří v brzlíku — orgánu, kde dozrávají obranné buňky imunitního systému. Je acetylovaný na začátku řetězce, což je úprava, kterou provádí samo tělo.\n\nNa rozdíl od TB-500 se zde prodává a používá celá molekula, ne její úsek. To je podstatný rozdíl: veškerá literatura se týká téhož, co je ve vialce.",
+    "en": "A natural 28-amino-acid peptide produced in the body by the thymus — the organ where the immune system's defensive cells mature. It is acetylated at the start of the chain, a modification the body performs itself.\n\nUnlike TB-500, what is sold and used here is the whole molecule, not a fragment of it. That is an important difference: the entire literature concerns the same thing that is in the vial."
+  },
+  "sequence": "SDAAVDTSSEITTKDLKEKKEVVEEAEN",
+  "aminoAcidCount": 28,
+  "molecularWeight": 3108,
+  "categories": [
+    "immune"
+  ],
+  "primaryCategory": "immune",
+  "history": {
+    "discoveredYear": 1972,
+    "discoveredBy": "Allan Goldstein a kolegové",
+    "originalPurpose": {
+      "cs": "Objeven při výzkumu brzlíku a jeho úlohy v imunitě. Zkoumal se jako lék pro pacienty s oslabenou obranyschopností — u chronických virových zánětů jater, u nádorových onemocnění a jako látka, která by zesílila odpověď na očkování u lidí, u nichž očkování nezabírá.",
+      "en": "Discovered during research into the thymus and its role in immunity. It was studied as a drug for patients with weakened defences — in chronic viral hepatitis, in cancer, and as a substance to strengthen vaccine responses in people in whom vaccination does not take."
+    },
+    "milestones": [
+      {
+        "year": 1990,
+        "event": {
+          "cs": "Zahájeny klinické studie u chronické hepatitidy B a C. Šlo o dobu, kdy pro tato onemocnění nebyla dobrá léčba a hledalo se cokoli, co by pomohlo.",
+          "en": "Clinical trials in chronic hepatitis B and C began. This was a time when there was no good treatment for these diseases and anything that might help was sought."
+        }
+      },
+      {
+        "year": 1996,
+        "event": {
+          "cs": "Registrován v prvních zemích pro léčbu chronické hepatitidy B. Postupně získal schválení v desítkách zemí, hlavně v Asii a jižní Evropě.",
+          "en": "Registered in the first countries for chronic hepatitis B. It gradually gained approval in dozens of countries, mainly in Asia and southern Europe."
+        }
+      },
+      {
+        "year": 2013,
+        "event": {
+          "cs": "Zveřejněna čínská studie u těžké sepse naznačující snížení úmrtnosti. Podnítila další výzkum použití u kriticky nemocných.",
+          "en": "A Chinese trial in severe sepsis suggesting reduced mortality was published. It prompted further research into use in critically ill patients."
+        }
+      },
+      {
+        "year": 2020,
+        "event": {
+          "cs": "Během pandemie covidu-19 se objevily čínské práce popisující lepší přežití u těžkých případů. Byly to ale převážně malé nebo observační studie a širší potvrzení nepřišlo.",
+          "en": "During the COVID-19 pandemic, Chinese papers appeared describing better survival in severe cases. These were mostly small or observational studies and wider confirmation did not follow."
+        }
+      },
+      {
+        "year": 2023,
+        "event": {
+          "cs": "Americká léková agentura zařadila látku mezi ty, které se nesmí použít k individuální přípravě léku v lékárně — přestože je jinde ve světě registrovaným lékem.",
+          "en": "The US drug agency placed the substance among those that may not be used for compounding in a pharmacy — even though it is a registered medicine elsewhere in the world."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Registrovaný lék v několika desítkách zemí, mimo jiné v Číně a v Itálii. Ve Spojených státech ani v centralizovaném schvalování Evropské unie registraci nemá.\n\nTenhle rozpor je pro látku charakteristický: existuje řádná dokumentace, řádné studie a řádné schválení — ale v prostředích s odlišnými nároky na doklad účinnosti. Tam, kde jsou nároky nejpřísnější, schválení chybí.",
+      "en": "A registered medicine in several dozen countries, including China and Italy. It has no registration in the United States or through the European Union's centralised procedure.\n\nThis discrepancy is characteristic: proper documentation, proper trials and proper approval exist — but in settings with differing requirements for demonstrating efficacy. Where the requirements are strictest, approval is absent."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeHours": 2,
+    "halfLifeRange": "přibližně 2 hodiny",
+    "halfLifeSource": "manufacturer_label",
+    "halfLifeSourceCitation": "Souhrn údajů o přípravku thymalfasin",
+    "halfLifeNote": {
+      "cs": "Poločas kolem dvou hodin je krátký, ale u této látky to nevadí. Thymosin alfa-1 nepůsobí tím, že by v těle setrvával — působí tak, že spustí zrání a aktivaci imunitních buněk. Ty pak žijí a pracují dny až týdny.\n\nÚčinek se tedy neměří hladinou v krvi, ale změnami v imunitním systému: počtem a stavem T-lymfocytů, tvorbou signálních látek. To je zásadní rozdíl proti látkám, kde hladina odpovídá účinku.\n\nZ toho plyne i dávkovací schéma: podává se dvakrát týdně, ne denně. Delší odstup nevadí, protože nejde o udržení hladiny.",
+      "en": "A half-life of about two hours is short, but that does not matter here. Thymosin alpha-1 does not act by persisting in the body — it acts by triggering the maturation and activation of immune cells. Those then live and work for days to weeks.\n\nThe effect is therefore measured not by blood levels but by changes in the immune system: the number and state of T lymphocytes and the production of signalling molecules. That is a fundamental difference from substances where level tracks effect.\n\nThe dosing scheme follows: it is given twice weekly, not daily. A longer gap does not matter, because maintaining a level is not the point."
+    },
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje. Registrovaná forma je podkožní injekce.",
+      "en": "It does not work by mouth. The registered form is a subcutaneous injection."
+    },
+    "metabolism": {
+      "cs": "Rozkládá se štěpením peptidové kostry na aminokyseliny, jako běžná bílkovina.",
+      "en": "Broken down by cleavage of the peptide backbone into amino acids, like an ordinary protein."
+    }
+  },
+  "evidence": {
+    "grade": "B",
+    "summary": {
+      "cs": "Thymosin alfa-1 patří v tomhle katalogu k lépe doloženým látkám — a zároveň ukazuje, jak různě může dopadnout hodnocení téže látky v různých částech světa.\n\nCo existuje: randomizované studie u chronické hepatitidy B a C, studie u sepse, práce o posílení odpovědi na očkování u lidí s oslabenou imunitou. Registrace ve třech desítkách zemí.\n\nCo je na tom slabé: výsledky napříč studiemi nejsou jednotné. Souhrnné analýzy u hepatitidy docházejí k závěru, že přínos je nejistý nebo malý, a část studií byla malá nebo metodicky slabší. Ta nejednotnost je důvod, proč látka nezískala schválení tam, kde jsou nároky nejpřísnější — a je to podstatnější informace než počet zemí, kde registraci má.\n\nCo doloženo není: cokoli, kvůli čemu se látka kupuje na šedém trhu. Že by podávání zdravému člověku zlepšilo obranyschopnost, zabránilo nachlazení nebo zpomalilo stárnutí imunity, nezkoumala žádná studie. Celá literatura se týká lidí s konkrétním onemocněním nebo s doloženě oslabenou imunitou.",
+      "en": "Thymosin alpha-1 is among the better-documented substances in this catalogue — and at the same time shows how differently the same substance can be judged in different parts of the world.\n\nWhat exists: randomised trials in chronic hepatitis B and C, trials in sepsis, work on strengthening vaccine responses in immunocompromised people. Registration in some thirty countries.\n\nWhat is weak about it: results across trials are not consistent. Pooled analyses in hepatitis conclude that the benefit is uncertain or small, and some trials were small or methodologically weaker. That inconsistency is why the substance did not gain approval where requirements are strictest — and it is more telling than the number of countries where it is registered.\n\nWhat is not documented: anything the substance is bought for on the grey market. No study has examined whether giving it to a healthy person improves resistance, prevents colds or slows immune ageing. The entire literature concerns people with a specific disease or with documented immune weakness."
+    },
+    "humanTrialCount": 25,
+    "largestHumanTrialN": 361,
+    "findings": [
+      {
+        "claim": {
+          "cs": "U chronické hepatitidy B zlepšilo podávání v části studií podíl pacientů s trvalou odpovědí na léčbu, výsledky napříč studiemi ale byly nejednotné.",
+          "en": "In chronic hepatitis B, administration improved the proportion of patients with a sustained response in some trials, but results across trials were inconsistent."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "mixed",
+        "citation": "Randomizované studie thymalfasinu u chronické hepatitidy B a jejich souhrnné analýzy."
+      },
+      {
+        "claim": {
+          "cs": "U pacientů s těžkou sepsí snížilo podávání osmadvacetidenní úmrtnost oproti standardní péči.",
+          "en": "In patients with severe sepsis, administration reduced 28-day mortality compared with standard care."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "participantCount": 361,
+        "outcome": "positive",
+        "citation": "Čínská randomizovaná studie thymosinu alfa-1 u těžké sepse, 2013."
+      },
+      {
+        "claim": {
+          "cs": "U lidí s oslabenou imunitou zesílilo podávání odpověď na očkování proti chřipce a proti hepatitidě B.",
+          "en": "In immunocompromised people, administration strengthened the response to influenza and hepatitis B vaccination."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "positive",
+        "citation": "Studie thymosinu alfa-1 jako pomocné látky při očkování u dialyzovaných a starších pacientů."
+      },
+      {
+        "claim": {
+          "cs": "U těžkého průběhu covidu-19 popsaly čínské práce lepší přežití, šlo ale převážně o malé nebo observační studie bez následného potvrzení.",
+          "en": "In severe COVID-19, Chinese papers described better survival, but these were mostly small or observational studies without subsequent confirmation."
+        },
+        "species": "human",
+        "studyType": "observational",
+        "outcome": "mixed",
+        "citation": "Čínské klinické práce k thymosinu alfa-1 u covidu-19, 2020."
+      },
+      {
+        "claim": {
+          "cs": "V laboratorních podmínkách podporuje zrání T-lymfocytů a aktivuje receptory vrozené imunity.",
+          "en": "In laboratory conditions it supports T lymphocyte maturation and activates innate immunity receptors."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "positive",
+        "citation": "Mechanistické práce k působení thymosinu alfa-1 na imunitní buňky."
+      }
+    ],
+    "replicationStatus": "independently_replicated"
+  },
+  "risk": {
+    "tier": "R2",
+    "reasons": [
+      {
+        "cs": "Humánní bezpečnostní data existují a jsou dobrá — z klinických studií i z desetiletí používání jako registrovaného léku v řadě zemí. Snášenlivost je pravidelně popisována jako velmi dobrá.",
+        "en": "Human safety data exist and are good — from clinical trials and from decades of use as a registered medicine in many countries. Tolerability is consistently described as very good."
+      },
+      {
+        "cs": "Tato data se ale vztahují k pacientům s konkrétním onemocněním a ke krátkodobému podávání pod dohledem, ne ke zdravému člověku, který si látku podává měsíce jako prevenci.",
+        "en": "But these data concern patients with a specific disease and short-term supervised administration, not a healthy person injecting it for months as prevention."
+      },
+      {
+        "cs": "Látka posiluje jednu větev imunitní odpovědi. U člověka s autoimunitním onemocněním nebo po transplantaci je to zásah přesně opačným směrem, než jaký je potřeba.",
+        "en": "The substance strengthens one branch of the immune response. In someone with an autoimmune disease or after a transplant, that is an intervention in exactly the wrong direction."
+      },
+      {
+        "cs": "Na šedém trhu se prodává prášek bez kontroly jakosti a bez záruky, že jde o celou molekulu ve správné podobě.",
+        "en": "On the grey market it is sold as powder without quality control and without any guarantee that it is the whole molecule in the correct form."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Závažné příhody přisouzené látce jsou v klinických studiích vzácné; nejčastěji popisovaným problémem je reakce v místě vpichu.",
+        "en": "Serious events attributed to the substance are rare in clinical trials; the most commonly described problem is an injection site reaction."
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Posílení buněčné imunitní odpovědi může u člověka s autoimunitním onemocněním zhoršit průběh. U roztroušené sklerózy, revmatoidní artritidy nebo zánětlivého onemocnění střev je to důvod k opatrnosti, i když přímý doklad zhoršení chybí.",
+        "en": "Strengthening the cellular immune response can worsen the course in someone with an autoimmune disease. In multiple sclerosis, rheumatoid arthritis or inflammatory bowel disease that is a reason for caution, even though direct evidence of worsening is lacking."
+      },
+      {
+        "cs": "U člověka po transplantaci orgánu jde o přímý protiklad podávané imunosupresivní léčby, jejímž cílem je odpověď naopak potlačit.",
+        "en": "In someone after an organ transplant it directly opposes the immunosuppressive treatment being given, whose goal is to suppress the response."
+      },
+      {
+        "cs": "Dlouhodobé podávání zdravému člověku s normálně fungující imunitou nebylo nikdy zkoumáno. Imunitní systém je regulovaný v obou směrech a trvalé posilování jedné větve není zjevně neškodné.",
+        "en": "Long-term administration to a healthy person with a normally functioning immune system has never been studied. The immune system is regulated in both directions, and permanently boosting one branch is not obviously harmless."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Brzlík je orgán, ve kterém dozrávají T-lymfocyty — buňky, které rozpoznávají a ničí infikované a poškozené buňky. S věkem brzlík zaniká a jeho funkce slábne, což je jeden z důvodů, proč imunita ve stáří pracuje hůř.\n\nThymosin alfa-1 je jeden ze signálů, kterými brzlík tenhle proces řídí. Podporuje zrání T-lymfocytů, posiluje jejich schopnost odpovědět na hrozbu a zvyšuje tvorbu signálních látek, kterými si imunitní buňky předávají pokyny.\n\nKromě toho působí na receptory vrozené imunity — na tu rychlejší, méně specifickou část obrany, která zasahuje jako první.\n\nPodstatné je, co látka nedělá. Nezvyšuje imunitní odpověď plošně a nespouští zánět. Působí spíš jako doladění: pomáhá odpovědi vzniknout tam, kde vázne. Odtud plyne i to, kde má doloženy nejlepší výsledky — u lidí, jejichž imunita z nějakého důvodu nefunguje, jak by měla. U člověka se zdravou imunitou není zřejmé, co by měla doladit.",
+    "en": "The thymus is the organ where T lymphocytes mature — the cells that recognise and destroy infected and damaged cells. With age the thymus involutes and its function wanes, one reason immunity works less well in old age.\n\nThymosin alpha-1 is one of the signals by which the thymus governs this process. It supports T lymphocyte maturation, strengthens their ability to respond to a threat, and increases production of the signalling molecules by which immune cells pass instructions to each other.\n\nIt also acts on innate immunity receptors — the faster, less specific part of the defence that acts first.\n\nWhat matters is what the substance does not do. It does not raise the immune response wholesale and does not trigger inflammation. It acts more as a fine-tuning: helping a response arise where it is failing. Hence where its best documented results lie — in people whose immunity, for some reason, is not working as it should. In someone with healthy immunity it is not obvious what there would be to fine-tune."
+  },
+  "mechanismSimple": {
+    "cs": "Je to signál z brzlíku, který pomáhá dozrávat obranným buňkám. Nezesiluje imunitu plošně, spíš pomáhá odpovědi vzniknout tam, kde vázne — proto je doložený u nemocných a oslabených, ne u zdravých.",
+    "en": "It is a thymus signal that helps defensive cells mature. It does not boost immunity wholesale but rather helps a response arise where it is failing — which is why it is documented in the ill and weakened, not in the healthy."
+  },
+  "claimedUses": [
+    {
+      "cs": "Chronická hepatitida B a C",
+      "en": "Chronic hepatitis B and C"
+    },
+    {
+      "cs": "Podpora imunity u těžkých infekcí a sepse",
+      "en": "Immune support in severe infections and sepsis"
+    },
+    {
+      "cs": "Zesílení odpovědi na očkování u lidí s oslabenou imunitou",
+      "en": "Strengthening vaccine responses in immunocompromised people"
+    },
+    {
+      "cs": "Prevence nachlazení a infekcí u zdravých lidí",
+      "en": "Preventing colds and infections in healthy people"
+    },
+    {
+      "cs": "Zpomalení stárnutí imunitního systému",
+      "en": "Slowing the ageing of the immune system"
+    },
+    {
+      "cs": "Podpůrná léčba u nádorových onemocnění",
+      "en": "Adjunctive treatment in cancer"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Zesílení odpovědi na očkování u lidí s oslabenou imunitou",
+      "en": "Strengthened vaccine response in immunocompromised people"
+    },
+    {
+      "cs": "Snížení úmrtnosti u těžké sepse v jedné rozsáhlejší studii",
+      "en": "Reduced mortality in severe sepsis in one larger trial"
+    },
+    {
+      "cs": "Zvýšení počtu a aktivity T-lymfocytů",
+      "en": "Increased number and activity of T lymphocytes"
+    },
+    {
+      "cs": "Nejednotný přínos u chronické hepatitidy napříč studiemi",
+      "en": "Inconsistent benefit in chronic hepatitis across trials"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Posílí imunitu, takže přestanu být nemocný.",
+        "en": "It boosts immunity, so I'll stop getting ill."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Studie u zdravých lidí neexistují. Veškerá doložená účinnost se týká situací, kdy imunita z nějakého důvodu nefunguje — chronický zánět jater, sepse, dialýza, vyšší věk s doloženě slabou odpovědí na očkování.\n\nJe v tom vnitřní logika, kterou stojí za to domyslet. Látka pomáhá odpovědi vzniknout tam, kde vázne. U člověka, jehož imunita funguje, není co doplňovat — a přínos, který by z toho plynul, by musel přijít jinou cestou, kterou nikdo nepopsal.\n\nČastá nemocnost má navíc příčiny, které se peptidem neřeší: nedostatek spánku, chronický stres, kouření, nedostatek vitaminu D, nebo skryté onemocnění, které by mělo být diagnostikováno.",
+        "en": "Studies in healthy people do not exist. All documented efficacy concerns situations where immunity is failing for some reason — chronic liver inflammation, sepsis, dialysis, older age with a documented poor vaccine response.\n\nThere is an internal logic worth following through. The substance helps a response arise where it is failing. In someone whose immunity works, there is nothing to supplement — and any benefit would have to come by another route that nobody has described.\n\nFrequent illness also has causes a peptide does not address: lack of sleep, chronic stress, smoking, vitamin D deficiency, or an underlying condition that ought to be diagnosed."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Je registrovaný ve třiceti zemích, takže je prověřený.",
+        "en": "It's registered in thirty countries, so it's proven."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Registrace ve třech desítkách zemí je doložený fakt a znamená, že látka prošla posouzením lékových agentur. Není to málo.\n\nUžitečnější otázka ale zní obráceně: proč ji nemá tam, kde jsou nároky na doklad účinnosti nejvyšší? V USA i v centralizovaném evropském schvalování registrace chybí, a americká léková agentura látku dokonce zařadila mezi ty, které se nesmí použít ani k individuální přípravě v lékárně.\n\nPočet registrací tedy vypovídá méně než skladba zemí, ve kterých je nemá. To není argument, že látka nefunguje — je to argument, že nejednotné výsledky studií vedly různé agentury k různým závěrům.",
+        "en": "Registration in some thirty countries is a documented fact and means the substance passed assessment by drug agencies. That is not nothing.\n\nThe more useful question runs the other way: why does it lack registration where the requirements for demonstrating efficacy are highest? In the US and in the EU centralised procedure, registration is absent, and the US drug agency even placed the substance among those that may not be used for pharmacy compounding.\n\nThe number of registrations therefore says less than the identity of the countries where it has none. That is not an argument that the substance does not work — it is an argument that inconsistent trial results led different agencies to different conclusions."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Když s věkem brzlík zaniká, doplnění hormonů brzlíku stárnutí zpomalí.",
+        "en": "Since the thymus wastes away with age, replacing thymus hormones will slow ageing."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Zánik brzlíku s věkem je skutečný a jeho vliv na slábnoucí imunitu je doložený. Krok od téhle věty k „doplnění pomůže\" ale nikdo neudělal.\n\nProblém je, že brzlík není jen zdroj jednoho signálu. Je to celý orgán, ve kterém probíhá výcvik a výběr T-lymfocytů — složitý proces, ve kterém se buňky učí rozlišovat vlastní od cizího. Dodat jeden z jeho signálů není totéž co obnovit orgán.\n\nStudie, které by u zdravých starších lidí měřily, jestli podávání zlepší obranyschopnost nebo prodlouží život, neexistují. Doloženo je jen to, že u některých oslabených skupin zlepší odpověď na očkování — což je konkrétní a užitečné zjištění, ale je to něco jiného než zpomalení stárnutí.",
+        "en": "Thymus involution with age is real and its contribution to weakening immunity is documented. But nobody has taken the step from that sentence to \"replacement will help\".\n\nThe problem is that the thymus is not merely a source of one signal. It is an entire organ in which T lymphocytes are trained and selected — a complex process in which cells learn to distinguish self from foreign. Supplying one of its signals is not the same as restoring the organ.\n\nStudies measuring whether administration improves resistance or extends life in healthy older people do not exist. What is documented is that in some weakened groups it improves vaccine response — a specific and useful finding, but something other than slowing ageing."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "approved_label",
+    "route": [
+      "subcutaneous"
+    ],
+    "unit": "mg",
+    "startingDose": "1,6 mg podkožně dvakrát týdně (registrační dávka pro hepatitidu B)",
+    "maintenanceDose": "1,6 mg dvakrát týdně; u sepse se v klinických studiích používaly vyšší dávky po kratší dobu",
+    "maxReported": "u kriticky nemocných se ve studiích podávalo až 1,6 mg dvakrát denně v prvních dnech",
+    "frequency": "dvakrát týdně u dlouhodobého podávání",
+    "timing": {
+      "cs": "Denní doba nemá doložený význam. Podání dvakrát týdně s odstupem několika dnů je schéma z registračních studií — vychází z toho, že se neudržuje hladina, ale spouští odpověď imunitních buněk.",
+      "en": "The time of day has no documented significance. Twice weekly with a gap of several days is the scheme from registration trials — based on the fact that no level is being maintained, but an immune cell response triggered."
+    },
+    "notes": {
+      "cs": "Uvedené dávkování pochází z registračních dokumentů a týká se konkrétních onemocnění: chronické hepatitidy, sepse, podpory očkování u oslabených pacientů.\n\nRegistrovaný přípravek se dodává jako prášek s vlastním rozpouštědlem a s návodem — v dávkách odměřených na jedno podání. Není třeba nic počítat.\n\nJak se to dělá mimo lékárnu: na šedém trhu se thymosin alfa-1 prodává jako lyofilizovaný prášek ve vialkách po 5 nebo 10 mg. Komunitní praxe přebírá registrační dávku 1,6 mg dvakrát týdně, případně používá kúry několika týdnů „na podporu imunity\" — schéma, které v registraci nemá obdobu, protože se netýká žádného onemocnění.\n\nPřepočet na stříkačku: vialka 10 mg naředěná 2 ml bakteriostatické vody dá 5 mg/ml, tedy 0,05 mg na jeden dílek inzulinové stříkačky U-100. Dávka 1,6 mg je pak 32 dílků.\n\nU této látky se vyplatí zmínit i to, co dávkování nevyřeší: bez onemocnění, na které by měla působit, není podle čeho posoudit, jestli dělá cokoli. Zdravý člověk, který v zimě neonemocní, se nedozví, jestli za to může peptid nebo štěstí.",
+      "en": "The dosing above comes from registration documents and concerns specific diseases: chronic hepatitis, sepsis, vaccine support in weakened patients.\n\nThe registered product comes as powder with its own solvent and instructions — in doses measured out for a single administration. Nothing needs calculating.\n\nHow it is done outside a pharmacy: on the grey market thymosin alpha-1 is sold as lyophilised powder in 5 or 10 mg vials. Community practice adopts the registered dose of 1.6 mg twice weekly, or uses courses of several weeks \"for immune support\" — a scheme with no counterpart in the registration, because it concerns no disease.\n\nSyringe conversion: a 10 mg vial reconstituted with 2 ml of bacteriostatic water gives 5 mg/ml, i.e. 0.05 mg per mark on a U-100 insulin syringe. A 1.6 mg dose is then 32 marks.\n\nOne thing dosing does not resolve is worth mentioning here: without a disease for it to act on, there is nothing against which to judge whether it does anything. A healthy person who does not fall ill over the winter will not learn whether the peptide or luck was responsible."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "u hepatitidy registračně šest měsíců; u sepse dny; komunitní praxe uvádí kúry čtyř až osmi týdnů",
+    "washout": "v komunitní praxi několik měsíců",
+    "notes": {
+      "cs": "V registrovaném použití se nepodává v kúrách s pauzami, ale po dobu, kterou vyžaduje léčené onemocnění — u hepatitidy půl roku souvisle, u sepse několik dní.\n\nSchéma kúra-pauza pochází z komunitní praxe a odůvodňuje se obavou, že by trvalé posilování imunity vedlo k jejímu vyčerpání nebo k autoimunitní reakci. Ta obava je hodnověrná, ale nikdo ji neověřil — stejně jako nikdo neověřil, že by kúry byly k něčemu dobré.",
+      "en": "In registered use it is not given in courses with breaks but for as long as the treated disease requires — six months continuously in hepatitis, a few days in sepsis.\n\nThe course-and-break scheme comes from community practice and is justified by the worry that permanently boosting immunity would exhaust it or provoke an autoimmune reaction. That worry is plausible, but nobody has verified it — just as nobody has verified that the courses are good for anything."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      1.6,
+      5,
+      10
+    ],
+    "diluent": "registrovaný přípravek se ředí rozpouštědlem dodaným v balení; prášek z neregulovaného trhu bakteriostatickou vodou",
+    "storageLyophilized": {
+      "cs": "Prášek podle pokynů výrobce, u registrovaného přípravku obvykle při pokojové teplotě nebo v chladu, chráněný před světlem. Prášek z neregulovaného trhu v chladničce.",
+      "en": "Powder per the manufacturer's instructions; for the registered product usually at room temperature or refrigerated, protected from light. Powder from the unregulated market refrigerated."
+    },
+    "storageReconstituted": {
+      "cs": "Po naředění v chladničce. U registrovaného přípravku platí lhůta z příbalové informace a předpokládá se podání bezprostředně po naředění; delší skladování naředěného roztoku doloženo není.",
+      "en": "Refrigerated after reconstitution. For the registered product the period in the package leaflet applies and administration soon after reconstitution is assumed; longer storage of the reconstituted solution is not documented."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Registrovaný přípravek přichází v dávce odměřené na jedno podání, s vlastním rozpouštědlem. To je pohodlné a zároveň to odstraňuje jeden zdroj chyb.\n\nU prášku z neregulovaného trhu ve vialkách po 5 nebo 10 mg se odebírá opakovaně po dobu týdnů, což klade nároky na čistotu práce. Peptid podávaný kvůli imunitě, který se do těla dostane spolu s bakteriemi z opakovaně propichované vialky, je nepříjemný protiklad.\n\nMolekula je celá bílkovina o 28 aminokyselinách, takže platí obvyklá pravidla: netřepat, chránit před teplem a světlem.",
+      "en": "The registered product comes in a single-dose amount with its own solvent. That is convenient and removes one source of error.\n\nGrey-market powder in 5 or 10 mg vials is drawn from repeatedly over weeks, which places demands on clean technique. A peptide taken for immunity that enters the body together with bacteria from a repeatedly punctured vial is an unpleasant contradiction.\n\nThe molecule is a full 28-amino-acid protein, so the usual rules apply: do not shake, protect from heat and light."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [
+      {
+        "cs": "Zarudnutí, otok nebo bolest v místě vpichu",
+        "en": "Redness, swelling or pain at the injection site"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Únava",
+        "en": "Fatigue"
+      },
+      {
+        "cs": "Přechodné zhoršení jaterních testů u pacientů s hepatitidou",
+        "en": "Transient worsening of liver tests in hepatitis patients"
+      },
+      {
+        "cs": "Bolest svalů nebo kloubů",
+        "en": "Muscle or joint pain"
+      },
+      {
+        "cs": "Přechodné zvýšení teploty",
+        "en": "Transient temperature rise"
+      }
+    ],
+    "serious": [
+      {
+        "cs": "Alergická reakce",
+        "en": "Allergic reaction"
+      }
+    ],
+    "frequencyDataSource": "clinical_trials",
+    "onsetTiming": {
+      "cs": "Reakce v místě vpichu se objevuje bezprostředně po podání. Přechodné zhoršení jaterních testů u pacientů s hepatitidou je popisováno v prvních týdnech a bývá vykládáno jako projev nastartované imunitní odpovědi proti viru.",
+      "en": "Injection site reactions appear immediately after dosing. Transient worsening of liver tests in hepatitis patients is described in the first weeks and is usually interpreted as a sign of a mounted immune response against the virus."
+    },
+    "reversibility": {
+      "cs": "Popsané účinky po vysazení odezní.",
+      "en": "The described effects resolve after stopping."
+    },
+    "note": {
+      "cs": "Frekvence pocházejí z klinických studií a z používání registrovaného léku, tedy z dobrého zdroje. Snášenlivost je napříč studiemi popisována jako velmi dobrá a to je jeden z důvodů, proč látka i přes nejednotné výsledky účinnosti zůstala v řadě zemí registrovaná.\n\nTa data se ale vztahují k pacientům s onemocněním, kteří byli sledováni. Pro zdravého člověka podávajícího si látku dlouhodobě jako prevenci žádná data nejsou. Rizikem tu není akutní reakce, ale to, co by se mohlo dít po měsících či letech posilování jedné větve imunitní odpovědi — a to nikdo nesledoval.",
+      "en": "The frequencies come from clinical trials and from use of the registered medicine, i.e. a good source. Tolerability is described across trials as very good, and that is one reason the substance remained registered in many countries despite inconsistent efficacy results.\n\nBut those data concern patients with a disease who were monitored. For a healthy person injecting it long-term as prevention there are no data. The risk here is not an acute reaction but what might happen after months or years of boosting one branch of the immune response — and nobody has monitored that."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Stav po transplantaci orgánu a probíhající léčba tlumící imunitu, jejímž cílem je odhojení zabránit",
+        "en": "State after organ transplantation and ongoing immunosuppressive treatment aimed at preventing rejection"
+      },
+      {
+        "cs": "Známá přecitlivělost na látku",
+        "en": "Known hypersensitivity to the substance"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Autoimunitní onemocnění",
+        "en": "Autoimmune disease"
+      },
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Probíhající léčba nádorového onemocnění bez konzultace s ošetřujícím lékařem",
+        "en": "Ongoing cancer treatment without consulting the treating physician"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Lidé po transplantaci orgánu",
+          "en": "People after organ transplantation"
+        },
+        "concern": {
+          "cs": "Podávaná léčba má imunitní odpověď tlumit, aby tělo orgán nepoškodilo. Tahle látka působí přesně opačně a mohla by odhojení podpořit.",
+          "en": "The treatment being given is meant to suppress the immune response so the body does not damage the organ. This substance acts in exactly the opposite direction and could promote rejection."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé s autoimunitním onemocněním",
+          "en": "People with an autoimmune disease"
+        },
+        "concern": {
+          "cs": "U autoimunitního onemocnění útočí imunitní systém na vlastní tkáně. Posílení buněčné odpovědi je u takového člověka zásah špatným směrem, i když přímý doklad zhoršení chybí.",
+          "en": "In autoimmune disease the immune system attacks the body's own tissues. Strengthening the cellular response in such a person is an intervention in the wrong direction, even though direct evidence of worsening is lacking."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Zdraví lidé užívající látku preventivně",
+          "en": "Healthy people using it preventively"
+        },
+        "concern": {
+          "cs": "Žádná data. Veškerá literatura se týká lidí s onemocněním nebo s doloženě oslabenou imunitou. U zdravé imunity není známo, co dlouhodobé posilování jedné větve odpovědi znamená.",
+          "en": "No data. All the literature concerns people with a disease or with documented immune weakness. In healthy immunity it is not known what long-term boosting of one branch of the response means."
+        },
+        "severity": "no_data"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Žádná data. Imunitní systém je v těhotenství přirozeně přeladěn tak, aby tělo plod nepovažovalo za cizí — zásah do téhle rovnováhy není namístě.",
+          "en": "No data. In pregnancy the immune system is naturally retuned so the body does not treat the fetus as foreign — interfering with that balance is not appropriate."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Léky tlumící imunitu, včetně kortikosteroidů",
+        "description": {
+          "cs": "Působí opačným směrem. Současné podávání může oslabit účinek léčby, jejímž cílem je imunitní odpověď potlačit — a u pacienta po transplantaci to má vážné důsledky.",
+          "en": "They act in opposite directions. Concurrent use can weaken a treatment intended to suppress the immune response — with serious consequences in a transplant patient."
+        },
+        "severity": "high",
+        "evidenceBasis": "theoretical"
+      },
+      {
+        "with": "Léky posilující imunitní odpověď v onkologii",
+        "description": {
+          "cs": "Součet dvou zásahů posilujících imunitní odpověď může zvýšit riziko nadměrné reakce. U moderní protinádorové imunoterapie je tohle riziko dobře popsané.",
+          "en": "Summing two interventions that boost the immune response can raise the risk of an excessive reaction. With modern cancer immunotherapy that risk is well described."
+        },
+        "severity": "high",
+        "evidenceBasis": "theoretical"
+      },
+      {
+        "with": "Očkování",
+        "description": {
+          "cs": "Zesiluje odpověď na očkování — u oslabených pacientů je to zamýšlený a doložený účinek. U zdravého člověka není známo, co znamená.",
+          "en": "It strengthens vaccine responses — in weakened patients that is the intended and documented effect. In a healthy person what it means is unknown."
+        },
+        "severity": "low",
+        "evidenceBasis": "documented"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Nový nebo zhoršující se otok a bolest kloubů",
+        "en": "New or worsening joint swelling and pain"
+      },
+      {
+        "cs": "Vyrážka, horečka nebo příznaky připomínající chřipku bez zjevné infekce",
+        "en": "Rash, fever or flu-like symptoms without an obvious infection"
+      },
+      {
+        "cs": "Zhoršení stávajícího autoimunitního onemocnění",
+        "en": "Worsening of an existing autoimmune disease"
+      },
+      {
+        "cs": "Otok obličeje nebo dušnost po podání",
+        "en": "Facial swelling or breathlessness after dosing"
+      },
+      {
+        "cs": "Zhoršující se zánět v místě vpichu",
+        "en": "Worsening inflammation at the injection site"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Jaterní testy, pokud se látka podává při onemocnění jater",
+        "en": "Liver tests if the substance is given in liver disease"
+      },
+      {
+        "cs": "Krevní obraz s rozpočtem bílých krvinek při delším podávání",
+        "en": "Blood count with white cell differential during longer use"
+      },
+      {
+        "cs": "Příznaky autoimunitní reakce — klouby, kůže, únava",
+        "en": "Signs of an autoimmune reaction — joints, skin, fatigue"
+      },
+      {
+        "cs": "Místo vpichu",
+        "en": "The injection site"
+      }
+    ]
+  },
+  "combinations": [],
+  "regulatory": {
+    "status": "approved_drug",
+    "detail": {
+      "cs": "Registrovaný lék na předpis v několika desítkách zemí, mimo jiné v Číně a v Itálii, pod názvem thymalfasin. Ve Spojených státech ani v centralizovaném schvalování Evropské unie registrován není.\n\nAmerická léková agentura navíc látku zařadila mezi ty, které se nesmí použít k individuální přípravě léku v lékárně — přestože jinde ve světě jde o schválený přípravek. Ten rozpor stojí za pozornost: různé agentury došly nad týmiž daty k různým závěrům.",
+      "en": "A registered prescription medicine in several dozen countries, including China and Italy, under the name thymalfasin. It is registered neither in the United States nor through the European Union's centralised procedure.\n\nThe US drug agency has moreover placed the substance among those that may not be used for pharmacy compounding — even though it is an approved product elsewhere in the world. That discrepancy is worth noting: different agencies reached different conclusions from the same data."
+    },
+    "approvedIndications": [
+      {
+        "cs": "Chronická hepatitida B",
+        "en": "Chronic hepatitis B"
+      },
+      {
+        "cs": "Chronická hepatitida C jako součást kombinované léčby",
+        "en": "Chronic hepatitis C as part of combination treatment"
+      },
+      {
+        "cs": "Posílení odpovědi na očkování u pacientů s oslabenou imunitou",
+        "en": "Strengthening vaccine responses in immunocompromised patients"
+      }
+    ],
+    "approvedIn": [
+      "CN",
+      "IT"
+    ],
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice registrovaný přípravek s touto látkou není. V Itálii ano, což znamená, že v rámci Evropské unie existuje, ale ne jako centrálně schválený lék dostupný všude.\n\nPro kupujícího u nás to znamená, že se k látce nedostane běžnou cestou a nabídky pocházejí ze šedého trhu. Ty se registrované jakosti ani schválené indikace netýkají.",
+      "en": "No product containing this substance is registered in Czechia. In Italy there is one, which means it exists within the European Union but not as a centrally approved medicine available everywhere.\n\nFor a buyer here that means it cannot be obtained through ordinary channels and offerings come from the grey market. Those relate neither to registered quality nor to an approved indication."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 158,
+    "glyph": "immune"
+  },
+  "sources": [
+    {
+      "title": "Přehled publikací k thymosinu alfa-1 na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=thymosin+alpha+1",
+      "type": "pubmed"
+    },
+    {
+      "title": "Thymosin alpha 1 in severe sepsis — randomised controlled trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=thymosin+alpha+1+severe+sepsis+randomized",
+      "type": "pubmed"
+    },
+    {
+      "title": "Klinické studie s thymalfasinem",
+      "url": "https://clinicaltrials.gov/search?intr=thymalfasin",
+      "type": "clinicaltrials"
+    },
+    {
+      "title": "FDA — látky vyloučené z magistraliter přípravy (kategorie 2)",
+      "url": "https://www.fda.gov/drugs/human-drug-compounding/bulk-drug-substances-nominated-use-compounding-under-section-503a-federal-food-drug-and-cosmetic-act",
+      "type": "regulatory"
+    }
+  ],
+  "lastVerified": "2026-08-24",
+  "contentComplete": true
+}
