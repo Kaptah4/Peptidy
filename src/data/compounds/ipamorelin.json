@@ -1,0 +1,610 @@
+{
+  "id": "ipamorelin",
+  "name": "Ipamorelin",
+  "aliases": [
+    "NNC 26-0161",
+    "ipamorelin acetát"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "synthetic_peptide_analog",
+  "classNote": {
+    "cs": "Syntetický pentapeptid. Obsahuje aminokyseliny, které se v přírodních bílkovinách nevyskytují — proto se zde neuvádí jednopísmenná sekvence, standardní kódy by molekulu popsaly nesprávně. Právě tyto nepřirozené stavební kameny mu dávají odolnost proti rozkladu a selektivitu vůči jedinému receptoru.",
+    "en": "A synthetic pentapeptide. It contains amino acids that do not occur in natural proteins — no single-letter sequence is given here, as the standard codes would describe the molecule incorrectly. It is precisely these non-natural building blocks that give it resistance to breakdown and selectivity for a single receptor."
+  },
+  "aminoAcidCount": 5,
+  "molecularWeight": 711.9,
+  "categories": [
+    "gh_axis"
+  ],
+  "primaryCategory": "gh_axis",
+  "history": {
+    "discoveredYear": 1998,
+    "discoveredBy": "Novo Nordisk",
+    "originalPurpose": {
+      "cs": "Vznikl při hledání látky, která by zvedla výdej růstového hormonu, aniž by rozhýbala všechno ostatní. Starší látky téhle skupiny současně zvyšovaly kortizol, prolaktin a chuť k jídlu, což z nich dělalo nepoužitelné léky. Ipamorelin byl pokus o čistou verzi.",
+      "en": "It arose from the search for a substance that would raise growth hormone output without stirring up everything else. Older substances of this class simultaneously raised cortisol, prolactin and appetite, which made them unusable as drugs. Ipamorelin was an attempt at a clean version."
+    },
+    "milestones": [
+      {
+        "year": 1998,
+        "event": {
+          "cs": "První popis v odborné literatuře. Na zvířatech se ukázalo, že zvedá růstový hormon podobně jako starší látky, ale bez vzestupu kortizolu a prolaktinu.",
+          "en": "First description in the scientific literature. In animals it raised growth hormone like older substances, but without a rise in cortisol and prolactin."
+        }
+      },
+      {
+        "year": 2008,
+        "event": {
+          "cs": "Zkoušen u lidí v jiné indikaci, než by čekala komunita: na obnovení činnosti střev po břišní operaci. Ghrelinový receptor totiž ovlivňuje i pohyb střev.",
+          "en": "Tested in humans for an indication the community would not expect: restoring bowel function after abdominal surgery. The ghrelin receptor also influences gut motility."
+        }
+      },
+      {
+        "year": 2011,
+        "event": {
+          "cs": "Studie u pooperační střevní zástavy nedosáhla stanoveného cíle a firemní vývoj skončil. Bezpečnostní důvod to nebyl — látka prostě nefungovala dost na to, aby se z ní stal lék.",
+          "en": "The trial in post-operative ileus missed its endpoint and corporate development ended. The reason was not safety — the substance simply did not work well enough to become a drug."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Vývoj léku byl ukončen a od té doby jej žádná firma neobnovila. Látka nemá schválení nikde a nikdo ji nezkoumá pro použití, kvůli kterému se dnes kupuje.\n\nNa šedém trhu je přitom jedním z nejprodávanějších peptidů — hlavně v kombinaci s CJC-1295. Prodejní argument „nejčistší sekretagog\" je věcně správný, jen neříká nic o tom, jestli je k něčemu dobrý.",
+      "en": "Drug development was terminated and no company has revived it since. The substance has no approval anywhere and nobody is studying it for the use it is bought for today.\n\nOn the grey market it is nonetheless one of the best-selling peptides — mainly combined with CJC-1295. The sales pitch \"the cleanest secretagogue\" is factually right, it just says nothing about whether it is good for anything."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeHours": 2,
+    "halfLifeRange": "přibližně 2 hodiny",
+    "halfLifeSource": "human_pk_study",
+    "halfLifeSourceCitation": "Farmakokinetická data z klinických studií fáze 1",
+    "halfLifeNote": {
+      "cs": "Poločas kolem dvou hodin je krátký a je to hlavní vlastnost, ze které plyne všechno ostatní. Ipamorelin nezvyšuje hladinu růstového hormonu trvale — vyvolá jeden nárůst, který za několik hodin odezní.\n\nTo je záměr, ne nedostatek. Přirozený výdej růstového hormonu probíhá v nárazech, hlavně v noci, a mezi nimi hladina klesá téměř k nule. Právě tenhle rytmus je pro tělo důležitý; trvale zvýšená hladina, jaká vzniká po podání růstového hormonu zvenčí, je z hlediska organismu nefyziologická.\n\nDůsledek pro dávkování: podání jednou za den vytvoří jeden vrchol. Rozdělení do více dávek vytvoří více vrcholů, ale každý slabší, protože zásoba hormonu v podvěsku mozkovém se mezi nimi nestihne doplnit.",
+      "en": "A half-life of around two hours is short, and it is the main property from which everything else follows. Ipamorelin does not raise growth hormone continuously — it triggers a single rise that subsides within hours.\n\nThat is by design, not a shortcoming. Natural growth hormone release happens in bursts, mainly at night, and between them the level falls almost to zero. It is this rhythm that matters to the body; a permanently elevated level, as produced by giving growth hormone from outside, is unphysiological.\n\nThe consequence for dosing: one dose a day creates one peak. Splitting into several doses creates several peaks, but each weaker, because the pituitary's hormone store does not have time to refill in between."
+    },
+    "tmaxHours": 0.5,
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje. Peptid se v trávicím traktu rozloží. Nabídky ipamorelinu v kapslích nebo pod jazyk nemají doloženo, že by se do krve dostalo účinné množství.",
+      "en": "It does not work by mouth. The peptide is degraded in the digestive tract. Offerings of ipamorelin in capsules or sublingual form have no evidence that an effective amount reaches the blood."
+    },
+    "metabolism": {
+      "cs": "Rozkládá se štěpením peptidové vazby. Nepřirozené aminokyseliny v molekule zpomalují rozklad natolik, aby látka po podání pod kůži stihla zapůsobit.",
+      "en": "Degraded by peptide bond cleavage. The non-natural amino acids in the molecule slow that breakdown enough for the substance to act after subcutaneous administration."
+    }
+  },
+  "evidence": {
+    "grade": "B",
+    "summary": {
+      "cs": "Ipamorelin je jeden z mála peptidů této skupiny, který prošel řádnými humánními studiemi. Ty studie ale zkoumaly něco úplně jiného, než k čemu se dnes používá.\n\nCo je doloženo dobře: látka opravdu zvyšuje výdej vlastního růstového hormonu, a to selektivně — bez vzestupu kortizolu a prolaktinu, které provázejí starší látky téhož typu. To je změřené a opakovaně potvrzené.\n\nCo je doloženo u lidí: bezpečnost a snášenlivost při krátkodobém podání, plus neúspěch v indikaci obnovy střevní činnosti po operaci.\n\nCo doloženo není vůbec: že delší podávání povede k přírůstku svalové hmoty, úbytku tuku, lepšímu spánku nebo pomalejšímu stárnutí. Žádná studie tyhle výsledky u ipamorelinu neměřila. Ne že by dopadla špatně — nikdo ji neudělal.\n\nHodnocení „B\" tedy patří kvalitě dat o zvýšení růstového hormonu, ne důkazům o užitku.",
+      "en": "Ipamorelin is one of the few peptides in this class to have gone through proper human trials. But those trials examined something entirely different from what it is used for today.\n\nWell documented: the substance really does increase the body's own growth hormone output, and does so selectively — without the cortisol and prolactin rise that accompanies older substances of the same type. This is measured and repeatedly confirmed.\n\nDocumented in humans: safety and tolerability with short-term administration, plus failure in the indication of restoring bowel function after surgery.\n\nNot documented at all: that longer administration leads to muscle gain, fat loss, better sleep or slower ageing. No study has measured those outcomes for ipamorelin. Not that one turned out badly — nobody ran one.\n\nThe grade \"B\" therefore belongs to the quality of the data on raising growth hormone, not to evidence of benefit."
+    },
+    "humanTrialCount": 4,
+    "largestHumanTrialN": 114,
+    "findings": [
+      {
+        "claim": {
+          "cs": "U zdravých dobrovolníků zvýšilo podání hladinu růstového hormonu bez současného vzestupu kortizolu a prolaktinu.",
+          "en": "In healthy volunteers, administration raised growth hormone without a concurrent rise in cortisol and prolactin."
+        },
+        "species": "human",
+        "studyType": "open_label",
+        "outcome": "positive",
+        "citation": "Studie fáze 1 u zdravých dobrovolníků."
+      },
+      {
+        "claim": {
+          "cs": "U pacientů po břišní operaci nezlepšilo podávání obnovu střevní činnosti oproti placebu natolik, aby studie dosáhla stanoveného cíle.",
+          "en": "In patients after abdominal surgery, treatment did not improve recovery of bowel function versus placebo enough for the trial to meet its endpoint."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "participantCount": 114,
+        "outcome": "negative",
+        "citation": "Studie fáze 2 u pooperační střevní zástavy."
+      },
+      {
+        "claim": {
+          "cs": "U potkanů vedlo dlouhodobé podávání k přírůstku tělesné hmotnosti a růstu kostí, srovnatelně s jinými látkami této skupiny.",
+          "en": "In rats, long-term administration produced weight gain and bone growth, comparable with other substances of this class."
+        },
+        "species": "rat",
+        "studyType": "animal",
+        "outcome": "positive",
+        "citation": "Původní charakterizační práce, 1998."
+      },
+      {
+        "claim": {
+          "cs": "Na rozdíl od starších látek téže skupiny nevyvolal ipamorelin u zvířat výrazné zvýšení chuti k jídlu.",
+          "en": "Unlike older substances of the same class, ipamorelin did not markedly increase appetite in animals."
+        },
+        "species": "rat",
+        "studyType": "animal",
+        "outcome": "positive",
+        "citation": "Srovnávací preklinické práce se staršími sekretagogy."
+      }
+    ],
+    "replicationStatus": "independently_replicated"
+  },
+  "risk": {
+    "tier": "R2",
+    "reasons": [
+      {
+        "cs": "Humánní bezpečnostní data existují, ale pocházejí z krátkodobého podávání ve studiích. Nejdelší sledování trvá dny až týdny, ne roky.",
+        "en": "Human safety data exist, but come from short-term administration in trials. The longest follow-up lasts days to weeks, not years."
+      },
+      {
+        "cs": "Vývoj skončil kvůli nedostatečnému účinku, ne kvůli bezpečnosti. To je podstatný rozdíl oproti látkám, které byly staženy kvůli poškození.",
+        "en": "Development ended for insufficient efficacy, not for safety. That is an important difference from substances withdrawn because of harm."
+      },
+      {
+        "cs": "Zvyšuje hladinu IGF-1, byť méně než přímé podání růstového hormonu. Rizika spojená se zvýšeným IGF-1 se tím přenášejí i sem, jen v mírnější podobě.",
+        "en": "It raises IGF-1, though less than direct growth hormone administration. The risks associated with elevated IGF-1 therefore carry over here too, in milder form."
+      },
+      {
+        "cs": "Co se opravdu píchá, nikdo nekontroluje. Bezpečnostní data se týkají čisté látky ze studie, ne prášku od dodavatele.",
+        "en": "What is actually injected is checked by nobody. The safety data concern the pure substance from a trial, not a supplier's powder."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Ve studiích u lidí nebyla zaznamenána závažná příhoda přisouzená látce. Sledování bylo ale krátké a počty účastníků nízké.",
+        "en": "No serious event attributed to the substance was recorded in human trials. But follow-up was short and participant numbers low."
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Dlouhodobě zvýšené IGF-1 je teoretickým rizikem u člověka s nepoznaným nádorem, protože IGF-1 podporuje dělení buněk. U ipamorelinu je vzestup mírný, ale mechanismus je stejný.",
+        "en": "Persistently elevated IGF-1 is a theoretical risk in someone with an undetected tumour, because IGF-1 promotes cell division. With ipamorelin the rise is modest, but the mechanism is the same."
+      },
+      {
+        "cs": "Trvalé umělé spouštění výdeje růstového hormonu může teoreticky ovlivnit vlastní regulaci osy. Jestli se po dlouhém podávání vrátí do původního stavu, u lidí nikdo nesledoval.",
+        "en": "Continual artificial triggering of growth hormone release could theoretically affect the axis's own regulation. Whether it returns to baseline after long use has not been monitored in humans."
+      },
+      {
+        "cs": "Ghrelinový receptor není jen v podvěsku mozkovém — je i v srdci, střevě a slinivce. Účinky mimo osu růstového hormonu při dlouhodobém podávání nikdo neměřil.",
+        "en": "The ghrelin receptor is not only in the pituitary — it is also in the heart, gut and pancreas. Effects outside the growth hormone axis with long-term administration have not been measured."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "V mozku existují dvě nezávislé páky, které spouštějí výdej růstového hormonu. První je GHRH, kterou používá tesamorelin. Druhá je ghrelinový receptor — a na ten sedá ipamorelin.\n\nGhrelin je hormon žaludku, známý hlavně tím, že hlásí hlad. Kromě toho ale spouští i vyplavení růstového hormonu, a to jinou cestou než GHRH. Obě páky se dají zmáčknout současně a výsledek je vyšší, než kdyby se sečetly jednotlivě.\n\nStarší látky napodobující ghrelin — GHRP-6 a GHRP-2 — měly problém, že aktivovaly i sousední dráhy: zvedaly kortizol, prolaktin a nesnesitelný hlad. Ipamorelin byl navržen tak, aby sedal jen na ghrelinový receptor a nikam jinam. Proto se mu říká čistý sekretagog.\n\nZásadní je, že jde stále o stimulaci vlastní produkce. Výdej zůstává pod kontrolou zpětné vazby a je omezený tím, kolik hormonu má podvěsek mozkový k dispozici. Ipamorelin nemůže hladinu vyhnat tak vysoko jako injekce růstového hormonu — což je bezpečnostní výhoda i strop účinku zároveň.",
+    "en": "The brain has two independent levers that trigger growth hormone release. The first is GHRH, used by tesamorelin. The second is the ghrelin receptor — and that is what ipamorelin binds.\n\nGhrelin is a stomach hormone, best known for signalling hunger. Besides that it also triggers growth hormone release, by a different route from GHRH. Both levers can be pressed at once and the result is higher than their individual sum.\n\nOlder ghrelin-mimicking substances — GHRP-6 and GHRP-2 — had the problem of activating neighbouring pathways too: they raised cortisol, prolactin and unbearable hunger. Ipamorelin was designed to bind the ghrelin receptor and nothing else. Hence the label clean secretagogue.\n\nCrucially, this is still stimulation of the body's own production. Release stays under feedback control and is limited by how much hormone the pituitary has available. Ipamorelin cannot drive levels as high as a growth hormone injection — which is both a safety advantage and a ceiling on the effect."
+  },
+  "mechanismSimple": {
+    "cs": "Zmáčkne v mozku spínač, kterým tělo samo vyplavuje růstový hormon. Oproti starším látkám téhle skupiny nezvedá stresový hormon ani hlad. Vyvolá jeden nárůst, který za pár hodin odezní — nedodává hormon zvenčí a hladinu nedokáže vyhnat libovolně vysoko.",
+    "en": "It presses a switch in the brain by which the body releases its own growth hormone. Unlike older substances of this class it does not raise stress hormone or hunger. It triggers a single rise that subsides within hours — it supplies no hormone from outside and cannot drive levels arbitrarily high."
+  },
+  "claimedUses": [
+    {
+      "cs": "Přírůstek svalové hmoty a úbytek tuku",
+      "en": "Muscle gain and fat loss"
+    },
+    {
+      "cs": "Zlepšení kvality spánku",
+      "en": "Improved sleep quality"
+    },
+    {
+      "cs": "Rychlejší zotavení a hojení",
+      "en": "Faster recovery and healing"
+    },
+    {
+      "cs": "Zpomalení stárnutí",
+      "en": "Slowing ageing"
+    },
+    {
+      "cs": "Zlepšení hustoty kostí",
+      "en": "Improved bone density"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Zvýšení hladiny růstového hormonu po podání",
+      "en": "Increased growth hormone level after administration"
+    },
+    {
+      "cs": "Zvýšení IGF-1 při opakovaném podávání",
+      "en": "Increased IGF-1 with repeated administration"
+    },
+    {
+      "cs": "Absence vzestupu kortizolu a prolaktinu, na rozdíl od starších látek téže skupiny",
+      "en": "No rise in cortisol and prolactin, unlike older substances of the same class"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Zvedne růstový hormon, takže naroste sval a ubude tuk.",
+        "en": "It raises growth hormone, so muscle grows and fat drops."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "První část je pravda, druhá nebyla u ipamorelinu nikdy změřena.\n\nMezi „zvýšila se hladina hormonu\" a „změnilo se složení těla\" je velká mezera, kterou musí vyplnit studie. U podávání růstového hormonu zvenčí ve vysokých dávkách změny složení těla doloženy jsou. U mírného, krátkého nárůstu vlastního hormonu po ipamorelinu ne — a nelze předpokládat, že platí totéž, protože rozsah i časový průběh jsou úplně jiné.\n\nCo je navíc doloženo u růstového hormonu: velká část brzkého přírůstku hmotnosti je zadržená voda, ne sval.",
+        "en": "The first part is true; the second was never measured for ipamorelin.\n\nBetween \"the hormone level rose\" and \"body composition changed\" lies a large gap that a study must fill. For high-dose growth hormone given from outside, body composition changes are documented. For the modest, brief rise in one's own hormone after ipamorelin they are not — and the same cannot be assumed, because the magnitude and time course are entirely different.\n\nAlso documented for growth hormone: a large part of the early weight gain is retained water, not muscle."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Je bezpečnější než růstový hormon, protože tělo si samo řekne dost.",
+        "en": "It's safer than growth hormone because the body says when it's had enough."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Mechanicky to platí: výdej zůstává pod kontrolou zpětné vazby a existuje strop daný zásobou hormonu v podvěsku mozkovém. Předávkovat se ipamorelinem tak, aby hladina vystoupala do pásma, které způsobuje akromegalii, není snadné.\n\nČeho se to tvrzení nedotýká, jsou dvě jiné věci. Zaprvé, bezpečnost při podávání po dobu let nikdo nesledoval ani u ipamorelinu, ani u růstového hormonu mimo lékařský dohled. Zadruhé, hlavní bezpečnostní riziko u šedého trhu nesouvisí s mechanismem, ale s tím, co je ve vialce.",
+        "en": "Mechanically this holds: release stays under feedback control and there is a ceiling set by the pituitary's hormone store. Overdosing on ipamorelin so that levels reach the range causing acromegaly is not easy.\n\nWhat the claim does not address are two other things. First, nobody has monitored safety over years of use, for ipamorelin or for growth hormone outside medical supervision. Second, the main safety risk with the grey market has nothing to do with the mechanism and everything to do with what is in the vial."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Musí se píchat nalačno, jinak nefunguje.",
+        "en": "It has to be injected on an empty stomach or it won't work."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Podklad tu je, ale slabší, než se prezentuje. Zvýšená hladina cukru a inzulinu po jídle tlumí výdej růstového hormonu — to je fyziologicky doloženo. Doporučení podat látku nalačno je z toho odvozené a je rozumné.\n\nCo doloženo není: že by jídlo účinek úplně zrušilo, ani že by konkrétní odstup „dvě hodiny\" byl potřeba. To číslo pochází z komunitní praxe, ne z měření. Kdo dodrží odstup, dělá pravděpodobně dobře; kdo ho nedodrží, nepřijde nutně o všechno.",
+        "en": "There is a basis for this, but a weaker one than presented. Elevated blood sugar and insulin after a meal suppress growth hormone release — that is physiologically documented. The advice to inject on an empty stomach derives from it and is sensible.\n\nNot documented: that food abolishes the effect entirely, or that a specific gap of \"two hours\" is needed. That figure comes from community practice, not measurement. Observing a gap is probably wise; not observing it does not necessarily forfeit everything."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "community_practice",
+    "route": [
+      "subcutaneous"
+    ],
+    "unit": "mcg",
+    "startingDose": "komunitní praxe uvádí 100 až 200 mcg na jedno podání",
+    "maintenanceDose": "200 až 300 mcg jednou až třikrát denně",
+    "maxReported": "300 mcg na jedno podání; vyšší dávky podle pozorování nezvyšují vzestup růstového hormonu úměrně",
+    "frequency": "jednou až třikrát denně",
+    "timing": {
+      "cs": "Nejčastěji před spaním, aby se podpořil přirozený noční vrchol výdeje růstového hormonu, a s odstupem od jídla. Odstup má fyziologický základ: cukr a inzulin po jídle výdej růstového hormonu tlumí.",
+      "en": "Most often before bed, to reinforce the natural nocturnal peak of growth hormone release, and with a gap after eating. The gap has a physiological basis: post-meal sugar and insulin suppress growth hormone release."
+    },
+    "foodInteraction": {
+      "cs": "Jídlo bohaté na sacharidy nebo tuky před podáním tlumí očekávaný vzestup. Komunitní praxe doporučuje odstup zhruba dvou hodin, ale to číslo z žádného měření nepochází.",
+      "en": "A meal rich in carbohydrates or fat before administration blunts the expected rise. Community practice recommends a gap of about two hours, but that figure comes from no measurement."
+    },
+    "notes": {
+      "cs": "Klinické studie používaly nitrožilní podání v jednorázových dávkách a jejich schémata s tím, co se dnes píchá pod kůži, nemají mnoho společného. Uvedená čísla proto pocházejí z komunitní praxe.\n\nJedna věc z fyziologie je přitom užitečnější než jakékoli dávkovací číslo: zásoba růstového hormonu v podvěsku mozkovém je omezená a doplňuje se po nárazu několik hodin. Zvyšování dávky nad určitou mez nevede k většímu vyplavení, jen k vyššímu obsazení receptoru. To je důvod, proč se v komunitní praxi ustálil strop kolem 300 mcg — a je to úvaha, která dává smysl, i když měřená není.",
+      "en": "Clinical trials used intravenous single doses and their schedules have little in common with what is injected subcutaneously today. The figures above therefore come from community practice.\n\nOne physiological fact is more useful than any dosing number: the pituitary's store of growth hormone is limited and takes hours to refill after a burst. Raising the dose beyond a certain point does not produce a greater release, only greater receptor occupancy. That is why a ceiling around 300 mcg settled in community practice — reasoning that makes sense even though it has not been measured."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "komunitní praxe uvádí osm až dvanáct týdnů",
+    "washout": "obvykle čtyři týdny",
+    "notes": {
+      "cs": "Cyklování se odůvodňuje obavou, že by receptor při trvalé stimulaci otupěl. U ghrelinového receptoru je to hodnověrná úvaha — receptory obecně na trvalý podnět reagují snížením citlivosti — ale u ipamorelinu to nikdo neměřil, takže ani délky kúr a pauz nemají oporu v datech.\n\nRozumnější důvod pro pauzu je jiný a praktický: bez pauzy se nedá poznat, jestli látka vůbec něco dělá. Když se člověk cítí líp, je otázka, jestli za to může peptid, spánkový režim, trénink nebo očekávání.",
+      "en": "Cycling is justified by the worry that a receptor would become blunted by constant stimulation. For the ghrelin receptor that is a plausible idea — receptors generally respond to a continuous stimulus by reducing sensitivity — but nobody has measured it for ipamorelin, so course and break lengths have no basis in data either.\n\nA better and more practical reason for a break is this: without one, there is no way to tell whether the substance does anything at all. When someone feels better, the question is whether the peptide, the sleep schedule, the training or the expectation is responsible."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      2,
+      5,
+      10
+    ],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce, chráněný před světlem. V suchém stavu je poměrně stabilní i při pokojové teplotě po dobu přepravy.",
+      "en": "Powder in the refrigerator, protected from light. In the dry state it is reasonably stable even at room temperature during shipping."
+    },
+    "storageReconstituted": {
+      "cs": "Po naředění v chladničce, chráněné před světlem. Údaje o stabilitě naředěného roztoku konkrétně pro ipamorelin publikované nejsou.",
+      "en": "Refrigerated after reconstitution, protected from light. No stability data for the reconstituted solution specific to ipamorelin are published."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Dávky v mikrogramech znamenají, že se z jedné vialky odebírají velmi malé objemy. Chyba v přepočtu jednotek na inzulinové stříkačce je zde nejčastější zdroj potíží — a jediné místo v celé kúře, kde se dá udělat řádový omyl.\n\nProto se u této látky vyplatí ředit tak, aby vycházel snadno odečitatelný objem, spíš než co nejmenší objem.",
+      "en": "Microgram doses mean very small volumes are drawn from a single vial. An error converting units on an insulin syringe is the most common source of trouble here — and the one place in the whole course where an order-of-magnitude mistake is possible.\n\nSo with this substance it pays to reconstitute so that the volume is easy to read off, rather than as small as possible."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [
+      {
+        "cs": "Zarudnutí a svědění v místě vpichu",
+        "en": "Redness and itching at the injection site"
+      },
+      {
+        "cs": "Návaly tepla a mravenčení krátce po podání",
+        "en": "Flushing and tingling shortly after administration"
+      },
+      {
+        "cs": "Ospalost po večerní dávce",
+        "en": "Drowsiness after an evening dose"
+      },
+      {
+        "cs": "Bolest hlavy",
+        "en": "Headache"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Zadržování vody a otoky rukou",
+        "en": "Water retention and swelling of the hands"
+      },
+      {
+        "cs": "Brnění nebo necitlivost prstů",
+        "en": "Tingling or numbness in the fingers"
+      },
+      {
+        "cs": "Zvýšení hladiny cukru v krvi",
+        "en": "Increased blood sugar"
+      }
+    ],
+    "serious": [],
+    "frequencyDataSource": "anecdotal",
+    "onsetTiming": {
+      "cs": "Návaly a mravenčení se objevují během několika minut po podání a odezní během půl hodiny. Zadržování vody se objevuje po týdnech pravidelného podávání, pokud vůbec.",
+      "en": "Flushing and tingling appear within minutes of administration and pass within half an hour. Water retention appears after weeks of regular use, if at all."
+    },
+    "reversibility": {
+      "cs": "Popsané účinky po vysazení odezní. Vzhledem ke krátkému poločasu do jednoho dne.",
+      "en": "The described effects resolve after stopping. Given the short half-life, within a day."
+    },
+    "note": {
+      "cs": "Roztřídění podle frekvence tady vychází z anekdotických zpráv, ne z měřených dat — proto je sloupec „velmi časté\" prázdný a čísla se neuvádějí.\n\nV klinických studiích byla snášenlivost při krátkodobém podání dobrá a závažné příhody přisouzené látce zaznamenány nebyly. Ty studie ale sledovaly desítky až sto lidí po dobu dnů. Vzácnější účinky ani cokoli, co se objeví po měsících, z nich zjistit nelze.\n\nÚčinky ze zvýšeného růstového hormonu — otoky, brnění prstů, vyšší cukr — jsou dobře popsané u růstového hormonu podávaného ve vyšších dávkách. U ipamorelinu se předpokládají v mírnější podobě, ale změřeno to není.",
+      "en": "The frequency grouping here comes from anecdotal reports, not measured data — which is why the \"very common\" column is empty and no figures are given.\n\nIn clinical trials, short-term tolerability was good and no serious events were attributed to the substance. But those trials followed tens to a hundred people for days. Rarer effects, or anything appearing after months, cannot be established from them.\n\nEffects from raised growth hormone — swelling, tingling fingers, higher blood sugar — are well described for growth hormone given at higher doses. With ipamorelin they are assumed to occur in milder form, but this has not been measured."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Aktivní nádorové onemocnění",
+        "en": "Active malignancy"
+      },
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Nedospělý věk — zásah do růstové osy před uzavřením růstových štěrbin",
+        "en": "Minors — interference with the growth axis before the growth plates close"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Cukrovka nebo porucha glukózové tolerance",
+        "en": "Diabetes or impaired glucose tolerance"
+      },
+      {
+        "cs": "Nádor v anamnéze",
+        "en": "History of cancer"
+      },
+      {
+        "cs": "Onemocnění podvěsku mozkového",
+        "en": "Pituitary disease"
+      },
+      {
+        "cs": "Syndrom karpálního tunelu nebo sklon k otokům",
+        "en": "Carpal tunnel syndrome or a tendency to swelling"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Mladiství",
+          "en": "Adolescents"
+        },
+        "concern": {
+          "cs": "Osa růstového hormonu je v tomto věku plně funkční a její umělá stimulace nemá žádné doložené opodstatnění. Zásah do ní před uzavřením růstových štěrbin má jiné důsledky než u dospělého.",
+          "en": "The growth hormone axis is fully functional at this age and there is no documented justification for stimulating it artificially. Interfering with it before the growth plates close has different consequences than in an adult."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Onkologická anamnéza",
+          "en": "History of cancer"
+        },
+        "concern": {
+          "cs": "Zvýšení IGF-1 je teoretickým rizikem, protože IGF-1 podporuje dělení buněk. U aktivního onemocnění se podávání nedoporučuje.",
+          "en": "Raised IGF-1 is a theoretical risk because IGF-1 promotes cell division. With active disease, administration is not advised."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Cukrovka",
+          "en": "Diabetes"
+        },
+        "concern": {
+          "cs": "Zvýšený růstový hormon zhoršuje citlivost na inzulin. U ipamorelinu je vzestup mírný, ale u špatně kompenzované cukrovky může být znát.",
+          "en": "Raised growth hormone worsens insulin sensitivity. With ipamorelin the rise is modest, but it can matter in poorly controlled diabetes."
+        },
+        "severity": "caution"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Žádná data. Zásah do hormonální osy v těhotenství není namístě.",
+          "en": "No data. Interfering with a hormonal axis in pregnancy is not appropriate."
+        },
+        "severity": "no_data"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Léky na cukrovku",
+        "description": {
+          "cs": "Zvýšení růstového hormonu působí proti inzulinu. U člověka na antidiabeticích může být potřeba častější kontrola glykémie.",
+          "en": "Raised growth hormone counteracts insulin. Someone on diabetes medicines may need more frequent glucose checks."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "theoretical"
+      },
+      {
+        "with": "Kortikosteroidy",
+        "description": {
+          "cs": "Kortikosteroidy tlumí výdej růstového hormonu, takže mohou očekávaný účinek oslabit.",
+          "en": "Corticosteroids suppress growth hormone release and may therefore blunt the expected effect."
+        },
+        "severity": "low",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Jídlo a nápoje s cukrem těsně před podáním",
+        "description": {
+          "cs": "Zvýšený inzulin tlumí vyplavení růstového hormonu. Není to léková interakce, ale nejčastější důvod, proč podání nemá očekávaný efekt.",
+          "en": "Raised insulin suppresses growth hormone release. This is not a drug interaction, but the most common reason a dose does not have the expected effect."
+        },
+        "severity": "low",
+        "evidenceBasis": "documented"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Trvalé brnění nebo slabost v rukou",
+        "en": "Persistent tingling or weakness in the hands"
+      },
+      {
+        "cs": "Otoky, které neustupují přes den",
+        "en": "Swelling that does not subside during the day"
+      },
+      {
+        "cs": "Výrazná žízeň a časté močení — možné zhoršení glukózové tolerance",
+        "en": "Marked thirst and frequent urination — possible worsening of glucose tolerance"
+      },
+      {
+        "cs": "Bolest hlavy se zhoršujícím se nebo rozmazaným viděním",
+        "en": "Headache with worsening or blurred vision"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "IGF-1 před zahájením a po několika týdnech — jediná veličina, ze které je vidět, jestli látka vůbec něco dělá",
+        "en": "IGF-1 before starting and after a few weeks — the only measure that shows whether the substance does anything at all"
+      },
+      {
+        "cs": "Hladina cukru nalačno a glykovaný hemoglobin",
+        "en": "Fasting blood sugar and glycated haemoglobin"
+      },
+      {
+        "cs": "Otoky a příznaky útlaku nervů v zápěstí",
+        "en": "Swelling and signs of nerve compression in the wrist"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "cjc-1295-dac",
+      "relationship": "community_practice",
+      "rationale": {
+        "cs": "Nejrozšířenější dvojice v celé oblasti peptidů kolem růstového hormonu. Odůvodnění je fyziologicky pádné: každá látka mačká jinou páku — CJC-1295 dráhu GHRH, ipamorelin ghrelinovou — a u této třídy látek je doloženo, že současné zmáčknutí obou vede k vyššímu vyplavení růstového hormonu, než jaký by dal součet obou samostatně.\n\nCo doloženo není: že se tenhle vyšší nárůst promítne do čehokoli, co člověk na sobě pozná. Studie kombinace přímo těchto dvou látek u lidí neexistuje a nikdo neměřil, jestli má vyšší vrchol jiný praktický důsledek než vyšší číslo v laboratoři.\n\nJe tu ještě jedna nesrovnalost, o které se v komunitě mluví málo: ipamorelin má poločas dvě hodiny, CJC-1295 s DAC několik dní. Kombinace tedy míchá krátký náraz s trvale zvýšeným pozadím, což je opak toho, čeho chce nárazové dávkování dosáhnout.",
+        "en": "The most widespread pairing in the whole growth hormone peptide space. The rationale is physiologically sound: each substance presses a different lever — CJC-1295 the GHRH pathway, ipamorelin the ghrelin one — and for this class it is documented that pressing both at once releases more growth hormone than the two would separately sum to.\n\nWhat is not documented: that this higher rise translates into anything a person notices. No human study of this specific pair exists, and nobody has measured whether a higher peak has any practical consequence beyond a higher laboratory number.\n\nThere is one more inconsistency rarely discussed in the community: ipamorelin's half-life is two hours, CJC-1295 with DAC several days. The combination therefore mixes a short burst with a permanently raised background, which is the opposite of what pulsatile dosing aims for."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Vyšší vzestup IGF-1, než jakého dosáhne kterákoli látka sama",
+          "en": "A higher IGF-1 rise than either substance achieves alone"
+        },
+        {
+          "cs": "Výraznější zadržování vody, otoky a brnění prstů",
+          "en": "More pronounced water retention, swelling and tingling fingers"
+        },
+        {
+          "cs": "Při potížích nelze určit, která z látek je způsobila",
+          "en": "If problems arise, it is impossible to tell which substance caused them"
+        }
+      ]
+    },
+    {
+      "partnerId": "tesamorelin",
+      "relationship": "theoretical_synergy",
+      "rationale": {
+        "cs": "Stejná úvaha jako u CJC-1295, jen s registrovaným lékem na straně GHRH. Že současné podráždění obou drah dá vyšší vyplavení růstového hormonu, je u této třídy látek u lidí změřeno.\n\nZůstává to ale úvahou z mechanismů: konkrétně tuhle dvojici nikdo nezkoumal a ani u ní není známo, jestli vyšší hladina hormonu znamená lepší výsledek. Tesamorelin má navíc doložený účinek jen v úzké indikaci u pacientů s HIV, což se na kombinaci u zdravého člověka nepřenáší.",
+        "en": "The same reasoning as with CJC-1295, but with a registered drug on the GHRH side. That stimulating both pathways at once produces a greater growth hormone release has been measured in humans for this class.\n\nIt nonetheless remains mechanistic reasoning: nobody has studied this specific pair, and it is not known whether a higher hormone level means a better outcome. Tesamorelin also has a documented effect only in a narrow indication in HIV patients, which does not carry over to a combination in a healthy person."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Sečtené zhoršení citlivosti na inzulin",
+          "en": "Additive worsening of insulin sensitivity"
+        },
+        {
+          "cs": "Vyšší IGF-1 a s ním spojené teoretické riziko",
+          "en": "Higher IGF-1 and the theoretical risk that comes with it"
+        },
+        {
+          "cs": "Otoky a bolesti kloubů výraznější než u kterékoli látky samotné",
+          "en": "Swelling and joint pain more pronounced than with either substance alone"
+        }
+      ]
+    },
+    {
+      "partnerId": "mk-677",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Tohle je nejjasnější případ zdvojení v celé skupině: obě látky sedají na tentýž ghrelinový receptor. Nejde o dvě páky, ale o dvě ruce na téže páce.\n\nRozdíl je jen v tom, jak dlouho tlačí — ipamorelin dvě hodiny, MK-677 celý den. Kombinace tedy nepřidává mechanismus, jen zajistí, že receptor je stimulován nepřetržitě. Přesně to je stav, kterému se nárazové dávkování ipamorelinu snaží vyhnout.\n\nPřidávají se přitom nežádoucí účinky MK-677, které ipamorelin nemá: silný hlad, zadržování vody a zhoršení citlivosti na inzulin.",
+        "en": "This is the clearest case of duplication in the whole class: both substances bind the very same ghrelin receptor. These are not two levers, but two hands on one lever.\n\nThe only difference is how long they push — ipamorelin for two hours, MK-677 all day. The combination therefore adds no mechanism, it only ensures the receptor is stimulated continuously. That is exactly the state pulsatile ipamorelin dosing tries to avoid.\n\nMeanwhile the adverse effects of MK-677 that ipamorelin lacks are added: strong hunger, water retention and worsened insulin sensitivity."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Nepřetržitá stimulace receptoru místo nárazové, s teoretickým rizikem otupění odpovědi",
+          "en": "Continuous instead of pulsatile receptor stimulation, with a theoretical risk of a blunted response"
+        },
+        {
+          "cs": "Přidaný hlad, zadržování vody a zhoršení glukózové tolerance z MK-677",
+          "en": "Added hunger, water retention and worsened glucose tolerance from MK-677"
+        },
+        {
+          "cs": "Zdvojené náklady bez doloženého přínosu",
+          "en": "Doubled cost with no documented benefit"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "research_chemical",
+    "detail": {
+      "cs": "Není registrovaným léčivem nikde na světě. Firemní vývoj skončil ve fázi 2 a nikdo v něm nepokračoval. Prodává se s označením „pouze pro výzkumné účely\".",
+      "en": "Not a registered medicine anywhere in the world. Corporate development ended at phase 2 and nobody continued it. It is sold labelled \"for research use only\"."
+    },
+    "wadaProhibited": true,
+    "wadaCategory": "S2 — peptidové hormony, růstové faktory a příbuzné látky (sekretagogy růstového hormonu)",
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaný přípravek s touto látkou a legálně ji nelze prodávat k humánnímu použití.\n\nV některých zemích, hlavně v USA, se ipamorelin dříve objevoval v individuálně připravovaných přípravcích z klinik zaměřených na hormonální terapii. Léková agentura tuhle cestu uzavřela zařazením látky mezi ty, které se k přípravě používat nesmí.",
+      "en": "No product containing this substance is registered in Czechia or the European Union, and it cannot legally be sold for human use.\n\nIn some countries, mainly the US, ipamorelin used to appear in compounded preparations from hormone-therapy clinics. The drug agency closed that route by placing the substance among those that may not be used in compounding."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 2,
+    "glyph": "gh_axis"
+  },
+  "sources": [
+    {
+      "title": "Ipamorelin, the first selective growth hormone secretagogue",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=ipamorelin+selective+growth+hormone+secretagogue",
+      "type": "pubmed"
+    },
+    {
+      "title": "Klinické studie s ipamorelinem",
+      "url": "https://clinicaltrials.gov/search?intr=ipamorelin",
+      "type": "clinicaltrials"
+    },
+    {
+      "title": "Přehled publikací k ipamorelinu na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=ipamorelin",
+      "type": "pubmed"
+    },
+    {
+      "title": "WADA — seznam zakázaných látek",
+      "url": "https://www.wada-ama.org/en/prohibited-list",
+      "type": "regulatory"
+    }
+  ],
+  "lastVerified": "2026-08-24",
+  "contentComplete": true
+}

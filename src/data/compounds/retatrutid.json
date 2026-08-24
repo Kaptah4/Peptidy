@@ -1,0 +1,705 @@
+{
+  "id": "retatrutid",
+  "name": "Retatrutid",
+  "aliases": [
+    "LY3437943",
+    "retatrutide",
+    "trojitý agonista"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "synthetic_peptide_analog",
+  "classNote": {
+    "cs": "Syntetický peptid o 39 aminokyselinách odvozený od GIP, s navázanou mastnou kyselinou pro prodloužení účinku. Přestože vychází z jednoho hormonu, byl upraven tak, aby spouštěl receptory hned tři — proto se zde neuvádí jednopísmenná sekvence, obsahuje totiž i nepřirozené aminokyseliny.",
+    "en": "A synthetic 39-amino-acid peptide derived from GIP, with a fatty acid attached to prolong its action. Although based on a single hormone, it was engineered to trigger three receptors — no single-letter sequence is given here because it contains non-natural amino acids."
+  },
+  "aminoAcidCount": 39,
+  "molecularWeight": 4731,
+  "categories": [
+    "metabolic"
+  ],
+  "primaryCategory": "metabolic",
+  "history": {
+    "discoveredYear": 2020,
+    "discoveredBy": "Eli Lilly",
+    "originalPurpose": {
+      "cs": "Vyvinut jako lék na obezitu a cukrovku 2. typu. Šlo o pokus jít o krok dál než tirzepatid: přidat k dvěma hormonálním signálům ještě třetí, glukagonový, a získat tím kromě potlačení chuti k jídlu i zvýšení energetického výdeje.",
+      "en": "Developed as a drug for obesity and type 2 diabetes. It was an attempt to go a step beyond tirzepatide: add a third hormonal signal, glucagon, and thereby gain increased energy expenditure on top of appetite suppression."
+    },
+    "milestones": [
+      {
+        "year": 2022,
+        "event": {
+          "cs": "První studie u lidí. Ukázala, že současné působení na tři receptory je snesitelné a vede k výraznému úbytku hmotnosti.",
+          "en": "First human study. It showed that acting on three receptors at once is tolerable and leads to marked weight loss."
+        }
+      },
+      {
+        "year": 2023,
+        "event": {
+          "cs": "Zveřejněna 48týdenní studie fáze 2 u obezity: při nejvyšší dávce průměrný úbytek přibližně 24 % tělesné hmotnosti. To je nejvyšší číslo, jakého kdy lék na hubnutí ve studii dosáhl, a vyvolalo to obrovský zájem — mnohem dřív, než byla látka schválená.",
+          "en": "A 48-week phase 2 obesity trial was published: at the highest dose an average loss of roughly 24 % of body weight. That is the highest figure any weight-loss drug has reached in a trial, and it drew enormous interest — long before the substance was approved."
+        }
+      },
+      {
+        "year": 2024,
+        "event": {
+          "cs": "Studie u ztukovatění jater ukázala u části pacientů téměř úplné vymizení jaterního tuku. Glukagonová složka na játra působí přímo, což ostatní léky této skupiny nedělají.",
+          "en": "A fatty liver study showed near-complete clearance of liver fat in a subset of patients. The glucagon component acts directly on the liver, which other drugs in this class do not."
+        }
+      },
+      {
+        "year": 2026,
+        "event": {
+          "cs": "Probíhá program studií fáze 3. Do jejich dokončení není známo, jak látka obstojí na tisících lidí a v delším horizontu než jeden rok.",
+          "en": "The phase 3 trial programme is under way. Until it completes, it is not known how the substance performs in thousands of people and over a horizon longer than a year."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Zkoumaná látka ve fázi 3. Nikde na světě není schválená, nedá se předepsat a nikdo ji nevyrábí v lékové jakosti pro veřejnost.\n\nPřesto je to dnes jeden z nejprodávanějších peptidů na šedém trhu. Kupující tedy nekupuje lék od výrobce, ale prášek od dodavatele, který kopíruje strukturu z patentové přihlášky. Obsah a čistota takového prášku nejsou nikým kontrolovány.",
+      "en": "An investigational substance in phase 3. It is approved nowhere in the world, cannot be prescribed, and nobody manufactures it in pharmaceutical grade for the public.\n\nDespite that it is now one of the best-selling grey-market peptides. A buyer is therefore not buying a drug from its maker, but a powder from a supplier copying the structure from a patent application. The contents and purity of such a powder are checked by nobody."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeHours": 144,
+    "halfLifeRange": "přibližně 6 dní",
+    "halfLifeSource": "human_pk_study",
+    "halfLifeSourceCitation": "Farmakokinetická data ze studií fáze 1 a 2 (Eli Lilly)",
+    "halfLifeNote": {
+      "cs": "Poločas kolem šesti dní umožňuje podávání jednou týdně. Navázaná mastná kyselina drží molekulu na krevním albuminu, takže se z těla neztrácí ledvinami tak rychle jako holý peptid.\n\nZ dlouhého poločasu plyne praktický důsledek, který se často podceňuje: ustálené hladiny se dosáhne až za čtyři až pět týdnů. Kdo po dvou týdnech usoudí, že dávka je málo, a zvýší ji, reaguje na hladinu, která ještě nedorostla. Ze stejného důvodu nežádoucí účinek po vysazení neodezní za den — látka v těle zůstává týdny.",
+      "en": "A half-life of about six days allows once-weekly dosing. The attached fatty acid keeps the molecule bound to blood albumin, so it is not lost through the kidneys as fast as a bare peptide.\n\nThe long half-life has a practical consequence that is often underestimated: steady state is only reached after four to five weeks. Someone who decides after two weeks that the dose is too low and raises it is reacting to a level that has not finished rising. For the same reason an adverse effect does not disappear a day after stopping — the substance stays in the body for weeks."
+    },
+    "routeSpecific": [
+      {
+        "route": "subcutaneous",
+        "halfLifeHours": 144
+      }
+    ],
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje. Jde o peptid, který se v trávicím traktu rozloží dřív, než se stihne vstřebat.",
+      "en": "It does not work by mouth. It is a peptide, broken down in the digestive tract before it can be absorbed."
+    },
+    "metabolism": {
+      "cs": "Rozkládá se štěpením peptidové kostry v tkáních, obdobně jako tirzepatid. Nezatěžuje jaterní enzymy, které zpracovávají běžné léky, proto se u této skupiny nečekají klasické lékové interakce na této úrovni.",
+      "en": "Degraded by cleavage of the peptide backbone in tissues, similarly to tirzepatide. It does not burden the liver enzymes that process ordinary drugs, so the classic drug interactions at that level are not expected for this class."
+    },
+    "steadyStateNote": {
+      "cs": "Ustálený stav nastává po čtyřech až pěti týdnech stejné dávky.",
+      "en": "Steady state is reached after four to five weeks on the same dose."
+    }
+  },
+  "evidence": {
+    "grade": "B",
+    "summary": {
+      "cs": "Humánní randomizované studie existují a jsou dobře udělané, ale končí u fáze 2 — tedy u stovek účastníků a nejvýše jednoho roku. To je dost na to, aby se dal odhadnout účinek, a málo na to, aby se poznaly méně časté nebo pozdní následky.\n\nČíslo, kvůli kterému se o látce mluví, je průměrný úbytek okolo 24 % tělesné hmotnosti za 48 týdnů při nejvyšší dávce. Je skutečné a pochází z řádné placebem kontrolované studie. Zároveň platí, že křivka hmotnosti na konci studie ještě klesala, takže se neví, kde by se zastavila, a že s dávkou rostla i míra nežádoucích účinků.\n\nCo chybí: data o tom, co se děje po prvním roce, výsledky u tisíců lidí, a jakákoli informace o dopadu na srdeční příhody a úmrtnost. Ta má přinést až probíhající fáze 3.",
+      "en": "Human randomised trials exist and are well conducted, but they stop at phase 2 — hundreds of participants and at most one year. That is enough to estimate the effect and too little to detect less common or late consequences.\n\nThe number everyone talks about is an average loss of around 24 % of body weight over 48 weeks at the highest dose. It is real and comes from a proper placebo-controlled trial. It is equally true that the weight curve was still falling at the end of the study, so where it would level off is unknown, and that adverse effects grew with the dose.\n\nWhat is missing: data on what happens after the first year, results in thousands of people, and any information on the impact on cardiac events and mortality. Those are only due from the ongoing phase 3."
+    },
+    "humanTrialCount": 5,
+    "largestHumanTrialN": 338,
+    "findings": [
+      {
+        "claim": {
+          "cs": "U dospělých s obezitou vedlo podávání po 48 týdnů k průměrnému úbytku přibližně 24 % tělesné hmotnosti při dávce 12 mg týdně, oproti přibližně 2 % u placeba.",
+          "en": "In adults with obesity, 48 weeks of treatment produced an average loss of roughly 24 % of body weight at 12 mg weekly, versus about 2 % on placebo."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "participantCount": 338,
+        "durationWeeks": 48,
+        "outcome": "positive",
+        "citation": "Studie fáze 2 u obezity, New England Journal of Medicine, 2023."
+      },
+      {
+        "claim": {
+          "cs": "U pacientů s cukrovkou 2. typu snížilo podávání glykovaný hemoglobin a tělesnou hmotnost v míře srovnatelné s nejúčinnějšími dostupnými léky nebo vyšší.",
+          "en": "In type 2 diabetes patients, treatment lowered glycated haemoglobin and body weight to a degree comparable with or greater than the most effective available drugs."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "participantCount": 281,
+        "durationWeeks": 36,
+        "outcome": "positive",
+        "citation": "Studie fáze 2 u cukrovky 2. typu, The Lancet, 2023."
+      },
+      {
+        "claim": {
+          "cs": "U pacientů se ztukovatěním jater došlo u významné části k poklesu obsahu jaterního tuku pod hranici, která se považuje za normální.",
+          "en": "In patients with fatty liver disease, a substantial proportion saw liver fat content fall below the threshold considered normal."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "participantCount": 98,
+        "durationWeeks": 48,
+        "outcome": "positive",
+        "citation": "Podstudie jaterního tuku ze studie fáze 2 u obezity, 2024."
+      },
+      {
+        "claim": {
+          "cs": "Nežádoucí účinky na trávení byly závislé na dávce a byly nejčastějším důvodem ukončení účasti ve studii. Ve studiích se používala pomalá titrace právě proto, aby se jim předešlo.",
+          "en": "Gastrointestinal adverse effects were dose-dependent and the most common reason for dropping out. Trials used slow titration precisely to avoid them."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "mixed",
+        "citation": "Souhrn bezpečnostních dat studií fáze 2, 2023."
+      },
+      {
+        "claim": {
+          "cs": "Ve vyšších dávkách bylo pozorováno zvýšení klidové srdeční frekvence, obdobně jako u ostatních látek této skupiny.",
+          "en": "At higher doses an increase in resting heart rate was observed, similarly to other substances in this class."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "mixed",
+        "citation": "Bezpečnostní sledování ve studiích fáze 2, 2023."
+      }
+    ],
+    "replicationStatus": "independently_replicated"
+  },
+  "risk": {
+    "tier": "R2",
+    "reasons": [
+      {
+        "cs": "Humánní bezpečnostní data existují a pocházejí z řádných studií — ale končí u jednoho roku a několika set účastníků.",
+        "en": "Human safety data exist and come from proper trials — but they end at one year and a few hundred participants."
+      },
+      {
+        "cs": "Látka není nikde schválená. Nikdo tedy nezkontroloval výrobní jakost toho, co se prodává, a neexistuje způsob, jak zjistit, co je ve vialce.",
+        "en": "The substance is approved nowhere. Nobody has therefore checked the manufacturing quality of what is sold, and there is no way to find out what is in the vial."
+      },
+      {
+        "cs": "Glukagonová složka je to, co látku odlišuje, a zároveň to, s čím je nejméně zkušeností. Glukagon zvyšuje výdej energie, ale také hladinu cukru a srdeční frekvenci.",
+        "en": "The glucagon component is what sets it apart and also what there is least experience with. Glucagon raises energy expenditure, but also blood sugar and heart rate."
+      },
+      {
+        "cs": "Rychlý úbytek hmotnosti nese vlastní rizika bez ohledu na to, čím je způsoben: ztrátu svalové hmoty, žlučové kameny a nedostatečný příjem bílkovin a mikroživin.",
+        "en": "Rapid weight loss carries its own risks regardless of what causes it: muscle loss, gallstones, and inadequate protein and micronutrient intake."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Těžké zvracení a průjem vedoucí k odvodnění a poškození ledvin",
+        "en": "Severe vomiting and diarrhoea leading to dehydration and kidney injury"
+      },
+      {
+        "cs": "Zánět slinivky břišní — u této skupiny látek hlášen, u retatrutidu vzácně",
+        "en": "Pancreatitis — reported for this class of substances, rarely for retatrutide"
+      },
+      {
+        "cs": "Zvýšení klidové srdeční frekvence při vyšších dávkách",
+        "en": "Increased resting heart rate at higher doses"
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Glukagonové působení může zhoršit kompenzaci cukru u někoho, kdo si nehlídá glykémii. Ve studiích to vyvážila silnější složka GLP-1 a GIP, ale u nesledovaného člověka s vlastní titrací to je otevřená otázka.",
+        "en": "The glucagon action can worsen glucose control in someone not monitoring their blood sugar. In trials this was outweighed by the stronger GLP-1 and GIP components, but in an unmonitored person self-titrating it is an open question."
+      },
+      {
+        "cs": "U hlodavců bylo u této skupiny látek pozorováno nádorové bujení buněk štítné žlázy. U lidí to potvrzeno nebylo, ale je to důvod, proč se u příbuzných léků nedoporučuje podávání osobám s určitým dědičným nádorovým onemocněním.",
+        "en": "In rodents, this class of substances produced thyroid C-cell tumours. This has not been confirmed in humans, but it is why related drugs are not recommended for people with certain hereditary tumour syndromes."
+      },
+      {
+        "cs": "Ztráta svalové hmoty tvoří u rychlého hubnutí významný podíl úbytku. Čím větší celkový úbytek, tím víc na tom záleží — a u této látky je úbytek největší, jaký byl kdy naměřen.",
+        "en": "Muscle loss makes up a significant share of rapid weight reduction. The larger the total loss, the more this matters — and with this substance the loss is the largest ever measured."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Retatrutid je jedna molekula, která napodobuje tři různé hormony najednou: GLP-1, GIP a glukagon.\n\nGLP-1 zpomaluje vyprazdňování žaludku a v mozku snižuje pocit hladu. GIP působí v tukové tkáni a zesiluje účinek na chuť k jídlu, přičemž zřejmě zmírňuje nevolnost. Obojí umí už tirzepatid.\n\nTřetí signál, glukagon, je novinka a míří na druhou stranu rovnice. Glukagon tělu říká, aby uvolňovalo zásoby a spalovalo víc — zvyšuje výdej energie a v játrech podporuje odbourávání tuku. Samotný glukagon by ale zvyšoval hladinu cukru, což je nežádoucí. Trik spočívá v tom, že silnější působení GLP-1 a GIP tento efekt přebije, takže výsledná bilance je snížení cukru navzdory glukagonové složce.\n\nDvě páky — jíst míň a vydat víc — jsou důvodem, proč jsou naměřená čísla vyšší než u předchozích léků. Jsou také důvodem, proč je látka náročnější: působí na víc systémů zároveň.",
+    "en": "Retatrutide is a single molecule mimicking three different hormones at once: GLP-1, GIP and glucagon.\n\nGLP-1 slows stomach emptying and reduces hunger in the brain. GIP acts in fat tissue and amplifies the appetite effect while apparently easing nausea. Tirzepatide already does both.\n\nThe third signal, glucagon, is the new part and aims at the other side of the equation. Glucagon tells the body to release stores and burn more — it raises energy expenditure and promotes fat breakdown in the liver. Glucagon alone would raise blood sugar, which is unwanted. The trick is that the stronger GLP-1 and GIP action overrides that, so the net balance is lower blood sugar despite the glucagon component.\n\nTwo levers — eat less and spend more — are why the measured numbers exceed those of earlier drugs. They are also why the substance is more demanding: it acts on more systems at once."
+  },
+  "mechanismSimple": {
+    "cs": "Zároveň tlumí hlad a zvyšuje spalování. Předchozí léky uměly jen to první, retatrutid k tomu přidává druhou páku — proto jsou naměřené úbytky největší, jaké kdy byly u léku na hubnutí zaznamenány.",
+    "en": "It suppresses hunger and increases burning at the same time. Earlier drugs did only the former; retatrutide adds a second lever — which is why the measured weight losses are the largest ever recorded for a weight-loss drug."
+  },
+  "claimedUses": [
+    {
+      "cs": "Léčba obezity",
+      "en": "Treatment of obesity"
+    },
+    {
+      "cs": "Cukrovka 2. typu",
+      "en": "Type 2 diabetes"
+    },
+    {
+      "cs": "Ztukovatění jater",
+      "en": "Fatty liver disease"
+    },
+    {
+      "cs": "Rychlý úbytek hmotnosti u lidí bez obezity",
+      "en": "Rapid weight loss in people without obesity"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Průměrný úbytek okolo 24 % tělesné hmotnosti za 48 týdnů při nejvyšší dávce",
+      "en": "Average loss of around 24 % of body weight over 48 weeks at the highest dose"
+    },
+    {
+      "cs": "Snížení glykovaného hemoglobinu u cukrovky 2. typu",
+      "en": "Reduced glycated haemoglobin in type 2 diabetes"
+    },
+    {
+      "cs": "Výrazné snížení obsahu tuku v játrech",
+      "en": "Marked reduction of liver fat content"
+    },
+    {
+      "cs": "Zvýšení klidové srdeční frekvence",
+      "en": "Increased resting heart rate"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Je to jednoznačně nejlepší lék na hubnutí, čísla mluví jasně.",
+        "en": "It is clearly the best weight-loss drug, the numbers speak for themselves."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Naměřený úbytek je skutečně nejvyšší, jaký byl u léku na hubnutí ve studii zaznamenán. Jenže „nejlepší lék\" znamená víc než jedno číslo z fáze 2.\n\nU semaglutidu a tirzepatidu víme, jak dopadají srdeční příhody, co se děje po několika letech a jak často se objeví vzácné komplikace, protože je užívají miliony lidí pod dohledem. U retatrutidu nevíme nic z toho. Srovnávat se dá zatím jen ta jedna veličina, ne celková bilance přínosu a rizika.",
+        "en": "The measured weight loss really is the highest recorded for a weight-loss drug in a trial. But \"best drug\" means more than one number from phase 2.\n\nFor semaglutide and tirzepatide we know how cardiac events turn out, what happens after several years, and how often rare complications appear, because millions use them under supervision. For retatrutide we know none of that. So far only that one variable can be compared, not the overall balance of benefit and risk."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Když má i glukagonovou složku, spálí tuk i bez omezení jídla.",
+        "en": "Since it has a glucagon component, it burns fat even without eating less."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Zvýšení energetického výdeje glukagonovou složkou je reálné, ale svým rozsahem je to menší část celkového účinku. Rozhodující podíl na úbytku má snížený příjem potravy, stejně jako u ostatních látek této skupiny.\n\nÚčastníci studií navíc dostávali dietní doporučení. Studie neporovnávala látku samotnou proti látce s dietou, takže tvrzení „funguje i bez změny jídelníčku\" nemá o co se opřít.",
+        "en": "The rise in energy expenditure from the glucagon component is real, but in magnitude it is the smaller part of the total effect. The decisive share of the loss comes from reduced food intake, as with the other substances in this class.\n\nTrial participants also received dietary advice. The trial did not compare the substance alone against the substance plus diet, so the claim \"it works without changing your diet\" has nothing to stand on."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Prodává se všude, takže je to jen otázka času a formality, než ho schválí.",
+        "en": "It's sold everywhere, so approval is just a matter of time and formality."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Dostupnost na šedém trhu nevypovídá o postupu schvalování vůbec nic — prodávají se i látky, jejichž vývoj byl zastaven kvůli úmrtím. Fáze 3 existuje právě proto, že fáze 2 nestačí; historie léků na hubnutí zná několik případů, kdy slibná látka ve fázi 3 nebo po uvedení propadla kvůli bezpečnosti.\n\nKromě toho: i kdyby byl retatrutid zítra schválen, neschválil by se tím prášek od dodavatele bez kontroly jakosti.",
+        "en": "Grey-market availability says nothing whatsoever about regulatory progress — substances whose development was stopped after deaths are sold too. Phase 3 exists precisely because phase 2 is not enough; the history of weight-loss drugs includes several cases where a promising substance failed on safety in phase 3 or after launch.\n\nBesides: even if retatrutide were approved tomorrow, that would not approve a powder from a supplier with no quality control."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "human_trials",
+    "route": [
+      "subcutaneous"
+    ],
+    "unit": "mg",
+    "startingDose": "2 mg týdně ve studiích fáze 2",
+    "maintenanceDose": "ve studiích se testovala ramena 4, 8 a 12 mg týdně",
+    "maxReported": "12 mg týdně (nejvyšší dávka ve studii fáze 2)",
+    "titrationSchedule": "ve studiích se dávka zvyšovala postupně po čtyřech týdnech; pomalejší postup snižoval výskyt trávicích potíží",
+    "frequency": "jednou týdně",
+    "timing": {
+      "cs": "Podávalo se jednou týdně ve stejný den, nezávisle na jídle. Konkrétní denní doba nehraje roli, protože poločas je několik dní.",
+      "en": "Given once weekly on the same day, independently of meals. The time of day does not matter because the half-life is several days."
+    },
+    "notes": {
+      "cs": "Uvedené dávky jsou dávky ze studií, ne schválené dávkování — žádné schválené neexistuje, protože látka není registrovaná.\n\nDvě věci ze studií jsou důležitější než samotná čísla. Za prvé, titrace nebyla ozdoba: prudké zvýšení dávky je hlavní příčinou toho, že člověk skončí u zvracení a odvodnění. Za druhé, účastníci byli po celou dobu sledováni lékařem, měli kontrolované laboratorní hodnoty a v případě potíží se dávka snižovala.\n\nU látky z neregulovaného zdroje navíc nelze spolehnout na to, že vialka označená 10 mg obsahuje 10 mg účinné látky. Odvozovat dávku od nápisu na vialce znamená předpokládat něco, co nikdo neověřil.",
+      "en": "The doses shown are trial doses, not approved dosing — no approved dosing exists, because the substance is not registered.\n\nTwo things from the trials matter more than the numbers themselves. First, titration was not decoration: a sharp dose increase is the main reason someone ends up vomiting and dehydrated. Second, participants were monitored by a physician throughout, had laboratory values checked, and the dose was reduced if problems arose.\n\nWith material from an unregulated source there is also no guarantee that a vial labelled 10 mg contains 10 mg of active substance. Deriving a dose from the label means assuming something nobody has verified."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "ve studiích souvislé podávání po dobu 36 až 48 týdnů",
+    "notes": {
+      "cs": "Ve studiích se necyklovalo — podávalo se souvisle. Po vysazení se hmotnost u této skupiny látek z velké části vrací, což je doloženo u semaglutidu i tirzepatidu a není důvod čekat, že by to zde bylo jinak.\n\nTo mění povahu rozhodnutí: nejde o kúru s koncem, ale o dlouhodobé užívání látky, u které jsou dlouhodobá data zatím jen do jednoho roku.",
+      "en": "The trials did not cycle — administration was continuous. After stopping, weight largely returns with this class of substances, as documented for semaglutide and tirzepatide, and there is no reason to expect otherwise here.\n\nThat changes the nature of the decision: this is not a course with an end, but long-term use of a substance whose long-term data currently reach only one year."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      5,
+      10,
+      15,
+      20,
+      30
+    ],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek se skladuje v chladničce, chráněný před světlem. Delší skladování v mrazáku je u peptidů běžné, ale u této látky to nikdo formálně netestoval.",
+      "en": "The powder is stored refrigerated and protected from light. Longer storage in a freezer is common for peptides, but nobody has formally tested it for this substance."
+    },
+    "storageReconstituted": {
+      "cs": "Po naředění v chladničce. Data o stabilitě naředěného roztoku u této látky publikovaná nejsou — čísla, která kolují po internetu, jsou přenesená od jiných peptidů.",
+      "en": "Refrigerated after reconstitution. No stability data for the reconstituted solution of this substance are published — the figures circulating online are carried over from other peptides."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Registrovaný lék této skupiny by přišel v hotovém peru s přesně odměřenou dávkou. Prášek k naředění je forma, ve které se retatrutid prodává právě proto, že o registrovaný lék nejde — a nikdy nešlo, takže tu neexistuje ani pero, se kterým by se dalo srovnávat.\n\nPostup je stejný jako u ostatních peptidů: voda se nechá stékat po stěně vialky, vialka se převaluje mezi prsty a netřepe, roztok má být čirý.\n\nPříklad převodu: vialka 10 mg naředěná 1 ml bakteriostatické vody dá koncentraci 10 mg/ml, tedy 0,1 mg na jeden dílek inzulinové stříkačky U-100. Dávka 2 mg je pak 20 dílků, dávka 4 mg 40 dílků. Při naředění 2 ml se všechna čísla zdvojnásobí — proto se počty dílků nedají přebírat od někoho jiného, jen spočítat z vlastního objemu.\n\nPři vysokých dávkách a malých objemech se snadno udělá řádová chyba. To je u této látky nejčastější zdroj předávkování — ne špatný odhad potřeby, ale špatný převod čísel. A na rozdíl od látek s krátkým poločasem se taková chyba nedá přečkat za den: retatrutid v těle zůstává týdny.",
+      "en": "A registered drug of this class would come in a ready pen with a precisely metered dose. Powder for reconstitution is the form retatrutide is sold in precisely because it is not a registered drug — and never was, so there is not even a pen to compare against.\n\nThe procedure is the same as for other peptides: the water is let run down the vial wall, the vial is rolled between the fingers and not shaken, and the solution should be clear.\n\nA worked conversion: a 10 mg vial reconstituted with 1 ml of bacteriostatic water gives 10 mg/ml, i.e. 0.1 mg per mark on a U-100 insulin syringe. A 2 mg dose is then 20 marks, a 4 mg dose 40 marks. Reconstituting with 2 ml doubles every number — which is why mark counts cannot be copied from someone else, only calculated from your own volume.\n\nAt high doses and small volumes an order-of-magnitude error is easy. With this substance that is the most common source of overdose — not misjudging the need, but miscalculating the conversion. And unlike short half-life substances, such an error cannot be waited out in a day: retatrutide stays in the body for weeks."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [
+      {
+        "cs": "Nevolnost",
+        "en": "Nausea"
+      },
+      {
+        "cs": "Průjem",
+        "en": "Diarrhoea"
+      },
+      {
+        "cs": "Zvracení",
+        "en": "Vomiting"
+      },
+      {
+        "cs": "Zácpa",
+        "en": "Constipation"
+      },
+      {
+        "cs": "Snížená chuť k jídlu",
+        "en": "Reduced appetite"
+      }
+    ],
+    "common": [
+      {
+        "cs": "Bolest břicha a nadýmání",
+        "en": "Abdominal pain and bloating"
+      },
+      {
+        "cs": "Reakce v místě vpichu",
+        "en": "Injection site reactions"
+      },
+      {
+        "cs": "Zvýšení klidové srdeční frekvence",
+        "en": "Increased resting heart rate"
+      },
+      {
+        "cs": "Únava",
+        "en": "Fatigue"
+      },
+      {
+        "cs": "Bolest hlavy",
+        "en": "Headache"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Zvýšená citlivost kůže na dotek",
+        "en": "Increased skin sensitivity to touch"
+      },
+      {
+        "cs": "Vypadávání vlasů provázející rychlý úbytek hmotnosti",
+        "en": "Hair shedding accompanying rapid weight loss"
+      },
+      {
+        "cs": "Žlučové kameny při rychlém hubnutí",
+        "en": "Gallstones during rapid weight loss"
+      }
+    ],
+    "serious": [
+      {
+        "cs": "Odvodnění a poškození ledvin následkem opakovaného zvracení nebo průjmu",
+        "en": "Dehydration and kidney injury from repeated vomiting or diarrhoea"
+      },
+      {
+        "cs": "Zánět slinivky břišní",
+        "en": "Pancreatitis"
+      },
+      {
+        "cs": "Těžká hypoglykemie při současném užívání inzulinu nebo derivátů sulfonylurey",
+        "en": "Severe hypoglycaemia when used together with insulin or sulfonylureas"
+      }
+    ],
+    "frequencyDataSource": "clinical_trials",
+    "onsetTiming": {
+      "cs": "Trávicí potíže se objevují nejčastěji v prvních dnech po zvýšení dávky a při setrvání na stejné dávce obvykle slábnou.",
+      "en": "Digestive problems appear most often in the first days after a dose increase and usually ease when the dose is held."
+    },
+    "reversibility": {
+      "cs": "Trávicí obtíže po vysazení odezní, ale pomalu — látka se z těla ztrácí týdny. Následky odvodnění nebo zánětu slinivky vratné být nemusí.",
+      "en": "Digestive symptoms resolve after stopping, but slowly — the substance takes weeks to clear. Consequences of dehydration or pancreatitis may not be reversible."
+    },
+    "note": {
+      "cs": "Frekvence pocházejí ze studií fáze 2, tedy z několika set účastníků. To stačí na zachycení běžných účinků, ne na ty, které se objeví u jednoho z tisíce. Právě takové obvykle vyplavou až ve fázi 3 a po uvedení na trh — a ta fáze zatím neproběhla.",
+      "en": "The frequencies come from phase 2 trials, i.e. a few hundred participants. That suffices to capture common effects, not those occurring in one in a thousand. Exactly those usually surface in phase 3 and after launch — and that stage has not happened yet."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Prodělaný zánět slinivky břišní",
+        "en": "History of pancreatitis"
+      },
+      {
+        "cs": "Dědičný nádorový syndrom postihující štítnou žlázu (mnohočetná endokrinní neoplazie typu 2) nebo medulární karcinom štítné žlázy v rodině",
+        "en": "Hereditary tumour syndrome affecting the thyroid (multiple endocrine neoplasia type 2) or medullary thyroid carcinoma in the family"
+      },
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Cukrovka 1. typu",
+        "en": "Type 1 diabetes"
+      },
+      {
+        "cs": "Poruchy příjmu potravy v anamnéze",
+        "en": "History of an eating disorder"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Onemocnění žlučníku",
+        "en": "Gallbladder disease"
+      },
+      {
+        "cs": "Pokročilé onemocnění ledvin",
+        "en": "Advanced kidney disease"
+      },
+      {
+        "cs": "Poruchy srdečního rytmu nebo klidově zvýšená tepová frekvence",
+        "en": "Heart rhythm disorders or an already elevated resting heart rate"
+      },
+      {
+        "cs": "Diabetická retinopatie — rychlý pokles glykémie ji může přechodně zhoršit",
+        "en": "Diabetic retinopathy — a rapid drop in blood sugar can transiently worsen it"
+      },
+      {
+        "cs": "Nízká výchozí tělesná hmotnost",
+        "en": "Low baseline body weight"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Kontraindikováno. Cílený úbytek hmotnosti a snížený příjem živin jsou v těhotenství škodlivé. Vzhledem k dlouhému poločasu je namístě látku vysadit několik týdnů před plánovaným otěhotněním.",
+          "en": "Contraindicated. Deliberate weight loss and reduced nutrient intake are harmful in pregnancy. Given the long half-life, stopping several weeks before a planned pregnancy is appropriate."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé s normální tělesnou hmotností",
+          "en": "People of normal body weight"
+        },
+        "concern": {
+          "cs": "Studie probíhaly u lidí s obezitou nebo nadváhou s komplikacemi. Účinek této velikosti u člověka, který nemá co ubrat, znamená ztrátu svalové hmoty a nedostatečný příjem živin.",
+          "en": "The trials were run in people with obesity or overweight with complications. An effect of this magnitude in someone with nothing to lose means muscle loss and inadequate nutrient intake."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Starší lidé",
+          "en": "Older people"
+        },
+        "concern": {
+          "cs": "Ztráta svalové hmoty a nedostatečný příjem bílkovin mají ve vyšším věku vážnější důsledky — křehkost a pády. Ve studiích fáze 2 byl podíl starších účastníků malý.",
+          "en": "Muscle loss and inadequate protein intake have graver consequences at an older age — frailty and falls. The share of older participants in the phase 2 trials was small."
+        },
+        "severity": "caution"
+      },
+      {
+        "population": {
+          "cs": "Mladiství",
+          "en": "Adolescents"
+        },
+        "concern": {
+          "cs": "Žádná data. Zásah do regulace příjmu potravy v období růstu nebyl u této látky zkoumán vůbec.",
+          "en": "No data. Interfering with appetite regulation during growth has not been studied at all for this substance."
+        },
+        "severity": "no_data"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Inzulin a deriváty sulfonylurey",
+        "description": {
+          "cs": "Kombinace výrazně zvyšuje riziko hypoglykemie. Ve studiích se dávky těchto léků při zahájení snižovaly.",
+          "en": "The combination markedly raises the risk of hypoglycaemia. In trials the doses of these medicines were reduced at initiation."
+        },
+        "severity": "high",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Léky s úzkým terapeutickým rozmezím podávané ústy",
+        "description": {
+          "cs": "Zpomalené vyprazdňování žaludku mění rychlost vstřebávání. U léků, kde na hladině přesně záleží — například hormony štítné žlázy nebo léky proti srážení krve — to může znamenat rozdíl.",
+          "en": "Delayed stomach emptying changes absorption rate. For medicines where the level matters precisely — thyroid hormones or anticoagulants, for instance — that can make a difference."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Hormonální antikoncepce",
+        "description": {
+          "cs": "Opakované zvracení a průjem mohou snížit spolehlivost tablet. Není to interakce v pravém smyslu, ale praktický důsledek nežádoucího účinku.",
+          "en": "Repeated vomiting and diarrhoea can reduce the reliability of oral pills. This is not an interaction in the strict sense, but a practical consequence of an adverse effect."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Trvalá silná bolest v nadbřišku vystřelující do zad — možný zánět slinivky",
+        "en": "Persistent severe upper abdominal pain radiating to the back — possible pancreatitis"
+      },
+      {
+        "cs": "Zvracení, které nedovolí pít, nebo výrazně snížené močení",
+        "en": "Vomiting that prevents drinking, or markedly reduced urination"
+      },
+      {
+        "cs": "Bušení srdce nebo klidová tepová frekvence trvale nad obvyklou hodnotou",
+        "en": "Palpitations or a resting heart rate persistently above the usual value"
+      },
+      {
+        "cs": "Zežloutnutí očního bělma nebo silná bolest pod pravým žeberním obloukem",
+        "en": "Yellowing of the whites of the eyes or severe pain under the right rib cage"
+      },
+      {
+        "cs": "Příznaky nízké hladiny cukru — třes, pocení, zmatenost",
+        "en": "Signs of low blood sugar — trembling, sweating, confusion"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Tělesná hmotnost a rychlost úbytku, s cílem nepřekročit únosné tempo",
+        "en": "Body weight and rate of loss, aiming not to exceed a sustainable pace"
+      },
+      {
+        "cs": "Klidová tepová frekvence",
+        "en": "Resting heart rate"
+      },
+      {
+        "cs": "Glykémie, u cukrovky častěji",
+        "en": "Blood glucose, more often in diabetes"
+      },
+      {
+        "cs": "Ledvinné funkce, zejména po epizodě zvracení nebo průjmu",
+        "en": "Kidney function, especially after an episode of vomiting or diarrhoea"
+      },
+      {
+        "cs": "Příjem bílkovin a podíl svalové hmoty",
+        "en": "Protein intake and muscle mass proportion"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "tirzepatid",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Obě látky působí na receptory GLP-1 a GIP. Retatrutid k tomu přidává glukagonovou složku, ale první dva signály jsou stejné a v obou molekulách plně obsazené.\n\nSoučasné podávání tedy nepřidává nový mechanismus, jen zdvojuje ten stávající. Přibývá při tom všechno, co je na téhle skupině nepříjemné a nebezpečné: nevolnost, zvracení, riziko odvodnění a u diabetika riziko hypoglykemie.",
+        "en": "Both substances act on the GLP-1 and GIP receptors. Retatrutide adds a glucagon component, but the first two signals are the same and fully occupied in both molecules.\n\nGiving them together therefore adds no new mechanism, only doubles the existing one. Everything unpleasant and dangerous about this class increases: nausea, vomiting, risk of dehydration, and in a diabetic the risk of hypoglycaemia."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Sečtené trávicí potíže až po odvodnění a poškození ledvin",
+          "en": "Additive digestive problems up to dehydration and kidney injury"
+        },
+        {
+          "cs": "Rychlejší úbytek hmotnosti, než tělo stíhá bez ztráty svalové hmoty",
+          "en": "Weight loss faster than the body can sustain without losing muscle"
+        },
+        {
+          "cs": "Vyšší riziko hypoglykemie u člověka užívajícího antidiabetika",
+          "en": "Higher risk of hypoglycaemia in someone taking diabetes medicines"
+        }
+      ]
+    },
+    {
+      "partnerId": "semaglutid",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Semaglutid působí na receptor GLP-1, který retatrutid obsazuje také. Přidáním semaglutidu se tedy stimuluje stejná dráha dvakrát.\n\nDůvod, proč se kombinace v komunitní praxi objevuje — dojet zbytek balení z předchozí látky při přechodu — je pochopitelný, ale znamená překryv dvou látek s poločasem v řádu dnů, tedy sečtený účinek na několik týdnů.",
+        "en": "Semaglutide acts on the GLP-1 receptor, which retatrutide also occupies. Adding semaglutide therefore stimulates the same pathway twice.\n\nThe reason the combination appears in community practice — using up the rest of a previous substance while switching — is understandable, but it means an overlap of two substances with half-lives measured in days, i.e. an additive effect lasting weeks."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Nevolnost a zvracení nad rámec toho, co by způsobila kterákoli látka sama",
+          "en": "Nausea and vomiting beyond what either substance would cause alone"
+        },
+        {
+          "cs": "Překryv při přechodu z jedné látky na druhou trvá týdny, ne dny",
+          "en": "The overlap when switching from one substance to the other lasts weeks, not days"
+        }
+      ]
+    },
+    {
+      "partnerId": "mk-677",
+      "relationship": "avoid",
+      "rationale": {
+        "cs": "MK-677 zvyšuje chuť k jídlu a zhoršuje citlivost na inzulin. Retatrutid dělá v obou případech pravý opak. Kombinace tedy pracuje sama proti sobě.\n\nV komunitní praxi se objevuje s odůvodněním, že MK-677 ochrání svalovou hmotu při hubnutí. Doloženo to není, a co doloženo je — zhoršení glukózové tolerance a zadržování vody u MK-677 — jde přímo proti důvodu, proč člověk retatrutid bere.",
+        "en": "MK-677 increases appetite and worsens insulin sensitivity. Retatrutide does the exact opposite in both respects. The combination therefore works against itself.\n\nIt appears in community practice with the rationale that MK-677 protects muscle mass during weight loss. That is not documented, and what is documented — worsened glucose tolerance and water retention from MK-677 — runs directly against the reason someone takes retatrutide."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Zhoršení glukózové tolerance způsobené MK-677 proti metabolickému účinku retatrutidu",
+          "en": "Worsened glucose tolerance from MK-677 counteracting retatrutide's metabolic effect"
+        },
+        {
+          "cs": "Zadržování vody a otoky, které maskují skutečný vývoj hmotnosti",
+          "en": "Water retention and swelling that mask the real trend in body weight"
+        },
+        {
+          "cs": "Protichůdné působení na chuť k jídlu ztěžuje posouzení, jestli dávka kterékoli látky sedí",
+          "en": "Opposing effects on appetite make it hard to judge whether either dose is right"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "investigational",
+    "detail": {
+      "cs": "Zkoumaná látka ve fázi klinického hodnocení. Není registrovaná v žádné zemi, nelze ji legálně předepsat ani prodávat k humánnímu použití.",
+      "en": "An investigational substance in clinical evaluation. It is registered in no country and cannot legally be prescribed or sold for human use."
+    },
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaný léčivý přípravek s touto účinnou látkou. Prodej k humánnímu použití je proto nelegální; nabídky se tomu vyhýbají označením „pouze pro výzkumné účely\", které ale nic nemění na tom, co s látkou kupující dělá.\n\nDovoz ze zahraničí není celně ani lékově ošetřený jako u schváleného léku a zásilka může být zadržena.",
+      "en": "No medicinal product with this active substance is registered in Czechia or the European Union. Selling it for human use is therefore illegal; offerings dodge this with a \"research use only\" label, which changes nothing about what the buyer does with it.\n\nImport from abroad is not covered by the customs and medicines framework that applies to an approved drug, and a shipment may be seized."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 192,
+    "glyph": "metabolic"
+  },
+  "sources": [
+    {
+      "title": "Triple-hormone-receptor agonist retatrutide for obesity — a phase 2 trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=retatrutide+obesity+phase+2",
+      "type": "pubmed"
+    },
+    {
+      "title": "Retatrutide in type 2 diabetes — phase 2 randomised trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=retatrutide+type+2+diabetes",
+      "type": "pubmed"
+    },
+    {
+      "title": "Probíhající studie fáze 3 s retatrutidem",
+      "url": "https://clinicaltrials.gov/search?intr=retatrutide",
+      "type": "clinicaltrials"
+    },
+    {
+      "title": "Přehled publikací k retatrutidu na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=retatrutide",
+      "type": "pubmed"
+    }
+  ],
+  "lastVerified": "2026-08-24",
+  "contentComplete": true
+}
