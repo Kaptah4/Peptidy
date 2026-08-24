@@ -1,0 +1,532 @@
+{
+  "id": "selank",
+  "name": "Selank",
+  "aliases": [
+    "Селанк",
+    "tuftsin analog",
+    "TKPRPGP"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "synthetic_peptide_analog",
+  "classNote": {
+    "cs": "Syntetický heptapeptid odvozený od tuftsinu — krátkého úseku protilátky, který v těle povzbuzuje bílé krvinky. K němu byla připojena stejná koncovka prolin-glycin-prolin jako u semaxu, aby molekula odolala rychlému rozkladu.\n\nStojí za povšimnutí, odkud látka pochází: základem je imunitní peptid, ale používá se kvůli působení na úzkost. Souvislost mezi obojím není objasněná.",
+    "en": "A synthetic heptapeptide derived from tuftsin — a short stretch of an antibody that stimulates white blood cells. The same proline-glycine-proline tail as in semax was attached so the molecule would resist rapid breakdown.\n\nIts origin is worth noting: the basis is an immune peptide, yet it is used for its effect on anxiety. The connection between the two has never been explained."
+  },
+  "sequence": "TKPRPGP",
+  "aminoAcidCount": 7,
+  "molecularWeight": 751.9,
+  "categories": [
+    "nootropic"
+  ],
+  "primaryCategory": "nootropic",
+  "history": {
+    "discoveredYear": 1990,
+    "discoveredBy": "Institut molekulární genetiky, Moskva",
+    "originalPurpose": {
+      "cs": "Vyvinut na stejném pracovišti a stejným postupem jako semax, ale s jiným cílem: hledal se prostředek proti úzkosti, který by nezpůsoboval útlum ani závislost jako benzodiazepiny.",
+      "en": "Developed at the same institute and by the same approach as semax, but with a different goal: to find an anti-anxiety agent that would not cause sedation or dependence as benzodiazepines do."
+    },
+    "milestones": [
+      {
+        "year": 2000,
+        "event": {
+          "cs": "Ruské klinické studie u úzkostných poruch. Látka se v nich srovnávala s benzodiazepiny a měla vycházet obdobně účinně, ale bez útlumu.",
+          "en": "Russian clinical trials in anxiety disorders. The substance was compared with benzodiazepines and was reported to be comparably effective but without sedation."
+        }
+      },
+      {
+        "year": 2009,
+        "event": {
+          "cs": "Registrován v Rusku jako lék proti úzkosti ve formě nosních kapek.",
+          "en": "Registered in Russia as an anti-anxiety medicine in the form of nose drops."
+        }
+      },
+      {
+        "year": 2015,
+        "event": {
+          "cs": "Objevuje se na západním šedém trhu jako nootropikum, obvykle spolu se semaxem a s podobným způsobem prodeje: prášek k domácí přípravě nosního spreje.",
+          "en": "It appears on the Western grey market as a nootropic, usually alongside semax and sold in a similar way: powder for home-made nasal spray."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "V Rusku registrovaný lék, jinde ve světě neschválený a nezkoumaný. Klinický vývoj podle mezinárodních pravidel neproběhl.\n\nSituace je téměř totožná se semaxem, s jedním rozdílem: selank má ještě méně publikované literatury, a to i té ruské.",
+      "en": "A registered medicine in Russia, unapproved and unstudied elsewhere. Clinical development under international rules never took place.\n\nThe situation is almost identical to semax, with one difference: selank has even less published literature, including in Russian."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeHours": 0.2,
+    "halfLifeRange": "v krevní plazmě řádově minuty",
+    "halfLifeSource": "animal_pk_study",
+    "halfLifeSourceCitation": "Farmakokinetické práce na hlodavcích",
+    "halfLifeNote": {
+      "cs": "V krvi se rozkládá během několika minut, zatímco popisovaný účinek má trvat hodiny. Vysvětlení je stejné jako u semaxu: látka má působit jako spouštěč a účinek nést to, co spustila.\n\nU selanku je ale jedna zvláštnost. Jedna z popisovaných cest působení spočívá v tom, že brzdí rozklad enkefalinů — tělu vlastních látek zmírňujících bolest a úzkost. Kdyby tohle byl hlavní mechanismus, dávalo by smysl, že účinek přetrvává i po zmizení samotného peptidu: nepůsobil by selank, ale enkefaliny, které kvůli němu vydrží déle.\n\nJde ovšem o vysvětlení opřené o zvířecí data, ne o měření u člověka.",
+      "en": "It breaks down in the blood within minutes, while the described effect is supposed to last hours. The explanation is the same as for semax: the substance acts as a trigger and what it triggers carries the effect.\n\nWith selank there is one peculiarity. One described route of action is that it slows the breakdown of enkephalins — the body's own substances that ease pain and anxiety. If that were the main mechanism, it would make sense that the effect outlasts the peptide: what acts would not be selank but the enkephalins it makes last longer.\n\nThis is, however, an explanation resting on animal data, not on human measurement."
+    },
+    "routeSpecific": [
+      {
+        "route": "intranasal",
+        "bioavailability": "část dávky se předpokládaně dostává k mozku podél čichových nervů; podíl u člověka změřen nebyl"
+      }
+    ],
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje. Registrovaná forma je nosní roztok.",
+      "en": "It does not work by mouth. The registered form is a nasal solution."
+    },
+    "metabolism": {
+      "cs": "Rozkládá se peptidázami postupně od konce řetězce, podobně jako semax.",
+      "en": "Broken down by peptidases progressively from the end of the chain, similarly to semax."
+    }
+  },
+  "evidence": {
+    "grade": "C",
+    "summary": {
+      "cs": "Selank sdílí se semaxem původ i hlavní slabinu: veškerá literatura pochází z jednoho prostředí a nikdo mimo ně ji nepotvrdil.\n\nCo existuje: ruské klinické studie u úzkostných poruch, v nichž látka vycházela účinností srovnatelně s benzodiazepiny, ale bez útlumu a bez návyku. Registrace v Rusku. Zvířecí práce popisující vliv na úzkostné chování a na hladiny neurotrofických faktorů.\n\nČeho je na tom málo: studií je řádově méně než u semaxu, jsou menší, většinou publikované jen rusky a jejich metodika není mezinárodně dohledatelná. Srovnání s benzodiazepiny, které je hlavním prodejním argumentem, pochází z prací, jejichž podrobnosti nelze ověřit.\n\nCo doloženo není: účinek u zdravých lidí bez úzkostné poruchy — tedy u většiny těch, kdo si látku kupují. A také cokoli o dlouhodobém podávání.\n\nSrovnání s benzodiazepiny stojí za doplnění z druhé strany: u benzodiazepinů je útlum a návyk dobře popsaný právě proto, že je někdo měřil na tisících lidí po desítky let. U selanku není popsaný nic z toho — což může znamenat, že tam není, nebo že se to nesledovalo.",
+      "en": "Selank shares with semax both its origin and its main weakness: all the literature comes from one setting and nobody outside it has confirmed it.\n\nWhat exists: Russian clinical trials in anxiety disorders, in which the substance was reported comparably effective to benzodiazepines but without sedation or dependence. Registration in Russia. Animal work describing effects on anxious behaviour and on neurotrophic factor levels.\n\nWhat is thin about it: there are an order of magnitude fewer studies than for semax, they are smaller, mostly published only in Russian, and their methodology is not internationally traceable. The comparison with benzodiazepines, the main selling point, comes from papers whose details cannot be verified.\n\nNot documented: any effect in healthy people without an anxiety disorder — i.e. most of those who buy it. And anything about long-term administration.\n\nThe benzodiazepine comparison deserves completing from the other side: with benzodiazepines, sedation and dependence are well described precisely because someone measured them in thousands of people over decades. With selank none of it is described — which may mean it is not there, or that nobody looked."
+    },
+    "humanTrialCount": 6,
+    "largestHumanTrialN": 90,
+    "findings": [
+      {
+        "claim": {
+          "cs": "U pacientů s generalizovanou úzkostnou poruchou zmírnilo podávání úzkost srovnatelně s benzodiazepinem, ale bez útlumu a bez zhoršení soustředění.",
+          "en": "In patients with generalised anxiety disorder, treatment reduced anxiety comparably to a benzodiazepine but without sedation or impaired concentration."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "participantCount": 90,
+        "outcome": "positive",
+        "citation": "Ruské klinické studie selanku u úzkostných poruch."
+      },
+      {
+        "claim": {
+          "cs": "Na rozdíl od benzodiazepinů nebyl po vysazení popsán abstinenční syndrom ani rozvoj závislosti.",
+          "en": "Unlike benzodiazepines, no withdrawal syndrome or development of dependence was described after stopping."
+        },
+        "species": "human",
+        "studyType": "open_label",
+        "outcome": "positive",
+        "citation": "Ruské klinické práce, sledování po vysazení."
+      },
+      {
+        "claim": {
+          "cs": "U hlodavců zmírnilo podání projevy úzkostného chování v standardních behaviorálních testech.",
+          "en": "In rodents, administration reduced anxious behaviour in standard behavioural tests."
+        },
+        "species": "rat",
+        "studyType": "animal",
+        "outcome": "positive",
+        "citation": "Zvířecí modely úzkostného chování."
+      },
+      {
+        "claim": {
+          "cs": "Selank zpomaluje rozklad enkefalinů, tělu vlastních látek zmírňujících bolest a úzkost.",
+          "en": "Selank slows the breakdown of enkephalins, the body's own pain- and anxiety-easing substances."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "positive",
+        "citation": "Mechanistické práce k vlivu selanku na enkefalinázy."
+      }
+    ],
+    "replicationStatus": "not_replicated"
+  },
+  "risk": {
+    "tier": "R2",
+    "reasons": [
+      {
+        "cs": "V Rusku je registrovaným lékem s roky používání a snášenlivost je popisována jako velmi dobrá.",
+        "en": "In Russia it is a registered medicine with years of use, and tolerability is described as very good."
+      },
+      {
+        "cs": "Sběr hlášení nežádoucích účinků v tomhle prostředí ale neprobíhal podle mezinárodních pravidel. Absence hlášení není doklad nepřítomnosti potíží.",
+        "en": "But adverse effect reporting in that setting did not follow international rules. An absence of reports is not evidence of an absence of problems."
+      },
+      {
+        "cs": "Látka se používá k ovlivnění úzkosti, tedy stavu, který bývá příznakem něčeho jiného. Zakrytí příznaku bez zjištění příčiny je riziko samo o sobě.",
+        "en": "The substance is used to influence anxiety — a state that is often a symptom of something else. Masking a symptom without finding the cause is a risk in itself."
+      },
+      {
+        "cs": "Na západním šedém trhu se podává jinou formou a v jiných dávkách, než pro jaké byl registrován. Ruská zkušenost se na to nevztahuje.",
+        "en": "On the Western grey market it is given in a different form and at different doses than it was registered for. Russian experience does not apply to that."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Závažné příhody nejsou v dostupné literatuře popsány; zdroj hlášení je omezený na jedno prostředí.",
+        "en": "No serious events are described in the available literature; the reporting source is limited to one setting."
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Působení přes enkefalinový systém je působení na týž okruh, na který působí opiáty — byť nepřímo a mnohem slaběji. Že se u selanku nepopisuje návyk, může být pravda, ale nikdo to nesledoval způsobem, kterým se návyk zjišťuje.",
+        "en": "Acting through the enkephalin system means acting on the same circuit as opiates — indirectly and far more weakly, but the same one. That no dependence is described for selank may be true, but nobody monitored it in the way dependence is detected."
+      },
+      {
+        "cs": "Úzkost, která trvá, je obvykle příznakem úzkostné poruchy, deprese nebo tělesného onemocnění. Pro všechny existuje léčba s doloženou účinností. Podávání látky bez mezinárodně uznaných dat znamená hlavně odklad.",
+        "en": "Persistent anxiety is usually a symptom of an anxiety disorder, depression or a physical illness. All have treatments with documented efficacy. Using a substance without internationally recognised data mainly means delay."
+      },
+      {
+        "cs": "Původní molekula, tuftsin, povzbuzuje bílé krvinky. Jestli si selank část tohoto imunitního působení ponechal a co by to znamenalo při dlouhodobém podávání, nikdo nezkoumal.",
+        "en": "The parent molecule, tuftsin, stimulates white blood cells. Whether selank retains part of that immune action, and what it would mean with long-term use, nobody has examined."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Selank vychází z tuftsinu, krátkého úseku protilátky, který povzbuzuje bílé krvinky. Přidaná koncovka ho chrání před rozkladem, ale hlavní zajímavost je, že se z imunitního peptidu stala látka používaná proti úzkosti.\n\nPopisovaných cest působení je několik a žádná není doložená tak, jak by bylo potřeba.\n\nNejzajímavější je vliv na enkefaliny — látky, které si tělo vyrábí samo a které tlumí bolest a úzkost. Selank podle zvířecích prací zpomaluje jejich rozklad, takže vydrží déle působit. Nedodává tedy nic zvenčí, jen prodlužuje účinek toho, co už v těle je.\n\nDále se popisuje vliv na systém GABA, tedy na tentýž tlumivý systém, na který působí benzodiazepiny — ale jinak a nepřímo. Právě odsud pochází tvrzení, že selank funguje jako benzodiazepin bez útlumu a bez návyku.\n\nTo tvrzení je hodnověrné a zároveň neověřené. Benzodiazepiny působí na receptor GABA přímo a silně, což je důvod jak jejich účinku, tak jejich problémů. Nepřímé ovlivnění téhož systému by mohlo dávat mírnější účinek bez těch problémů — nebo taky mírnější účinek a nic víc.",
+    "en": "Selank derives from tuftsin, a short antibody stretch that stimulates white blood cells. The added tail protects it from breakdown, but the main curiosity is that an immune peptide became a substance used against anxiety.\n\nSeveral routes of action are described and none is documented as it would need to be.\n\nThe most interesting is an effect on enkephalins — substances the body makes itself that dampen pain and anxiety. According to animal work, selank slows their breakdown so they act longer. It therefore supplies nothing from outside, only prolongs the action of what is already there.\n\nAn effect on the GABA system is also described — the same inhibitory system benzodiazepines act on, but differently and indirectly. This is the source of the claim that selank works like a benzodiazepine without sedation or dependence.\n\nThat claim is plausible and unverified at the same time. Benzodiazepines act on the GABA receptor directly and strongly, which is the reason for both their effect and their problems. Influencing the same system indirectly could give a gentler effect without those problems — or equally a gentler effect and nothing more."
+  },
+  "mechanismSimple": {
+    "cs": "Neutlumí jako léky na úzkost — místo aby dodával tlumivou látku, prodlužuje účinek těch, které si tělo vyrábí samo. Zní to jako výhoda a možná to výhoda je; ověřeno je to ale jen v Rusku, kde je látka registrovaná, a nikde jinde.",
+    "en": "It does not sedate like anxiety medication — instead of supplying a calming substance it prolongs the action of those the body makes itself. That sounds like an advantage and may be one; but it has been verified only in Russia, where the substance is registered, and nowhere else."
+  },
+  "claimedUses": [
+    {
+      "cs": "Úzkost a napětí",
+      "en": "Anxiety and tension"
+    },
+    {
+      "cs": "Zlepšení soustředění bez útlumu",
+      "en": "Improved concentration without sedation"
+    },
+    {
+      "cs": "Zmírnění následků stresu",
+      "en": "Reducing the effects of stress"
+    },
+    {
+      "cs": "Podpora při odvykání od benzodiazepinů",
+      "en": "Support when withdrawing from benzodiazepines"
+    },
+    {
+      "cs": "Zlepšení nálady",
+      "en": "Improved mood"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Zmírnění úzkosti u pacientů s úzkostnou poruchou v ruských studiích",
+      "en": "Reduced anxiety in patients with anxiety disorder in Russian trials"
+    },
+    {
+      "cs": "Zmírnění úzkostného chování u hlodavců",
+      "en": "Reduced anxious behaviour in rodents"
+    },
+    {
+      "cs": "Zpomalení rozkladu enkefalinů",
+      "en": "Slowed breakdown of enkephalins"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Je to benzodiazepin bez nevýhod — účinkuje stejně, ale nezpůsobuje závislost.",
+        "en": "It's a benzodiazepine without the drawbacks — same effect, no dependence."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Tvrzení pochází z ruských srovnávacích studií a je věcně možné, ale jako celek neobstojí.\n\nZa prvé, srovnatelná účinnost byla popsána v malých studiích, jejichž podrobnosti nelze ověřit. Nezávislé pracoviště je nezopakovalo.\n\nZa druhé, a to je podstatnější, závislost na benzodiazepinech se pozná dlouhodobým sledováním — sleduje se, co se stane po vysazení po měsících užívání. U selanku takové sledování neproběhlo. „Nebyla popsána závislost\" a „závislost nevzniká\" jsou dvě různá tvrzení a k tomu druhému chybí podklad.\n\nA za třetí, u benzodiazepinů je útlum spojený s účinkem — obojí pochází ze stejného zásahu do systému GABA. Látka, která tlumí úzkost bez útlumu, buď působí jinak, nebo působí slaběji.",
+        "en": "The claim comes from Russian comparative studies and is factually possible, but as a whole it does not hold up.\n\nFirst, comparable efficacy was described in small studies whose details cannot be verified. No independent centre repeated them.\n\nSecond, and more importantly, benzodiazepine dependence is detected by long-term follow-up — watching what happens after stopping following months of use. No such follow-up was done for selank. \"No dependence was described\" and \"dependence does not develop\" are two different claims, and the second lacks support.\n\nThird, with benzodiazepines sedation is bound up with the effect — both come from the same action on the GABA system. A substance that eases anxiety without sedation either works differently, or works more weakly."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Se semaxem tvoří dvojici — jeden na soustředění, druhý na klid.",
+        "en": "It pairs with semax — one for focus, the other for calm."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Dvojice existuje v prodejní praxi, ne ve výzkumu. Obě látky vznikly na stejném pracovišti a stejným postupem, ale žádná studie je nezkoumala společně — ani v Rusku.\n\nRozdělení rolí na „soustředění\" a „klid\" je zjednodušení převzaté z fór. Semax je registrovaný pro následky poškození mozku, ne pro soustředění u zdravých; selank pro úzkostné poruchy, ne pro celkový klid.\n\nSpojení dvou látek, u nichž chybí nezávislé potvrzení, nezvyšuje pravděpodobnost, že fungují.",
+        "en": "The pairing exists in sales practice, not in research. Both substances came from the same institute by the same approach, but no study examined them together — not even in Russia.\n\nSplitting the roles into \"focus\" and \"calm\" is a simplification taken from forums. Semax is registered for the consequences of brain damage, not for focus in the healthy; selank for anxiety disorders, not for general calm.\n\nCombining two substances that lack independent confirmation does not raise the probability that they work."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "approved_label",
+    "route": [
+      "intranasal",
+      "subcutaneous"
+    ],
+    "unit": "mcg",
+    "startingDose": "registrovaný nosní roztok 0,15 % — obvykle 2 až 3 kapky do každé nosní dírky",
+    "maintenanceDose": "podle registrace zhruba 250 až 900 mcg denně rozděleně",
+    "maxReported": "komunitní praxe uvádí až 1 500 mcg denně",
+    "frequency": "dvakrát až třikrát denně, kúra obvykle dva týdny",
+    "timing": {
+      "cs": "Rozděleně během dne. Účinek se popisuje jako nastupující během desítek minut, takže se v komunitní praxi podává podle potřeby před zatěžující situací.",
+      "en": "Divided through the day. The effect is described as beginning within tens of minutes, so community practice doses it as needed before a stressful situation."
+    },
+    "notes": {
+      "cs": "Registrovaná forma je nosní roztok s dávkováním v kapkách a s kúrou omezenou zhruba na dva týdny. Delší podávání nemá oporu ani v ruské praxi.\n\nJak se to dělá mimo lékárnu: na šedém trhu se selank prodává jako lyofilizovaný prášek ve vialkách po 5 až 10 mg, ze kterého si uživatel připravuje nosní sprej nebo roztok k podkožnímu podání.\n\nPřepočet pro nosní sprej: vialka 10 mg naředěná 5 ml fyziologického roztoku dá 2 mg/ml. Rozprašovač dodá zhruba 0,1 ml na stisk, tedy asi 200 mcg na dávku — což se registračnímu rozmezí blíží. Kdo naředí stejnou vialku jen 1 ml, dostane pětinásobek na jeden stisk.\n\nStejně jako u semaxu platí, že podkožní podání je odklon od registrované formy, pro který data neexistují vůbec.\n\nA jedna poznámka nad rámec dávkování: pokud úzkost trvá týdny, omezuje běžný život nebo se pojí s nespavostí a beznadějí, patří k lékaři. Pro úzkostné poruchy existují postupy s doloženou účinností, u nichž se ví, jak fungují a co od nich čekat.",
+      "en": "The registered form is a nasal solution dosed in drops, with courses limited to about two weeks. Longer use has no support even in Russian practice.\n\nHow it is done outside a pharmacy: on the grey market selank is sold as lyophilised powder in 5 to 10 mg vials, from which users prepare a nasal spray or a solution for subcutaneous injection.\n\nConversion for a nasal spray: a 10 mg vial reconstituted with 5 ml of saline gives 2 mg/ml. A pump delivers about 0.1 ml per actuation, so roughly 200 mcg per dose — close to the registered range. Reconstituting the same vial with just 1 ml gives five times that per actuation.\n\nAs with semax, subcutaneous administration is a departure from the registered form for which no data exist at all.\n\nAnd a note beyond dosing: if anxiety persists for weeks, restricts ordinary life, or comes with insomnia and hopelessness, it belongs with a doctor. For anxiety disorders there are approaches with documented efficacy, where it is known how they work and what to expect from them."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "registrované kúry trvají zhruba dva týdny",
+    "washout": "mezi kúrami několik týdnů",
+    "notes": {
+      "cs": "Registrované použití počítá s krátkou kúrou, ne s trvalým podáváním. Denní užívání po měsíce, běžné na západních fórech, nemá oporu ani v ruské praxi.\n\nU látky proti úzkosti má pauza ještě jeden smysl: bez ní se nedá poznat, jestli úzkost polevila kvůli látce, nebo proto, že pominula situace, která ji vyvolala.",
+      "en": "Registered use assumes a short course, not continuous administration. Daily use over months, common on Western forums, has no support even in Russian practice.\n\nWith an anti-anxiety substance a break has one further purpose: without it there is no telling whether the anxiety eased because of the substance or because the situation causing it passed."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      5,
+      10
+    ],
+    "diluent": "fyziologický roztok pro nosní podání, bakteriostatická voda pro podkožní",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce, chráněný před světlem.",
+      "en": "Powder in the refrigerator, protected from light."
+    },
+    "storageReconstituted": {
+      "cs": "Naředěný roztok v chladničce. U doma připravovaných nosních sprejů je namístě otázka mikrobiální čistoty — rozprašovač se dotýká sliznice a roztok se používá opakovaně.",
+      "en": "The reconstituted solution refrigerated. For home-made nasal sprays the question of microbial cleanliness arises — the pump touches the mucosa and the solution is used repeatedly."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Registrovaný ruský přípravek je hotový nosní roztok v kapátku, kde se nic nemíchá.\n\nU prášku ze šedého trhu platí totéž co u semaxu: volba objemu rozhoduje o dávce na jeden stisk rozprašovače a je nejčastějším místem, kde se lidé spletou. Fyziologický roztok neobsahuje konzervant, takže roztok používaný týdny je zároveň roztok, ve kterém se mohou množit bakterie.\n\nSelank i semax se často kupují společně a připravují stejným postupem. Stojí za to je zřetelně označit — dva stejně vypadající spreje s peptidy o podobném názvu jsou předvídatelný zdroj záměny.",
+      "en": "The registered Russian product is a ready nasal solution in a dropper, with nothing to mix.\n\nFor grey-market powder the same applies as for semax: the choice of volume determines the dose per pump actuation and is where people most often go wrong. Saline contains no preservative, so a solution used for weeks is also a solution in which bacteria can multiply.\n\nSelank and semax are often bought together and prepared the same way. Labelling them clearly is worth the trouble — two identical-looking sprays holding peptides with similar names are a predictable source of mix-ups."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [
+      {
+        "cs": "Podráždění nosní sliznice při nosním podání",
+        "en": "Nasal irritation with nasal administration"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Ospalost nebo útlum, přestože se látka prodává jako netlumivá",
+        "en": "Drowsiness or dullness, despite the substance being sold as non-sedating"
+      },
+      {
+        "cs": "Bolest hlavy",
+        "en": "Headache"
+      },
+      {
+        "cs": "Snížená motivace nebo plochost prožívání při delším podávání",
+        "en": "Reduced motivation or emotional flatness with longer use"
+      }
+    ],
+    "serious": [],
+    "frequencyDataSource": "anecdotal",
+    "onsetTiming": {
+      "cs": "Popisovaný účinek nastupuje během desítek minut. Podráždění nosní sliznice se projeví ihned a s opakovaným podáváním sílí.",
+      "en": "The described effect begins within tens of minutes. Nasal irritation appears immediately and intensifies with repeated use."
+    },
+    "reversibility": {
+      "cs": "Popsané účinky po vysazení odezní, vzhledem ke krátkému poločasu rychle.",
+      "en": "The described effects resolve after stopping, and given the short half-life, quickly."
+    },
+    "note": {
+      "cs": "Ruská literatura popisuje snášenlivost jako velmi dobrou a nežádoucí účinky jako vzácné. Systematický sběr hlášení podle mezinárodních pravidel ale neprobíhal.\n\nRoztřídění výše proto vychází z anekdotických zpráv uživatelů. Prázdný sloupec závažných účinků odráží stav dostupné literatury, ne prokázanou nepřítomnost rizika.\n\nZa zmínku stojí jedna věc, kterou uživatelé popisují a která se do ruských studií nedostala: při delším podávání pocit plochosti nebo snížené motivace. Je to hodnověrné — látka působí na okruhy, kde se úzkost a motivace potkávají —, ale nikdo to neměřil.",
+      "en": "The Russian literature describes tolerability as very good and adverse effects as rare. But systematic reporting under international rules did not take place.\n\nThe grouping above therefore comes from anecdotal user reports. The empty serious-effects column reflects the state of the available literature, not a demonstrated absence of risk.\n\nOne thing users describe that did not make it into the Russian studies is worth mentioning: a sense of flatness or reduced motivation with longer use. It is plausible — the substance acts on circuits where anxiety and motivation meet — but nobody has measured it."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Známá přecitlivělost na látku",
+        "en": "Known hypersensitivity to the substance"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Užívání benzodiazepinů nebo jejich vysazování",
+        "en": "Use of benzodiazepines or withdrawal from them"
+      },
+      {
+        "cs": "Deprese a jiné duševní onemocnění vyžadující léčbu",
+        "en": "Depression and other mental illness requiring treatment"
+      },
+      {
+        "cs": "Onemocnění nosní sliznice při nosním podání",
+        "en": "Nasal mucosa disease with nasal administration"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Lidé s neléčenou úzkostnou poruchou nebo depresí",
+          "en": "People with untreated anxiety disorder or depression"
+        },
+        "concern": {
+          "cs": "Úzkost, která trvá a omezuje běžný život, je onemocnění s dostupnou léčbou, jejíž účinnost je doložená. Podávání látky bez mezinárodně uznaných dat znamená hlavně odklad diagnózy a léčby.",
+          "en": "Anxiety that persists and restricts ordinary life is an illness with available treatment of documented efficacy. Using a substance without internationally recognised data mainly delays diagnosis and treatment."
+        },
+        "severity": "caution"
+      },
+      {
+        "population": {
+          "cs": "Lidé vysazující benzodiazepiny",
+          "en": "People withdrawing from benzodiazepines"
+        },
+        "concern": {
+          "cs": "Vysazování benzodiazepinů po delším užívání je stav, který může být nebezpečný a patří pod lékařský dohled. Nahrazovat ho látkou bez ověřených dat je riskantní bez ohledu na to, jak hodnověrně to zní.",
+          "en": "Withdrawing from benzodiazepines after prolonged use is a state that can be dangerous and belongs under medical supervision. Substituting a substance without validated data for that is risky, however plausible it sounds."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Žádná data.",
+          "en": "No data."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Benzodiazepiny a další léky tlumící nervový systém",
+        "description": {
+          "cs": "Útlum by se mohl sčítat. Doložené interakční studie neexistují.",
+          "en": "Sedation could add up. No documented interaction studies exist."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "theoretical"
+      },
+      {
+        "with": "Opioidy",
+        "description": {
+          "cs": "Selank působí na enkefalinový systém, tedy na tentýž okruh jako opioidy. Jak se působení sčítá, není známo.",
+          "en": "Selank acts on the enkephalin system — the same circuit as opioids. How the actions add up is unknown."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "theoretical"
+      },
+      {
+        "with": "Antidepresiva",
+        "description": {
+          "cs": "Popisovaný vliv na serotonin a dopamin by se teoreticky mohl s antidepresivy překrývat. Změřeno to nebylo.",
+          "en": "The described influence on serotonin and dopamine could theoretically overlap with antidepressants. This has not been measured."
+        },
+        "severity": "low",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Zhoršení úzkosti nebo nálady",
+        "en": "Worsening anxiety or mood"
+      },
+      {
+        "cs": "Pocit plochosti nebo ztráty zájmu",
+        "en": "A sense of flatness or loss of interest"
+      },
+      {
+        "cs": "Nadměrná ospalost přes den",
+        "en": "Excessive daytime drowsiness"
+      },
+      {
+        "cs": "Krvácení nebo bolestivé podráždění nosní sliznice",
+        "en": "Bleeding or painful irritation of the nasal mucosa"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Míra úzkosti zaznamenávaná i ve dnech bez podání",
+        "en": "Anxiety levels recorded on days without dosing too"
+      },
+      {
+        "cs": "Nálada a motivace, ne jen úzkost",
+        "en": "Mood and motivation, not just anxiety"
+      },
+      {
+        "cs": "Skutečná délka kúry oproti zamýšlené",
+        "en": "The actual course length against the intended one"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "semax",
+      "relationship": "community_practice",
+      "rationale": {
+        "cs": "Nejrozšířenější dvojice mezi peptidovými nootropiky. Odůvodnění zní, že semax podporuje soustředění a selank tlumí úzkost, takže se doplňují.\n\nObě látky pocházejí ze stejného pracoviště, mají stejnou ochrannou koncovku a podobný osud: registraci v Rusku a žádné nezávislé potvrzení. Studie kombinace neexistuje ani v ruské literatuře.\n\nJejich sdílený původ přitom není důvod čekat, že se doplňují — je to jen důvod, proč se prodávají spolu.",
+        "en": "The most widespread pairing among peptide nootropics. The rationale is that semax supports focus and selank eases anxiety, so they complement each other.\n\nBoth substances come from the same institute, share the same protective tail and have a similar fate: Russian registration and no independent confirmation. No study of the combination exists even in the Russian literature.\n\nTheir shared origin is not a reason to expect them to complement each other — only a reason why they are sold together."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Součet dvou látek bez nezávisle ověřených dat",
+          "en": "The sum of two substances without independently verified data"
+        },
+        {
+          "cs": "Při potížích nelze určit, která z látek je způsobila",
+          "en": "If problems arise, it is impossible to tell which substance caused them"
+        },
+        {
+          "cs": "Dva podobně vypadající nosní spreje jsou předvídatelný zdroj záměny",
+          "en": "Two similar-looking nasal sprays are a predictable source of mix-ups"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "approved_drug",
+    "detail": {
+      "cs": "Registrovaný léčivý přípravek v Rusku ve formě nosního roztoku, s indikací úzkostných poruch. Mimo Rusko a několik sousedních zemí schválen není nikde.\n\nStejně jako u semaxu platí, že registrace v jedné zemi není totéž co mezinárodně uznané schválení.",
+      "en": "A registered medicine in Russia in the form of a nasal solution, indicated for anxiety disorders. Outside Russia and a few neighbouring countries it is approved nowhere.\n\nAs with semax, registration in one country is not the same as internationally recognised approval."
+    },
+    "approvedIndications": [
+      {
+        "cs": "Generalizovaná úzkostná porucha a stavy s úzkostí a napětím",
+        "en": "Generalised anxiety disorder and states of anxiety and tension"
+      },
+      {
+        "cs": "Neurastenie a poruchy přizpůsobení",
+        "en": "Neurasthenia and adjustment disorders"
+      }
+    ],
+    "approvedIn": [
+      "RU"
+    ],
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaný a nesmí se prodávat k humánnímu použití. Nabídky pocházejí z dovozu ruského přípravku nebo z prodeje prášku označeného jako chemikálie pro výzkum.",
+      "en": "It is registered neither in Czechia nor in the European Union and may not be sold for human use. Offerings come from importing the Russian product or from selling powder labelled as a research chemical."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 68,
+    "glyph": "nootropic"
+  },
+  "sources": [
+    {
+      "title": "Přehled publikací k selanku na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=selank",
+      "type": "pubmed"
+    },
+    {
+      "title": "Selank and the enkephalin system — experimental studies",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=selank+enkephalin+anxiolytic",
+      "type": "pubmed"
+    },
+    {
+      "title": "Klinické studie se selankem",
+      "url": "https://clinicaltrials.gov/search?intr=selank",
+      "type": "clinicaltrials"
+    }
+  ],
+  "lastVerified": "2026-08-24",
+  "contentComplete": true
+}

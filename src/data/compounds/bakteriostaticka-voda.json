@@ -1,0 +1,431 @@
+{
+  "id": "bakteriostaticka-voda",
+  "name": "Bakteriostatická voda",
+  "aliases": [
+    "bacteriostatic water",
+    "BAC water",
+    "voda s benzylalkoholem"
+  ],
+  "isPeptide": false,
+  "chemicalClass": "solvent",
+  "classNote": {
+    "cs": "Není to peptid ani účinná látka. Je to sterilní voda s přídavkem asi 0,9 % benzylalkoholu, který brání množení bakterií — proto se z vialky dá odebírat opakovaně po dobu týdnů.\n\nV katalogu je proto, že se objevuje v každé nabídce peptidů a že se běžně zaměňuje se sterilní vodou, se kterou není zaměnitelná. Rozdíl mezi nimi rozhoduje o tom, jestli je otevřená vialka po týdnu ještě použitelná, a v jednom případě rozhodoval o životě.",
+    "en": "It is neither a peptide nor an active substance. It is sterile water with about 0.9 % benzyl alcohol added, which prevents bacterial growth — which is why a vial can be drawn from repeatedly over weeks.\n\nIt is in this catalogue because it appears in every peptide listing and because it is routinely confused with sterile water, with which it is not interchangeable. The difference between them decides whether an opened vial is still usable a week later, and in one case it decided whether people lived."
+  },
+  "categories": [
+    "ancillary"
+  ],
+  "primaryCategory": "ancillary",
+  "history": {
+    "discoveredYear": 1940,
+    "originalPurpose": {
+      "cs": "Vznikla jako řešení praktického problému nemocniční praxe: jak umožnit opakovaný odběr z jedné lahvičky, aniž by se obsah po prvním propíchnutí stal živnou půdou. Přidání konzervantu bylo prosté a účinné.",
+      "en": "It arose as a solution to a practical hospital problem: how to allow repeated withdrawal from one bottle without the contents becoming a culture medium after the first puncture. Adding a preservative was simple and effective."
+    },
+    "milestones": [
+      {
+        "year": 1982,
+        "event": {
+          "cs": "Popsán takzvaný gasping syndrom u nedonošených novorozenců. Zemřelo několik desítek dětí, kterým se benzylalkohol podával v proplachovacích roztocích. Nezralá játra ho nedokázala odbourat a docházelo k otravě.\n\nOd té doby se benzylalkohol u novorozenců nepoužívá vůbec. Je to nejzávažnější doložený případ, kdy uškodilo něco, co mělo být jen rozpouštědlem.",
+          "en": "The so-called gasping syndrome was described in premature newborns. Several dozen infants died after benzyl alcohol was given in flush solutions. Their immature livers could not metabolise it and poisoning followed.\n\nSince then benzyl alcohol has not been used in newborns at all. It is the gravest documented case of harm from something that was meant to be only a solvent."
+        }
+      },
+      {
+        "year": 2000,
+        "event": {
+          "cs": "S rozšířením domácího podávání inzulinu a růstového hormonu se bakteriostatická voda stává běžnou součástí domácích lékárniček.",
+          "en": "With the spread of home administration of insulin and growth hormone, bacteriostatic water became a routine part of home medicine cabinets."
+        }
+      },
+      {
+        "year": 2015,
+        "event": {
+          "cs": "S rozmachem šedého trhu s peptidy se prodává jako doplněk ke každé objednávce. Kvalita nabízených lahviček přitom není nijak kontrolována.",
+          "en": "With the growth of the grey peptide market it is sold as an accessory to every order. The quality of the bottles offered is not checked in any way."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Běžná zdravotnická pomůcka, v lékárnách i v nemocnicích. Není předmětem výzkumu — je to zavedený a pochopený prostředek.\n\nProblém není v látce, ale v tom, odkud pochází a jak se používá. Lahvička objednaná spolu s peptidy z internetu má se sterilní lékárenskou vodou společné jen jméno.",
+      "en": "An ordinary medical supply, in pharmacies and hospitals. It is not a subject of research — it is an established and understood product.\n\nThe problem is not with the substance but with where it comes from and how it is used. A bottle ordered together with peptides from the internet shares only its name with sterile pharmacy water."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeSource": "human_pk_study",
+    "halfLifeHours": 1,
+    "halfLifeRange": "benzylalkohol se u dospělého odbourává řádově v hodinách",
+    "halfLifeSourceCitation": "Farmakologická literatura k benzylalkoholu",
+    "halfLifeNote": {
+      "cs": "Voda samotná se v těle nechová jako léčivo, takže poločas nemá smysl. Údaj se vztahuje k benzylalkoholu.\n\nU dospělého se benzylalkohol v játrech rychle mění na kyselinu benzoovou a vylučuje se močí. Množství, které se dostane do těla s injekcí několika desetin mililitru, je zanedbatelné — v jednom mililitru bakteriostatické vody je zhruba 9 mg benzylalkoholu, tedy méně, než obsahuje běžná kosmetika nebo některé potraviny.\n\nZásadní výjimkou jsou novorozenci a nedonošené děti. Jejich játra tuhle přeměnu nezvládají a látka se hromadí. Právě tady vznikla jediná doložená úmrtí a právě proto se benzylalkohol u novorozenců nepoužívá vůbec.",
+      "en": "Water itself does not behave like a drug in the body, so a half-life is meaningless for it. The figure refers to benzyl alcohol.\n\nIn an adult, benzyl alcohol is rapidly converted in the liver to benzoic acid and excreted in urine. The amount entering the body with an injection of a few tenths of a millilitre is negligible — one millilitre of bacteriostatic water contains about 9 mg of benzyl alcohol, less than ordinary cosmetics or some foods contain.\n\nThe crucial exception is newborns and premature infants. Their livers cannot manage this conversion and the substance accumulates. That is where the only documented deaths occurred, and why benzyl alcohol is not used in newborns at all."
+    },
+    "metabolism": {
+      "cs": "Benzylalkohol se v játrech mění na kyselinu benzoovou, ta se váže s glycinem a vylučuje se močí jako kyselina hippurová. Tahle cesta je u novorozenců nezralá.",
+      "en": "Benzyl alcohol is converted in the liver to benzoic acid, which conjugates with glycine and is excreted in urine as hippuric acid. This pathway is immature in newborns."
+    }
+  },
+  "evidence": {
+    "grade": "E",
+    "summary": {
+      "cs": "Hodnocení síly důkazů u rozpouštědla dává jiný smysl než u ostatních látek v katalogu. Bakteriostatická voda nemá mít žádný účinek — smyslem je, aby nedělala nic kromě rozpuštění prášku a zabránění růstu bakterií.\n\nCo je doloženo dobře: benzylalkohol v koncentraci kolem 0,9 % zabraňuje množení bakterií v otevřené lahvičce. Je to zavedený a desítky let používaný konzervant.\n\nCo je doloženo neblaze: benzylalkohol je u novorozenců toxický a v 80. letech vedl k úmrtím. Tohle není teorie, ale případová řada, která změnila praxi po celém světě.\n\nCo v tomhle záznamu chybí a chybět má: jakýkoli údaj o účinnosti. Voda nic neléčí a v katalogu je jen proto, že je to nejčastěji používaná položka celého šedého trhu a že se pravidelně zaměňuje za sterilní vodu.",
+      "en": "Rating evidence strength for a solvent means something different than for the other substances in this catalogue. Bacteriostatic water is not supposed to have any effect — the point is that it does nothing beyond dissolving powder and preventing bacterial growth.\n\nWell documented: benzyl alcohol at around 0.9 % prevents bacterial growth in an opened bottle. It is an established preservative used for decades.\n\nGrimly documented: benzyl alcohol is toxic to newborns and caused deaths in the 1980s. This is not theory but a case series that changed practice worldwide.\n\nWhat is missing from this record, and should be: any efficacy data. Water treats nothing, and it is in this catalogue only because it is the most used item on the entire grey market and because it is routinely confused with sterile water."
+    },
+    "humanTrialCount": 2,
+    "findings": [
+      {
+        "claim": {
+          "cs": "U nedonošených novorozenců, kterým byly podávány roztoky s benzylalkoholem, došlo k otravě s dýchacími potížemi, poruchou vnitřního prostředí a úmrtím.",
+          "en": "In premature newborns given solutions containing benzyl alcohol, poisoning occurred with respiratory difficulty, metabolic disturbance and death."
+        },
+        "species": "human",
+        "studyType": "case_report",
+        "outcome": "negative",
+        "citation": "Případové řady popisující gasping syndrom u novorozenců, počátek 80. let."
+      },
+      {
+        "claim": {
+          "cs": "U dospělých je množství benzylalkoholu přijaté běžnou injekcí zanedbatelné a nejsou u něj popsány následky.",
+          "en": "In adults the amount of benzyl alcohol received in an ordinary injection is negligible and no consequences are described for it."
+        },
+        "species": "human",
+        "studyType": "review",
+        "outcome": "positive",
+        "citation": "Přehledové práce k bezpečnosti benzylalkoholu jako konzervantu injekčních přípravků."
+      },
+      {
+        "claim": {
+          "cs": "Koncentrace benzylalkoholu kolem 0,9 % spolehlivě brání množení běžných bakterií v opakovaně propichované lahvičce.",
+          "en": "A benzyl alcohol concentration of around 0.9 % reliably prevents growth of common bacteria in a repeatedly punctured bottle."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "positive",
+        "citation": "Lékopisné požadavky na antimikrobiální účinnost konzervantů."
+      }
+    ],
+    "replicationStatus": "independently_replicated"
+  },
+  "risk": {
+    "tier": "R1",
+    "reasons": [
+      {
+        "cs": "U dospělého jde o zavedenou zdravotnickou pomůcku s dobře popsaným bezpečnostním profilem a s desítkami let běžného používání.",
+        "en": "In an adult it is an established medical supply with a well-characterised safety profile and decades of routine use."
+      },
+      {
+        "cs": "Riziko nespočívá v látce samotné, ale v jejím původu. Lahvička z neregulovaného zdroje nemusí být sterilní ani obsahovat konzervant — a to se bez laboratoře nepozná.",
+        "en": "The risk lies not in the substance itself but in its source. A bottle from an unregulated source may be neither sterile nor contain preservative — and that cannot be told without a laboratory."
+      },
+      {
+        "cs": "U novorozenců je benzylalkohol doloženě nebezpečný. Tohle je jediná skutečná kontraindikace a je absolutní.",
+        "en": "In newborns benzyl alcohol is demonstrably dangerous. This is the one real contraindication and it is absolute."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Otrava benzylalkoholem u nedonošených novorozenců s úmrtími — historicky doložená, dnes se jí předchází tím, že se u této skupiny nepoužívá",
+        "en": "Benzyl alcohol poisoning in premature newborns with fatalities — historically documented, now prevented by not using it in this group"
+      },
+      {
+        "cs": "Infekce z nesterilní lahvičky nebo z nesprávné práce s ní",
+        "en": "Infection from a non-sterile bottle or from poor technique with it"
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "U velkých objemů, například při opakovaném podávání několika mililitrů denně, se množství benzylalkoholu sčítá. U běžného peptidového dávkování jde o desetiny mililitru a to je zanedbatelné.",
+        "en": "With large volumes — repeated administration of several millilitres daily, say — the benzyl alcohol adds up. At ordinary peptide doses it is tenths of a millilitre and negligible."
+      },
+      {
+        "cs": "Alergie na benzylalkohol je vzácná, ale existuje. Projeví se reakcí v místě vpichu, kterou lze snadno přisoudit peptidu.",
+        "en": "Allergy to benzyl alcohol is rare but exists. It appears as an injection site reaction that is easily blamed on the peptide."
+      },
+      {
+        "cs": "Konzervant chrání před bakteriemi, ne před viry, plísněmi ani před chemickým rozkladem peptidu. Naředěná vialka po několika týdnech nemusí být kontaminovaná a přesto může být bez účinku.",
+        "en": "The preservative protects against bacteria, not against viruses, fungi or chemical degradation of the peptide. A reconstituted vial after several weeks may be uncontaminated and still be inactive."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Benzylalkohol narušuje buněčnou stěnu bakterií a brání jim v množení. Nezabíjí je nutně všechny — proto bakteriostatická, nikoli baktericidní. Stačí to k tomu, aby se z opakovaně propichované lahvičky nestala živná půda.\n\nPro peptid je to důležité z praktického důvodu. Bez konzervantu by se naředěná vialka měla použít do několika hodin, protože každé propíchnutí jehlou zanáší dovnitř mikroby z povrchu zátky a z okolí. S konzervantem se dá odebírat týdny.\n\nJe ale potřeba rozlišit dvě různé věci, které se pletou. Konzervant řeší mikrobiální kontaminaci. Neřeší chemickou stabilitu peptidu — ta závisí na teplotě, světle, pH a na povaze molekuly. Vialka, která je po měsíci sterilní, může obsahovat peptid, který se mezitím rozložil.",
+    "en": "Benzyl alcohol disrupts the bacterial cell wall and prevents multiplication. It does not necessarily kill them all — hence bacteriostatic rather than bactericidal. That suffices to keep a repeatedly punctured bottle from becoming a culture medium.\n\nFor a peptide this matters for a practical reason. Without preservative, a reconstituted vial should be used within hours, because every needle puncture carries microbes in from the stopper surface and surroundings. With preservative it can be drawn from for weeks.\n\nBut two different things get confused. The preservative addresses microbial contamination. It does not address the peptide's chemical stability — that depends on temperature, light, pH and the nature of the molecule. A vial that is sterile after a month may contain a peptide that has degraded in the meantime."
+  },
+  "mechanismSimple": {
+    "cs": "Voda s konzervantem, který brání množení bakterií — díky tomu se z jedné vialky dá odebírat opakovaně po týdny. Nezaručuje ale, že peptid uvnitř je pořád účinný; to je jiná otázka, kterou konzervant neřeší.",
+    "en": "Water with a preservative that prevents bacterial growth — which is what allows repeated withdrawal from one vial over weeks. It does not guarantee the peptide inside is still active; that is a separate question the preservative does not address."
+  },
+  "claimedUses": [
+    {
+      "cs": "Ředění lyofilizovaných peptidů k opakovanému odběru",
+      "en": "Reconstituting lyophilised peptides for repeated withdrawal"
+    },
+    {
+      "cs": "Ředění léků určených k dlouhodobému používání z jedné lahvičky",
+      "en": "Reconstituting medicines meant for long-term use from one bottle"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Zabránění množení bakterií v opakovaně propichované lahvičce",
+      "en": "Prevention of bacterial growth in a repeatedly punctured bottle"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Bakteriostatická a sterilní voda je totéž, jde jen o název.",
+        "en": "Bacteriostatic and sterile water are the same thing, it's just a name."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Nejsou totéž a rozdíl má praktické důsledky v obou směrech.\n\nSterilní voda je čistá voda bez mikrobů, bez jakéhokoli přídavku. Po prvním propíchnutí přestává být zaručeně sterilní a naředěný roztok by se měl použít bez odkladu. Používá se tam, kde konzervant vadí — u novorozenců, u velkých objemů, u některých registrovaných léků.\n\nBakteriostatická voda obsahuje benzylalkohol a snese opakovaný odběr po dobu zhruba čtyř týdnů.\n\nKdyby si někdo naředil peptid sterilní vodou a odebíral z něj měsíc, chová se, jako by měl konzervant, který tam není. Opačná záměna — bakteriostatická voda u novorozence — vedla v minulosti k úmrtím.",
+        "en": "They are not the same, and the difference has practical consequences in both directions.\n\nSterile water is pure water without microbes and without any additive. After the first puncture it is no longer guaranteed sterile, and the reconstituted solution should be used without delay. It is used where a preservative is unwanted — in newborns, with large volumes, with certain registered medicines.\n\nBacteriostatic water contains benzyl alcohol and tolerates repeated withdrawal for about four weeks.\n\nSomeone reconstituting a peptide with sterile water and drawing from it for a month is behaving as though it had a preservative it does not have. The opposite substitution — bacteriostatic water in a newborn — has caused deaths in the past."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Když je ve vodě konzervant, naředěný peptid vydrží, jak dlouho potřebuju.",
+        "en": "With preservative in the water, the reconstituted peptide keeps as long as I need."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Konzervant řeší jen jednu ze dvou věcí, které se s naředěnou vialkou dějí.\n\nBakterie se v ní nepomnoží — to je ta vyřešená část. Peptid se ale mezitím rozkládá vlastním tempem, které závisí na jeho stavbě, na teplotě, na světle a na tom, jak se s vialkou zachází. Krátké peptidy jsou obecně stabilnější, velké bílkoviny citlivější.\n\nÚdaj „vydrží 28 dní\" pochází z požadavků na konzervant, ne z měření stability konkrétní látky. U většiny peptidů ze šedého trhu žádné měření stability neexistuje vůbec.\n\nZ vialky, která je sterilní a přitom bez účinku, se nedá nic poznat — vypadá stejně jako první den.",
+        "en": "The preservative addresses only one of the two things happening in a reconstituted vial.\n\nBacteria will not multiply in it — that part is solved. But the peptide degrades at its own pace, depending on its structure, temperature, light and handling. Short peptides are generally more stable, large proteins more delicate.\n\nThe figure \"lasts 28 days\" comes from requirements on the preservative, not from stability measurements of a specific substance. For most grey-market peptides no stability measurement exists at all.\n\nA vial that is sterile yet inactive gives nothing away — it looks the same as on day one."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Benzylalkohol je alkohol, takže peptid zničí.",
+        "en": "Benzyl alcohol is alcohol, so it destroys the peptide."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Benzylalkohol nemá s pitným lihem chemicky mnoho společného kromě názvu skupiny a v koncentraci 0,9 % peptidy nedenaturuje. Přesně z tohoto důvodu se používá jako konzervant v registrovaných injekčních přípravcích, včetně těch peptidových.\n\nJedna výhrada ale platí: u některých velkých bílkovin může konzervant stabilitu ovlivnit a výrobci proto u konkrétních přípravků předepisují sterilní vodu. To je důvod, proč se u registrovaného léku řídit příbalovou informací a ne obecným pravidlem.",
+        "en": "Benzyl alcohol has chemically little in common with drinking alcohol beyond the name of the chemical group, and at 0.9 % it does not denature peptides. That is precisely why it is used as a preservative in registered injectable products, including peptide ones.\n\nOne caveat does apply: with some large proteins a preservative can affect stability, and manufacturers therefore specify sterile water for particular products. That is why, with a registered medicine, the package leaflet governs rather than a general rule."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": false,
+    "suppressionReason": {
+      "cs": "Rozpouštědlo nemá dávkování — nepodává se samo o sobě a nemá žádný zamýšlený účinek na tělo. Množství, které se použije, se řídí tím, jakou koncentraci peptidu chce člověk mít, ne tím, kolik vody je bezpečné.\n\nPraktický návod, jaký objem zvolit u konkrétní látky, patří do sekce ředění u té látky, ne sem.",
+      "en": "A solvent has no dosing — it is not administered on its own and has no intended effect on the body. The amount used is governed by the peptide concentration wanted, not by how much water is safe.\n\nPractical guidance on what volume to choose for a given substance belongs in that substance's reconstitution section, not here."
+    },
+    "dataAvailable": false,
+    "dataOrigin": "unknown",
+    "route": [],
+    "unit": "units",
+    "notes": {
+      "cs": "Pro úplnost tři čísla, která se hodí znát: jeden mililitr bakteriostatické vody obsahuje zhruba 9 mg benzylalkoholu; běžná lahvička má 10 nebo 30 ml; a otevřená lahvička se má podle výrobců spotřebovat do 28 dní.\n\nDenní množství benzylalkoholu, které do těla vstoupí s peptidovou injekcí o objemu několika desetin mililitru, je řádově jednotky miligramů. To je zanedbatelné u dospělého a nepřijatelné u novorozence — a v tomhle rozdílu je celý obsah téhle položky.",
+      "en": "For completeness, three figures worth knowing: one millilitre of bacteriostatic water contains about 9 mg of benzyl alcohol; a typical bottle holds 10 or 30 ml; and an opened bottle should be used within 28 days according to manufacturers.\n\nThe daily amount of benzyl alcohol entering the body with a peptide injection of a few tenths of a millilitre is on the order of single milligrams. That is negligible in an adult and unacceptable in a newborn — and that difference is the whole content of this entry."
+    }
+  },
+  "cycling": {
+    "notes": {
+      "cs": "Nevztahuje se — rozpouštědlo se nebere v kúrách.\n\nCo se vztahuje, je životnost otevřené lahvičky: podle výrobců 28 dní od prvního propíchnutí. Datum otevření napsané na lahvičce je nejjednodušší opatření, jaké se v celé téhle oblasti dá udělat.",
+      "en": "Not applicable — a solvent is not taken in courses.\n\nWhat does apply is the life of an opened bottle: 28 days from first puncture, per manufacturers. Writing the opening date on the bottle is the simplest precaution available in this whole field."
+    }
+  },
+  "reconstitution": {
+    "applicable": false,
+    "commonVialSizes": [
+      10,
+      30
+    ],
+    "diluent": "nevztahuje se — sama je rozpouštědlem",
+    "storageLyophilized": {
+      "cs": "",
+      "en": ""
+    },
+    "storageReconstituted": {
+      "cs": "",
+      "en": ""
+    },
+    "stabilityDaysReconstituted": 28,
+    "lightSensitive": false,
+    "notes": {
+      "cs": "Skladuje se při pokojové teplotě, nemusí do chladničky a nesmí zmrznout. Otevřená lahvička se podle výrobců spotřebuje do 28 dní — a je rozumné si datum otevření na ni napsat.\n\nPracovní postup, který se týká všech peptidů v tomhle katalogu: zátku otřít dezinfekcí a nechat oschnout, teprve pak propíchnout. Vodu nechat stékat po stěně vialky, ne stříkat přímo do prášku. Vialkou převalovat mezi prsty, netřepat. Prášek se má rozpustit sám během minut; když se nerozpouští, teplo ani třepání nepomůže, jen poškodí obsah.\n\nDvě věci, které se často podceňují. Za prvé, jehla se nemá do lahvičky vracet — každý vpich přenáší mikroby z povrchu. Za druhé, lahvička z neregulovaného zdroje nemusí obsahovat to, co je na štítku; existují nabídky, kde je v „bakteriostatické vodě\" jen voda. Sterilitu ani obsah konzervantu nelze doma ověřit.\n\nProto stojí za zvážení kupovat vodu odděleně od peptidů a raději v lékárně, kde je to běžná zdravotnická pomůcka.",
+      "en": "Stored at room temperature; it does not need refrigeration and must not freeze. An opened bottle should be used within 28 days per manufacturers — and it is sensible to write the opening date on it.\n\nA procedure that applies to every peptide in this catalogue: wipe the stopper with disinfectant and let it dry before puncturing. Let the water run down the vial wall rather than squirting it onto the powder. Roll the vial between the fingers, do not shake. The powder should dissolve on its own within minutes; if it does not, neither heat nor shaking will help — they will only damage the contents.\n\nTwo things often underestimated. First, a needle should not be returned into the bottle — every puncture carries microbes from the surface. Second, a bottle from an unregulated source may not contain what the label says; there are offerings where the \"bacteriostatic water\" is just water. Neither sterility nor preservative content can be verified at home.\n\nSo it is worth considering buying the water separately from the peptides, and preferably from a pharmacy, where it is an ordinary medical supply."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [
+      {
+        "cs": "Mírné pálení v místě vpichu — způsobuje ho konzervant, ne peptid",
+        "en": "Mild stinging at the injection site — caused by the preservative, not the peptide"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Alergická reakce na benzylalkohol projevující se zarudnutím a svěděním",
+        "en": "Allergic reaction to benzyl alcohol appearing as redness and itching"
+      }
+    ],
+    "serious": [
+      {
+        "cs": "Otrava benzylalkoholem u novorozenců a nedonošených dětí",
+        "en": "Benzyl alcohol poisoning in newborns and premature infants"
+      }
+    ],
+    "frequencyDataSource": "postmarketing",
+    "onsetTiming": {
+      "cs": "Pálení v místě vpichu je okamžité. Alergická reakce se objeví během minut až hodin po podání.",
+      "en": "Stinging at the injection site is immediate. An allergic reaction appears within minutes to hours of administration."
+    },
+    "reversibility": {
+      "cs": "Reakce na konzervant po vysazení odezní; při přechodu na sterilní vodu zmizí pálení okamžitě.",
+      "en": "Reactions to the preservative resolve after stopping; switching to sterile water removes the stinging immediately."
+    },
+    "note": {
+      "cs": "Bakteriostatická voda je zdravotnická pomůcka s desítkami let používání, takže na rozdíl od většiny látek v tomhle katalogu má hlášení nežádoucích účinků a známý bezpečnostní profil.\n\nStojí za zmínku jedna praktická věc: pálení a zarudnutí v místě vpichu, které uživatelé peptidů obvykle přisuzují peptidu, často způsobuje právě konzervant. Rozeznat to jde snadno — stačí jednou naředit sterilní vodou a použít roztok týž den.",
+      "en": "Bacteriostatic water is a medical supply with decades of use, so unlike most substances in this catalogue it has adverse effect reporting and a known safety profile.\n\nOne practical point is worth mentioning: the stinging and redness at the injection site that peptide users usually attribute to the peptide is often caused by the preservative. Telling them apart is easy — reconstitute once with sterile water and use the solution the same day."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Novorozenci a nedonošené děti — benzylalkohol je u nich doloženě toxický",
+        "en": "Newborns and premature infants — benzyl alcohol is demonstrably toxic in them"
+      },
+      {
+        "cs": "Známá alergie na benzylalkohol",
+        "en": "Known allergy to benzyl alcohol"
+      },
+      {
+        "cs": "Podání do páteřního kanálu, do oka a další cesty, kde je konzervant nepřípustný",
+        "en": "Administration into the spinal canal, into the eye and other routes where a preservative is inadmissible"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Podávání velkých objemů, kde se množství konzervantu sčítá",
+        "en": "Administration of large volumes, where the preservative amount adds up"
+      },
+      {
+        "cs": "Registrované přípravky, u nichž výrobce předepisuje jiné rozpouštědlo",
+        "en": "Registered products for which the manufacturer specifies a different solvent"
+      },
+      {
+        "cs": "Těžké onemocnění jater",
+        "en": "Severe liver disease"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Novorozenci a kojenci",
+          "en": "Newborns and infants"
+        },
+        "concern": {
+          "cs": "Nezralá játra nedokážou benzylalkohol odbourat a látka se hromadí. V 80. letech to vedlo k úmrtím desítek nedonošených dětí. U této skupiny se používá výhradně sterilní voda bez konzervantu.",
+          "en": "Immature livers cannot metabolise benzyl alcohol and it accumulates. In the 1980s this caused the deaths of dozens of premature infants. In this group only preservative-free sterile water is used."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství",
+          "en": "Pregnancy"
+        },
+        "concern": {
+          "cs": "Množství konzervantu z běžné injekce je zanedbatelné a samo o sobě není důvodem k obavám. Podstatnější otázka v těhotenství je, co se ředí, ne čím.",
+          "en": "The amount of preservative from an ordinary injection is negligible and not in itself a cause for concern. The more important question in pregnancy is what is being reconstituted, not with what."
+        },
+        "severity": "caution"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Přípravky, u nichž výrobce předepisuje sterilní vodu",
+        "description": {
+          "cs": "U některých registrovaných přípravků, hlavně u velkých bílkovin, může konzervant ovlivnit stabilitu. Příbalová informace má přednost před obecným zvykem.",
+          "en": "For some registered products, mainly large proteins, a preservative can affect stability. The package leaflet takes precedence over general habit."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Zákal, vločky nebo změna barvy v lahvičce",
+        "en": "Cloudiness, flakes or a colour change in the bottle"
+      },
+      {
+        "cs": "Zarudnutí a otok v místě vpichu, které se zhoršují",
+        "en": "Redness and swelling at the injection site that are worsening"
+      },
+      {
+        "cs": "Vyrážka nebo svědění po podání",
+        "en": "Rash or itching after administration"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Datum otevření lahvičky — nejjednodušší a nejúčinnější opatření v celé této oblasti",
+        "en": "The bottle's opening date — the simplest and most effective precaution in this whole field"
+      },
+      {
+        "cs": "Vzhled roztoku před každým odběrem",
+        "en": "The appearance of the solution before each withdrawal"
+      },
+      {
+        "cs": "Stav místa vpichu",
+        "en": "The condition of the injection site"
+      }
+    ]
+  },
+  "combinations": [],
+  "regulatory": {
+    "status": "approved_drug",
+    "detail": {
+      "cs": "Registrovaná zdravotnická pomůcka a součást lékopisu, běžně dostupná v lékárnách a nemocnicích. Používá se k ředění léků k injekčnímu podání.\n\nJe to jedna z mála položek v tomhle katalogu, u které je legální cesta k jejímu získání jednodušší než šedý trh — a zároveň bezpečnější, protože lahvička z lékárny má zaručenou sterilitu a obsah.",
+      "en": "A registered medical product and a pharmacopoeial item, routinely available in pharmacies and hospitals. It is used to reconstitute medicines for injection.\n\nIt is one of the few items in this catalogue where the legal route is simpler than the grey market — and safer too, because a pharmacy bottle has guaranteed sterility and contents."
+    },
+    "approvedIndications": [
+      {
+        "cs": "Rozpouštědlo a ředidlo pro léčivé přípravky k injekčnímu podání",
+        "en": "Solvent and diluent for medicinal products for injection"
+      }
+    ],
+    "approvedIn": [
+      "EU",
+      "CZ",
+      "US"
+    ],
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice běžně dostupná v lékárnách. Není to léčivá látka v pravém smyslu, ale pomocná látka, a její prodej není nijak omezen.\n\nProti nabídkám z internetu má lékárenská voda dvě výhody, které nelze doma nahradit: zaručenou sterilitu a zaručený obsah konzervantu.",
+      "en": "Routinely available in Czech pharmacies. It is not an active substance in the strict sense but an excipient, and its sale is not restricted.\n\nCompared with internet offerings, pharmacy water has two advantages that cannot be replicated at home: guaranteed sterility and guaranteed preservative content."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 76,
+    "glyph": "ancillary"
+  },
+  "sources": [
+    {
+      "title": "Benzyl alcohol toxicity in neonates — gasping syndrome",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=benzyl+alcohol+gasping+syndrome+neonates",
+      "type": "pubmed"
+    },
+    {
+      "title": "Benzyl alcohol as a pharmaceutical preservative — safety review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=benzyl+alcohol+preservative+safety+review",
+      "type": "review"
+    },
+    {
+      "title": "FDA — informace o bakteriostatické vodě pro injekci",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+      "type": "regulatory"
+    }
+  ],
+  "lastVerified": "2026-08-24",
+  "contentComplete": true
+}

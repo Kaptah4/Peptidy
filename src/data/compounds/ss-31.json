@@ -1,0 +1,567 @@
+{
+  "id": "ss-31",
+  "name": "SS-31 (elamipretid)",
+  "aliases": [
+    "elamipretid",
+    "MTP-131",
+    "Bendavia",
+    "Szeto-Schiller peptid 31"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "synthetic_peptide_analog",
+  "classNote": {
+    "cs": "Syntetický tetrapeptid navržený tak, aby se sám dostal dovnitř mitochondrií — což u peptidů není samozřejmost. Střídání kladně nabitých a aromatických aminokyselin mu umožňuje projít buněčnou i mitochondriální membránou bez přenašeče.\n\nObsahuje nepřirozené aminokyseliny, proto se zde neuvádí jednopísmenná sekvence.",
+    "en": "A synthetic tetrapeptide designed to reach the inside of mitochondria on its own — not a given for peptides. Alternating positively charged and aromatic amino acids let it cross both the cell and mitochondrial membranes without a transporter.\n\nIt contains non-natural amino acids, so no single-letter sequence is given here."
+  },
+  "aminoAcidCount": 4,
+  "molecularWeight": 639.8,
+  "categories": [
+    "mitochondrial"
+  ],
+  "primaryCategory": "mitochondrial",
+  "history": {
+    "discoveredYear": 2004,
+    "discoveredBy": "Hazel Szeto a Peter Schiller",
+    "originalPurpose": {
+      "cs": "Vznikl náhodou. Autoři hledali peptidy působící proti bolesti a zjistili, že se jedna z molekul hromadí v mitochondriích ve stonásobné koncentraci oproti okolí. Původní záměr šel stranou a začal se zkoumat vliv na mitochondriální funkci.",
+      "en": "It arose by accident. The authors were looking for pain-relieving peptides and found that one molecule accumulated in mitochondria at a hundred times the surrounding concentration. The original aim was set aside and its effect on mitochondrial function became the subject."
+    },
+    "milestones": [
+      {
+        "year": 2004,
+        "event": {
+          "cs": "Popsáno, že se peptid vybíraně hromadí ve vnitřní mitochondriální membráně, kde se váže na kardiolipin — tuk, na kterém stojí uspořádání dýchacího řetězce.",
+          "en": "It was described that the peptide selectively accumulates in the inner mitochondrial membrane, binding cardiolipin — the lipid on which the arrangement of the respiratory chain depends."
+        }
+      },
+      {
+        "year": 2014,
+        "event": {
+          "cs": "Zahájen rozsáhlý klinický program: srdeční infarkt, srdeční selhání, onemocnění ledvin, vzácné mitochondriální nemoci a oční onemocnění. Byl to nejambicióznější program, jaký kdy mitochondriální peptid dostal.",
+          "en": "A large clinical programme began: heart attack, heart failure, kidney disease, rare mitochondrial diseases and eye disease. It was the most ambitious programme any mitochondrial peptide has received."
+        }
+      },
+      {
+        "year": 2020,
+        "event": {
+          "cs": "Studie fáze 3 u primární mitochondriální myopatie nedosáhla stanoveného cíle. Byl to nejtvrdší test celé myšlenky — nemocní s prokázanou poruchou mitochondrií — a nevyšel.",
+          "en": "A phase 3 trial in primary mitochondrial myopathy missed its endpoint. It was the hardest test of the whole idea — patients with a proven mitochondrial defect — and it failed."
+        }
+      },
+      {
+        "year": 2022,
+        "event": {
+          "cs": "Studie u suché formy věkem podmíněné makulární degenerace a u srdečního selhání rovněž nedosáhly svých cílů. Program se zúžil na vzácná dědičná onemocnění.",
+          "en": "Trials in dry age-related macular degeneration and in heart failure likewise missed their endpoints. The programme narrowed to rare inherited diseases."
+        }
+      },
+      {
+        "year": 2024,
+        "event": {
+          "cs": "Regulační řízení pokračovalo už jen u velmi vzácného dědičného onemocnění postihujícího srdce, kde jsou počty pacientů v desítkách a možnosti léčby prakticky žádné.",
+          "en": "Regulatory proceedings continued only for a very rare inherited disease affecting the heart, where patient numbers are in the dozens and treatment options practically nonexistent."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Zkoumaná látka, nikde široce neschválená. Klinický program se po sérii neúspěchů zúžil ze širokého záběru na jedno vzácné dědičné onemocnění.\n\nJe to poučný příběh: mechanismus je z celého mitochondriálního oboru nejlépe popsaný, peníze a pozornost byly, studie proběhly řádně — a přesto se přínos u velkých skupin pacientů nepotvrdil.",
+      "en": "An investigational substance, approved nowhere broadly. After a series of failures the clinical programme narrowed from a wide scope to a single rare inherited disease.\n\nIt is an instructive story: the mechanism is the best characterised in the whole mitochondrial field, money and attention were there, the trials were run properly — and still no benefit was confirmed in large patient groups."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeHours": 2,
+    "halfLifeRange": "přibližně 2 hodiny v krvi",
+    "halfLifeSource": "human_pk_study",
+    "halfLifeSourceCitation": "Farmakokinetická data z klinických studií elamipretidu",
+    "halfLifeNote": {
+      "cs": "Poločas v krvi jsou zhruba dvě hodiny, ale u téhle látky to není celý příběh. Peptid se hromadí uvnitř mitochondrií v koncentraci mnohonásobně vyšší než v okolí a zůstává tam déle, než by hladina v krvi naznačovala.\n\nTo je jeho hlavní technická přednost a odlišuje ho od většiny peptidů v katalogu: nemusí se spoléhat na to, že se dostane dovnitř buňky náhodou. Je navržený tak, aby tam šel sám.\n\nVe studiích se podával jednou denně podkožně. Krátký poločas v krvi tomu nebránil právě proto, že rozhodující je koncentrace v cíli, ne v oběhu.",
+      "en": "The blood half-life is about two hours, but for this substance that is not the whole story. The peptide accumulates inside mitochondria at many times the surrounding concentration and stays there longer than blood levels would suggest.\n\nThat is its main technical strength and sets it apart from most peptides in this catalogue: it does not have to rely on happening to get inside the cell. It is designed to go there itself.\n\nIn trials it was given once daily by subcutaneous injection. The short blood half-life did not prevent that, precisely because what matters is the concentration at the target, not in the circulation."
+    },
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje. Ve studiích se podával podkožně, v očních indikacích i jako kapky do oka.",
+      "en": "It does not work by mouth. In trials it was given subcutaneously, and in eye indications also as drops."
+    },
+    "metabolism": {
+      "cs": "Rozkládá se peptidázami. Nepřirozené aminokyseliny rozklad zpomalují natolik, aby se molekula stihla dostat do cíle.",
+      "en": "Broken down by peptidases. The non-natural amino acids slow that enough for the molecule to reach its target."
+    }
+  },
+  "evidence": {
+    "grade": "B",
+    "summary": {
+      "cs": "SS-31 je v tomhle katalogu zvláštní tím, že u něj selhalo něco jiného než obvykle.\n\nU většiny látek chybí data. Tady data jsou, a to velmi dobrá: humánní randomizované studie fáze 2 a 3, stovky pacientů, řádné metodiky, financování a odborný dohled. Mechanismus je popsaný lépe než u kterékoli jiné mitochondriální látky — ví se, na co se peptid váže, kde se hromadí a co to dělá s funkcí mitochondrií.\n\nProblém je, jak ty studie dopadly. U primární mitochondriální myopatie, tedy u nemocných s prokázanou poruchou mitochondrií, studie fáze 3 nedosáhla cíle. U suché makulární degenerace také ne. U srdečního selhání také ne. U akutního infarktu také ne.\n\nZbylo použití u velmi vzácného dědičného onemocnění, kde se přínos jeví pravděpodobnějším a kde se soudí i podle jiných měřítek, protože alternativa neexistuje.\n\nCo z toho plyne pro tenhle katalog, je obecnější než sama látka: dobře popsaný mechanismus není důkaz účinku. SS-31 měl nejlepší výchozí pozici, jakou látka může mít, a stejně to nestačilo.",
+      "en": "SS-31 is unusual in this catalogue because what failed here was something other than usual.\n\nFor most substances the data are missing. Here the data exist, and they are very good: human randomised phase 2 and 3 trials, hundreds of patients, sound methodology, funding and expert oversight. The mechanism is better described than for any other mitochondrial substance — it is known what the peptide binds, where it accumulates and what that does to mitochondrial function.\n\nThe problem is how those trials turned out. In primary mitochondrial myopathy — patients with a proven mitochondrial defect — the phase 3 trial missed its endpoint. In dry macular degeneration, likewise. In heart failure, likewise. In acute infarction, likewise.\n\nWhat remains is use in a very rare inherited disease where benefit seems more likely and where judgement uses other yardsticks, because no alternative exists.\n\nWhat follows for this catalogue is more general than the substance itself: a well-described mechanism is not proof of effect. SS-31 had the best starting position a substance can have, and even that was not enough."
+    },
+    "humanTrialCount": 12,
+    "largestHumanTrialN": 297,
+    "findings": [
+      {
+        "claim": {
+          "cs": "U pacientů s primární mitochondriální myopatií nedosáhla studie fáze 3 stanoveného cíle zlepšení výkonnosti oproti placebu.",
+          "en": "In patients with primary mitochondrial myopathy, a phase 3 trial did not meet its endpoint of improved performance versus placebo."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "participantCount": 218,
+        "durationWeeks": 24,
+        "outcome": "negative",
+        "citation": "Studie fáze 3 u primární mitochondriální myopatie, 2020."
+      },
+      {
+        "claim": {
+          "cs": "U suché formy věkem podmíněné makulární degenerace nedosáhlo podávání stanoveného cíle, ačkoli v některých podskupinách byly pozorovány příznivé změny.",
+          "en": "In dry age-related macular degeneration, treatment did not meet its endpoint, although favourable changes were seen in some subgroups."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "negative",
+        "citation": "Studie u suché makulární degenerace, 2022."
+      },
+      {
+        "claim": {
+          "cs": "U srdečního selhání se sníženou funkcí levé komory nevedlo podávání k doloženému zlepšení oproti placebu.",
+          "en": "In heart failure with reduced left ventricular function, treatment produced no demonstrated improvement over placebo."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "negative",
+        "citation": "Studie u srdečního selhání."
+      },
+      {
+        "claim": {
+          "cs": "U velmi vzácného dědičného onemocnění postihujícího srdce byly pozorovány příznivé změny v ukazatelích srdeční funkce a svalové výkonnosti při dlouhodobém podávání.",
+          "en": "In a very rare inherited disease affecting the heart, favourable changes in cardiac function and muscle performance measures were seen with long-term administration."
+        },
+        "species": "human",
+        "studyType": "open_label",
+        "outcome": "mixed",
+        "citation": "Studie a prodloužená fáze u Barthova syndromu."
+      },
+      {
+        "claim": {
+          "cs": "Peptid se váže na kardiolipin ve vnitřní mitochondriální membráně, stabilizuje uspořádání dýchacího řetězce a snižuje tvorbu volných radikálů.",
+          "en": "The peptide binds cardiolipin in the inner mitochondrial membrane, stabilises the arrangement of the respiratory chain and reduces free radical production."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "positive",
+        "citation": "Mechanistické práce k vazbě SS-31 na kardiolipin."
+      },
+      {
+        "claim": {
+          "cs": "Snášenlivost byla ve studiích dobrá; nejčastějším nežádoucím účinkem byla reakce v místě vpichu.",
+          "en": "Tolerability in trials was good; the most common adverse effect was an injection site reaction."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "positive",
+        "citation": "Souhrn bezpečnostních dat klinického programu elamipretidu."
+      }
+    ],
+    "replicationStatus": "independently_replicated"
+  },
+  "risk": {
+    "tier": "R2",
+    "reasons": [
+      {
+        "cs": "Humánní bezpečnostní data existují ve výjimečné kvalitě na poměry tohoto katalogu — stovky pacientů v randomizovaných studiích, u části s podáváním po dobu let.",
+        "en": "Human safety data exist at an exceptional quality by this catalogue's standards — hundreds of patients in randomised trials, some dosed for years."
+      },
+      {
+        "cs": "Snášenlivost byla ve studiích dobrá a nejčastějším problémem byla reakce v místě vpichu.",
+        "en": "Tolerability in trials was good and the most common problem was an injection site reaction."
+      },
+      {
+        "cs": "Látka není nikde široce schválená, takže výrobní jakost toho, co se prodává mimo studie, nikdo nekontroluje.",
+        "en": "The substance is approved nowhere broadly, so nobody checks the manufacturing quality of what is sold outside trials."
+      },
+      {
+        "cs": "Data se týkají nemocných s poruchou mitochondrií. Podávání zdravému člověku pro zlepšení výkonnosti nebylo zkoumáno a nikdo neví, co znamená zasahovat do mitochondrií, které fungují.",
+        "en": "The data concern patients with a mitochondrial defect. Administration to a healthy person for performance has not been studied, and nobody knows what it means to intervene in mitochondria that work."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Ve studiích nebyly zaznamenány závažné příhody přisouzené látce nad rámec toho, co se čekalo u sledované populace.",
+        "en": "No serious events attributed to the substance beyond what was expected in the studied population were recorded in trials."
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Volné radikály z mitochondrií nejsou jen odpad — slouží i jako signál, kterým buňka hlásí zátěž a spouští přizpůsobení. Právě takový signál stojí za přínosem cvičení. Trvale ho tlumit u zdravého člověka nemusí být výhra.",
+        "en": "Mitochondrial free radicals are not just waste — they also serve as a signal by which a cell reports strain and triggers adaptation. That signal is behind the benefit of exercise. Permanently suppressing it in a healthy person may not be a gain."
+      },
+      {
+        "cs": "Sled neúspěšných studií naznačuje, že stabilizace mitochondriální membrány sama o sobě k funkčnímu zlepšení nestačí. U zdravého člověka je tedy tím méně důvodu čekat přínos.",
+        "en": "The run of failed trials suggests that stabilising the mitochondrial membrane alone does not suffice for functional improvement. In a healthy person there is thus even less reason to expect benefit."
+      },
+      {
+        "cs": "Dlouhodobé podávání u zdravých lidí nebylo zkoumáno vůbec. Bezpečnostní data pocházejí od nemocných pod dohledem.",
+        "en": "Long-term administration in healthy people has not been studied at all. The safety data come from monitored patients."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Vnitřní membrána mitochondrie je poskládaná do záhybů a na těch záhybech sedí dýchací řetězec — soustava, která z živin a kyslíku vyrábí energii. Aby fungoval účinně, musí být jeho části poskládané ve správném pořadí a vzdálenosti.\n\nTo uspořádání drží pohromadě tuk jménem kardiolipin. Když se kardiolipin poškodí — stárnutím, nemocí, nedostatkem kyslíku —, membrána se rozvolní, dýchací řetězec ztrácí účinnost a začne unikat víc volných radikálů. Ty poškozují další kardiolipin a vzniká bludný kruh.\n\nSS-31 se váže právě na kardiolipin a uspořádání membrány stabilizuje. Nedodává energii ani nepřidává mitochondrie — pomáhá těm stávajícím pracovat tak, jak mají.\n\nJe to jeden z nejlépe popsaných mechanismů v celém tomhle katalogu: ví se, na co se peptid váže, kde se hromadí a co to v laboratoři udělá.\n\nA právě proto je poučné, jak dopadly klinické studie. Mezi „stabilizuje membránu a zlepší účinnost dýchacího řetězce\" a „pacient ujde delší vzdálenost\" leží mezera, kterou se opakovaně nepodařilo překlenout.",
+    "en": "The inner mitochondrial membrane is folded, and on those folds sits the respiratory chain — the system that makes energy from nutrients and oxygen. For it to work efficiently, its parts must be arranged in the right order and at the right spacing.\n\nThat arrangement is held together by a lipid called cardiolipin. When cardiolipin is damaged — by ageing, disease, oxygen shortage — the membrane loosens, the respiratory chain loses efficiency and more free radicals leak out. Those damage further cardiolipin, and a vicious circle begins.\n\nSS-31 binds precisely to cardiolipin and stabilises the membrane's arrangement. It supplies no energy and adds no mitochondria — it helps the existing ones work as they should.\n\nIt is one of the best-described mechanisms in this entire catalogue: it is known what the peptide binds, where it accumulates and what that does in the laboratory.\n\nWhich is exactly why the outcome of the clinical trials is instructive. Between \"it stabilises the membrane and improves respiratory chain efficiency\" and \"the patient walks further\" lies a gap that repeatedly could not be bridged."
+  },
+  "mechanismSimple": {
+    "cs": "Usadí se ve vnitřní membráně mitochondrie a udrží pohromadě uspořádání, na kterém stojí výroba energie. Nedodává energii, pomáhá stávajícím mitochondriím pracovat lépe. Mechanismus je popsaný výborně — a přesto rozsáhlé studie u nemocných opakovaně nepotvrdily, že se to projeví na výkonnosti.",
+    "en": "It lodges in the inner mitochondrial membrane and holds together the arrangement on which energy production depends. It supplies no energy; it helps existing mitochondria work better. The mechanism is described excellently — and yet large trials in patients repeatedly failed to show it translates into performance."
+  },
+  "claimedUses": [
+    {
+      "cs": "Vzácná dědičná mitochondriální onemocnění",
+      "en": "Rare inherited mitochondrial diseases"
+    },
+    {
+      "cs": "Srdeční selhání a stav po infarktu",
+      "en": "Heart failure and post-infarction state"
+    },
+    {
+      "cs": "Onemocnění sítnice",
+      "en": "Retinal disease"
+    },
+    {
+      "cs": "Zpomalení stárnutí",
+      "en": "Slowing ageing"
+    },
+    {
+      "cs": "Zvýšení fyzické výkonnosti a vytrvalosti",
+      "en": "Increased physical performance and endurance"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Stabilizace uspořádání vnitřní mitochondriální membrány",
+      "en": "Stabilisation of the inner mitochondrial membrane's arrangement"
+    },
+    {
+      "cs": "Snížení úniku volných radikálů z dýchacího řetězce",
+      "en": "Reduced free radical leakage from the respiratory chain"
+    },
+    {
+      "cs": "Příznivé změny ukazatelů srdeční funkce u vzácného dědičného onemocnění",
+      "en": "Favourable changes in cardiac function measures in a rare inherited disease"
+    },
+    {
+      "cs": "Žádné doložené zlepšení výkonnosti u primární mitochondriální myopatie",
+      "en": "No demonstrated performance improvement in primary mitochondrial myopathy"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Má nejlepší mechanismus ze všech mitochondriálních peptidů, takže funguje nejlíp.",
+        "en": "It has the best mechanism of all mitochondrial peptides, so it works best."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "První část je pravda a druhá je z ní vyvozená chybně — a je to nejcennější poučení, které SS-31 nabízí.\n\nMechanismus je opravdu nejlépe popsaný v celé téhle skupině. A právě proto dostal rozsáhlý klinický program, jaký ostatní mitochondriální látky nikdy neměly. Ten program proběhl, byl řádně udělaný, a výsledky u primární mitochondriální myopatie, u srdečního selhání i u makulární degenerace cíle nesplnily.\n\nTohle je situace, která se v peptidovém světě popisuje málokdy, protože u většiny látek se testování nikdy nekonalo. U SS-31 se konalo — a to je důvod, proč se o něm ví víc, ne proč by měl fungovat líp.\n\nZ toho plyne obecnější pravidlo: přesvědčivý mechanismus je důvod látku otestovat, ne důvod věřit, že funguje.",
+        "en": "The first part is true and the second is wrongly inferred from it — and that is the most valuable lesson SS-31 offers.\n\nThe mechanism really is the best described in this whole class. Which is precisely why it received a large clinical programme the other mitochondrial substances never had. That programme ran, it was properly conducted, and the results in primary mitochondrial myopathy, heart failure and macular degeneration missed their endpoints.\n\nThis is a situation rarely described in the peptide world, because for most substances the testing never happened. For SS-31 it did — and that is why more is known about it, not why it should work better.\n\nA more general rule follows: a convincing mechanism is a reason to test a substance, not a reason to believe it works."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Studie u nemocných nevyšly, ale u zdravých na výkonnost to funguje.",
+        "en": "The patient trials failed, but it works for performance in healthy people."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Tenhle argument stojí na hlavě. Pokud látka nezlepšila výkonnost u lidí, jejichž mitochondrie prokazatelně nefungují, je tím méně důvodu čekat zlepšení u člověka, jehož mitochondrie fungují normálně.\n\nU nemocných s mitochondriální poruchou byl prostor pro zlepšení největší, jaký se dá najít. Ta studie byla pro látku nejpříznivější možný test — a nevyšla.\n\nStudie u zdravých lidí neexistuje žádná.",
+        "en": "This argument stands on its head. If the substance did not improve performance in people whose mitochondria demonstrably fail, there is even less reason to expect improvement in someone whose mitochondria work normally.\n\nIn patients with a mitochondrial defect the room for improvement was the largest to be found anywhere. That trial was the most favourable possible test for the substance — and it failed.\n\nNo study in healthy people exists at all."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Snižuje volné radikály, takže zpomaluje stárnutí.",
+        "en": "It reduces free radicals, so it slows ageing."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Představa, že stárnutí je způsobené volnými radikály a že jejich potlačení stárnutí zpomalí, je stará a v posledních dvaceti letech dostala pořádně zabrat.\n\nRozsáhlé studie s antioxidanty u lidí přínos nepotvrdily a některé vyšly dokonce nepříznivě. Ukázalo se, že volné radikály nejsou jen odpad: slouží také jako signál, kterým buňka hlásí zátěž a spouští opravné a přizpůsobovací děje. Právě tenhle signál stojí za částí přínosu cvičení — a plošné potlačení antioxidanty ho může utlumit.\n\nU SS-31 tedy neplatí ani ta výchozí úvaha, ani z ní odvozený závěr. Studie, která by u lidí měřila jakýkoli ukazatel stárnutí, neexistuje.",
+        "en": "The idea that ageing is caused by free radicals and that suppressing them slows ageing is old and has taken a serious beating over the past twenty years.\n\nLarge antioxidant trials in humans did not confirm benefit and some came out unfavourable. Free radicals turned out not to be mere waste: they also serve as a signal by which a cell reports strain and triggers repair and adaptation. That signal is behind part of the benefit of exercise — and blanket antioxidant suppression can blunt it.\n\nSo for SS-31 neither the starting premise nor the conclusion drawn from it holds. No study measuring any marker of ageing in humans exists."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "human_trials",
+    "route": [
+      "subcutaneous"
+    ],
+    "unit": "mg",
+    "startingDose": "ve studiích 40 mg podkožně jednou denně",
+    "maintenanceDose": "40 mg denně; komunitní praxe uvádí podstatně nižší dávky, obvykle 5 až 10 mg",
+    "maxReported": "60 mg denně v některých studijních ramenech",
+    "frequency": "jednou denně",
+    "timing": {
+      "cs": "Denní doba nemá doložený význam. Ve studiích se podávalo jednou denně bez vazby na jídlo.",
+      "en": "The time of day has no documented significance. In trials it was given once daily with no link to meals."
+    },
+    "notes": {
+      "cs": "Na rozdíl od většiny látek v katalogu tady existuje dávka ověřená ve studiích: 40 mg podkožně denně. Prošla farmakokinetickými pracemi i klinickými studiemi u stovek pacientů.\n\nStojí ale za pozornost, co se s tím číslem stalo na šedém trhu. Komunitní praxe pracuje s dávkami 5 až 10 mg, tedy zlomkem studijní dávky — jednoduše proto, že látka je drahá. To znamená, že se používá dávkování, které nikdo nezkoušel, u indikace, která nikdy nebyla předmětem studie.\n\nPřepočet: vialka 50 mg naředěná 2 ml bakteriostatické vody dá 25 mg/ml, tedy 0,25 mg na jeden dílek inzulinové stříkačky U-100. Dávka 10 mg je pak 40 dílků, studijní dávka 40 mg by byla 160 dílků, tedy víc než jedna plná stříkačka.\n\nTa poslední věta je vlastně nejužitečnější informace v téhle sekci: dávka, která se ve studiích používala, je pro domácí podávání nepraktická a drahá — a to je skutečný důvod, proč se používá jiná.",
+      "en": "Unlike most substances in this catalogue, here a dose validated in trials exists: 40 mg subcutaneously daily. It went through pharmacokinetic work and clinical trials in hundreds of patients.\n\nBut it is worth noting what happened to that figure on the grey market. Community practice uses 5 to 10 mg — a fraction of the trial dose — simply because the substance is expensive. That means using a dose nobody tested, for an indication that was never the subject of a study.\n\nConversion: a 50 mg vial reconstituted with 2 ml of bacteriostatic water gives 25 mg/ml, i.e. 0.25 mg per mark on a U-100 insulin syringe. A 10 mg dose is then 40 marks; the trial dose of 40 mg would be 160 marks, more than one full syringe.\n\nThat last sentence is really the most useful information in this section: the dose used in trials is impractical and expensive for home use — and that is the real reason a different one is used."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "ve studiích souvislé podávání po dobu 24 týdnů a déle; v prodloužených fázích roky",
+    "notes": {
+      "cs": "Ve studiích se necyklovalo — u mitochondriálního onemocnění se podávalo souvisle, protože porucha trvá.\n\nSchémata s pauzami pocházejí z komunitní praxe. U látky, jejíž mechanismus spočívá ve stabilizaci membrány, by pauza znamenala návrat k výchozímu stavu; důvod pro ni tedy není mechanistický, ale finanční.",
+      "en": "The trials did not cycle — in a mitochondrial disease it was given continuously, because the defect persists.\n\nSchemes with breaks come from community practice. For a substance whose mechanism is membrane stabilisation, a break would mean returning to baseline; the reason for one is therefore not mechanistic but financial."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      10,
+      50
+    ],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce, chráněný před světlem.",
+      "en": "Powder in the refrigerator, protected from light."
+    },
+    "storageReconstituted": {
+      "cs": "Naředěný roztok v chladničce, chráněný před světlem. Údaje o stabilitě naředěného roztoku pro tuhle formu publikované nejsou; ve studiích se pracovalo s přípravkem připraveným podle jiných pravidel.",
+      "en": "The reconstituted solution refrigerated, protected from light. No stability data for the reconstituted solution of this form are published; the trials used a product prepared under different rules."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Postup je stejný jako u ostatních peptidů: voda po stěně vialky, převalovat mezi prsty, netřepat.\n\nU SS-31 je namístě zmínit cenu, protože přímo ovlivňuje, jak se s látkou zachází. Patří k nejdražším peptidům na trhu, což vede ke dvěma věcem: k dávkování hluboko pod úrovní studií a k tomu, že se naředěná vialka používá co nejdéle. Obojí jde proti tomu, jak se látka zkoumala.\n\nA pro úplnost připomínka: dávka 40 mg denně, tedy ta studijní, by u vialky 50 mg znamenala spotřebovat jednu vialku každý den a půl.",
+      "en": "The procedure is the same as for other peptides: water down the vial wall, roll between the fingers, do not shake.\n\nWith SS-31 the price deserves mention, because it directly shapes how the substance is handled. It is among the most expensive peptides on the market, which leads to two things: dosing far below trial levels, and using a reconstituted vial for as long as possible. Both run against how the substance was studied.\n\nAnd for completeness a reminder: the trial dose of 40 mg daily would mean using up one 50 mg vial every day and a half."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [
+      {
+        "cs": "Reakce v místě vpichu — zarudnutí, svědění, zatvrdnutí",
+        "en": "Injection site reactions — redness, itching, induration"
+      }
+    ],
+    "common": [
+      {
+        "cs": "Bolest hlavy",
+        "en": "Headache"
+      },
+      {
+        "cs": "Nevolnost",
+        "en": "Nausea"
+      },
+      {
+        "cs": "Únava",
+        "en": "Fatigue"
+      },
+      {
+        "cs": "Závrať",
+        "en": "Dizziness"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Průjem",
+        "en": "Diarrhoea"
+      },
+      {
+        "cs": "Svědění mimo místo vpichu",
+        "en": "Itching away from the injection site"
+      }
+    ],
+    "serious": [],
+    "frequencyDataSource": "clinical_trials",
+    "onsetTiming": {
+      "cs": "Reakce v místě vpichu se objevuje během hodin po podání a při denním podávání do stejné oblasti se stupňuje. Ve studiích byla nejčastějším důvodem obtíží.",
+      "en": "Injection site reactions appear within hours of dosing and escalate with daily injection into the same area. In trials they were the most common source of trouble."
+    },
+    "reversibility": {
+      "cs": "Popsané účinky po vysazení odezní.",
+      "en": "The described effects resolve after stopping."
+    },
+    "note": {
+      "cs": "Frekvence pocházejí z randomizovaných klinických studií na stovkách pacientů — v tomhle katalogu je to zdroj výjimečné kvality, srovnatelný jen s registrovanými léky.\n\nReakce v místě vpichu byla ve studiích tak častá, že se stala praktickým omezením léčby. U denního podkožního podávání po měsíce je to očekávatelné a je to důvod střídat místa vpichu.\n\nData se vztahují k dávce 40 mg denně u nemocných. U nižších dávek používaných v komunitní praxi lze čekat méně potíží — a také méně čehokoli jiného.",
+      "en": "The frequencies come from randomised clinical trials in hundreds of patients — in this catalogue a source of exceptional quality, matched only by registered medicines.\n\nInjection site reactions were so common in trials that they became a practical limitation of treatment. With daily subcutaneous dosing over months that is expected, and it is a reason to rotate injection sites.\n\nThe data relate to 40 mg daily in patients. At the lower doses used in community practice, fewer problems can be expected — and less of anything else too."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Známá přecitlivělost na látku",
+        "en": "Known hypersensitivity to the substance"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Závažné onemocnění ledvin",
+        "en": "Severe kidney disease"
+      },
+      {
+        "cs": "Onemocnění kůže v místech vhodných k podání",
+        "en": "Skin disease at suitable injection sites"
+      },
+      {
+        "cs": "Aktivní nádorové onemocnění",
+        "en": "Active malignancy"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Zdraví lidé užívající látku pro výkonnost nebo proti stárnutí",
+          "en": "Healthy people using it for performance or anti-ageing"
+        },
+        "concern": {
+          "cs": "Žádná data. A navíc: u lidí s prokázanou poruchou mitochondrií, kde byl prostor pro zlepšení největší, studie fáze 3 cíle nesplnila. Očekávat přínos tam, kde mitochondrie fungují normálně, nemá podklad.",
+          "en": "No data. And beyond that: in people with a proven mitochondrial defect, where the room for improvement was greatest, the phase 3 trial missed its endpoint. Expecting benefit where mitochondria work normally has no basis."
+        },
+        "severity": "no_data"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Žádná data. Zásah do energetického metabolismu buňky v době vývoje plodu nebyl zkoumán.",
+          "en": "No data. Interfering with cellular energy metabolism during fetal development has not been studied."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Sportovci pod dopingovou kontrolou",
+          "en": "Athletes under anti-doping testing"
+        },
+        "concern": {
+          "cs": "Látka nemá schválení žádné lékové agentury a spadá tak do kategorie zakázaných látek bez ohledu na to, jestli je uvedena jmenovitě.",
+          "en": "The substance has no approval from any drug agency and therefore falls into the prohibited category regardless of whether it is named explicitly."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Antioxidační doplňky ve vysokých dávkách",
+        "description": {
+          "cs": "Působí ve stejném směru — tlumí oxidační signál v buňce. Jestli se to sčítá a co to znamená, nikdo neměřil.",
+          "en": "They act in the same direction — dampening the oxidative signal in the cell. Whether this adds up, and what it means, nobody has measured."
+        },
+        "severity": "low",
+        "evidenceBasis": "theoretical"
+      },
+      {
+        "with": "Léky ovlivňující funkci ledvin",
+        "description": {
+          "cs": "Peptid se vylučuje ledvinami. Při jejich poruše nebyla farmakokinetika podrobně zkoumána.",
+          "en": "The peptide is excreted by the kidneys. With impaired kidney function its pharmacokinetics were not studied in detail."
+        },
+        "severity": "low",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Zhoršující se zánět nebo zatvrdnutí v místě vpichu",
+        "en": "Worsening inflammation or induration at the injection site"
+      },
+      {
+        "cs": "Rozsáhlá vyrážka nebo otok po podání",
+        "en": "Extensive rash or swelling after dosing"
+      },
+      {
+        "cs": "Trvalá nevolnost nebo závrať",
+        "en": "Persistent nausea or dizziness"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Místa vpichu a jejich střídání — u denního podávání nejčastější praktický problém",
+        "en": "Injection sites and their rotation — the most common practical problem with daily dosing"
+      },
+      {
+        "cs": "Objektivní ukazatele výkonnosti místo pocitu",
+        "en": "Objective performance measures rather than feel"
+      },
+      {
+        "cs": "Ledvinné funkce při delším podávání",
+        "en": "Kidney function with longer use"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "mots-c",
+      "relationship": "theoretical_synergy",
+      "rationale": {
+        "cs": "Obě látky míří na mitochondrie, ale úplně jinak. SS-31 stabilizuje membránu, na které stojí výroba energie; MOTS-c je signální peptid ovlivňující energetickou regulaci buňky. Na papíře si nekonkurují.\n\nStudie kombinace neexistuje u lidí ani u zvířat. A stojí za připomenutí, jak si obě látky stojí samostatně: u SS-31 rozsáhlé studie u nemocných cíle nesplnily, u MOTS-c žádná humánní studie neproběhla.\n\nSpojení dvou látek, z nichž jedna neuspěla a druhá nebyla zkoušena, není důvod čekat lepší výsledek.",
+        "en": "Both substances target mitochondria, but in entirely different ways. SS-31 stabilises the membrane on which energy production depends; MOTS-c is a signalling peptide influencing the cell's energy regulation. On paper they do not compete.\n\nNo study of the combination exists in humans or animals. And it is worth recalling how each stands alone: for SS-31 large patient trials missed their endpoints, and for MOTS-c no human study has been run.\n\nCombining one substance that failed with another that was never tested is no reason to expect a better result."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Součet dvou látek bez doloženého přínosu u zdravého člověka",
+          "en": "The sum of two substances with no documented benefit in a healthy person"
+        },
+        {
+          "cs": "Zdvojené tlumení oxidačního signálu, o kterém se předpokládá, že je součástí přizpůsobení na zátěž",
+          "en": "Doubled suppression of the oxidative signal thought to be part of adaptation to exertion"
+        },
+        {
+          "cs": "Výrazné náklady bez měřitelného výsledku",
+          "en": "Substantial cost with no measurable result"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "investigational",
+    "detail": {
+      "cs": "Zkoumaná látka, která prošla rozsáhlým klinickým programem, ale nezískala široké schválení. Regulační řízení pokračovalo jen u velmi vzácného dědičného onemocnění.\n\nProdej k humánnímu použití je nelegální; nabídky se označují jako chemikálie pro výzkum.",
+      "en": "An investigational substance that went through a large clinical programme but did not gain broad approval. Regulatory proceedings continued only for a very rare inherited disease.\n\nSale for human use is illegal; offerings are labelled as research chemicals."
+    },
+    "wadaProhibited": true,
+    "wadaCategory": "S0 — neschválené látky",
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaný a nesmí se prodávat k humánnímu použití.\n\nPro sportovce platí, že kategorie zakázaných látek zahrnuje i jakoukoli farmakologicky účinnou látku bez schválení kteroukoli lékovou agenturou — SS-31 do ní spadá.",
+      "en": "It is registered neither in Czechia nor in the European Union and may not be sold for human use.\n\nFor athletes, the prohibited categories include any pharmacologically active substance without approval from any drug agency — SS-31 falls within them."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 315,
+    "glyph": "mitochondrial"
+  },
+  "sources": [
+    {
+      "title": "Přehled publikací k elamipretidu na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=elamipretide",
+      "type": "pubmed"
+    },
+    {
+      "title": "Elamipretide in primary mitochondrial myopathy — phase 3 trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=elamipretide+primary+mitochondrial+myopathy+phase+3",
+      "type": "pubmed"
+    },
+    {
+      "title": "Klinické studie s elamipretidem",
+      "url": "https://clinicaltrials.gov/search?intr=elamipretide",
+      "type": "clinicaltrials"
+    },
+    {
+      "title": "Cardiolipin and the SS-31 peptide — mechanism",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=SS-31+cardiolipin+mitochondrial+membrane",
+      "type": "pubmed"
+    }
+  ],
+  "lastVerified": "2026-08-24",
+  "contentComplete": true
+}
