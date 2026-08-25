@@ -1,0 +1,404 @@
+{
+  "id": "oligopeptid-24",
+  "name": "Oligopeptid-24",
+  "aliases": [
+    "oligopeptide-24",
+    "CG-EDP3",
+    "biomimetický peptid EGF"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "cosmetic_peptide",
+  "classNote": {
+    "cs": "Syntetický kosmetický peptid o třinácti aminokyselinách. Není to růstový faktor, ale molekula navržená tak, aby v buňkách kůže zvýšila tvorbu vlastního epidermálního růstového faktoru, tedy EGF.\n\nTenhle rozdíl je podstatný a v nabídkách se stírá. Kosmetika s EGF obsahuje samotný růstový faktor, tenhle peptid má jen povzbudit jeho tvorbu.\n\nJe to složka kosmetiky, ne lék, a v Evropě je vedená v databázích kosmetických složek pod svým názvem INCI.",
+    "en": "A synthetic cosmetic peptide of thirteen amino acids. It is not a growth factor but a molecule designed to increase the skin cells' own production of epidermal growth factor, EGF.\n\nThat distinction matters and is blurred in listings. Cosmetics with EGF contain the growth factor itself; this peptide is only meant to encourage its production.\n\nIt is a cosmetic ingredient, not a medicine, and in Europe it is listed in cosmetic ingredient databases under its INCI name."
+  },
+  "aminoAcidCount": 13,
+  "categories": [
+    "cosmetic"
+  ],
+  "primaryCategory": "cosmetic",
+  "history": {
+    "discoveredYear": 2015,
+    "originalPurpose": {
+      "cs": "Vznikl jako odpověď na praktický problém kosmetiky s růstovými faktory. Samotný EGF je velká bílkovina, která se přes kůži prakticky nedostane a v přípravku se špatně udržuje stabilní.\n\nMyšlenka byla obejít to menší molekulou, která projde snáz a přiměje buňky kůže, aby si růstový faktor vyrobily samy.",
+      "en": "It arose as an answer to a practical problem with growth factor cosmetics. EGF itself is a large protein that barely crosses the skin and is hard to keep stable in a product.\n\nThe idea was to get around this with a smaller molecule that passes more easily and prompts skin cells to make the growth factor themselves."
+    },
+    "milestones": [
+      {
+        "year": 2010,
+        "event": {
+          "cs": "Kosmetika s růstovými faktory se stává módní kategorií. Zároveň se objevují první odborné výhrady k tomu, jestli je vhodné podporovat dělení buněk v kůži bez rozlišení.",
+          "en": "Growth factor cosmetics become a fashionable category. At the same time the first professional objections appear about whether promoting cell division in the skin indiscriminately is wise."
+        }
+      },
+      {
+        "year": 2015,
+        "event": {
+          "cs": "Objevuje se oligopeptid-24 jako biomimetická náhrada. Laboratorní práce popisují, že v buněčných kulturách zvyšuje množství EGF a tvorbu složek mezibuněčné hmoty.",
+          "en": "Oligopeptide-24 appears as a biomimetic substitute. Laboratory work describes it raising EGF levels and the production of extracellular matrix components in cell cultures."
+        }
+      },
+      {
+        "year": 2020,
+        "event": {
+          "cs": "Složka se rozšiřuje do sér a přípravků po zákrocích. Nezávislých klinických prací ale nepřibývá.",
+          "en": "The ingredient spreads into serums and post-procedure products. Independent clinical work, however, does not accumulate."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Běžná kosmetická složka, byť méně rozšířená než peptidy typu Matrixyl. Najdete ji v sérech proti stárnutí pleti a v přípravcích určených na regeneraci po zákrocích.\n\nCo o ní chybí, jsou klinické práce nezávislé na výrobcích. Většina dostupných údajů pochází z buněčných kultur a z materiálů dodavatelů surovin.",
+      "en": "A common cosmetic ingredient, though less widespread than Matrixyl-type peptides. It is found in anti-ageing serums and in products intended for recovery after procedures.\n\nWhat is missing is clinical work independent of manufacturers. Most available information comes from cell cultures and raw material suppliers' material."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeSource": "unknown",
+    "halfLifeNote": {
+      "cs": "Data nejsou a u kosmetické složky se poločas neuvádí. Podstatná otázka je opět průnik do kůže.\n\nTenhle peptid je menší než samotný EGF, což byl celý důvod jeho vzniku. Menší molekula prochází rohovou vrstvou lépe než velká bílkovina.\n\nZ toho ale neplyne, že se dostane až tam, kde by měl působit, tedy k buňkám ve spodní části pokožky a ve škáře. Publikovaná měření průniku u téhle konkrétní látky chybějí.",
+      "en": "There are no data and no half-life is given for a cosmetic ingredient. The relevant question is again penetration into the skin.\n\nThis peptide is smaller than EGF itself, which was the whole reason it was created. A smaller molecule passes the stratum corneum better than a large protein.\n\nBut it does not follow that it reaches where it would need to act, the cells in the lower epidermis and dermis. Published penetration measurements for this particular substance are missing."
+    },
+    "oralBioavailability": {
+      "cs": "Nevztahuje se. Látka je určená k nanášení na kůži.",
+      "en": "Not applicable. The substance is meant for application to the skin."
+    }
+  },
+  "evidence": {
+    "grade": "E",
+    "summary": {
+      "cs": "Doklady jsou zatím laboratorní. Klinické studie u lidí, které by byly nezávislé a publikované v recenzovaném časopise, chybějí.\n\nCo doloženo je: v buněčných kulturách zvyšuje peptid množství epidermálního růstového faktoru a tvorbu složek mezibuněčné hmoty, tedy kyseliny hyaluronové a fibronektinu. Popisuje se i podpora dělení a přesunu buněk.\n\nCo doloženo není: cokoli změřeného na lidské pleti v podmínkách, které by se daly ověřit. Zvýšení tvorby růstového faktoru v nádobě s buňkami je běžný nález a sám o sobě neznamená viditelnou změnu vzhledu.\n\nStupeň E znamená pouze laboratorní pokusy nebo teorii, a u téhle látky je to přesný popis. Je to zároveň nejnižší stupeň mezi kosmetickými peptidy v tomhle katalogu.",
+      "en": "The evidence is so far laboratory-based. Clinical studies in humans that are independent and published in a peer-reviewed journal are missing.\n\nWhat is documented: in cell cultures the peptide raises the amount of epidermal growth factor and the production of extracellular matrix components, hyaluronic acid and fibronectin. Support for cell division and migration is also described.\n\nWhat is not documented: anything measured on human skin under verifiable conditions. Increased growth factor production in a dish of cells is an ordinary finding and does not in itself mean a visible change in appearance.\n\nGrade E means laboratory work or theory only, and for this substance that is accurate. It is also the lowest grade among the cosmetic peptides in this catalogue."
+    },
+    "humanTrialCount": 0,
+    "findings": [
+      {
+        "claim": {
+          "cs": "V buněčných kulturách zvyšuje peptid během několika desítek hodin množství epidermálního růstového faktoru.",
+          "en": "In cell cultures the peptide raises the amount of epidermal growth factor within tens of hours."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "positive",
+        "citation": "Laboratorní práce s oligopeptidem-24 na kultuře fibroblastů."
+      },
+      {
+        "claim": {
+          "cs": "V buněčných kulturách zvyšuje tvorbu kyseliny hyaluronové a fibronektinu.",
+          "en": "In cell cultures it increases the production of hyaluronic acid and fibronectin."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "positive",
+        "citation": "Údaje dodavatele suroviny z buněčných kultur."
+      }
+    ],
+    "replicationStatus": "single_group_only"
+  },
+  "risk": {
+    "tier": "R1",
+    "reasons": [
+      {
+        "cs": "Jde o kosmetickou složku vedenou v evropských databázích, používanou v hotových přípravcích, které prošly hodnocením bezpečnosti.",
+        "en": "It is a cosmetic ingredient listed in European databases, used in finished products that have undergone a safety assessment."
+      },
+      {
+        "cs": "Při nanášení na kůži nejsou popsané závažné potíže a snášenlivost je dobrá.",
+        "en": "No serious problems are described for application to the skin and tolerability is good."
+      },
+      {
+        "cs": "Riziko se týká spíš toho, co látka slibuje, než toho, co dělá. U kosmetiky s působením na růstové faktory je namístě vědět, že jde o zásah do dělení buněk v kůži.",
+        "en": "The risk concerns what the substance promises rather than what it does. With cosmetics acting on growth factors it is worth knowing that this means interfering with cell division in the skin."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "U nanášení na kůži nejsou popsané.",
+        "en": "None described for application to the skin."
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Podpora dělení buněk v kůži je žádoucí tam, kde se má něco zahojit, a nežádoucí tam, kde už roste něco, co růst nemá. Právě tahle výhrada provází celou kategorii kosmetiky s růstovými faktory.",
+        "en": "Promoting cell division in the skin is desirable where something needs to heal and undesirable where something that should not grow already is. This objection accompanies the whole category of growth factor cosmetics."
+      },
+      {
+        "cs": "U člověka s neošetřenými pigmentovými změnami nebo s podezřelým útvarem na kůži nejde o teoretickou otázku. Kosmetika nemá vlastní schopnost rozlišit, na jaké buňky působí.",
+        "en": "In someone with untreated pigmented lesions or a suspicious growth on the skin this is not a theoretical question. A cosmetic has no ability of its own to distinguish which cells it acts on."
+      },
+      {
+        "cs": "Chybí publikovaná měření průniku do kůže. Bez nich zůstává i posouzení rizika v rovině úvahy.",
+        "en": "Published measurements of skin penetration are missing. Without them, risk assessment too remains at the level of reasoning."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Epidermální růstový faktor je bílkovina, kterou si kůže vyrábí sama a která říká buňkám, aby se dělily a obnovovaly. Její množství s věkem klesá a odtud pochází nápad ji do kosmetiky přidávat.\n\nPotíž je praktická. EGF je velká molekula, přes rohovou vrstvu kůže se prakticky nedostane a v krému se špatně udržuje stabilní.\n\nOligopeptid-24 tenhle problém obchází jinak. Není to růstový faktor, ale menší peptid, který má buňky kůže povzbudit, aby si EGF vyrobily samy. V buněčných kulturách se to popisuje i s dalšími účinky: vyšší tvorbou kyseliny hyaluronové, fibronektinu a elastinu.\n\nCo v tomhle popisu chybí, je most k lidské pleti. Buňky v nádobě reagují na to, co se k nim přidá, protože k nim nic neblokuje přístup. Krém na obličeji musí nejdřív překonat vrstvu, kvůli které se celý tenhle obchvat vymýšlel.",
+    "en": "Epidermal growth factor is a protein the skin makes itself, telling cells to divide and renew. Its amount declines with age, and hence the idea of adding it to cosmetics.\n\nThe difficulty is practical. EGF is a large molecule, barely crosses the stratum corneum and is hard to keep stable in a cream.\n\nOligopeptide-24 gets around this differently. It is not a growth factor but a smaller peptide meant to prompt skin cells to make EGF themselves. In cell cultures this is described along with further effects: higher production of hyaluronic acid, fibronectin and elastin.\n\nWhat is missing from this account is the bridge to human skin. Cells in a dish respond to what is added to them, because nothing blocks access. A cream on a face must first get past the layer this whole workaround was devised for."
+  },
+  "mechanismSimple": {
+    "cs": "Je to kosmetický peptid, který má přimět buňky kůže, aby si samy vyrobily víc růstového faktoru. Doloženo je to v nádobě s buňkami. Na lidské pleti to zatím nikdo nezávisle nezměřil.",
+    "en": "It is a cosmetic peptide meant to prompt skin cells to make more growth factor themselves. That is documented in a dish of cells. On human skin nobody has yet measured it independently."
+  },
+  "claimedUses": [
+    {
+      "cs": "Obnova a zpevnění pleti",
+      "en": "Skin renewal and firming"
+    },
+    {
+      "cs": "Zmírnění vrásek",
+      "en": "Softening of wrinkles"
+    },
+    {
+      "cs": "Podpora hojení po kosmetických zákrocích",
+      "en": "Support for healing after cosmetic procedures"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "V buněčných kulturách vyšší tvorba růstového faktoru a složek mezibuněčné hmoty",
+      "en": "Higher production of growth factor and extracellular matrix components in cell cultures"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Je to EGF v krému, tedy růstový faktor pro pleť.",
+        "en": "It is EGF in a cream, a growth factor for the skin."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Není. EGF je bílkovina, kterou si kůže vyrábí sama, zatímco tenhle peptid je jiná, menší molekula, která má její tvorbu jen povzbudit.\n\nRozdíl není slovíčkaření. Kosmetika s EGF a kosmetika s tímhle peptidem obsahují úplně jiné složky s jinými vlastnostmi i jinou stabilitou.\n\nA je tu ještě jedna vrstva. U samotného EGF v kosmetice existuje aspoň debata podložená pracemi. U oligopeptidu-24 zatím nezávislé klinické práce chybějí úplně, takže se přebírá pověst kategorie, ne data konkrétní látky.",
+        "en": "It is not. EGF is a protein the skin makes itself, while this peptide is a different, smaller molecule meant only to encourage its production.\n\nThe difference is not semantics. Cosmetics with EGF and cosmetics with this peptide contain entirely different ingredients with different properties and different stability.\n\nAnd there is one more layer. For EGF itself in cosmetics there is at least a debate backed by published work. For oligopeptide-24 independent clinical work is missing entirely, so what is borrowed is the category's reputation rather than the substance's data."
+      }
+    },
+    {
+      "claim": {
+        "cs": "V laboratoři zvyšuje růstový faktor, takže omladí pleť.",
+        "en": "It raises growth factor in the laboratory, so it will rejuvenate the skin."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Že látka v nádobě s buňkami změní tvorbu nějaké bílkoviny, je běžný nález. Změní ji i sůl, teplota nebo hladovění buňky.\n\nMezi tímhle nálezem a viditelnou změnou na pleti stojí několik kroků, které u téhle látky doložené nejsou: průnik přes rohovou vrstvu, dosažení příslušných buněk v dostatečném množství a projevení se v tom, jak pleť vypadá.\n\nJe to táž mezera, kterou tenhle katalog popisuje u řady látek: mechanismus v laboratoři a výsledek u člověka jsou dvě různá tvrzení a je potřeba je doložit každé zvlášť.",
+        "en": "That a substance changes the production of some protein in a dish of cells is an ordinary finding. Salt, temperature or starving the cell change it too.\n\nBetween that finding and a visible change in the skin lie several steps that are not documented for this substance: passing the stratum corneum, reaching the relevant cells in sufficient amounts, and showing up in how the skin looks.\n\nIt is the same gap this catalogue describes for many substances: a mechanism in the laboratory and a result in a person are two different claims and each needs its own evidence."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Když podporuje dělení buněk, je vhodný na hojení po zákroku.",
+        "en": "Since it promotes cell division, it is suitable for healing after a procedure."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Úvaha je hodnověrná a přípravky po zákrocích tenhle peptid opravdu obsahují. Po ošetření, které kůži řízeně poraní, je podpora obnovy na místě.\n\nZ toho ale neplyne, že je vhodný pro každodenní používání na zdravé pleti. Podpora dělení buněk je zásah, který dává smysl tam, kde je co hojit.\n\nA platí tu obecná výhrada k celé kategorii: kosmetika nerozliší, na jaké buňky působí. Proto je namístě opatrnost u člověka s neošetřenými pigmentovými změnami nebo s útvarem, který nebyl vyšetřen.",
+        "en": "The reasoning is plausible and post-procedure products do contain this peptide. After a treatment that injures the skin in a controlled way, supporting repair is appropriate.\n\nBut it does not follow that it suits daily use on healthy skin. Promoting cell division is an intervention that makes sense where there is something to heal.\n\nAnd the general objection to the whole category applies: a cosmetic cannot distinguish which cells it acts on. Hence caution in someone with untreated pigmented lesions or a growth that has not been examined."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "community_practice",
+    "route": [
+      "topical"
+    ],
+    "unit": "mg",
+    "startingDose": "v kosmetice se používají koncentrace v jednotkách procent obchodního roztoku",
+    "maintenanceDose": "nanášení jednou až dvakrát denně",
+    "maxReported": "horní hranice se řídí doporučením dodavatele suroviny",
+    "frequency": "denně, dlouhodobě",
+    "timing": {
+      "cs": "Nanáší se na čistou pleť. Účinek se popisuje jako postupný, hodnocení má smysl po několika týdnech.",
+      "en": "Applied to clean skin. The effect is described as gradual; assessment makes sense after several weeks."
+    },
+    "notes": {
+      "cs": "Koncentrace pocházejí z doporučení dodavatelů surovin. Klinické studie, ze kterých by se dala odvodit účinná koncentrace na pleti, neexistují.\n\nStejně jako u ostatních kosmetických peptidů platí, že procento na obalu se týká obchodního roztoku, ne samotného peptidu.\n\nU téhle látky navíc chybí i to, co má Matrixyl aspoň částečně: publikovaná měření průniku do kůže. Bez nich je koncentrace v přípravku údaj, ze kterého se nedá odvodit, kolik peptidu se dostane tam, kde by měl působit.",
+      "en": "The concentrations come from raw material suppliers' recommendations. Clinical studies from which an effective concentration on skin could be derived do not exist.\n\nAs with other cosmetic peptides, the percentage on the label refers to a commercial solution, not to the peptide itself.\n\nAnd this substance also lacks what Matrixyl at least partly has: published measurements of skin penetration. Without those, the concentration in a product is a figure from which nothing can be inferred about how much peptide reaches where it should act."
+    }
+  },
+  "cycling": {
+    "notes": {
+      "cs": "Kúry a pauzy se neuplatňují. U přípravků po zákrocích má smysl časově omezené používání, tedy po dobu hojení, protože právě tam je podpora obnovy odůvodněná.\n\nU každodenního používání na zdravé pleti žádné doporučení k délce neexistuje, protože neexistují ani data o účinku.",
+      "en": "Cycles and breaks do not apply. For post-procedure products, time-limited use during healing makes sense, because that is where supporting repair is justified.\n\nFor daily use on healthy skin there is no recommendation on duration, because there are no data on the effect either."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [],
+    "diluent": "kosmetický základ; pro injekční podání se látka nepoužívá",
+    "storageLyophilized": {
+      "cs": "Surovina v chladu a ve tmě podle údajů dodavatele.",
+      "en": "Raw material cool and dark according to the supplier's information."
+    },
+    "storageReconstituted": {
+      "cs": "Hotový přípravek podle údajů na obalu. U domácí přípravy je nutná konzervace.",
+      "en": "A finished product according to its label. Home preparation requires a preservative."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Surovina se prodává jako roztok k zamíchání do kosmetického základu.\n\nU téhle látky je namístě jedna poznámka navíc. Prodává se i pod nabídkami zdůrazňujícími působení na růstové faktory, a právě tam se objevuje nápad podat ji injekčně nebo ji vpravit do kůže pomocí válečku s jehličkami. To je použití, pro které složka není určená ani zkoušená, a u látky podporující dělení buněk je to obzvlášť nevhodné.",
+      "en": "The raw material is sold as a solution to be blended into a cosmetic base.\n\nOne further note is appropriate here. It is also sold in listings emphasising action on growth factors, and it is there that the idea appears of injecting it or driving it into the skin with a microneedle roller. That is a use the ingredient is neither intended nor tested for, and for a substance promoting cell division it is especially inappropriate."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [],
+    "uncommon": [
+      {
+        "cs": "Podráždění nebo zarudnutí kůže",
+        "en": "Skin irritation or redness"
+      },
+      {
+        "cs": "Kontaktní alergická reakce",
+        "en": "Contact allergic reaction"
+      }
+    ],
+    "serious": [],
+    "frequencyDataSource": "postmarketing",
+    "onsetTiming": {
+      "cs": "Podráždění se objevuje během prvních dnů používání.",
+      "en": "Irritation appears within the first days of use."
+    },
+    "reversibility": {
+      "cs": "Podráždění po vysazení odezní.",
+      "en": "Irritation resolves after stopping."
+    },
+    "note": {
+      "cs": "Údaje pocházejí z běžného kosmetického používání. Snášenlivost je dobrá a závažné potíže popsané nejsou.\n\nCo se ale nesleduje vůbec, je dlouhodobé používání látky podporující dělení buněk v kůži u lidí s neošetřenými kožními změnami. To není otázka podráždění, ale otázka, na kterou by odpověděl jedině dlouhodobý dohled, a ten u kosmetiky neprobíhá.",
+      "en": "The data come from ordinary cosmetic use. Tolerability is good and no serious problems are described.\n\nWhat is not monitored at all is long-term use of a substance promoting cell division in the skin by people with untreated skin lesions. That is not a question of irritation but one only long-term surveillance could answer, and cosmetics have none."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Injekční podání kosmetické suroviny",
+        "en": "Injection of a cosmetic raw material"
+      },
+      {
+        "cs": "Nanášení na neošetřené podezřelé kožní útvary",
+        "en": "Application to untreated suspicious skin lesions"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Onkologická anamnéza s kožním nádorem",
+        "en": "History of skin cancer"
+      },
+      {
+        "cs": "Aktivní kožní onemocnění",
+        "en": "Active skin disease"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Lidé s kožním nádorem v anamnéze",
+          "en": "People with a history of skin cancer"
+        },
+        "concern": {
+          "cs": "Podpora dělení buněk v kůži je u téhle skupiny obava, kterou nelze odbýt tím, že jde o kosmetiku. Vhodnost přípravku patří k posouzení kožnímu lékaři.",
+          "en": "Promoting cell division in the skin is a concern for this group that cannot be waved away by calling it a cosmetic. Whether a product is suitable is for a dermatologist to judge."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé s nevyšetřenými pigmentovými změnami",
+          "en": "People with uninvestigated pigmented lesions"
+        },
+        "concern": {
+          "cs": "Kosmetika nerozliší, na jaké buňky působí. Znaménko, které se mění, patří k vyšetření, ne pod krém podporující obnovu buněk.",
+          "en": "A cosmetic cannot distinguish which cells it acts on. A changing mole belongs under examination, not under a cream promoting cell renewal."
+        },
+        "severity": "caution"
+      },
+      {
+        "population": {
+          "cs": "Kdokoli zvažující vpravení do kůže jehličkami nebo injekcí",
+          "en": "Anyone considering driving it into the skin with needles or injecting it"
+        },
+        "concern": {
+          "cs": "Kosmetická surovina není sterilní a pro podání pod kůži nebyla zkoušena. U látky podporující dělení buněk je to nejméně vhodná kombinace.",
+          "en": "A cosmetic raw material is not sterile and has not been tested for administration under the skin. For a substance promoting cell division that is the least suitable combination."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [],
+    "stopSignals": [
+      {
+        "cs": "Zarudnutí nebo svědění, které neustupuje",
+        "en": "Redness or itching that does not subside"
+      },
+      {
+        "cs": "Změna vzhledu znaménka nebo útvaru v místě nanášení",
+        "en": "A change in the appearance of a mole or lesion where the product is applied"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Zkouška na malé ploše kůže před prvním použitím",
+        "en": "A patch test on a small area of skin before first use"
+      },
+      {
+        "cs": "Kontrola znamének u kožního lékaře, pokud se používá dlouhodobě přípravek podporující obnovu buněk",
+        "en": "A dermatologist's mole check if a product promoting cell renewal is used long-term"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "ghk-cu",
+      "relationship": "theoretical_synergy",
+      "rationale": {
+        "cs": "Obě látky míří na obnovu kůže, ale jinou cestou. GHK-Cu přináší měď a působí na přestavbu mezibuněčné hmoty, oligopeptid-24 má povzbudit tvorbu růstového faktoru.\n\nV kosmetice se obě složky v jednom přípravku objevují a nic tomu nebrání. Studie dvojice ale neexistuje.\n\nU obou platí táž výhrada: podpora obnovy a dělení buněk je zásah, který dává smysl tam, kde je co opravovat.",
+        "en": "Both target skin renewal, but by different routes. GHK-Cu delivers copper and acts on extracellular matrix remodelling; oligopeptide-24 is meant to encourage growth factor production.\n\nIn cosmetics both ingredients appear in one product and nothing prevents that. But no study of the pair exists.\n\nThe same objection applies to both: promoting renewal and cell division is an intervention that makes sense where there is something to repair."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Sečtená podpora dělení buněk bez možnosti ji posoudit",
+          "en": "Summed promotion of cell division with no way to assess it"
+        },
+        {
+          "cs": "Vyšší pravděpodobnost podráždění",
+          "en": "A greater chance of irritation"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "cosmetic_unregulated",
+    "detail": {
+      "cs": "Legální kosmetická složka vedená v evropských databázích složek pod svým názvem INCI.\n\nKosmetika se ale neschvaluje podle doložené účinnosti. U téhle látky je to podstatné, protože klinické práce nezávislé na výrobcích zatím nejsou.",
+      "en": "A legal cosmetic ingredient listed in European ingredient databases under its INCI name.\n\nBut cosmetics are not approved on demonstrated efficacy. That matters here, because clinical work independent of manufacturers does not yet exist."
+    },
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice i v Evropské unii legální složka kosmetiky.\n\nProdej suroviny k jinému než kosmetickému použití legální není a u téhle látky to platí zvlášť, protože nabídky často zdůrazňují působení na růstové faktory.",
+      "en": "A legal cosmetic ingredient in Czechia and the European Union.\n\nSelling the raw material for use other than cosmetic is not legal, and that applies particularly here, because listings often emphasise action on growth factors."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 359,
+    "glyph": "cosmetic"
+  },
+  "sources": [
+    {
+      "title": "Oligopeptide-24: údaje o složce v evropské databázi kosmetických složek",
+      "url": "https://cosmileeurope.eu/inci/detail/9805/oligopeptide-24/",
+      "type": "other"
+    },
+    {
+      "title": "Growth factors in cosmetics: přehled a odborné výhrady",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=growth+factors+topical+cosmetics+safety+review",
+      "type": "review"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

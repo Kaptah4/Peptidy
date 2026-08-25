@@ -1,0 +1,611 @@
+{
+  "id": "kagrilintid-semaglutid",
+  "name": "Kagrilintid se semaglutidem (CagriSema)",
+  "aliases": [
+    "CagriSema",
+    "cagrilintide a semaglutide",
+    "kagrilintid + semaglutid"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "synthetic_peptide_analog",
+  "classNote": {
+    "cs": "Dvě látky v jednom přípravku: kagrilintid, tedy dlouhodobě působící analog amylinu, a semaglutid, analog GLP-1. Obě mají navázaný řetězec mastné kyseliny, díky kterému vydrží v těle týden.\n\nOd ostatních směsí v tomhle katalogu se liší v jedné zásadní věci. Nevznikla u dodavatele peptidů, ale ve farmaceutické firmě, a prošla studiemi třetí fáze u tisíců lidí. Je to tedy skutečný lék ve vývoji, ne domácí kombinace.\n\nCo se ale prodává na šedém trhu pod stejným názvem, jsou dva prášky ve vialkách. To je něco úplně jiného než přípravek ze studie, ve kterém jsou obě látky přesně odměřené v jedné injekci.",
+    "en": "Two substances in one product: cagrilintide, a long-acting amylin analog, and semaglutide, a GLP-1 analog. Both carry an attached fatty acid chain that makes them last a week in the body.\n\nIt differs from the other mixtures in this catalogue in one fundamental respect. It did not arise at a peptide supplier but in a pharmaceutical company, and it has been through phase 3 trials in thousands of people. It is therefore a genuine drug in development, not a home combination.\n\nBut what is sold on the grey market under the same name is two powders in vials. That is something entirely different from the trial product, in which both substances are precisely measured in one injection."
+  },
+  "categories": [
+    "metabolic"
+  ],
+  "primaryCategory": "metabolic",
+  "history": {
+    "discoveredYear": 2020,
+    "discoveredBy": "Novo Nordisk",
+    "originalPurpose": {
+      "cs": "Vznikla z jednoduché úvahy. Semaglutid působí na sytost přes dráhu GLP-1 a jeho účinek na hmotnost má strop. Amylin je jiný hormon sytosti, který se vyplavuje spolu s inzulinem a působí jinou cestou.\n\nMyšlenka byla spojit obě cesty a získat větší úbytek hmotnosti, než jakého dosáhne kterákoli látka sama.",
+      "en": "It arose from a simple idea. Semaglutide acts on satiety through the GLP-1 pathway and its effect on weight has a ceiling. Amylin is a different satiety hormone, released together with insulin and acting by another route.\n\nThe idea was to combine both routes and obtain greater weight loss than either substance achieves alone."
+    },
+    "milestones": [
+      {
+        "year": 2021,
+        "event": {
+          "cs": "Publikovány první výsledky kombinace u lidí. Ukazuje se, že přidání analogu amylinu k semaglutidu úbytek hmotnosti dál zvyšuje.",
+          "en": "The first results of the combination in humans are published. Adding an amylin analog to semaglutide is shown to further increase weight loss."
+        }
+      },
+      {
+        "year": 2024,
+        "event": {
+          "cs": "Ohlášeny výsledky velké studie třetí fáze u více než tří tisíc lidí s obezitou. Průměrný úbytek hmotnosti po 68 týdnech byl přes dvacet procent. Akcie firmy přesto klesly, protože trh čekal pětadvacet procent.",
+          "en": "Results of a large phase 3 trial in more than three thousand people with obesity are announced. Mean weight loss after 68 weeks exceeded twenty percent. The company's shares nevertheless fell, because the market had expected twenty-five percent."
+        }
+      },
+      {
+        "year": 2025,
+        "event": {
+          "cs": "Výsledky obou hlavních studií vycházejí v odborném časopise. Ve studii u lidí bez cukrovky ztratilo šedesát procent účastníků aspoň pětinu hmotnosti a necelá čtvrtina aspoň třetinu.",
+          "en": "The results of both main trials appear in a medical journal. In the trial in people without diabetes, sixty percent of participants lost at least a fifth of their body weight and just under a quarter lost at least a third."
+        }
+      },
+      {
+        "year": 2025,
+        "event": {
+          "cs": "V přímém srovnání s tirzepatidem kombinace nesplnila hlavní cíl studie. Úbytek hmotnosti byl výrazný, ale převahu nad tirzepatidem se prokázat nepodařilo.",
+          "en": "In a head-to-head comparison with tirzepatide the combination missed the trial's primary endpoint. Weight loss was substantial, but superiority over tirzepatide was not demonstrated."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Registraci zatím nemá nikde na světě a je ve stavu posuzování. To je podstatný rozdíl proti semaglutidu a tirzepatidu, které registrované jsou.\n\nNa šedém trhu se přesto prodává, a to ve dvou podobách. Buď jako dvě samostatné vialky s prášky, nebo jako směs v jedné vialce. Ani jedno nemá s přípravkem ze studie společného nic kromě názvu: ve studiích se používal hotový roztok s přesně odměřenými dávkami obou látek v jednom peru.\n\nZa zmínku stojí, že semaglutid v lékárně je v peru a neředí se, kdežto na šedém trhu je to prášek ve vialce. U kombinace to platí dvojnásob, protože se odměřují dvě látky najednou.",
+      "en": "It holds no approval anywhere in the world and is under regulatory review. That is an important difference from semaglutide and tirzepatide, which are approved.\n\nIt is nevertheless sold on the grey market, in two forms. Either as two separate vials of powder, or as a mixture in one vial. Neither has anything in common with the trial product except the name: the trials used a ready solution with precisely measured doses of both substances in a single pen.\n\nWorth noting that pharmacy semaglutide comes in a pen and is not reconstituted, whereas on the grey market it is powder in a vial. With the combination that applies twice over, because two substances are being measured at once."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeHours": 168,
+    "halfLifeRange": "obě složky přibližně jeden týden",
+    "halfLifeSource": "human_pk_study",
+    "halfLifeSourceCitation": "Farmakokinetické údaje z klinického programu kombinace.",
+    "halfLifeNote": {
+      "cs": "Obě látky jsou upravené tak, aby v těle vydržely zhruba týden. Umožňuje to navázaný řetězec mastné kyseliny, který je drží u albuminu v krvi.\n\nZ toho plynou dvě praktické věci. Za prvé, ustálené hladiny se dosáhne až po několika týdnech, takže se účinek nové dávky neposuzuje po prvním podání. Za druhé, nežádoucí účinek po vysazení neodezní za den, protože látky v těle zůstávají týdny.\n\nA je tu třetí důsledek, který se u kombinace zdvojuje: pomalá titrace není opatrnictví, ale nutnost. Kdo dávku zvýší dřív, než se hladina obou látek ustálí, reaguje na hodnotu, která ještě není konečná.",
+      "en": "Both substances are modified to last about a week in the body. This is achieved by an attached fatty acid chain that keeps them bound to albumin in the blood.\n\nTwo practical things follow. First, a steady level is only reached after several weeks, so the effect of a new dose is not judged after the first injection. Second, an adverse effect does not disappear a day after stopping, because the substances stay in the body for weeks.\n\nAnd there is a third consequence, doubled in a combination: slow titration is not caution but necessity. Anyone raising the dose before both substances reach steady levels is reacting to a value that is not yet final."
+    },
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje. Obě složky se podávají podkožně jednou týdně.",
+      "en": "It does not work by mouth. Both components are given subcutaneously once weekly."
+    },
+    "metabolism": {
+      "cs": "Odbourává se štěpením peptidové kostry a rozkladem navázané mastné kyseliny, tedy stejnými cestami, jaké tělo používá pro vlastní bílkoviny.",
+      "en": "It is cleared by cleavage of the peptide backbone and breakdown of the attached fatty acid, the same routes the body uses for its own proteins."
+    }
+  },
+  "evidence": {
+    "grade": "B",
+    "summary": {
+      "cs": "Na poměry tohohle katalogu jsou data mimořádná. Jde o randomizované studie třetí fáze na tisících účastníků, které trvaly rok a čtvrt a vyšly v odborném časopise.\n\nCo doloženo je: u lidí s obezitou bez cukrovky vedlo podávání po 68 týdnech k průměrnému úbytku kolem dvaceti procent hmotnosti proti třem procentům u placeba. Šedesát procent účastníků ztratilo aspoň pětinu hmotnosti. Zlepšil se krevní tlak, obvod pasu, tuky v krvi i zpracování cukru. U lidí s cukrovkou 2. typu byl úbytek menší, ale stále výrazný, což u téhle skupiny odpovídá zkušenosti s ostatními léky.\n\nCo doloženo není: převaha nad tirzepatidem. V přímém srovnání studie hlavní cíl nesplnila.\n\nProč tedy stupeň B a ne A. Celý program pochází od jednoho zadavatele, registraci látka zatím nemá a chybí dlouhodobá data o tom, co se děje po vysazení a po letech podávání. To jsou tři důvody, proč zatím nepatří do stejné kategorie jako registrované léky.",
+      "en": "By this catalogue's standards the data are exceptional. These are randomised phase 3 trials in thousands of participants, lasting fifteen months, published in a medical journal.\n\nWhat is documented: in people with obesity without diabetes, 68 weeks of dosing led to a mean weight loss of about twenty percent against three percent on placebo. Sixty percent of participants lost at least a fifth of their body weight. Blood pressure, waist circumference, blood lipids and glucose handling all improved. In people with type 2 diabetes the loss was smaller but still substantial, which matches experience with other drugs in that group.\n\nWhat is not documented: superiority over tirzepatide. In a head-to-head comparison the trial missed its primary endpoint.\n\nSo why grade B and not A. The whole programme comes from one sponsor, the substance holds no approval yet, and long-term data on what happens after stopping and after years of use are missing. Those are three reasons it does not yet belong in the same category as registered medicines."
+    },
+    "humanTrialCount": 4,
+    "largestHumanTrialN": 3417,
+    "findings": [
+      {
+        "claim": {
+          "cs": "U lidí s obezitou bez cukrovky vedlo podávání po 68 týdnech k průměrnému úbytku kolem dvaceti procent hmotnosti proti třem procentům u placeba.",
+          "en": "In people with obesity without diabetes, 68 weeks of dosing led to a mean weight loss of about twenty percent against three percent on placebo."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "participantCount": 3417,
+        "durationWeeks": 68,
+        "outcome": "positive",
+        "citation": "Studie třetí fáze u dospělých s nadváhou nebo obezitou, publikováno 2025."
+      },
+      {
+        "claim": {
+          "cs": "Šedesát procent účastníků ztratilo aspoň pětinu hmotnosti a necelá čtvrtina aspoň třetinu.",
+          "en": "Sixty percent of participants lost at least a fifth of their body weight and just under a quarter at least a third."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "durationWeeks": 68,
+        "outcome": "positive",
+        "citation": "Táž studie, rozdělení účastníků podle dosaženého úbytku."
+      },
+      {
+        "claim": {
+          "cs": "U lidí s cukrovkou 2. typu byl úbytek hmotnosti menší než u lidí bez cukrovky, ale stále výrazný.",
+          "en": "In people with type 2 diabetes the weight loss was smaller than in those without diabetes, but still substantial."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "durationWeeks": 68,
+        "outcome": "positive",
+        "citation": "Studie třetí fáze u pacientů s cukrovkou 2. typu, publikováno 2025."
+      },
+      {
+        "claim": {
+          "cs": "V přímém srovnání s tirzepatidem nesplnila studie hlavní cíl, tedy převahu kombinace prokázat nedokázala.",
+          "en": "In a head-to-head comparison with tirzepatide the trial missed its primary endpoint, so superiority of the combination was not demonstrated."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "mixed",
+        "citation": "Přímé srovnání kombinace s tirzepatidem, 2025."
+      }
+    ],
+    "replicationStatus": "single_group_only"
+  },
+  "risk": {
+    "tier": "R2",
+    "reasons": [
+      {
+        "cs": "Humánní bezpečnostní data existují ve výjimečné kvalitě na poměry tohoto katalogu: tisíce účastníků sledovaných po dobu 68 týdnů v randomizovaných studiích.",
+        "en": "Human safety data exist at exceptional quality by this catalogue's standards: thousands of participants followed for 68 weeks in randomised trials."
+      },
+      {
+        "cs": "Přípravek ale registraci nemá, takže se nedá koupit v lékárně a to, co se prodává pod jeho názvem, není totéž co látka ze studie.",
+        "en": "But the product holds no approval, so it cannot be bought in a pharmacy, and what is sold under its name is not the same as the substance from the trials."
+      },
+      {
+        "cs": "Nežádoucí účinky jsou převážně trávicí a odpovídají celé téhle skupině léků. Vyšší účinnost přitom znamená i výraznější nevolnost a zvracení než u samotného semaglutidu.",
+        "en": "The adverse effects are mainly digestive and match this whole drug class. Greater efficacy also means more pronounced nausea and vomiting than with semaglutide alone."
+      },
+      {
+        "cs": "Prášky ze šedého trhu nemají zaručený obsah. U látek dávkovaných v desetinách miligramu je odchylka, která by u vitaminu nevadila, několikanásobkem dávky.",
+        "en": "Grey-market powders have no guaranteed content. For substances dosed in tenths of a milligram, a deviation that would not matter for a vitamin means several times the dose."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Zánět slinivky břišní, vzácný, ale u téhle skupiny léků popsaný",
+        "en": "Pancreatitis, rare but described for this drug class"
+      },
+      {
+        "cs": "Žlučové kameny při rychlém hubnutí",
+        "en": "Gallstones with rapid weight loss"
+      },
+      {
+        "cs": "Odvodnění při vytrvalém zvracení nebo průjmu",
+        "en": "Dehydration with persistent vomiting or diarrhoea"
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Ztráta svalové hmoty provází každý rychlý úbytek hmotnosti. Čím větší úbytek, tím větší pozornost si zaslouží příjem bílkovin a silový trénink.",
+        "en": "Loss of muscle mass accompanies any rapid weight loss. The greater the loss, the more attention protein intake and resistance training deserve."
+      },
+      {
+        "cs": "Dlouhodobá data chybějí. Studie skončily po 68 týdnech a co se děje po několika letech podávání nebo po vysazení, se u téhle kombinace zatím neví.",
+        "en": "Long-term data are missing. The trials ended after 68 weeks, and what happens after several years of dosing or after stopping is not yet known for this combination."
+      },
+      {
+        "cs": "Amylinová složka zpomaluje vyprazdňování žaludku podobně jako GLP-1. Sečtení obou účinků je pravděpodobně důvod, proč jsou trávicí obtíže výraznější než u samotného semaglutidu.",
+        "en": "The amylin component slows gastric emptying much as GLP-1 does. The sum of both effects is likely why digestive complaints are more pronounced than with semaglutide alone."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Tělo řídí sytost víc než jednou cestou. GLP-1 je střevní hormon, který se vyplavuje po jídle a mozku sděluje, že přišla potrava. Amylin je jiný hormon, který se uvolňuje ze slinivky spolu s inzulinem a působí na jiné okruhy v mozkovém kmeni.\n\nSemaglutid napodobuje první z nich, kagrilintid druhý. Obě látky zpomalují vyprazdňování žaludku a obě tlumí chuť k jídlu, ale dělají to přes různé receptory.\n\nProto má tahle kombinace pevnější odůvodnění než většina směsí v katalogu. Nejde o dvě ruce na jedné páce, ale o dvě samostatné cesty, a v klinických studiích se jejich účinky skutečně sčítaly.\n\nCo z toho ale neplyne, je zdvojnásobení výsledku. Úbytek hmotnosti u kombinace byl vyšší než u kterékoli látky samotné, ale ne o tolik, kolik se čekalo, a nad tirzepatidem se převahu prokázat nepodařilo.",
+    "en": "The body governs satiety by more than one route. GLP-1 is a gut hormone released after a meal, telling the brain food has arrived. Amylin is a different hormone, released from the pancreas together with insulin, acting on other circuits in the brainstem.\n\nSemaglutide mimics the first, cagrilintide the second. Both substances slow gastric emptying and both dampen appetite, but through different receptors.\n\nThat is why this combination has a firmer rationale than most mixtures in the catalogue. These are not two hands on one lever but two separate routes, and in clinical trials their effects genuinely added up.\n\nWhat does not follow is a doubling of the result. Weight loss with the combination was greater than with either substance alone, but not by as much as expected, and superiority over tirzepatide could not be demonstrated."
+  },
+  "mechanismSimple": {
+    "cs": "Spojuje dva různé hormony sytosti v jedné injekci jednou týdně. V rozsáhlých studiích ubyla účastníkům zhruba pětina hmotnosti, což je mezi léky na hubnutí nejvyšší pásmo. Registrovaný ale zatím není a to, co se prodává na šedém trhu, není totéž co přípravek ze studie.",
+    "en": "It combines two different satiety hormones in one weekly injection. In large trials participants lost roughly a fifth of their body weight, which is the top band among weight-loss drugs. But it is not yet approved, and what is sold on the grey market is not the same as the trial product."
+  },
+  "claimedUses": [
+    {
+      "cs": "Úbytek hmotnosti u obezity",
+      "en": "Weight loss in obesity"
+    },
+    {
+      "cs": "Léčba cukrovky 2. typu",
+      "en": "Treatment of type 2 diabetes"
+    },
+    {
+      "cs": "Silnější účinek než samotný semaglutid",
+      "en": "A stronger effect than semaglutide alone"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Průměrný úbytek kolem dvaceti procent hmotnosti po 68 týdnech u lidí bez cukrovky",
+      "en": "A mean weight loss of about twenty percent after 68 weeks in people without diabetes"
+    },
+    {
+      "cs": "Zlepšení krevního tlaku, obvodu pasu, tuků v krvi a zpracování cukru",
+      "en": "Improvement in blood pressure, waist circumference, blood lipids and glucose handling"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Je to nejsilnější lék na hubnutí, jaký existuje.",
+        "en": "It is the strongest weight-loss drug there is."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Naměřená čísla patří ke špičce. Průměrný úbytek kolem dvaceti procent a necelá čtvrtina účastníků nad třiceti procenty je víc, než co dokázal semaglutid samotný.\n\nJenže v přímém srovnání s tirzepatidem studie hlavní cíl nesplnila. Prokázat, že je kombinace lepší, se tedy nepodařilo.\n\nA je tu ještě jedna okolnost, která se v nadšených textech vytrácí. Trh čekal pětadvacet procent a dostal o něco míň, což vedlo k propadu akcií firmy. Je to dobrá připomínka toho, že očekávání a výsledek jsou dvě různé věci, a to i u léku, který funguje.",
+        "en": "The measured figures are top-tier. A mean loss of about twenty percent, with just under a quarter of participants above thirty percent, is more than semaglutide alone achieved.\n\nBut in a head-to-head comparison with tirzepatide the trial missed its primary endpoint. Demonstrating that the combination is better therefore failed.\n\nAnd one more circumstance gets lost in enthusiastic write-ups. The market expected twenty-five percent and got somewhat less, which sent the company's shares down. It is a good reminder that expectation and result are two different things, even for a drug that works."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Můžu si kagrilintid a semaglutid smíchat sám, je to totéž.",
+        "en": "I can mix cagrilintide and semaglutide myself, it is the same thing."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Není. Ve studiích se používal hotový přípravek s přesně odměřenými dávkami obou látek, vyrobený za podmínek, které domácí příprava nemá jak splnit.\n\nRozdíl není teoretický a je v číslech. Obě látky se dávkují v desetinách miligramu a titrují se po týdnech. Domácí ředění dvou prášků znamená dvě příležitosti k řádové chybě, k tomu neznámý obsah obou vialek a nulovou možnost ověřit poměr.\n\nA je tu praktická past navíc. U kombinace se zvyšují dávky obou složek postupně a nezávisle. Ve směsi s pevným poměrem to nejde a při domácím míchání dvou prášků se snadno stane, že člověk zvýší obojí najednou.",
+        "en": "It is not. The trials used a finished product with precisely measured doses of both substances, made under conditions home preparation cannot meet.\n\nThe difference is not theoretical and it is in the numbers. Both substances are dosed in tenths of a milligram and titrated over weeks. Reconstituting two powders at home means two chances of an order-of-magnitude error, plus unknown content in both vials and no way to verify the ratio.\n\nAnd there is a further practical trap. With the combination, the doses of both components are raised gradually and independently. In a fixed-ratio mixture that is impossible, and when mixing two powders at home it is easy to raise both at once."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Prošlo to studiemi třetí fáze, takže je to schválené.",
+        "en": "It has been through phase 3 trials, so it is approved."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Dokončené studie třetí fáze nejsou totéž co registrace. Mezi nimi stojí posouzení lékovou agenturou, které trvá měsíce až roky a nemusí dopadnout kladně.\n\nU téhle kombinace registrace zatím není nikde na světě. Prakticky to znamená, že neexistuje lékárenský přípravek, u kterého by kdokoli ručil za obsah a čistotu.\n\nJe to rozdíl, který u ostatních položek v katalogu bývá menší, protože u nich obvykle nejsou ani ty studie. Tady jsou skvělá data a chybí jen ta poslední část cesty.",
+        "en": "Completed phase 3 trials are not the same as approval. Between them stands a regulatory assessment that takes months to years and need not end favourably.\n\nFor this combination there is as yet no approval anywhere in the world. Practically, that means no pharmacy product exists for which anyone vouches for content and purity.\n\nIt is a difference that tends to be smaller for other entries in this catalogue, because they usually lack even the trials. Here the data are excellent and only the last part of the road is missing."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "human_trials",
+    "route": [
+      "subcutaneous"
+    ],
+    "unit": "mg",
+    "startingDose": "ve studiích se začínalo na 0,25 mg každé složky týdně",
+    "maintenanceDose": "cílová dávka ve studiích byla 2,4 mg každé složky jednou týdně",
+    "maxReported": "2,4 mg každé složky týdně, tedy dávka použitá ve studiích třetí fáze",
+    "titrationSchedule": "dávka se zvyšovala po čtyřech týdnech, obvykle přes 0,5 mg, 1 mg a 1,7 mg až na 2,4 mg",
+    "frequency": "jednou týdně",
+    "timing": {
+      "cs": "Podává se jednou týdně, ve stejný den. Denní doba význam nemá, protože obě látky vydrží v těle týden.",
+      "en": "Given once weekly, on the same day. The time of day does not matter, because both substances last a week in the body."
+    },
+    "notes": {
+      "cs": "Uvedená čísla pocházejí z klinických studií, ne z komunitní praxe, a to je v tomhle katalogu vzácnost.\n\nPodstatné je, jak se k cílové dávce dojde. Titrace po čtyřech týdnech není opatrnictví: hladina se u látek s týdenním poločasem ustaluje pomalu a zvyšování dávky dřív, než se ustálí, je nejčastější chyba i u samotného semaglutidu.\n\nJak se to dělá mimo lékárnu: obě látky se prodávají jako prášek ve vialkách a obě se dávkují v desetinách miligramu. Vialka 5 mg naředěná 2 ml bakteriostatické vody dá 2,5 mg/ml, tedy 0,25 mg na jeden dílek inzulinové stříkačky U-100. Chyba v objemu vody znamená u obou látek řádový rozdíl v dávce.\n\nA jedna věc je důležitější než všechna čísla: v lékárně tenhle přípravek zatím koupit nejde, protože registraci nemá.",
+      "en": "The figures above come from clinical trials, not community practice, which is rare in this catalogue.\n\nWhat matters is how the target dose is reached. Titration every four weeks is not caution: with substances having a weekly half-life the level settles slowly, and raising the dose before it settles is the most common mistake even with semaglutide alone.\n\nHow it is done outside a pharmacy: both substances are sold as powder in vials and both are dosed in tenths of a milligram. A 5 mg vial reconstituted with 2 ml of bacteriostatic water gives 2.5 mg/ml, so 0.25 mg is one unit on a U-100 insulin syringe. An error in water volume means an order-of-magnitude difference in dose for both substances.\n\nAnd one thing matters more than any number: this product cannot yet be bought in a pharmacy, because it holds no approval."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "ve studiích 68 týdnů souvislého podávání",
+    "washout": "neuplatňuje se",
+    "notes": {
+      "cs": "Kúry a pauzy sem nepatří. U léků na obezitu jde o dlouhodobou léčbu a ve studiích se podávalo souvisle po celých 68 týdnů.\n\nPo vysazení se hmotnost u téhle skupiny látek z velké části vrací, což je doloženo opakovaně u semaglutidu i tirzepatidu. U kombinace zatím data po vysazení chybějí, ale není důvod čekat něco jiného.\n\nTo je zároveň odpověď na otázku, kterou si lidé kladou nejčastěji: nejde o kúru, po které se něco natrvalo změní.",
+      "en": "Cycles and breaks do not apply here. Obesity drugs are long-term treatment and the trials dosed continuously for the full 68 weeks.\n\nAfter stopping, weight largely returns with this class, which is repeatedly documented for semaglutide and tirzepatide. For the combination, post-discontinuation data are still missing, but there is no reason to expect anything different.\n\nThat is also the answer to the question people ask most often: this is not a course after which something changes permanently."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      5,
+      10
+    ],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce, chráněný před světlem.",
+      "en": "Powder refrigerated, protected from light."
+    },
+    "storageReconstituted": {
+      "cs": "Po naředění v chladničce, netřepat. Data o stabilitě naředěného roztoku pro tuhle kombinaci publikována nejsou, proto zde není uveden počet dnů.",
+      "en": "Refrigerated after reconstitution, do not shake. No stability data for the reconstituted solution of this combination are published, so no number of days is given here."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Tahle část se týká výhradně zboží ze šedého trhu. Přípravek ze studií se neředí, je to hotový roztok v peru.\n\nPři domácím ředění platí obvyklá pravidla: voda se nechá stékat po stěně vialky, ne stříkat do prášku, a vialka se převaluje mezi prsty, netřepe. Roztok má být čirý.\n\nU téhle kombinace je ale hlavní riziko jinde než u ostatních peptidů. Odměřují se dvě látky, obě v desetinách miligramu, a chyba v přepočtu se projeví u obou najednou. Nejčastějším zdrojem předávkování u téhle skupiny není špatný odhad potřeby, ale špatný převod čísel.\n\nA protože obě látky zůstávají v těle týdny, chyba se nedá odčinit tím, že se další dávka vynechá.",
+      "en": "This section concerns grey-market goods only. The trial product is not reconstituted; it is a ready solution in a pen.\n\nFor home reconstitution the usual rules apply: the water is let run down the vial wall rather than squirted onto the powder, and the vial is rolled between the fingers, not shaken. The solution should be clear.\n\nBut with this combination the main risk lies elsewhere than with other peptides. Two substances are being measured, both in tenths of a milligram, and a conversion error affects both at once. The most common source of overdose in this class is not misjudging the need but miscalculating the numbers.\n\nAnd because both substances stay in the body for weeks, an error cannot be undone by skipping the next dose."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [
+      {
+        "cs": "Nevolnost",
+        "en": "Nausea"
+      },
+      {
+        "cs": "Zácpa nebo průjem",
+        "en": "Constipation or diarrhoea"
+      }
+    ],
+    "common": [
+      {
+        "cs": "Zvracení",
+        "en": "Vomiting"
+      },
+      {
+        "cs": "Bolest břicha a nadýmání",
+        "en": "Abdominal pain and bloating"
+      },
+      {
+        "cs": "Snížená chuť k jídlu až odpor k jídlu",
+        "en": "Reduced appetite, even aversion to food"
+      },
+      {
+        "cs": "Únava",
+        "en": "Fatigue"
+      },
+      {
+        "cs": "Reakce v místě vpichu",
+        "en": "Injection site reaction"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Žlučové kameny při rychlém hubnutí",
+        "en": "Gallstones with rapid weight loss"
+      },
+      {
+        "cs": "Odvodnění při vytrvalém zvracení",
+        "en": "Dehydration with persistent vomiting"
+      },
+      {
+        "cs": "Zvýšená tepová frekvence",
+        "en": "Increased heart rate"
+      }
+    ],
+    "serious": [
+      {
+        "cs": "Zánět slinivky břišní, vzácný, ale popsaný",
+        "en": "Pancreatitis, rare but documented"
+      },
+      {
+        "cs": "Těžké odvodnění s postižením ledvin",
+        "en": "Severe dehydration with kidney injury"
+      }
+    ],
+    "frequencyDataSource": "clinical_trials",
+    "onsetTiming": {
+      "cs": "Trávicí obtíže se objevují nejvýrazněji po zvýšení dávky a během několika týdnů obvykle slábnou. Právě proto se dávka zvyšuje postupně.",
+      "en": "Digestive complaints are most pronounced after a dose increase and usually ease over several weeks. That is precisely why the dose is raised gradually."
+    },
+    "reversibility": {
+      "cs": "Trávicí obtíže po vysazení odezní, ale pomalu, protože obě látky se z těla ztrácejí týdny. Následky odvodnění nebo zánětu slinivky vratné být nemusí.",
+      "en": "Digestive complaints resolve after stopping, but slowly, because both substances take weeks to clear. Consequences of dehydration or pancreatitis may not be reversible."
+    },
+    "note": {
+      "cs": "Frekvence pocházejí z randomizovaných studií třetí fáze na tisících účastníků. To je v tomhle katalogu jeden z nejlepších zdrojů, jaké existují.\n\nPlatí ale pro přípravek použitý ve studiích a pro postupné zvyšování dávky pod dohledem. Na dva prášky ze šedého trhu odměřované doma se nevztahují.\n\nZa zmínku stojí jedna věc, která z čísel vyplývá. Trávicí obtíže byly u kombinace výraznější než u samotného semaglutidu a část účastníků kvůli nim léčbu ukončila. Vyšší účinnost tedy není zadarmo.",
+      "en": "The frequencies come from randomised phase 3 trials in thousands of participants. That is one of the best sources in this catalogue.\n\nBut they apply to the product used in the trials and to gradual dose escalation under supervision. They do not apply to two grey-market powders measured out at home.\n\nOne thing worth noting emerges from the numbers. Digestive complaints were more pronounced with the combination than with semaglutide alone, and some participants stopped treatment because of them. Greater efficacy is therefore not free."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Medulární karcinom štítné žlázy v osobní nebo rodinné anamnéze",
+        "en": "Personal or family history of medullary thyroid carcinoma"
+      },
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Zánět slinivky břišní v anamnéze",
+        "en": "History of pancreatitis"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Onemocnění žlučníku",
+        "en": "Gallbladder disease"
+      },
+      {
+        "cs": "Závažné onemocnění ledvin",
+        "en": "Severe kidney disease"
+      },
+      {
+        "cs": "Poruchy příjmu potravy v anamnéze",
+        "en": "History of an eating disorder"
+      },
+      {
+        "cs": "Zpomalené vyprazdňování žaludku z jiné příčiny",
+        "en": "Delayed gastric emptying from another cause"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Rychlý úbytek hmotnosti v těhotenství není namístě a data k oběma složkám chybějí. Kvůli týdennímu poločasu je namístě podávání ukončit s předstihem před plánovaným otěhotněním.",
+          "en": "Rapid weight loss in pregnancy is not appropriate and data for both components are missing. Because of the weekly half-life, dosing should be stopped well before a planned pregnancy."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Starší lidé s ubývající svalovou hmotou",
+          "en": "Older people with declining muscle mass"
+        },
+        "concern": {
+          "cs": "Ztráta svalové hmoty a nedostatečný příjem bílkovin mají ve vyšším věku vážnější důsledky: křehkost a pády. Čím větší úbytek hmotnosti, tím větší pozornost si to zaslouží.",
+          "en": "Muscle loss and inadequate protein intake have graver consequences at an older age: frailty and falls. The greater the weight loss, the more attention this deserves."
+        },
+        "severity": "caution"
+      },
+      {
+        "population": {
+          "cs": "Lidé s normální hmotností",
+          "en": "People of normal weight"
+        },
+        "concern": {
+          "cs": "Studie probíhaly u lidí s obezitou nebo nadváhou a alespoň jedním přidruženým onemocněním. Na užívání u člověka s normální hmotností se nevztahují a přínos tam doložený není.",
+          "en": "The trials were in people with obesity or overweight and at least one related condition. They do not apply to use by someone of normal weight, and no benefit is documented there."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Léky, u kterých záleží na rychlosti vstřebání",
+        "description": {
+          "cs": "Obě složky zpomalují vyprazdňování žaludku, takže se účinky sčítají. U léků, kde na hladině přesně záleží, například u hormonů štítné žlázy nebo léků proti srážení krve, to může znamenat rozdíl.",
+          "en": "Both components slow gastric emptying, so the effects add up. For medicines where the level matters precisely, such as thyroid hormones or anticoagulants, that can make a difference."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Inzulin a léky zvyšující jeho výdej",
+        "description": {
+          "cs": "Riziko nízkého cukru stoupá a dávky bývá potřeba upravit. U cukrovky patří tahle úprava do rukou lékaře.",
+          "en": "The risk of low blood sugar rises and doses often need adjusting. In diabetes that adjustment belongs with a doctor."
+        },
+        "severity": "high",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Další látky ze skupiny GLP-1",
+        "description": {
+          "cs": "Semaglutid je už jednou ze složek. Přidávat další látku téže skupiny znamená zdvojnásobit dávku jednoho mechanismu, ne přidat nový.",
+          "en": "Semaglutide is already one of the components. Adding another substance from the same class means doubling the dose of one mechanism, not adding a new one."
+        },
+        "severity": "high",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Silná bolest břicha vystřelující do zad, tedy možný zánět slinivky",
+        "en": "Severe abdominal pain radiating to the back, meaning possible pancreatitis"
+      },
+      {
+        "cs": "Vytrvalé zvracení nebo neschopnost pít",
+        "en": "Persistent vomiting or inability to drink"
+      },
+      {
+        "cs": "Výrazně snížené močení nebo závrať při postavení",
+        "en": "Markedly reduced urination or dizziness on standing"
+      },
+      {
+        "cs": "Bolest v pravém podžebří po jídle, tedy možné potíže se žlučníkem",
+        "en": "Pain in the right upper abdomen after eating, meaning possible gallbladder trouble"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Hmotnost a obvod pasu, protože to jsou hodnoty, kvůli kterým se léčba vede",
+        "en": "Weight and waist circumference, because those are the values the treatment is run for"
+      },
+      {
+        "cs": "Příjem bílkovin a silový trénink, aby úbytek nešel na úkor svalu",
+        "en": "Protein intake and resistance training, so the loss does not come at the expense of muscle"
+      },
+      {
+        "cs": "Glykemie u lidí s cukrovkou nebo prediabetem",
+        "en": "Blood glucose in people with diabetes or prediabetes"
+      },
+      {
+        "cs": "Krevní tlak a tepová frekvence",
+        "en": "Blood pressure and heart rate"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "semaglutid",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Semaglutid už je jednou ze složek. Přidávat ho zvlášť znamená zvýšit dávku jednoho ze dvou mechanismů, ne přidat nový.\n\nV praxi se to stává při přechodu ze semaglutidu na kombinaci, kdy člověk dojíždí zbytek balení. Vzhledem k týdennímu poločasu obou látek to znamená překryv, při kterém se dávky sčítají po několik týdnů.\n\nDůsledkem bývá výrazné zhoršení trávicích obtíží, protože právě ty rostou s dávkou.",
+        "en": "Semaglutide is already one of the components. Adding it separately means raising the dose of one of the two mechanisms, not adding a new one.\n\nIn practice this happens when switching from semaglutide to the combination while using up the rest of a package. Given both substances' weekly half-life, that means an overlap in which doses add up for several weeks.\n\nThe consequence tends to be a marked worsening of digestive complaints, because those rise with dose."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Sečtená dávka jedné složky po dobu několika týdnů",
+          "en": "A summed dose of one component over several weeks"
+        },
+        {
+          "cs": "Výraznější nevolnost, zvracení a riziko odvodnění",
+          "en": "More pronounced nausea, vomiting and risk of dehydration"
+        }
+      ]
+    },
+    {
+      "partnerId": "kagrilintid",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Kagrilintid je druhá ze složek a platí totéž co u semaglutidu. Přidávat ho zvlášť znamená zvýšit dávku jednoho mechanismu.\n\nU domácího míchání dvou prášků se navíc stírá hranice mezi kombinací a jednotlivými látkami. Kdo si obě látky odměřuje sám, měl by vědět, že cílová dávka ve studiích byla 2,4 mg každé z nich, ne dohromady.",
+        "en": "Cagrilintide is the second component and the same applies as for semaglutide. Adding it separately means raising the dose of one mechanism.\n\nWith home mixing of two powders the line between the combination and the individual substances also blurs. Anyone measuring both substances themselves should know that the target dose in the trials was 2.4 mg of each, not of the two together."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Sečtená dávka amylinové složky",
+          "en": "A summed dose of the amylin component"
+        },
+        {
+          "cs": "Zvýraznění trávicích obtíží, které jsou u téhle složky výrazné",
+          "en": "Amplification of the digestive complaints this component is prone to"
+        }
+      ]
+    },
+    {
+      "partnerId": "tirzepatid",
+      "relationship": "avoid",
+      "rationale": {
+        "cs": "Obě možnosti míří na tytéž okruhy sytosti a částečně na tytéž receptory. Kombinace tedy nepřidává mechanismus, jen zvyšuje dávku téhož působení.\n\nTrávicí obtíže jsou u obou přípravků hlavním důvodem, proč lidé léčbu ukončují, a při současném podávání se sčítají. Roste i riziko odvodnění a s ním spojeného postižení ledvin.\n\nV klinických studiích se obojí nikdy nepodávalo současně a žádný postup, který by to odůvodňoval, neexistuje.",
+        "en": "Both options target the same satiety circuits and partly the same receptors. The combination therefore adds no mechanism, only more of the same action.\n\nDigestive complaints are the main reason people stop either treatment, and given together they add up. The risk of dehydration and associated kidney injury rises too.\n\nIn clinical trials the two were never given together and no protocol justifying it exists."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Sečtené trávicí obtíže s rizikem odvodnění a postižení ledvin",
+          "en": "Summed digestive complaints with a risk of dehydration and kidney injury"
+        },
+        {
+          "cs": "Vyšší riziko zánětu slinivky",
+          "en": "A higher risk of pancreatitis"
+        },
+        {
+          "cs": "Rychlejší úbytek hmotnosti, než jaký lze doprovodit dostatečným příjmem bílkovin",
+          "en": "Faster weight loss than can be accompanied by adequate protein intake"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "investigational",
+    "detail": {
+      "cs": "Přípravek zatím nemá registraci nikde na světě a je ve stavu posuzování lékovými agenturami.\n\nJednotlivé složky mají různý stav: semaglutid je registrovaný lék dostupný na předpis, kagrilintid je zkoumaná látka bez registrace.\n\nZ toho plyne praktický důsledek. Kombinaci si dnes nelze legálně opatřit v podobě, ve které byla zkoušena. Co se prodává pod jejím názvem, jsou dva prášky ze šedého trhu.",
+      "en": "The product holds no approval anywhere in the world and is under regulatory review.\n\nThe individual components differ in status: semaglutide is a registered prescription medicine, cagrilintide is an investigational substance without approval.\n\nA practical consequence follows. The combination cannot today be legally obtained in the form in which it was tested. What is sold under its name is two grey-market powders."
+    },
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není kombinace registrovaná a prodej k humánnímu použití je nezákonný.\n\nSemaglutid samotný registrovaný je a dostupný na lékařský předpis. Kdo hledá léčbu obezity s doloženým účinkem, má tedy legální cestu, jen ne k téhle konkrétní kombinaci.",
+      "en": "The combination is not registered in Czechia or the European Union and sale for human use is unlawful.\n\nSemaglutide alone is registered and available on prescription. Anyone looking for obesity treatment with a documented effect therefore has a legal route, just not to this particular combination."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 300,
+    "glyph": "metabolic"
+  },
+  "sources": [
+    {
+      "title": "Coadministered cagrilintide and semaglutide in adults with overweight or obesity",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2502081",
+      "type": "pubmed"
+    },
+    {
+      "title": "Cagrilintide-semaglutide in adults with overweight or obesity and type 2 diabetes",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40544432/",
+      "type": "pubmed"
+    },
+    {
+      "title": "Tisková zpráva k výsledkům studie třetí fáze a k dalšímu postupu registrace",
+      "url": "https://www.prnewswire.com/news-releases/cagrisema-2-4-mg--2-4-mg-demonstrated-22-7-mean-weight-reduction-in-adults-with-overweight-or-obesity-in-redefine-1--published-in-nejm-302487770.html",
+      "type": "other"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

@@ -1,0 +1,411 @@
+{
+  "id": "snap-8",
+  "name": "SNAP-8",
+  "aliases": [
+    "acetyl octapeptide-3",
+    "acetyl oktapeptid-3",
+    "acetyl glutamyl heptapeptide-1"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "cosmetic_peptide",
+  "classNote": {
+    "cs": "Kosmetický peptid o osmi aminokyselinách, prodloužená verze argirelinu. Ten má šest aminokyselin, SNAP-8 osm.\n\nOba napodobují začátek bílkoviny SNAP-25, tedy jedné ze součástí mechanismu, kterým nerv vydává povel ke stahu svalu. Odtud pochází přezdívka botox v krému.\n\nJe to složka kosmetiky, ne lék. Prodává se jako roztok, který se přidává do krémů a sér, obvykle v koncentraci do deseti procent.",
+    "en": "A cosmetic peptide of eight amino acids, an extended version of argireline. Argireline has six amino acids, SNAP-8 has eight.\n\nBoth mimic the start of the protein SNAP-25, one component of the machinery by which a nerve tells a muscle to contract. Hence the nickname botox in a cream.\n\nIt is a cosmetic ingredient, not a medicine. It is sold as a solution added to creams and serums, usually at up to ten percent."
+  },
+  "aminoAcidCount": 8,
+  "categories": [
+    "cosmetic"
+  ],
+  "primaryCategory": "cosmetic",
+  "history": {
+    "discoveredYear": 2005,
+    "originalPurpose": {
+      "cs": "Vznikl jako pokus vylepšit argirelin, tedy starší kosmetický peptid ze stejné rodiny. Myšlenka byla prostá: prodloužit řetězec o dvě aminokyseliny a přiblížit ho tím víc původní bílkovině, kterou napodobuje.\n\nZáměr nebyl léčebný. Šlo o složku do krémů, která by zmírnila mimické vrásky bez injekce.",
+      "en": "It arose as an attempt to improve argireline, an older cosmetic peptide from the same family. The idea was simple: lengthen the chain by two amino acids and thereby bring it closer to the original protein it mimics.\n\nThe intent was not therapeutic. It was an ingredient for creams that would soften expression lines without an injection."
+    },
+    "milestones": [
+      {
+        "year": 2001,
+        "event": {
+          "cs": "Uveden argirelin, první kosmetický peptid prodávaný s odkazem na mechanismus botulotoxinu. Otevírá celou kategorii přípravků.",
+          "en": "Argireline is introduced, the first cosmetic peptide sold with reference to the mechanism of botulinum toxin. It opens up a whole category of products."
+        }
+      },
+      {
+        "year": 2005,
+        "event": {
+          "cs": "Na trh přichází SNAP-8 jako jeho prodloužená verze. Výrobce uvádí studii, ve které se hloubka vrásek zmenšila zhruba o dvě třetiny.",
+          "en": "SNAP-8 reaches the market as its extended version. The manufacturer reports a study in which wrinkle depth decreased by roughly two thirds."
+        }
+      },
+      {
+        "year": 2015,
+        "event": {
+          "cs": "Peptidy tohoto typu se stávají běžnou složkou sér a krémů po celém světě. Nezávislé studie ale nepřibývají a hodnocení se dodnes opírá hlavně o práce výrobců.",
+          "en": "Peptides of this type become a common ingredient in serums and creams worldwide. Independent studies do not accumulate, however, and assessment still rests mainly on manufacturers' work."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Běžná a legální kosmetická složka. V seznamech složek vystupuje pod názvem acetyl octapeptide-3 a najdete ji v sérech proti mimickým vráskám.\n\nCo se změnilo v posledních letech, je způsob prodeje. Kromě hotové kosmetiky se peptid nabízí i jako prášek nebo koncentrovaný roztok pro domácí míchání krémů. A objevuje se i tam, kam nepatří: v nabídkách určených k injekčnímu podání.",
+      "en": "A common and legal cosmetic ingredient. It appears in ingredient lists as acetyl octapeptide-3 and is found in serums for expression lines.\n\nWhat has changed in recent years is how it is sold. Besides finished cosmetics, the peptide is offered as powder or concentrated solution for mixing creams at home. And it appears where it does not belong: in listings intended for injection."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeSource": "unknown",
+    "halfLifeNote": {
+      "cs": "U kosmetického peptidu je otázka poločasu podružná a data k němu nejsou. Podstatnější je něco jiného: kolik látky se vůbec dostane pod povrch kůže.\n\nA právě tady je slabé místo. SNAP-8 je poměrně velká a ve vodě dobře rozpustná molekula, tedy přesně ten typ látky, který se přes rohovou vrstvu kůže dostává špatně. Rohová vrstva propouští hlavně malé a tukům podobné molekuly.\n\nAby peptid ovlivnil mimický sval, musel by projít celou kůží až k nervovým zakončením pod ní. Publikované doklady, že se to děje v množství, které by mělo význam, chybějí.",
+      "en": "For a cosmetic peptide the question of half-life is secondary and no data exist. What matters more is something else: how much of the substance gets below the skin surface at all.\n\nAnd that is the weak point. SNAP-8 is a fairly large, water-soluble molecule, exactly the type that passes poorly through the stratum corneum. That layer mainly lets through small, fat-like molecules.\n\nFor the peptide to affect a facial muscle it would have to cross the whole skin down to the nerve endings beneath it. Published evidence that this happens in a meaningful amount is missing."
+    },
+    "oralBioavailability": {
+      "cs": "Nevztahuje se. Látka je určená k nanášení na kůži, ne k užívání ústy.",
+      "en": "Not applicable. The substance is meant for application to the skin, not for oral use."
+    }
+  },
+  "evidence": {
+    "grade": "C",
+    "summary": {
+      "cs": "Data existují, ale skoro všechna pocházejí od výrobců a od dodavatelů surovin.\n\nCo doloženo je: v laboratoři peptid skutečně zasahuje do mechanismu, kterým se uvolňuje přenašeč mezi nervem a svalem. Studie výrobce popisuje po několika týdnech používání zmenšení hloubky vrásek zhruba o dvě třetiny.\n\nV čem je potíž: takové studie bývají malé, krátké, bez nezávislého hodnocení a jejich zadavatel má na výsledku zájem. Nezávislé práce publikované v recenzovaných časopisech jsou u téhle skupiny peptidů vzácné.\n\nCo doloženo není: že se peptid z krému dostane až k nervovým zakončením pod kůží. Bez toho zůstává mechanismus popsaný v laboratoři a účinek popsaný v reklamě dvě oddělené věci.\n\nStupeň C tedy patří kvalitě dostupných humánních dat, ne síle účinku.",
+      "en": "Data exist, but almost all of it comes from manufacturers and raw material suppliers.\n\nWhat is documented: in the laboratory the peptide does interfere with the mechanism releasing the messenger between nerve and muscle. A manufacturer study describes wrinkle depth decreasing by roughly two thirds after several weeks of use.\n\nWhere the problem lies: such studies tend to be small, short, without independent assessment, and their sponsor has an interest in the result. Independent work published in peer-reviewed journals is rare for this group of peptides.\n\nWhat is not documented: that the peptide from a cream reaches the nerve endings beneath the skin. Without that, the mechanism described in the laboratory and the effect described in advertising remain two separate things.\n\nGrade C therefore reflects the quality of the available human data, not the size of the effect."
+    },
+    "humanTrialCount": 2,
+    "findings": [
+      {
+        "claim": {
+          "cs": "Ve studii výrobce se po několika týdnech používání zmenšila hloubka vrásek v okolí očí zhruba o dvě třetiny.",
+          "en": "In a manufacturer study, wrinkle depth around the eyes decreased by roughly two thirds after several weeks of use."
+        },
+        "species": "human",
+        "studyType": "open_label",
+        "outcome": "positive",
+        "citation": "Studie dodavatele suroviny, malý soubor dobrovolnic."
+      },
+      {
+        "claim": {
+          "cs": "V laboratorních pokusech peptid zasahuje do tvorby komplexu, který zajišťuje uvolnění přenašeče mezi nervem a svalem.",
+          "en": "In laboratory experiments the peptide interferes with formation of the complex that releases the messenger between nerve and muscle."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "positive",
+        "citation": "Práce o působení peptidů odvozených od SNAP-25."
+      }
+    ],
+    "replicationStatus": "not_replicated"
+  },
+  "risk": {
+    "tier": "R1",
+    "reasons": [
+      {
+        "cs": "Jde o běžnou kosmetickou složku s dlouhou historií používání a s příznivým bezpečnostním profilem při nanášení na kůži.",
+        "en": "It is a common cosmetic ingredient with a long history of use and a favourable safety profile when applied to the skin."
+      },
+      {
+        "cs": "Kosmetika v Evropské unii podléhá pravidlům pro bezpečnost složek, byť ne dokládání účinnosti.",
+        "en": "Cosmetics in the European Union are subject to rules on ingredient safety, though not on demonstrating efficacy."
+      },
+      {
+        "cs": "Riziko není v látce samotné, ale v tom, jak se prodává. Suroviny pro domácí míchání a nabídky k injekčnímu podání jsou jiná situace než hotový krém.",
+        "en": "The risk lies not in the substance itself but in how it is sold. Raw material for home mixing and offerings for injection are a different situation from a finished cream."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "U nanášení na kůži nejsou popsané. U injekčního podání kosmetické suroviny nejsou hlášení sbírána vůbec.",
+        "en": "None described for application to the skin. For injection of a cosmetic raw material, no reports are collected at all."
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Pokud by se peptid v účinném množství dostal až k nervovým zakončením, znamenalo by to zásah do přenosu mezi nervem a svalem. Doklad, že se to děje, chybí, ale jako obava to platí právě pro nabídky k injekčnímu podání.",
+        "en": "If the peptide reached nerve endings in an effective amount, it would mean interfering with transmission between nerve and muscle. Evidence that this happens is missing, but as a concern it applies precisely to offerings for injection."
+      },
+      {
+        "cs": "Kosmetická surovina není určená k podání pod kůži. Nesplňuje požadavky na sterilitu ani na čistotu, které platí pro injekční přípravky.",
+        "en": "A cosmetic raw material is not intended for administration under the skin. It meets neither the sterility nor the purity requirements that apply to injectable products."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Když nerv dá svalu povel ke stahu, uvolní se na jeho konci přenašeč acetylcholin. Aby k tomu došlo, musí se poskládat komplex několika bílkovin, mezi nimi SNAP-25.\n\nBotulotoxin tenhle mechanismus vypíná tím, že SNAP-25 rozštěpí. Účinek je proto silný a trvá měsíce.\n\nSNAP-8 nedělá nic takového. Napodobuje jen začátek téže bílkoviny a v laboratoři může skládání komplexu ztížit tím, že do něj vstoupí jako nefunkční díl. Je to konkurence, ne rozštěpení, a účinek je tedy nesrovnatelně slabší a dočasný.\n\nA je tu ještě jeden rozdíl, který se v reklamách nezmiňuje. Botulotoxin se podává injekčně přímo do svalu. Peptid v krému by musel projít kůží celou cestu k nervovým zakončením, a právě tenhle krok doložený není.",
+    "en": "When a nerve tells a muscle to contract, the messenger acetylcholine is released at its end. For that to happen, a complex of several proteins must assemble, among them SNAP-25.\n\nBotulinum toxin switches this off by cleaving SNAP-25. The effect is therefore strong and lasts months.\n\nSNAP-8 does nothing of the sort. It mimics only the start of the same protein and in the laboratory can hinder assembly of the complex by entering it as a non-functional part. That is competition, not cleavage, and the effect is therefore incomparably weaker and temporary.\n\nAnd there is one more difference the advertising does not mention. Botulinum toxin is injected directly into the muscle. A peptide in a cream would have to cross the whole skin to reach nerve endings, and that step is not documented."
+  },
+  "mechanismSimple": {
+    "cs": "Je to kosmetický peptid, který napodobuje kousek bílkoviny zapojené do povelu nervu svalu. V laboratoři ten povel oslabuje, proto se prodává jako botox v krému. Jestli se z krému dostane až tam, kde by musel působit, doloženo není.",
+    "en": "It is a cosmetic peptide mimicking a piece of the protein involved in a nerve's command to a muscle. In the laboratory it weakens that command, which is why it is sold as botox in a cream. Whether it gets from the cream to where it would have to act is not documented."
+  },
+  "claimedUses": [
+    {
+      "cs": "Zmírnění mimických vrásek",
+      "en": "Softening of expression lines"
+    },
+    {
+      "cs": "Alternativa botulotoxinu bez injekce",
+      "en": "An alternative to botulinum toxin without an injection"
+    },
+    {
+      "cs": "Vyhlazení oblasti kolem očí a čela",
+      "en": "Smoothing of the eye area and forehead"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "V laboratoři zásah do skládání komplexu uvolňujícího přenašeč",
+      "en": "Interference with assembly of the messenger-releasing complex in the laboratory"
+    },
+    {
+      "cs": "Ve studiích výrobce zmenšení hloubky vrásek při dlouhodobém nanášení",
+      "en": "Reduced wrinkle depth with long-term application in manufacturer studies"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Je to botox v krému, jen bez jehly.",
+        "en": "It is botox in a cream, only without the needle."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Přirovnání sedí jen v tom, že obě látky míří na tentýž mechanismus. Tím podobnost končí.\n\nBotulotoxin bílkovinu SNAP-25 rozštěpí, a to nevratně, takže sval nemá čím povel přenést. Peptid v krému může skládání komplexu nanejvýš ztížit, a to jen tam, kam se dostane.\n\nA tady je jádro věci. Botulotoxin se vpravuje injekcí přímo ke svalu. Peptid se nanáší na povrch kůže a musel by projít celou její tloušťkou. Doklad, že se to děje v množství, které by mělo význam, chybí.\n\nRozdíl v síle účinku je tedy řádový, ne procentní.",
+        "en": "The comparison holds only in that both substances target the same mechanism. There the similarity ends.\n\nBotulinum toxin cleaves the SNAP-25 protein irreversibly, so the muscle has nothing to carry the command. A peptide in a cream can at most hinder assembly of the complex, and only where it reaches.\n\nAnd that is the crux. Botulinum toxin is injected directly at the muscle. The peptide is applied to the skin surface and would have to cross its full thickness. Evidence that this happens in a meaningful amount is missing.\n\nThe difference in effect is therefore one of orders of magnitude, not percentages."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Studie ukázala zmenšení vrásek o 63 procent, to je doložené číslo.",
+        "en": "A study showed a 63 percent reduction in wrinkles, that is a documented figure."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Číslo z nějaké studie skutečně pochází, ale je potřeba vědět, z jaké.\n\nJde o práci dodavatele suroviny, tedy firmy, která peptid prodává. Takové studie bývají malé, krátké, bez kontrolní skupiny se stejným základem krému a bez nezávislého hodnocení.\n\nU kosmetiky je to běžná praxe a není v tom nic nezákonného: kosmetika se na rozdíl od léků neschvaluje podle doložené účinnosti. Jenže pak nelze čísla z takových studií číst jako čísla z klinického hodnocení.\n\nA jedna praktická poznámka. Krémový základ sám o sobě kůži hydratuje a vrásky opticky zmírní. Bez srovnání se stejným krémem bez peptidu se nedá říct, co udělal peptid.",
+        "en": "The figure does come from a study, but it matters which one.\n\nIt is work by the raw material supplier, the company selling the peptide. Such studies tend to be small, short, without a control group using the same cream base, and without independent assessment.\n\nIn cosmetics this is ordinary practice and there is nothing unlawful about it: unlike medicines, cosmetics are not approved on demonstrated efficacy. But then figures from such studies cannot be read as figures from a clinical evaluation.\n\nAnd one practical note. A cream base by itself hydrates the skin and visually softens wrinkles. Without a comparison against the same cream without the peptide, there is no way to say what the peptide did."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Když funguje v krému, injekčně bude fungovat líp.",
+        "en": "If it works in a cream, injecting it will work better."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Tohle je nejnebezpečnější tvrzení u celé skupiny kosmetických peptidů a odpověď je jednoznačná.\n\nSurovina určená do kosmetiky nesplňuje požadavky na sterilitu a čistotu, které platí pro injekční přípravky. Co je v kosmetickém krému nezávadné, protože se to k živým tkáním prakticky nedostane, se při vpravení pod kůži dostane do těla celé.\n\nA v případě SNAP-8 je tu druhá vrstva. Kdyby se peptid opravdu dostal v účinném množství k nervovým zakončením, znamenalo by to zásah do přenosu mezi nervem a svalem. To je přesně ten účinek, kvůli kterému se botulotoxin podává jen jako klinický výkon a s přesnou znalostí anatomie.\n\nZ neškodné kosmetické složky se tak injekcí stává nesledovaný pokus.",
+        "en": "This is the most dangerous claim in the whole cosmetic peptide group, and the answer is clear-cut.\n\nRaw material intended for cosmetics does not meet the sterility and purity requirements that apply to injectables. What is harmless in a cream because it barely reaches living tissue enters the body in full when injected under the skin.\n\nAnd with SNAP-8 there is a second layer. If the peptide really did reach nerve endings in an effective amount, it would mean interfering with transmission between nerve and muscle. That is exactly the effect for which botulinum toxin is given only as a clinical procedure and with precise anatomical knowledge.\n\nAn injection thus turns a harmless cosmetic ingredient into an unmonitored experiment."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "community_practice",
+    "route": [
+      "topical"
+    ],
+    "unit": "mg",
+    "startingDose": "v kosmetice se používají koncentrace do 10 % roztoku peptidu v přípravku",
+    "maintenanceDose": "nanášení jednou až dvakrát denně na místa s mimickými vráskami",
+    "maxReported": "10 % je obvyklá horní hranice v kosmetických přípravcích",
+    "frequency": "denně, dlouhodobě",
+    "timing": {
+      "cs": "Nanáší se na čistou pleť, obvykle ráno a večer. Účinek je popisován jako postupný, s výsledkem po několika týdnech používání.",
+      "en": "Applied to clean skin, usually morning and evening. The effect is described as gradual, with results after several weeks of use."
+    },
+    "notes": {
+      "cs": "Údaje o koncentraci pocházejí z doporučení dodavatelů surovin, ne z klinických studií.\n\nPozor na jednu obvyklou nejasnost. Když se na obalu uvádí deset procent, myslí se tím obvykle deset procent obchodního roztoku, ve kterém je samotného peptidu jen zlomek. Skutečná koncentrace peptidu v přípravku bývá řádově nižší, než si člověk představí.\n\nA jedna věc, která u téhle látky převáží nad dávkováním. Peptid je určený k nanášení na kůži. Injekční podání kosmetické suroviny je mimo jakýkoli rámec, pro který byla vyrobena, a v tomhle katalogu se pro něj žádné dávkování neuvádí.",
+      "en": "The concentration figures come from raw material suppliers' recommendations, not from clinical trials.\n\nWatch one common ambiguity. When a label says ten percent, it usually means ten percent of a commercial solution in which the peptide itself is only a fraction. The actual peptide concentration in the product tends to be an order of magnitude lower than one imagines.\n\nAnd one thing outweighs dosing here. The peptide is meant for application to the skin. Injecting a cosmetic raw material falls outside any framework it was made for, and no dosing for that is given in this catalogue."
+    }
+  },
+  "cycling": {
+    "notes": {
+      "cs": "Kúry a pauzy se u kosmetických peptidů neuplatňují. Používají se dlouhodobě a účinek, pokud nějaký je, závisí na pravidelném nanášení.\n\nCo se popisuje, je návrat do původního stavu po vysazení. To odpovídá mechanismu: nic se natrvalo nemění.",
+      "en": "Cycles and breaks do not apply to cosmetic peptides. They are used long-term and the effect, if any, depends on regular application.\n\nWhat is described is a return to the original state after stopping. That matches the mechanism: nothing is permanently changed."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      50,
+      100
+    ],
+    "diluent": "voda nebo kosmetický základ; pro injekční podání se látka nepoužívá",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce, chráněný před světlem.",
+      "en": "Powder refrigerated, protected from light."
+    },
+    "storageReconstituted": {
+      "cs": "Roztok v chladničce. U domácí přípravy je namístě myslet na konzervaci, protože vodný roztok bez konzervantu je živnou půdou pro bakterie.",
+      "en": "Solution refrigerated. With home preparation, preservation must be considered, because an aqueous solution without a preservative is a breeding ground for bacteria."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Domácí míchání krému s tímhle peptidem je poměrně rozšířené. Peptidy se často prodávají ve větších gramážích právě proto, že se s tím počítá.\n\nDvě věci se přitom podceňují. Za prvé konzervace: krém bez konzervantu se v koupelně kazí a mikrobiální růst v něm je běžný. Za druhé pH a slučitelnost se zbytkem receptury, protože peptid v nevhodném základu ztratí stabilitu.\n\nA za třetí, to nejdůležitější: prášek určený do kosmetiky není určený pod kůži.",
+      "en": "Mixing a cream with this peptide at home is fairly widespread. Peptides are often sold in larger amounts precisely because this is anticipated.\n\nTwo things are underestimated. First, preservation: a cream without a preservative spoils in a bathroom and microbial growth in it is common. Second, pH and compatibility with the rest of the formula, because a peptide in an unsuitable base loses stability.\n\nAnd third, the most important: powder intended for cosmetics is not intended to go under the skin."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [],
+    "uncommon": [
+      {
+        "cs": "Podráždění nebo zarudnutí kůže",
+        "en": "Skin irritation or redness"
+      },
+      {
+        "cs": "Kontaktní alergická reakce",
+        "en": "Contact allergic reaction"
+      }
+    ],
+    "serious": [],
+    "frequencyDataSource": "postmarketing",
+    "onsetTiming": {
+      "cs": "Podráždění se objevuje během prvních dnů používání. Deklarovaný účinek na vrásky se popisuje až po týdnech.",
+      "en": "Irritation appears within the first days of use. The claimed effect on wrinkles is described only after weeks."
+    },
+    "reversibility": {
+      "cs": "Podráždění po vysazení odezní. Vrásky se vracejí do původního stavu, protože se nic natrvalo nemění.",
+      "en": "Irritation resolves after stopping. Wrinkles return to their original state, because nothing is permanently changed."
+    },
+    "note": {
+      "cs": "Údaje pocházejí z běžného kosmetického používání, tedy z hlášení po uvedení na trh. U kosmetiky je to obvyklý zdroj a pro nanášení na kůži je přiměřený.\n\nNa injekční podání se ale nevztahuje vůbec. Tam žádná data nejsou, protože nikdo takové použití nesleduje a látka pro ně není vyrobena.\n\nPrázdný sloupec závažných účinků tedy platí pro krém, ne pro jehlu.",
+      "en": "The data come from ordinary cosmetic use, that is from post-marketing reporting. For cosmetics that is the usual source and it is adequate for application to the skin.\n\nBut it does not apply to injection at all. There are no data there, because nobody monitors such use and the substance is not made for it.\n\nAn empty column of serious effects therefore holds for a cream, not for a needle."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Injekční podání kosmetické suroviny",
+        "en": "Injection of a cosmetic raw material"
+      },
+      {
+        "cs": "Nanášení na porušenou kůži nebo do okolí očí, pokud přípravek k tomu není určen",
+        "en": "Application to broken skin or around the eyes unless the product is intended for it"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Známá alergie na složky přípravku",
+        "en": "Known allergy to the product's ingredients"
+      },
+      {
+        "cs": "Citlivá pleť se sklonem k podráždění",
+        "en": "Sensitive skin prone to irritation"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Kdokoli zvažující injekční podání",
+          "en": "Anyone considering injection"
+        },
+        "concern": {
+          "cs": "Kosmetická surovina nesplňuje požadavky na sterilitu ani čistotu pro injekční přípravky. Vpravení pod kůži je použití, pro které látka nebyla nikdy určena ani zkoušena.",
+          "en": "A cosmetic raw material meets neither the sterility nor the purity requirements for injectables. Injecting it under the skin is a use the substance was never intended or tested for."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "U nanášení na kůži se nepředpokládá významný průnik do těla, ale data chybějí. Opatrnost je namístě spíš u koncentrovaných domácích přípravků než u běžné kosmetiky.",
+          "en": "With skin application significant entry into the body is not expected, but data are missing. Caution applies more to concentrated home preparations than to ordinary cosmetics."
+        },
+        "severity": "caution"
+      }
+    ],
+    "drugInteractions": [],
+    "stopSignals": [
+      {
+        "cs": "Zarudnutí, svědění nebo pálení, které neustupuje",
+        "en": "Redness, itching or burning that does not subside"
+      },
+      {
+        "cs": "Otok víček nebo obličeje",
+        "en": "Swelling of the eyelids or face"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Zkouška na malé ploše kůže před prvním použitím nového přípravku",
+        "en": "A patch test on a small area of skin before first use of a new product"
+      },
+      {
+        "cs": "Fotografie ve stejném světle, protože jinak se změna posuzuje jen podle dojmu",
+        "en": "Photographs in the same light, because otherwise change is judged only by impression"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "argirelin",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Obě látky napodobují tutéž bílkovinu a míří na tentýž mechanismus. SNAP-8 je delší verze argirelinu.\n\nKombinace tedy nepřidává mechanismus, jen zvyšuje množství peptidu v přípravku. V kosmetice se přesto objevuje často, protože delší seznam složek působí v reklamě lépe.\n\nU obou látek přitom platí táž slabina: chybí doklad, že se z krému dostanou tam, kde by musely působit.",
+        "en": "Both substances mimic the same protein and target the same mechanism. SNAP-8 is a longer version of argireline.\n\nThe combination therefore adds no mechanism, only more peptide in the product. It nevertheless appears often in cosmetics, because a longer ingredient list looks better in advertising.\n\nBoth share the same weakness: no evidence that they get from a cream to where they would have to act."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Vyšší cena bez doloženého přínosu",
+          "en": "Higher price with no documented benefit"
+        },
+        {
+          "cs": "Větší pravděpodobnost podráždění u citlivé pleti",
+          "en": "A greater chance of irritation on sensitive skin"
+        }
+      ]
+    },
+    {
+      "partnerId": "matrixyl-3000",
+      "relationship": "theoretical_synergy",
+      "rationale": {
+        "cs": "Tahle dvojice dává na papíře smysl lépe než předchozí, protože každá látka míří jinam. SNAP-8 na mimické vrásky, tedy na ty, které vznikají opakovaným stahem svalu. Matrixyl 3000 na stavbu podkožní hmoty, tedy na vrásky z ubývajícího kolagenu.\n\nJsou to skutečně dvě různé příčiny vrásek a v hotové kosmetice se obě látky běžně objevují spolu.\n\nStudie, která by dvojici zkoumala, ale neexistuje. A u obou látek zůstává otevřená stejná otázka: kolik se jich dostane pod povrch kůže.",
+        "en": "This pair makes more sense on paper than the previous one, because each substance targets something different. SNAP-8 targets expression lines, those formed by repeated muscle contraction. Matrixyl 3000 targets the building of subcutaneous matrix, that is wrinkles from declining collagen.\n\nThese really are two different causes of wrinkles, and both substances commonly appear together in finished cosmetics.\n\nBut no study has examined the pair. And for both the same question remains open: how much gets below the skin surface."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Vyšší pravděpodobnost podráždění při více účinných složkách najednou",
+          "en": "A greater chance of irritation with several active ingredients at once"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "cosmetic_unregulated",
+    "detail": {
+      "cs": "Jako kosmetická složka je legální a běžný. V seznamech složek vystupuje pod názvem acetyl octapeptide-3.\n\nKosmetika se ale neschvaluje jako lék. Výrobce dokládá bezpečnost složek, nikoli účinnost, a tvrzení na obalu se posuzují podle pravidel pro reklamu, ne podle klinických studií.\n\nInjekční podání téhle látky není nikde schválené a přípravky pro něj neexistují.",
+      "en": "As a cosmetic ingredient it is legal and commonplace. It appears in ingredient lists as acetyl octapeptide-3.\n\nBut cosmetics are not approved like medicines. The manufacturer demonstrates ingredient safety, not efficacy, and label claims are judged by advertising rules rather than clinical trials.\n\nInjection of this substance is approved nowhere and no products exist for it."
+    },
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice i v Evropské unii je běžnou a legální složkou kosmetiky.\n\nProdej suroviny k injekčnímu podání legální není a rozdíl je právě v cestě podání, ne v látce samotné. To je u téhle skupiny nejčastější zdroj nedorozumění.",
+      "en": "In Czechia and the European Union it is a common and legal cosmetic ingredient.\n\nSelling the raw material for injection is not legal, and the difference lies in the route, not in the substance itself. That is the most common source of confusion in this group."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 85,
+    "glyph": "cosmetic"
+  },
+  "sources": [
+    {
+      "title": "Acetyl octapeptide-3: údaje dodavatele suroviny a bezpečnostní hodnocení",
+      "url": "https://cosmileeurope.eu/inci/",
+      "type": "other"
+    },
+    {
+      "title": "Kosmetické peptidy a jejich průnik kůží: přehled",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=cosmetic+peptides+skin+penetration+review",
+      "type": "review"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

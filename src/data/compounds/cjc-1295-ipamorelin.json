@@ -1,0 +1,457 @@
+{
+  "id": "cjc-1295-ipamorelin",
+  "name": "CJC-1295 s ipamorelinem (směs)",
+  "aliases": [
+    "CJC + ipamorelin",
+    "GH stack",
+    "sekretagogová směs"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "synthetic_peptide_analog",
+  "classNote": {
+    "cs": "Není to samostatná látka, ale dvě látky v jedné vialce: analog GHRH a ipamorelin, lyofilizované společně.\n\nJe to nejrozšířenější směs v celé oblasti sekretagogů růstového hormonu a zároveň jediná, u které má odůvodnění fyziologickou oporu: každá složka mačká jinou páku výdeje růstového hormonu.\n\nPozor na jednu věc, která se v nabídkách stírá. Pod označením CJC-1295 se prodávají dvě různé látky, verze s DAC a bez DAC, a jejich působení se liší v řádech: dny proti desítkám minut. Ve směsi bývá častěji verze bez DAC, ale spolehnout se na to nedá.",
+    "en": "It is not a single substance but two substances in one vial: a GHRH analog and ipamorelin, lyophilised together.\n\nIt is the most widespread mixture in the whole growth hormone secretagogue space and also the only one whose rationale has physiological support: each component presses a different lever of growth hormone release.\n\nWatch one thing the listings blur. Two different substances are sold under the label CJC-1295, the version with DAC and the one without, and their action differs by orders of magnitude: days against tens of minutes. The mixture more often contains the version without DAC, but that cannot be relied on."
+  },
+  "categories": [
+    "gh_axis"
+  ],
+  "primaryCategory": "gh_axis",
+  "history": {
+    "discoveredYear": 2010,
+    "originalPurpose": {
+      "cs": "Směs nevznikla ve výzkumu, ale v komunitní praxi. Vycházela z doložené fyziologie: současné zmáčknutí obou pák, tedy dráhy GHRH i ghrelinové, dá u této třídy látek větší výdej růstového hormonu než jedna z nich.\n\nDodavatelé z toho udělali hotový výrobek. Dvě látky, které si lidé stejně kupovali společně, začali nabízet v jedné vialce.",
+      "en": "The mixture arose not in research but in community practice. It was based on documented physiology: pressing both levers at once, the GHRH pathway and the ghrelin one, gives a larger growth hormone release for this class than either alone.\n\nSuppliers turned that into a finished product. Two substances people were buying together anyway were offered in a single vial."
+    },
+    "milestones": [
+      {
+        "year": 2006,
+        "event": {
+          "cs": "Publikována studie fáze 1 s CJC-1295 s DAC u zdravých dobrovolníků. Je to jedna z mála humánních prací v celé téhle oblasti.",
+          "en": "A phase 1 study of CJC-1295 with DAC in healthy volunteers is published. It is one of the few human papers in this whole area."
+        }
+      },
+      {
+        "year": 2010,
+        "event": {
+          "cs": "Na šedém trhu se objevují hotové směsi obou látek v jedné vialce. Dvojice se rychle stává nejprodávanější kombinací peptidů vůbec.",
+          "en": "Ready-made mixtures of both substances in one vial appear on the grey market. The pair quickly becomes the best-selling peptide combination of all."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Směs není registrovaným přípravkem nikde na světě a klinickým hodnocením neprošla.\n\nObě složky mají za sebou firemní vývoj, který skončil: ipamorelin neuspěl ve studii u pooperační zástavy střev, CJC-1295 s DAC skončil po fázi 2 bez zveřejnění dat. Ani jedna z nich se nikdy nedostala k registraci.",
+      "en": "The mixture is not a registered product anywhere in the world and has not been through a clinical evaluation.\n\nBoth components have corporate development behind them that ended: ipamorelin failed in a trial in postoperative ileus, and CJC-1295 with DAC stopped after phase 2 without data being published. Neither ever reached approval."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeSource": "unknown",
+    "halfLifeNote": {
+      "cs": "Poločas směsi nelze uvést jedním číslem, protože se ve vialce potkávají dvě látky s jiným během v těle.\n\nA právě tady je nejdůležitější rozlišení celého záznamu. Ipamorelin působí krátce, řádově hodiny. Analog GHRH ve směsi působí buď taky krátce, pokud je to verze bez DAC, nebo několik dní, pokud je to verze s DAC.\n\nV prvním případě vznikne jeden nárůst růstového hormonu, který odezní. Ve druhém se k trvale zvýšenému pozadí přidává krátký vrchol. To jsou dvě zcela odlišné situace a z označení vialky se často nedá poznat, o kterou jde.",
+      "en": "The mixture's half-life cannot be given as a single number, because two substances with different fates in the body meet in the vial.\n\nAnd here lies the most important distinction of this whole entry. Ipamorelin acts briefly, over hours. The GHRH analog in the mixture acts either briefly too, if it is the version without DAC, or over several days, if it is the version with DAC.\n\nIn the first case a single growth hormone rise appears and subsides. In the second, a short peak is added to a permanently raised background. These are two entirely different situations, and the vial's labelling often does not reveal which one it is."
+    },
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje. Obě složky se v trávicím traktu rozloží.",
+      "en": "It does not work by mouth. Both components are broken down in the digestive tract."
+    }
+  },
+  "evidence": {
+    "grade": "E",
+    "summary": {
+      "cs": "Pro tuhle konkrétní směs neexistuje žádná studie, ani humánní, ani zvířecí.\n\nCo doloženo je, a to je u směsí v tomhle katalogu výjimka: fyziologie za odůvodněním je pevná. U této třídy látek je doloženo, že současné zmáčknutí dráhy GHRH i ghrelinového receptoru dá větší výdej růstového hormonu než jedna z pák samostatně.\n\nCo doloženo není: že se z většího výdeje růstového hormonu stane výsledek, kvůli kterému se směs kupuje. Žádná studie u ipamorelinu ani u CJC-1295 neměřila svalovou hmotu, tuk, spánek ani regeneraci.\n\nA právě tenhle rozdíl je jádro věci. Doložené je zvýšení hodnoty v krvi. Nedoložené je všechno, co po něm má následovat.",
+      "en": "No study exists for this particular mixture, human or animal.\n\nWhat is documented, and this is exceptional among the mixtures in this catalogue, is that the physiology behind the rationale is solid. For this class it is documented that pressing the GHRH pathway and the ghrelin receptor together gives a larger growth hormone release than either lever alone.\n\nWhat is not documented: that a larger growth hormone release turns into the outcome the mixture is bought for. No study of ipamorelin or CJC-1295 measured muscle mass, fat, sleep or recovery.\n\nAnd that difference is the crux. A rise in a blood value is documented. Everything that is supposed to follow from it is not."
+    },
+    "humanTrialCount": 0,
+    "findings": [
+      {
+        "claim": {
+          "cs": "Pro směs jako takovou nebyla publikována žádná studie. Údaje existují pouze k jednotlivým složkám.",
+          "en": "No study of the mixture as such has been published. Data exist only for the individual components."
+        },
+        "species": "other",
+        "studyType": "review",
+        "outcome": "mixed",
+        "citation": "Rešerše literatury ke kombinaci analogu GHRH a ipamorelinu."
+      }
+    ],
+    "replicationStatus": "not_replicated"
+  },
+  "risk": {
+    "tier": "R3",
+    "reasons": [
+      {
+        "cs": "Pro směs neexistují žádná bezpečnostní data. U jednotlivých složek existují humánní data z krátkodobých studií, ale ta se na společné podávání nevztahují.",
+        "en": "No safety data exist for the mixture. Human data from short-term studies exist for the individual components, but they do not apply to giving them together."
+      },
+      {
+        "cs": "Ve vialce může být verze CJC-1295 s DAC i bez DAC. Rozdíl v době působení je řádový a z označení se často nedá poznat.",
+        "en": "The vial may contain CJC-1295 with or without DAC. The difference in duration is an order of magnitude and often cannot be told from the label."
+      },
+      {
+        "cs": "Poměr složek se mezi prodejci liší a na vialce bývá uvedený součet. Dávku ani jedné z látek tedy nelze spočítat.",
+        "en": "The ratio differs between sellers and the vial usually states a total. So the dose of neither substance can be calculated."
+      },
+      {
+        "cs": "Obě látky působí přes vlastní osu, takže výdej zůstává pod zpětnou vazbou. To je bezpečnostní výhoda proti podání růstového hormonu zvenčí a je to důvod, proč tier není vyšší.",
+        "en": "Both substances act through the body's own axis, so release stays under feedback control. That is a safety advantage over giving growth hormone from outside and is why the tier is not higher."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Nejsou publikovány. U jednotlivých složek nebyla v krátkodobých studiích zaznamenána závažná příhoda přisouzená látce.",
+        "en": "None published. For the individual components, no serious event attributed to the substance was recorded in short-term studies."
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Vyšší výdej růstového hormonu znamená i vyšší IGF-1, což je teoretické riziko u člověka s nepoznaným nádorem.",
+        "en": "A larger growth hormone release also means higher IGF-1, a theoretical risk in someone with an undetected tumour."
+      },
+      {
+        "cs": "Účinky ze zvýšeného růstového hormonu, tedy otoky, brnění prstů a vyšší cukr, se u kombinace sčítají.",
+        "en": "Effects of raised growth hormone, swelling, tingling fingers and higher blood sugar, add up in the combination."
+      },
+      {
+        "cs": "Pokud je ve směsi verze s DAC, drží se IGF-1 zvýšené nepřetržitě a přirozený nárazový rytmus výdeje se stírá. Co to znamená při dlouhodobém podávání, nikdo nesledoval.",
+        "en": "If the mixture contains the DAC version, IGF-1 stays elevated continuously and the natural pulsatile rhythm of release is blurred. What that means with long-term use has not been followed."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "V mozku vedou k výdeji růstového hormonu dvě nezávislé páky. První je GHRH, druhá ghrelinový receptor. Analog GHRH mačká první, ipamorelin druhou.\n\nProto má tahle kombinace pevnější odůvodnění než většina směsí v katalogu. Nejde o dvě ruce na jedné páce, ale opravdu o dvě různé cesty, a u této třídy látek je doloženo, že se jejich účinek sčítá.\n\nRozdíl proti podání růstového hormonu zvenčí zůstává zachovaný. Výdej pořád řídí zpětná vazba, takže hladiny nelze vyhnat libovolně vysoko.\n\nCo se ale ve směsi ztrácí, je možnost cokoli ladit. Poměr je pevný, takže se nedá zvýšit jedna složka bez druhé, a pokud se objeví nesnášenlivost, nelze zjistit, po které z nich.",
+    "en": "Two independent levers in the brain lead to growth hormone release. The first is GHRH, the second the ghrelin receptor. The GHRH analog presses the first, ipamorelin the second.\n\nThat is why this combination has a firmer rationale than most mixtures in the catalogue. These are not two hands on one lever but genuinely two different routes, and for this class it is documented that their effects add up.\n\nThe difference from giving growth hormone from outside is preserved. Release is still governed by feedback, so levels cannot be driven arbitrarily high.\n\nWhat is lost in a mixture is the ability to adjust anything. The ratio is fixed, so one component cannot be raised without the other, and if intolerance appears, there is no telling which one caused it."
+  },
+  "mechanismSimple": {
+    "cs": "Dvě látky v jedné vialce, každá mačká jinou páku výdeje růstového hormonu. Odůvodnění je fyziologicky pádné, ale studie směsi neexistuje a pod názvem CJC-1295 se prodávají dvě různě dlouho působící látky.",
+    "en": "Two substances in one vial, each pressing a different lever of growth hormone release. The rationale is physiologically sound, but no study of the mixture exists and two substances with very different durations are sold under the name CJC-1295."
+  },
+  "claimedUses": [
+    {
+      "cs": "Přírůstek svalové hmoty a úbytek tuku",
+      "en": "Muscle gain and fat loss"
+    },
+    {
+      "cs": "Lepší spánek a regenerace",
+      "en": "Better sleep and recovery"
+    },
+    {
+      "cs": "Zpomalení stárnutí",
+      "en": "Slowed ageing"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "U směsi jako takové nic; u třídy látek je doložené zvýšení výdeje růstového hormonu",
+      "en": "Nothing for the mixture as such; for the class, an increase in growth hormone release is documented"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Je to nejlepší kombinace, protože každá látka mačká jinou páku.",
+        "en": "It is the best combination, because each substance presses a different lever."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "První část je pravda a je to nejlépe odůvodněná kombinace v celém katalogu. Dvě různé páky opravdu dají větší výdej růstového hormonu než jedna.\n\nDruhá část je krok, který data neunesou. Větší výdej hormonu není totéž co lepší výsledek. Přesně tenhle předpoklad se u MK-677 zkoušel přímo: hladiny stouply, ale funkce se nezlepšila.\n\nA ještě jedna věc. Odůvodnění se týká kombinace obou mechanismů, ne konkrétní vialky s pevným poměrem. Totéž se dá udělat dvěma samostatnými vialkami, jen s tím rozdílem, že se dávky dají ladit.",
+        "en": "The first part is true and it is the best-justified combination in the whole catalogue. Two different levers really do give a larger growth hormone release than one.\n\nThe second part is a step the data cannot bear. A larger hormone release is not the same as a better result. That exact assumption was tested directly with MK-677: levels rose, function did not improve.\n\nAnd one more thing. The rationale concerns combining the two mechanisms, not a particular vial with a fixed ratio. The same can be done with two separate vials, with the difference that doses can be adjusted."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Ve směsi je jedno, jestli je tam CJC s DAC nebo bez, je to stejná látka.",
+        "en": "In the mixture it does not matter whether the CJC has DAC or not, it is the same substance."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Nejsou to stejné látky a rozdíl je řádový. Verze bez DAC působí desítky minut, verze s DAC šest až osm dní, protože se v krvi váže na albumin.\n\nZ toho plyne úplně jiné dávkování. Co je u jedné denní dávka, je u druhé týdenní. Kdo si koupí směs s verzí s DAC a podává ji denně podle schématu pro krátkou verzi, dostává mnohonásobek zamýšleného množství.\n\nA je tu i rozdíl v tom, co se v těle děje. Krátká verze zachovává nárazový rytmus výdeje, dlouhá ho stírá a drží IGF-1 zvýšené nepřetržitě.",
+        "en": "They are not the same substance and the difference is an order of magnitude. The version without DAC acts for tens of minutes, the DAC version for six to eight days, because it binds albumin in the blood.\n\nEntirely different dosing follows. What is a daily dose for one is a weekly dose for the other. Anyone who buys a mixture with the DAC version and injects it daily on the short version's schedule is getting many times the intended amount.\n\nAnd there is a difference in what happens in the body. The short version preserves the pulsatile rhythm of release; the long one blurs it and holds IGF-1 elevated continuously."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Hotová směs je pohodlnější a levnější než dvě vialky.",
+        "en": "A ready-made mixture is more convenient and cheaper than two vials."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Pohodlnější to je, jedna injekce místo dvou příprav. A cena za vialku bývá nižší než součet.\n\nCo se za to platí, je kontrola. Poměr je pevný, takže se nedá upravit dávka jedné látky. Na vialce bývá součet bez rozpisu, takže se nedá spočítat, kolik čeho se podává. A při nesnášenlivosti se musí vysadit obojí.\n\nU dvou samostatných vialek se obě látky dají smíchat v jedné stříkačce těsně před podáním, takže pohodlí zůstane zachované a kontrola nad dávkami taky.",
+        "en": "It is more convenient, one injection instead of two preparations. And the price per vial tends to be lower than the sum.\n\nWhat is paid for it is control. The ratio is fixed, so the dose of one substance cannot be adjusted. The vial usually states a total without a breakdown, so there is no calculating how much of what is being given. And if intolerance appears, both must be stopped.\n\nWith two separate vials, both substances can be combined in one syringe just before dosing, so convenience is preserved and so is control over doses."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": false,
+    "dataOrigin": "community_practice",
+    "route": [
+      "subcutaneous"
+    ],
+    "unit": "mcg",
+    "notes": {
+      "cs": "Ověřené dávkování směsi neexistuje a čísla se zde neuvádějí.\n\nHlavní důvod je jiný než u ostatních směsí. Nejde jen o to, že se neví poměr, ale o to, že se často neví ani která ze dvou verzí CJC-1295 ve vialce je. Bez téhle informace nemá dávkovací schéma smysl: u krátké verze se podává denně, u dlouhé jednou až dvakrát týdně.\n\nDoporučení, které z toho plyne, je praktické: kdo chce mít nad dávkami kontrolu, koupí obě látky zvlášť a smíchá je v jedné stříkačce až před podáním. Pohodlí zůstane, kontrola taky.",
+      "en": "No validated dosing for the mixture exists and no figures are given here.\n\nThe main reason differs from the other mixtures. It is not only that the ratio is unknown, but that often even which of the two CJC-1295 versions is in the vial is unknown. Without that information a dosing scheme is meaningless: the short version is given daily, the long one once or twice weekly.\n\nThe practical recommendation that follows: anyone wanting control over doses buys the two substances separately and combines them in one syringe just before injecting. Convenience is preserved and so is control."
+    }
+  },
+  "cycling": {
+    "notes": {
+      "cs": "Doporučení k délce podávání se u obou složek liší a u směsi z nich nevzniká nic použitelného.\n\nCo za zmínku stojí: u verze s DAC má pauza jiný průběh než u krátce působících látek, protože se hladina po vysazení snižuje týdny. Pokud člověk neví, kterou verzi ve směsi má, neví ani to, jak dlouhá pauza by měla být.",
+      "en": "Recommendations on dosing length differ between the two components and nothing usable emerges from them for the mixture.\n\nWorth noting: with the DAC version a break unfolds differently than with short-acting substances, because levels decline over weeks after stopping. If a person does not know which version is in the mixture, they do not know how long a break should be either."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      5,
+      10
+    ],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce, chráněný před světlem.",
+      "en": "Powder refrigerated, protected from light."
+    },
+    "storageReconstituted": {
+      "cs": "Po naředění v chladničce, netřepat. Data o stabilitě směsi publikována nejsou, proto zde není uveden počet dnů.",
+      "en": "Refrigerated after reconstitution, do not shake. No stability data for the mixture are published, so no number of days is given here."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Ředí se jako jednotlivé peptidy: voda po stěně vialky, převalovat mezi prsty, netřepat.\n\nNejdůležitější krok ale nastává ještě před ředěním, a je to totéž co u samotného CJC-1295: zjistit, která verze je ve vialce. Prášek vypadá v obou případech stejně a domácí zkouška neexistuje.\n\nPokud je k dispozici jen údaj o součtu miligramů, dá se z něj odvodit nanejvýš celkové množství peptidu, nikoli dávka jednotlivých složek.",
+      "en": "It is reconstituted like individual peptides: water down the vial wall, roll between the fingers, do not shake.\n\nThe most important step comes before reconstitution and is the same as with CJC-1295 alone: establishing which version is in the vial. The powder looks identical either way and there is no home test.\n\nIf only a total in milligrams is available, at most the total amount of peptide can be derived from it, not the dose of the individual components."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [
+      {
+        "cs": "Zarudnutí a bolest v místě vpichu",
+        "en": "Redness and pain at the injection site"
+      },
+      {
+        "cs": "Návaly tepla krátce po podání",
+        "en": "Flushing shortly after dosing"
+      },
+      {
+        "cs": "Ospalost po večerním podání",
+        "en": "Drowsiness after an evening dose"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Zadržování vody a otoky",
+        "en": "Water retention and swelling"
+      },
+      {
+        "cs": "Brnění nebo necitlivost prstů",
+        "en": "Tingling or numbness in the fingers"
+      },
+      {
+        "cs": "Bolest hlavy",
+        "en": "Headache"
+      }
+    ],
+    "serious": [],
+    "frequencyDataSource": "anecdotal",
+    "onsetTiming": {
+      "cs": "Návaly se objevují krátce po podání. Otoky a brnění prstů až po týdnech, jak stoupá IGF-1.",
+      "en": "Flushing appears shortly after dosing. Swelling and tingling fingers only after weeks, as IGF-1 rises."
+    },
+    "reversibility": {
+      "cs": "Popsané účinky po vysazení odezní. Jak rychle, závisí na tom, která verze CJC-1295 je ve směsi: u krátké během hodin, u dlouhé v řádu týdnů.",
+      "en": "The described effects resolve after stopping. How quickly depends on which CJC-1295 version is in the mixture: hours for the short one, weeks for the long one."
+    },
+    "note": {
+      "cs": "Pro směs neexistuje žádný zdroj frekvencí. Roztřídění výše vychází z anekdotických zpráv a z toho, co je popsané u jednotlivých složek.\n\nÚčinky ze zvýšeného růstového hormonu (otoky, brnění prstů, vyšší cukr) jsou dobře popsané u růstového hormonu podávaného ve vyšších dávkách. U sekretagogů se předpokládají v mírnější podobě, protože výdej zůstává pod zpětnou vazbou. U kombinace dvou pák se ale sčítají.\n\nA jedna praktická poznámka: pokud se objeví nesnášenlivost, u směsi se nedá zjistit, po které složce.",
+      "en": "No source of frequencies exists for the mixture. The grouping above comes from anecdotal reports and from what is described for the individual components.\n\nEffects from raised growth hormone (swelling, tingling fingers, higher blood sugar) are well described for growth hormone given at higher doses. With secretagogues they are assumed in milder form, because release stays under feedback control. But with two levers combined they add up.\n\nAnd a practical note: if intolerance appears, in a mixture there is no telling which component caused it."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Aktivní nádorové onemocnění",
+        "en": "Active malignancy"
+      },
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Dětský a dospívající věk mimo lékařský dohled",
+        "en": "Childhood and adolescence outside medical supervision"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Nádor v anamnéze",
+        "en": "History of cancer"
+      },
+      {
+        "cs": "Cukrovka nebo porucha glukózové tolerance",
+        "en": "Diabetes or impaired glucose tolerance"
+      },
+      {
+        "cs": "Syndrom karpálního tunelu v anamnéze",
+        "en": "History of carpal tunnel syndrome"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Onkologická anamnéza",
+          "en": "History of cancer"
+        },
+        "concern": {
+          "cs": "Zvýšené IGF-1 podporuje dělení buněk a u kombinace dvou pák je zvýšení výraznější než u jedné látky.",
+          "en": "Raised IGF-1 promotes cell division, and with two levers combined the rise is larger than with a single substance."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Cukrovka",
+          "en": "Diabetes"
+        },
+        "concern": {
+          "cs": "Růstový hormon působí proti inzulinu. U kombinace je zvýšení výraznější, takže i vliv na cukr může být větší.",
+          "en": "Growth hormone works against insulin. With the combination the rise is larger, so the effect on blood sugar may be greater too."
+        },
+        "severity": "caution"
+      },
+      {
+        "population": {
+          "cs": "Nedospělí",
+          "en": "Minors"
+        },
+        "concern": {
+          "cs": "Osa růstového hormonu u dospívajícího řídí uzavírání růstových štěrbin. Zásah do ní patří výhradně do rukou dětského endokrinologa.",
+          "en": "In an adolescent the growth hormone axis governs closure of the growth plates. Interfering with it belongs solely with a paediatric endocrinologist."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Léky na cukrovku",
+        "description": {
+          "cs": "Zvýšený růstový hormon působí proti inzulinu, takže může být potřeba upravit dávky.",
+          "en": "Raised growth hormone works against insulin, so doses may need adjusting."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "theoretical"
+      },
+      {
+        "with": "Kortikoidy",
+        "description": {
+          "cs": "Tlumí výdej růstového hormonu, takže účinek obou složek snižují.",
+          "en": "They blunt growth hormone release and so reduce the effect of both components."
+        },
+        "severity": "low",
+        "evidenceBasis": "documented"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Otoky, které neustupují, zejména na rukou a v obličeji",
+        "en": "Swelling that does not subside, especially of the hands and face"
+      },
+      {
+        "cs": "Brnění nebo noční bolest prstů",
+        "en": "Tingling or night-time pain in the fingers"
+      },
+      {
+        "cs": "Zvýšená žízeň a časté močení",
+        "en": "Increased thirst and frequent urination"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "IGF-1 před zahájením a po několika týdnech, protože je to jediná hodnota, která o působení téhle dvojice něco vypoví",
+        "en": "IGF-1 before starting and after several weeks, because it is the only value that says anything about this pair's action"
+      },
+      {
+        "cs": "Glykemie nalačno nebo glykovaný hemoglobin",
+        "en": "Fasting glucose or glycated haemoglobin"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "ipamorelin",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Ipamorelin už je jednou ze složek směsi. Přidávat ho zvlášť znamená podávat ho dvakrát, jednou v neznámé dávce.\n\nStává se to obvykle nedopatřením, když si člověk koupí směs i samostatnou vialku a nevšimne si, že se složky překrývají.",
+        "en": "Ipamorelin is already one of the mixture's components. Adding it separately means giving it twice, once at an unknown dose.\n\nThis usually happens inadvertently, when someone buys both the mixture and a separate vial and does not notice the overlap."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Neznámá celková dávka jedné ze složek",
+          "en": "An unknown total dose of one component"
+        },
+        {
+          "cs": "Sečtené účinky ze zvýšeného IGF-1",
+          "en": "Summed effects of raised IGF-1"
+        }
+      ]
+    },
+    {
+      "partnerId": "hgh",
+      "relationship": "avoid",
+      "rationale": {
+        "cs": "Sekretagogy působí tak, že přimějí podvěsek mozkový vyplavit vlastní růstový hormon. Podávání hormonu zvenčí ale tuhle vlastní produkci zpětnou vazbou utlumí.\n\nKombinace tedy tlačí na páku, kterou právě sama zablokovala. K tomu se přidávají rizika růstového hormonu ve vyšších dávkách, tedy otoky, zhoršená glukózová tolerance a u dlouhodobého podávání i nevratné změny.",
+        "en": "Secretagogues work by prompting the pituitary to release the body's own growth hormone. But giving the hormone from outside suppresses that production by feedback.\n\nThe combination therefore pushes a lever it has just blocked. Added to this are the risks of growth hormone at higher doses: swelling, worsened glucose tolerance and, with long-term use, irreversible changes."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Utlumení vlastní osy, na kterou má směs působit",
+          "en": "Suppression of the very axis the mixture is meant to act on"
+        },
+        {
+          "cs": "Rizika růstového hormonu ve vyšších dávkách, včetně nevratného zvětšení tkání",
+          "en": "The risks of growth hormone at higher doses, including irreversible tissue enlargement"
+        },
+        {
+          "cs": "Nemožnost posoudit, co dělá co",
+          "en": "No way to judge what does what"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "not_for_human_use",
+    "detail": {
+      "cs": "Směs není registrovaným přípravkem nikde na světě. Obě složky jsou výzkumné chemikálie, u kterých firemní vývoj skončil bez registrace.\n\nProdává se jako jeden výrobek, ale legálně žádný takový přípravek neexistuje.",
+      "en": "The mixture is not a registered product anywhere in the world. Both components are research chemicals whose corporate development ended without approval.\n\nIt is sold as a single product, but legally no such product exists."
+    },
+    "wadaProhibited": true,
+    "wadaCategory": "S2: peptidové hormony, růstové faktory a příbuzné látky (sekretagogy a uvolňující faktory růstového hormonu, zakázáno stále)",
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii neexistuje registrovaný přípravek s tímhle složením a prodej k humánnímu použití je nezákonný.\n\nPro sportovce je podstatné, že obě složky jsou zakázané v soutěži i mimo ni a sekretagogy růstového hormonu jsou v moči detekovatelné.",
+      "en": "There is no registered product with this composition in Czechia or the European Union and sale for human use is unlawful.\n\nFor athletes, both components are banned in and out of competition, and growth hormone secretagogues are detectable in urine."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 265,
+    "glyph": "gh_axis"
+  },
+  "sources": [
+    {
+      "title": "Prolonged stimulation of growth hormone and IGF-1 secretion by CJC-1295",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16352683/",
+      "type": "pubmed"
+    },
+    {
+      "title": "Rešerše literatury ke kombinaci analogu GHRH a sekretagogu ghrelinového receptoru",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=GHRH+analog+ghrelin+receptor+agonist+combined+growth+hormone+release",
+      "type": "review"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

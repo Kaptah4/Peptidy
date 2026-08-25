@@ -1,0 +1,398 @@
+{
+  "id": "klow",
+  "name": "KLOW (směs)",
+  "aliases": [
+    "klow blend",
+    "GLOW s KPV"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "synthetic_peptide_analog",
+  "classNote": {
+    "cs": "Není to samostatná látka, ale čtyři látky v jedné vialce: GHK-Cu, BPC-157, TB-500 a KPV, lyofilizované společně.\n\nJe to tedy směs GLOW doplněná o KPV, krátký protizánětlivý peptid. Rozdíl mezi oběma nabídkami je jediná přidaná složka.\n\nPodrobnosti o každé látce najdete v jejím vlastním záznamu. Poměr složek se mezi prodejci liší a na vialce bývá uvedený součet, ne rozpis.",
+    "en": "It is not a single substance but four substances in one vial: GHK-Cu, BPC-157, TB-500 and KPV, lyophilised together.\n\nIt is therefore the GLOW mixture with KPV added, a short anti-inflammatory peptide. The difference between the two offerings is one added component.\n\nDetails of each substance are in its own entry. The ratio differs between sellers and the vial usually states a total rather than a breakdown."
+  },
+  "categories": [
+    "repair",
+    "immune"
+  ],
+  "primaryCategory": "repair",
+  "history": {
+    "discoveredYear": 2020,
+    "originalPurpose": {
+      "cs": "Vznikla stejně jako GLOW, tedy v obchodu, ne ve výzkumu. Přidání KPV se odůvodňuje tím, že k hojení patří i tlumení zánětu.\n\nŽádný odborný podklad za tímhle složením nestojí. Je to rozšíření nabídky o jednu složku, které umožňuje prodávat další produkt.",
+      "en": "It arose in the same way as GLOW, in commerce rather than research. Adding KPV is justified by the idea that healing also involves dampening inflammation.\n\nNo scientific basis stands behind this composition. It is an extension of the range by one component, allowing another product to be sold."
+    },
+    "milestones": [
+      {
+        "year": 2020,
+        "event": {
+          "cs": "Na šedém trhu se objevuje rozšířená verze třísložkové směsi s přidaným KPV. Nabízí se jako verze navíc na střevní a zánětlivé potíže.",
+          "en": "An extended version of the three-component mixture with added KPV appears on the grey market. It is offered as a version additionally for gut and inflammatory complaints."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Nikde na světě nejde o registrovaný přípravek a klinickým hodnocením směs neprošla v žádné podobě.\n\nStejně jako u GLOW jde výhradně o zboží šedého trhu s proměnlivým složením.",
+      "en": "Nowhere in the world is this a registered product, and the mixture has not been through a clinical evaluation in any form.\n\nAs with GLOW, it is purely a grey-market item of variable composition."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeSource": "unknown",
+    "halfLifeNote": {
+      "cs": "Poločas nelze uvést, protože jde o čtyři různé látky v jedné vialce. Údaje k jednotlivým složkám najdete v jejich záznamech.\n\nPodstatnější je totéž co u GLOW, jen o stupeň výraznější: čím víc látek v jedné injekci, tím menší šance zjistit, co dělá co.",
+      "en": "No half-life can be given, because these are four different substances in one vial. Figures for each component are in their entries.\n\nWhat matters more is the same as with GLOW, only a notch stronger: the more substances in one injection, the smaller the chance of finding out what does what."
+    },
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje. U KPV samotného má podání ústy zvířecí podklad, ale ostatní tři složky se v trávicím traktu rozloží.",
+      "en": "It does not work by mouth. For KPV alone, oral administration has an animal basis, but the other three components are broken down in the digestive tract."
+    }
+  },
+  "evidence": {
+    "grade": "E",
+    "summary": {
+      "cs": "Pro tuhle směs neexistuje žádná studie, stejně jako pro GLOW.\n\nCo existuje, jsou data k jednotlivým složkám. U KPV jsou zvířecí práce k tlumení zánětu ve střevě, u ostatních tří látek platí totéž co u GLOW.\n\nCo doloženo není: cokoli o téhle čtyřsložkové kombinaci. A protože se rozdíl proti GLOW týká jedné přidané látky, není doložený ani ten.\n\nStupeň E odpovídá stavu: o téhle konkrétní směsi není známo nic.",
+      "en": "No study exists for this mixture, just as for GLOW.\n\nWhat exists is data on the individual components. For KPV there is animal work on dampening gut inflammation; for the other three, the same as for GLOW.\n\nWhat is not documented: anything about this four-component combination. And since the difference from GLOW is one added substance, that difference is not documented either.\n\nGrade E matches the state of things: nothing is known about this particular mixture."
+    },
+    "humanTrialCount": 0,
+    "findings": [
+      {
+        "claim": {
+          "cs": "Pro směs jako takovou nebyla publikována žádná studie. Údaje existují pouze k jednotlivým složkám.",
+          "en": "No study of the mixture as such has been published. Data exist only for the individual components."
+        },
+        "species": "other",
+        "studyType": "review",
+        "outcome": "mixed",
+        "citation": "Rešerše literatury ke kombinaci GHK-Cu, BPC-157, TB-500 a KPV."
+      }
+    ],
+    "replicationStatus": "not_replicated"
+  },
+  "risk": {
+    "tier": "R3",
+    "reasons": [
+      {
+        "cs": "Žádná ze čtyř složek nemá humánní bezpečnostní data pro injekční podání a jejich kombinace nebyla zkoumána vůbec.",
+        "en": "None of the four components has human safety data for injection, and their combination has not been studied at all."
+      },
+      {
+        "cs": "Poměr složek se mezi prodejci liší a na vialce bývá uvedený jen součet. U čtyř látek je neznámých ještě o jednu víc než u GLOW.",
+        "en": "The ratio differs between sellers and the vial usually states only a total. With four substances there is one more unknown than with GLOW."
+      },
+      {
+        "cs": "Přidané KPV tlumí zánět, což u směsi určené k hojení znamená, že se tlumí i příznak, podle kterého by se dalo poznat, že něco není v pořádku.",
+        "en": "The added KPV dampens inflammation, which in a mixture meant for healing means also dampening the sign by which one might notice something is wrong."
+      },
+      {
+        "cs": "Při jakékoli potíži nelze zjistit, která ze čtyř složek ji způsobila.",
+        "en": "If any problem arises, it is impossible to determine which of the four components caused it."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Nejsou publikovány, protože směs nikdo nesleduje.",
+        "en": "None published, because nobody monitors the mixture."
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Tlumení zánětu je dvousečné. Zánět je také způsob, jakým tělo zvládá infekce a jak dává najevo, že je něco špatně.",
+        "en": "Dampening inflammation cuts both ways. Inflammation is also how the body handles infection and signals that something is wrong."
+      },
+      {
+        "cs": "Vytrvalé střevní příznaky, kvůli kterým se KPV často bere, mohou být prvním projevem onemocnění, které potřebuje diagnózu. Tlumit je směsí čtyř látek znamená odkládat vyšetření.",
+        "en": "Persistent gut symptoms, for which KPV is often taken, can be the first sign of a condition needing diagnosis. Dampening them with a four-substance mixture means postponing investigation."
+      },
+      {
+        "cs": "Obavy z podpory nepoznaného nádoru platí stejně jako u GLOW, tedy kvůli GHK-Cu a TB-500.",
+        "en": "The concerns about promoting an undetected tumour apply the same as with GLOW, because of GHK-Cu and TB-500."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Odůvodnění je stejné jako u GLOW a rozšířené o jednu roli. BPC-157 má působit na cévní a šlachové buňky, TB-500 na přesun buněk do místa poranění, GHK-Cu na přestavbu mezibuněčné hmoty a KPV má tlumit zánět, který hojení brzdí.\n\nNa papíře to opět dává smysl a mechanismy si neodporují.\n\nJenže platí totéž co u GLOW: je to úvaha z mechanismů, ne z výsledků. Ani jedna ze čtyř složek nemá u člověka doložený účinek na hojení a o jejich společném podání není známo nic.\n\nA přidání čtvrté látky situaci nezlepšuje, jen znásobuje počet neznámých.",
+    "en": "The rationale is the same as for GLOW, extended by one role. BPC-157 is meant to act on vascular and tendon cells, TB-500 on moving cells to the injury site, GHK-Cu on remodelling the extracellular matrix, and KPV to dampen the inflammation that holds healing back.\n\nOn paper it again makes sense and the mechanisms do not conflict.\n\nBut the same applies as with GLOW: this is reasoning from mechanisms, not results. None of the four components has a documented effect on healing in humans and nothing is known about giving them together.\n\nAnd adding a fourth substance does not improve the situation, it only multiplies the unknowns."
+  },
+  "mechanismSimple": {
+    "cs": "Je to směs GLOW doplněná o KPV, tedy čtyři peptidy v jedné vialce. Odůvodnění zní, že poslední složka tlumí zánět, který hojení brzdí. Studie směsi neexistuje a poměr složek se u každého prodejce liší.",
+    "en": "It is the GLOW mixture with KPV added, four peptides in one vial. The rationale is that the last component dampens the inflammation that holds healing back. No study of the mixture exists and the ratio differs with every seller."
+  },
+  "claimedUses": [
+    {
+      "cs": "Rychlejší hojení a regenerace",
+      "en": "Faster healing and recovery"
+    },
+    {
+      "cs": "Tlumení zánětu, včetně střevního",
+      "en": "Dampening inflammation, including in the gut"
+    },
+    {
+      "cs": "Lepší vzhled pleti a vlasů",
+      "en": "Better appearance of skin and hair"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "U směsi jako takové nic; údaje k jednotlivým složkám najdete v jejich záznamech",
+      "en": "Nothing for the mixture as such; data on the individual components are in their entries"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "KLOW je vylepšený GLOW, takže je lepší volba.",
+        "en": "KLOW is an improved GLOW, so it is the better choice."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Rozdíl mezi oběma nabídkami je jedna přidaná látka. Aby šlo mluvit o vylepšení, muselo by být doložené, že tahle látka k výsledku něco přidá.\n\nU KPV existují zvířecí práce ke střevnímu zánětu, ale u člověka nic. A o tom, co dělá ve směsi s dalšími třemi látkami, není známo vůbec nic.\n\nPřidání složky tedy nezlepšuje účinek, jen zvyšuje počet věcí, které se nedají rozlišit.",
+        "en": "The difference between the two offerings is one added substance. To speak of an improvement, it would have to be documented that this substance adds something to the result.\n\nFor KPV there is animal work on gut inflammation, but nothing in humans. And about what it does in a mixture with three other substances, nothing at all is known.\n\nAdding a component therefore does not improve the effect, it only increases the number of things that cannot be told apart."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Tlumí zánět, takže pomůže na střevní potíže.",
+        "en": "It dampens inflammation, so it will help with gut problems."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "U KPV samotného má podání ústy u střevního zánětu zvířecí podklad, což je mezi peptidy výjimka. Jenže tahle směs se podává injekčně a obsahuje další tři látky.\n\nA je tu závažnější věc. Vytrvalé střevní příznaky, tedy průjem, krev ve stolici, hubnutí nebo bolesti, mohou být prvním projevem onemocnění, které potřebuje diagnózu a léčbu. Zánětlivé onemocnění střev nebo celiakie se tlumením příznaku nevyřeší, jen se odloží jejich rozpoznání.",
+        "en": "For KPV alone, oral administration in gut inflammation has an animal basis, which is exceptional among peptides. But this mixture is injected and contains three other substances.\n\nAnd there is a more serious point. Persistent gut symptoms, diarrhoea, blood in the stool, weight loss or pain, can be the first sign of a condition needing diagnosis and treatment. Inflammatory bowel disease or coeliac disease is not solved by dampening a symptom; only their recognition is delayed."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": false,
+    "dataOrigin": "community_practice",
+    "route": [
+      "subcutaneous"
+    ],
+    "unit": "mg",
+    "notes": {
+      "cs": "Ověřené dávkování neexistuje a čísla se zde neuvádějí, protože by neměla smysl.\n\nNa vialce bývá uvedený součet miligramů bez rozpisu, takže dávku žádné ze čtyř látek spočítat nelze.\n\nKdo chce mít nad dávkami kontrolu, musí koupit jednotlivé látky zvlášť. Je to jediný způsob, jak vědět, co si podává, a jediný způsob, jak při potížích vysadit jen jednu z nich.",
+      "en": "No validated dosing exists and no figures are given here, because they would be meaningless.\n\nThe vial usually states a total in milligrams without a breakdown, so the dose of none of the four substances can be calculated.\n\nAnyone wanting control over doses has to buy the substances separately. That is the only way to know what is being given, and the only way to stop just one of them if problems arise."
+    }
+  },
+  "cycling": {
+    "notes": {
+      "cs": "Doporučení k délce podávání neexistují a nemají odkud vzniknout.\n\nCo stojí za zmínku, je stejná výhrada jako u GLOW ohledně mědi z GHK-Cu, a k tomu jedna navíc: tlumení zánětu není stav, ve kterém má smysl setrvávat dlouhodobě bez důvodu.",
+      "en": "There are no recommendations on dosing length and none can arise.\n\nWorth noting is the same objection as with GLOW about the copper from GHK-Cu, plus one more: dampened inflammation is not a state worth maintaining long-term without a reason."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      60,
+      80
+    ],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce, chráněný před světlem.",
+      "en": "Powder refrigerated, protected from light."
+    },
+    "storageReconstituted": {
+      "cs": "Po naředění v chladničce, netřepat. Data o stabilitě směsi publikována nejsou, proto zde není uveden počet dnů.",
+      "en": "Refrigerated after reconstitution, do not shake. No stability data for the mixture are published, so no number of days is given here."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Platí totéž co u GLOW. Prášek bývá kvůli mědi namodralý, což o poměru složek nevypovídá nic.\n\nU čtyřsložkové směsi je otázka stability ještě otevřenější než u třísložkové. Nikdo nezkoumal, jak se čtyři peptidy s různými vlastnostmi chovají v jednom roztoku po dobu několika týdnů.",
+      "en": "The same applies as with GLOW. The powder is often bluish because of the copper, which says nothing about the ratio.\n\nWith a four-component mixture the stability question is even more open than with three. Nobody has studied how four peptides with different properties behave in one solution over several weeks."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [
+      {
+        "cs": "Reakce v místě vpichu",
+        "en": "Injection site reaction"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Nevolnost nebo kovová chuť v ústech po podání",
+        "en": "Nausea or a metallic taste after dosing"
+      },
+      {
+        "cs": "Bolest hlavy",
+        "en": "Headache"
+      }
+    ],
+    "serious": [],
+    "frequencyDataSource": "anecdotal",
+    "onsetTiming": {
+      "cs": "Popisované potíže se objevují krátce po podání.",
+      "en": "The reported complaints appear shortly after dosing."
+    },
+    "reversibility": {
+      "cs": "Popsané potíže po vysazení odezní, ale vysadit znamená vysadit všechny čtyři látky najednou.",
+      "en": "The reported complaints resolve after stopping, but stopping means stopping all four substances at once."
+    },
+    "note": {
+      "cs": "Pro směs neexistuje žádný zdroj frekvencí nežádoucích účinků a u proměnlivého složení ani existovat nemůže.\n\nRoztřídění výše vychází z anekdotických zpráv a z toho, co je popsané u jednotlivých složek.\n\nU téhle směsi je navíc namístě jedna poznámka. Přidaná protizánětlivá složka může zeslabit právě ty příznaky, podle kterých by se dalo poznat, že něco není v pořádku, ať už jde o infekci, nebo o onemocnění, které potřebuje diagnózu.",
+      "en": "No source of adverse effect frequencies exists for the mixture, and with variable composition none can.\n\nThe grouping above comes from anecdotal reports and from what is described for the individual components.\n\nOne further note is appropriate here. The added anti-inflammatory component may weaken precisely the signs by which one might notice something is wrong, whether an infection or a condition needing diagnosis."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Aktivní nádorové onemocnění",
+        "en": "Active malignancy"
+      },
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Dětský a dospívající věk",
+        "en": "Childhood and adolescence"
+      },
+      {
+        "cs": "Wilsonova choroba, tedy dědičná porucha vylučování mědi",
+        "en": "Wilson's disease, a hereditary defect in copper excretion"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Nádor v anamnéze",
+        "en": "History of cancer"
+      },
+      {
+        "cs": "Nevyšetřené střevní potíže",
+        "en": "Uninvestigated gut symptoms"
+      },
+      {
+        "cs": "Aktivní infekce",
+        "en": "Active infection"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Lidé s nevyšetřenými střevními potížemi",
+          "en": "People with uninvestigated gut symptoms"
+        },
+        "concern": {
+          "cs": "Vytrvalé střevní příznaky mohou být prvním projevem onemocnění vyžadujícího diagnózu: zánětlivého onemocnění střev, celiakie, ve vyšším věku i nádoru. Tlumení příznaku bez vyšetření odkládá rozpoznání příčiny.",
+          "en": "Persistent gut symptoms can be the first sign of a condition requiring diagnosis: inflammatory bowel disease, coeliac disease, and at a later age cancer. Suppressing a symptom without investigation delays recognising the cause."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Onkologická anamnéza",
+          "en": "History of cancer"
+        },
+        "concern": {
+          "cs": "Dvě ze čtyř složek působí na cévní zásobení a přestavbu tkáně. Ve směsi se obava nezmírňuje.",
+          "en": "Two of the four components act on blood supply and tissue remodelling. In a mixture the concern is not eased."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé s poruchou vylučování mědi",
+          "en": "People with a copper excretion disorder"
+        },
+        "concern": {
+          "cs": "Podávání mědi je u nich zásadně nebezpečné a ve směsi se množství mědi zjistit nedá.",
+          "en": "Administering copper is fundamentally dangerous for them, and in a mixture the amount of copper cannot be determined."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Léky tlumící imunitu",
+        "description": {
+          "cs": "Přidaná protizánětlivá složka působí ve stejném směru. Jestli se účinek sčítá, nikdo neměřil.",
+          "en": "The added anti-inflammatory component acts in the same direction. Whether the effects add up nobody has measured."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Nový nebo zvětšující se útvar kdekoli na těle",
+        "en": "A new or growing lump anywhere on the body"
+      },
+      {
+        "cs": "Horečka nebo příznaky infekce, které nepolevují",
+        "en": "Fever or signs of infection that do not subside"
+      },
+      {
+        "cs": "Krev ve stolici nebo zhoršující se střevní potíže",
+        "en": "Blood in the stool or worsening gut symptoms"
+      },
+      {
+        "cs": "Kovová chuť, nevolnost nebo bolest břicha",
+        "en": "Metallic taste, nausea or abdominal pain"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Vyšetření příčiny střevních potíží dřív, než se začne cokoli podávat",
+        "en": "Investigation of the cause of gut symptoms before anything is given"
+      },
+      {
+        "cs": "Běžná preventivní vyšetření podle věku",
+        "en": "Routine age-appropriate screening"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "glow",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "GLOW je tatáž směs bez KPV. Podávat obojí znamená zdvojit tři složky ze čtyř a přidat čtvrtou jen jednou.\n\nStává se to tehdy, když si člověk koupí obě vialky v domnění, že jde o dva různé přípravky.",
+        "en": "GLOW is the same mixture without KPV. Giving both means doubling three of the four components and adding the fourth only once.\n\nThis happens when someone buys both vials believing they are two different products."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Zdvojená dávka tří látek bez možnosti to spočítat",
+          "en": "A doubled dose of three substances with no way to calculate it"
+        },
+        {
+          "cs": "Vyšší náklady bez doloženého přínosu",
+          "en": "Higher cost with no documented benefit"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "not_for_human_use",
+    "detail": {
+      "cs": "Směs není registrovaným přípravkem nikde na světě a prodává se výhradně jako výzkumná chemikálie.\n\nSložky mají různý stav, ale směs jako celek nespadá do žádného legálního režimu.",
+      "en": "The mixture is not a registered product anywhere in the world and is sold solely as a research chemical.\n\nThe components differ in status, but the mixture as a whole falls under no legal regime."
+    },
+    "wadaProhibited": true,
+    "wadaCategory": "S2: peptidové hormony, růstové faktory a příbuzné látky (TB-500 ve složení, zakázáno stále)",
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii neexistuje registrovaný přípravek s tímhle složením a prodej k humánnímu použití je nezákonný.\n\nPro sportovce je podstatné, že směs obsahuje TB-500 i KPV, tedy dvě látky zakázané v soutěži i mimo ni.",
+      "en": "There is no registered product with this composition in Czechia or the European Union and sale for human use is unlawful.\n\nFor athletes, the mixture contains both TB-500 and KPV, two substances banned in and out of competition."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 265,
+    "glyph": "repair"
+  },
+  "sources": [
+    {
+      "title": "Rešerše literatury ke kombinaci regeneračních a protizánětlivých peptidů",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=BPC-157+TB-500+GHK-Cu+KPV+combination",
+      "type": "review"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

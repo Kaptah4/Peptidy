@@ -1,0 +1,406 @@
+{
+  "id": "glow",
+  "name": "GLOW (směs)",
+  "aliases": [
+    "glow blend",
+    "GHK-Cu s BPC-157 a TB-500"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "synthetic_peptide_analog",
+  "classNote": {
+    "cs": "Není to samostatná látka, ale tři látky v jedné vialce: GHK-Cu, BPC-157 a TB-500, lyofilizované společně.\n\nPodrobnosti o každé z nich najdete v jejich vlastních záznamech. Tenhle záznam existuje proto, že se směs prodává, jako by šlo o jeden přípravek, a to má důsledky, které u samostatných látek nenastávají.\n\nPoměr složek se mezi prodejci liší a na vialce bývá uvedený součet, ne rozpis. Kolik čeho si člověk píchá, se tedy z označení často nedozví.",
+    "en": "It is not a single substance but three substances in one vial: GHK-Cu, BPC-157 and TB-500, lyophilised together.\n\nDetails of each are in their own entries. This entry exists because the mixture is sold as though it were one product, and that has consequences which do not arise with the individual substances.\n\nThe ratio of components differs between sellers and the vial usually states a total rather than a breakdown. What amount of what a person is injecting therefore often cannot be told from the label."
+  },
+  "categories": [
+    "repair",
+    "cosmetic"
+  ],
+  "primaryCategory": "repair",
+  "history": {
+    "discoveredYear": 2018,
+    "originalPurpose": {
+      "cs": "Směs nevznikla ve výzkumu, ale v obchodu. Tři látky, které se stejně často kupovaly společně, začali dodavatelé nabízet v jedné vialce jako hotový balíček na hojení a na pleť.\n\nNázev je marketingový a nemá s odbornou literaturou nic společného. Právě proto se pod ním u různých prodejců skrývá různý poměr složek.",
+      "en": "The mixture did not arise in research but in commerce. Three substances that were being bought together anyway were offered by suppliers in a single vial as a ready-made package for healing and skin.\n\nThe name is a marketing one and has nothing to do with the scientific literature. That is precisely why different sellers hide different ratios behind it."
+    },
+    "milestones": [
+      {
+        "year": 2018,
+        "event": {
+          "cs": "Na šedém trhu se objevují první hotové směsi tří peptidů prodávané pod jedním názvem. Argumentem je pohodlí a nižší cena než při nákupu tří vialek.",
+          "en": "The first ready-made three-peptide mixtures sold under a single name appear on the grey market. The argument is convenience and a lower price than buying three vials."
+        }
+      },
+      {
+        "year": 2021,
+        "event": {
+          "cs": "Směs se rozšiřuje mezi uživateli, kteří ji berou spíš kvůli pleti a vlasům než kvůli hojení. Poměr složek se u různých dodavatelů liší a ustálený standard nevzniká.",
+          "en": "The mixture spreads among users who take it for skin and hair rather than for healing. Component ratios differ between suppliers and no settled standard emerges."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Nikde na světě nejde o registrovaný přípravek a v žádné podobě neprošla směs klinickým hodnocením. Jde výhradně o zboží šedého trhu.\n\nJednotlivé složky mají různý stav: GHK-Cu je běžnou kosmetickou složkou, BPC-157 a TB-500 jsou výzkumné chemikálie. Ve směsi se z toho stává jedna položka, u které neplatí ani jeden z těch režimů.",
+      "en": "Nowhere in the world is this a registered product, and in no form has the mixture been through a clinical evaluation. It is purely a grey-market item.\n\nThe individual components differ in status: GHK-Cu is a common cosmetic ingredient, BPC-157 and TB-500 are research chemicals. In a mixture all of that becomes a single item to which neither regime applies."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeSource": "unknown",
+    "halfLifeNote": {
+      "cs": "Poločas nelze uvést, protože se ve vialce potkávají tři různé látky s různým chováním v těle. Údaje k jednotlivým složkám najdete v jejich vlastních záznamech.\n\nPro praxi je podstatnější něco jiného. Když se tři látky podávají v jedné injekci, nedá se u ničeho, co se objeví, poznat, která z nich za to může. To platí pro účinek i pro nesnášenlivost.\n\nA v jednom ohledu je situace horší než u tří samostatných vialek: při potížích se musí vysadit všechno najednou, protože jinak to nejde.",
+      "en": "No half-life can be given, because three different substances with different behaviour in the body meet in the vial. Figures for each component are in their own entries.\n\nSomething else matters more in practice. When three substances are given in one injection, nothing that appears can be attributed to any one of them. That holds for effect and for intolerance alike.\n\nAnd in one respect the situation is worse than with three separate vials: if problems arise, everything has to be stopped at once, because there is no other way."
+    },
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje. Všechny tři složky se v trávicím traktu rozloží.",
+      "en": "It does not work by mouth. All three components are broken down in the digestive tract."
+    }
+  },
+  "evidence": {
+    "grade": "E",
+    "summary": {
+      "cs": "Pro tuhle směs neexistuje žádná studie. Ani humánní, ani zvířecí, ani laboratorní.\n\nCo existuje, jsou data k jednotlivým složkám, a ta jsou různě silná. GHK-Cu má studie z kosmetiky a z buněčných kultur. BPC-157 má rozsáhlé zvířecí práce a u lidí nic. TB-500 má zvířecí práce k hojení a u lidí nic.\n\nCo z toho neplyne: že by se účinky sčítaly. Kombinace tří látek, u kterých se doufá, že fungují, nezvyšuje pravděpodobnost, že fungují.\n\nStupeň E tedy nepatří jednotlivým složkám, ale směsi jako takové. Je to nejnižší možný stupeň a odpovídá tomu, že o téhle konkrétní kombinaci není známo nic.",
+      "en": "No study exists for this mixture. None in humans, none in animals, none in the laboratory.\n\nWhat exists is data on the individual components, of varying strength. GHK-Cu has studies from cosmetics and cell cultures. BPC-157 has extensive animal work and nothing in humans. TB-500 has animal healing work and nothing in humans.\n\nWhat does not follow: that the effects add up. Combining three substances one hopes work does not raise the probability that they work.\n\nGrade E therefore belongs not to the individual components but to the mixture as such. It is the lowest possible grade and reflects that nothing is known about this particular combination."
+    },
+    "humanTrialCount": 0,
+    "findings": [
+      {
+        "claim": {
+          "cs": "Pro směs jako takovou nebyla publikována žádná studie. Údaje existují pouze k jednotlivým složkám.",
+          "en": "No study of the mixture as such has been published. Data exist only for the individual components."
+        },
+        "species": "other",
+        "studyType": "review",
+        "outcome": "mixed",
+        "citation": "Rešerše literatury ke kombinaci GHK-Cu, BPC-157 a TB-500."
+      }
+    ],
+    "replicationStatus": "not_replicated"
+  },
+  "risk": {
+    "tier": "R3",
+    "reasons": [
+      {
+        "cs": "Žádná ze tří složek nemá humánní bezpečnostní data pro injekční podání a jejich kombinace nebyla zkoumána vůbec.",
+        "en": "None of the three components has human safety data for injection, and their combination has not been studied at all."
+      },
+      {
+        "cs": "Poměr složek se mezi prodejci liší a na vialce bývá uvedený jen součet. Člověk tedy nezná dávku ani jedné z látek, které si podává.",
+        "en": "The ratio differs between sellers and the vial usually states only a total. So a person does not know the dose of any of the substances they are injecting."
+      },
+      {
+        "cs": "Nejistota v obsahu se u směsi násobí. U jedné látky jde o jednu neznámou, tady o tři najednou.",
+        "en": "Uncertainty about content multiplies in a mixture. With one substance there is one unknown; here there are three at once."
+      },
+      {
+        "cs": "Při jakékoli potíži nelze zjistit, která složka ji způsobila, a nelze vysadit jen ji.",
+        "en": "If any problem arises, it is impossible to determine which component caused it, and impossible to stop only that one."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Nejsou publikovány, protože směs nikdo nesleduje. To neznamená, že nenastaly.",
+        "en": "None published, because nobody monitors the mixture. That does not mean none occurred."
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Teoretická obava z podpory nepoznaného nádoru se u téhle směsi nezmírňuje, ale zdvojnásobuje. GHK-Cu i TB-500 působí na cévní zásobení a přestavbu tkáně, tedy na děje, které nádorová tkáň využívá k růstu.",
+        "en": "The theoretical concern about promoting an undetected tumour is not eased by this mixture but doubled. Both GHK-Cu and TB-500 act on blood supply and tissue remodelling, processes tumour tissue uses to grow."
+      },
+      {
+        "cs": "Měď z GHK-Cu se ve směsi podává opakovaně a bez možnosti odečíst, kolik jí člověk dostává. U mědi je rozdíl mezi potřebným a škodlivým množstvím překvapivě malý.",
+        "en": "Copper from GHK-Cu is given repeatedly in the mixture with no way to work out how much is received. With copper, the gap between the necessary and the harmful amount is surprisingly small."
+      },
+      {
+        "cs": "Alergická reakce na jednu ze složek znamená vysadit všechny tři a nedozvědět se, na kterou to bylo.",
+        "en": "An allergic reaction to one component means stopping all three and never learning which one it was."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Odůvodnění směsi zní, že každá složka pokrývá jinou část hojení. BPC-157 má podle zvířecích prací působit na cévní a šlachové buňky, TB-500 na přesun buněk do místa poranění a GHK-Cu na přestavbu mezibuněčné hmoty a zesíťování kolagenu.\n\nNa papíře to dává smysl a mechanismy si neodporují. Jeden má přivést stavitele, druhý je nasměrovat a třetí dodat materiál.\n\nJenže tahle úvaha je celá odvozená z mechanismů, ne z výsledků. Ani u jedné ze složek není u člověka doloženo, že hojení urychluje, a o jejich společném podání není známo nic.\n\nA je tu ještě jedna vrstva, kterou nabídky vynechávají. Skládat účinky se dá jen tehdy, když se dají oddělit. Ve směsi s pevným poměrem se oddělit nedají, takže se nedá ani zjistit, jestli k něčemu jsou.",
+    "en": "The rationale for the mixture is that each component covers a different part of healing. According to animal work, BPC-157 acts on vascular and tendon cells, TB-500 on moving cells to the injury site, and GHK-Cu on remodelling the extracellular matrix and cross-linking collagen.\n\nOn paper it makes sense and the mechanisms do not conflict. One brings the builders, the second directs them, the third supplies the material.\n\nBut this reasoning is derived entirely from mechanisms, not from results. For none of the components is it documented in humans that it speeds healing, and about giving them together nothing is known.\n\nAnd there is one more layer the listings leave out. Effects can only be combined if they can be separated. In a fixed-ratio mixture they cannot, so it is impossible even to find out whether they are good for anything."
+  },
+  "mechanismSimple": {
+    "cs": "Tři peptidy na hojení a pleť v jedné vialce. Odůvodnění zní, že se doplňují, ale žádná studie směs nikdy nezkoumala a poměr složek se u každého prodejce liší.",
+    "en": "Three peptides for healing and skin in one vial. The rationale is that they complement each other, but no study has ever examined the mixture and the ratio differs with every seller."
+  },
+  "claimedUses": [
+    {
+      "cs": "Rychlejší hojení šlach, kloubů a svalů",
+      "en": "Faster healing of tendons, joints and muscles"
+    },
+    {
+      "cs": "Lepší vzhled pleti a vlasů",
+      "en": "Better appearance of skin and hair"
+    },
+    {
+      "cs": "Regenerace po zátěži",
+      "en": "Recovery after exertion"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "U směsi jako takové nic; údaje k jednotlivým složkám najdete v jejich záznamech",
+      "en": "Nothing for the mixture as such; data on the individual components are in their entries"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Tři látky najednou zabírají líp než jedna.",
+        "en": "Three substances at once work better than one."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Spojit tři látky, u kterých se doufá, že fungují, nezvyšuje pravděpodobnost, že fungují. Jen znásobí nejistotu.\n\nU téhle směsi je to obzvlášť názorné. Ani u jedné ze tří složek není u člověka doložený účinek na hojení. Tři nedoložené účinky se nesečtou v jeden doložený.\n\nA co se ztratí navíc: možnost cokoli posoudit. Kdyby se stav zlepšil, není jak zjistit, čím to bylo, a kdyby se zhoršil, není jak zjistit, co vysadit.",
+        "en": "Combining three substances one hopes work does not raise the probability that they work. It only multiplies the uncertainty.\n\nWith this mixture that is particularly clear. For none of the three components is an effect on healing documented in humans. Three undocumented effects do not add up to one documented one.\n\nAnd something else is lost: the ability to judge anything. If things improved, there is no way to tell what did it, and if they worsened, no way to tell what to stop."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Ve směsi je to levnější než kupovat tři vialky.",
+        "en": "The mixture is cheaper than buying three vials."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Cena za vialku bývá opravdu nižší než součet tří samostatných. Jenže je potřeba vědět, za co se platí.\n\nNa vialce bývá uvedený součet miligramů, ne rozpis. Poměr složek se mezi prodejci liší a nikdo ho neověřuje. Levnější tedy může znamenat i to, že je ve směsi víc té nejlevnější složky.\n\nA je tu praktický důsledek, který cenu převáží: u směsi se nedá upravit dávka jedné látky bez toho, aby se upravily i ostatní.",
+        "en": "The price per vial is indeed usually lower than three separate ones. But it is worth knowing what is being paid for.\n\nThe vial usually states a total in milligrams, not a breakdown. Ratios differ between sellers and nobody verifies them. Cheaper may therefore also mean more of the cheapest component.\n\nAnd there is a practical consequence that outweighs the price: in a mixture the dose of one substance cannot be adjusted without adjusting the others."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": false,
+    "dataOrigin": "community_practice",
+    "route": [
+      "subcutaneous"
+    ],
+    "unit": "mg",
+    "notes": {
+      "cs": "Ověřené dávkování neexistuje a čísla se zde neuvádějí, protože by neměla smysl.\n\nDůvod je v tom, jak je směs prodávaná. Na vialce bývá uvedený součet, například padesát miligramů, ale rozpis chybí. Bez znalosti poměru se dávka žádné ze tří látek spočítat nedá.\n\nKdo chce mít nad dávkami kontrolu, musí koupit tři samostatné vialky. To je jediný způsob, jak vědět, kolik čeho si podává, a jediný způsob, jak při potížích vysadit jen jednu látku.",
+      "en": "No validated dosing exists and no figures are given here, because they would be meaningless.\n\nThe reason lies in how the mixture is sold. The vial usually states a total, for instance fifty milligrams, but no breakdown. Without knowing the ratio, the dose of any of the three substances cannot be calculated.\n\nAnyone wanting control over doses has to buy three separate vials. That is the only way to know what amount of what is being given, and the only way to stop just one substance if problems arise."
+    }
+  },
+  "cycling": {
+    "notes": {
+      "cs": "Doporučení k délce podávání u směsi neexistují a nemají odkud vzniknout, protože se liší i u jednotlivých složek.\n\nCo stojí za zmínku: GHK-Cu přináší měď, u které se dlouhodobé opakované podávání nedoporučuje bez znalosti množství. Ve směsi s neznámým poměrem se množství mědi zjistit nedá.",
+      "en": "There are no recommendations on dosing length for the mixture and none can arise, because they differ even for the individual components.\n\nWorth noting: GHK-Cu delivers copper, for which long-term repeated administration is not advised without knowing the amount. In a mixture with an unknown ratio, the amount of copper cannot be determined."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      50,
+      70
+    ],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce, chráněný před světlem.",
+      "en": "Powder refrigerated, protected from light."
+    },
+    "storageReconstituted": {
+      "cs": "Po naředění v chladničce, netřepat. Data o stabilitě směsi publikována nejsou, proto zde není uveden počet dnů.",
+      "en": "Refrigerated after reconstitution, do not shake. No stability data for the mixture are published, so no number of days is given here."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Ředí se jako jednotlivé peptidy, ale je tu jedna zvláštnost. Prášek bývá kvůli mědi v GHK-Cu namodralý, takže na rozdíl od většiny peptidů má směs barvu. To ale neříká nic o tom, kolik které složky ve vialce je.\n\nStabilita směsi je otázka, na kterou nikdo neodpověděl. Tři peptidy s různými vlastnostmi v jednom roztoku se nemusí chovat stejně jako každý zvlášť.\n\nA opakuje se tu základní potíž: bez rozpisu složek nelze spočítat, kolik čeho je v jednom dílku stříkačky.",
+      "en": "It is reconstituted like individual peptides, with one peculiarity. The powder is often bluish because of the copper in GHK-Cu, so unlike most peptides the mixture has a colour. That says nothing about how much of each component is in the vial.\n\nThe mixture's stability is a question nobody has answered. Three peptides with different properties in one solution need not behave as each does alone.\n\nAnd the basic problem recurs: without a component breakdown, there is no calculating how much of what is in one unit on the syringe."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [
+      {
+        "cs": "Reakce v místě vpichu",
+        "en": "Injection site reaction"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Nevolnost nebo kovová chuť v ústech po podání",
+        "en": "Nausea or a metallic taste after dosing"
+      },
+      {
+        "cs": "Bolest hlavy",
+        "en": "Headache"
+      }
+    ],
+    "serious": [],
+    "frequencyDataSource": "anecdotal",
+    "onsetTiming": {
+      "cs": "Popisované potíže se objevují krátce po podání. Kovová chuť bývá spojována s mědí z GHK-Cu.",
+      "en": "The reported complaints appear shortly after dosing. The metallic taste tends to be attributed to the copper from GHK-Cu."
+    },
+    "reversibility": {
+      "cs": "Popsané potíže po vysazení odezní. Vysadit ale znamená vysadit všechny tři látky najednou.",
+      "en": "The reported complaints resolve after stopping. But stopping means stopping all three substances at once."
+    },
+    "note": {
+      "cs": "Pro směs neexistuje žádný zdroj frekvencí nežádoucích účinků a ani nemůže existovat: nejde o standardizovaný přípravek, ale o zboží s proměnlivým složením.\n\nRoztřídění výše vychází z anekdotických zpráv a z toho, co je popsané u jednotlivých složek.\n\nA je tu jedna věc, která u směsi platí zvlášť. Pokud se objeví nežádoucí účinek, nedá se přiřadit ke složce. Zůstane jen údaj, že po téhle vialce bylo něco špatně, což je pro rozhodování o dalším postupu skoro nepoužitelné.",
+      "en": "No source of adverse effect frequencies exists for the mixture, and none can: this is not a standardised product but goods of variable composition.\n\nThe grouping above comes from anecdotal reports and from what is described for the individual components.\n\nAnd one thing applies particularly to a mixture. If an adverse effect appears, it cannot be assigned to a component. All that remains is the fact that something was wrong after this vial, which is nearly useless for deciding what to do next."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Aktivní nádorové onemocnění",
+        "en": "Active malignancy"
+      },
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Dětský a dospívající věk",
+        "en": "Childhood and adolescence"
+      },
+      {
+        "cs": "Wilsonova choroba, tedy dědičná porucha vylučování mědi",
+        "en": "Wilson's disease, a hereditary defect in copper excretion"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Nádor v anamnéze",
+        "en": "History of cancer"
+      },
+      {
+        "cs": "Onemocnění jater",
+        "en": "Liver disease"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Onkologická anamnéza",
+          "en": "History of cancer"
+        },
+        "concern": {
+          "cs": "Dvě ze tří složek působí na cévní zásobení a přestavbu tkáně, tedy na děje, které nádorová tkáň využívá. Ve směsi se obava nezmírňuje, ale zdvojnásobuje.",
+          "en": "Two of the three components act on blood supply and tissue remodelling, processes tumour tissue makes use of. In a mixture the concern is not eased but doubled."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé s poruchou vylučování mědi",
+          "en": "People with a copper excretion disorder"
+        },
+        "concern": {
+          "cs": "Podávání mědi je u nich zásadně nebezpečné a ve směsi s neznámým poměrem se navíc nedá zjistit, kolik mědi se podává.",
+          "en": "Administering copper is fundamentally dangerous for them, and in a mixture with an unknown ratio there is no way to determine how much copper is being given."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Žádná data u žádné ze složek. Zásah do růstu cév a přestavby tkání v době vývoje plodu není namístě.",
+          "en": "No data for any component. Interfering with vessel growth and tissue remodelling while a fetus is developing is not appropriate."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [],
+    "stopSignals": [
+      {
+        "cs": "Nový nebo zvětšující se útvar kdekoli na těle",
+        "en": "A new or growing lump anywhere on the body"
+      },
+      {
+        "cs": "Kovová chuť, nevolnost nebo bolest břicha, tedy možné příznaky nadbytku mědi",
+        "en": "Metallic taste, nausea or abdominal pain, possible signs of excess copper"
+      },
+      {
+        "cs": "Vyrážka nebo otok obličeje po podání",
+        "en": "Rash or facial swelling after dosing"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Běžná preventivní vyšetření podle věku",
+        "en": "Routine age-appropriate screening"
+      },
+      {
+        "cs": "Jaterní testy, pokud se směs podává dlouhodobě, kvůli mědi ve složení",
+        "en": "Liver tests if the mixture is used long-term, because of the copper it contains"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "klow",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "KLOW je tatáž směs doplněná o KPV. Podávat obojí najednou znamená zdvojit tři ze čtyř složek.\n\nV praxi se to stává tehdy, když si člověk koupí obě vialky v domnění, že jde o dva různé přípravky. Rozdíl je přitom v jediné přidané látce.",
+        "en": "KLOW is the same mixture with KPV added. Giving both at once means doubling three of the four components.\n\nIn practice this happens when someone buys both vials believing they are two different products. The difference is a single added substance."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Zdvojená dávka tří látek bez možnosti to spočítat",
+          "en": "A doubled dose of three substances with no way to calculate it"
+        },
+        {
+          "cs": "Vyšší náklady bez doloženého přínosu",
+          "en": "Higher cost with no documented benefit"
+        }
+      ]
+    },
+    {
+      "partnerId": "ghk-cu",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "GHK-Cu už je jednou ze složek směsi. Přidávat ho zvlášť znamená podávat jej dvakrát, jednou v známé dávce a jednou v neznámé.\n\nU mědi to není podružnost. Rozdíl mezi potřebným a škodlivým množstvím je u ní menší, než se čeká, a bez rozpisu složek směsi se celkové množství spočítat nedá.",
+        "en": "GHK-Cu is already one of the mixture's components. Adding it separately means giving it twice, once at a known dose and once at an unknown one.\n\nWith copper that is no trifle. The gap between the necessary and the harmful amount is smaller than expected, and without a component breakdown the total cannot be calculated."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Neznámé celkové množství mědi",
+          "en": "An unknown total amount of copper"
+        },
+        {
+          "cs": "Nemožnost přiřadit případné potíže ke konkrétní látce",
+          "en": "No way to attribute any problems to a particular substance"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "not_for_human_use",
+    "detail": {
+      "cs": "Směs není registrovaným přípravkem nikde na světě a prodává se výhradně jako výzkumná chemikálie.\n\nZa zmínku stojí, že složky mají různý stav. GHK-Cu je běžnou kosmetickou složkou, kterou lze legálně koupit v kosmetice. BPC-157 je v některých zemích na seznamu látek, u nichž příprava v lékárně představuje bezpečnostní riziko. TB-500 je zakázaný ve sportu.\n\nSměs nespadá ani do jednoho z těch režimů, protože žádný přípravek s tímhle složením neexistuje legálně.",
+      "en": "The mixture is not a registered product anywhere in the world and is sold solely as a research chemical.\n\nWorth noting that the components differ in status. GHK-Cu is a common cosmetic ingredient that can legally be bought in cosmetics. BPC-157 is, in some countries, on a list of substances whose pharmacy compounding poses a safety risk. TB-500 is banned in sport.\n\nThe mixture falls under none of these regimes, because no product with this composition exists legally."
+    },
+    "wadaProhibited": true,
+    "wadaCategory": "S2: peptidové hormony, růstové faktory a příbuzné látky (TB-500 ve složení, zakázáno stále)",
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii neexistuje registrovaný přípravek s tímhle složením a prodej k humánnímu použití je nezákonný.\n\nPro sportovce je podstatné, že směs obsahuje TB-500, který je zakázaný v soutěži i mimo ni. Na složení vialky se přitom nedá spolehnout ani při obhajobě, ani při plánování.",
+      "en": "There is no registered product with this composition in Czechia or the European Union and sale for human use is unlawful.\n\nFor athletes, the mixture contains TB-500, which is banned in and out of competition. And the vial's composition cannot be relied on, either as a defence or for planning."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 261,
+    "glyph": "repair"
+  },
+  "sources": [
+    {
+      "title": "Rešerše literatury ke kombinaci regeneračních peptidů",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=BPC-157+TB-500+GHK-Cu+combination",
+      "type": "review"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

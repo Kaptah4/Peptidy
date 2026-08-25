@@ -1,0 +1,425 @@
+{
+  "id": "matrixyl-3000",
+  "name": "Matrixyl 3000",
+  "aliases": [
+    "palmitoyl tripeptide-1 a palmitoyl tetrapeptide-7",
+    "pal-GHK a pal-GQPR"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "cosmetic_peptide",
+  "classNote": {
+    "cs": "Není to jedna látka, ale obchodní název pro směs dvou kosmetických peptidů. Oba mají na sobě navázanou mastnou kyselinu, což je u kosmetických peptidů běžná úprava.\n\nPrvní z nich je palmitoylovaná verze GHK, tedy téhož tripeptidu, který v tomhle katalogu najdete samostatně jako GHK-Cu, jen bez mědi. Druhý je čtyřaminokyselinový peptid s protizánětlivým působením.\n\nMastná kyselina má jediný účel: udělat z ve vodě rozpustného peptidu molekulu, která lépe projde tukovou vrstvou na povrchu kůže.",
+    "en": "It is not a single substance but a trade name for a mixture of two cosmetic peptides. Both carry an attached fatty acid, a common modification for cosmetic peptides.\n\nThe first is a palmitoylated version of GHK, the same tripeptide found separately in this catalogue as GHK-Cu, only without the copper. The second is a four-amino-acid peptide with anti-inflammatory action.\n\nThe fatty acid has a single purpose: to turn a water-soluble peptide into a molecule that passes more easily through the fatty layer on the skin surface."
+  },
+  "categories": [
+    "cosmetic"
+  ],
+  "primaryCategory": "cosmetic",
+  "history": {
+    "discoveredYear": 2000,
+    "originalPurpose": {
+      "cs": "Vznikl z pozorování, že krátké úseky kolagenu působí v kůži jako signál k opravě. Když se kolagen poškodí, zůstávají po něm fragmenty, a ty tělu sdělují, že je potřeba tvořit nový.\n\nMyšlenka byla dodat tenhle signál zvenčí a přesvědčit kůži, aby začala kolagen tvořit, aniž by k tomu musela být poškozená.",
+      "en": "It grew from the observation that short stretches of collagen act in the skin as a repair signal. When collagen is damaged, fragments remain, and they tell the body new collagen is needed.\n\nThe idea was to supply that signal from outside and persuade the skin to start making collagen without having to be damaged first."
+    },
+    "milestones": [
+      {
+        "year": 2000,
+        "event": {
+          "cs": "Na trh přichází původní Matrixyl s peptidem odvozeným od fragmentu kolagenu. Stává se jednou z nejprodávanějších kosmetických surovin.",
+          "en": "The original Matrixyl arrives, with a peptide derived from a collagen fragment. It becomes one of the best-selling cosmetic raw materials."
+        }
+      },
+      {
+        "year": 2006,
+        "event": {
+          "cs": "Následuje Matrixyl 3000, tedy směs dvou jiných peptidů. Výrobce uvádí studie popisující zmenšení hloubky vrásek při dlouhodobém používání.",
+          "en": "Matrixyl 3000 follows, a mixture of two different peptides. The manufacturer reports studies describing reduced wrinkle depth with long-term use."
+        }
+      },
+      {
+        "year": 2013,
+        "event": {
+          "cs": "Peptidy tohoto typu se stávají standardní složkou sér proti stárnutí pleti. Nezávislé práce jsou vzácné, ale u příbuzného peptidu z původní řady vycházejí i studie mimo okruh výrobce.",
+          "en": "Peptides of this type become a standard ingredient in anti-ageing serums. Independent work is rare, but for a related peptide from the original line, studies outside the manufacturer's circle do appear."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Běžná a legální kosmetická složka, kterou najdete ve velké části sér proti vráskám. V seznamu složek ji poznáte podle názvů palmitoyl tripeptide-1 a palmitoyl tetrapeptide-7.\n\nNa rozdíl od většiny látek v tomhle katalogu se prodává i v hotových přípravcích z lékárny a drogerie, tedy v podobě, u které je aspoň zaručeno složení.",
+      "en": "A common and legal cosmetic ingredient found in a large share of anti-wrinkle serums. In an ingredient list it is recognisable by the names palmitoyl tripeptide-1 and palmitoyl tetrapeptide-7.\n\nUnlike most substances in this catalogue it is also sold in finished products from pharmacies and drugstores, that is in a form where at least the composition is guaranteed."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeSource": "unknown",
+    "halfLifeNote": {
+      "cs": "U kosmetické složky se poločas neuvádí a data k němu nejsou. Rozhodující otázka zní jinak: dostane se peptid pod povrch kůže?\n\nU téhle skupiny je odpověď o něco příznivější než u ostatních kosmetických peptidů. Navázaná mastná kyselina dělá z molekuly něco, co se svým chováním blíží tukům, a rohová vrstva kůže právě takové látky propouští ochotněji.\n\nPublikované práce s příbuzným peptidem z téže řady průnik do kůže popisují. Kolik se ho dostane až tam, kde sídlí buňky tvořící kolagen, je ale u konkrétního přípravku otázka receptury, ne samotné složky.",
+      "en": "For a cosmetic ingredient no half-life is given and no data exist. The decisive question is different: does the peptide get below the skin surface?\n\nFor this group the answer is somewhat more favourable than for other cosmetic peptides. The attached fatty acid makes the molecule behave more like a fat, and the stratum corneum lets such substances through more readily.\n\nPublished work on a related peptide from the same line does describe penetration into the skin. How much reaches the cells that make collagen is, for any given product, a question of formulation rather than of the ingredient itself."
+    },
+    "oralBioavailability": {
+      "cs": "Nevztahuje se. Látka je určená k nanášení na kůži.",
+      "en": "Not applicable. The substance is meant for application to the skin."
+    }
+  },
+  "evidence": {
+    "grade": "C",
+    "summary": {
+      "cs": "Doklady existují a jsou na kosmetické poměry ucelenější než u peptidů napodobujících botulotoxin. Většina jich ale i tady pochází od výrobců.\n\nCo doloženo je: peptidy odvozené od fragmentů kolagenu v buněčných kulturách zvyšují tvorbu složek mezibuněčné hmoty. Studie výrobce popisují po dvou až třech měsících nanášení zmenšení hloubky vrásek. U příbuzného peptidu z původní řady existují i práce mimo okruh výrobce, které popisují mírné zlepšení vzhledu pleti.\n\nV čem je potíž: účinky jsou mírné a měří se přístroji, které zachytí i změnu způsobenou samotnou hydratací. Bez srovnání se stejným krémem bez peptidu se dá jen těžko říct, co udělal peptid.\n\nCo doloženo není: cokoli, co by se blížilo účinku ošetření u dermatologa. Kosmetický peptid nedokáže nahradit ani retinoidy, ani zákroky, u kterých je tvorba kolagenu doložená.",
+      "en": "Evidence exists and, by cosmetic standards, is more coherent than for peptides mimicking botulinum toxin. Most of it, however, still comes from manufacturers.\n\nWhat is documented: peptides derived from collagen fragments increase production of extracellular matrix components in cell cultures. Manufacturer studies describe reduced wrinkle depth after two to three months of application. For a related peptide from the original line there is also work outside the manufacturer's circle describing mild improvement in skin appearance.\n\nWhere the problem lies: the effects are modest and measured with instruments that also capture changes caused by hydration alone. Without comparison against the same cream without the peptide, it is hard to say what the peptide did.\n\nWhat is not documented: anything approaching the effect of a dermatological procedure. A cosmetic peptide replaces neither retinoids nor treatments in which collagen formation is documented."
+    },
+    "humanTrialCount": 3,
+    "findings": [
+      {
+        "claim": {
+          "cs": "Ve studiích výrobce se po dvou až třech měsících nanášení zmenšila hloubka vrásek.",
+          "en": "In manufacturer studies, wrinkle depth decreased after two to three months of application."
+        },
+        "species": "human",
+        "studyType": "open_label",
+        "outcome": "positive",
+        "citation": "Studie dodavatele suroviny, malé soubory dobrovolnic."
+      },
+      {
+        "claim": {
+          "cs": "U příbuzného peptidu z téže řady popisují i práce mimo okruh výrobce mírné zlepšení vzhledu pleti.",
+          "en": "For a related peptide from the same line, work outside the manufacturer's circle also describes mild improvement in skin appearance."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "mixed",
+        "citation": "Nezávislé práce s palmitoylovaným pentapeptidem."
+      },
+      {
+        "claim": {
+          "cs": "V buněčných kulturách zvyšují tyhle peptidy tvorbu složek mezibuněčné hmoty.",
+          "en": "In cell cultures these peptides increase production of extracellular matrix components."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "positive",
+        "citation": "Laboratorní práce s peptidy odvozenými od fragmentů kolagenu."
+      }
+    ],
+    "replicationStatus": "not_replicated"
+  },
+  "risk": {
+    "tier": "R1",
+    "reasons": [
+      {
+        "cs": "Běžná kosmetická složka s dlouhou historií používání a s příznivým bezpečnostním profilem při nanášení na kůži.",
+        "en": "A common cosmetic ingredient with a long history of use and a favourable safety profile when applied to the skin."
+      },
+      {
+        "cs": "Prodává se převážně v hotových přípravcích, tedy v podobě, kde je složení zaručené a přípravek prošel hodnocením bezpečnosti.",
+        "en": "It is sold mainly in finished products, in a form where the composition is guaranteed and the product has undergone a safety assessment."
+      },
+      {
+        "cs": "Nejde o látku s hormonálním ani růstovým působením v těle. Popisované působení se týká tvorby mezibuněčné hmoty v kůži.",
+        "en": "It is not a substance with hormonal or systemic growth action. The described action concerns the production of extracellular matrix in the skin."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "U nanášení na kůži nejsou popsané.",
+        "en": "None described for application to the skin."
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Jeden z peptidů je příbuzný GHK, tedy molekule, která podporuje přestavbu tkáně. U nanášení na kůži je to zamýšlené působení, u injekčního podání kosmetické suroviny by to byla úplně jiná situace.",
+        "en": "One of the peptides is related to GHK, a molecule that promotes tissue remodelling. Applied to skin that is the intended action; injecting a cosmetic raw material would be an entirely different situation."
+      },
+      {
+        "cs": "Podpora tvorby mezibuněčné hmoty je žádoucí u stárnoucí pleti a nežádoucí tam, kde už nadměrné jizvení probíhá. U sklonu ke keloidním jizvám je namístě opatrnost.",
+        "en": "Promoting extracellular matrix formation is desirable in ageing skin and undesirable where excessive scarring is already occurring. Caution applies in those prone to keloid scars."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Kolagen v kůži se neustále rozkládá a tvoří znovu. Když se rozloží, zůstanou po něm krátké úseky, a ty fungují jako zpráva pro buňky, které kolagen vyrábějí: je potřeba dodat nový.\n\nPeptidy v téhle směsi tenhle signál napodobují. Kůži se tím podsouvá informace, že je co opravovat, aniž by k poškození došlo.\n\nDruhá složka směsi působí jinak. Tlumí zánětlivé pochody, které přestavbu kůže brzdí, takže na sebe obě části mají navazovat: jedna přidá signál, druhá odstraní brzdu.\n\nNavázaná mastná kyselina do mechanismu nezasahuje. Slouží jen k tomu, aby se molekula dostala přes tukovou vrstvu na povrchu kůže, což je u peptidů rozpustných ve vodě hlavní překážka.",
+    "en": "Collagen in the skin is constantly broken down and rebuilt. When it breaks down, short stretches remain, and they act as a message to the cells that make collagen: new collagen is needed.\n\nThe peptides in this mixture mimic that signal. The skin is thus fed the information that there is something to repair, without damage having occurred.\n\nThe second component of the mixture acts differently. It dampens inflammatory processes that hold back skin remodelling, so the two parts are meant to work together: one adds the signal, the other removes the brake.\n\nThe attached fatty acid plays no part in the mechanism. It serves only to get the molecule through the fatty layer on the skin surface, the main obstacle for water-soluble peptides."
+  },
+  "mechanismSimple": {
+    "cs": "Napodobuje zprávu, kterou si kůže posílá, když je potřeba vyrobit nový kolagen. Mastná kyselina na molekule jí pomáhá projít povrchem kůže. Účinek je mírný a většina dokladů pochází od výrobce.",
+    "en": "It mimics the message the skin sends itself when new collagen is needed. The fatty acid on the molecule helps it cross the skin surface. The effect is modest and most of the evidence comes from the manufacturer."
+  },
+  "claimedUses": [
+    {
+      "cs": "Zmírnění vrásek z ubývajícího kolagenu",
+      "en": "Softening of wrinkles from declining collagen"
+    },
+    {
+      "cs": "Zpevnění pleti",
+      "en": "Firming of the skin"
+    },
+    {
+      "cs": "Podpora obnovy kůže",
+      "en": "Support for skin renewal"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "V buněčných kulturách vyšší tvorba složek mezibuněčné hmoty",
+      "en": "Higher production of extracellular matrix components in cell cultures"
+    },
+    {
+      "cs": "Ve studiích výrobce mírné zmenšení hloubky vrásek",
+      "en": "Modest reduction of wrinkle depth in manufacturer studies"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Nahradí retinol nebo zákrok u dermatologa.",
+        "en": "It replaces retinol or a dermatological procedure."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Účinky kosmetických peptidů jsou mírné a měří se v jednotkách procent změny hloubky vrásky.\n\nU retinoidů je situace jiná: jejich působení na kůži je doložené nezávislými klinickými studiemi a je řádově výraznější. Totéž platí o zákrocích, které kolagen tvoří přímo tím, že kůži řízeně poraní.\n\nTo neznamená, že je peptid k ničemu. Znamená to, že patří na jiné místo pořadí: je to jemná a dobře snášená složka, ne náhrada za postupy s doloženým účinkem.",
+        "en": "The effects of cosmetic peptides are modest and measured in single-digit percentage changes in wrinkle depth.\n\nWith retinoids the situation differs: their action on skin is documented by independent clinical trials and is an order of magnitude larger. The same holds for procedures that build collagen directly by injuring the skin in a controlled way.\n\nThat does not mean the peptide is useless. It means it belongs elsewhere in the ranking: a gentle, well-tolerated ingredient, not a substitute for approaches with documented effect."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Čím vyšší koncentrace, tím lepší výsledek.",
+        "en": "The higher the concentration, the better the result."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "U kosmetických peptidů to neplatí a je za tím jednoduchý důvod. Omezením není množství peptidu v krému, ale to, kolik ho projde přes povrch kůže.\n\nJakmile je téhle cesty využito naplno, další peptid v přípravku zůstane na povrchu a smyje se.\n\nProto jsou u těchhle složek doporučené koncentrace poměrně nízké a přípravky s několikanásobkem obvyklé dávky nemají odkud vzít lepší výsledek. Spíš přibude podráždění.",
+        "en": "For cosmetic peptides it does not hold, and for a simple reason. The limit is not how much peptide is in the cream but how much passes through the skin surface.\n\nOnce that route is used to capacity, further peptide in the product stays on the surface and washes off.\n\nThat is why recommended concentrations for these ingredients are fairly low, and products with several times the usual dose have nowhere to draw a better result from. What increases is irritation."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Je to totéž co GHK-Cu, jen v krému.",
+        "en": "It is the same as GHK-Cu, only in a cream."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Jedna ze dvou složek směsi opravdu vychází z GHK, tedy z téhož tripeptidu. Rozdíl je ve dvou věcech.\n\nZa prvé, tady chybí měď. U GHK-Cu je právě měď tím, co molekula přináší a co je pro zesíťování kolagenu potřeba. Palmitoylovaná verze měď neváže.\n\nZa druhé, je tu navázaná mastná kyselina, která mění chování molekuly na povrchu kůže.\n\nJsou to tedy příbuzné, ale ne totožné látky, a data se mezi nimi nepřenášejí. Je to stejné pravidlo jako všude jinde v tomhle katalogu.",
+        "en": "One of the two components of the mixture really does derive from GHK, the same tripeptide. The difference lies in two things.\n\nFirst, there is no copper here. With GHK-Cu the copper is precisely what the molecule delivers and what collagen cross-linking needs. The palmitoylated version does not bind copper.\n\nSecond, there is an attached fatty acid that changes the molecule's behaviour at the skin surface.\n\nSo they are related but not identical substances, and data do not transfer between them. It is the same rule as everywhere else in this catalogue."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "community_practice",
+    "route": [
+      "topical"
+    ],
+    "unit": "mg",
+    "startingDose": "v kosmetice se používají koncentrace 3 až 8 % obchodního roztoku v přípravku",
+    "maintenanceDose": "nanášení jednou až dvakrát denně na obličej a krk",
+    "maxReported": "8 % obchodního roztoku je obvyklá horní hranice",
+    "frequency": "denně, dlouhodobě",
+    "timing": {
+      "cs": "Nanáší se na čistou pleť, ráno nebo večer. Účinek se popisuje jako postupný, s hodnocením po dvou až třech měsících.",
+      "en": "Applied to clean skin, morning or evening. The effect is described as gradual, assessed after two to three months."
+    },
+    "notes": {
+      "cs": "Koncentrace pocházejí z doporučení dodavatele suroviny, ne z klinických studií.\n\nStejná past jako u ostatních kosmetických peptidů platí i tady: procenta uváděná na obalu se týkají obchodního roztoku, ve kterém je samotného peptidu jen zlomek. Údaj o osmi procentech tedy neznamená osm procent peptidu.\n\nA jedna praktická věc. U téhle složky rozhoduje receptura přípravku víc než koncentrace: peptid s navázanou mastnou kyselinou potřebuje základ, ve kterém zůstane stabilní a ze kterého se uvolní. To je důvod, proč hotový přípravek od výrobce, který ví, co dělá, obvykle převáží nad domácím mícháním.",
+      "en": "The concentrations come from the raw material supplier's recommendations, not from clinical trials.\n\nThe same trap as with other cosmetic peptides applies: the percentages on the label refer to a commercial solution in which the peptide itself is only a fraction. Eight percent therefore does not mean eight percent peptide.\n\nAnd one practical point. For this ingredient the formulation matters more than the concentration: a peptide with an attached fatty acid needs a base in which it stays stable and from which it is released. That is why a finished product from a manufacturer who knows what they are doing usually beats home mixing."
+    }
+  },
+  "cycling": {
+    "notes": {
+      "cs": "Kúry a pauzy se neuplatňují. Přípravky s tímhle peptidem se používají dlouhodobě a účinek, pokud nějaký je, závisí na pravidelnosti.\n\nHodnocení má smysl nejdřív po dvou až třech měsících, protože tolik trvá přestavba kolagenu v kůži. Krátké vyzkoušení nemá co ukázat.",
+      "en": "Cycles and breaks do not apply. Products with this peptide are used long-term and the effect, if any, depends on regularity.\n\nAssessment makes sense at the earliest after two to three months, because that is how long collagen remodelling in the skin takes. A brief trial has nothing to show."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      50,
+      100
+    ],
+    "diluent": "kosmetický základ; pro injekční podání se látka nepoužívá",
+    "storageLyophilized": {
+      "cs": "Surovina v chladu a ve tmě, podle údajů dodavatele.",
+      "en": "Raw material cool and dark, according to the supplier's information."
+    },
+    "storageReconstituted": {
+      "cs": "Hotový přípravek podle údajů na obalu. U domácí přípravy je nutná konzervace, protože vodný základ bez konzervantu je živnou půdou pro bakterie.",
+      "en": "A finished product according to its label. Home preparation requires a preservative, because an aqueous base without one is a breeding ground for bacteria."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Surovina se prodává jako roztok určený k zamíchání do kosmetického základu, ne jako lyofilizovaný prášek k ředění vodou.\n\nU domácí přípravy jsou tři obvyklé problémy: konzervace, pH základu a stabilita peptidu v něm. Peptid s navázanou mastnou kyselinou se navíc ve vodném základu bez emulgátoru rovnoměrně nerozptýlí.\n\nProto u téhle složky platí víc než jinde, že hotový přípravek dává smysl. Rozdíl mezi ním a domácí směsí není v peptidu, ale ve všem ostatním kolem něj.",
+      "en": "The raw material is sold as a solution to be blended into a cosmetic base, not as a lyophilised powder to be reconstituted with water.\n\nHome preparation has three usual problems: preservation, the pH of the base and the peptide's stability in it. A peptide with an attached fatty acid also will not disperse evenly in an aqueous base without an emulsifier.\n\nSo for this ingredient, more than elsewhere, a finished product makes sense. The difference between it and a home mixture lies not in the peptide but in everything around it."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [],
+    "uncommon": [
+      {
+        "cs": "Podráždění nebo zarudnutí kůže",
+        "en": "Skin irritation or redness"
+      },
+      {
+        "cs": "Kontaktní alergická reakce",
+        "en": "Contact allergic reaction"
+      }
+    ],
+    "serious": [],
+    "frequencyDataSource": "postmarketing",
+    "onsetTiming": {
+      "cs": "Podráždění se objevuje během prvních dnů. Deklarovaný účinek na vrásky se hodnotí až po měsících.",
+      "en": "Irritation appears within the first days. The claimed effect on wrinkles is assessed only after months."
+    },
+    "reversibility": {
+      "cs": "Podráždění po vysazení odezní. Vzhled pleti se vrací do původního stavu, protože se nic natrvalo nemění.",
+      "en": "Irritation resolves after stopping. Skin appearance returns to its original state, because nothing is permanently changed."
+    },
+    "note": {
+      "cs": "Údaje pocházejí z běžného kosmetického používání a z hlášení po uvedení na trh. Pro nanášení na kůži je to přiměřený zdroj a snášenlivost téhle skupiny peptidů je dobrá.\n\nCo tenhle zdroj nepokrývá, je injekční podání kosmetické suroviny. To se u peptidů s navázanou mastnou kyselinou objevuje méně často než u jiných kosmetických složek, ale objevuje. Data k němu nejsou žádná a látka pro něj není vyrobena.",
+      "en": "The data come from ordinary cosmetic use and post-marketing reporting. For skin application that is an adequate source and this peptide group's tolerability is good.\n\nWhat that source does not cover is injection of a cosmetic raw material. With peptides carrying an attached fatty acid this appears less often than with other cosmetic ingredients, but it does appear. There are no data on it and the substance is not made for it."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Injekční podání kosmetické suroviny",
+        "en": "Injection of a cosmetic raw material"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Známá alergie na složky přípravku",
+        "en": "Known allergy to the product's ingredients"
+      },
+      {
+        "cs": "Sklon ke keloidním jizvám",
+        "en": "A tendency to keloid scars"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Kdokoli zvažující injekční podání",
+          "en": "Anyone considering injection"
+        },
+        "concern": {
+          "cs": "Kosmetická surovina nesplňuje požadavky na sterilitu ani čistotu pro injekční přípravky a pro podání pod kůži nebyla nikdy zkoušena.",
+          "en": "A cosmetic raw material meets neither the sterility nor the purity requirements for injectables and has never been tested for administration under the skin."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé se sklonem ke keloidním jizvám",
+          "en": "People prone to keloid scars"
+        },
+        "concern": {
+          "cs": "Podpora tvorby mezibuněčné hmoty jde stejným směrem jako nadměrné jizvení. Doklad, že přípravek jizvení zhoršuje, neexistuje, ale opatrnost je namístě.",
+          "en": "Promoting extracellular matrix formation runs in the same direction as excessive scarring. There is no evidence that the product worsens scarring, but caution is appropriate."
+        },
+        "severity": "caution"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Retinoidy a kyseliny v kosmetice",
+        "description": {
+          "cs": "Nejde o interakci v pravém smyslu, ale o vyšší pravděpodobnost podráždění, pokud se v jedné rutině sejde víc dráždivých složek.",
+          "en": "This is not an interaction in the strict sense but a higher chance of irritation when several irritating ingredients meet in one routine."
+        },
+        "severity": "low",
+        "evidenceBasis": "documented"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Zarudnutí, svědění nebo pálení, které neustupuje",
+        "en": "Redness, itching or burning that does not subside"
+      },
+      {
+        "cs": "Vyrážka v místě nanášení",
+        "en": "A rash where the product is applied"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Zkouška na malé ploše kůže před prvním použitím",
+        "en": "A patch test on a small area of skin before first use"
+      },
+      {
+        "cs": "Fotografie ve stejném světle s odstupem dvou až tří měsíců",
+        "en": "Photographs in the same light two to three months apart"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "ghk-cu",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Jedna ze dvou složek téhle směsi je palmitoylovaná verze téhož tripeptidu, který je základem GHK-Cu. Kombinace tedy z velké části zdvojuje totéž působení.\n\nRozdíl je v mědi. GHK-Cu měď přináší a právě ta je pro zesíťování kolagenu potřeba, zatímco palmitoylovaná verze měď neváže.\n\nV kosmetice se obě složky v jednom přípravku objevují a nic tomu nebrání. Přínos oproti jedné z nich ale doložený není.",
+        "en": "One of the two components of this mixture is a palmitoylated version of the same tripeptide that forms the basis of GHK-Cu. The combination therefore largely duplicates the same action.\n\nThe difference is copper. GHK-Cu delivers copper, which is what collagen cross-linking needs, while the palmitoylated version does not bind copper.\n\nIn cosmetics both ingredients appear in one product and nothing prevents that. But a benefit over either alone is not documented."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Vyšší cena bez doloženého přínosu",
+          "en": "Higher price with no documented benefit"
+        },
+        {
+          "cs": "Měď v kombinaci s dalšími složkami může měnit barvu přípravku",
+          "en": "Copper combined with other ingredients can change the product's colour"
+        }
+      ]
+    },
+    {
+      "partnerId": "snap-8",
+      "relationship": "theoretical_synergy",
+      "rationale": {
+        "cs": "Každá látka míří na jiný typ vrásek: SNAP-8 na mimické, tahle směs na ty z ubývajícího kolagenu. Na papíře se doplňují a v hotové kosmetice se běžně vyskytují spolu.\n\nStudie dvojice ale neexistuje a u obou látek zůstává otevřená stejná otázka, tedy kolik se jich dostane pod povrch kůže.",
+        "en": "Each substance targets a different type of wrinkle: SNAP-8 expression lines, this mixture those from declining collagen. On paper they complement each other and in finished cosmetics they commonly appear together.\n\nBut no study of the pair exists, and for both the same question remains open: how much gets below the skin surface."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Vyšší pravděpodobnost podráždění při více účinných složkách najednou",
+          "en": "A greater chance of irritation with several active ingredients at once"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "cosmetic_unregulated",
+    "detail": {
+      "cs": "Jako kosmetická složka je legální a běžný. V seznamech složek vystupují obě části směsi samostatně, pod názvy palmitoyl tripeptide-1 a palmitoyl tetrapeptide-7.\n\nKosmetika se neschvaluje podle doložené účinnosti, jen podle bezpečnosti složek. Tvrzení na obalu se posuzují podle pravidel pro reklamu.",
+      "en": "As a cosmetic ingredient it is legal and commonplace. Both parts of the mixture appear separately in ingredient lists, as palmitoyl tripeptide-1 and palmitoyl tetrapeptide-7.\n\nCosmetics are approved on ingredient safety, not on demonstrated efficacy. Label claims are judged by advertising rules."
+    },
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice i v Evropské unii běžná a legální složka kosmetiky, dostupná v drogerii i v lékárně.\n\nJe to jedna z mála položek tohohle katalogu, u které má člověk k dispozici kontrolovanou a legální podobu za rozumné peníze.",
+      "en": "In Czechia and the European Union a common and legal cosmetic ingredient, available in drugstores and pharmacies.\n\nIt is one of the few entries in this catalogue where a controlled and legal form is available at a reasonable price."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 174,
+    "glyph": "cosmetic"
+  },
+  "sources": [
+    {
+      "title": "Palmitoyl peptides in skin care: přehled dostupných dat",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=palmitoyl+pentapeptide+matrixyl+skin+wrinkles",
+      "type": "review"
+    },
+    {
+      "title": "Kosmetické peptidy a jejich průnik kůží: přehled",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=cosmetic+peptides+skin+penetration+review",
+      "type": "review"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}
