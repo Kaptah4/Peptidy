@@ -462,5 +462,38 @@
   },
   "disclaimer": {
     "footerLink": "Vzdělávací přehled, ne lékařská rada, více na stránce O aplikaci"
+  },
+  "tools": {
+    "reconstitution": {
+      "title": "Kalkulačka ředění",
+      "intro": "Spočítá, kolik dílků na inzulinové stříkačce odpovídá zvolené dávce. Vztah mezi obsahem vialky a dílky vzniká teprve tím, jakým objemem vody se vialka naředí, takže se počítá vždy z konkrétního objemu.",
+      "prefilledFrom": "Předvyplněno z detailu látky:",
+      "dosingSuppressed": "U téhle látky se dávkování v aplikaci záměrně neuvádí, a kalkulačka se proto nepředvyplňuje. Důvod najdete v jejím detailu v sekci dávkování.",
+      "vialAmount": "Ve vialce",
+      "unit": "Jednotka",
+      "diluent": "Rozpouštědlo",
+      "dose": "Cílová dávka",
+      "syringe": "Stříkačka",
+      "stability": "Stabilita naředěného roztoku",
+      "days": "dní",
+      "awaitingInput": "Vyplňte obsah vialky, objem rozpouštědla a cílovou dávku.",
+      "concentration": "Koncentrace",
+      "doseVolume": "Objem dávky",
+      "units": "Dílků na {{syringe}}",
+      "otherSyringe": "Totéž na {{syringe}}",
+      "dosesPerVial": "Dávek z vialky",
+      "expiry": "Spotřebovat do",
+      "expiryUnknown": "není známo",
+      "diagramLabel": "Stříkačka {{syringe}} natažená na {{units}} dílků",
+      "warning": {
+        "belowTwoUnits": "Dávka vychází pod dva dílky. Tak malý objem se odměřuje nepřesně a rozdíl mezi jedním a dvěma dílky je dvojnásobek dávky.",
+        "aboveSyringe": "Dávka se do jedné stříkačky nevejde, strop je {{capacity}} dílků. Musela by se natahovat na víckrát, což je zbytečný zdroj chyb.",
+        "doseExceedsVial": "Dávka je větší než celý obsah vialky. Zkontrolujte, jestli jsou čísla ve stejných jednotkách."
+      },
+      "suggestion": "Při naředění {{ml}} ml by dávka vyšla na deset dílků, tedy do dobře čitelného pásma.",
+      "unitsNote": "Dílky na inzulinové stříkačce jsou jednotky inzulinu, ne jednotky látky. S obsahem vialky nemají nic společného a při jiném objemu vody vyjde všechno jinak.",
+      "stabilityNote": "Bez údaje o stabilitě se datum spotřeby nedá spočítat. U většiny látek v tomhle katalogu stabilita naředěného roztoku publikovaná není, a čísla, která kolují po internetu, pocházejí z obecných doporučení, ne z měření.",
+      "openFromDetail": "Otevřít v kalkulačce ředění"
+    }
   }
 }

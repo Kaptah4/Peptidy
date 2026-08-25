@@ -1,4 +1,5 @@
 import { useTranslation } from "react-i18next";
+import { Link } from "react-router";
 import type { Compound } from "@/data/schema";
 import { useLocalized } from "@/i18n/localized";
 import {
@@ -194,6 +195,29 @@ export function PharmacologySections({ compound }: { compound: Compound }) {
 
             <SubHeading>{t("section.notes")}</SubHeading>
             <Prose>{localized(reconstitution.notes)}</Prose>
+
+            {/*
+              * Odkaz do kalkulačky s předvyplněnou vialkou. U látek bez
+              * uvedeného dávkování se nenabízí, protože počítat dílky k dávce,
+              * kterou aplikace záměrně neuvádí, by šlo proti smyslu té sekce.
+              */}
+            {dosing.displayDosing && (
+              <Link
+                to={{
+                  pathname: "/nastroje",
+                  search: new URLSearchParams({
+                    latka: compound.id,
+                    ...(reconstitution.commonVialSizes.length > 0
+                      ? { vialka: String(reconstitution.commonVialSizes[0]) }
+                      : {}),
+                    jednotka: dosing.unit === "IU" ? "IU" : "mg",
+                  }).toString(),
+                }}
+                className="mt-5 inline-block text-sm text-accent underline underline-offset-2"
+              >
+                {t("tools.reconstitution.openFromDetail")}
+              </Link>
+            )}
           </>
         )}
       </CompoundSection>

@@ -446,5 +446,38 @@
   },
   "disclaimer": {
     "footerLink": "Educational reference, not medical advice, see the About page"
+  },
+  "tools": {
+    "reconstitution": {
+      "title": "Reconstitution calculator",
+      "intro": "It works out how many units on an insulin syringe correspond to a chosen dose. The relationship between a vial's contents and syringe units only arises from the volume of water used, so the calculation always starts from that volume.",
+      "prefilledFrom": "Prefilled from the entry for:",
+      "dosingSuppressed": "For this substance dosing is deliberately not given in the app, so the calculator is not prefilled. The reason is in its entry, in the dosing section.",
+      "vialAmount": "In the vial",
+      "unit": "Unit",
+      "diluent": "Diluent",
+      "dose": "Target dose",
+      "syringe": "Syringe",
+      "stability": "Stability once reconstituted",
+      "days": "days",
+      "awaitingInput": "Enter the vial contents, the volume of diluent and the target dose.",
+      "concentration": "Concentration",
+      "doseVolume": "Dose volume",
+      "units": "Units on {{syringe}}",
+      "otherSyringe": "The same on {{syringe}}",
+      "dosesPerVial": "Doses per vial",
+      "expiry": "Use by",
+      "expiryUnknown": "not known",
+      "diagramLabel": "A {{syringe}} syringe drawn to {{units}} units",
+      "warning": {
+        "belowTwoUnits": "The dose comes out below two units. Such a small volume is measured imprecisely, and the difference between one and two units is double the dose.",
+        "aboveSyringe": "The dose does not fit in one syringe; the limit is {{capacity}} units. It would have to be drawn more than once, which is a needless source of error.",
+        "doseExceedsVial": "The dose is larger than the entire contents of the vial. Check that the figures are in the same units."
+      },
+      "suggestion": "Reconstituting with {{ml}} ml would put the dose at ten units, comfortably within a readable range.",
+      "unitsNote": "Units on an insulin syringe are units of insulin, not units of the substance. They have nothing to do with the vial's contents, and a different volume of water changes everything.",
+      "stabilityNote": "Without a stability figure the use-by date cannot be calculated. For most substances in this catalogue no stability data for the reconstituted solution are published, and the figures circulating online come from general guidance rather than measurement.",
+      "openFromDetail": "Open in the reconstitution calculator"
+    }
   }
 }

@@ -5,6 +5,7 @@ import { FirstRunModal } from "./components/disclaimers/FirstRunModal";
 import { CatalogScreen } from "./screens/CatalogScreen";
 import { CompoundDetail } from "./screens/CompoundDetail";
 import { Placeholder } from "./screens/Placeholder";
+import { ToolsScreen } from "./screens/ToolsScreen";
 
 export default function App() {
   return (
@@ -20,10 +21,7 @@ export default function App() {
             path="vzdelavani/*"
             element={<Placeholder titleKey="screens.education.title" phase="Fáze 9" />}
           />
-          <Route
-            path="nastroje/*"
-            element={<Placeholder titleKey="screens.tools.title" phase="Fáze 7 a 8" />}
-          />
+          <Route path="nastroje/*" element={<ToolsScreen />} />
           <Route
             path="zaznamy/*"
             element={<Placeholder titleKey="screens.tracking.title" phase="Fáze 12" />}
