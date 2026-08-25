@@ -7,7 +7,11 @@ import { fileURLToPath, URL } from "node:url";
 
 // Označení sestavení. Zobrazuje se v patičce, takže je z aplikace poznat,
 // kterou verzi zařízení právě používá — bez toho se stará cache pozná těžko.
-const BUILD_ID = new Date().toISOString().slice(0, 16).replace("T", " ");
+//
+// Ukládá se v UTC a na místní čas se převádí až v prohlížeči. Sestavení běží
+// na serveru v UTC, takže bez převodu ukazuje patička čas o dvě hodiny
+// pozadu a vypadá to, že se aplikace neaktualizovala.
+const BUILD_ID = new Date().toISOString();
 
 export default defineConfig({
   define: {

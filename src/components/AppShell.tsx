@@ -49,9 +49,9 @@ export function AppShell() {
               {t("disclaimer.footerLink")}
             </Link>
             {/* Označení sestavení — podle něj se pozná, jestli zařízení
-                nedrží starou verzi z offline cache. */}
+                nedrží starou verzi z offline cache. Čas je místní. */}
             <p className="mt-2 font-mono text-[0.625rem] tabular-nums text-ink-dim">
-              {__BUILD_ID__}
+              {buildStamp()}
             </p>
           </footer>
         </div>
@@ -60,5 +60,17 @@ export function AppShell() {
       {/* Nad vysunutou klávesnicí navigace jen ubírá místo, tak zmizí. */}
       {!keyboardOpen && <BottomNav />}
     </div>
+  );
+}
+
+/** Čas sestavení v místním čase zařízení, ne v UTC. */
+function buildStamp(): string {
+  const built = new Date(__BUILD_ID__);
+  if (Number.isNaN(built.getTime())) return __BUILD_ID__;
+
+  const pad = (value: number) => String(value).padStart(2, "0");
+  return (
+    `${built.getFullYear()}-${pad(built.getMonth() + 1)}-${pad(built.getDate())} ` +
+    `${pad(built.getHours())}:${pad(built.getMinutes())}`
   );
 }
