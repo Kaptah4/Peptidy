@@ -478,6 +478,39 @@
       "unitsNote": "Units on an insulin syringe are units of insulin, not units of the substance. They have nothing to do with the vial's contents, and a different volume of water changes everything.",
       "stabilityNote": "Without a stability figure the use-by date cannot be calculated. For most substances in this catalogue no stability data for the reconstituted solution are published, and the figures circulating online come from general guidance rather than measurement.",
       "openFromDetail": "Open in the reconstitution calculator"
+    },
+    "levels": {
+      "title": "Levels over time",
+      "intro": "It shows one thing: what the interval between doses does to how much substance accumulates in the body. The level is in multiples of a single dose, not milligrams per litre.",
+      "prefilledFrom": "Prefilled from the entry for:",
+      "unknownHalfLife": "The half-life of this substance is not known, so no chart is drawn. A curve without a half-life would not be a simplification but an invention.",
+      "backToCompound": "Back to the entry",
+      "halfLife": "Half-life",
+      "hours": "h",
+      "interval": "Dosing interval",
+      "intervalCustom": "Custom interval",
+      "intervalB": "Interval of the second schedule",
+      "duration": "Period shown",
+      "days": "days",
+      "compare": "Compare two schedules",
+      "preset": {
+        "twiceDaily": "twice daily",
+        "daily": "daily",
+        "everyOtherDay": "every other day",
+        "weekly": "weekly"
+      },
+      "awaitingInput": "Enter the half-life, the dosing interval and the length of the period.",
+      "day": "Day",
+      "seriesA": "First schedule",
+      "seriesB": "Second schedule",
+      "axisNote": "Vertically the level in multiples of one dose, horizontally days. The dashed line is the steady-state peak of the first schedule.",
+      "accumulation": "Accumulation against the first dose",
+      "steadyPeak": "Steady-state peak",
+      "steadyTrough": "Steady-state trough",
+      "timeToSteady": "To ninety percent of steady state",
+      "daysValue": "{{days}} days",
+      "modelNote": "This is a simplified one-compartment model to illustrate the principle. It assumes the dose appears in the body all at once and is cleared at a constant proportion per unit of time. A real body first absorbs a substance, distributes it between tissues and binds part of it to proteins, so measured levels look different. What holds from the model is the ratio: how the interval changes the degree of accumulation and how long the level takes to settle.",
+      "openFromDetail": "Show in the levels chart"
     }
   }
 }

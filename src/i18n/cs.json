@@ -494,6 +494,39 @@
       "unitsNote": "Dílky na inzulinové stříkačce jsou jednotky inzulinu, ne jednotky látky. S obsahem vialky nemají nic společného a při jiném objemu vody vyjde všechno jinak.",
       "stabilityNote": "Bez údaje o stabilitě se datum spotřeby nedá spočítat. U většiny látek v tomhle katalogu stabilita naředěného roztoku publikovaná není, a čísla, která kolují po internetu, pocházejí z obecných doporučení, ne z měření.",
       "openFromDetail": "Otevřít v kalkulačce ředění"
+    },
+    "levels": {
+      "title": "Graf hladiny v čase",
+      "intro": "Ukazuje jedinou věc: co dělá rozestup dávek s tím, kolik látky se v těle hromadí. Hladina je v násobcích jedné dávky, ne v miligramech na litr.",
+      "prefilledFrom": "Předvyplněno z detailu látky:",
+      "unknownHalfLife": "U téhle látky není známý poločas, takže se graf nekreslí. Křivka bez poločasu by nebyla zjednodušením, ale výmyslem.",
+      "backToCompound": "Zpět na detail látky",
+      "halfLife": "Poločas",
+      "hours": "h",
+      "interval": "Rozestup dávek",
+      "intervalCustom": "Vlastní rozestup",
+      "intervalB": "Rozestup druhého schématu",
+      "duration": "Sledované období",
+      "days": "dní",
+      "compare": "Porovnat dvě schémata",
+      "preset": {
+        "twiceDaily": "2× denně",
+        "daily": "denně",
+        "everyOtherDay": "obden",
+        "weekly": "týdně"
+      },
+      "awaitingInput": "Vyplňte poločas, rozestup dávek a délku období.",
+      "day": "Den",
+      "seriesA": "První schéma",
+      "seriesB": "Druhé schéma",
+      "axisNote": "Svisle je hladina v násobcích jedné dávky, vodorovně dny. Čárkovaná čára je ustálený vrchol prvního schématu.",
+      "accumulation": "Hromadění proti první dávce",
+      "steadyPeak": "Ustálený vrchol",
+      "steadyTrough": "Ustálené údolí",
+      "timeToSteady": "K devadesáti procentům ustálené hladiny",
+      "daysValue": "{{days}} dní",
+      "modelNote": "Jde o zjednodušený jednokompartmentový model pro ilustraci principu. Předpokládá, že se dávka objeví v těle naráz a odbourává se konstantním podílem za jednotku času. Skutečné tělo látku nejdřív vstřebává, rozděluje mezi tkáně a část váže na bílkoviny, takže naměřená hladina vypadá jinak. Co z modelu platí, je poměr: jak se s rozestupem mění míra hromadění a za jak dlouho se hladina ustálí.",
+      "openFromDetail": "Zobrazit v grafu hladiny"
     }
   }
 }

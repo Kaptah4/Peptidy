@@ -78,6 +78,25 @@ export function PharmacologySections({ compound }: { compound: Compound }) {
             <Prose>{localized(pk.steadyStateNote)}</Prose>
           </>
         )}
+
+        {/*
+          * Odkaz do grafu hladiny. U látek bez známého poločasu se nenabízí,
+          * protože tam se graf stejně nekreslí.
+          */}
+        {pk.halfLifeSource !== "unknown" && (
+          <Link
+            to={{
+              pathname: "/nastroje",
+              search: new URLSearchParams({
+                nastroj: "hladina",
+                latka: compound.id,
+              }).toString(),
+            }}
+            className="mt-5 inline-block text-sm text-accent underline underline-offset-2"
+          >
+            {t("tools.levels.openFromDetail")}
+          </Link>
+        )}
       </CompoundSection>
 
       <CompoundSection index={8} title={t("section.dosing")}>
