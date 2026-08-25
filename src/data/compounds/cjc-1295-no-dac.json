@@ -1,0 +1,533 @@
+{
+  "id": "cjc-1295-no-dac",
+  "name": "CJC-1295 bez DAC",
+  "aliases": [
+    "mod GRF 1-29",
+    "modifikovaný GRF (1-29)",
+    "CJC-1295 no DAC"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "synthetic_peptide_analog",
+  "classNote": {
+    "cs": "Syntetický analog GHRH o 29 aminokyselinách se čtyřmi záměnami proti přirozené molekule. Záměny mají jediný účel: ubránit peptid před enzymy, které přirozený GHRH rozloží během několika minut.\n\nOd CJC-1295 s DAC se liší tím, co mu chybí. Nemá chemickou spojku, která by ho v krvi navázala na albumin, takže působí desítky minut místo několika dní. Jsou to dvě různé látky prodávané pod skoro stejným názvem a záměna mezi nimi je v téhle části katalogu nejčastější chyba.\n\nKvůli nepřirozeným aminokyselinám se zde neuvádí jednopísmenná sekvence.",
+    "en": "A synthetic 29-amino-acid GHRH analog with four substitutions against the natural molecule. The substitutions have a single purpose: to protect the peptide from the enzymes that break natural GHRH down within minutes.\n\nWhat separates it from CJC-1295 with DAC is what it lacks. It has no chemical linker to bind it to albumin in the blood, so it acts for tens of minutes rather than several days. These are two different substances sold under almost the same name, and confusing them is the most common error in this part of the catalogue.\n\nBecause of the non-natural amino acids, no single-letter sequence is given here."
+  },
+  "aminoAcidCount": 29,
+  "molecularWeight": 3358,
+  "categories": [
+    "gh_axis"
+  ],
+  "primaryCategory": "gh_axis",
+  "history": {
+    "discoveredYear": 2005,
+    "discoveredBy": "ConjuChem",
+    "originalPurpose": {
+      "cs": "Nevznikl jako samostatný lék. Je to mezistupeň při vývoji CJC-1295 s DAC: základní molekula, na kterou se teprve měla navázat spojka k albuminu. Čtyři záměny aminokyselin měly zajistit, aby peptid vydržel dost dlouho na to, než se spojka uplatní.",
+      "en": "It did not arise as a drug in its own right. It is an intermediate step in the development of CJC-1295 with DAC: the base molecule to which the albumin linker was still to be attached. The four amino acid substitutions were meant to keep the peptide intact long enough for the linker to do its work."
+    },
+    "milestones": [
+      {
+        "year": 1982,
+        "event": {
+          "cs": "Izolován GHRH, hormon, kterým hypotalamus objednává u podvěsku mozkového růstový hormon. Zároveň se ukázalo, proč se z něj těžko dělá lék: v krvi vydrží jen několik minut.",
+          "en": "GHRH is isolated, the hormone by which the hypothalamus orders growth hormone from the pituitary. It also became clear why it is hard to turn into a drug: it survives only a few minutes in the blood."
+        }
+      },
+      {
+        "year": 1990,
+        "event": {
+          "cs": "Registrován sermorelin, prvních 29 aminokyselin GHRH bez dalších úprav. Používal se v diagnostice a u dětí s poruchou růstu, později byl z trhu stažen z obchodních důvodů.",
+          "en": "Sermorelin is approved, the first 29 amino acids of GHRH with no further modification. It was used in diagnostics and in children with growth disorders, and was later withdrawn for commercial reasons."
+        }
+      },
+      {
+        "year": 2005,
+        "event": {
+          "cs": "Publikována řada analogů GRF (1-29) se čtyřmi záměnami. Právě tahle čtyřikrát upravená molekula je to, co se dnes prodává jako CJC-1295 bez DAC. Firemní vývoj ale pokračoval jen s verzí, která měla navíc spojku k albuminu.",
+          "en": "A series of GRF (1-29) analogs with four substitutions is published. This four-times-modified molecule is what is sold today as CJC-1295 without DAC. Corporate development, however, continued only with the version that also carried the albumin linker."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Jako lék nikdy nebyl v klinickém vývoji. Klinické studie proběhly u příbuzných molekul: u sermorelinu, u tesamorelinu a u CJC-1295 s DAC. U téhle konkrétní molekuly ne.\n\nNa šedém trhu se prodává hlavně v kombinaci s ipamorelinem a bývá nabízen jako levnější a lépe ovladatelná varianta CJC-1295. To první je pravda, to druhé nikdo neměřil.",
+      "en": "It has never been in clinical development as a drug. Clinical trials were run on related molecules: sermorelin, tesamorelin and CJC-1295 with DAC. Not on this particular molecule.\n\nOn the grey market it is sold mainly in combination with ipamorelin and is offered as a cheaper and more controllable version of CJC-1295. The first is true, the second has never been measured."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeRange": "odhadem desítky minut, u této molekuly změřeno nebylo",
+    "halfLifeSource": "estimated",
+    "halfLifeNote": {
+      "cs": "Pro tuhle molekulu neexistuje publikovaná humánní farmakokinetická studie. Číslo, které kolem ní koluje, tedy asi třicet minut, je odhad odvozený z příbuzných látek a z toho, jaké enzymy měly záměny aminokyselin zablokovat.\n\nSrovnání pomůže lépe než jakékoli jedno číslo. Přirozený GHRH vydrží v krvi jednotky minut. Sermorelin, tedy tatáž molekula bez záměn, kolem deseti minut. CJC-1295 s DAC šest až osm dní, protože je navázaný na albumin.\n\nZ toho plyne to podstatné: podání vytvoří jeden nárůst růstového hormonu, který během několika hodin odezní. Hladina se neudržuje a nekumuluje, na rozdíl od verze s DAC.",
+      "en": "No published human pharmacokinetic study exists for this molecule. The figure that circulates around it, about thirty minutes, is an estimate derived from related substances and from which enzymes the amino acid substitutions were meant to block.\n\nA comparison helps more than any single number. Natural GHRH lasts single-digit minutes in the blood. Sermorelin, the same molecule without the substitutions, about ten minutes. CJC-1295 with DAC six to eight days, because it is bound to albumin.\n\nHence the essential point: a dose produces a single growth hormone rise that subsides within hours. The level is not maintained and does not accumulate, unlike with the DAC version."
+    },
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje. Peptid o 29 aminokyselinách se v trávicím traktu rozloží dřív, než by se stihl vstřebat.",
+      "en": "It does not work by mouth. A 29-amino-acid peptide is broken down in the digestive tract before it could be absorbed."
+    },
+    "metabolism": {
+      "cs": "Rozkládá se štěpením peptidové kostry na aminokyseliny, které tělo použije znovu. Čtyři záměny mají zpomalit dva konkrétní enzymy, ne odbourávání zastavit.",
+      "en": "It is cleared by cleavage of the peptide backbone into amino acids the body reuses. The four substitutions are meant to slow two specific enzymes, not to stop breakdown."
+    }
+  },
+  "evidence": {
+    "grade": "D",
+    "summary": {
+      "cs": "Pro tuhle molekulu neexistuje jediná publikovaná humánní studie. To je potřeba říct rovnou, protože prodejní materiály běžně přebírají výsledky měřené u jiných látek.\n\nCo doloženo je: čtyři záměny aminokyselin skutečně prodlužují odolnost molekuly proti rozkladu, což bylo ukázáno v laboratoři a na zvířatech. Že analog GRF (1-29) vyvolá u zvířete výdej růstového hormonu, doloženo také je.\n\nCo doloženo není: cokoli u člověka. Ani velikost nárůstu růstového hormonu, ani vliv na IGF-1, ani bezpečnost při opakovaném podávání, ani dávkování.\n\nHodnocení D tedy neznamená, že látka nefunguje. Znamená, že se u člověka nikdy neměřila a že všechno, co se o ní tvrdí, je přenesené odjinud.",
+      "en": "Not a single published human study exists for this molecule. That has to be said plainly, because sales material routinely borrows results measured on other substances.\n\nWhat is documented: the four amino acid substitutions genuinely increase the molecule's resistance to breakdown, shown in the laboratory and in animals. That a GRF (1-29) analog triggers growth hormone release in an animal is documented too.\n\nWhat is not documented: anything in humans. Not the size of the growth hormone rise, not the effect on IGF-1, not safety on repeated dosing, not the dose.\n\nGrade D therefore does not mean the substance does not work. It means it has never been measured in a human and that everything claimed about it is carried over from elsewhere."
+    },
+    "humanTrialCount": 0,
+    "findings": [
+      {
+        "claim": {
+          "cs": "Záměny aminokyselin prodloužily odolnost molekuly proti rozkladu enzymy v plazmě.",
+          "en": "The amino acid substitutions extended the molecule's resistance to breakdown by plasma enzymes."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "positive",
+        "citation": "Práce o analozích GRF (1-29) se záměnami odolnými vůči dipeptidylpeptidáze IV."
+      },
+      {
+        "claim": {
+          "cs": "Podání analogu GRF (1-29) zvýšilo u zvířat hladinu růstového hormonu.",
+          "en": "Administration of a GRF (1-29) analog raised growth hormone levels in animals."
+        },
+        "species": "rat",
+        "studyType": "animal",
+        "outcome": "positive",
+        "citation": "Předklinické práce s analogy GHRH, shrnuté v literatuře o CJC-1295."
+      }
+    ],
+    "replicationStatus": "unknown"
+  },
+  "risk": {
+    "tier": "R3",
+    "reasons": [
+      {
+        "cs": "U téhle molekuly neexistují žádná humánní bezpečnostní data. Data, která existují, se týkají sermorelinu, tesamorelinu a verze s DAC.",
+        "en": "No human safety data exist for this molecule. The data that do exist concern sermorelin, tesamorelin and the DAC version."
+      },
+      {
+        "cs": "Působí přes vlastní osu, takže výdej růstového hormonu zůstává pod zpětnou vazbou a nedá se vyhnat libovolně vysoko. To je bezpečnostní výhoda proti podání hormonu zvenčí.",
+        "en": "It acts through the body's own axis, so growth hormone release stays under feedback control and cannot be driven arbitrarily high. That is a safety advantage over giving the hormone from outside."
+      },
+      {
+        "cs": "Krátké působení znamená, že případná nesnášenlivost odezní během hodin, na rozdíl od verze s DAC, kde látka zůstává v těle týdny.",
+        "en": "The short action means any intolerance passes within hours, unlike the DAC version, where the substance stays in the body for weeks."
+      },
+      {
+        "cs": "Prášek ze šedého trhu nemá zaručený obsah ani čistotu a u téhle látky se navíc běžně zaměňuje s verzí s DAC.",
+        "en": "Grey-market powder has no guaranteed content or purity, and with this substance it is also routinely confused with the DAC version."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Nejsou publikovány, protože látka nikdy neprošla klinickým hodnocením.",
+        "en": "None published, because the substance has never been through a clinical evaluation."
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Opakované zvyšování růstového hormonu a IGF-1 je teoretickým rizikem u člověka s nepoznaným nádorem, protože IGF-1 podporuje dělení buněk.",
+        "en": "Repeatedly raising growth hormone and IGF-1 is a theoretical risk in someone with an undetected tumour, because IGF-1 promotes cell division."
+      },
+      {
+        "cs": "Růstový hormon působí proti inzulinu. U člověka na hranici cukrovky může opakované zvyšování zhoršit glukózovou toleranci.",
+        "en": "Growth hormone works against insulin. In someone on the edge of diabetes, repeated rises may worsen glucose tolerance."
+      },
+      {
+        "cs": "Záměna s verzí s DAC vede k tomu, že se látka s poločasem v řádu dní podává ve schématu určeném pro látku s poločasem v řádu minut.",
+        "en": "Confusion with the DAC version leads to a substance with a half-life of days being dosed on a schedule meant for one with a half-life of minutes."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "V mozku existují dvě nezávislé páky, které spouštějí výdej růstového hormonu. První je GHRH, druhá ghrelinový receptor. Tahle látka mačká tu první.\n\nZákladem molekuly je GHRH zkrácený na prvních 29 aminokyselin, což je ta část, která k výdeji hormonu stačí. K tomu jsou přidané čtyři záměny. Dvě z nich brání enzymu, který přirozený GHRH ukusuje od začátku řetězce, další dvě chrání molekulu před štěpením uvnitř.\n\nVýsledkem je peptid, který dělá totéž co přirozený hormon, jen vydrží déle. Podvěsek mozkový dostane silnější a delší pokyn a vyplaví jednu dávku růstového hormonu.\n\nDůležité je, co v molekule není. Bez spojky DAC se nic neváže na albumin, takže hladina po několika hodinách klesne zpátky. Tím zůstává zachovaný nárazový rytmus, který tělo samo používá.",
+    "en": "The brain has two independent levers that trigger growth hormone release. The first is GHRH, the second the ghrelin receptor. This substance presses the first.\n\nThe base of the molecule is GHRH shortened to its first 29 amino acids, the part that suffices to release the hormone. Four substitutions are added to that. Two of them block the enzyme that nibbles natural GHRH from the start of the chain, and two more protect the molecule from being cleaved internally.\n\nThe result is a peptide that does what the natural hormone does, only for longer. The pituitary gets a stronger and longer instruction and releases one pulse of growth hormone.\n\nWhat matters is what the molecule lacks. Without the DAC linker nothing binds to albumin, so the level falls back within hours. That preserves the pulsatile rhythm the body uses on its own."
+  },
+  "mechanismSimple": {
+    "cs": "Napodobuje hormon, kterým mozek objednává růstový hormon, a je upravený tak, aby ho tělo nerozložilo hned. Vyvolá jeden nárůst, který za pár hodin odezní. Od verze s DAC se liší jen tím, že se nedrží v krvi celé dny.",
+    "en": "It mimics the hormone by which the brain orders growth hormone, modified so the body does not break it down immediately. It produces a single rise that subsides within hours. It differs from the DAC version only in that it does not stay in the blood for days."
+  },
+  "claimedUses": [
+    {
+      "cs": "Přírůstek svalové hmoty a úbytek tuku",
+      "en": "Muscle gain and fat loss"
+    },
+    {
+      "cs": "Lepší spánek a regenerace",
+      "en": "Better sleep and recovery"
+    },
+    {
+      "cs": "Zpomalení stárnutí",
+      "en": "Slowed ageing"
+    },
+    {
+      "cs": "Zachování přirozeného rytmu výdeje růstového hormonu",
+      "en": "Preservation of the natural rhythm of growth hormone release"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "U zvířat zvýšení hladiny růstového hormonu po podání",
+      "en": "A rise in growth hormone after dosing in animals"
+    },
+    {
+      "cs": "V laboratoři vyšší odolnost molekuly proti rozkladu než u nezměněného GHRH",
+      "en": "Greater resistance to breakdown than unmodified GHRH in the laboratory"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "CJC-1295 bez DAC je totéž co CJC-1295, jen levnější.",
+        "en": "CJC-1295 without DAC is the same thing as CJC-1295, only cheaper."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Jsou to dvě různé látky. Rozdíl není v ceně, ale v tom, jak dlouho působí: desítky minut proti šesti až osmi dnům.\n\nZ toho plyne všechno ostatní. Verze bez DAC vyvolá jeden nárůst a nechá hladinu spadnout zpátky. Verze s DAC drží zvýšené IGF-1 nepřetržitě po celou dobu podávání.\n\nPraktický důsledek je nepříjemný: kdo si koupí jednu a dávkuje ji podle schématu pro druhou, buď podává mnohem víc, než chtěl, nebo mnohem míň. Vialky přitom vypadají stejně a označení na nich bývá nepřesné.",
+        "en": "They are two different substances. The difference is not price but duration of action: tens of minutes against six to eight days.\n\nEverything else follows from that. The version without DAC produces a single rise and lets the level fall back. The DAC version holds IGF-1 elevated continuously throughout dosing.\n\nThe practical consequence is unpleasant: anyone who buys one and doses it on the other's schedule is giving either far more or far less than intended. The vials look identical and their labelling is often imprecise."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Zachovává přirozený rytmus, takže je bezpečnější než růstový hormon.",
+        "en": "It preserves the natural rhythm, so it is safer than growth hormone."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "První část je hodnověrná. Látka působí přes vlastní osu, výdej zůstává pod zpětnou vazbou a hladiny se nedají vyhnat libovolně vysoko. To je skutečný rozdíl proti podání hormonu zvenčí.\n\nDruhá část je ale zbožné přání. Bezpečnější než co a v jakých dávkách nikdo neměřil, protože humánní studie s touhle molekulou neexistuje. Absence hlášených potíží u látky mimo jakýkoli dohled není důkaz bezpečnosti, jen důkaz, že se nemá kam hlásit.",
+        "en": "The first part is plausible. The substance acts through the body's own axis, release stays under feedback control and levels cannot be driven arbitrarily high. That is a genuine difference from giving the hormone from outside.\n\nThe second part is wishful. Safer than what and at what dose nobody has measured, because no human study of this molecule exists. The absence of reported problems for a substance outside any oversight is not evidence of safety, only evidence that there is nowhere to report."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Musí se píchat nalačno, jinak nefunguje.",
+        "en": "It has to be injected on an empty stomach or it does not work."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Vychází to z reálného pozorování: jídlo bohaté na sacharidy a tuk tlumí výdej růstového hormonu, protože zvýšený inzulin a volné mastné kyseliny působí proti němu. Změřeno to bylo u růstového hormonu a u příbuzných látek.\n\nU téhle konkrétní molekuly to měřeno nebylo. Doporučení hodinu nejíst před podáním a hodinu po něm je tedy rozumné odvození z fyziologie, ne pravidlo z nějaké studie.",
+        "en": "It comes from a real observation: a meal rich in carbohydrate and fat blunts growth hormone release, because raised insulin and free fatty acids work against it. That was measured for growth hormone and for related substances.\n\nIt has not been measured for this particular molecule. The advice not to eat for an hour before and after dosing is therefore a sensible inference from physiology, not a rule from any study."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "community_practice",
+    "route": [
+      "subcutaneous"
+    ],
+    "unit": "mcg",
+    "startingDose": "komunitní praxe uvádí 100 mcg na podání",
+    "maintenanceDose": "100 mcg jednou až třikrát denně",
+    "maxReported": "kolem 300 mcg na podání, s odůvodněním, že vyšší množství už receptor nevyužije",
+    "frequency": "jednou až třikrát denně",
+    "timing": {
+      "cs": "Podává se obvykle před spaním, aby se nárůst potkal s přirozeným nočním vrcholem výdeje růstového hormonu.\n\nOdstup od jídla má fyziologické opodstatnění: zvýšený inzulin a tuk v krvi výdej hormonu tlumí. Obvykle se doporučuje hodina před podáním a hodina po něm.",
+      "en": "It is usually given before sleep so the rise coincides with the natural nocturnal peak of growth hormone release.\n\nA gap from meals has a physiological basis: raised insulin and blood fat blunt hormone release. An hour before and an hour after is the usual advice."
+    },
+    "notes": {
+      "cs": "Uvedená čísla pocházejí výhradně z komunitní praxe. Žádná humánní studie s touhle molekulou neproběhla, takže neexistuje ověřená dávka ani ověřený rozestup.\n\nDávka 100 mcg se ustálila jako takzvaná nasycovací a odůvodňuje se tím, že vyšší množství už receptor nezvládne využít. Je to úvaha převzatá od příbuzných látek, u téhle změřená nebyla.\n\nJak se to dělá v praxi: vialka 2 mg naředěná 2 ml bakteriostatické vody dá 1 mg/ml, tedy 0,1 mg neboli 100 mcg na deset dílků inzulinové stříkačky U-100.\n\nA jedna věc je důležitější než dávkování. Před prvním podáním je potřeba mít jistotu, jestli je ve vialce verze s DAC, nebo bez ní. Dávkovací schémata obou látek se neprolínají: co je u jedné denní dávka, je u druhé týdenní.",
+      "en": "The figures above come solely from community practice. No human study of this molecule has been run, so there is no validated dose and no validated interval.\n\nThe 100 mcg dose settled as a so-called saturation dose, justified by the idea that the receptor cannot use more. That reasoning is borrowed from related substances; it has not been measured here.\n\nHow it is done in practice: a 2 mg vial reconstituted with 2 ml of bacteriostatic water gives 1 mg/ml, so 0.1 mg or 100 mcg is ten units on a U-100 insulin syringe.\n\nAnd one thing matters more than dosing. Before the first injection you need certainty about whether the vial holds the DAC version or not. The two dosing schemes do not overlap: what is a daily dose for one is a weekly dose for the other."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "komunitní praxe uvádí osm až dvanáct týdnů",
+    "washout": "čtyři týdny",
+    "notes": {
+      "cs": "Odůvodnění pauz je u téhle látky slabší než u verze s DAC. Krátké působení nechává hladinu mezi dávkami spadnout, takže trvalá stimulace, kvůli které se receptor otupuje, tady nenastává ve stejné míře.\n\nCo pauza řeší doopravdy, je zvýšené IGF-1. To se při opakovaném denním podávání drží nahoře i mezi dávkami a je to hodnota, kvůli které se pauzy zavádějí. U téhle molekuly to změřeno nebylo.",
+      "en": "The rationale for breaks is weaker here than with the DAC version. The short action lets levels fall between doses, so the continuous stimulation that blunts a receptor does not arise to the same degree.\n\nWhat a break actually addresses is raised IGF-1. With repeated daily dosing that stays elevated between doses, and it is the value for which breaks are introduced. None of this has been measured for this molecule."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      2,
+      5
+    ],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce, chráněný před světlem.",
+      "en": "Powder refrigerated, protected from light."
+    },
+    "storageReconstituted": {
+      "cs": "Po naředění v chladničce, netřepat. Údaje o stabilitě naředěného roztoku pro tuhle molekulu publikovány nejsou, proto zde není uveden počet dnů.",
+      "en": "Refrigerated after reconstitution, do not shake. No stability data for the reconstituted solution of this molecule are published, so no number of days is given here."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Nejdůležitější krok nastává ještě před ředěním: zjistit, co je ve vialce. Označení CJC-1295 se používá pro obě verze a rozlišuje je jen dovětek. Prášek vypadá v obou případech stejně a domácí zkouška neexistuje.\n\nPři samotném ředění platí obvyklá pravidla. Voda se nechá stékat po stěně vialky, ne stříkat přímo do prášku, a vialka se převaluje mezi prsty, netřepe.\n\nObjem se volí tak, aby dávka vycházela na čitelný počet dílků. U vialky 2 mg dají 2 ml vody koncentraci, ve které je 100 mcg deset dílků inzulinové stříkačky U-100.",
+      "en": "The most important step comes before reconstitution: establishing what is in the vial. The label CJC-1295 is used for both versions and only the suffix distinguishes them. The powder looks identical either way and there is no home test.\n\nFor reconstitution itself the usual rules apply. The water is let run down the vial wall rather than squirted onto the powder, and the vial is rolled between the fingers, not shaken.\n\nThe volume is chosen so the dose lands on a readable number of units. For a 2 mg vial, 2 ml of water gives a concentration where 100 mcg is ten units on a U-100 insulin syringe."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [
+      {
+        "cs": "Zarudnutí a bolest v místě vpichu",
+        "en": "Redness and pain at the injection site"
+      },
+      {
+        "cs": "Návaly tepla a zrudnutí krátce po podání",
+        "en": "Flushing and warmth shortly after dosing"
+      },
+      {
+        "cs": "Ospalost po večerním podání",
+        "en": "Drowsiness after an evening dose"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Brnění nebo necitlivost prstů",
+        "en": "Tingling or numbness in the fingers"
+      },
+      {
+        "cs": "Zadržování vody a otoky",
+        "en": "Water retention and swelling"
+      },
+      {
+        "cs": "Bolest hlavy",
+        "en": "Headache"
+      }
+    ],
+    "serious": [],
+    "frequencyDataSource": "anecdotal",
+    "onsetTiming": {
+      "cs": "Návaly a zrudnutí se objevují během minut po podání a odezní zpravidla do půl hodiny. Otoky a brnění prstů se objevují až po týdnech, jak stoupá IGF-1.",
+      "en": "Flushing appears within minutes of dosing and usually subsides within half an hour. Swelling and tingling fingers appear only after weeks, as IGF-1 rises."
+    },
+    "reversibility": {
+      "cs": "Popsané účinky po vysazení odezní rychle, protože látka je z těla pryč během hodin.",
+      "en": "The described effects resolve quickly after stopping, because the substance is out of the body within hours."
+    },
+    "note": {
+      "cs": "Frekvence pocházejí z anekdotických zpráv uživatelů, ne z měřených dat. Žádná klinická studie s touhle molekulou neproběhla, takže neexistuje jediné číslo, které by se dalo uvést jako podíl pacientů.\n\nPrázdný sloupec závažných účinků proto neznamená, že žádné nenastaly. Znamená, že nikdo nesbíral hlášení.\n\nÚčinky ze zvýšeného růstového hormonu (otoky, brnění prstů, vyšší cukr) jsou dobře popsané u růstového hormonu podávaného ve vyšších dávkách. U téhle látky se předpokládají v mírnější podobě, protože výdej zůstává pod zpětnou vazbou.",
+      "en": "The frequencies come from anecdotal user reports, not measured data. No clinical trial of this molecule has been run, so there is not a single figure that could be given as a proportion of patients.\n\nAn empty column of serious effects therefore does not mean none occurred. It means nobody collected reports.\n\nEffects from raised growth hormone (swelling, tingling fingers, higher blood sugar) are well described for growth hormone given at higher doses. Here they are assumed in milder form, because release stays under feedback control."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Aktivní nádorové onemocnění",
+        "en": "Active malignancy"
+      },
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Dětský a dospívající věk mimo lékařský dohled",
+        "en": "Childhood and adolescence outside medical supervision"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Nádor v anamnéze",
+        "en": "History of cancer"
+      },
+      {
+        "cs": "Cukrovka nebo porucha glukózové tolerance",
+        "en": "Diabetes or impaired glucose tolerance"
+      },
+      {
+        "cs": "Syndrom karpálního tunelu v anamnéze",
+        "en": "History of carpal tunnel syndrome"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Onkologická anamnéza",
+          "en": "History of cancer"
+        },
+        "concern": {
+          "cs": "Zvýšené IGF-1 podporuje dělení buněk. U člověka s nádorem v anamnéze je to zásah do děje, který má být pod dohledem.",
+          "en": "Raised IGF-1 promotes cell division. In someone with a history of cancer that means interfering with a process that should be under supervision."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Cukrovka",
+          "en": "Diabetes"
+        },
+        "concern": {
+          "cs": "Růstový hormon působí proti inzulinu. Opakované zvyšování může zhoršit kontrolu cukru a vyžádat si úpravu léčby.",
+          "en": "Growth hormone works against insulin. Repeated rises may worsen glucose control and require a change of treatment."
+        },
+        "severity": "caution"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Žádná data. Zásah do hormonální osy v době, kdy se vyvíjí plod, není namístě.",
+          "en": "No data. Interfering with a hormonal axis while a fetus is developing is not appropriate."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Nedospělí",
+          "en": "Minors"
+        },
+        "concern": {
+          "cs": "Osa růstového hormonu u dospívajícího řídí uzavírání růstových štěrbin. Zásah do ní patří výhradně do rukou dětského endokrinologa.",
+          "en": "In an adolescent the growth hormone axis governs closure of the growth plates. Interfering with it belongs solely with a paediatric endocrinologist."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Léky na cukrovku",
+        "description": {
+          "cs": "Zvýšený růstový hormon působí proti inzulinu, takže může být potřeba upravit dávky.",
+          "en": "Raised growth hormone works against insulin, so doses may need adjusting."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "theoretical"
+      },
+      {
+        "with": "Kortikoidy",
+        "description": {
+          "cs": "Tlumí výdej růstového hormonu, takže účinek látky snižují.",
+          "en": "They blunt growth hormone release and so reduce the substance's effect."
+        },
+        "severity": "low",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Hormony štítné žlázy",
+        "description": {
+          "cs": "Osa růstového hormonu a štítná žláza se ovlivňují navzájem. Při současné léčbě je namístě kontrola hodnot.",
+          "en": "The growth hormone axis and the thyroid influence each other. With concurrent treatment, checking values is appropriate."
+        },
+        "severity": "low",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Otoky, které neustupují, zejména na rukou a v obličeji",
+        "en": "Swelling that does not subside, especially of the hands and face"
+      },
+      {
+        "cs": "Brnění nebo noční bolest prstů",
+        "en": "Tingling or night-time pain in the fingers"
+      },
+      {
+        "cs": "Zvýšená žízeň a časté močení",
+        "en": "Increased thirst and frequent urination"
+      },
+      {
+        "cs": "Bolest kloubů, která se stupňuje",
+        "en": "Joint pain that keeps worsening"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "IGF-1 před zahájením a po několika týdnech: je to jediná hodnota, která o působení téhle látky něco vypoví",
+        "en": "IGF-1 before starting and after several weeks: it is the only value that says anything about this substance's action"
+      },
+      {
+        "cs": "Glykemie nalačno nebo glykovaný hemoglobin",
+        "en": "Fasting glucose or glycated haemoglobin"
+      },
+      {
+        "cs": "Krevní tlak, pokud se objeví otoky",
+        "en": "Blood pressure if swelling appears"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "ipamorelin",
+      "relationship": "community_practice",
+      "rationale": {
+        "cs": "Nejrozšířenější dvojice v celé oblasti sekretagogů. Odůvodnění je fyziologicky pádné: každá látka mačká jinou páku, CJC-1295 dráhu GHRH a ipamorelin ghrelinovou. U této třídy látek je doloženo, že současné zmáčknutí obou pák dá větší výdej než jedna z nich.\n\nDoloženo to ale bylo u jiných dvojic a jiných molekul. Pro tuhle konkrétní kombinaci humánní studie neexistuje.\n\nPraktická poznámka: obě látky působí krátce, takže se podávají spolu v jedné stříkačce a účinek odezní během hodin. To je jiná situace než kombinace s verzí s DAC, kde se ke krátkému nárazu přidává trvale zvýšené pozadí.",
+        "en": "The most widespread pairing in the whole secretagogue space. The rationale is physiologically sound: each substance presses a different lever, CJC-1295 the GHRH pathway and ipamorelin the ghrelin one. For this class it is documented that pressing both levers together gives a larger release than either alone.\n\nBut that was documented for other pairs and other molecules. No human study exists for this particular combination.\n\nA practical note: both act briefly, so they are given together in one syringe and the effect subsides within hours. That is a different situation from combining with the DAC version, where a short peak is added on top of a permanently raised background."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Vyšší výdej růstového hormonu, než jakého dosáhne kterákoli látka sama",
+          "en": "A greater growth hormone release than either substance achieves alone"
+        },
+        {
+          "cs": "Sečtené účinky ze zvýšeného IGF-1, tedy otoky a brnění prstů",
+          "en": "Summed effects of raised IGF-1, meaning swelling and tingling fingers"
+        },
+        {
+          "cs": "Dvojnásobná nejistota v obsahu, protože jde o dva prášky ze šedého trhu",
+          "en": "Doubled uncertainty about content, because these are two grey-market powders"
+        }
+      ]
+    },
+    {
+      "partnerId": "cjc-1295-dac",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Obě látky mačkají tutéž páku, dráhu GHRH. Kombinace tedy nepřidává mechanismus, jen zvyšuje množství.\n\nV praxi to znamená přidat krátký nárůst k trvale zvýšenému pozadí. Verze s DAC drží hladinu nahoře nepřetržitě, takže další podnět na tomtéž receptoru se v celkovém obrázku ztratí.\n\nKombinace se přesto objevuje, obvykle omylem: člověk koupí obě vialky v domnění, že jde o tutéž látku v jiném balení.",
+        "en": "Both substances press the same lever, the GHRH pathway. The combination therefore adds no mechanism, only quantity.\n\nIn practice it means adding a short rise to a permanently raised background. The DAC version holds the level up continuously, so a further stimulus at the same receptor is lost in the overall picture.\n\nThe combination nevertheless appears, usually by mistake: someone buys both vials believing they are the same substance in different packaging."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Trvale zvýšené IGF-1 bez období poklesu",
+          "en": "Persistently raised IGF-1 with no period of decline"
+        },
+        {
+          "cs": "Vyšší náklady bez doloženého přínosu",
+          "en": "Higher cost with no documented benefit"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "research_chemical",
+    "detail": {
+      "cs": "Není registrovaným léčivem nikde na světě a nikdy nebyl předmětem klinického vývoje. Prodává se výhradně jako takzvaná výzkumná chemikálie, tedy s označením, které znamená, že za obsah nikdo neručí.\n\nPříbuzné molekuly registraci mají nebo měly: sermorelin a tesamorelin. Ty se ale prodávají jako léky, ne jako prášek ve vialce.",
+      "en": "It is not a registered medicine anywhere in the world and has never been the subject of clinical development. It is sold solely as a so-called research chemical, a label meaning nobody vouches for the content.\n\nRelated molecules do have or did have approval: sermorelin and tesamorelin. But those are sold as medicines, not as powder in a vial."
+    },
+    "wadaProhibited": true,
+    "wadaCategory": "S2: peptidové hormony, růstové faktory a příbuzné látky (uvolňující faktory růstového hormonu, zakázáno stále)",
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaný přípravek s touhle látkou. Prodej k humánnímu použití je nezákonný a nabídky se pohybují v šedé zóně takzvaných výzkumných chemikálií.\n\nPro sportovce je podstatné, že látka je zakázaná v soutěži i mimo ni.",
+      "en": "There is no registered product containing this substance in Czechia or the European Union. Sale for human use is unlawful and offerings sit in the grey zone of so-called research chemicals.\n\nFor athletes, the substance is banned both in and out of competition."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 97,
+    "glyph": "gh_axis"
+  },
+  "sources": [
+    {
+      "title": "Design of potent dipeptidyl peptidase IV resistant analogs of GRF (1-29)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=GRF+1-29+analog+dipeptidyl+peptidase+resistant",
+      "type": "pubmed"
+    },
+    {
+      "title": "Prolonged stimulation of growth hormone and IGF-1 secretion by CJC-1295, a long-acting analog of GHRH",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16352683/",
+      "type": "pubmed"
+    },
+    {
+      "title": "WADA Prohibited List: S2 Peptide Hormones, Growth Factors, Related Substances and Mimetics",
+      "url": "https://www.wada-ama.org/en/prohibited-list",
+      "type": "regulatory"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

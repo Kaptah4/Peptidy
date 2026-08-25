@@ -1,0 +1,540 @@
+{
+  "id": "ghrp-1",
+  "name": "GHRP-1",
+  "aliases": [
+    "growth hormone releasing peptide 1",
+    "peptid uvolňující růstový hormon 1"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "synthetic_peptide_analog",
+  "classNote": {
+    "cs": "Krátký syntetický peptid ze série GHRP, v literatuře popisovaný jako heptapeptid. Obsahuje nepřirozené aminokyseliny, mimo jiné zrcadlové formy naftylalaninu a fenylalaninu, proto se zde neuvádí jednopísmenná sekvence.\n\nPatří do stejné rodiny jako GHRP-2 a GHRP-6, se kterými sdílí mechanismus i většinu vlastností. Na rozdíl od nich se ale nikdy nerozšířil, ani jako lék, ani na šedém trhu.",
+    "en": "A short synthetic peptide from the GHRP series, described in the literature as a heptapeptide. It contains non-natural amino acids, among them mirror forms of naphthylalanine and phenylalanine, so no single-letter sequence is given here.\n\nIt belongs to the same family as GHRP-2 and GHRP-6, with which it shares its mechanism and most of its properties. Unlike them, however, it never caught on, neither as a drug nor on the grey market."
+  },
+  "categories": [
+    "gh_axis"
+  ],
+  "primaryCategory": "gh_axis",
+  "history": {
+    "discoveredYear": 1993,
+    "discoveredBy": "Cyril Y. Bowers",
+    "originalPurpose": {
+      "cs": "Vznikl jako nástroj výzkumu, ne jako lék. Bowersova skupina hledala látky, které by spustily výdej růstového hormonu jinou cestou než přes GHRH, a postupně vyrobila celou řadu takových peptidů.\n\nGHRP-1 a GHRP-2 vznikly úpravou staršího GHRP-6. Cílem bylo dostat stejný účinek s menším doprovodem, tedy bez prudkého hladu, který GHRP-6 vyvolává.",
+      "en": "It arose as a research tool, not as a drug. Bowers' group was looking for substances that would trigger growth hormone release by a route other than GHRH, and gradually produced a whole series of such peptides.\n\nGHRP-1 and GHRP-2 came from modifying the older GHRP-6. The aim was the same effect with less baggage, meaning without the fierce hunger GHRP-6 produces."
+    },
+    "milestones": [
+      {
+        "year": 1982,
+        "event": {
+          "cs": "Bowersova skupina popisuje první krátké peptidy, které zvyšují růstový hormon bez GHRH. Tehdy nebylo známo, na jaký receptor vlastně působí.",
+          "en": "Bowers' group describes the first short peptides that raise growth hormone without GHRH. At the time it was not known which receptor they actually act on."
+        }
+      },
+      {
+        "year": 1993,
+        "event": {
+          "cs": "Publikovány GHRP-1 a GHRP-2 jako upravené verze GHRP-6. Ve stejné době vycházejí první humánní práce s GHRP-1 u dětí a dospívajících.",
+          "en": "GHRP-1 and GHRP-2 are published as modified versions of GHRP-6. Around the same time the first human work with GHRP-1 in children and adolescents appears."
+        }
+      },
+      {
+        "year": 1994,
+        "event": {
+          "cs": "Studie u zdravých dětí a dospívajících ukazuje, že nitrožilní podání spolehlivě zvedne růstový hormon s vrcholem za patnáct až třicet minut. Odpověď byla výraznější v pubertě než před ní.",
+          "en": "A study in healthy children and adolescents shows that intravenous administration reliably raises growth hormone, peaking at fifteen to thirty minutes. The response was stronger during puberty than before it."
+        }
+      },
+      {
+        "year": 1999,
+        "event": {
+          "cs": "Objeven ghrelin, přirozený hormon, který působí na tentýž receptor. Tím se dodatečně vysvětlilo, proč celá rodina GHRP vůbec funguje.",
+          "en": "Ghrelin is discovered, the natural hormone acting on the same receptor. That retrospectively explained why the whole GHRP family works at all."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Klinický vývoj nikdy nepokročil dál než k malým studiím z devadesátých let. Firemní zájem se přesunul k GHRP-2 a později k látkám, které se daly podávat ústy.\n\nDnes je GHRP-1 v katalogu spíš historickou položkou. Na šedém trhu se objevuje jen okrajově a nabídky bývají zaměnitelné s GHRP-2, což je u prášku bez rozlišitelného vzhledu praktický problém.",
+      "en": "Clinical development never went beyond small studies in the 1990s. Corporate interest moved to GHRP-2 and later to substances that could be given by mouth.\n\nToday GHRP-1 is more of a historical entry in this catalogue. It appears only marginally on the grey market and offerings are easily interchanged with GHRP-2, which is a practical problem for a powder with no distinguishing appearance."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeRange": "krátký, v řádu desítek minut",
+    "halfLifeSource": "estimated",
+    "halfLifeNote": {
+      "cs": "Publikovaná farmakokinetická studie u člověka pro GHRP-1 chybí. Co se měřilo, byla odpověď růstového hormonu, ne osud samotného peptidu.\n\nZ té odpovědi se dá odvodit to podstatné. Po nitrožilním podání vystoupá růstový hormon k vrcholu za patnáct až třicet minut a během několika hodin klesne zpátky. Peptid tedy působí krátce a hladinu neudržuje, stejně jako ostatní látky téhle rodiny.\n\nPodkožní podání, kterým se látka na šedém trhu používá, měřeno nebylo vůbec.",
+      "en": "A published human pharmacokinetic study for GHRP-1 is missing. What was measured was the growth hormone response, not the fate of the peptide itself.\n\nThe essential point can be inferred from that response. After intravenous administration growth hormone peaks at fifteen to thirty minutes and falls back within a few hours. The peptide therefore acts briefly and does not maintain a level, just like the other substances in this family.\n\nSubcutaneous administration, the way the substance is used on the grey market, has not been measured at all."
+    },
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje. Peptid se v trávicím traktu rozloží, proto se ve studiích podával nitrožilně.",
+      "en": "It does not work by mouth. The peptide is broken down in the digestive tract, which is why the studies gave it intravenously."
+    },
+    "metabolism": {
+      "cs": "Rozkládá se štěpením peptidové kostry peptidázami. Nepřirozené aminokyseliny rozklad zpomalují, ale nezastaví.",
+      "en": "It is cleared by peptidase cleavage of the peptide backbone. The non-natural amino acids slow breakdown but do not stop it."
+    }
+  },
+  "evidence": {
+    "grade": "C",
+    "summary": {
+      "cs": "Humánní data existují, ale jsou malá, stará a týkají se jediné otázky: jestli látka zvedne růstový hormon. Odpověď zní ano, spolehlivě.\n\nCo doloženo je: po nitrožilním podání stoupne u zdravých dětí a dospívajících růstový hormon s vrcholem za patnáct až třicet minut. Odpověď byla silnější v pubertě. U dětí s poruchou podvěsku mozkového byla odpověď proměnlivá podle toho, jaká porucha to byla.\n\nCo doloženo není: cokoli, kvůli čemu se sekretagogy kupují. Žádná studie u GHRP-1 neměřila svalovou hmotu, tuk, spánek ani regeneraci. Není doložené ani opakované podávání, ani podkožní podání, ani použití u dospělých bez poruchy růstu.\n\nStupeň C tedy patří kvalitě dat o zvýšení růstového hormonu. K tvrzením o výsledcích se nevztahuje, protože tam žádná data nejsou.",
+      "en": "Human data exist, but they are small, old and concern a single question: whether the substance raises growth hormone. The answer is yes, reliably.\n\nWhat is documented: after intravenous administration growth hormone rises in healthy children and adolescents, peaking at fifteen to thirty minutes. The response was stronger during puberty. In children with a pituitary disorder the response varied with the nature of the disorder.\n\nWhat is not documented: anything for which secretagogues are bought. No study of GHRP-1 measured muscle mass, fat, sleep or recovery. Neither repeated dosing, nor subcutaneous dosing, nor use in adults without a growth disorder is documented.\n\nGrade C therefore applies to the quality of data on raising growth hormone. It does not extend to claims about outcomes, because there are no data there."
+    },
+    "humanTrialCount": 2,
+    "largestHumanTrialN": 30,
+    "findings": [
+      {
+        "claim": {
+          "cs": "Nitrožilní podání zvýšilo u zdravých dětí a dospívajících hladinu růstového hormonu s vrcholem za patnáct až třicet minut.",
+          "en": "Intravenous administration raised growth hormone in healthy children and adolescents, peaking at fifteen to thirty minutes."
+        },
+        "species": "human",
+        "studyType": "open_label",
+        "outcome": "positive",
+        "citation": "Studie GH odpovědi na GHRP-1 u dětí a dospívajících, 1994."
+      },
+      {
+        "claim": {
+          "cs": "Odpověď byla výraznější u dospívajících v pubertě než u dětí před ní.",
+          "en": "The response was stronger in adolescents during puberty than in children before it."
+        },
+        "species": "human",
+        "studyType": "open_label",
+        "outcome": "positive",
+        "citation": "Táž studie, srovnání skupin podle pubertálního vývoje."
+      },
+      {
+        "claim": {
+          "cs": "U dětí s poruchou podvěsku mozkového byla odpověď proměnlivá a závisela na typu poruchy.",
+          "en": "In children with a pituitary disorder the response varied and depended on the type of disorder."
+        },
+        "species": "human",
+        "studyType": "case_report",
+        "participantCount": 8,
+        "outcome": "mixed",
+        "citation": "Skupina osmi juvenilních pacientů s hypofyzární nedostatečností, 1994."
+      }
+    ],
+    "replicationStatus": "not_replicated"
+  },
+  "risk": {
+    "tier": "R3",
+    "reasons": [
+      {
+        "cs": "Humánní data existují, ale jen z jednorázového nitrožilního podání v malých skupinách před třiceti lety. O opakovaném podávání není nic.",
+        "en": "Human data exist, but only from single intravenous doses in small groups thirty years ago. There is nothing on repeated dosing."
+      },
+      {
+        "cs": "Působí přes vlastní osu, takže výdej růstového hormonu zůstává pod zpětnou vazbou. Hladiny se nedají vyhnat tak vysoko jako podáním hormonu zvenčí.",
+        "en": "It acts through the body's own axis, so growth hormone release stays under feedback control. Levels cannot be driven as high as by giving the hormone from outside."
+      },
+      {
+        "cs": "Látky téhle rodiny zvyšují kromě růstového hormonu i kortizol a prolaktin. U GHRP-1 to systematicky měřeno nebylo, ale mechanismus je stejný.",
+        "en": "Substances in this family raise cortisol and prolactin alongside growth hormone. This was not systematically measured for GHRP-1, but the mechanism is the same."
+      },
+      {
+        "cs": "Prášek ze šedého trhu nemá zaručený obsah a u téhle látky se navíc snadno zamění s GHRP-2, který se prodává mnohem častěji.",
+        "en": "Grey-market powder has no guaranteed content, and this substance is also easily confused with GHRP-2, which is sold far more often."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "V publikovaných studiích nebyla zaznamenána závažná příhoda přisouzená látce. Šlo ale o jednorázová podání v malých skupinách.",
+        "en": "No serious event attributed to the substance was recorded in the published studies. These were, however, single doses in small groups."
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Opakované zvyšování kortizolu má vlastní následky, které se hromadí: horší citlivost na inzulin, horší spánek, úbytek svalu.",
+        "en": "Repeatedly raising cortisol has consequences of its own that accumulate: worse insulin sensitivity, poorer sleep, muscle loss."
+      },
+      {
+        "cs": "Zvýšený prolaktin může u mužů tlumit libido a u obou pohlaví ovlivnit pohlavní osu.",
+        "en": "Raised prolactin can blunt libido in men and affect the sex axis in both sexes."
+      },
+      {
+        "cs": "Zvýšené IGF-1 podporuje dělení buněk, což je teoretické riziko u člověka s nepoznaným nádorem.",
+        "en": "Raised IGF-1 promotes cell division, a theoretical risk in someone with an undetected tumour."
+      },
+      {
+        "cs": "Ghrelinový receptor není jen v podvěsku mozkovém, ale i v srdci, střevě a slinivce. Co znamená jeho opakované dráždění mimo osu růstového hormonu, se u člověka nesledovalo.",
+        "en": "The ghrelin receptor is not only in the pituitary but also in the heart, gut and pancreas. What repeatedly stimulating it outside the growth hormone axis means has not been followed in humans."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "V mozku vedou k výdeji růstového hormonu dvě nezávislé páky. První je GHRH, druhá ghrelinový receptor. GHRP-1 mačká tu druhou.\n\nCelá rodina GHRP vznikla dřív, než se vědělo, na co vlastně působí. Až v roce 1999 se našel ghrelin, hormon žaludku, který na tomtéž receptoru sedí přirozeně. GHRP-1 je tedy umělá napodobenina hormonu, který v době jeho vzniku ještě nikdo neznal.\n\nPůsobení má dvě části. V podvěsku mozkovém přímo spustí vyplavení růstového hormonu. V hypotalamu zároveň tlumí somatostatin, tedy brzdu celé osy. Proto je odpověď větší než po samotném GHRH.\n\nA právě odtud plyne, proč se GHRP kombinují s látkami typu CJC-1295. Jedna zmáčkne páku GHRH, druhá ghrelinovou, a účinek se sčítá.",
+    "en": "Two independent levers in the brain lead to growth hormone release. The first is GHRH, the second the ghrelin receptor. GHRP-1 presses the second.\n\nThe whole GHRP family was created before anyone knew what it acts on. Only in 1999 was ghrelin found, the stomach hormone that sits naturally on the same receptor. GHRP-1 is therefore an artificial imitation of a hormone nobody knew at the time it was made.\n\nThe action has two parts. In the pituitary it directly triggers growth hormone release. In the hypothalamus it simultaneously suppresses somatostatin, the brake on the whole axis. That is why the response is larger than after GHRH alone.\n\nAnd that is exactly why GHRPs are combined with substances like CJC-1295. One presses the GHRH lever, the other the ghrelin lever, and the effects add up."
+  },
+  "mechanismSimple": {
+    "cs": "Zmáčkne stejný spínač jako ipamorelin a GHRP-2, tedy ghrelinový receptor. Vyvolá jeden nárůst růstového hormonu, který za pár hodin odezní. Je to nejstarší člen rodiny a zároveň ten, o kterém se toho ví nejmíň.",
+    "en": "It flips the same switch as ipamorelin and GHRP-2, the ghrelin receptor. It produces a single growth hormone rise that subsides within hours. It is the oldest member of the family and the one least is known about."
+  },
+  "claimedUses": [
+    {
+      "cs": "Přírůstek svalové hmoty a úbytek tuku",
+      "en": "Muscle gain and fat loss"
+    },
+    {
+      "cs": "Lepší spánek a regenerace",
+      "en": "Better sleep and recovery"
+    },
+    {
+      "cs": "Zvýšení růstového hormonu bez podání hormonu zvenčí",
+      "en": "Raising growth hormone without giving the hormone from outside"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Zvýšení hladiny růstového hormonu po nitrožilním podání u dětí a dospívajících",
+      "en": "A rise in growth hormone after intravenous administration in children and adolescents"
+    },
+    {
+      "cs": "Silnější odpověď v pubertě než před ní",
+      "en": "A stronger response during puberty than before it"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "GHRP-1 je čistší než GHRP-6, protože nezvyšuje hlad.",
+        "en": "GHRP-1 is cleaner than GHRP-6 because it does not raise hunger."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Záměr byl přesně takový. GHRP-1 i GHRP-2 vznikly úpravou GHRP-6 s cílem oddělit výdej růstového hormonu od hladu a od zvýšení stresového hormonu.\n\nU GHRP-2 se to podařilo částečně a je to změřené. U GHRP-1 srovnávací studie chybí. Tvrzení o čistotě tedy vychází z toho, k čemu byla molekula navržena, ne z toho, co se u ní naměřilo.\n\nMimochodem, nejčistší v tomhle smyslu je ipamorelin, u kterého bylo oddělení účinků skutečně doloženo.",
+        "en": "That was exactly the intention. Both GHRP-1 and GHRP-2 came from modifying GHRP-6 with the aim of separating growth hormone release from hunger and from the rise in stress hormone.\n\nFor GHRP-2 that partly succeeded and it has been measured. For GHRP-1 the comparative study is missing. The cleanliness claim therefore rests on what the molecule was designed for, not on what was measured in it.\n\nIncidentally, the cleanest in this sense is ipamorelin, where the separation of effects genuinely has been documented."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Je to nejstarší GHRP, takže je nejlíp prověřený.",
+        "en": "It is the oldest GHRP, so it is the best tested."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Stáří a prověřenost spolu nesouvisí. GHRP-1 vznikl v roce 1993 a od té doby o něm vyšla hrstka prací. GHRP-2 a GHRP-6 mají studií podstatně víc, protože se s nimi dál pracovalo.\n\nNavíc žádná z těch prací nesledovala to, kvůli čemu se látka dnes kupuje. Šlo o jednorázové nitrožilní podání a měřilo se, jestli stoupne růstový hormon.\n\nNejstarší člen rodiny je tady zároveň nejméně popsaný.",
+        "en": "Age and being tested are unrelated. GHRP-1 was created in 1993 and a handful of papers have appeared on it since. GHRP-2 and GHRP-6 have considerably more, because work continued with them.\n\nMoreover, none of those papers looked at what the substance is bought for today. They involved single intravenous doses and measured whether growth hormone rose.\n\nHere the oldest member of the family is also the least described."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Zvýšení růstového hormonu znamená přírůstek svalů a úbytek tuku.",
+        "en": "Raising growth hormone means muscle gain and fat loss."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Tenhle předpoklad je společný celé skupině sekretagogů a u žádné z nich se nepotvrdil tak, jak se čekalo.\n\nU MK-677 se to zkoušelo přímo: hladiny hormonu stouply, ale funkce se nezlepšila. U GHRP-1 se to nezkoušelo vůbec.\n\nMezi zvýšenou hladinou v krvi a viditelným výsledkem stojí celá řada kroků a právě ty studie u téhle látky chybějí.",
+        "en": "This assumption is shared by the whole secretagogue group and has not been confirmed as expected for any of them.\n\nWith MK-677 it was tested directly: hormone levels rose, but function did not improve. With GHRP-1 it was never tested at all.\n\nBetween a raised blood level and a visible result lies a whole chain of steps, and it is exactly those studies that are missing for this substance."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "community_practice",
+    "route": [
+      "subcutaneous"
+    ],
+    "unit": "mcg",
+    "startingDose": "komunitní praxe uvádí 100 mcg na podání",
+    "maintenanceDose": "100 mcg jednou až třikrát denně",
+    "maxReported": "kolem 300 mcg na podání",
+    "frequency": "jednou až třikrát denně",
+    "timing": {
+      "cs": "Podává se před spaním nebo mimo jídlo. Zvýšený inzulin a tuk v krvi výdej růstového hormonu tlumí, takže hodina odstupu od jídla má fyziologické opodstatnění.",
+      "en": "It is given before sleep or away from meals. Raised insulin and blood fat blunt growth hormone release, so an hour's gap from eating has a physiological basis."
+    },
+    "notes": {
+      "cs": "Uvedená čísla pocházejí z komunitní praxe, ne ze studií. Ve studiích se podávalo nitrožilně a jednorázově, v dávkách přepočtených na kilogram tělesné hmotnosti.\n\nStejná fyziologická úvaha jako u ostatních sekretagogů platí i tady: zvyšování dávky nad určitou mez nevede k většímu vyplavení, protože receptor je obsazený. Kde ta mez u GHRP-1 leží, nikdo neurčil.\n\nJak se to dělá v praxi: vialka 5 mg naředěná 2,5 ml bakteriostatické vody dá 2 mg/ml, tedy 100 mcg na pět dílků inzulinové stříkačky U-100.\n\nA jedna poznámka, která je u téhle látky důležitější než dávka. Kdo GHRP-1 shání, dostane často GHRP-2, protože se prodává mnohem víc. Prášky vypadají stejně a rozlišit je doma nelze.",
+      "en": "The figures above come from community practice, not from studies. The studies used single intravenous doses scaled to body weight.\n\nThe same physiological reasoning as with the other secretagogues applies here: raising the dose beyond a certain point does not increase release, because the receptor is occupied. Where that point lies for GHRP-1 nobody has determined.\n\nHow it is done in practice: a 5 mg vial reconstituted with 2.5 ml of bacteriostatic water gives 2 mg/ml, so 100 mcg is five units on a U-100 insulin syringe.\n\nAnd one note that matters more here than the dose. Anyone hunting for GHRP-1 often ends up with GHRP-2, because that sells far more. The powders look identical and cannot be told apart at home."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "komunitní praxe uvádí osm až dvanáct týdnů",
+    "washout": "čtyři týdny",
+    "notes": {
+      "cs": "Obvyklé odůvodnění pauz zní, že by receptor při trvalé stimulaci otupěl. U ghrelinového receptoru je to hodnověrná úvaha, ale u GHRP-1 ji nikdo neověřil.\n\nVěcnější důvod je jinde. Látky téhle rodiny zvyšují kromě růstového hormonu i kortizol, a ten má vlastní následky, které se hromadí. Pauza tedy neřeší ani tak receptor, jako spíš opakovanou zátěž stresovou osou.",
+      "en": "The usual justification for breaks is that the receptor would be blunted by constant stimulation. For the ghrelin receptor that is a plausible idea, but nobody has verified it for GHRP-1.\n\nThe more concrete reason lies elsewhere. Substances in this family raise cortisol alongside growth hormone, and cortisol has consequences of its own that accumulate. A break therefore addresses the repeated load on the stress axis rather than the receptor."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      5,
+      10
+    ],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce, chráněný před světlem.",
+      "en": "Powder refrigerated, protected from light."
+    },
+    "storageReconstituted": {
+      "cs": "Po naředění v chladničce, netřepat. Data o stabilitě naředěného roztoku pro tuhle látku publikována nejsou, proto zde není uveden počet dnů.",
+      "en": "Refrigerated after reconstitution, do not shake. No stability data for the reconstituted solution of this substance are published, so no number of days is given here."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Ředí se stejně jako ostatní peptidy téhle skupiny. Voda se nechá stékat po stěně vialky, ne stříkat přímo do prášku, a vialka se převaluje mezi prsty, netřepe.\n\nObjem se volí tak, aby dávka vycházela na čitelný počet dílků. U vialky 5 mg dá 2,5 ml vody koncentraci, ve které je 100 mcg pět dílků inzulinové stříkačky U-100.\n\nU téhle látky stojí za zmínku ještě jedna věc. Protože se prodává málo, bývá skladovaná dlouho a informace o tom, jak se s vialkou zacházelo, než se dostala k člověku, prakticky neexistuje.",
+      "en": "It is reconstituted like the other peptides in this group. The water is let run down the vial wall rather than squirted onto the powder, and the vial is rolled between the fingers, not shaken.\n\nThe volume is chosen so the dose lands on a readable number of units. For a 5 mg vial, 2.5 ml of water gives a concentration where 100 mcg is five units on a U-100 insulin syringe.\n\nOne more thing is worth mentioning here. Because it sells so little, stock tends to sit for a long time, and information about how a vial was handled before it reached a person is practically nonexistent."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [
+      {
+        "cs": "Zarudnutí a bolest v místě vpichu",
+        "en": "Redness and pain at the injection site"
+      },
+      {
+        "cs": "Zvýšená chuť k jídlu",
+        "en": "Increased appetite"
+      },
+      {
+        "cs": "Ospalost po podání",
+        "en": "Drowsiness after dosing"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Zadržování vody a otoky",
+        "en": "Water retention and swelling"
+      },
+      {
+        "cs": "Brnění prstů",
+        "en": "Tingling fingers"
+      },
+      {
+        "cs": "Bolest hlavy",
+        "en": "Headache"
+      }
+    ],
+    "serious": [],
+    "frequencyDataSource": "anecdotal",
+    "onsetTiming": {
+      "cs": "Chuť k jídlu a ospalost se objevují krátce po podání a odeznívají během hodin. Zadržování vody a brnění prstů až po týdnech opakovaného podávání.",
+      "en": "Appetite and drowsiness appear shortly after dosing and pass within hours. Water retention and tingling fingers only after weeks of repeated dosing."
+    },
+    "reversibility": {
+      "cs": "Popsané účinky po vysazení odezní, protože látka je z těla pryč během hodin.",
+      "en": "The described effects resolve after stopping, because the substance is out of the body within hours."
+    },
+    "note": {
+      "cs": "Frekvence pocházejí z anekdotických zpráv a z toho, co je popsané u příbuzných látek téže rodiny. Pro GHRP-1 samotný žádný zdroj frekvencí neexistuje: publikované studie zahrnovaly jednorázové podání v malých skupinách a nesledovaly snášenlivost při opakovaném užívání.\n\nPrázdný sloupec závažných účinků tedy odráží stav literatury, ne prokázanou nepřítomnost rizika.\n\nZa zmínku stojí zvýšení kortizolu a prolaktinu. U GHRP-6 je změřené, u GHRP-2 mírnější, u GHRP-1 neměřené. Mechanismus je přitom u všech tří stejný.",
+      "en": "The frequencies come from anecdotal reports and from what is described for related substances in the same family. For GHRP-1 itself no source of frequencies exists: the published studies involved single doses in small groups and did not follow tolerability on repeated use.\n\nAn empty column of serious effects therefore reflects the state of the literature, not a demonstrated absence of risk.\n\nThe rise in cortisol and prolactin is worth mentioning. For GHRP-6 it is measured, for GHRP-2 it is milder, for GHRP-1 it is unmeasured. Yet the mechanism is the same in all three."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Aktivní nádorové onemocnění",
+        "en": "Active malignancy"
+      },
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Dětský a dospívající věk mimo lékařský dohled",
+        "en": "Childhood and adolescence outside medical supervision"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Nádor v anamnéze",
+        "en": "History of cancer"
+      },
+      {
+        "cs": "Cukrovka nebo porucha glukózové tolerance",
+        "en": "Diabetes or impaired glucose tolerance"
+      },
+      {
+        "cs": "Zvýšený prolaktin nebo onemocnění podvěsku mozkového",
+        "en": "Raised prolactin or pituitary disease"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Onkologická anamnéza",
+          "en": "History of cancer"
+        },
+        "concern": {
+          "cs": "Zvýšené IGF-1 podporuje dělení buněk. U člověka s nádorem v anamnéze je to zásah, který patří pod dohled lékaře.",
+          "en": "Raised IGF-1 promotes cell division. In someone with a history of cancer that is an intervention belonging under a doctor's supervision."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Cukrovka",
+          "en": "Diabetes"
+        },
+        "concern": {
+          "cs": "Růstový hormon i kortizol působí proti inzulinu. Opakované zvyšování obojího může zhoršit kontrolu cukru.",
+          "en": "Both growth hormone and cortisol work against insulin. Repeatedly raising both may worsen glucose control."
+        },
+        "severity": "caution"
+      },
+      {
+        "population": {
+          "cs": "Nedospělí",
+          "en": "Minors"
+        },
+        "concern": {
+          "cs": "Studie u dětí proběhly pod lékařským dohledem a byly diagnostické. Užívání mimo tenhle rámec zasahuje do osy, která u dospívajícího řídí uzavírání růstových štěrbin.",
+          "en": "The studies in children were diagnostic and ran under medical supervision. Use outside that framework interferes with an axis that governs closure of the growth plates in an adolescent."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Žádná data. Zásah do hormonální osy v době vývoje plodu není namístě.",
+          "en": "No data. Interfering with a hormonal axis while a fetus is developing is not appropriate."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Léky na cukrovku",
+        "description": {
+          "cs": "Zvýšený růstový hormon a kortizol působí proti inzulinu, takže může být potřeba upravit dávky.",
+          "en": "Raised growth hormone and cortisol work against insulin, so doses may need adjusting."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "theoretical"
+      },
+      {
+        "with": "Kortikoidy",
+        "description": {
+          "cs": "Tlumí výdej růstového hormonu a zároveň se sčítají s kortizolem, který látka sama zvyšuje.",
+          "en": "They blunt growth hormone release and also add to the cortisol the substance itself raises."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Otoky, které neustupují, zejména na rukou a v obličeji",
+        "en": "Swelling that does not subside, especially of the hands and face"
+      },
+      {
+        "cs": "Brnění nebo noční bolest prstů",
+        "en": "Tingling or night-time pain in the fingers"
+      },
+      {
+        "cs": "Zvýšená žízeň a časté močení",
+        "en": "Increased thirst and frequent urination"
+      },
+      {
+        "cs": "Výtok z prsních bradavek nebo výrazný pokles libida",
+        "en": "Nipple discharge or a marked drop in libido"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "IGF-1 před zahájením a po několika týdnech",
+        "en": "IGF-1 before starting and after several weeks"
+      },
+      {
+        "cs": "Glykemie nalačno nebo glykovaný hemoglobin",
+        "en": "Fasting glucose or glycated haemoglobin"
+      },
+      {
+        "cs": "Prolaktin, pokud se objeví potíže s libidem",
+        "en": "Prolactin if problems with libido appear"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "cjc-1295-no-dac",
+      "relationship": "theoretical_synergy",
+      "rationale": {
+        "cs": "Odůvodnění je stejné jako u dvojice CJC-1295 a ipamorelin: každá látka mačká jinou páku, jedna dráhu GHRH a druhá ghrelinovou. U této třídy látek je doloženo, že současné zmáčknutí obou dá větší výdej než jedna z nich.\n\nPro tuhle konkrétní dvojici ale humánní studie neexistuje a v komunitní praxi se skoro nevyskytuje, protože GHRP-1 se prodává málo.\n\nCo se přidá, je i doprovod: kortizol a prolaktin, které u GHRP-1 nikdo neměřil.",
+        "en": "The rationale is the same as for CJC-1295 with ipamorelin: each substance presses a different lever, one the GHRH pathway and the other the ghrelin one. For this class it is documented that pressing both together gives a larger release than either alone.\n\nBut no human study exists for this particular pair, and it barely appears in community practice, because GHRP-1 sells so little.\n\nWhat is also added is the baggage: cortisol and prolactin, which nobody has measured for GHRP-1."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Vyšší výdej růstového hormonu než u kterékoli látky samotné",
+          "en": "A greater growth hormone release than either substance alone"
+        },
+        {
+          "cs": "Zvýšený kortizol a prolaktin bez měřeného podkladu",
+          "en": "Raised cortisol and prolactin with no measured basis"
+        },
+        {
+          "cs": "Dvojnásobná nejistota v obsahu obou vialek",
+          "en": "Doubled uncertainty about the content of both vials"
+        }
+      ]
+    },
+    {
+      "partnerId": "ghrp-2",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Obě látky sedají na tentýž receptor. Nejde o dvě páky, ale o dvě ruce na jedné.\n\nKombinace tedy nepřidává mechanismus, jen zvyšuje množství a s ním i doprovodné účinky. GHRP-2 je přitom u člověka podstatně lépe popsaný, takže pokud si někdo vybírá, není důvod sahat po obou.",
+        "en": "Both substances bind the same receptor. These are not two levers but two hands on one.\n\nThe combination therefore adds no mechanism, only quantity and with it the accompanying effects. GHRP-2 is considerably better described in humans, so if someone is choosing, there is no reason to take both."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Sečtené zvýšení kortizolu a prolaktinu",
+          "en": "Summed rise in cortisol and prolactin"
+        },
+        {
+          "cs": "Vyšší náklady bez doloženého přínosu",
+          "en": "Higher cost with no documented benefit"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "research_chemical",
+    "detail": {
+      "cs": "Není registrovaným léčivem nikde na světě. Klinický vývoj skončil u malých studií v devadesátých letech a firemní zájem se přesunul jinam.\n\nProdává se jako takzvaná výzkumná chemikálie, tedy s označením, které znamená, že za obsah ani čistotu nikdo neručí.",
+      "en": "It is not a registered medicine anywhere in the world. Clinical development ended with small studies in the 1990s and corporate interest moved elsewhere.\n\nIt is sold as a so-called research chemical, a label meaning nobody vouches for content or purity."
+    },
+    "wadaProhibited": true,
+    "wadaCategory": "S2: peptidové hormony, růstové faktory a příbuzné látky (sekretagogy růstového hormonu, zakázáno stále)",
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaný přípravek s touhle látkou a prodej k humánnímu použití je nezákonný.\n\nPro sportovce je podstatné, že látka je zakázaná v soutěži i mimo ni a sekretagogy růstového hormonu jsou v moči detekovatelné.",
+      "en": "There is no registered product with this substance in Czechia or the European Union and sale for human use is unlawful.\n\nFor athletes, the substance is banned both in and out of competition, and growth hormone secretagogues are detectable in urine."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 347,
+    "glyph": "gh_axis"
+  },
+  "sources": [
+    {
+      "title": "Growth hormone-releasing activity of growth hormone-releasing peptide-1 in children and adolescents",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8279223/",
+      "type": "pubmed"
+    },
+    {
+      "title": "Growth hormone-releasing peptide (GHRP): přehled celé skupiny",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9893708/",
+      "type": "review"
+    },
+    {
+      "title": "WADA Prohibited List: S2 Peptide Hormones, Growth Factors, Related Substances and Mimetics",
+      "url": "https://www.wada-ama.org/en/prohibited-list",
+      "type": "regulatory"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

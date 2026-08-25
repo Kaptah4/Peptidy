@@ -1,0 +1,550 @@
+{
+  "id": "ara-290",
+  "name": "ARA-290 (cibinetid)",
+  "aliases": [
+    "cibinetide",
+    "cibinetid",
+    "helix B surface peptide",
+    "HBSP"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "natural_peptide",
+  "classNote": {
+    "cs": "Krátký peptid o jedenácti aminokyselinách, odvozený z povrchu erytropoetinu. To je hormon, kterým ledviny objednávají tvorbu červených krvinek.\n\nZ celé molekuly byl vybrán úsek, který má s tvorbou krvinek jen málo společného. Erytropoetin totiž kromě krvetvorby působí i na poškozenou tkáň, a právě tahle druhá role se do fragmentu přenesla.\n\nVýsledkem je látka, která nezvyšuje počet červených krvinek. To je u léku odvozeného od erytropoetinu podstatné, protože zahuštění krve je hlavní riziko původního hormonu.",
+    "en": "A short eleven-amino-acid peptide derived from the surface of erythropoietin, the hormone by which the kidneys order red blood cell production.\n\nThe stretch chosen from the whole molecule has little to do with making blood cells. Beyond haematopoiesis, erythropoietin also acts on damaged tissue, and it is this second role that carried over into the fragment.\n\nThe result is a substance that does not raise red cell counts. For a drug derived from erythropoietin that matters, because thickened blood is the parent hormone's main risk."
+  },
+  "aminoAcidCount": 11,
+  "molecularWeight": 1257,
+  "categories": [
+    "repair",
+    "immune"
+  ],
+  "primaryCategory": "repair",
+  "history": {
+    "discoveredYear": 2008,
+    "discoveredBy": "Araim Pharmaceuticals",
+    "originalPurpose": {
+      "cs": "Vznikl z pozorování, které se dlouho nedalo využít. Erytropoetin chránil v pokusech nervovou tkáň a tlumil zánět, ale používat ho k tomu nešlo: v dávkách potřebných pro tenhle účinek zahušťoval krev a zvyšoval riziko sraženin.\n\nŘešením bylo najít v molekule tu část, která má na starosti ochranu tkáně, a oddělit ji od té, která tvoří krvinky. Tak vznikl ARA-290.",
+      "en": "It arose from an observation that long could not be used. Erythropoietin protected nerve tissue and dampened inflammation in experiments, but could not be used for that: at the doses needed for this effect it thickened the blood and raised the risk of clots.\n\nThe solution was to find the part of the molecule responsible for tissue protection and separate it from the part that makes blood cells. That is how ARA-290 came about."
+    },
+    "milestones": [
+      {
+        "year": 2004,
+        "event": {
+          "cs": "Popsáno, že erytropoetin působí i mimo krvetvorbu, na receptor, který se objevuje v poškozené tkáni. Ten dostal název receptor vrozené opravy.",
+          "en": "It is described that erythropoietin also acts outside haematopoiesis, on a receptor that appears in damaged tissue. It was named the innate repair receptor."
+        }
+      },
+      {
+        "year": 2008,
+        "event": {
+          "cs": "Publikován ARA-290 jako peptid odvozený z povrchu erytropoetinu, který na tenhle receptor působí, ale netvoří krvinky.",
+          "en": "ARA-290 is published as a peptide derived from the erythropoietin surface that acts on this receptor but does not make blood cells."
+        }
+      },
+      {
+        "year": 2015,
+        "event": {
+          "cs": "Studie u pacientů s cukrovkou 2. typu popisuje zlepšení neuropatických obtíží a nárůst hustoty nervových vláken v rohovce.",
+          "en": "A trial in patients with type 2 diabetes describes improvement in neuropathic complaints and an increase in corneal nerve fibre density."
+        }
+      },
+      {
+        "year": 2017,
+        "event": {
+          "cs": "Publikována studie u 64 pacientů se sarkoidózou a poškozením tenkých nervových vláken. Po 28 dnech podávání vzrostla u dávky 4 mg plocha nervových vláken v rohovce zhruba o pětinu a u pacientů se silnější bolestí klesla intenzita bolesti.",
+          "en": "A trial in 64 patients with sarcoidosis and small nerve fibre damage is published. After 28 days of dosing, corneal nerve fibre area rose by roughly a fifth at the 4 mg dose, and pain intensity fell in patients with more severe pain."
+        }
+      },
+      {
+        "year": 2020,
+        "event": {
+          "cs": "Vývoj se zastavuje. Firma, která ho vedla, končí a látka zůstává bez sponzora, tedy bez cesty k dalším studiím. Bezpečnostní důvod to nebyl.",
+          "en": "Development stalls. The company running it winds down and the substance is left without a sponsor, and so without a path to further trials. The reason was not safety."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Klinický vývoj se zastavil ve fázi 2. Nikdo dnes nedrží povolení k dalším studiím a bez nového sponzora nemá látka cestu k registraci.\n\nStojí za to říct proč. Nešlo o bezpečnostní signál ani o zamítnutí úřadem, ale o konec firmy, která vývoj vedla. Je to podobný příběh jako u řady látek v tomhle katalogu, jen s tím rozdílem, že tady byly výsledky slibné.\n\nNa šedém trhu se ARA-290 prodává jako peptid pro neuropatie a záněty. Prodejní materiály se opírají o skutečné studie, což je tady výjimka. Přenášejí ale výsledky z 28denního podávání u konkrétní diagnózy na neomezené užívání u kohokoli.",
+      "en": "Clinical development stopped at phase 2. Nobody currently holds authorisation for further trials, and without a new sponsor the substance has no path to approval.\n\nIt is worth saying why. There was no safety signal and no regulatory rejection; the company running the development wound down. It is a story similar to many substances in this catalogue, except that here the results were promising.\n\nOn the grey market ARA-290 is sold as a peptide for neuropathy and inflammation. The sales material rests on real trials, which is exceptional here. But it carries results from 28 days of dosing in a specific diagnosis over to open-ended use by anyone."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeRange": "velmi krátký, v řádu minut",
+    "halfLifeSource": "estimated",
+    "halfLifeNote": {
+      "cs": "Peptid mizí z krve během minut. U většiny látek by to znamenalo problém, tady ne.\n\nDůvod je v tom, jak působí. ARA-290 se váže na receptor, který se objevuje jen v poškozené nebo zanícené tkáni, a spouští tam děje, které pokračují dál i po jeho zmizení. Účinek se tedy neměří hladinou v krvi, ale tím, co se v tkáni stane potom.\n\nProto se ve studiích podávalo jednou denně po dobu čtyř týdnů a výsledek se hodnotil až na konci. Nervová vlákna nedorostou za hodinu.",
+      "en": "The peptide disappears from the blood within minutes. For most substances that would be a problem; here it is not.\n\nThe reason lies in how it acts. ARA-290 binds a receptor that appears only in damaged or inflamed tissue and sets off processes there that continue after it is gone. The effect is therefore measured not by blood levels but by what happens in the tissue afterwards.\n\nThat is why the trials dosed once daily for four weeks and assessed the result only at the end. Nerve fibres do not regrow in an hour."
+    },
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje. Ve studiích se podával podkožně.",
+      "en": "It does not work by mouth. The trials gave it subcutaneously."
+    },
+    "metabolism": {
+      "cs": "Rozkládá se peptidázami na aminokyseliny, které tělo použije znovu.",
+      "en": "It is broken down by peptidases into amino acids the body reuses."
+    }
+  },
+  "evidence": {
+    "grade": "B",
+    "summary": {
+      "cs": "Na poměry tohohle katalogu jsou data nadprůměrná. Existují randomizované studie u pacientů, měřily se objektivní ukazatele a výsledky byly kladné.\n\nCo doloženo je: u pacientů se sarkoidózou a poškozením tenkých nervových vláken vzrostla po 28 dnech podávání plocha nervových vláken v rohovce, což je měřitelný ukazatel, ne dojem. U pacientů s výraznější bolestí klesla její intenzita víc než po placebu. U pacientů s cukrovkou 2. typu se zlepšily neuropatické obtíže i některé metabolické hodnoty.\n\nCo doloženo není: cokoli za hranicí čtyř týdnů. Žádná studie nesledovala, jestli přínos vydrží, ani co se děje při dlouhodobém podávání. A cokoli u zdravého člověka bez poškozených nervů také ne, protože receptor, na který látka působí, se objevuje až v poškozené tkáni.\n\nStupeň B tedy patří kvalitě dat u konkrétních diagnóz. Neplatí pro použití jako obecné protizánětlivé nebo regenerační látky.",
+      "en": "By this catalogue's standards the data are above average. Randomised trials in patients exist, objective measures were used and the results were positive.\n\nWhat is documented: in patients with sarcoidosis and small nerve fibre damage, corneal nerve fibre area increased after 28 days of dosing, a measurable quantity rather than an impression. In patients with more severe pain, intensity fell more than with placebo. In patients with type 2 diabetes, neuropathic complaints and some metabolic values improved.\n\nWhat is not documented: anything beyond four weeks. No trial followed whether the benefit lasts, or what happens with long-term dosing. And nothing in a healthy person with undamaged nerves either, because the receptor the substance acts on appears only in damaged tissue.\n\nGrade B therefore applies to the quality of data in specific diagnoses. It does not extend to use as a general anti-inflammatory or regenerative substance."
+    },
+    "humanTrialCount": 3,
+    "largestHumanTrialN": 64,
+    "findings": [
+      {
+        "claim": {
+          "cs": "Po 28 dnech podávání vzrostla u pacientů se sarkoidózou plocha nervových vláken v rohovce, nejvíc při dávce 4 mg denně.",
+          "en": "After 28 days of dosing, corneal nerve fibre area increased in patients with sarcoidosis, most at the 4 mg daily dose."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "participantCount": 64,
+        "durationWeeks": 4,
+        "outcome": "positive",
+        "citation": "Randomizovaná studie fáze 2b u sarkoidózy s poškozením tenkých nervových vláken, 2017."
+      },
+      {
+        "claim": {
+          "cs": "U pacientů se středně silnou až silnou bolestí klesla intenzita bolesti víc než po placebu.",
+          "en": "In patients with moderate to severe pain, pain intensity fell more than with placebo."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "participantCount": 64,
+        "durationWeeks": 4,
+        "outcome": "positive",
+        "citation": "Táž studie, podskupina podle výchozí intenzity bolesti."
+      },
+      {
+        "claim": {
+          "cs": "U pacientů s cukrovkou 2. typu se zlepšily neuropatické obtíže a některé metabolické ukazatele.",
+          "en": "In patients with type 2 diabetes, neuropathic complaints and some metabolic measures improved."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "durationWeeks": 4,
+        "outcome": "positive",
+        "citation": "Studie fáze 2 u diabetické neuropatie, 2015."
+      },
+      {
+        "claim": {
+          "cs": "Podávání nezvyšovalo počet červených krvinek ani hematokrit, na rozdíl od erytropoetinu.",
+          "en": "Dosing did not raise red cell counts or haematocrit, unlike erythropoietin."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "positive",
+        "citation": "Bezpečnostní ukazatele ze studií fáze 2."
+      }
+    ],
+    "replicationStatus": "independently_replicated"
+  },
+  "risk": {
+    "tier": "R2",
+    "reasons": [
+      {
+        "cs": "Humánní bezpečnostní data existují a jsou slušná. Ve studiích fáze 2 na desítkách pacientů se neobjevil žádný závažný bezpečnostní problém.",
+        "en": "Human safety data exist and are decent. In phase 2 trials in dozens of patients no serious safety problem emerged."
+      },
+      {
+        "cs": "Látka záměrně nemá hlavní riziko erytropoetinu, tedy zahuštění krve. To bylo ve studiích měřeno a potvrzeno.",
+        "en": "The substance deliberately lacks erythropoietin's main risk, thickened blood. That was measured and confirmed in the trials."
+      },
+      {
+        "cs": "Všechna data se ale týkají čtyřtýdenního podávání. O delším užívání, kterým se látka na šedém trhu používá, není nic.",
+        "en": "All the data, however, concern four weeks of dosing. About the longer use seen on the grey market there is nothing."
+      },
+      {
+        "cs": "Prášek ze šedého trhu nemá zaručený obsah ani čistotu a u látky s krátkým poločasem se účinek nedá poznat podle bezprostřední reakce.",
+        "en": "Grey-market powder has no guaranteed content or purity, and for a substance with a short half-life the effect cannot be judged from an immediate reaction."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "V publikovaných studiích nebyla zaznamenána závažná příhoda přisouzená látce.",
+        "en": "No serious event attributed to the substance was recorded in the published trials."
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Receptor, na který látka působí, se podílí na hojení a na tlumení zánětu. Co znamená jeho dlouhodobé dráždění u člověka bez poškozené tkáně, nikdo nesledoval.",
+        "en": "The receptor the substance acts on takes part in healing and in dampening inflammation. What long-term stimulation means in someone without damaged tissue has not been followed."
+      },
+      {
+        "cs": "Tlumení zánětu je dvousečné. Zánět je také způsob, jakým tělo zvládá infekce a odklízí poškozené buňky.",
+        "en": "Dampening inflammation cuts both ways. Inflammation is also how the body handles infection and clears damaged cells."
+      },
+      {
+        "cs": "Nervové obtíže bývají prvním projevem onemocnění, které potřebuje diagnózu, od cukrovky po autoimunitní choroby. Tlumení příznaku bez vyšetření odkládá zjištění příčiny.",
+        "en": "Nerve complaints are often the first sign of a condition needing diagnosis, from diabetes to autoimmune disease. Suppressing a symptom without investigation delays finding the cause."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Erytropoetin je známý jako hormon, který u ledvin objednává tvorbu červených krvinek. Má ale ještě druhou roli, o které se mluví míň: v poškozené tkáni tlumí zánět a podporuje přežití buněk.\n\nKaždá z těch rolí jde přes jiný receptor. Krvetvorbu spouští receptor pro erytropoetin sám o sobě. Ochranu tkáně zajišťuje jiná sestava, ve které se receptor spojí s další bílkovinou. Tahle sestava má jednu důležitou vlastnost: v klidné tkáni se skoro nevyskytuje a objeví se až tam, kde je poškození nebo zánět.\n\nARA-290 je vybraný kousek povrchu erytropoetinu, který sedne právě na tuhle druhou sestavu, ale na tu první ne. Proto tlumí zánět a podporuje obnovu nervových vláken, aniž by zahušťoval krev.\n\nZ toho plyne i to, proč se u téhle látky nedá čekat účinek u zdravého člověka. Receptor, na kterém působí, se v nepoškozené tkáni téměř neobjevuje.",
+    "en": "Erythropoietin is known as the hormone by which the kidneys order red blood cell production. But it has a second role that is talked about less: in damaged tissue it dampens inflammation and supports cell survival.\n\nEach of those roles goes through a different receptor. Haematopoiesis is triggered by the erythropoietin receptor on its own. Tissue protection is handled by a different assembly, in which the receptor pairs with another protein. This assembly has one important property: it is almost absent from quiet tissue and appears where there is damage or inflammation.\n\nARA-290 is a selected piece of the erythropoietin surface that fits this second assembly but not the first. That is why it dampens inflammation and supports nerve fibre recovery without thickening the blood.\n\nIt also follows why no effect can be expected in a healthy person. The receptor it acts on is nearly absent from undamaged tissue."
+  },
+  "mechanismSimple": {
+    "cs": "Je to kousek hormonu na tvorbu krvinek, ze kterého zbyla jen ta část, která opravuje poškozenou tkáň. Působí na receptor, který se objeví až v místě poškození, takže ve zdravé tkáni nemá kam sednout. U pacientů s poškozenými nervy nervová vlákna ve studii přibyla.",
+    "en": "It is a piece of the blood-making hormone from which only the part that repairs damaged tissue remains. It acts on a receptor that appears only where there is damage, so in healthy tissue it has nothing to bind. In patients with damaged nerves, nerve fibres increased in the trial."
+  },
+  "claimedUses": [
+    {
+      "cs": "Neuropatická bolest a poškození tenkých nervových vláken",
+      "en": "Neuropathic pain and small nerve fibre damage"
+    },
+    {
+      "cs": "Tlumení chronického zánětu",
+      "en": "Dampening chronic inflammation"
+    },
+    {
+      "cs": "Podpora hojení tkání",
+      "en": "Support for tissue healing"
+    },
+    {
+      "cs": "Regenerace po zátěži",
+      "en": "Recovery after exertion"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Nárůst plochy nervových vláken v rohovce u pacientů se sarkoidózou",
+      "en": "An increase in corneal nerve fibre area in patients with sarcoidosis"
+    },
+    {
+      "cs": "Snížení intenzity bolesti u pacientů se silnější neuropatickou bolestí",
+      "en": "Reduced pain intensity in patients with more severe neuropathic pain"
+    },
+    {
+      "cs": "Zlepšení neuropatických obtíží u pacientů s cukrovkou 2. typu",
+      "en": "Improvement of neuropathic complaints in patients with type 2 diabetes"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Je to erytropoetin, takže zvyšuje výkon jako doping vytrvalců.",
+        "en": "It is erythropoietin, so it boosts endurance performance like the doping agent."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Přesně tohle je to, co látka nedělá, a je to celý důvod jejího vzniku.\n\nErytropoetin zvyšuje výkon tím, že přidá červené krvinky a s nimi schopnost krve přenášet kyslík. ARA-290 na receptor, který krvinky tvoří, nesedá. Ve studiích se hematokrit neměnil a bylo to sledované jako bezpečnostní ukazatel.\n\nJe to tedy opačný případ, než na jaký je člověk u peptidů zvyklý: molekula byla záměrně navržena tak, aby o účinek, kvůli kterému je původní hormon slavný, přišla.",
+        "en": "This is exactly what the substance does not do, and it is the entire reason it was created.\n\nErythropoietin boosts performance by adding red blood cells and with them the blood's oxygen-carrying capacity. ARA-290 does not bind the receptor that makes blood cells. Haematocrit did not change in the trials and was tracked as a safety measure.\n\nSo this is the opposite of what one usually encounters with peptides: the molecule was deliberately designed to lose the effect the parent hormone is famous for."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Studie ukázaly, že regeneruje nervy, takže pomůže na jakoukoli neuropatii.",
+        "en": "The trials showed it regenerates nerves, so it will help any neuropathy."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "První část je doložená a je to slušná práce. Nárůst nervových vláken byl měřený mikroskopicky v rohovce a v kůži, tedy objektivně, ne podle pocitu pacienta.\n\nDruhá část je krok, který data neunesou. Studie proběhly u dvou konkrétních situací: u sarkoidózy a u cukrovky 2. typu. Obě mají společné to, že jde o zánětlivé nebo metabolické poškození nervů.\n\nNeuropatie ale vzniká z desítek příčin, od útlaku nervu po nedostatek vitaminu B12. Že látka pomůže u příčiny, na kterou zkoušena nebyla, je zatím jen předpoklad.",
+        "en": "The first part is documented and it is decent work. The increase in nerve fibres was measured microscopically in the cornea and skin, objectively rather than by patient impression.\n\nThe second part is a step the data cannot bear. The trials were run in two specific situations: sarcoidosis and type 2 diabetes. Both share inflammatory or metabolic nerve damage.\n\nBut neuropathy arises from dozens of causes, from nerve compression to vitamin B12 deficiency. That the substance helps with a cause it was not tested on is so far only an assumption."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Vývoj skončil, takže to nefungovalo.",
+        "en": "Development ended, so it did not work."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "U většiny látek v tomhle katalogu by tenhle závěr platil. Tady ne.\n\nStudie fáze 2 dopadly kladně a splnily svůj hlavní ukazatel. Vývoj se zastavil proto, že skončila firma, která ho vedla, a látka zůstala bez sponzora.\n\nStojí za to říct, co z toho neplyne. Neznamená to, že by látka byla prokazatelně účinná: k tomu by byla potřeba studie fáze 3, tedy větší, delší a s tvrdšími ukazateli. Znamená to jen, že se ta studie nikdy neudělala, a nikoli proto, že by k tomu byl odborný důvod.",
+        "en": "For most substances in this catalogue that conclusion would hold. Not here.\n\nThe phase 2 trials came out positive and met their primary endpoint. Development stopped because the company running it wound down and the substance was left without a sponsor.\n\nIt is worth saying what does not follow. It does not mean the substance is demonstrably effective: that would require a phase 3 trial, larger, longer and with harder endpoints. It only means that trial was never done, and not for any scientific reason."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "human_trials",
+    "route": [
+      "subcutaneous"
+    ],
+    "unit": "mg",
+    "startingDose": "ve studiích 1 mg denně",
+    "maintenanceDose": "4 mg denně, což byla dávka s nejlepším výsledkem",
+    "maxReported": "8 mg denně, testováno ve studii fáze 2b",
+    "titrationSchedule": "ve studiích se netitrovalo, dávka byla po celou dobu stejná",
+    "frequency": "jednou denně",
+    "timing": {
+      "cs": "Denní doba nemá u téhle látky doložený význam. Ve studiích se podávalo jednou denně bez vazby na jídlo nebo na spánek.",
+      "en": "The time of day has no documented significance here. The trials dosed once daily with no tie to meals or sleep."
+    },
+    "notes": {
+      "cs": "Uvedená čísla pocházejí z klinických studií, ne z komunitní praxe. To je v tomhle katalogu výjimka a stojí za to ji zdůraznit.\n\nZ těch studií plynou dvě věci. Dávka 4 mg denně dopadla lépe než 1 mg i než 8 mg, tedy vyšší dávka nebyla lepší. A podávalo se 28 dnů, takže o delším užívání data nejsou.\n\nJak se to dělá v praxi: vialka 10 mg naředěná 2,5 ml bakteriostatické vody dá 4 mg/ml, tedy 4 mg na deset dílků inzulinové stříkačky U-100.\n\nA jedna poznámka, která je u téhle látky užitečnější než dávkování. Studie probíhaly u lidí s doloženým poškozením nervových vláken, které se dá změřit. U člověka bez takové diagnózy není podle čeho posoudit, jestli se něco děje: látka nemá bezprostřední účinek, který by šlo cítit.",
+      "en": "The figures above come from clinical trials, not from community practice. That is an exception in this catalogue and worth emphasising.\n\nTwo things follow from those trials. The 4 mg daily dose did better than 1 mg and than 8 mg, so more was not better. And dosing ran for 28 days, so there are no data on longer use.\n\nHow it is done in practice: a 10 mg vial reconstituted with 2.5 ml of bacteriostatic water gives 4 mg/ml, so 4 mg is ten units on a U-100 insulin syringe.\n\nAnd one note more useful here than the dose. The trials ran in people with documented nerve fibre damage that can be measured. In someone without such a diagnosis there is nothing by which to judge whether anything is happening: the substance has no immediate effect that could be felt."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "ve studiích 28 dnů",
+    "washout": "neurčeno, delší podávání nikdo nesledoval",
+    "notes": {
+      "cs": "Ve studiích se nepodávalo v kúrách, ale 28 dnů souvisle. Co se děje potom, jestli přínos vydrží nebo se ztratí, se neměřilo.\n\nProto je i představa kúry s pauzou u téhle látky jen odhad. Jediné, co se dá říct s oporou, je délka podávání ze studie a to, že se v ní během čtyř týdnů neobjevil problém.",
+      "en": "The trials did not cycle; they dosed continuously for 28 days. What happens afterwards, whether the benefit persists or fades, was not measured.\n\nSo even the idea of a cycle with a break is only a guess here. The only supported statement is the trial's dosing length and the fact that no problem emerged over those four weeks."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      5,
+      10
+    ],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce, chráněný před světlem.",
+      "en": "Powder refrigerated, protected from light."
+    },
+    "storageReconstituted": {
+      "cs": "Po naředění v chladničce, netřepat. Data o stabilitě naředěného roztoku publikována nejsou, proto zde není uveden počet dnů.",
+      "en": "Refrigerated after reconstitution, do not shake. No stability data for the reconstituted solution are published, so no number of days is given here."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Ředí se jako ostatní krátké peptidy. Voda se nechá stékat po stěně vialky, ne stříkat přímo do prášku, a vialka se převaluje mezi prsty, netřepe.\n\nU téhle látky se dávkuje v miligramech, ne v mikrogramech, takže objem vody je potřeba volit s ohledem na to. U vialky 10 mg dá 2,5 ml vody koncentraci, ve které jsou 4 mg deset dílků inzulinové stříkačky U-100.\n\nA jedna věc, která u téhle látky platí zvlášť silně. Ve studiích se používal přípravek vyrobený podle farmaceutických pravidel. Prášek ze šedého trhu není totéž a rozdíl v čistotě se u peptidu bez okamžitého účinku nepozná.",
+      "en": "It is reconstituted like other short peptides. The water is let run down the vial wall rather than squirted onto the powder, and the vial is rolled between the fingers, not shaken.\n\nDosing here is in milligrams rather than micrograms, so the water volume must be chosen accordingly. For a 10 mg vial, 2.5 ml of water gives a concentration where 4 mg is ten units on a U-100 insulin syringe.\n\nAnd one point applies with particular force here. The trials used product made to pharmaceutical standards. Grey-market powder is not the same thing, and a difference in purity cannot be noticed with a peptide that has no immediate effect."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [
+      {
+        "cs": "Reakce v místě vpichu",
+        "en": "Injection site reaction"
+      },
+      {
+        "cs": "Bolest hlavy",
+        "en": "Headache"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Přechodná únava",
+        "en": "Transient fatigue"
+      },
+      {
+        "cs": "Nevolnost",
+        "en": "Nausea"
+      }
+    ],
+    "serious": [],
+    "frequencyDataSource": "clinical_trials",
+    "onsetTiming": {
+      "cs": "Popisované potíže se objevovaly v průběhu podávání a byly mírné. Účinek na nervová vlákna se naopak hodnotil až po čtyřech týdnech.",
+      "en": "The reported complaints appeared during dosing and were mild. The effect on nerve fibres, by contrast, was assessed only after four weeks."
+    },
+    "reversibility": {
+      "cs": "Popsané potíže odezněly po skončení podávání. O tom, jestli vydrží přínos, data nejsou.",
+      "en": "The reported complaints resolved after dosing ended. Whether the benefit persists is not documented."
+    },
+    "note": {
+      "cs": "Frekvence pocházejí z randomizovaných studií fáze 2 na desítkách pacientů. V tomhle katalogu je to nadprůměrný zdroj, i když jde o malé soubory.\n\nZ hlediska bezpečnosti je podstatný jeden konkrétní nález: hematokrit se nezvyšoval. Právě to bylo u látky odvozené od erytropoetinu hlavní otázka a bylo cíleně sledováno.\n\nCo z těch studií nevyplývá, je snášenlivost při dlouhodobém podávání. Data končí u 28 dnů, takže prázdný sloupec závažných účinků platí pro čtyři týdny, ne pro roky.",
+      "en": "The frequencies come from randomised phase 2 trials in dozens of patients. For this catalogue that is an above-average source, even though the samples are small.\n\nOne specific safety finding matters: haematocrit did not rise. For a substance derived from erythropoietin that was the main question and it was tracked deliberately.\n\nWhat those trials do not tell us is tolerability on long-term dosing. The data end at 28 days, so an empty column of serious effects holds for four weeks, not for years."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Dětský a dospívající věk",
+        "en": "Childhood and adolescence"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Aktivní nádorové onemocnění",
+        "en": "Active malignancy"
+      },
+      {
+        "cs": "Aktivní infekce",
+        "en": "Active infection"
+      },
+      {
+        "cs": "Nevyšetřené nervové obtíže",
+        "en": "Nerve complaints that have not been investigated"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Lidé s nevyšetřenou neuropatií",
+          "en": "People with uninvestigated neuropathy"
+        },
+        "concern": {
+          "cs": "Poškození nervů má příčinu, kterou je potřeba najít: cukrovku, nedostatek vitaminu B12, autoimunitní onemocnění, útlak nervu. Tlumení příznaku bez diagnózy tuhle cestu odkládá.",
+          "en": "Nerve damage has a cause that needs finding: diabetes, vitamin B12 deficiency, autoimmune disease, nerve compression. Suppressing the symptom without a diagnosis postpones that path."
+        },
+        "severity": "caution"
+      },
+      {
+        "population": {
+          "cs": "Onkologická anamnéza",
+          "en": "History of cancer"
+        },
+        "concern": {
+          "cs": "Látka podporuje přežití buněk v poškozené tkáni. Co to znamená u člověka s nádorem, se nezkoumalo.",
+          "en": "The substance supports cell survival in damaged tissue. What that means in someone with a tumour has not been studied."
+        },
+        "severity": "caution"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Žádná data. Zásah do hojení a do zánětlivé odpovědi v době vývoje plodu není namístě.",
+          "en": "No data. Interfering with healing and the inflammatory response while a fetus is developing is not appropriate."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Nedospělí",
+          "en": "Minors"
+        },
+        "concern": {
+          "cs": "Studie proběhly u dospělých pacientů. U nedospělých data nejsou žádná.",
+          "en": "The trials were in adult patients. In minors there are no data at all."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Léky tlumící imunitu",
+        "description": {
+          "cs": "Působí ve stejném směru, tedy tlumí zánětlivou odpověď. Jestli se účinek sčítá, nikdo neměřil.",
+          "en": "They act in the same direction, dampening the inflammatory response. Whether the effects add up nobody has measured."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "theoretical"
+      },
+      {
+        "with": "Erytropoetin a jeho analoga",
+        "description": {
+          "cs": "Obě látky vycházejí z téhož hormonu, ale míří na jiné receptory. Kombinace nepřidává mechanismus, jen zvyšuje množství látky působící na tutéž oblast.",
+          "en": "Both derive from the same hormone but target different receptors. The combination adds no mechanism, only more substance acting on the same area."
+        },
+        "severity": "low",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Zhoršení nervových obtíží místo zlepšení",
+        "en": "Worsening rather than improving nerve complaints"
+      },
+      {
+        "cs": "Horečka nebo příznaky infekce, které nepolevují",
+        "en": "Fever or signs of infection that do not subside"
+      },
+      {
+        "cs": "Vyrážka nebo otok obličeje po podání",
+        "en": "Rash or facial swelling after dosing"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Vyšetření příčiny nervových obtíží dřív, než se začne cokoli podávat",
+        "en": "Investigation of the cause of nerve complaints before anything is given"
+      },
+      {
+        "cs": "Krevní obraz, protože u látky odvozené od erytropoetinu je to nejlogičtější kontrola",
+        "en": "A blood count, since for a substance derived from erythropoietin that is the most logical check"
+      },
+      {
+        "cs": "Objektivní záznam obtíží, například škála bolesti, protože jinak se změna posuzuje jen podle dojmu",
+        "en": "An objective record of complaints, such as a pain scale, because otherwise change is judged only by impression"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "bpc-157",
+      "relationship": "community_practice",
+      "rationale": {
+        "cs": "Odůvodnění zní, že obě látky podporují hojení, jen jinou cestou. BPC-157 působí podle zvířecích prací na cévní a šlachové buňky, ARA-290 na receptor, který se objevuje v poškozené a zanícené tkáni.\n\nMechanismy si neodporují a na papíře se doplňují. Studie, která by dvojici zkoumala, ale neexistuje.\n\nRozdíl v kvalitě dat je tady výrazný a stojí za zmínku. ARA-290 má randomizované studie u pacientů, BPC-157 nemá u lidí studii žádnou. Kombinovat je znamená přidat k látce s daty látku bez nich.",
+        "en": "The rationale is that both substances support healing, only by different routes. According to animal work BPC-157 acts on vascular and tendon cells, while ARA-290 acts on a receptor that appears in damaged and inflamed tissue.\n\nThe mechanisms do not conflict and on paper they complement each other. But no study examining the pair exists.\n\nThe difference in data quality is striking here and worth noting. ARA-290 has randomised trials in patients; BPC-157 has no human study at all. Combining them means adding a substance without data to one that has some."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Nelze rozlišit, co dělá která látka, což je u hojení bez okamžitého účinku podstatné",
+          "en": "It becomes impossible to tell which substance does what, which matters when healing has no immediate effect"
+        },
+        {
+          "cs": "Dvojnásobná nejistota v obsahu obou vialek",
+          "en": "Doubled uncertainty about the content of both vials"
+        }
+      ]
+    },
+    {
+      "partnerId": "kpv",
+      "relationship": "theoretical_synergy",
+      "rationale": {
+        "cs": "Obě látky tlumí zánět, ale zasahují jinam. KPV podle zvířecích prací tlumí hlavní zánětlivý vypínač uvnitř buňky, ARA-290 působí na receptor objevující se v poškozené tkáni.\n\nÚvaha o doplnění je hodnověrná, ale zůstává úvahou. Ani jedna z látek nebyla v kombinaci zkoušena a u KPV chybí humánní data i samostatně.\n\nA platí tu obecnější poznámka: tlumit zánět ze dvou stran zároveň znamená i dvojnásobně zasahovat do obrany, kterou tělo používá proti infekcím.",
+        "en": "Both substances dampen inflammation but act in different places. According to animal work KPV suppresses the master inflammatory switch inside the cell, while ARA-290 acts on a receptor appearing in damaged tissue.\n\nThe complementarity argument is plausible but remains an argument. Neither substance has been tested in the combination, and KPV lacks human data even on its own.\n\nAnd a more general point applies: dampening inflammation from two directions at once also means interfering twice over with the defence the body uses against infection."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Sečtené tlumení zánětlivé odpovědi bez měřeného podkladu",
+          "en": "Summed suppression of the inflammatory response with no measured basis"
+        },
+        {
+          "cs": "Zastření příznaků infekce, které by jinak byly varováním",
+          "en": "Masking of infection symptoms that would otherwise serve as a warning"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "investigational",
+    "detail": {
+      "cs": "Není registrovaným léčivem nikde na světě. Prošel studiemi fáze 2, ale do fáze 3 se nedostal, protože firma, která vývoj vedla, skončila.\n\nDnes nedrží povolení k dalším studiím nikdo. Látka tedy zůstává v postavení zkoumaného přípravku bez probíhajícího výzkumu, a to je jiná situace než u látek, které byly zastaveny kvůli bezpečnosti nebo neúčinnosti.",
+      "en": "It is not a registered medicine anywhere in the world. It went through phase 2 trials but never reached phase 3, because the company running development wound down.\n\nToday nobody holds authorisation for further trials. The substance therefore sits as an investigational product with no ongoing research, which is a different situation from substances halted for safety or lack of effect."
+    },
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaný přípravek s touhle látkou a prodej k humánnímu použití je nezákonný.\n\nNabídky na internetu se pohybují v šedé zóně takzvaných výzkumných chemikálií. U téhle látky je to zvlášť matoucí, protože prodejní materiály citují skutečné klinické studie, jenže ty proběhly s farmaceuticky vyrobeným přípravkem, ne s práškem z internetu.",
+      "en": "There is no registered product with this substance in Czechia or the European Union and sale for human use is unlawful.\n\nOnline offerings sit in the grey zone of so-called research chemicals. Here that is particularly confusing, because the sales material cites genuine clinical trials, yet those were run with pharmaceutically manufactured product, not with powder from the internet."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 308,
+    "glyph": "repair"
+  },
+  "sources": [
+    {
+      "title": "Cibinetide improves corneal nerve fiber abundance in patients with sarcoidosis-associated small nerve fiber loss and neuropathic pain",
+      "url": "https://iovs.arvojournals.org/article.aspx?articleid=2625918",
+      "type": "pubmed"
+    },
+    {
+      "title": "Study of efficacy of ARA 290 on corneal nerve fiber density and neuropathic symptoms in sarcoidosis",
+      "url": "https://clinicaltrials.gov/study/NCT02039687",
+      "type": "clinicaltrials"
+    },
+    {
+      "title": "ARA-290, an erythropoietin-derived peptide acting on the innate repair receptor: přehled",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=ARA+290+innate+repair+receptor",
+      "type": "review"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

@@ -1,0 +1,633 @@
+{
+  "id": "hmg",
+  "name": "HMG (menotropiny)",
+  "aliases": [
+    "human menopausal gonadotropin",
+    "menotropiny",
+    "hMG",
+    "Menopur",
+    "Merional"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "peptide_hormone",
+  "classNote": {
+    "cs": "Nejde o jednu molekulu, ale o směs dvou hormonů: FSH a LH. Oba jsou to velké bílkoviny složené ze dvou podjednotek s navázanými cukernými řetězci, proto se zde neuvádí jednopísmenná sekvence.\n\nZískávají se z moči žen po přechodu. Po menopauze totiž tělo vyplavuje obě gonadotropiny ve velkém množství, protože chybí zpětná vazba z vaječníků. Moč se sbírá, čistí a standardizuje na obsah jednotek.\n\nU některých přípravků je LH aktivita doplněna přidaným HCG, který na tentýž receptor působí. To je důvod, proč se u HMG mluví o aktivitě v jednotkách, ne o množství v miligramech.",
+    "en": "This is not a single molecule but a mixture of two hormones: FSH and LH. Both are large proteins made of two subunits with attached sugar chains, so no single-letter sequence is given here.\n\nThey are extracted from the urine of postmenopausal women. After menopause the body releases both gonadotropins in large amounts, because feedback from the ovaries is missing. The urine is collected, purified and standardised for unit content.\n\nIn some products the LH activity is topped up with added HCG, which acts on the same receptor. That is why HMG is described in units of activity rather than milligrams of substance."
+  },
+  "categories": [
+    "reproductive"
+  ],
+  "primaryCategory": "reproductive",
+  "history": {
+    "discoveredYear": 1949,
+    "discoveredBy": "Piero Donini",
+    "originalPurpose": {
+      "cs": "Vyvinut jako lék na neplodnost. Vycházelo se z jednoduché úvahy: pokud vaječníky nedostávají dost povelů z podvěsku mozkového, dodají se ty povely zvenčí.\n\nProblém byl, kde gonadotropiny vzít. Vyrobit se tehdy neuměly a jediným dostupným zdrojem byla moč žen po přechodu. Sběr probíhal ve velkém, v Itálii mimo jiné v klášterech, a k jedné léčebné dávce bylo potřeba obrovské množství moči.",
+      "en": "Developed as a fertility drug. The reasoning was simple: if the ovaries are not getting enough orders from the pituitary, the orders are supplied from outside.\n\nThe problem was where to get gonadotropins. They could not be manufactured at the time and the only available source was the urine of postmenopausal women. Collection ran on a large scale, in Italy partly through convents, and a single therapeutic dose required an enormous volume of urine."
+    },
+    "milestones": [
+      {
+        "year": 1949,
+        "event": {
+          "cs": "Piero Donini popisuje postup, kterým se dají gonadotropiny z moči izolovat a vyčistit. To je začátek celého oboru léčby neplodnosti hormony.",
+          "en": "Piero Donini describes a method for isolating and purifying gonadotropins from urine. That is the beginning of the whole field of hormonal infertility treatment."
+        }
+      },
+      {
+        "year": 1962,
+        "event": {
+          "cs": "Narození prvního dítěte po léčbě HMG. Do té doby neexistoval žádný způsob, jak u ženy bez ovulace vyvolat zrání vajíčka.",
+          "en": "The first child is born after HMG treatment. Until then there was no way to bring an egg to maturity in a woman who did not ovulate."
+        }
+      },
+      {
+        "year": 1978,
+        "event": {
+          "cs": "Narození prvního dítěte po mimotělním oplodnění. Stimulace vaječníků gonadotropiny se stává základem celého oboru asistované reprodukce.",
+          "en": "The first child is born after in vitro fertilisation. Ovarian stimulation with gonadotropins becomes the foundation of the whole field of assisted reproduction."
+        }
+      },
+      {
+        "year": 1995,
+        "event": {
+          "cs": "Na trh přichází FSH vyráběný biotechnologicky, tedy bez moči. Očekávalo se, že HMG nahradí, ale nestalo se to: srovnávací studie ukázaly, že přítomnost LH aktivity má u části pacientek svůj význam.",
+          "en": "Biotechnologically produced FSH reaches the market, made without urine. It was expected to replace HMG, but it did not: comparative trials showed that the presence of LH activity matters for some patients."
+        }
+      },
+      {
+        "year": 2006,
+        "event": {
+          "cs": "Rozsáhlá srovnávací studie u více než sedmi set žen podstupujících mimotělní oplodnění nachází vyšší podíl porodů živého dítěte při použití vysoce čištěného HMG než při použití samotného FSH. Výsledek se stal důvodem, proč se HMG používá dodnes.",
+          "en": "A large comparative trial in more than seven hundred women undergoing IVF finds a higher live birth rate with highly purified HMG than with FSH alone. This result is why HMG is still in use today."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Běžně používaný registrovaný lék. V České republice i v Evropské unii je dostupný na lékařský předpis a patří k základnímu vybavení center asistované reprodukce.\n\nMimo tenhle rámec se objevuje u mužů po anabolických steroidech. Tam se používá k obnovení tvorby spermií a je to použití, které registrace u některých přípravků pokrývá a u jiných ne. Probíhá ale obvykle bez lékařského dohledu, takže se z léčby stává samoléčba.",
+      "en": "A routinely used registered medicine. It is available on prescription in Czechia and the European Union and belongs to the basic equipment of assisted reproduction centres.\n\nOutside that framework it appears in men after anabolic steroid use. There it is used to restore sperm production, a use covered by the registration of some products and not others. It usually happens without medical supervision, turning treatment into self-treatment."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeHours": 36,
+    "halfLifeRange": "FSH složka přibližně 30 až 40 hodin, LH aktivita podstatně kratší",
+    "halfLifeSource": "manufacturer_label",
+    "halfLifeSourceCitation": "Souhrn údajů o přípravku pro vysoce čištěné menotropiny.",
+    "halfLifeNote": {
+      "cs": "Poločas se u HMG týká dvou různých složek a každá se chová jinak. FSH z podkoží mizí pomalu, řádově za den a půl. LH aktivita je pryč podstatně dřív.\n\nZ toho plyne praktický důsledek: při denním podávání se FSH v těle kumuluje a ustálené hladiny se dosáhne až po několika dnech. Účinek na vaječníky se proto neposuzuje po první injekci, ale po několika dnech, a to podle ultrazvuku a hladiny estradiolu.\n\nPřesně tohle je důvod, proč léčba patří pod dohled. Odpověď vaječníků na tutéž dávku se mezi ženami liší několikanásobně a bez měření se nedá odhadnout.",
+      "en": "The half-life of HMG concerns two different components and each behaves differently. FSH leaves the subcutaneous tissue slowly, on the order of a day and a half. The LH activity is gone considerably sooner.\n\nA practical consequence follows: with daily dosing FSH accumulates and a steady level is only reached after several days. The effect on the ovaries is therefore judged not after the first injection but after several days, by ultrasound and estradiol level.\n\nThat is exactly why this treatment belongs under supervision. The ovarian response to the same dose differs several-fold between women and cannot be guessed without measurement."
+    },
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje. Jde o velké bílkoviny, které se v trávicím traktu rozloží.",
+      "en": "It does not work by mouth. These are large proteins and are broken down in the digestive tract."
+    },
+    "metabolism": {
+      "cs": "Odbourává se štěpením bílkoviny a částečně se vylučuje močí. Cukerné řetězce na molekule přitom rozhodují o tom, jak dlouho hormon v oběhu vydrží.",
+      "en": "It is cleared by protein breakdown and partly excreted in urine. The sugar chains on the molecule determine how long the hormone stays in circulation."
+    }
+  },
+  "evidence": {
+    "grade": "A",
+    "summary": {
+      "cs": "Tohle je jeden z nejlépe doložených záznamů v celém katalogu. HMG se používá přes šedesát let, prošlo desítkami randomizovaných studií a je registrovaným lékem v Evropě i jinde.\n\nCo doloženo je: u žen bez ovulace vyvolá zrání vajíčka a umožní otěhotnění. V mimotělním oplodnění zvyšuje počet získaných vajíček a vede k porodu živého dítěte. Ve velké srovnávací studii vyšlo vysoce čištěné HMG lépe než samotný FSH.\n\nCo je doloženo u mužů: při vrozeném nedostatku gonadotropinů obnovuje tvorbu spermií, obvykle v kombinaci s HCG. Tady jsou studie menší, ale výsledek je opakovaný.\n\nCo doloženo není: použití u mužů po anabolických steroidech. To je situace, která se vrozenému nedostatku podobá jen zdánlivě, a systematická data k ní chybějí.",
+      "en": "This is one of the best documented entries in the whole catalogue. HMG has been in use for over sixty years, has been through dozens of randomised trials and is a registered medicine in Europe and elsewhere.\n\nWhat is documented: in women who do not ovulate it brings an egg to maturity and makes pregnancy possible. In IVF it increases the number of eggs retrieved and leads to live births. In a large comparative trial, highly purified HMG did better than FSH alone.\n\nWhat is documented in men: in congenital gonadotropin deficiency it restores sperm production, usually combined with HCG. The studies here are smaller, but the result is replicated.\n\nWhat is not documented: use in men after anabolic steroids. That situation only superficially resembles congenital deficiency, and systematic data on it are missing."
+    },
+    "humanTrialCount": 30,
+    "largestHumanTrialN": 731,
+    "findings": [
+      {
+        "claim": {
+          "cs": "Ve srovnávací studii u žen podstupujících mimotělní oplodnění vedlo vysoce čištěné HMG k vyššímu podílu porodů živého dítěte než samotný FSH.",
+          "en": "In a comparative trial in women undergoing IVF, highly purified HMG led to a higher live birth rate than FSH alone."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "participantCount": 731,
+        "outcome": "positive",
+        "citation": "Randomizovaná studie srovnávající vysoce čištěné menotropiny s rekombinantním FSH, 2006."
+      },
+      {
+        "claim": {
+          "cs": "U žen bez ovulace vyvolá HMG zrání folikulu a umožní otěhotnění.",
+          "en": "In women who do not ovulate, HMG brings a follicle to maturity and makes pregnancy possible."
+        },
+        "species": "human",
+        "studyType": "meta_analysis",
+        "outcome": "positive",
+        "citation": "Souhrnná analýza gonadotropinů u anovulační neplodnosti."
+      },
+      {
+        "claim": {
+          "cs": "U mužů s vrozeným nedostatkem gonadotropinů obnovuje kombinace HCG a HMG tvorbu spermií.",
+          "en": "In men with congenital gonadotropin deficiency, the combination of HCG and HMG restores sperm production."
+        },
+        "species": "human",
+        "studyType": "open_label",
+        "outcome": "positive",
+        "citation": "Studie léčby hypogonadotropního hypogonadismu u mužů."
+      },
+      {
+        "claim": {
+          "cs": "Nadměrná reakce vaječníků je známou a měřenou komplikací léčby, jejíž riziko roste s dávkou a s počtem zrajících folikulů.",
+          "en": "Excessive ovarian response is a known and measured complication of treatment whose risk rises with dose and with the number of maturing follicles."
+        },
+        "species": "human",
+        "studyType": "observational",
+        "outcome": "mixed",
+        "citation": "Registrační dokumentace a dlouhodobé sledování v centrech asistované reprodukce."
+      }
+    ],
+    "replicationStatus": "independently_replicated"
+  },
+  "risk": {
+    "tier": "R1",
+    "reasons": [
+      {
+        "cs": "Registrovaný lék s popsaným bezpečnostním profilem, používaný přes šedesát let pod lékařským dohledem.",
+        "en": "A registered medicine with a characterised safety profile, used for over sixty years under medical supervision."
+      },
+      {
+        "cs": "Hlavní závažné riziko, tedy nadměrná reakce vaječníků, je dobře popsané. Vzniká při léčbě neplodnosti a probíhá pod kontrolami ultrazvukem a odběry.",
+        "en": "The main serious risk, excessive ovarian response, is well described. It arises during fertility treatment and occurs under ultrasound and blood test monitoring."
+      },
+      {
+        "cs": "Léčba u ženy vyžaduje sledování odpovědi vaječníků. Bez ultrazvuku se nedá poznat, kdy je odpověď příliš silná, a právě to rozhoduje o bezpečnosti.",
+        "en": "Treatment in a woman requires monitoring of the ovarian response. Without ultrasound there is no way to tell when the response is too strong, and that is precisely what decides safety."
+      },
+      {
+        "cs": "Použití u mužů po anabolikách probíhá mimo dohled a bezpečnostní data z registračních studií se na něj nevztahují.",
+        "en": "Use in men after anabolic steroids happens outside supervision, and safety data from the registration trials do not apply to it."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Syndrom nadměrné stimulace vaječníků, v těžké formě s hospitalizací",
+        "en": "Ovarian hyperstimulation syndrome, in severe form requiring hospitalisation"
+      },
+      {
+        "cs": "Vícečetné těhotenství se všemi riziky, která k němu patří",
+        "en": "Multiple pregnancy with all the risks that go with it"
+      },
+      {
+        "cs": "Krevní sraženiny, popsané zejména v souvislosti s těžkou nadměrnou stimulací",
+        "en": "Blood clots, described especially in connection with severe hyperstimulation"
+      },
+      {
+        "cs": "Torze vaječníku při jeho výrazném zvětšení",
+        "en": "Ovarian torsion when the ovary is markedly enlarged"
+      }
+    ],
+    "requiresMedicalAdministration": true,
+    "theoreticalConcerns": [
+      {
+        "cs": "U mužů po anabolikách je situace jiná než u vrozeného nedostatku. Osa bývá utlumená dočasně a u části mužů se obnoví sama, takže není jasné, co léčba doopravdy přidává.",
+        "en": "In men after anabolic steroids the situation differs from congenital deficiency. The axis is usually suppressed temporarily and recovers on its own in some men, so it is unclear what the treatment actually adds."
+      },
+      {
+        "cs": "Dlouhodobé následky opakované stimulace vaječníků byly sledovány, ale otázka rizika nádorů vaječníku a prsu se v literatuře stále vrací bez jednoznačné odpovědi.",
+        "en": "Long-term consequences of repeated ovarian stimulation have been followed, but the question of ovarian and breast cancer risk keeps returning in the literature without a clear answer."
+      },
+      {
+        "cs": "Přípravek pochází z lidské moči. Výrobní postupy jsou dnes standardizované a čištěné, ale je to důvod, proč se u téhle skupiny léků klade takový důraz na původ šarže.",
+        "en": "The product is derived from human urine. Manufacturing is standardised and purified today, but it is the reason why the origin of a batch matters so much for this group of medicines."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Vaječníky a varlata dostávají povely ze dvou hormonů podvěsku mozkového. FSH říká, aby dozrávaly buňky: u ženy folikul s vajíčkem, u muže spermie. LH dává druhý povel: u ženy spustí prasknutí folikulu a tvorbu žlutého tělíska, u muže rozjede tvorbu testosteronu ve varleti.\n\nHMG dodává oba tyhle povely najednou, protože obsahuje aktivitu obou hormonů. Tím se liší od samotného FSH, který dodá jen ten první.\n\nU ženy se tím vyvolá zrání jednoho nebo více folikulů. Kolik jich dozraje, závisí na dávce a na tom, jak citlivé vaječníky jsou, a právě tenhle rozptyl je důvodem, proč se odpověď musí sledovat.\n\nU muže je logika stejná, jen pomalejší. HCG nahrazuje LH a rozbíhá tvorbu testosteronu přímo ve varleti, HMG přidává FSH, bez kterého tvorba spermií nenaskočí. Proto se u mužů podávají obvykle spolu.",
+    "en": "The ovaries and testes take orders from two pituitary hormones. FSH tells cells to mature: a follicle with an egg in a woman, sperm in a man. LH gives the second order: in a woman it triggers rupture of the follicle and formation of the corpus luteum, in a man it starts testosterone production in the testis.\n\nHMG supplies both of these orders at once, because it contains the activity of both hormones. That is how it differs from FSH alone, which supplies only the first.\n\nIn a woman this brings one or more follicles to maturity. How many mature depends on the dose and on how sensitive the ovaries are, and that variability is why the response has to be monitored.\n\nIn a man the logic is the same, only slower. HCG replaces LH and starts testosterone production inside the testis, while HMG adds the FSH without which sperm production does not restart. That is why the two are usually given together in men."
+  },
+  "mechanismSimple": {
+    "cs": "Dodá tělu oba povely, kterými podvěsek mozkový řídí vaječníky a varlata. U ženy tím vyvolá zrání vajíčka, u muže spolu s HCG obnovuje tvorbu spermií. Je to registrovaný lék a dávkuje se v jednotkách, ne v miligramech.",
+    "en": "It supplies both orders by which the pituitary directs the ovaries and testes. In a woman it brings an egg to maturity; in a man, together with HCG, it restores sperm production. It is a registered medicine and is dosed in units, not milligrams."
+  },
+  "claimedUses": [
+    {
+      "cs": "Léčba neplodnosti a stimulace vaječníků",
+      "en": "Infertility treatment and ovarian stimulation"
+    },
+    {
+      "cs": "Obnovení tvorby spermií u mužů",
+      "en": "Restoring sperm production in men"
+    },
+    {
+      "cs": "Doplněk k HCG po skončení kúry anabolik",
+      "en": "An adjunct to HCG after an anabolic steroid cycle"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Zrání folikulu a ovulace u žen bez vlastní ovulace",
+      "en": "Follicle maturation and ovulation in women who do not ovulate on their own"
+    },
+    {
+      "cs": "Vyšší podíl porodů živého dítěte v mimotělním oplodnění než při použití samotného FSH",
+      "en": "A higher live birth rate in IVF than with FSH alone"
+    },
+    {
+      "cs": "Obnovení tvorby spermií u mužů s vrozeným nedostatkem gonadotropinů",
+      "en": "Restored sperm production in men with congenital gonadotropin deficiency"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Po kúře anabolik je HMG lepší než samotné HCG.",
+        "en": "After an anabolic cycle, HMG is better than HCG alone."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Fyziologická úvaha za tím stojí. HCG nahrazuje LH, tedy povel k tvorbě testosteronu, ale nedodá FSH, bez kterého tvorba spermií nenaskočí. HMG tuhle chybějící část doplňuje.\n\nU mužů s vrozeným nedostatkem gonadotropinů je tenhle postup doložený a používá se v medicíně.\n\nU muže po anabolikách ale doložený není. Chybí studie, které by porovnaly samotné HCG s kombinací, a chybí i odpověď na otázku, u koho by se osa obnovila sama i bez léčby. Přenášet výsledky z jedné situace do druhé je tady předčasné.",
+        "en": "There is physiological reasoning behind it. HCG replaces LH, the order to make testosterone, but supplies no FSH, without which sperm production does not restart. HMG fills in that missing part.\n\nIn men with congenital gonadotropin deficiency this approach is documented and used in medicine.\n\nIn a man after anabolic steroids it is not documented. Trials comparing HCG alone with the combination are missing, as is any answer to the question of in whom the axis would recover on its own without treatment. Carrying results from one situation to the other is premature here."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Je to přírodní hormon z moči, takže je bezpečnější než umělé přípravky.",
+        "en": "It is a natural hormone from urine, so it is safer than synthetic products."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Původ o bezpečnosti nevypovídá nic. Rozhoduje dávka, čistota a to, jestli se odpověď těla sleduje.\n\nBiotechnologicky vyráběný FSH je z hlediska čistoty přesnější, protože obsahuje jednu známou molekulu bez příměsí. HMG naopak obsahuje směs, jejíž složení se standardizuje na aktivitu.\n\nVe srovnávacích studiích vyšly obě cesty srovnatelně bezpečně a v jedné velké studii vyšlo HMG lépe v podílu porodů. Ani jeden z těch výsledků ale nesouvisí s tím, že jedna látka pochází z moči a druhá z bioreaktoru.",
+        "en": "Origin says nothing about safety. What decides is dose, purity and whether the body's response is monitored.\n\nBiotechnologically produced FSH is more precise in terms of purity, because it contains one known molecule without admixtures. HMG by contrast contains a mixture standardised for activity.\n\nIn comparative trials both routes came out comparably safe, and in one large trial HMG did better on live births. Neither result has anything to do with one substance coming from urine and the other from a bioreactor."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Jednotky na inzulinové stříkačce odpovídají jednotkám HMG.",
+        "en": "The units on an insulin syringe correspond to units of HMG."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Tohle je stejná past jako u HCG a stojí za to ji zopakovat. Dílky na inzulinové stříkačce jsou jednotky inzulinu, tedy měřítko objemu vztažené k jinému léku. S jednotkami HMG nemají nic společného.\n\nPřepočet vzniká až tím, jakým objemem rozpouštědla se vialka naředí. Vialka 75 IU rozpuštěná v 1 ml dá 75 IU v celém mililitru, tedy 7,5 IU na deset dílků stříkačky U-100. Při jiném objemu vody vyjde všechno jinak.\n\nRegistrovaný přípravek se přitom dodává s odměřeným rozpouštědlem právě proto, aby tenhle výpočet nikdo dělat nemusel.",
+        "en": "This is the same trap as with HCG and worth repeating. The marks on an insulin syringe are insulin units, a volume scale tied to a different drug. They have nothing to do with HMG units.\n\nThe conversion only arises from the volume of solvent used to reconstitute the vial. A 75 IU vial dissolved in 1 ml gives 75 IU across the whole millilitre, so 7.5 IU is ten units on a U-100 syringe. With a different volume of water everything comes out differently.\n\nThe registered product comes with pre-measured solvent precisely so that nobody has to do this calculation."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "approved_label",
+    "route": [
+      "subcutaneous",
+      "intramuscular"
+    ],
+    "unit": "IU",
+    "startingDose": "u stimulace vaječníků obvykle 75 až 225 IU denně podle registračního schématu",
+    "maintenanceDose": "dávka se upravuje podle odpovědi vaječníků zjištěné ultrazvukem a odběry",
+    "maxReported": "u špatně reagujících pacientek se v registraci uvádí strop 450 IU denně",
+    "frequency": "jednou denně po dobu stimulace",
+    "timing": {
+      "cs": "Podává se jednou denně, obvykle večer a přibližně ve stejnou hodinu. Přesná denní doba význam nemá, důležitá je pravidelnost, protože se hladina kumuluje.",
+      "en": "It is given once daily, usually in the evening and at roughly the same hour. The exact time of day does not matter; regularity does, because levels accumulate."
+    },
+    "notes": {
+      "cs": "Uvedená čísla pocházejí z registračního dokumentu, ne z komunitní praxe. To je v tomhle katalogu výjimka.\n\nPodstatné ale je, že u ženy se dávka neurčuje podle tabulky, ale podle odpovědi vaječníků. Kontroly ultrazvukem a hladina estradiolu rozhodují o tom, jestli se dávka zvýší, sníží nebo se stimulace ukončí. Bez těchhle kontrol se léčba nedá vést a právě proto patří do centra asistované reprodukce.\n\nJak se to dělá mimo ordinaci: muži po anabolikách používají HMG v dávkách kolem 75 IU obden nebo dvakrát týdně, obvykle spolu s HCG. Tahle čísla nemají oporu v žádné studii a přebírají se z fór.\n\nA jedna praktická věc. Přípravek se dávkuje v jednotkách, ne v miligramech. Registrovaná balení obsahují prášek a odměřené rozpouštědlo, takže při dodržení návodu žádný přepočet nevzniká. Jakmile se ale ředí jinak, je nutné počítat vždy z konkrétního objemu.",
+      "en": "The figures above come from the registration document, not from community practice. That is an exception in this catalogue.\n\nWhat matters, though, is that in a woman the dose is not set from a table but from the ovarian response. Ultrasound checks and the estradiol level decide whether the dose goes up, comes down, or stimulation is stopped. Without those checks the treatment cannot be run, and that is exactly why it belongs in an assisted reproduction centre.\n\nHow it is done outside the clinic: men after anabolic steroids use HMG at around 75 IU every other day or twice weekly, usually alongside HCG. These figures have no basis in any study and are carried over from forums.\n\nAnd one practical point. The product is dosed in units, not milligrams. Registered packs contain powder and pre-measured solvent, so following the instructions leaves no conversion to make. As soon as it is reconstituted differently, everything must be calculated from the actual volume."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "u stimulace vaječníků osm až dvanáct dnů, u mužů několik měsíců",
+    "washout": "neuplatňuje se, léčba má jasný začátek a konec daný cílem",
+    "notes": {
+      "cs": "Kúry a pauzy sem nepatří. Léčba má konkrétní cíl a délku, kterou ten cíl určuje.\n\nU ženy trvá stimulace zhruba osm až dvanáct dnů a končí ve chvíli, kdy folikuly dozrají. U muže se tvorba spermií obnovuje pomalu a léčba trvá měsíce, protože zrání jedné dávky spermií trvá zhruba tři měsíce.\n\nZ toho plyne i to, proč u mužů nemá smysl posuzovat výsledek po několika týdnech. Dřív než po třech měsících se na spermiogramu nemá co ukázat.",
+      "en": "Cycles and washouts do not apply here. The treatment has a specific goal and a length set by that goal.\n\nIn a woman stimulation lasts roughly eight to twelve days and ends when the follicles are mature. In a man sperm production recovers slowly and treatment runs for months, because maturing one batch of sperm takes about three months.\n\nThat is also why judging the result after a few weeks makes no sense in men. Before three months there is nothing for a semen analysis to show."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      75,
+      150,
+      600,
+      1200
+    ],
+    "diluent": "rozpouštědlo dodané v balení, u registrovaného přípravku odměřené",
+    "storageLyophilized": {
+      "cs": "Prášek při pokojové teplotě nebo v chladničce podle údajů na balení, chráněný před světlem.",
+      "en": "Powder at room temperature or refrigerated according to the pack, protected from light."
+    },
+    "storageReconstituted": {
+      "cs": "Po naředění se podává co nejdřív. U vícedávkových balení souhrn údajů uvádí použití v řádu dnů při uchování v chladničce.",
+      "en": "Given as soon as possible after reconstitution. For multi-dose packs the product information allows use over a few days when refrigerated."
+    },
+    "stabilityDaysReconstituted": 28,
+    "lightSensitive": true,
+    "notes": {
+      "cs": "U registrovaného přípravku je ředění jednoduché, protože rozpouštědlo je součástí balení a jeho objem je daný. Postup je popsaný v příbalové informaci a není důvod se od něj odchýlit.\n\nPrášek se rozpouští jemným krouživým pohybem, netřepe se. Roztok má být čirý, zákal nebo viditelné částice znamenají, že se přípravek nemá podat.\n\nJak to vypadá mimo lékárnu: na šedém trhu se HMG prodává i jako prášek bez rozpouštědla, obvykle ve vialkách po 75 nebo 150 IU. Tam už si objem volí člověk sám a s ním i všechny přepočty. Nejčastější chybou není špatný odhad potřeby, ale záměna jednotek HMG s dílky inzulinové stříkačky.",
+      "en": "With the registered product reconstitution is simple, because the solvent comes in the pack and its volume is fixed. The procedure is described in the package leaflet and there is no reason to deviate from it.\n\nThe powder is dissolved with a gentle swirl, not shaken. The solution should be clear; cloudiness or visible particles mean the product should not be given.\n\nHow it looks outside a pharmacy: on the grey market HMG is also sold as powder without solvent, usually in 75 or 150 IU vials. There the volume is chosen by the person, and with it every conversion. The most common error is not misjudging the need but confusing HMG units with insulin syringe units."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [
+      {
+        "cs": "Bolest hlavy",
+        "en": "Headache"
+      },
+      {
+        "cs": "Bolest břicha a pocit napětí v podbřišku",
+        "en": "Abdominal pain and a feeling of pelvic pressure"
+      }
+    ],
+    "common": [
+      {
+        "cs": "Reakce v místě vpichu",
+        "en": "Injection site reaction"
+      },
+      {
+        "cs": "Nevolnost",
+        "en": "Nausea"
+      },
+      {
+        "cs": "Zvětšení vaječníků",
+        "en": "Ovarian enlargement"
+      },
+      {
+        "cs": "Návaly a změny nálady",
+        "en": "Hot flushes and mood changes"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Mírná forma syndromu nadměrné stimulace vaječníků",
+        "en": "A mild form of ovarian hyperstimulation syndrome"
+      },
+      {
+        "cs": "Průjem nebo zvracení",
+        "en": "Diarrhoea or vomiting"
+      }
+    ],
+    "serious": [
+      {
+        "cs": "Těžká nadměrná stimulace vaječníků s výpotkem v břiše a nutností hospitalizace",
+        "en": "Severe ovarian hyperstimulation with abdominal fluid and the need for hospitalisation"
+      },
+      {
+        "cs": "Krevní sraženiny",
+        "en": "Blood clots"
+      },
+      {
+        "cs": "Torze vaječníku",
+        "en": "Ovarian torsion"
+      }
+    ],
+    "frequencyDataSource": "clinical_trials",
+    "onsetTiming": {
+      "cs": "Napětí v podbřišku a zvětšení vaječníků se objevují v průběhu stimulace. Nadměrná stimulace se rozvíjí typicky až po podání látky spouštějící ovulaci, tedy v období po odběru vajíček.",
+      "en": "Pelvic pressure and ovarian enlargement appear during stimulation. Hyperstimulation typically develops only after the ovulation trigger is given, in the period following egg retrieval."
+    },
+    "reversibility": {
+      "cs": "Většina potíží odezní po skončení stimulace. Těžká nadměrná stimulace může trvat týdny a vyžaduje léčbu.",
+      "en": "Most complaints resolve after stimulation ends. Severe hyperstimulation can last weeks and requires treatment."
+    },
+    "note": {
+      "cs": "Frekvence pocházejí z registračních studií a z dlouhodobého sledování v centrech asistované reprodukce, tedy z jednoho z nejlepších zdrojů, jaké v tomhle katalogu existují.\n\nPlatí ale pro ženy léčené pod dohledem, s kontrolami ultrazvukem a s dávkou upravovanou podle odpovědi. Na podávání mimo tenhle rámec se nevztahují.\n\nU mužů je bezpečnostní profil jiný a jednodušší: nadměrná stimulace vaječníků se jich netýká a popisované potíže bývají mírné, od reakcí v místě vpichu po citlivost prsních žláz.",
+      "en": "The frequencies come from registration trials and from long-term follow-up in assisted reproduction centres, among the best sources in this catalogue.\n\nBut they apply to women treated under supervision, with ultrasound checks and a dose adjusted to the response. They do not apply to use outside that framework.\n\nIn men the safety profile is different and simpler: ovarian hyperstimulation does not concern them and the reported complaints tend to be mild, from injection site reactions to breast tenderness."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Nádory vaječníků, dělohy, prsu, podvěsku mozkového nebo hypotalamu",
+        "en": "Tumours of the ovary, uterus, breast, pituitary or hypothalamus"
+      },
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Krvácení z rodidel neznámé příčiny",
+        "en": "Vaginal bleeding of unknown cause"
+      },
+      {
+        "cs": "Selhání vaječníků, kde stimulace nemá na co působit",
+        "en": "Ovarian failure, where stimulation has nothing to act on"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Syndrom polycystických vaječníků kvůli vyššímu riziku nadměrné odpovědi",
+        "en": "Polycystic ovary syndrome, because of a higher risk of excessive response"
+      },
+      {
+        "cs": "Nadměrná stimulace v anamnéze",
+        "en": "A history of hyperstimulation"
+      },
+      {
+        "cs": "Zvýšené riziko krevních sraženin",
+        "en": "An increased risk of blood clots"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Ženy se syndromem polycystických vaječníků",
+          "en": "Women with polycystic ovary syndrome"
+        },
+        "concern": {
+          "cs": "Vaječníky reagují na tutéž dávku výrazněji, takže riziko nadměrné stimulace je vyšší. Léčba u téhle skupiny vyžaduje opatrnější dávkování a hustší kontroly.",
+          "en": "The ovaries respond more strongly to the same dose, so the risk of hyperstimulation is higher. Treatment in this group requires more cautious dosing and closer monitoring."
+        },
+        "severity": "caution"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství",
+          "en": "Pregnancy"
+        },
+        "concern": {
+          "cs": "Po otěhotnění se v podávání nepokračuje. Stimulace vaječníků v těhotenství nemá žádné opodstatnění.",
+          "en": "Dosing is not continued after pregnancy occurs. Ovarian stimulation during pregnancy has no justification."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Muži po anabolických steroidech",
+          "en": "Men after anabolic steroids"
+        },
+        "concern": {
+          "cs": "Použití mimo registraci a bez dohledu. Chybí data o tom, u koho se osa obnoví sama, takže se špatně posuzuje, co léčba přidává a co jen zdržuje kontrolu u lékaře.",
+          "en": "Off-label use without supervision. Data on in whom the axis recovers on its own are missing, so it is hard to judge what the treatment adds and what merely delays seeing a doctor."
+        },
+        "severity": "caution"
+      },
+      {
+        "population": {
+          "cs": "Nedospělí",
+          "en": "Minors"
+        },
+        "concern": {
+          "cs": "Zásah do pohlavní osy před dokončením vývoje patří výhradně do rukou dětského endokrinologa.",
+          "en": "Interfering with the sex axis before development is complete belongs solely with a paediatric endocrinologist."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "HCG",
+        "description": {
+          "cs": "Podávají se běžně spolu a je to zamýšlený postup. U ženy HCG spouští ovulaci na konci stimulace, u muže nahrazuje LH.",
+          "en": "They are routinely given together and this is the intended approach. In a woman HCG triggers ovulation at the end of stimulation; in a man it replaces LH."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Klomifen",
+        "description": {
+          "cs": "Kombinace se v léčbě neplodnosti používá, ale zvyšuje riziko nadměrné odpovědi. Patří pod dohled.",
+          "en": "The combination is used in fertility treatment but increases the risk of an excessive response. It belongs under supervision."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Anabolické steroidy",
+        "description": {
+          "cs": "Steroidy utlumují vlastní osu, kterou má HMG podpořit. Současné užívání jde proti smyslu léčby.",
+          "en": "Steroids suppress the very axis HMG is meant to support. Taking both at once works against the purpose of the treatment."
+        },
+        "severity": "high",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Silná bolest břicha, nadýmání nebo rychlý přírůstek hmotnosti během dnů",
+        "en": "Severe abdominal pain, bloating or rapid weight gain over days"
+      },
+      {
+        "cs": "Dušnost nebo snížené močení",
+        "en": "Shortness of breath or reduced urine output"
+      },
+      {
+        "cs": "Bolest a otok jedné nohy",
+        "en": "Pain and swelling of one leg"
+      },
+      {
+        "cs": "Náhlá prudká bolest v podbřišku na jedné straně",
+        "en": "Sudden severe one-sided pelvic pain"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Ultrazvuk vaječníků v průběhu stimulace, protože podle něj se dávka upravuje",
+        "en": "Ovarian ultrasound during stimulation, because the dose is adjusted from it"
+      },
+      {
+        "cs": "Hladina estradiolu jako druhý ukazatel odpovědi",
+        "en": "Estradiol level as a second measure of response"
+      },
+      {
+        "cs": "U mužů spermiogram, ale nejdřív po třech měsících",
+        "en": "In men a semen analysis, but not before three months"
+      },
+      {
+        "cs": "Hmotnost a obvod břicha při podezření na nadměrnou stimulaci",
+        "en": "Weight and abdominal girth if hyperstimulation is suspected"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "hcg",
+      "relationship": "documented_synergy",
+      "rationale": {
+        "cs": "Tohle není kombinace ze šedého trhu, ale standardní lékařský postup. Každá látka dodává jeden ze dvou povelů, které pohlavní žlázy potřebují.\n\nU ženy proběhne stimulace pomocí HMG a HCG se podá na konci jako spouštěč ovulace. U muže s vrozeným nedostatkem gonadotropinů se podávají souběžně: HCG rozjede tvorbu testosteronu ve varleti a HMG dodá FSH, bez kterého se spermie netvoří.\n\nCo z toho neplyne, je použití po kúře anabolik. Tam se tentýž postup přebírá bez dat a bez dohledu.",
+        "en": "This is not a grey-market combination but a standard medical approach. Each substance supplies one of the two orders the gonads need.\n\nIn a woman, stimulation is done with HMG and HCG is given at the end as the ovulation trigger. In a man with congenital gonadotropin deficiency they are given together: HCG starts testosterone production in the testis and HMG supplies the FSH without which sperm are not made.\n\nWhat does not follow is use after an anabolic cycle. There the same approach is copied without data and without supervision."
+      },
+      "humanDataExists": true,
+      "citation": "Postupy léčby hypogonadotropního hypogonadismu a protokoly asistované reprodukce.",
+      "addedRisks": [
+        {
+          "cs": "Vyšší riziko nadměrné stimulace vaječníků, protože HCG odpověď dále zesiluje",
+          "en": "A higher risk of ovarian hyperstimulation, because HCG further amplifies the response"
+        },
+        {
+          "cs": "U mužů delší útlum vlastní osy, pokud se v podávání pokračuje bez kontroly",
+          "en": "In men, longer suppression of their own axis if dosing continues unchecked"
+        }
+      ]
+    },
+    {
+      "partnerId": "gonadorelin",
+      "relationship": "community_practice",
+      "rationale": {
+        "cs": "Obě látky mají tělu vrátit povel k tvorbě pohlavních hormonů, ale zasahují osu na jiném místě. Gonadorelin působí na podvěsek mozkový a nutí ho vyplavit vlastní LH a FSH. HMG dodává obojí rovnou, tedy podvěsek obchází.\n\nKombinace se objevuje v komunitní praxi po kúrách anabolik. Odůvodnění zní, že se obnovují dvě patra osy najednou.\n\nHumánní data pro tuhle dvojici neexistují. A stojí za zmínku, že obě látky si v jistém smyslu překážejí: dodané FSH a LH utlumují právě ten podvěsek, který má gonadorelin rozhýbat.",
+        "en": "Both substances are meant to give the body back the order to make sex hormones, but they act at different points of the axis. Gonadorelin acts on the pituitary and makes it release its own LH and FSH. HMG supplies both directly, bypassing the pituitary.\n\nThe combination appears in community practice after anabolic cycles. The rationale is that two levels of the axis are restarted at once.\n\nNo human data exist for this pair. And it is worth noting that the two substances get in each other's way: the supplied FSH and LH suppress the very pituitary that gonadorelin is meant to stir."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Protichůdné působení na tutéž osu bez možnosti posoudit, co dělá co",
+          "en": "Opposing actions on the same axis with no way to tell what is doing what"
+        },
+        {
+          "cs": "Odklad vyšetření u lékaře, které by u dlouhodobě utlumené osy bylo namístě",
+          "en": "Delay in seeing a doctor, which would be appropriate for a long-suppressed axis"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "approved_drug",
+    "detail": {
+      "cs": "Registrovaný lék na lékařský předpis, dostupný v Evropské unii i v České republice. Prodává se pod obchodními názvy jako Menopur nebo Merional.\n\nPřípravky se liší poměrem FSH a LH aktivity a stupněm čištění. Registrace pokrývá léčbu neplodnosti, u některých přípravků i použití u mužů s nedostatkem gonadotropinů.",
+      "en": "A registered prescription medicine, available in the European Union and in Czechia. It is sold under brand names such as Menopur or Merional.\n\nProducts differ in the ratio of FSH to LH activity and in the degree of purification. The registration covers infertility treatment and, for some products, use in men with gonadotropin deficiency."
+    },
+    "approvedIndications": [
+      {
+        "cs": "Anovulační neplodnost u žen, které nereagují na klomifen",
+        "en": "Anovulatory infertility in women who do not respond to clomifene"
+      },
+      {
+        "cs": "Kontrolovaná stimulace vaječníků v rámci asistované reprodukce",
+        "en": "Controlled ovarian stimulation as part of assisted reproduction"
+      },
+      {
+        "cs": "U některých přípravků stimulace tvorby spermií u mužů s nedostatkem gonadotropinů",
+        "en": "For some products, stimulation of sperm production in men with gonadotropin deficiency"
+      }
+    ],
+    "approvedIn": [
+      "EU",
+      "CZ",
+      "US"
+    ],
+    "wadaProhibited": true,
+    "wadaCategory": "S2: peptidové hormony a růstové faktory (gonadotropiny, u mužů zakázáno stále)",
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice registrovaný a dostupný na lékařský předpis, obvykle v centrech asistované reprodukce. Úhrada se řídí podmínkami pro léčbu neplodnosti.\n\nMimo tenhle rámec se přípravek objevuje na šedém trhu, kde se prodává jako prášek ve vialkách po 75 nebo 150 IU. Jde o tutéž látku v jiném režimu, tedy bez záruky obsahu a bez lékařského vedení.\n\nPro sportovce je podstatné, že gonadotropiny jsou u mužů zakázané v soutěži i mimo ni, protože se používají k obnově po anabolikách.",
+      "en": "Registered in Czechia and available on prescription, usually in assisted reproduction centres. Reimbursement follows the conditions for infertility treatment.\n\nOutside that framework the product appears on the grey market, sold as powder in 75 or 150 IU vials. It is the same substance in a different regime, without guaranteed content and without medical guidance.\n\nFor athletes, gonadotropins are banned in men both in and out of competition, because they are used for recovery after anabolic steroids."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 106,
+    "glyph": "reproductive"
+  },
+  "sources": [
+    {
+      "title": "Highly purified hMG versus recombinant FSH in ovarian hyperstimulation with GnRH antagonists (MERIT)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=highly+purified+hMG+versus+recombinant+FSH+live+birth",
+      "type": "pubmed"
+    },
+    {
+      "title": "Souhrn údajů o přípravku: menotropiny (Menopur)",
+      "url": "https://www.sukl.cz/modules/medication/search.php",
+      "type": "regulatory"
+    },
+    {
+      "title": "Gonadotropin therapy in men with hypogonadotropic hypogonadism",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=hCG+hMG+spermatogenesis+hypogonadotropic+hypogonadism",
+      "type": "review"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

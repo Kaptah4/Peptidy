@@ -1,0 +1,477 @@
+{
+  "id": "hgh-fragment-176-191",
+  "name": "HGH fragment 176-191",
+  "aliases": [
+    "HGH frag 176-191",
+    "fragment růstového hormonu 176-191",
+    "lipolytický fragment"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "natural_peptide",
+  "classNote": {
+    "cs": "Posledních šestnáct aminokyselin lidského růstového hormonu, oddělených od zbytku molekuly. Celý hormon má 191 aminokyselin, tenhle úsek je jeho konec.\n\nJe to skoro tatáž látka jako AOD-9604. Rozdíl je jedna aminokyselina navíc na začátku řetězce, kterou má AOD-9604 přidanou kvůli stabilitě. V nabídkách se oba názvy používají zaměnitelně, i když jde o dvě různé molekuly.",
+    "en": "The last sixteen amino acids of human growth hormone, detached from the rest of the molecule. The whole hormone has 191 amino acids; this stretch is its tail end.\n\nIt is almost the same substance as AOD-9604. The difference is one extra amino acid at the start of the chain, which AOD-9604 carries for stability. In listings the two names are used interchangeably, even though these are two different molecules."
+  },
+  "aminoAcidCount": 16,
+  "molecularWeight": 1817,
+  "categories": [
+    "metabolic"
+  ],
+  "primaryCategory": "metabolic",
+  "history": {
+    "discoveredYear": 1990,
+    "discoveredBy": "Monash University",
+    "originalPurpose": {
+      "cs": "Vznikl z otázky, jestli se dají oddělit dvě různá působení růstového hormonu. Hormon totiž na jedné straně uvolňuje tuk ze zásob, na druhé podporuje růst tkání a zvyšuje IGF-1.\n\nAustralští výzkumníci hledali, která část molekuly má na starosti tuk. Vyšlo jim, že je to konec řetězce, tedy právě tenhle fragment. Myšlenka byla jednoduchá: dodat jen tu část, která hubne, a vynechat tu, která nechává růst všechno ostatní.",
+      "en": "It arose from the question of whether two different actions of growth hormone can be separated. The hormone releases fat from stores on one hand, and promotes tissue growth and raises IGF-1 on the other.\n\nAustralian researchers looked for which part of the molecule handles fat. They found it was the tail of the chain, this very fragment. The idea was simple: supply only the part that burns fat and leave out the part that makes everything else grow."
+    },
+    "milestones": [
+      {
+        "year": 1990,
+        "event": {
+          "cs": "Publikovány práce ukazující, že koncová část molekuly růstového hormonu působí na tukovou tkáň i bez zbytku hormonu. Pokusy probíhaly na zvířatech a na buňkách.",
+          "en": "Work is published showing that the tail of the growth hormone molecule acts on fat tissue even without the rest of the hormone. The experiments were in animals and cells."
+        }
+      },
+      {
+        "year": 2001,
+        "event": {
+          "cs": "Z fragmentu vzniká AOD-9604 přidáním jedné aminokyseliny na začátek řetězce. Právě tahle upravená verze jde do klinického vývoje, samotný fragment ne.",
+          "en": "AOD-9604 is created from the fragment by adding one amino acid to the start of the chain. It is this modified version that goes into clinical development, not the fragment itself."
+        }
+      },
+      {
+        "year": 2007,
+        "event": {
+          "cs": "Studie AOD-9604 u více než pěti set lidí s obezitou nenachází rozdíl proti placebu. Vývoj léku na hubnutí končí.",
+          "en": "A trial of AOD-9604 in more than five hundred people with obesity finds no difference from placebo. Development as a weight-loss drug ends."
+        }
+      },
+      {
+        "year": 2010,
+        "event": {
+          "cs": "Fragment se objevuje na šedém trhu jako spalovač tuku. Prodejní argumenty se opírají o zvířecí práce z devadesátých let a o výsledky, které se ve studii u lidí nepotvrdily.",
+          "en": "The fragment appears on the grey market as a fat burner. The sales arguments rest on animal work from the 1990s and on results that were not confirmed in the human trial."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Samotný fragment nikdy nebyl v klinickém vývoji. Do studií šla jen jeho upravená verze AOD-9604, a ta u lidí neuspěla.\n\nNa šedém trhu se přesto prodává dál, obvykle jako doplněk k dietě nebo v kombinaci se sekretagogy růstového hormonu. Argument bezpečnosti přitom sedí: látka opravdu nemá rizika růstového hormonu. Chybí jí ale i účinek.",
+      "en": "The fragment itself has never been in clinical development. Only its modified version AOD-9604 went into trials, and that failed in humans.\n\nIt is nevertheless still sold on the grey market, usually as an adjunct to a diet or combined with growth hormone secretagogues. The safety argument does hold: the substance genuinely lacks growth hormone's risks. It also lacks the effect."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeRange": "krátký, v řádu desítek minut",
+    "halfLifeSource": "estimated",
+    "halfLifeNote": {
+      "cs": "Pro samotný fragment neexistuje publikovaná humánní farmakokinetická studie. Odhad desítek minut vychází z jeho velikosti a z toho, jak rychle se rozkládají srovnatelně krátké peptidy.\n\nPráce s AOD-9604 ukázaly, že přidání jedné aminokyseliny na začátek řetězce molekulu stabilizuje. Z toho plyne, že nechráněný fragment mizí z krve ještě rychleji než upravená verze.\n\nPro praxi to znamená jediné: cokoli se od látky očekává, muselo by se stihnout během krátké doby po podání.",
+      "en": "No published human pharmacokinetic study exists for the fragment itself. The estimate of tens of minutes comes from its size and from how quickly comparably short peptides break down.\n\nWork on AOD-9604 showed that adding one amino acid to the start of the chain stabilises the molecule. It follows that the unprotected fragment disappears from the blood even faster than the modified version.\n\nIn practice that means one thing: whatever is expected of the substance would have to happen within a short window after dosing."
+    },
+    "oralBioavailability": {
+      "cs": "Ústy prakticky nefunguje. Krátký peptid se v žaludku rozloží, i když u AOD-9604 se zkoušela i forma pro podání ústy.",
+      "en": "It practically does not work by mouth. A short peptide is broken down in the stomach, although an oral form of AOD-9604 was also tried."
+    },
+    "metabolism": {
+      "cs": "Rozkládá se peptidázami na aminokyseliny, které tělo použije znovu. Nezatěžuje jaterní enzymy, kterými se odbourává většina léků.",
+      "en": "It is broken down by peptidases into amino acids the body reuses. It does not load the liver enzymes that clear most drugs."
+    }
+  },
+  "evidence": {
+    "grade": "D",
+    "summary": {
+      "cs": "Pro samotný fragment neexistuje jediná humánní studie. Všechno, co se o něm tvrdí, pochází ze dvou zdrojů: ze zvířecích prací z devadesátých let a z výzkumu AOD-9604, což je jiná molekula.\n\nCo doloženo je: u obézních myší koncová část molekuly růstového hormonu zvyšovala odbourávání tuku a snižovala jeho ukládání. Tenhle nález je opakovaný a v jistém smyslu elegantní, protože ukázal, že se dvě různá působení hormonu dají oddělit.\n\nCo doloženo není: cokoli u člověka. A tady je potřeba být zvlášť přesný. Upravená verze AOD-9604 se u lidí zkoušela, a to ve studii s více než pěti sty účastníky. Úbytek hmotnosti se od placeba nelišil.\n\nHodnocení D znamená pouze zvířecí data. U téhle látky je ale situace horší než u ostatních záznamů se stejným stupněm: příbuzná molekula testovaná byla a neuspěla.",
+      "en": "Not a single human study exists for the fragment itself. Everything claimed about it comes from two sources: animal work from the 1990s and research on AOD-9604, which is a different molecule.\n\nWhat is documented: in obese mice the tail of the growth hormone molecule increased fat breakdown and reduced fat storage. This finding is replicated and in a sense elegant, because it showed that two different actions of the hormone can be separated.\n\nWhat is not documented: anything in humans. And here precision matters. The modified version AOD-9604 was tested in humans, in a trial with more than five hundred participants. Weight loss did not differ from placebo.\n\nGrade D means animal data only. But the situation here is worse than for other entries with the same grade: a related molecule was tested and failed."
+    },
+    "humanTrialCount": 0,
+    "findings": [
+      {
+        "claim": {
+          "cs": "U obézních myší zvyšovala koncová část molekuly růstového hormonu odbourávání tuku.",
+          "en": "In obese mice the tail of the growth hormone molecule increased fat breakdown."
+        },
+        "species": "mouse",
+        "studyType": "animal",
+        "outcome": "positive",
+        "citation": "Práce o lipolytickém působení C-koncové části růstového hormonu, devadesátá léta."
+      },
+      {
+        "claim": {
+          "cs": "Fragment nezvyšoval IGF-1 ani nezhoršoval glukózovou toleranci, na rozdíl od celého hormonu.",
+          "en": "The fragment did not raise IGF-1 or worsen glucose tolerance, unlike the whole hormone."
+        },
+        "species": "mouse",
+        "studyType": "animal",
+        "outcome": "positive",
+        "citation": "Srovnávací pokusy fragmentu a celé molekuly na zvířecích modelech."
+      },
+      {
+        "claim": {
+          "cs": "V tukových buňkách fragment tlumil tvorbu nového tuku.",
+          "en": "In fat cells the fragment suppressed the formation of new fat."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "positive",
+        "citation": "Pokusy na tukových buňkách in vitro."
+      }
+    ],
+    "replicationStatus": "independently_replicated"
+  },
+  "risk": {
+    "tier": "R3",
+    "reasons": [
+      {
+        "cs": "Pro samotný fragment neexistují žádná humánní bezpečnostní data. To, co existuje, se týká AOD-9604.",
+        "en": "No human safety data exist for the fragment itself. What exists concerns AOD-9604."
+      },
+      {
+        "cs": "Zvířecí i humánní data u příbuzné molekuly ukazují dobrou snášenlivost. Látka nezvyšuje IGF-1 ani cukr, což byla celá myšlenka jejího vzniku.",
+        "en": "Animal and human data on the related molecule show good tolerability. The substance does not raise IGF-1 or blood sugar, which was the whole point of creating it."
+      },
+      {
+        "cs": "Riziko není v tom, co látka udělá, ale v tom, co neudělá. Odkládá řešení hmotnosti postupy, které účinek mají.",
+        "en": "The risk lies not in what the substance does but in what it does not do. It postpones dealing with weight by means that actually work."
+      },
+      {
+        "cs": "Prášek ze šedého trhu nemá zaručený obsah a rozdíl mezi fragmentem a AOD-9604 se v nabídkách stírá.",
+        "en": "Grey-market powder has no guaranteed content, and the difference between the fragment and AOD-9604 is blurred in listings."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Nejsou publikovány. U příbuzné molekuly byla snášenlivost ve studiích dobrá.",
+        "en": "None published. Tolerability of the related molecule was good in trials."
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Oddělení účinků na tuk od účinků na růst je doložené u zvířat. Jestli platí i u člověka v dávkách, které se používají, měřeno nebylo.",
+        "en": "The separation of fat effects from growth effects is documented in animals. Whether it holds in humans at the doses used has not been measured."
+      },
+      {
+        "cs": "Dlouhodobé podávání kterékoli části molekuly růstového hormonu nikdo nesledoval déle než několik měsíců.",
+        "en": "Nobody has followed long-term administration of any part of the growth hormone molecule for longer than a few months."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Růstový hormon dělá v těle dvě věci, které spolu na první pohled nesouvisí. Uvolňuje tuk ze zásob a zároveň podporuje růst tkání přes IGF-1.\n\nUkázalo se, že za každou z nich odpovídá jiná část molekuly. Růstové působení vychází z toho, jak se hormon váže na svůj receptor, což vyžaduje celou molekulu. Působení na tuk zůstává zachované i tehdy, když se z hormonu odstřihne konec řetězce a použije se samostatně.\n\nTenhle fragment je právě ta koncová část. V tukové buňce podle zvířecích prací zvyšuje odbourávání tuku a tlumí tvorbu nového. Nedělá to přes receptor pro růstový hormon, což je důvod, proč nezvedá IGF-1 a nezhoršuje glukózovou toleranci.\n\nA přesně v tom je jádro problému. Mechanismus je doložený u zvířat, ale u člověka se přesvědčivě neprojevil ani u stabilnější verze molekuly.",
+    "en": "Growth hormone does two things in the body that seem unrelated at first. It releases fat from stores and at the same time promotes tissue growth through IGF-1.\n\nIt turned out that a different part of the molecule handles each. The growth action comes from how the hormone binds its receptor, which requires the whole molecule. The action on fat is preserved even when the tail of the chain is cut off and used on its own.\n\nThis fragment is that tail. In a fat cell, according to animal work, it increases fat breakdown and suppresses the formation of new fat. It does not do this through the growth hormone receptor, which is why it does not raise IGF-1 or worsen glucose tolerance.\n\nAnd that is exactly where the problem lies. The mechanism is documented in animals, but in humans it did not convincingly show up even for the more stable version of the molecule."
+  },
+  "mechanismSimple": {
+    "cs": "Je to konec molekuly růstového hormonu, ta část, která uvolňuje tuk ze zásob, bez části, která spouští růst. Oddělit obojí se podařilo u myší. U lidí se úbytek hmotnosti u příbuzné molekuly od placeba nelišil.",
+    "en": "It is the tail end of the growth hormone molecule, the part that releases fat from stores, without the part that triggers growth. Separating the two succeeded in mice. In humans, weight loss with the related molecule did not differ from placebo."
+  },
+  "claimedUses": [
+    {
+      "cs": "Úbytek tuku bez rizik růstového hormonu",
+      "en": "Fat loss without growth hormone's risks"
+    },
+    {
+      "cs": "Podpora hubnutí při dietě",
+      "en": "Support for weight loss while dieting"
+    },
+    {
+      "cs": "Cílené spalování tuku v místě vpichu",
+      "en": "Targeted fat burning at the injection site"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "U zvířat zvýšené odbourávání tuku bez zvýšení IGF-1",
+      "en": "Increased fat breakdown in animals without a rise in IGF-1"
+    },
+    {
+      "cs": "V tukových buňkách tlumení tvorby nového tuku",
+      "en": "Suppression of new fat formation in fat cells"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Je to růstový hormon na hubnutí, jen bez jeho rizik.",
+        "en": "It is growth hormone for weight loss, only without its risks."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "První polovina sedí. Fragment skutečně nezvyšuje IGF-1 a nezhoršuje glukózovou toleranci, protože nepůsobí přes receptor pro růstový hormon. Bez rizik růstového hormonu tedy je.\n\nDruhá polovina, tedy hubnutí, doložena není. Ve studii u více než pěti set lidí s obezitou nebyl u příbuzné molekuly rozdíl proti placebu.\n\nTvrzení je tedy pravdivé v té části, která se týká bezpečnosti, a nepodložené v té části, kvůli které si látku někdo kupuje.",
+        "en": "The first half holds. The fragment genuinely does not raise IGF-1 or worsen glucose tolerance, because it does not act through the growth hormone receptor. It is indeed without growth hormone's risks.\n\nThe second half, the weight loss, is not documented. In a trial of more than five hundred people with obesity, the related molecule showed no difference from placebo.\n\nThe claim is therefore true in the part concerning safety and unsupported in the part for which anyone buys the substance."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Fragment 176-191 a AOD-9604 jsou totéž.",
+        "en": "Fragment 176-191 and AOD-9604 are the same thing."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Nejsou to stejné molekuly. AOD-9604 má na začátku řetězce jednu aminokyselinu navíc, přidanou právě proto, aby se molekula tak rychle nerozpadala.\n\nV praxi je ale rozdíl podružný. U látky bez doloženého účinku u člověka jde o spor o detail: jedna verze se rozloží o něco pomaleji než druhá, obě mají za sebou tytéž zvířecí práce a ani jedna nemá humánní studii, která by ukázala hubnutí.\n\nProdejci obou názvů se často střídají v jedné nabídce, takže co je v konkrétní vialce, se z označení stejně nepozná.",
+        "en": "They are not the same molecule. AOD-9604 has one extra amino acid at the start of the chain, added precisely so the molecule does not fall apart as quickly.\n\nIn practice the difference is minor. For a substance with no documented human effect it is a dispute about a detail: one version breaks down slightly more slowly than the other, both rest on the same animal work, and neither has a human trial showing weight loss.\n\nSellers often alternate between the two names within a single listing, so what is actually in a given vial cannot be told from the label anyway."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Když se píchne do břicha, spálí tuk právě tam.",
+        "en": "If you inject it into the belly, it burns fat right there."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Cílené hubnutí v místě vpichu není doložené u žádné látky v tomhle katalogu a u téhle konkrétně také ne.\n\nPeptid se z podkoží vstřebá do krve a odtud se dostane všude. Zvířecí práce popisovaly celkové účinky na tukovou tkáň, ne účinek v konkrétním místě.\n\nCo v místě vpichu opravdu nastává, je podráždění a občas změna podkoží při opakovaném píchání do jednoho bodu. To s hubnutím nesouvisí.",
+        "en": "Targeted fat loss at the injection site is not documented for any substance in this catalogue, and not for this one either.\n\nThe peptide is absorbed from the subcutaneous tissue into the blood and from there reaches everywhere. Animal work described whole-body effects on fat tissue, not an effect in a particular spot.\n\nWhat does happen at the injection site is irritation and occasionally a change in the subcutaneous tissue from repeatedly injecting one point. That has nothing to do with weight loss."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "community_practice",
+    "route": [
+      "subcutaneous"
+    ],
+    "unit": "mcg",
+    "startingDose": "komunitní praxe uvádí 250 mcg denně",
+    "maintenanceDose": "250 až 500 mcg denně, případně rozděleně na dvě podání",
+    "maxReported": "kolem 1 000 mcg denně",
+    "frequency": "jednou až dvakrát denně",
+    "timing": {
+      "cs": "Podává se nalačno, obvykle ráno nebo před cvičením. Odůvodnění zní, že zvýšený inzulin po jídle brání uvolňování tuku ze zásob.\n\nÚvaha je fyziologicky správná, ale u téhle látky neměřená. Ve studii s příbuznou molekulou se na načasování nevázalo nic.",
+      "en": "It is given on an empty stomach, usually in the morning or before exercise. The justification is that raised insulin after a meal prevents fat release from stores.\n\nThe reasoning is physiologically sound but unmeasured for this substance. In the trial of the related molecule, nothing hinged on timing."
+    },
+    "notes": {
+      "cs": "Uvedená čísla pocházejí z komunitní praxe. Pro samotný fragment neexistuje ověřené dávkování, protože u člověka nikdy nebyl zkoušený.\n\nStudie s AOD-9604 pracovaly s dávkami podávanými ústy, ne injekčně, takže z nich přepočet na podkožní podání neplyne.\n\nJak se to dělá v praxi: vialka 5 mg naředěná 2 ml bakteriostatické vody dá 2,5 mg/ml, tedy 250 mcg na jeden dílek inzulinové stříkačky U-100.\n\nA jedna poznámka je tady důležitější než jakékoli číslo. Pokud je cílem úbytek tuku, existují postupy s doloženou účinností: od změny jídelníčku a pohybu až po registrované léky, u kterých je úbytek změřený v desítkách procent. U téhle látky se u lidí nezměřilo nic.",
+      "en": "The figures above come from community practice. There is no validated dosing for the fragment itself, because it has never been tested in humans.\n\nThe AOD-9604 trials used oral rather than injected doses, so no conversion to subcutaneous dosing follows from them.\n\nHow it is done in practice: a 5 mg vial reconstituted with 2 ml of bacteriostatic water gives 2.5 mg/ml, so 250 mcg is one unit on a U-100 insulin syringe.\n\nAnd one note matters more here than any number. If the goal is fat loss, approaches with documented efficacy exist: from diet and exercise to registered drugs whose weight loss is measured in tens of percent. For this substance nothing has been measured in humans at all."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "komunitní praxe uvádí dvanáct týdnů",
+    "washout": "čtyři týdny",
+    "notes": {
+      "cs": "Pauzy nemají u téhle látky žádné fyziologické odůvodnění. Nepůsobí přes hormonální osu, kterou by šlo utlumit, a receptor, který by se otupil, u ní není popsaný.\n\nDvanáctitýdenní délka se přebírá z klinické studie s příbuznou molekulou, tedy z té, která žádný přínos nenašla. Je to malý detail, ale dobře ukazuje, jak vybíravě se s daty u téhle látky zachází.",
+      "en": "Breaks have no physiological rationale here. The substance does not act through a hormonal axis that could be suppressed, and no receptor that might be blunted has been described for it.\n\nThe twelve-week length is taken from the clinical trial of the related molecule, the one that found no benefit. It is a small detail, but it shows well how selectively the data are handled for this substance."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      2,
+      5
+    ],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce, chráněný před světlem.",
+      "en": "Powder refrigerated, protected from light."
+    },
+    "storageReconstituted": {
+      "cs": "Po naředění v chladničce, netřepat. Data o stabilitě naředěného roztoku publikována nejsou, proto zde není uveden počet dnů.",
+      "en": "Refrigerated after reconstitution, do not shake. No stability data for the reconstituted solution are published, so no number of days is given here."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Ředí se jako ostatní krátké peptidy. Voda se nechá stékat po stěně vialky a vialka se převaluje mezi prsty, netřepe.\n\nU téhle látky se vyplatí vědět, co je v ní. Fragment a AOD-9604 se v nabídkách zaměňují a rozdíl v označení nebývá spolehlivý. Analýzy vzorků z internetových zdrojů opakovaně nacházely jiný obsah, než uváděl štítek, a u peptidů bez viditelného účinku se to nedá poznat jinak než laboratorně.\n\nObjem se volí tak, aby dávka vycházela na čitelný počet dílků. U vialky 5 mg dají 2 ml vody koncentraci, ve které je 250 mcg jeden dílek inzulinové stříkačky U-100.",
+      "en": "It is reconstituted like other short peptides. The water is let run down the vial wall and the vial is rolled between the fingers, not shaken.\n\nWith this substance it pays to know what is in it. The fragment and AOD-9604 are interchanged in listings and the labelling is not reliable. Analyses of samples from internet sources have repeatedly found contents differing from the label, and for peptides with no visible effect there is no way to tell except in a laboratory.\n\nThe volume is chosen so the dose lands on a readable number of units. For a 5 mg vial, 2 ml of water gives a concentration where 250 mcg is one unit on a U-100 insulin syringe."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [
+      {
+        "cs": "Zarudnutí a bolest v místě vpichu",
+        "en": "Redness and pain at the injection site"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Bolest hlavy",
+        "en": "Headache"
+      },
+      {
+        "cs": "Přechodná nevolnost",
+        "en": "Transient nausea"
+      }
+    ],
+    "serious": [],
+    "frequencyDataSource": "anecdotal",
+    "onsetTiming": {
+      "cs": "Popisované potíže se objevují krátce po podání a odeznívají během hodin.",
+      "en": "The reported complaints appear shortly after dosing and pass within hours."
+    },
+    "reversibility": {
+      "cs": "Popsané účinky po vysazení odezní. Látka je z těla pryč během hodin.",
+      "en": "The described effects resolve after stopping. The substance is out of the body within hours."
+    },
+    "note": {
+      "cs": "Frekvence pocházejí z anekdotických zpráv, ne z měřených dat. Pro samotný fragment žádná klinická studie neproběhla.\n\nCo se ale dá říct s větší jistotou než u většiny látek v tomhle katalogu: příbuzná molekula AOD-9604 byla u lidí zkoušená na stovkách účastníků a snášenlivost byla dobrá, srovnatelná s placebem. Je to jeden z mála případů, kdy má prázdný sloupec závažných účinků nějakou oporu.\n\nZároveň platí, že u látky bez doloženého účinku je i příznivý bezpečnostní profil slabý argument.",
+      "en": "The frequencies come from anecdotal reports, not measured data. No clinical trial of the fragment itself has been run.\n\nWhat can be said with more confidence than for most substances in this catalogue: the related molecule AOD-9604 was tested in hundreds of people and tolerability was good, comparable to placebo. It is one of the few cases where an empty column of serious effects has some backing.\n\nAt the same time, for a substance without a documented effect, even a favourable safety profile is a weak argument."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Dětský a dospívající věk",
+        "en": "Childhood and adolescence"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Aktivní nádorové onemocnění",
+        "en": "Active malignancy"
+      },
+      {
+        "cs": "Poruchy příjmu potravy v anamnéze",
+        "en": "History of an eating disorder"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Žádná data. Zásah do metabolismu tuků v době vývoje plodu není namístě.",
+          "en": "No data. Interfering with fat metabolism while a fetus is developing is not appropriate."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Nedospělí",
+          "en": "Minors"
+        },
+        "concern": {
+          "cs": "Žádná data. U dospívajícího navíc hrozí, že se pozornost přesune od jídelníčku a pohybu k injekci bez doloženého účinku.",
+          "en": "No data. In an adolescent there is also the risk that attention shifts from diet and exercise to an injection with no documented effect."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Poruchy příjmu potravy v anamnéze",
+          "en": "History of an eating disorder"
+        },
+        "concern": {
+          "cs": "Prostředky slibující hubnutí bez změny jídelníčku mohou u téhle skupiny podpořit nezdravé vzorce chování.",
+          "en": "Products promising weight loss without changing diet can reinforce unhealthy patterns in this group."
+        },
+        "severity": "caution"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Léky na cukrovku",
+        "description": {
+          "cs": "Fragment podle zvířecích prací glukózovou toleranci nezhoršuje, na rozdíl od celého růstového hormonu. U člověka to změřeno nebylo.",
+          "en": "According to animal work the fragment does not worsen glucose tolerance, unlike whole growth hormone. This has not been measured in humans."
+        },
+        "severity": "low",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Silná reakce v místě vpichu, která se zhoršuje",
+        "en": "A strong injection site reaction that keeps worsening"
+      },
+      {
+        "cs": "Vyrážka nebo otok obličeje po podání",
+        "en": "Rash or facial swelling after dosing"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Hmotnost a obvod pasu, protože jinak není podle čeho posoudit, jestli se něco děje",
+        "en": "Weight and waist circumference, because otherwise there is nothing by which to judge whether anything is happening"
+      },
+      {
+        "cs": "Glykemie nalačno, pokud se látka kombinuje se sekretagogy růstového hormonu",
+        "en": "Fasting glucose if the substance is combined with growth hormone secretagogues"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "aod-9604",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Jsou to dvě verze téže molekuly. Kombinace tedy nepřidává mechanismus, jen zvyšuje množství.\n\nV praxi se objevuje hlavně omylem, protože oba názvy se v nabídkách používají zaměnitelně a člověk snadno koupí dvě vialky téhož.\n\nU látky, u které se úbytek hmotnosti u člověka nelišil od placeba, nemá zdvojnásobení dávky odkud brát přínos.",
+        "en": "These are two versions of the same molecule. The combination therefore adds no mechanism, only quantity.\n\nIn practice it appears mainly by mistake, because both names are used interchangeably in listings and it is easy to buy two vials of the same thing.\n\nFor a substance whose weight loss in humans did not differ from placebo, doubling the dose has nowhere to draw a benefit from."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Vyšší náklady bez doloženého přínosu",
+          "en": "Higher cost with no documented benefit"
+        },
+        {
+          "cs": "Falešný dojem, že se kombinují dvě různé látky",
+          "en": "The false impression that two different substances are being combined"
+        }
+      ]
+    },
+    {
+      "partnerId": "cjc-1295-no-dac",
+      "relationship": "community_practice",
+      "rationale": {
+        "cs": "Odůvodnění zní, že sekretagog zvedne vlastní růstový hormon a fragment k tomu přidá cílené působení na tuk bez dalšího zvýšení IGF-1.\n\nJe to úvaha z mechanismů, ne z dat. Studie, která by tuhle dvojici zkoumala, neexistuje.\n\nPraktický háček je jinde. Vlastní růstový hormon uvolněný sekretagogem obsahuje tenhle fragment jako svoji součást. Přidávat ho zvlášť tedy znamená doplňovat část toho, co si tělo právě vyrobilo celé.",
+        "en": "The rationale is that a secretagogue raises the body's own growth hormone and the fragment adds a targeted action on fat without further raising IGF-1.\n\nIt is reasoning from mechanisms, not from data. No study examining this pair exists.\n\nThe practical catch lies elsewhere. The body's own growth hormone released by a secretagogue contains this fragment as part of itself. Adding it separately therefore means supplying a part of what the body has just made whole."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Sečtené účinky ze zvýšeného růstového hormonu, tedy otoky a brnění prstů",
+          "en": "Summed effects of raised growth hormone, meaning swelling and tingling fingers"
+        },
+        {
+          "cs": "Dvojnásobná nejistota v obsahu obou vialek",
+          "en": "Doubled uncertainty about the content of both vials"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "research_chemical",
+    "detail": {
+      "cs": "Není registrovaným léčivem nikde na světě. Do klinického vývoje šla jen upravená verze AOD-9604, a ta registraci nezískala.\n\nAOD-9604 se v některých zemích prodává jako složka doplňků stravy, což je odlišný režim než registrovaný lék a nevypovídá nic o účinnosti. Samotný fragment se prodává jako výzkumná chemikálie.",
+      "en": "It is not a registered medicine anywhere in the world. Only the modified version AOD-9604 entered clinical development, and it did not gain approval.\n\nIn some countries AOD-9604 is sold as a supplement ingredient, which is a different regime from a registered medicine and says nothing about efficacy. The fragment itself is sold as a research chemical."
+    },
+    "wadaProhibited": true,
+    "wadaCategory": "S2: peptidové hormony, růstové faktory a příbuzné látky (fragmenty růstového hormonu, zakázáno stále)",
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaný přípravek s touhle látkou a prodej k humánnímu použití je nezákonný.\n\nPro sportovce je podstatné, že fragmenty růstového hormonu jsou zakázané v soutěži i mimo ni.",
+      "en": "There is no registered product with this substance in Czechia or the European Union and sale for human use is unlawful.\n\nFor athletes, growth hormone fragments are banned both in and out of competition."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 3,
+    "glyph": "metabolic"
+  },
+  "sources": [
+    {
+      "title": "Lipolytic activity of the C-terminal region of human growth hormone",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=growth+hormone+176-191+lipolytic+fragment",
+      "type": "pubmed"
+    },
+    {
+      "title": "AOD-9604 in obesity: randomised placebo-controlled trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=AOD9604+obesity+randomized",
+      "type": "pubmed"
+    },
+    {
+      "title": "WADA Prohibited List: S2 Peptide Hormones, Growth Factors, Related Substances and Mimetics",
+      "url": "https://www.wada-ama.org/en/prohibited-list",
+      "type": "regulatory"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}
