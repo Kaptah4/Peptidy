@@ -1,0 +1,634 @@
+{
+  "id": "survodutid",
+  "name": "Survodutid",
+  "aliases": [
+    "survodutide",
+    "BI 456906"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "synthetic_peptide_analog",
+  "classNote": {
+    "cs": "Syntetický peptid odvozený od glukagonu, upravený tak, aby působil na dva receptory zároveň: na receptor pro GLP-1 a na receptor pro glukagon. K molekule je navázána mastná kyselina, která prodlužuje působení na týden.\n\nProti retatrutidu, který je v tomhle katalogu také, mu chybí třetí signál. Retatrutid působí na tři receptory, survodutid na dva.\n\nObsahuje nepřirozené aminokyseliny a navázaný řetězec, proto se zde neuvádí jednopísmenná sekvence.",
+    "en": "A synthetic peptide derived from glucagon, engineered to act on two receptors at once: the GLP-1 receptor and the glucagon receptor. A fatty acid is attached to the molecule, extending its action to a week.\n\nAgainst retatrutide, also in this catalogue, it lacks a third signal. Retatrutide acts on three receptors, survodutide on two.\n\nIt contains non-natural amino acids and an attached chain, so no single-letter sequence is given here."
+  },
+  "aminoAcidCount": 29,
+  "molecularWeight": 4800,
+  "categories": [
+    "metabolic"
+  ],
+  "primaryCategory": "metabolic",
+  "history": {
+    "discoveredYear": 2018,
+    "discoveredBy": "Boehringer Ingelheim a Zealand Pharma",
+    "originalPurpose": {
+      "cs": "Vyvinut jako lék na obezitu a na onemocnění jater spojené s hromaděním tuku. Myšlenka byla přidat ke známému hormonu sytosti druhý signál, glukagonový, který zvyšuje energetický výdej a v játrech přímo podporuje odbourávání tuku.\n\nJátra byla od začátku cílem, ne vedlejším produktem. To survodutid odlišuje od ostatních látek téhle skupiny, u kterých se jaterní účinek objevil až jako zjištění navíc.",
+      "en": "Developed as a drug for obesity and for liver disease associated with fat accumulation. The idea was to add to the known satiety hormone a second, glucagon signal, which raises energy expenditure and directly promotes fat breakdown in the liver.\n\nThe liver was a target from the start, not a by-product. That sets survodutide apart from other substances in this class, where the liver effect emerged as an additional finding."
+    },
+    "milestones": [
+      {
+        "year": 2023,
+        "event": {
+          "cs": "Zveřejněna studie fáze 2 u obezity. Po 46 týdnech dosáhl průměrný úbytek při nejvyšší dávce zhruba 19 % tělesné hmotnosti.",
+          "en": "A phase 2 obesity trial was published. After 46 weeks the average loss at the highest dose reached roughly 19 % of body weight."
+        }
+      },
+      {
+        "year": 2024,
+        "event": {
+          "cs": "Zveřejněna studie fáze 2 u ztukovatění jater se zánětem. Zlepšení jaterního nálezu bez zhoršení jizvení dosáhla zhruba polovina léčených proti sedmině na placebu. Byl to nejsilnější výsledek, jaký u téhle skupiny látek zatím u jater padl.",
+          "en": "A phase 2 trial in fatty liver disease with inflammation was published. Improvement in the liver findings without worsening of scarring was reached by roughly half of those treated versus a seventh on placebo. It was the strongest result this class has yet produced for the liver."
+        }
+      },
+      {
+        "year": 2025,
+        "event": {
+          "cs": "Probíhá program studií fáze 3 u obezity i u jaterního onemocnění, včetně studie sledující srdečně-cévní výsledky.",
+          "en": "A phase 3 programme is under way in obesity and in liver disease, including a trial tracking cardiovascular outcomes."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Zkoumaná látka ve fázi 3, nikde neschválená. Vývoj běží a je vedený řádně, což ji odlišuje od většiny položek v tomhle katalogu.\n\nSoučasně se objevuje na šedém trhu, stejně jako retatrutid a ze stejného důvodu: čísla ze studií fáze 2 jsou vysoká a schválení je ještě roky daleko.",
+      "en": "An investigational substance in phase 3, approved nowhere. Development is running and properly conducted, which sets it apart from most entries in this catalogue.\n\nAt the same time it appears on the grey market, like retatrutide and for the same reason: the phase 2 figures are high and approval is still years away."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeHours": 150,
+    "halfLifeRange": "přibližně 6 až 7 dní",
+    "halfLifeSource": "human_pk_study",
+    "halfLifeSourceCitation": "Farmakokinetická data ze studií fáze 1 a 2",
+    "halfLifeNote": {
+      "cs": "Poločas kolem týdne umožňuje podávání jednou týdně. Navázaná mastná kyselina drží molekulu na krevním albuminu, stejně jako u semaglutidu a retatrutidu.\n\nPlatí tu proto i stejné praktické důsledky. Ustálené hladiny se dosáhne až za čtyři až pět týdnů, takže zvýšení dávky se neprojeví hned. A po vysazení látka z těla mizí několik týdnů, což znamená, že nežádoucí účinek nelze rychle ukončit.\n\nU survodutidu je to podstatnější než u ostatních, protože glukagonová složka vyžaduje pomalejší titraci. Nevolnost a zvracení jsou u něj ve studiích výraznější než u léků působících jen na GLP-1.",
+      "en": "A half-life of about a week allows once-weekly dosing. The attached fatty acid keeps the molecule bound to blood albumin, as with semaglutide and retatrutide.\n\nThe same practical consequences therefore apply. Steady state is only reached after four to five weeks, so a dose increase does not show immediately. And after stopping, the substance takes weeks to clear, meaning an adverse effect cannot be stopped quickly.\n\nWith survodutide that matters more than with the others, because the glucagon component requires slower titration. Nausea and vomiting were more pronounced in its trials than with drugs acting on GLP-1 alone."
+    },
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje. Peptid se v trávicím traktu rozloží.",
+      "en": "It does not work by mouth. The peptide is broken down in the digestive tract."
+    },
+    "metabolism": {
+      "cs": "Rozkládá se štěpením peptidové kostry, stejnými cestami jako tělu vlastní bílkoviny.",
+      "en": "Broken down by cleavage of the peptide backbone, by the same routes the body uses for its own proteins."
+    },
+    "steadyStateNote": {
+      "cs": "Ustálený stav nastává po čtyřech až pěti týdnech na stejné dávce.",
+      "en": "Steady state is reached after four to five weeks on the same dose."
+    }
+  },
+  "evidence": {
+    "grade": "B",
+    "summary": {
+      "cs": "Humánní randomizované studie existují, jsou dobře udělané a končí u fáze 2. To znamená stovky účastníků a nejvýš rok, tedy dost na odhad účinku a málo na poznání méně častých následků.\n\nCo je doloženo u obezity: průměrný úbytek okolo 19 % tělesné hmotnosti za 46 týdnů při nejvyšší dávce. To je mezi semaglutidem a retatrutidem.\n\nCo je doloženo u jater a je to nejzajímavější část: u pacientů se ztukovatěním jater se zánětem dosáhla zlepšení jaterního nálezu bez zhoršení jizvení zhruba polovina léčených proti sedmině na placebu. U onemocnění, kde donedávna nebylo čím léčit, je to podstatný výsledek.\n\nCo chybí: data po prvním roce, výsledky u tisíců lidí a jakákoli informace o vlivu na srdeční příhody a úmrtnost. Probíhající fáze 3 je má přinést.\n\nA co je u glukagonové složky nutné dodat: zvyšuje energetický výdej, ale také srdeční frekvenci, a trávicí potíže jsou u ní výraznější než u látek působících jen na GLP-1.",
+      "en": "Human randomised trials exist, are well conducted and stop at phase 2. That means hundreds of participants and at most a year, enough to estimate the effect and too little to detect less common consequences.\n\nDocumented in obesity: an average loss of around 19 % of body weight over 46 weeks at the highest dose. That sits between semaglutide and retatrutide.\n\nDocumented in the liver, and this is the most interesting part: in patients with fatty liver disease with inflammation, improvement without worsening of scarring was reached by roughly half of those treated versus a seventh on placebo. For a disease that until recently had no treatment, that is a substantial result.\n\nWhat is missing: data beyond the first year, results in thousands of people, and any information on the effect on cardiac events and mortality. The ongoing phase 3 is due to supply them.\n\nAnd what must be added about the glucagon component: it raises energy expenditure but also heart rate, and digestive problems are more pronounced with it than with substances acting on GLP-1 alone."
+    },
+    "humanTrialCount": 8,
+    "largestHumanTrialN": 387,
+    "findings": [
+      {
+        "claim": {
+          "cs": "U dospělých s obezitou vedlo podávání po 46 týdnů k průměrnému úbytku okolo 19 % tělesné hmotnosti při nejvyšší dávce.",
+          "en": "In adults with obesity, 46 weeks of treatment produced an average loss of around 19 % of body weight at the highest dose."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "participantCount": 387,
+        "durationWeeks": 46,
+        "outcome": "positive",
+        "citation": "Studie fáze 2 survodutidu u obezity, 2023."
+      },
+      {
+        "claim": {
+          "cs": "U pacientů se ztukovatěním jater se zánětem dosáhla zlepšení jaterního nálezu bez zhoršení jizvení zhruba polovina léčených proti sedmině na placebu.",
+          "en": "In patients with fatty liver disease with inflammation, roughly half of those treated achieved improvement without worsening of scarring, versus a seventh on placebo."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "participantCount": 293,
+        "durationWeeks": 48,
+        "outcome": "positive",
+        "citation": "Studie fáze 2 u steatohepatitidy, New England Journal of Medicine, 2024."
+      },
+      {
+        "claim": {
+          "cs": "Trávicí nežádoucí účinky byly nejčastějším důvodem ukončení účasti a byly výraznější než u látek působících jen na receptor pro GLP-1.",
+          "en": "Digestive adverse effects were the most common reason for dropping out and were more pronounced than with substances acting on the GLP-1 receptor alone."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "mixed",
+        "citation": "Souhrn bezpečnostních dat studií fáze 2."
+      },
+      {
+        "claim": {
+          "cs": "Ve studiích bylo pozorováno zvýšení klidové srdeční frekvence, což odpovídá glukagonové složce.",
+          "en": "An increase in resting heart rate was observed in the trials, consistent with the glucagon component."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "mixed",
+        "citation": "Bezpečnostní sledování ve studiích fáze 2."
+      }
+    ],
+    "replicationStatus": "independently_replicated"
+  },
+  "risk": {
+    "tier": "R2",
+    "reasons": [
+      {
+        "cs": "Humánní bezpečnostní data existují a pocházejí z řádných studií, ale končí u jednoho roku a několika set účastníků.",
+        "en": "Human safety data exist and come from proper trials, but they end at one year and a few hundred participants."
+      },
+      {
+        "cs": "Látka není nikde schválená. Nikdo tedy nekontroloval výrobní jakost toho, co se prodává na šedém trhu.",
+        "en": "The substance is approved nowhere. Nobody has therefore checked the manufacturing quality of what is sold on the grey market."
+      },
+      {
+        "cs": "Glukagonová složka zvyšuje energetický výdej, ale také srdeční frekvenci a teoreticky i hladinu cukru. Trávicí potíže jsou u ní výraznější než u látek působících jen na GLP-1.",
+        "en": "The glucagon component raises energy expenditure but also heart rate and, in theory, blood sugar. Digestive problems are more pronounced with it than with substances acting on GLP-1 alone."
+      },
+      {
+        "cs": "Rychlý úbytek hmotnosti nese vlastní rizika bez ohledu na příčinu: ztrátu svalové hmoty, žlučové kameny a nedostatečný příjem živin.",
+        "en": "Rapid weight loss carries its own risks regardless of cause: muscle loss, gallstones and inadequate nutrient intake."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Těžké zvracení a průjem vedoucí k odvodnění a poškození ledvin",
+        "en": "Severe vomiting and diarrhoea leading to dehydration and kidney injury"
+      },
+      {
+        "cs": "Zánět slinivky břišní, u této skupiny látek hlášen",
+        "en": "Pancreatitis, reported for this class of substances"
+      },
+      {
+        "cs": "Zvýšení klidové srdeční frekvence",
+        "en": "Increased resting heart rate"
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Glukagonové působení může u někoho, kdo si nehlídá glykémii, zhoršit kompenzaci cukru. Ve studiích to vyvážila silnější složka GLP-1, ale u nesledovaného člověka s vlastní titrací to zůstává otevřené.",
+        "en": "The glucagon action can worsen glucose control in someone not monitoring their blood sugar. In trials this was outweighed by the stronger GLP-1 component, but in an unmonitored person self-titrating it remains open."
+      },
+      {
+        "cs": "U hlodavců bylo u této skupiny pozorováno nádorové bujení buněk štítné žlázy. U lidí potvrzeno nebylo, ale je to důvod k opatrnosti u dědičných nádorových onemocnění štítné žlázy.",
+        "en": "In rodents this class produced thyroid C-cell tumours. This has not been confirmed in humans, but it is reason for caution with hereditary thyroid tumour syndromes."
+      },
+      {
+        "cs": "Ztráta svalové hmoty tvoří u rychlého hubnutí významný podíl úbytku a čím větší celkový úbytek, tím víc na tom záleží.",
+        "en": "Muscle loss makes up a significant share of rapid weight reduction, and the larger the total loss, the more it matters."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Survodutid působí na dva receptory zároveň. První je receptor pro GLP-1, který zpomaluje vyprazdňování žaludku a v mozku snižuje pocit hladu. To je stejný mechanismus jako u semaglutidu.\n\nDruhý je receptor pro glukagon a ten je zajímavější. Glukagon říká tělu, aby uvolňovalo zásoby a spalovalo víc, a v játrech přímo podporuje odbourávání nahromaděného tuku.\n\nSpojení obou signálů má dva důsledky. Zaprvé, hubne se ze dvou stran: méně se jí a víc se vydá. Zadruhé, a to je u survodutidu podstatné, glukagonová složka míří přímo na játra.\n\nTo vysvětluje, proč je jaterní výsledek u téhle látky silnější než u léků působících jen na GLP-1. Ty játra zlepšují nepřímo, hlavně tím, že člověk zhubne. Survodutid k tomu přidává přímý zásah v jaterní buňce.\n\nGlukagon by ale sám o sobě zvyšoval hladinu cukru, což je nežádoucí. Trik spočívá v tom, že silnější působení GLP-1 tenhle efekt přebije. A druhá stránka téže složky je zvýšení srdeční frekvence, které se ve studiích objevilo.",
+    "en": "Survodutide acts on two receptors at once. The first is the GLP-1 receptor, which slows stomach emptying and reduces hunger in the brain. That is the same mechanism as semaglutide's.\n\nThe second is the glucagon receptor, and it is the more interesting one. Glucagon tells the body to release stores and burn more, and in the liver it directly promotes breakdown of accumulated fat.\n\nJoining the two signals has two consequences. First, weight comes off from two directions: less is eaten and more is spent. Second, and this is what matters with survodutide, the glucagon component targets the liver directly.\n\nThat explains why the liver result is stronger here than with drugs acting on GLP-1 alone. Those improve the liver indirectly, mainly by the person losing weight. Survodutide adds a direct action inside the liver cell.\n\nGlucagon alone would raise blood sugar, which is unwanted. The trick is that the stronger GLP-1 action overrides that. And the other side of the same component is the rise in heart rate seen in the trials."
+  },
+  "mechanismSimple": {
+    "cs": "Tlumí hlad a zároveň zvyšuje spalování, podobně jako retatrutid, jen se dvěma signály místo tří. Jeho zvláštností jsou játra: glukagonová složka podporuje odbourávání jaterního tuku přímo, ne jen skrze hubnutí. Nejsilnější data má právě u onemocnění jater.",
+    "en": "It suppresses hunger while increasing burning, much as retatrutide does, only with two signals instead of three. Its distinctive feature is the liver: the glucagon component promotes breakdown of liver fat directly, not merely through weight loss. Its strongest data are precisely in liver disease."
+  },
+  "claimedUses": [
+    {
+      "cs": "Léčba obezity",
+      "en": "Treatment of obesity"
+    },
+    {
+      "cs": "Ztukovatění jater se zánětem",
+      "en": "Fatty liver disease with inflammation"
+    },
+    {
+      "cs": "Cukrovka 2. typu",
+      "en": "Type 2 diabetes"
+    },
+    {
+      "cs": "Rychlý úbytek hmotnosti u lidí bez obezity",
+      "en": "Rapid weight loss in people without obesity"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Průměrný úbytek okolo 19 % tělesné hmotnosti za 46 týdnů při nejvyšší dávce",
+      "en": "Average loss of around 19 % of body weight over 46 weeks at the highest dose"
+    },
+    {
+      "cs": "Zlepšení jaterního nálezu u ztukovatění jater se zánětem",
+      "en": "Improvement in liver findings in fatty liver disease with inflammation"
+    },
+    {
+      "cs": "Zvýšení klidové srdeční frekvence",
+      "en": "Increased resting heart rate"
+    },
+    {
+      "cs": "Výraznější trávicí potíže než u látek působících jen na receptor pro GLP-1",
+      "en": "More pronounced digestive problems than with substances acting on the GLP-1 receptor alone"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Je to skoro jako retatrutid, jen levnější.",
+        "en": "It's almost like retatrutide, just cheaper."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Příbuznost je skutečná: obě látky spojují signál sytosti s glukagonovým a obě jsou ve fázi 3.\n\nRozdíl je ale v tom, co retatrutid navíc obsahuje. Působí i na receptor pro GIP, tedy třetí signál, a naměřený úbytek hmotnosti je u něj vyšší: zhruba 24 % proti 19 %.\n\nA je tu druhý rozdíl, který jde opačným směrem. U jaterního onemocnění má survodutid data, jaká zatím nikdo jiný v téhle skupině nepředložil. Pokud je cílem játra, není to slabší varianta.\n\nSprávné srovnání tedy nezní „skoro jako, jen levnější\", ale „jiná látka s jiným těžištěm\".\n\nA k tomu obvyklá výhrada: obě jsou zkoumané látky bez schválení a prášek ze šedého trhu s nimi sdílí jen název.",
+        "en": "The kinship is real: both substances join a satiety signal with a glucagon one and both are in phase 3.\n\nThe difference lies in what retatrutide adds. It also acts on the GIP receptor, a third signal, and its measured weight loss is higher: roughly 24 % against 19 %.\n\nAnd there is a second difference running the other way. In liver disease, survodutide has data nobody else in this class has yet produced. If the liver is the goal, it is not the weaker option.\n\nThe accurate comparison is therefore not \"almost the same, just cheaper\" but \"a different substance with a different centre of gravity\".\n\nPlus the usual reservation: both are investigational substances without approval, and grey-market powder shares only their names."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Léčí ztukovatělá játra, takže si můžu dovolit pít.",
+        "en": "It treats fatty liver, so I can afford to drink."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Studie u jater se týkaly ztukovatění spojeného s obezitou a látkovou výměnou, ne poškození jater alkoholem. Jsou to dvě různá onemocnění s různými příčinami.\n\nU alkoholového poškození jater je jediným postupem s doloženým účinkem přestat pít. Žádný lék tuhle roli nezastane a survodutid u téhle diagnózy zkoušen nebyl.\n\nA je tu ještě jedna okolnost. Alkohol sám o sobě zhoršuje trávicí potíže, které jsou u téhle látky nejčastějším nežádoucím účinkem, a zvyšuje riziko zánětu slinivky, který u téhle skupiny patří mezi závažné příhody.",
+        "en": "The liver trials concerned fat accumulation linked to obesity and metabolism, not alcohol damage to the liver. They are two different diseases with different causes.\n\nWith alcohol-related liver damage the only approach with a documented effect is to stop drinking. No medicine takes that role, and survodutide has not been tested in that diagnosis.\n\nAnd one further circumstance. Alcohol itself worsens the digestive problems that are this substance's most common adverse effect, and raises the risk of pancreatitis, which in this class is among the serious events."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Je ve fázi 3, takže schválení je jistota a jen otázka času.",
+        "en": "It's in phase 3, so approval is certain and just a matter of time."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Fáze 3 je poslední krok před schválením, ale není to formalita. Právě v ní se ukáže, co se na stovkách účastníků poznat nedalo: méně časté nežádoucí účinky a to, jestli se přínos udrží na tisících lidí a v delším horizontu.\n\nHistorie léků na hubnutí zná několik případů, kdy slibná látka ve fázi 3 nebo krátce po uvedení propadla kvůli bezpečnosti.\n\nA u survodutidu je navíc otevřená otázka srdeční frekvence, kterou zvyšuje glukagonová složka. Studie sledující srdečně-cévní výsledky teprve běží a její výsledek je právě to, co u téhle skupiny rozhoduje.",
+        "en": "Phase 3 is the last step before approval, but it is not a formality. It is precisely where what could not be seen in hundreds of participants shows: less common adverse effects and whether the benefit holds in thousands of people over a longer horizon.\n\nThe history of weight-loss drugs includes several cases where a promising substance failed on safety in phase 3 or shortly after launch.\n\nAnd with survodutide the heart rate question raised by the glucagon component remains open. The trial tracking cardiovascular outcomes is still running, and its result is exactly what decides matters in this class."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "human_trials",
+    "route": [
+      "subcutaneous"
+    ],
+    "unit": "mg",
+    "startingDose": "ve studiích se zahajovalo nízkou dávkou s postupným zvyšováním po dvou týdnech",
+    "maintenanceDose": "ve studiích se testovala ramena 2,4, 3,6 a 6,0 mg týdně",
+    "maxReported": "6,0 mg týdně (nejvyšší dávka ve studii fáze 2)",
+    "titrationSchedule": "ve studiích se dávka zvyšovala postupně; rychlejší postup vedl k výraznějším trávicím potížím",
+    "frequency": "jednou týdně",
+    "timing": {
+      "cs": "Jednou týdně ve stejný den, nezávisle na jídle. Denní doba nehraje roli, protože poločas je několik dní.",
+      "en": "Once weekly on the same day, independently of meals. The time of day does not matter because the half-life is several days."
+    },
+    "notes": {
+      "cs": "Uvedené dávky jsou dávky ze studií, ne schválené dávkování. Žádné schválené neexistuje, protože látka není registrovaná.\n\nU survodutidu je titrace ještě podstatnější než u ostatních léků téhle skupiny. Glukagonová složka trávicí potíže zesiluje a ve studiích se dávka zvyšovala pomaleji než u léků působících jen na GLP-1.\n\nJak se to dělá mimo lékárnu: na šedém trhu se survodutid prodává jako lyofilizovaný prášek ve vialkách, obvykle po 10 nebo 20 mg.\n\nPřepočet: vialka 10 mg naředěná 2 ml bakteriostatické vody dá 5 mg/ml, tedy 0,05 mg na jeden dílek inzulinové stříkačky U-100. Dávka 2,4 mg je pak 48 dílků, dávka 6 mg 120 dílků, tedy víc než jedna plná stříkačka.\n\nA poznámka, která u téhle látky platí dvojnásob: chyba v přepočtu se nedá vzít zpět. Survodutid v těle zůstává týdny a při odvodnění ze zvracení jsou ohrožené ledviny.",
+      "en": "The doses shown are trial doses, not approved dosing. No approved dosing exists, because the substance is not registered.\n\nWith survodutide, titration matters even more than with other drugs of this class. The glucagon component amplifies digestive problems, and in the trials the dose was raised more slowly than with drugs acting on GLP-1 alone.\n\nHow it is done outside a pharmacy: on the grey market survodutide is sold as lyophilised powder in vials, usually 10 or 20 mg.\n\nConversion: a 10 mg vial reconstituted with 2 ml of bacteriostatic water gives 5 mg/ml, i.e. 0.05 mg per mark on a U-100 insulin syringe. A 2.4 mg dose is then 48 marks, a 6 mg dose 120 marks, more than a full syringe.\n\nAnd a note that counts double here: a miscalculation cannot be taken back. Survodutide stays in the body for weeks, and with dehydration from vomiting the kidneys are at risk."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "ve studiích souvislé podávání po dobu 46 až 48 týdnů",
+    "notes": {
+      "cs": "Ve studiích se necyklovalo. Po vysazení se u téhle skupiny látek hmotnost z velké části vrací, což je doloženo u semaglutidu i tirzepatidu.\n\nU jaterního onemocnění je otázka pokračování ještě otevřenější: jestli zlepšení jaterního nálezu po vysazení přetrvá, se zatím neví.",
+      "en": "The trials did not cycle. After stopping, weight largely returns with this class, as documented for semaglutide and tirzepatide.\n\nIn liver disease the question of continuation is even more open: whether the improvement in liver findings persists after stopping is not yet known."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      10,
+      20
+    ],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce, chráněný před světlem. O tom, jak byl skladován a převážen, než dorazil, není nic známo.",
+      "en": "Powder in the refrigerator, protected from light. Nothing is known about how it was stored and transported before arriving."
+    },
+    "storageReconstituted": {
+      "cs": "Naředěný roztok v chladničce při 2 až 8 °C, chráněný před světlem, netřepat. Ověřená lhůta pro vlastnoručně naředěný prášek neexistuje.",
+      "en": "The reconstituted solution refrigerated at 2 to 8 °C, protected from light, not shaken. No validated period exists for self-reconstituted powder."
+    },
+    "stabilityDaysReconstituted": 30,
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Postup je stejný jako u ostatních peptidů téhle skupiny: voda po stěně vialky, převalovat mezi prsty, netřepat, roztok má být čirý.\n\nVolba objemu rozhoduje o tom, jak snadno se dávka odměří. U vialky 10 mg dají 2 ml vody koncentraci 5 mg/ml, ve které je i nejnižší studijní dávka rozložená do desítek dílků.\n\nA rozdíl proti registrovaným lékům zůstává stejný jako u retatrutidu: u schváleného přípravku by šlo o pero s odměřenou dávkou léku o ověřeném obsahu. Tady jde o prášek neznámého obsahu, ze kterého si dávku odměřuje člověk sám, a to u látky, která ještě neprošla fází 3.",
+      "en": "The procedure is the same as for other peptides in this class: water down the vial wall, roll between the fingers, do not shake, the solution should be clear.\n\nThe choice of volume determines how easily the dose is measured. For a 10 mg vial, 2 ml of water gives 5 mg/ml, in which even the lowest trial dose spreads across tens of marks.\n\nAnd the difference from registered medicines remains the same as with retatrutide: an approved product would be a pen with a metered dose of a medicine of verified content. Here it is powder of unknown content from which a person measures the dose themselves, for a substance that has not yet completed phase 3."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [
+      {
+        "cs": "Nevolnost",
+        "en": "Nausea"
+      },
+      {
+        "cs": "Zvracení",
+        "en": "Vomiting"
+      },
+      {
+        "cs": "Průjem",
+        "en": "Diarrhoea"
+      },
+      {
+        "cs": "Snížená chuť k jídlu",
+        "en": "Reduced appetite"
+      }
+    ],
+    "common": [
+      {
+        "cs": "Zácpa",
+        "en": "Constipation"
+      },
+      {
+        "cs": "Bolest břicha",
+        "en": "Abdominal pain"
+      },
+      {
+        "cs": "Zvýšení klidové srdeční frekvence",
+        "en": "Increased resting heart rate"
+      },
+      {
+        "cs": "Reakce v místě vpichu",
+        "en": "Injection site reactions"
+      },
+      {
+        "cs": "Únava",
+        "en": "Fatigue"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Žlučové kameny při rychlém hubnutí",
+        "en": "Gallstones during rapid weight loss"
+      },
+      {
+        "cs": "Vypadávání vlasů provázející rychlý úbytek hmotnosti",
+        "en": "Hair shedding accompanying rapid weight loss"
+      }
+    ],
+    "serious": [
+      {
+        "cs": "Odvodnění a poškození ledvin následkem opakovaného zvracení nebo průjmu",
+        "en": "Dehydration and kidney injury from repeated vomiting or diarrhoea"
+      },
+      {
+        "cs": "Zánět slinivky břišní",
+        "en": "Pancreatitis"
+      },
+      {
+        "cs": "Těžká hypoglykemie při současném užívání inzulinu nebo derivátů sulfonylurey",
+        "en": "Severe hypoglycaemia when used with insulin or sulfonylureas"
+      }
+    ],
+    "frequencyDataSource": "clinical_trials",
+    "onsetTiming": {
+      "cs": "Trávicí potíže se objevují nejčastěji v prvních dnech po zvýšení dávky a při setrvání na stejné dávce obvykle slábnou. U survodutidu byly ve studiích výraznější než u léků působících jen na GLP-1.",
+      "en": "Digestive problems appear most often in the first days after a dose increase and usually ease when the dose is held. With survodutide they were more pronounced in the trials than with drugs acting on GLP-1 alone."
+    },
+    "reversibility": {
+      "cs": "Trávicí obtíže po vysazení odezní, ale pomalu, protože se látka z těla ztrácí týdny. Následky odvodnění nebo zánětu slinivky vratné být nemusí.",
+      "en": "Digestive symptoms resolve after stopping, but slowly, because the substance takes weeks to clear. Consequences of dehydration or pancreatitis may not be reversible."
+    },
+    "note": {
+      "cs": "Frekvence pocházejí ze studií fáze 2, tedy z několika set účastníků. To stačí na zachycení běžných účinků, ne na ty, které se objeví u jednoho z tisíce.\n\nU survodutidu je namístě zdůraznit trávicí potíže. Ve studiích byly nejčastějším důvodem ukončení účasti a výraznější než u látek působících jen na GLP-1. Glukagonová složka je zesiluje.\n\nA druhá věc, kterou glukagonová složka přináší, je zvýšení klidové srdeční frekvence. U schváleného léku by to byla položka ke sledování; u látky podávané bez dohledu je to údaj, který si nikdo neměří.",
+      "en": "The frequencies come from phase 2 trials, a few hundred participants. That suffices to capture common effects, not those occurring in one in a thousand.\n\nWith survodutide the digestive problems deserve emphasis. In the trials they were the most common reason for dropping out and more pronounced than with substances acting on GLP-1 alone. The glucagon component amplifies them.\n\nAnd the second thing the glucagon component brings is a rise in resting heart rate. With an approved drug that would be an item for monitoring; with a substance given unsupervised it is a figure nobody measures."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Prodělaný zánět slinivky břišní",
+        "en": "History of pancreatitis"
+      },
+      {
+        "cs": "Dědičný nádorový syndrom postihující štítnou žlázu nebo medulární karcinom štítné žlázy v rodině",
+        "en": "Hereditary tumour syndrome affecting the thyroid or medullary thyroid carcinoma in the family"
+      },
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Cukrovka 1. typu",
+        "en": "Type 1 diabetes"
+      },
+      {
+        "cs": "Poruchy příjmu potravy v anamnéze",
+        "en": "History of an eating disorder"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Onemocnění žlučníku",
+        "en": "Gallbladder disease"
+      },
+      {
+        "cs": "Poruchy srdečního rytmu nebo klidově zvýšená tepová frekvence",
+        "en": "Heart rhythm disorders or an already elevated resting heart rate"
+      },
+      {
+        "cs": "Pokročilé onemocnění ledvin",
+        "en": "Advanced kidney disease"
+      },
+      {
+        "cs": "Nízká výchozí tělesná hmotnost",
+        "en": "Low baseline body weight"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Lidé s poruchou srdečního rytmu",
+          "en": "People with a heart rhythm disorder"
+        },
+        "concern": {
+          "cs": "Glukagonová složka zvyšuje klidovou srdeční frekvenci a ve studiích to bylo pozorováno. U člověka, jehož srdce už pracuje nepravidelně nebo rychle, je to zásah, který se bez sledování nedá posoudit.",
+          "en": "The glucagon component raises resting heart rate and this was observed in the trials. In someone whose heart already beats irregularly or fast, that is an intervention that cannot be judged without monitoring."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Kontraindikováno. Cílený úbytek hmotnosti a snížený příjem živin jsou v těhotenství škodlivé. Vzhledem k dlouhému poločasu je namístě látku vysadit několik týdnů před plánovaným otěhotněním.",
+          "en": "Contraindicated. Deliberate weight loss and reduced nutrient intake are harmful in pregnancy. Given the long half-life, stopping several weeks before a planned pregnancy is appropriate."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé s normální tělesnou hmotností",
+          "en": "People of normal body weight"
+        },
+        "concern": {
+          "cs": "Studie probíhaly u lidí s obezitou. Účinek této velikosti u člověka, který nemá co ubrat, znamená ztrátu svalové hmoty a nedostatečný příjem živin.",
+          "en": "The trials were run in people with obesity. An effect of this magnitude in someone with nothing to lose means muscle loss and inadequate nutrient intake."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé s onemocněním jater",
+          "en": "People with liver disease"
+        },
+        "concern": {
+          "cs": "Právě u téhle skupiny má látka nejsilnější data, ale ta pocházejí ze studie s pravidelným sledováním a s vyšetřením jater před léčbou i po ní. Onemocnění jater se posuzuje odběry a zobrazením, ne pocitem, a to je důvod, proč tahle diagnóza patří k lékaři.",
+          "en": "This is the group where the substance has its strongest data, but those come from a trial with regular monitoring and liver assessment before and after treatment. Liver disease is judged by blood tests and imaging, not by how one feels, which is why this diagnosis belongs with a doctor."
+        },
+        "severity": "caution"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Inzulin a deriváty sulfonylurey",
+        "description": {
+          "cs": "Kombinace výrazně zvyšuje riziko hypoglykemie. Ve studiích se dávky těchto léků při zahájení snižovaly.",
+          "en": "The combination markedly raises the risk of hypoglycaemia. In trials the doses of these medicines were reduced at initiation."
+        },
+        "severity": "high",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Léky s úzkým terapeutickým rozmezím podávané ústy",
+        "description": {
+          "cs": "Zpomalené vyprazdňování žaludku mění rychlost vstřebávání. U hormonů štítné žlázy nebo léků proti srážení krve to může znamenat rozdíl.",
+          "en": "Delayed stomach emptying changes absorption rate. For thyroid hormones or anticoagulants that can make a difference."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Alkohol",
+        "description": {
+          "cs": "Zhoršuje trávicí potíže a zvyšuje riziko zánětu slinivky. U látky zkoumané pro onemocnění jater je to obzvlášť nevhodná kombinace.",
+          "en": "It worsens digestive problems and raises the risk of pancreatitis. For a substance studied in liver disease that is a particularly unsuitable combination."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Trvalá silná bolest v nadbřišku vystřelující do zad",
+        "en": "Persistent severe upper abdominal pain radiating to the back"
+      },
+      {
+        "cs": "Zvracení, které nedovolí pít, nebo výrazně snížené močení",
+        "en": "Vomiting that prevents drinking, or markedly reduced urination"
+      },
+      {
+        "cs": "Bušení srdce nebo klidová tepová frekvence trvale nad obvyklou hodnotou",
+        "en": "Palpitations or a resting heart rate persistently above the usual value"
+      },
+      {
+        "cs": "Zežloutnutí očního bělma nebo silná bolest pod pravým žeberním obloukem",
+        "en": "Yellowing of the whites of the eyes or severe pain under the right rib cage"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Klidová tepová frekvence, protože ji glukagonová složka zvyšuje",
+        "en": "Resting heart rate, since the glucagon component raises it"
+      },
+      {
+        "cs": "Jaterní testy, pokud je látka brána kvůli játrům, protože jinak není podle čeho posoudit účinek",
+        "en": "Liver tests, if the substance is taken for the liver, since otherwise there is nothing to judge the effect by"
+      },
+      {
+        "cs": "Ledvinné funkce, zejména po epizodě zvracení nebo průjmu",
+        "en": "Kidney function, especially after an episode of vomiting or diarrhoea"
+      },
+      {
+        "cs": "Rychlost úbytku hmotnosti a příjem bílkovin",
+        "en": "The rate of weight loss and protein intake"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "retatrutid",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Obě látky působí na receptor pro GLP-1 i na glukagonový receptor. Retatrutid k tomu přidává třetí signál, ale ty dva společné jsou v obou molekulách plně obsazené.\n\nSoučasné podávání tedy nepřidává nový mechanismus, jen zdvojuje ten stávající. Přibývá při tom všechno, co je na téhle skupině nepříjemné: nevolnost, zvracení, riziko odvodnění a zvýšení srdeční frekvence z glukagonové složky, kterou mají obě.",
+        "en": "Both substances act on the GLP-1 receptor and the glucagon receptor. Retatrutide adds a third signal, but the two shared ones are fully occupied in both molecules.\n\nGiving them together therefore adds no new mechanism, only doubles the existing one. Everything unpleasant about this class increases: nausea, vomiting, dehydration risk, and the heart rate rise from the glucagon component both share."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Sečtené trávicí potíže až po odvodnění a poškození ledvin",
+          "en": "Additive digestive problems up to dehydration and kidney injury"
+        },
+        {
+          "cs": "Zdvojená glukagonová složka, tedy výraznější zvýšení srdeční frekvence",
+          "en": "A doubled glucagon component, hence a greater rise in heart rate"
+        },
+        {
+          "cs": "Rychlejší úbytek hmotnosti, než tělo stíhá bez ztráty svalové hmoty",
+          "en": "Weight loss faster than the body can sustain without losing muscle"
+        }
+      ]
+    },
+    {
+      "partnerId": "semaglutid",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Semaglutid působí na receptor pro GLP-1, který survodutid obsazuje také. Přidáním semaglutidu se stimuluje stejná dráha dvakrát.\n\nDůvod, proč se kombinace objevuje, je obvykle přechod z jedné látky na druhou. U obou je ale poločas v řádu dnů, takže překryv trvá týdny, ne dny.",
+        "en": "Semaglutide acts on the GLP-1 receptor, which survodutide also occupies. Adding semaglutide stimulates the same pathway twice.\n\nThe reason the combination appears is usually a switch from one substance to the other. But both have half-lives measured in days, so the overlap lasts weeks, not days."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Nevolnost a zvracení nad rámec toho, co by způsobila kterákoli látka sama",
+          "en": "Nausea and vomiting beyond what either substance would cause alone"
+        },
+        {
+          "cs": "Překryv při přechodu trvá týdny, ne dny",
+          "en": "The overlap when switching lasts weeks, not days"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "investigational",
+    "detail": {
+      "cs": "Zkoumaná látka ve fázi klinického hodnocení. Není registrovaná v žádné zemi, nelze ji legálně předepsat ani prodávat k humánnímu použití.\n\nProgram studií fáze 3 běží a zahrnuje i sledování srdečně-cévních výsledků.",
+      "en": "An investigational substance in clinical evaluation. It is registered in no country and cannot legally be prescribed or sold for human use.\n\nA phase 3 programme is running and includes cardiovascular outcome monitoring."
+    },
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaný léčivý přípravek s touto účinnou látkou. Prodej k humánnímu použití je nelegální.\n\nPro člověka, který řeší obezitu nebo ztukovatění jater, stojí za zmínku, že registrované léky téže skupiny jsou dnes dostupné na předpis a u obou diagnóz mají doložený přínos.",
+      "en": "No medicinal product with this active substance is registered in Czechia or the European Union. Sale for human use is illegal.\n\nFor someone dealing with obesity or fatty liver disease it is worth noting that registered drugs of the same class are available on prescription today and have documented benefit in both diagnoses."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 245,
+    "glyph": "metabolic"
+  },
+  "sources": [
+    {
+      "title": "Survodutide in metabolic dysfunction-associated steatohepatitis — phase 2 trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=survodutide+steatohepatitis+phase+2",
+      "type": "pubmed"
+    },
+    {
+      "title": "Survodutide for weight management — phase 2 trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=survodutide+obesity+phase+2+weight",
+      "type": "pubmed"
+    },
+    {
+      "title": "Probíhající studie fáze 3 se survodutidem",
+      "url": "https://clinicaltrials.gov/search?intr=survodutide",
+      "type": "clinicaltrials"
+    },
+    {
+      "title": "Přehled publikací k survodutidu na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=survodutide",
+      "type": "pubmed"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

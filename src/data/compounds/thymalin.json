@@ -1,0 +1,565 @@
+{
+  "id": "thymalin",
+  "name": "Thymalin",
+  "aliases": [
+    "Timalin",
+    "Тималин",
+    "peptidový výtažek z brzlíku"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "natural_peptide",
+  "classNote": {
+    "cs": "Není to jedna látka, ale směs. Vyrábí se rozkladem brzlíku telat a obsahuje směs krátkých peptidů, jejíž přesné složení se popsat nedá.\n\nJe to stejný typ přípravku jako cerebrolysin: výtažek ze zvířecí tkáně, ne definovaná molekula. Proto se zde neuvádí sekvence ani molekulová hmotnost.\n\nStojí za rozlišení od thymosinu alfa-1, který je v tomhle katalogu také. Ten je jedna přesně určená molekula o 28 aminokyselinách. Thymalin je směs, ve které se thymosin alfa-1 může vyskytovat mezi mnoha dalšími peptidy.",
+    "en": "It is not one substance but a mixture. It is made by breaking down calf thymus and contains a mix of short peptides whose exact composition cannot be described.\n\nIt is the same type of product as cerebrolysin: an extract from animal tissue, not a defined molecule. Hence no sequence or molecular weight is given here.\n\nIt is worth distinguishing from thymosin alpha-1, also in this catalogue. That is a single precisely defined molecule of 28 amino acids. Thymalin is a mixture in which thymosin alpha-1 may occur among many other peptides."
+  },
+  "categories": [
+    "immune",
+    "longevity"
+  ],
+  "primaryCategory": "immune",
+  "history": {
+    "discoveredYear": 1973,
+    "discoveredBy": "Vladimir Chavinson a Vjačeslav Morozov",
+    "originalPurpose": {
+      "cs": "Vznikl v Sovětském svazu ve vojenském lékařském výzkumu. Hledal se způsob, jak posílit obranyschopnost u lidí vystavených záření a zátěži, a myšlenka zněla, že výtažek z brzlíku dodá tělu látky, které řídí zrání obranných buněk.\n\nZ toho výzkumu později vyrostl celý obor takzvaných peptidových bioregulátorů, který se v Rusku rozvíjí dodnes a v západní medicíně prakticky neexistuje.",
+      "en": "It arose in Soviet military medical research. A way was sought to strengthen the defences of people exposed to radiation and strain, and the idea was that a thymus extract would supply the body with the substances governing the maturation of defensive cells.\n\nFrom that research grew the whole field of so-called peptide bioregulators, which continues to develop in Russia and barely exists in Western medicine."
+    },
+    "milestones": [
+      {
+        "year": 1982,
+        "event": {
+          "cs": "Registrován v Sovětském svazu jako lék posilující obranyschopnost. Používal se u infekcí, po ozáření a u stavů s oslabenou imunitou.",
+          "en": "Registered in the Soviet Union as a medicine to strengthen defences. It was used in infections, after irradiation and in states of weakened immunity."
+        }
+      },
+      {
+        "year": 1990,
+        "event": {
+          "cs": "Vzniká představa, že podobné výtažky z jiných orgánů mohou působit právě na ten orgán, ze kterého pocházejí. Objevují se přípravky z epifýzy, z mozkové kůry, z prostaty a z cév.",
+          "en": "The idea arises that similar extracts from other organs act specifically on the organ they came from. Products from the pineal gland, cerebral cortex, prostate and blood vessels appear."
+        }
+      },
+      {
+        "year": 2003,
+        "event": {
+          "cs": "Publikováno dlouhodobé sledování starších lidí, kterým se přípravky podávaly opakovaně po několik let. Autoři popsali nižší úmrtnost v léčené skupině. Šlo o desítky účastníků a studii provedlo totéž pracoviště, které přípravky vyvinulo.",
+          "en": "A long-term follow-up of elderly people given the products repeatedly over several years was published. The authors described lower mortality in the treated group. It involved dozens of participants and was conducted by the same institute that developed the products."
+        }
+      },
+      {
+        "year": 2021,
+        "event": {
+          "cs": "Přípravek se zkoušel u covidu-19. Studie opět pocházela z téhož okruhu pracovišť a nezávislé potvrzení nepřinesla.",
+          "en": "The product was tested in COVID-19. The study again came from the same circle of institutes and brought no independent confirmation."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "V Rusku registrovaný lék s desetiletími používání. Mimo Rusko a několik sousedních zemí není schválen nikde a v západní odborné literatuře se objevuje jen okrajově.\n\nNa šedém trhu se prodává jako prostředek proti stárnutí, obvykle spolu s dalšími přípravky téhož okruhu. Argument o dlouhověkosti pochází z prací jednoho pracoviště, které je zároveň vyvinulo.",
+      "en": "In Russia a registered medicine with decades of use. Outside Russia and a few neighbouring countries it is approved nowhere and appears only marginally in Western scientific literature.\n\nOn the grey market it is sold as an anti-ageing agent, usually alongside other products from the same circle. The longevity argument comes from the work of a single institute, which also developed them."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeSource": "unknown",
+    "halfLifeNote": {
+      "cs": "U směsi peptidů nemá poločas smysl jako jedno číslo a nikdo ho neměřil. Přesné složení směsi navíc není známo.\n\nPodstatnější je otázka, na kterou také není odpověď: co se s podanými peptidy stane. Krátké peptidy se v krvi rozkládají během minut na aminokyseliny. Aby působily na buňky, musely by se k nim dostat celé.\n\nTeorie, kterou k tomu autoři nabízejí, tvrdí, že krátké peptidy se dostávají až do buněčného jádra a tam se váží na DNA. Je to odvážné tvrzení a mimo okruh, ze kterého pochází, nebylo potvrzeno.\n\nPodává se nitrosvalově, v sériích několika dnů, které se po měsících opakují.",
+      "en": "For a mixture of peptides a half-life makes no sense as a single figure and nobody has measured it. The exact composition of the mixture is also unknown.\n\nA question that likewise has no answer matters more: what happens to the peptides given. Short peptides break down in the blood within minutes into amino acids. To act on cells they would have to reach them intact.\n\nThe theory the authors offer holds that short peptides reach the cell nucleus and bind DNA there. It is a bold claim and has not been confirmed outside the circle it comes from.\n\nIt is given intramuscularly, in series of several days repeated after months."
+    },
+    "oralBioavailability": {
+      "cs": "Ústy se registrovaný přípravek nepodává. Na trhu se objevují kapsle s obdobnými výtažky, u nichž je průchod trávicím traktem ještě spornější než u injekce.",
+      "en": "The registered product is not given by mouth. Capsules with similar extracts appear on the market, where passage through the digestive tract is even more doubtful than with an injection."
+    },
+    "metabolism": {
+      "cs": "Peptidy ve směsi se rozkládají na aminokyseliny jako běžná bílkovina.",
+      "en": "The peptides in the mixture are broken down into amino acids like ordinary protein."
+    }
+  },
+  "evidence": {
+    "grade": "C",
+    "summary": {
+      "cs": "U thymalinu je nejdůležitější informace ta, odkud jeho literatura pochází, a je to stejná situace jako u semaxu a selanku, jen výraznější.\n\nCo existuje: desítky publikací, včetně několika v mezinárodních databázích. Popisují posílení imunity, zlepšení stavu u infekcí a v jednom dlouhodobém sledování i nižší úmrtnost u starších lidí.\n\nČeho je na tom málo: prakticky všechny práce pocházejí z jednoho petrohradského pracoviště, které přípravky zároveň vyvinulo. Studie jsou malé, obvykle desítky účastníků. Řada z nich vyšla jen rusky a jejich metodika není podle mezinárodních pravidel dohledatelná.\n\nNezávislé pracoviště mimo tenhle okruh zjištění nepotvrdilo. Ne že by je vyvrátilo, prostě se o to nikdo nepokusil.\n\nA je tu ještě jedna vrstva. Přípravek je směs, jejíž složení není přesně definované. I kdyby výsledky platily, nebylo by jasné, která složka za ně může, a jestli je jiná šarže obsahuje ve stejném poměru.\n\nHodnocení „C\" tedy odpovídá tomu, že humánní data existují, ale jsou to malá pozorování z jednoho zdroje.",
+      "en": "The most important information about thymalin is where its literature comes from, and it is the same situation as with semax and selank, only more pronounced.\n\nWhat exists: dozens of publications, some in international databases. They describe strengthened immunity, improvement in infections, and in one long-term follow-up lower mortality in elderly people.\n\nWhat is thin about it: practically all the work comes from a single St Petersburg institute that also developed the products. The studies are small, usually dozens of participants. Many appeared only in Russian and their methodology is not traceable by international standards.\n\nNo independent institute outside that circle has confirmed the findings. Not that it refuted them; nobody attempted it.\n\nAnd there is one further layer. The product is a mixture whose composition is not precisely defined. Even if the results held, it would be unclear which component is responsible, and whether another batch contains it in the same proportion.\n\nThe grade \"C\" therefore reflects that human data exist but are small observations from a single source."
+    },
+    "humanTrialCount": 15,
+    "largestHumanTrialN": 79,
+    "findings": [
+      {
+        "claim": {
+          "cs": "V dlouhodobém sledování starších lidí, kterým se přípravky z téhle skupiny podávaly opakovaně po několik let, byla popsána nižší úmrtnost než v kontrolní skupině.",
+          "en": "In a long-term follow-up of elderly people given products from this group repeatedly over several years, lower mortality than in a control group was described."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "participantCount": 79,
+        "outcome": "positive",
+        "citation": "Dlouhodobé sledování peptidových bioregulátorů u starších osob, petrohradské pracoviště."
+      },
+      {
+        "claim": {
+          "cs": "U pacientů s infekcemi a s oslabenou imunitou popsaly ruské práce zlepšení ukazatelů imunitní odpovědi.",
+          "en": "In patients with infections and weakened immunity, Russian papers described improvement in immune response measures."
+        },
+        "species": "human",
+        "studyType": "open_label",
+        "outcome": "positive",
+        "citation": "Ruské klinické práce k thymalinu u infekčních onemocnění."
+      },
+      {
+        "claim": {
+          "cs": "V buněčných kulturách ovlivňují krátké peptidy z téhle skupiny aktivitu genů a dělení buněk.",
+          "en": "In cell cultures, short peptides from this group influence gene activity and cell division."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "positive",
+        "citation": "Experimentální práce k působení krátkých peptidů na buněčné kultury."
+      },
+      {
+        "claim": {
+          "cs": "Nezávislé potvrzení mimo okruh pracovišť, ze kterých přípravky pocházejí, nebylo publikováno.",
+          "en": "No independent confirmation outside the circle of institutes the products come from has been published."
+        },
+        "species": "in_vitro",
+        "studyType": "review",
+        "outcome": "negative",
+        "citation": "Rešerše mezinárodní literatury k peptidovým bioregulátorům."
+      }
+    ],
+    "replicationStatus": "single_group_only"
+  },
+  "risk": {
+    "tier": "R2",
+    "reasons": [
+      {
+        "cs": "V Rusku se používá jako registrovaný lék přes čtyřicet let a závažné bezpečnostní problémy se neobjevily. To je informace, kterou nelze přehlížet.",
+        "en": "In Russia it has been used as a registered medicine for over forty years and no serious safety problems have emerged. That is information not to be dismissed."
+      },
+      {
+        "cs": "Sběr hlášení nežádoucích účinků v tomhle prostředí ale neprobíhal podle mezinárodních pravidel. Absence hlášení a absence problémů nejsou totéž.",
+        "en": "But adverse effect reporting in that setting did not follow international rules. An absence of reports and an absence of problems are not the same thing."
+      },
+      {
+        "cs": "Jde o výtažek ze zvířecí tkáně, takže hrozí alergická reakce. U přípravků biologického původu je to riziko, které u syntetických peptidů nehrozí.",
+        "en": "It is an extract from animal tissue, so an allergic reaction is possible. With products of biological origin that is a risk synthetic peptides do not carry."
+      },
+      {
+        "cs": "Přesné složení směsi není definované a mezi šaržemi se může lišit. U registrovaného přípravku to řeší výrobní kontrola; u nabídek ze šedého trhu neřeší nikdo nic.",
+        "en": "The exact composition of the mixture is undefined and may vary between batches. For the registered product manufacturing controls address this; for grey-market offerings nothing is addressed by anyone."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Alergická reakce, u přípravků ze zvířecí tkáně možná i závažná",
+        "en": "Allergic reaction, potentially severe with products from animal tissue"
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Přípravky ze zvířecí tkáně nesou obecné riziko přenosu původců onemocnění. U registrovaného přípravku to řeší kontrola výroby, u přípravku z neznámého zdroje neřeší nic. Historickou připomínkou je růstový hormon z lidských dárců.",
+        "en": "Products from animal tissue carry a general risk of transmitting disease agents. For a registered product this is addressed by manufacturing controls; for a product from an unknown source, by nothing. Growth hormone from human donors is the historical reminder."
+      },
+      {
+        "cs": "Opakované podávání cizorodé směsi bílkovin může vést k přecitlivělosti, která se projeví až při dalším podání.",
+        "en": "Repeated administration of a foreign protein mixture can produce sensitisation that manifests only on a subsequent dose."
+      },
+      {
+        "cs": "Posílení imunitní odpovědi je u člověka s autoimunitním onemocněním zásah opačným směrem, než jaký je potřeba. U přípravku, jehož složení není definované, se to nedá ani odhadnout.",
+        "en": "Strengthening the immune response in someone with an autoimmune disease is an intervention in the wrong direction. With a product whose composition is undefined, it cannot even be estimated."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Brzlík je orgán, ve kterém dozrávají T-lymfocyty, tedy buňky rozpoznávající infikované a poškozené buňky. S věkem brzlík zaniká a jeho funkce slábne. To je nesporné a je to východisko celého přípravku.\n\nMyšlenka zní, že výtažek z brzlíku obsahuje látky, kterými brzlík zrání řídí, a že jejich dodáním se funkce podpoří. Je to stejná úvaha, jaká vedla ke vzniku cerebrolysinu, a pochází z doby, kdy se takhle uvažovalo běžně.\n\nAutoři k tomu později přidali teorii, která jde dál. Tvrdí, že krátké peptidy pronikají až do buněčného jádra, váží se na určité úseky DNA a tím řídí, které geny se čtou. Kdyby to platilo, vysvětlovalo by to, proč by měl výtažek z jednoho orgánu působit právě na ten orgán.\n\nTa teorie je ale mimo okruh, ze kterého pochází, nepotvrzená, a naráží na běžnou znalost: krátké peptidy se v krvi rozkládají během minut a do buněčného jádra se běžně nedostávají.\n\nSrovnání s thymosinem alfa-1 je poučné. Ten je jedna určená molekula, jejíž působení na zrání T-lymfocytů je popsané, a je registrovaný ve třech desítkách zemí. Thymalin je směs, ve které může být mimo jiné, a jeho registrace nikdy neopustila jeden region.",
+    "en": "The thymus is the organ where T lymphocytes mature, the cells that recognise infected and damaged cells. With age the thymus involutes and its function wanes. That is undisputed and is the starting point for the whole product.\n\nThe idea is that a thymus extract contains the substances by which the thymus governs that maturation, and that supplying them supports the function. It is the same reasoning that produced cerebrolysin, and it comes from a time when such reasoning was routine.\n\nThe authors later added a theory that goes further. They hold that short peptides penetrate to the cell nucleus, bind particular stretches of DNA and thereby govern which genes are read. If that held, it would explain why an extract from one organ should act on that organ.\n\nBut that theory is unconfirmed outside the circle it comes from, and it runs against ordinary knowledge: short peptides break down in the blood within minutes and do not normally reach the cell nucleus.\n\nA comparison with thymosin alpha-1 is instructive. That is a single defined molecule whose action on T lymphocyte maturation is described, and it is registered in some thirty countries. Thymalin is a mixture that may contain it among other things, and its registration never left one region."
+  },
+  "mechanismSimple": {
+    "cs": "Výtažek z telecího brzlíku, tedy orgánu, kde dozrávají obranné buňky. Má jejich zrání podpořit dodáním látek, které to v těle řídí. Přesné složení směsi ale není známo a všechny studie pocházejí z jednoho ruského pracoviště, které přípravek zároveň vyvinulo.",
+    "en": "An extract from calf thymus, the organ where defensive cells mature. It is meant to support that maturation by supplying the substances that govern it in the body. But the mixture's exact composition is unknown and all the studies come from a single Russian institute that also developed the product."
+  },
+  "claimedUses": [
+    {
+      "cs": "Posílení imunity",
+      "en": "Strengthening immunity"
+    },
+    {
+      "cs": "Zpomalení stárnutí a prodloužení života",
+      "en": "Slowing ageing and extending life"
+    },
+    {
+      "cs": "Zotavení po infekcích a po ozáření",
+      "en": "Recovery after infections and after irradiation"
+    },
+    {
+      "cs": "Obnovení funkce brzlíku ve stáří",
+      "en": "Restoring thymus function in old age"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Zlepšení ukazatelů imunitní odpovědi v ruských klinických pracích",
+      "en": "Improved immune response measures in Russian clinical papers"
+    },
+    {
+      "cs": "Nižší úmrtnost v jednom dlouhodobém sledování starších osob z pracoviště, které přípravek vyvinulo",
+      "en": "Lower mortality in one long-term follow-up of elderly people, from the institute that developed the product"
+    },
+    {
+      "cs": "Ovlivnění aktivity genů krátkými peptidy v buněčných kulturách",
+      "en": "Influence of short peptides on gene activity in cell cultures"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Studie ukázaly, že peptidové bioregulátory prodlužují život, a je to sledování na patnáct let.",
+        "en": "Studies showed peptide bioregulators extend life, over a fifteen-year follow-up."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "To sledování existuje a je publikované, takže tvrzení není vymyšlené. Čtyři věci ho ale oslabují natolik, že z něj nelze vyvozovat, co se vyvozuje.\n\nZa prvé, velikost. Šlo o desítky účastníků. U studie, která má prokázat vliv na úmrtnost, jsou to řády vedle toho, co by bylo potřeba.\n\nZa druhé, zdroj. Studii provedlo pracoviště, které přípravek vyvinulo, a nikdo mimo tenhle okruh ji nezopakoval.\n\nZa třetí, uspořádání. U sledování, které trvá roky, rozhoduje, jak byly skupiny sestavené a jak se zacházelo s účastníky, kteří vypadli. Tyhle podrobnosti v mezinárodně dostupné podobě nejsou.\n\nA za čtvrté, opatrnost, kterou si zaslouží každé tvrzení o prodloužení života. Je to nejobtížnější věc, jakou lze v medicíně prokázat, a studie, které se o to pokoušejí, zahrnují desítky tisíc lidí a trvají desetiletí.",
+        "en": "That follow-up exists and is published, so the claim is not invented. But four things weaken it enough that what is inferred from it cannot be.\n\nFirst, size. It involved dozens of participants. For a study meant to demonstrate an effect on mortality, that is orders of magnitude short of what would be needed.\n\nSecond, source. The study was conducted by the institute that developed the product, and nobody outside that circle repeated it.\n\nThird, design. In a follow-up lasting years, how the groups were assembled and how dropouts were handled decides everything. Those details are not available internationally.\n\nAnd fourth, the caution any claim of life extension deserves. It is the hardest thing to demonstrate in medicine, and studies attempting it enrol tens of thousands of people and last decades."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Krátké peptidy se váží na DNA a přepínají geny, to je nový princip medicíny.",
+        "en": "Short peptides bind DNA and switch genes, a new principle of medicine."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Tahle teorie je jádrem celého oboru peptidových bioregulátorů a stojí za to ji vzít vážně, protože není nesmyslná. Bílkoviny, které se váží na DNA a řídí čtení genů, skutečně existují; je jich celá třída.\n\nProblém je v tom, co se tvrdí o krátkých peptidech. Aby se peptid o dvou nebo čtyřech aminokyselinách navázal na určitý úsek DNA, musel by nejdřív přežít v krvi, projít buněčnou membránou, dostat se do jádra a tam rozpoznat konkrétní sekvenci. Každý z těch kroků je u tak malé molekuly problematický a všechny dohromady jsou tvrzením, které vyžaduje mimořádně dobrý důkaz.\n\nTakový důkaz nezávisle potvrzen nebyl. Práce, které teorii podporují, pocházejí z okruhu, který ji navrhl.\n\nTo neznamená, že je vyloučená. Znamená to, že se s ní zatím nedá počítat jako s doloženou.",
+        "en": "This theory is the core of the whole peptide bioregulator field and deserves taking seriously, because it is not absurd. Proteins that bind DNA and govern which genes are read really do exist; there is a whole class of them.\n\nThe problem is what is claimed about short peptides. For a peptide of two or four amino acids to bind a particular stretch of DNA, it would first have to survive in the blood, cross the cell membrane, reach the nucleus and recognise a specific sequence there. Each of those steps is problematic for so small a molecule, and all together they make a claim requiring exceptionally good evidence.\n\nNo such evidence has been independently confirmed. The work supporting the theory comes from the circle that proposed it.\n\nThat does not mean it is excluded. It means it cannot yet be treated as documented."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Je to registrovaný lék se čtyřiceti lety používání, takže je prověřený.",
+        "en": "It's a registered medicine with forty years of use, so it's proven."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Čtyřicet let používání je nejsilnější argument pro bezpečnost, jaký u téhle látky existuje, a nedá se odbýt.\n\nCo z toho ale neplyne, je účinnost. Registrace pochází z osmdesátých let a z prostředí, kde byly nároky na doložení účinku podstatně nižší než dnešní evropské nebo americké. Řada přípravků z té doby by dnešním schvalováním neprošla, aniž by byly nebezpečné.\n\nA pak je tu srovnání, které se nabízí samo. Thymosin alfa-1, tedy jedna určená molekula z téže tkáně, prošel řádnými klinickými studiemi a je registrovaný ve třech desítkách zemí. Ani u něj se ale přínos nepodařilo doložit natolik, aby ho schválily agentury s nejpřísnějšími nároky.\n\nU směsi, jejíž složení není definované, je laťka o to vyšší.",
+        "en": "Forty years of use is the strongest safety argument this substance has and cannot be waved away.\n\nWhat does not follow is efficacy. The registration dates from the 1980s and from a setting where the requirements for demonstrating effect were substantially lower than today's European or American ones. Many products of that era would not pass today's approval process without being dangerous.\n\nAnd then there is a comparison that offers itself. Thymosin alpha-1, a single defined molecule from the same tissue, went through proper clinical trials and is registered in some thirty countries. Even for it, benefit could not be documented well enough for the agencies with the strictest requirements.\n\nFor a mixture whose composition is undefined, the bar is that much higher."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "approved_label",
+    "route": [
+      "intramuscular"
+    ],
+    "unit": "mg",
+    "startingDose": "registrační dávkování uvádí 5 až 20 mg denně nitrosvalově",
+    "maintenanceDose": "10 mg denně v sérii pěti až deseti dnů",
+    "maxReported": "30 mg denně u závažnějších stavů",
+    "titrationSchedule": "podává se v sériích, které se po několika měsících opakují",
+    "frequency": "denně po dobu série",
+    "timing": {
+      "cs": "Doložený význam denní doby není. Registrační dokumentace ho neuvádí.",
+      "en": "The time of day has no documented significance. The registration documentation does not mention it."
+    },
+    "notes": {
+      "cs": "Registrované dávkování pochází z ruské dokumentace a týká se konkrétních onemocnění, hlavně stavů s oslabenou imunitou. Podávání jako prostředku proti stárnutí, kvůli kterému se přípravek kupuje na Západě, do registrace nepatří.\n\nJak se to dělá mimo lékárnu: přípravek se dodává jako lyofilizovaný prášek v ampulích a ředí se rozpouštědlem, obvykle fyziologickým roztokem. Podává se nitrosvalově, ne podkožně, což ho odlišuje od většiny peptidů v tomhle katalogu.\n\nDávkování se udává v miligramech celé směsi, ne účinné látky, protože ta není určená. To je zásadní rozdíl proti ostatním položkám: číslo na ampuli říká, kolik prášku tam je, ne kolik čeho.\n\nA poznámka, která je u téhle skupiny přípravků užitečnější než dávkování: pokud je cílem posílit imunitu kvůli opakovaným infekcím, stojí za to nejdřív zjistit proč. Opakované infekce mají příčiny, které se dají vyšetřit, od nedostatku protilátek přes cukrovku po nedostatek vitaminu D.",
+      "en": "The registered dosing comes from Russian documentation and concerns specific diseases, mainly states of weakened immunity. Use as an anti-ageing agent, the reason the product is bought in the West, is not part of the registration.\n\nHow it is done outside a pharmacy: the product comes as lyophilised powder in ampoules and is reconstituted with a solvent, usually saline. It is given intramuscularly, not subcutaneously, which sets it apart from most peptides in this catalogue.\n\nThe dosing is stated in milligrams of the whole mixture, not of an active substance, because none is defined. That is a fundamental difference from other entries: the number on the ampoule says how much powder is there, not how much of what.\n\nAnd a note more useful for this group of products than dosing: if the goal is boosting immunity because of recurrent infections, it is worth first establishing why. Recurrent infections have causes that can be investigated, from antibody deficiency through diabetes to vitamin D deficiency."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "série pěti až deseti dnů",
+    "washout": "obvykle tři až šest měsíců mezi sériemi",
+    "notes": {
+      "cs": "Podávání v krátkých sériích s dlouhými pauzami je součástí registrovaného použití a odpovídá představě, že se přípravek podá a pak se nechá pracovat.\n\nU výtažku ze zvířecí tkáně má pauza ještě jeden důvod, který se obvykle neuvádí: opakované podávání cizorodých bílkovin zvyšuje pravděpodobnost přecitlivělosti.",
+      "en": "Dosing in short series with long breaks is part of the registered use and matches the idea that the product is given and then left to work.\n\nFor an animal tissue extract a break has a further reason usually left unmentioned: repeated administration of foreign proteins raises the likelihood of sensitisation."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      10
+    ],
+    "diluent": "fyziologický roztok nebo rozpouštědlo dodané v balení",
+    "storageLyophilized": {
+      "cs": "Prášek podle pokynů výrobce, obvykle při pokojové teplotě nebo v chladu, chráněný před světlem.",
+      "en": "Powder per the manufacturer's instructions, usually at room temperature or refrigerated, protected from light."
+    },
+    "storageReconstituted": {
+      "cs": "Naředěný roztok se podává bezprostředně. Uchovávat se nemá.",
+      "en": "The reconstituted solution is given immediately. It should not be stored."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Přípravek se ředí fyziologickým roztokem a podává nitrosvalově, obvykle do hýžďového svalu. Nitrosvalové podání je jiná technika než podkožní injekce, kterou se podává většina peptidů v tomhle katalogu: jehla je delší a vpich hlubší.\n\nU téhle položky ale technika není hlavní téma. Podstatné je, co se ředí.\n\nJde o výtažek ze zvířecí tkáně, jehož složení není přesně určené. U registrovaného přípravku ručí za jakost výrobce a výrobní kontrola. U ampule dovezené neznámou cestou neručí nikdo, a protože obsah nelze ověřit ani u pravého přípravku, padělek je nerozeznatelný.\n\nStejná okolnost platí u cerebrolysinu a je to u výtažků obecná vlastnost, ne výhrada k tomuhle konkrétnímu přípravku.",
+      "en": "The product is reconstituted with saline and given intramuscularly, usually into the gluteal muscle. Intramuscular administration is a different technique from the subcutaneous injection most peptides in this catalogue use: the needle is longer and the injection deeper.\n\nWith this entry, though, technique is not the main theme. What matters is what is being reconstituted.\n\nIt is an extract from animal tissue whose composition is not precisely defined. For the registered product the manufacturer and its quality controls vouch for it. For an ampoule imported by an unknown route nobody vouches for anything, and since the contents cannot be verified even in the genuine product, a counterfeit is indistinguishable.\n\nThe same circumstance applies to cerebrolysin and is a general property of extracts rather than an objection to this particular product."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [
+      {
+        "cs": "Bolest a zarudnutí v místě vpichu",
+        "en": "Pain and redness at the injection site"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Alergická reakce projevující se vyrážkou",
+        "en": "Allergic reaction with a rash"
+      },
+      {
+        "cs": "Přechodné zvýšení teploty",
+        "en": "Transient temperature rise"
+      }
+    ],
+    "serious": [
+      {
+        "cs": "Závažná alergická reakce, u přípravků ze zvířecí tkáně možná",
+        "en": "Severe allergic reaction, possible with products from animal tissue"
+      }
+    ],
+    "frequencyDataSource": "postmarketing",
+    "onsetTiming": {
+      "cs": "Reakce v místě vpichu je okamžitá. Alergická reakce se může objevit i při opakovaném podání po předchozím bezproblémovém průběhu.",
+      "en": "The injection site reaction is immediate. An allergic reaction can appear on a repeat dose after previous uneventful use."
+    },
+    "reversibility": {
+      "cs": "Popsané potíže po ukončení podávání odezní.",
+      "en": "The described problems resolve after dosing stops."
+    },
+    "note": {
+      "cs": "Údaje o snášenlivosti pocházejí z ruské praxe, kde je přípravek desítky let registrovaný. Popisuje se jako dobře snášený a hlášení nežádoucích účinků jsou vzácná.\n\nStejně jako u semaxu a selanku ale platí, že systematický sběr hlášení podle mezinárodních pravidel v tomhle prostředí neprobíhal. „Nejsou hlášení\" a „nejsou potíže\" nelze zaměňovat.\n\nU výtažku ze zvířecí tkáně stojí navíc za zdůraznění riziko alergické reakce. Je vyšší než u syntetických peptidů a může se objevit i po předchozím bezproblémovém podání, protože přecitlivělost se vytváří postupně.",
+      "en": "The tolerability data come from Russian practice, where the product has been registered for decades. It is described as well tolerated and adverse effect reports are rare.\n\nAs with semax and selank, though, systematic reporting under international rules did not take place in that setting. \"There are no reports\" and \"there are no problems\" must not be conflated.\n\nWith an animal tissue extract the risk of an allergic reaction also deserves emphasis. It is higher than with synthetic peptides and can appear even after previous uneventful use, because sensitisation builds gradually."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Známá přecitlivělost na přípravek nebo na bílkovinu skotu",
+        "en": "Known hypersensitivity to the product or to bovine protein"
+      },
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Autoimunitní onemocnění",
+        "en": "Autoimmune disease"
+      },
+      {
+        "cs": "Stav po transplantaci orgánu",
+        "en": "State after organ transplantation"
+      },
+      {
+        "cs": "Sklon k alergickým reakcím",
+        "en": "A tendency to allergic reactions"
+      },
+      {
+        "cs": "Nediagnostikované opakované infekce",
+        "en": "Undiagnosed recurrent infections"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Lidé s autoimunitním onemocněním",
+          "en": "People with an autoimmune disease"
+        },
+        "concern": {
+          "cs": "Přípravek má posilovat imunitní odpověď, což je u autoimunitního onemocnění zásah opačným směrem. U směsi, jejíž složení není definované, se navíc nedá odhadnout, na kterou část imunity působí.",
+          "en": "The product is meant to strengthen the immune response, which in autoimmune disease is an intervention in the wrong direction. With a mixture whose composition is undefined, it also cannot be estimated which part of immunity it acts on."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé po transplantaci orgánu",
+          "en": "People after organ transplantation"
+        },
+        "concern": {
+          "cs": "Podávaná léčba má imunitní odpověď tlumit. Přípravek mířící opačným směrem by mohl odhojení podpořit.",
+          "en": "The treatment being given is meant to suppress the immune response. A product aimed in the opposite direction could promote rejection."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé s opakovanými infekcemi bez diagnózy",
+          "en": "People with recurrent infections without a diagnosis"
+        },
+        "concern": {
+          "cs": "Opakované infekce mají příčiny, které se dají vyšetřit: nedostatek protilátek, cukrovka, chronické onemocnění plic, nedostatek vitaminu D. U řady z nich existuje léčba s doloženým účinkem. Posilovat imunitu naslepo znamená odklad.",
+          "en": "Recurrent infections have causes that can be investigated: antibody deficiency, diabetes, chronic lung disease, vitamin D deficiency. For many there is treatment with a documented effect. Boosting immunity blindly means delay."
+        },
+        "severity": "caution"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Data chybí a jde o výtažek ze zvířecí tkáně. Imunitní systém je v těhotenství přirozeně přeladěn a zásah do něj není namístě.",
+          "en": "Data are lacking and it is an extract from animal tissue. The immune system is naturally retuned in pregnancy and interfering with it is not appropriate."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Léky tlumící imunitu",
+        "description": {
+          "cs": "Působí opačným směrem. U pacienta léčeného pro autoimunitní onemocnění nebo po transplantaci by přípravek mohl jít proti smyslu léčby.",
+          "en": "They act in opposite directions. In a patient treated for autoimmune disease or after a transplant, the product could work against the purpose of treatment."
+        },
+        "severity": "high",
+        "evidenceBasis": "theoretical"
+      },
+      {
+        "with": "Ostatní přípravky z téže skupiny bioregulátorů",
+        "description": {
+          "cs": "Prodávají se často jako sada a podávají se současně. Protože je u každého složení nedefinované, výsledná kombinace je zcela neurčitá.",
+          "en": "They are often sold as a set and given together. Since each has an undefined composition, the resulting combination is entirely indeterminate."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Vyrážka, otok obličeje nebo dušnost po podání",
+        "en": "Rash, facial swelling or breathlessness after dosing"
+      },
+      {
+        "cs": "Horečka nebo zhoršení celkového stavu",
+        "en": "Fever or a general deterioration"
+      },
+      {
+        "cs": "Nový otok a bolest kloubů",
+        "en": "New joint swelling and pain"
+      },
+      {
+        "cs": "Zhoršující se zánět v místě vpichu",
+        "en": "Worsening inflammation at the injection site"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Krevní obraz s rozpočtem bílých krvinek, pokud je důvod sledovat imunitu",
+        "en": "Blood count with white cell differential, if there is reason to monitor immunity"
+      },
+      {
+        "cs": "Vyšetření příčiny opakovaných infekcí u lékaře",
+        "en": "Medical investigation of the cause of recurrent infections"
+      },
+      {
+        "cs": "Reakce po podání, zejména při opakovaných sériích",
+        "en": "Reactions after dosing, especially with repeated series"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "epitalon",
+      "relationship": "community_practice",
+      "rationale": {
+        "cs": "Obvyklá dvojice v rámci téhle skupiny přípravků. Oba pocházejí z téhož pracoviště a z téže myšlenky: výtažek z brzlíku má posílit imunitu, přípravek z epifýzy má srovnat vnitřní hodiny.\n\nProdávají se často jako sada s odůvodněním, že se doplňují. Studie kombinace ale neexistuje ani v ruské literatuře a u obou platí totéž: data pocházejí z jednoho okruhu pracovišť a nezávislé potvrzení chybí.\n\nSpojení dvou přípravků, u nichž je složení nedefinované a účinek nepotvrzený, znamená, že se nedá zjistit vůbec nic.",
+        "en": "A usual pairing within this group of products. Both come from the same institute and the same idea: a thymus extract to strengthen immunity, a pineal product to reset the internal clock.\n\nThey are often sold as a set on the grounds that they complement each other. But no study of the combination exists even in the Russian literature, and the same holds for both: the data come from one circle of institutes and independent confirmation is lacking.\n\nCombining two products whose composition is undefined and whose effect is unconfirmed means nothing at all can be established."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Součet dvou přípravků s nedefinovaným složením",
+          "en": "The sum of two products with undefined composition"
+        },
+        {
+          "cs": "Vyšší pravděpodobnost přecitlivělosti při opakovaném podávání cizorodých bílkovin",
+          "en": "Higher likelihood of sensitisation with repeated administration of foreign proteins"
+        },
+        {
+          "cs": "Při potížích nelze určit, který z přípravků je způsobil",
+          "en": "If problems arise, it is impossible to tell which product caused them"
+        }
+      ]
+    },
+    {
+      "partnerId": "thymosin-alpha-1",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Obojí pochází z brzlíku a míří na totéž: podpořit zrání obranných buněk. Rozdíl je v tom, že thymosin alfa-1 je jedna určená molekula s klinickými studiemi a registrací ve třech desítkách zemí, zatímco thymalin je směs.\n\nPodávat obojí tedy neznamená spojit dva mechanismy, ale přidat neurčitou směs k látce, která je určená. Pokud se něco stane, nebude jasné, co za to může.",
+        "en": "Both come from the thymus and aim at the same thing: supporting the maturation of defensive cells. The difference is that thymosin alpha-1 is a single defined molecule with clinical trials and registration in some thirty countries, while thymalin is a mixture.\n\nGiving both therefore does not join two mechanisms but adds an indeterminate mixture to a defined substance. If something happens, what caused it will be unclear."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Zdvojený zásah do téže části imunity bez přidaného mechanismu",
+          "en": "A doubled intervention in the same part of immunity with no added mechanism"
+        },
+        {
+          "cs": "Vyšší riziko alergické reakce z opakovaného podávání cizorodých bílkovin",
+          "en": "Higher risk of allergic reaction from repeated administration of foreign proteins"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "approved_drug",
+    "detail": {
+      "cs": "Registrovaný léčivý přípravek v Rusku a v několika zemích bývalého Sovětského svazu, s indikací u stavů s oslabenou imunitou. Mimo tenhle okruh schválen není nikde.\n\nRegistrace pochází z osmdesátých let a z prostředí s jinými nároky na doložení účinnosti, než jaké platí dnes v Evropské unii nebo ve Spojených státech.",
+      "en": "A registered medicine in Russia and several former Soviet countries, indicated for states of weakened immunity. Outside that circle it is approved nowhere.\n\nThe registration dates from the 1980s and from a setting with different requirements for demonstrating efficacy than those in force today in the European Union or the United States."
+    },
+    "approvedIndications": [
+      {
+        "cs": "Stavy s oslabenou imunitou a zotavení po infekcích",
+        "en": "States of weakened immunity and recovery after infections"
+      },
+      {
+        "cs": "Podpůrná léčba po ozáření a po chemoterapii",
+        "en": "Supportive treatment after irradiation and chemotherapy"
+      }
+    ],
+    "approvedIn": [
+      "RU"
+    ],
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii registrovaný přípravek s thymalinem není a k humánnímu použití se prodávat nesmí.\n\nNabídky pocházejí z dovozu ruského přípravku nebo z prodeje prášku označeného jako chemikálie pro výzkum. U výtažku ze zvířecí tkáně je dovoz neznámou cestou obzvlášť nevhodný, protože jakost a původ nelze ověřit.",
+      "en": "No product containing thymalin is registered in Czechia or the European Union and it may not be sold for human use.\n\nOfferings come from importing the Russian product or from selling powder labelled as a research chemical. For an animal tissue extract, importing by an unknown route is especially inadvisable, because quality and origin cannot be verified."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 120,
+    "glyph": "immune"
+  },
+  "sources": [
+    {
+      "title": "Peptide geroprotector from the pituitary gland inhibits rapid aging of elderly people — 15-year follow-up",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22451889/",
+      "type": "pubmed"
+    },
+    {
+      "title": "Peptide bioregulators as geroprotectors — clinical studies results",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24003726/",
+      "type": "pubmed"
+    },
+    {
+      "title": "35-year experience in research of peptide regulation of aging",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19827673/",
+      "type": "review"
+    },
+    {
+      "title": "Přehled publikací k thymalinu na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=thymalin",
+      "type": "pubmed"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

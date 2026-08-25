@@ -1,0 +1,503 @@
+{
+  "id": "bpc-157-tb-500",
+  "name": "BPC-157 s TB-500 (směs)",
+  "aliases": [
+    "BPC+TB",
+    "wolverine stack",
+    "healing blend",
+    "regenerační směs"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "synthetic_peptide_analog",
+  "classNote": {
+    "cs": "Není to samostatná látka, ale dvě látky v jedné vialce. Obsahuje BPC-157 a TB-500, obvykle ve stejném množství, obojí lyofilizované společně.\n\nTenhle záznam existuje proto, že se směs prodává jako by šlo o jeden přípravek, a to má důsledky, které u samostatných látek nenastávají. Podrobnosti o obou složkách jsou v jejich vlastních záznamech; tady jde o to, co přináší jejich spojení do jedné vialky.\n\nZ toho také plyne, proč se zde neuvádí sekvence ani molekulová hmotnost: u směsi dvou různých molekul nedávají smysl.",
+    "en": "This is not a separate substance but two substances in one vial. It contains BPC-157 and TB-500, usually in equal amounts, both lyophilised together.\n\nThis entry exists because the blend is sold as though it were a single product, and that has consequences the individual substances do not have. Details of both components are in their own entries; here the subject is what joining them in one vial brings.\n\nHence also why no sequence or molecular weight is given: for a mixture of two different molecules they make no sense."
+  },
+  "categories": [
+    "repair",
+    "muscle"
+  ],
+  "primaryCategory": "repair",
+  "history": {
+    "discoveredYear": 2015,
+    "discoveredBy": "prodejci peptidů",
+    "originalPurpose": {
+      "cs": "Směs nevznikla ve výzkumu, ale v obchodě. Obě látky se používaly na hojení a obě se prodávaly ve stejných obchodech, takže bylo přirozené nabídnout je pohromadě.\n\nOdůvodnění vzniklo až potom: každá prý působí jinou cestou, takže se doplňují. Ta úvaha není nesmyslná, ale nikdo ji neověřoval, protože nevznikla jako hypotéza k otestování, nýbrž jako popis produktu.",
+      "en": "The blend arose not in research but in commerce. Both substances were used for healing and both were sold in the same shops, so offering them together was natural.\n\nThe rationale came afterwards: each supposedly acts by a different route, so they complement each other. That reasoning is not absurd, but nobody tested it, because it arose not as a hypothesis to test but as a product description."
+    },
+    "milestones": [
+      {
+        "year": 2015,
+        "event": {
+          "cs": "Objevují se první hotové směsi obou látek v jedné vialce, prodávané pod souhrnnými názvy jako regenerační směs.",
+          "en": "The first ready-made blends of both substances in one vial appear, sold under collective names such as healing blend."
+        }
+      },
+      {
+        "year": 2018,
+        "event": {
+          "cs": "Směs se stává nejprodávanějším přípravkem v celé oblasti regeneračních peptidů, hlavně mezi sportovci a lidmi po zranění.",
+          "en": "The blend becomes the best-selling product in the whole regenerative peptide field, mainly among athletes and people recovering from injury."
+        }
+      },
+      {
+        "year": 2023,
+        "event": {
+          "cs": "Americká léková agentura zařadila obě složky mezi látky, které nesmí sloužit k přípravě individuálně míchaných léků. Na nabídku hotových směsí to nemělo vliv.",
+          "en": "The US drug agency placed both components among substances that may not be used in compounded medicines. It had no effect on the availability of ready-made blends."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Směs není a nikdy nebyla předmětem výzkumu. Neexistuje o ní žádná studie, ani zvířecí.\n\nObě složky samostatně mají výzkum, který je popsán v jejich záznamech, ale spojení do jedné vialky je záležitostí obchodu, ne vědy.",
+      "en": "The blend is not and never was a subject of research. No study of it exists, not even an animal one.\n\nBoth components individually have research, described in their own entries, but joining them in one vial is a matter of commerce, not science."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeSource": "unknown",
+    "halfLifeNote": {
+      "cs": "U směsi dvou látek nedává poločas smysl jako jedno číslo, protože každá složka se chová jinak. A ani u jedné z nich není poločas u lidí změřen.\n\nZ toho ale plyne praktický problém, který je pro tenhle přípravek zásadní a v nabídkách se neuvádí.\n\nObě látky se v komunitní praxi dávkují jinak. U BPC-157 se uvádí podávání denně, u TB-500 dvakrát týdně v zaváděcí fázi a pak řidčeji. Důvodem je předpokládaný rozdíl v délce působení.\n\nVe směsi to sladit nelze. Kdo ji podává denně kvůli první složce, dostává druhou několikanásobně častěji, než jak se běžně podává. Kdo ji podává dvakrát týdně kvůli druhé, dostává první výrazně řidčeji.\n\nAť si člověk vybere cokoli, jedna ze složek je mimo obvyklé schéma. Vialka to za něj nevyřeší.",
+      "en": "For a mixture of two substances a half-life makes no sense as a single figure, because each component behaves differently. And for neither is the half-life measured in humans.\n\nFrom this follows a practical problem fundamental to this product and absent from the listings.\n\nThe two substances are dosed differently in community practice. BPC-157 is given daily; TB-500 twice weekly in a loading phase and then less often. The reason is a presumed difference in duration of action.\n\nIn a blend that cannot be reconciled. Someone dosing daily for the first component receives the second several times more often than it is usually given. Someone dosing twice weekly for the second receives the first far less often.\n\nWhichever a person chooses, one of the components falls outside its usual scheme. The vial does not solve that for them."
+    },
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje ani jedna složka v podobě, ve které se směs prodává. Podrobnosti k perorálním formám BPC-157 jsou v jeho vlastním záznamu.",
+      "en": "Neither component works by mouth in the form the blend is sold in. Details on oral forms of BPC-157 are in its own entry."
+    },
+    "metabolism": {
+      "cs": "Obě složky se rozkládají peptidázami, každá vlastním tempem. Podrobnosti jsou v záznamech jednotlivých látek.",
+      "en": "Both components are broken down by peptidases, each at its own rate. Details are in the individual entries."
+    }
+  },
+  "evidence": {
+    "grade": "E",
+    "summary": {
+      "cs": "Pro tuhle směs neexistuje jediná studie. Ani humánní, ani zvířecí, ani v buněčné kultuře.\n\nTo není totéž jako říct, že o složkách nic nevíme. BPC-157 má rozsáhlá zvířecí data a TB-500 také; oboje je popsáno v jejich vlastních záznamech a ani u jednoho nejsou humánní studie injekčního podávání.\n\nCo ale chybí úplně, je jakýkoli doklad, že spojení obou látek přináší něco navíc. Odůvodnění, že se doplňují, je úvaha z mechanismů: jedna látka má působit na cévy a šlachové buňky, druhá na přesun buněk do místa poranění. Mechanismy si opravdu neodporují a částečně se překrývají.\n\nÚvaha ale není doklad. Aby se dalo říct, že kombinace funguje lépe než jedna složka, musel by to někdo porovnat. To se nestalo ani u zvířat.\n\nA je tu ještě jedna věc, kterou stojí za to říct nahlas: to, že se přípravek dobře prodává, o jeho účinku nevypovídá nic.",
+      "en": "Not a single study of this blend exists. Not human, not animal, not in cell culture.\n\nThat is not the same as saying nothing is known about the components. BPC-157 has extensive animal data and so does TB-500; both are described in their own entries, and neither has human studies of injected use.\n\nWhat is missing entirely is any evidence that joining the two brings something extra. The rationale that they complement each other is mechanistic reasoning: one substance is said to act on blood vessels and tendon cells, the other on moving cells to the injury site. The mechanisms genuinely do not conflict and partly overlap.\n\nBut reasoning is not evidence. To say the combination works better than one component alone, somebody would have to compare them. That has not happened even in animals.\n\nAnd one thing is worth saying out loud: that a product sells well says nothing about its effect."
+    },
+    "humanTrialCount": 0,
+    "findings": [
+      {
+        "claim": {
+          "cs": "Pro kombinaci obou látek nebyla publikována žádná studie, ani u zvířat.",
+          "en": "No study of the combination of both substances has been published, not even in animals."
+        },
+        "species": "in_vitro",
+        "studyType": "review",
+        "outcome": "negative",
+        "citation": "Rešerše publikované literatury ke kombinaci BPC-157 a TB-500."
+      },
+      {
+        "claim": {
+          "cs": "Obě látky podporují v laboratorních a zvířecích podmínkách tvorbu nových cév; jejich účinky se v tomhle ohledu překrývají, nikoli doplňují.",
+          "en": "Both substances promote new blood vessel formation in laboratory and animal conditions; in that respect their effects overlap rather than complement."
+        },
+        "species": "in_vitro",
+        "studyType": "review",
+        "outcome": "mixed",
+        "citation": "Přehledové práce k mechanismům obou látek."
+      }
+    ],
+    "replicationStatus": "not_replicated"
+  },
+  "risk": {
+    "tier": "R3",
+    "reasons": [
+      {
+        "cs": "Pro injekční podávání ani jedné ze složek neexistují u lidí bezpečnostní data. Pro jejich kombinaci tím spíš.",
+        "en": "For injected use of either component there are no human safety data. All the more so for their combination."
+      },
+      {
+        "cs": "Obě látky podporují tvorbu nových cév. Teoretická obava u člověka s nepoznaným nádorem se tedy nezmírňuje, ale zdvojuje.",
+        "en": "Both substances promote new blood vessel growth. The theoretical concern in someone with an undetected tumour is therefore doubled rather than eased."
+      },
+      {
+        "cs": "Ve směsi nelze rozlišit, která složka za případný účinek nebo potíž může. Kdyby se objevila nežádoucí reakce, nedá se zjistit, na co je člověk citlivý.",
+        "en": "In a blend it is impossible to tell which component is responsible for any effect or problem. If an adverse reaction appeared, it could not be established what the person reacts to."
+      },
+      {
+        "cs": "Poměr obou látek je daný výrobcem a nedá se upravit. Dávka jedné složky je vázaná na dávku druhé, i když se běžně podávají jinak často.",
+        "en": "The ratio of the two substances is set by the manufacturer and cannot be adjusted. The dose of one component is tied to the dose of the other, even though they are usually given at different frequencies."
+      },
+      {
+        "cs": "Obsah vialky nelze ověřit ani u jedné složky. U směsi se ta nejistota znásobuje, protože nelze zjistit ani poměr.",
+        "en": "The vial's contents cannot be verified for either component. In a blend that uncertainty multiplies, because even the ratio cannot be established."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "U lidí nejsou příhody zaznamenány, protože podávání ani jedné složky nikdo systematicky nesleduje",
+        "en": "No events in humans are recorded, because nobody systematically monitors use of either component"
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Zdvojená podpora tvorby cév je hlavní obava. U obou látek jde o součást mechanismu a u člověka s nepoznaným nádorem je to riziko, které se sčítá.",
+        "en": "Doubled promotion of vessel formation is the main concern. In both substances it is part of the mechanism, and in someone with an undetected tumour that risk adds up."
+      },
+      {
+        "cs": "Nemožnost rozlišit složky znamená, že při alergické reakci nebo jiné potíži nelze zjistit příčinu. U dalšího nákupu se pak člověk vyhýbá oběma látkám, nebo naopak ani jedné.",
+        "en": "The impossibility of telling the components apart means that with an allergic reaction or other problem the cause cannot be established. At the next purchase a person then avoids both substances, or neither."
+      },
+      {
+        "cs": "Úleva od bolesti bez doložené opravy tkáně může vést k dřívějšímu zatížení poraněného místa. U směsi prodávané právě na hojení je to riziko, které stojí za zmínku.",
+        "en": "Pain relief without documented tissue repair can lead to loading an injured site sooner. For a blend sold precisely for healing, that risk is worth mentioning."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Směs nemá vlastní mechanismus. Má dva, každý od jedné složky, a oba jsou popsané v jejich vlastních záznamech.\n\nStručně: BPC-157 má podle zvířecích prací podporovat tvorbu cév a působit na buňky šlach a vaziva. TB-500 má napodobovat signál, kterým tělo svolává buňky do místa poranění.\n\nOdůvodnění směsi zní, že první látka opravuje a druhá přivádí ty, kdo opravují. Na papíře to dává smysl a mechanismy si neodporují.\n\nJenže při bližším pohledu se ukáže, že se částečně překrývají. Obě látky podporují tvorbu nových cév. To je z hlediska hojení užitečné, ale z hlediska bezpečnosti to znamená, že se táž obava sčítá.\n\nA je tu ještě rozdíl v čase, který se v nabídkách nezmiňuje. Obě látky se v komunitní praxi podávají v jiném rytmu, protože se u nich předpokládá jiná délka působení. Ve společné vialce se ten rozdíl smaže, aniž by ho někdo vyřešil.\n\nJinými slovy: spojení do jedné vialky nevzniklo proto, že by se mechanismy sladily, ale proto, že se obě látky prodávají na totéž.",
+    "en": "The blend has no mechanism of its own. It has two, one from each component, and both are described in their own entries.\n\nBriefly: according to animal work, BPC-157 promotes vessel formation and acts on tendon and connective tissue cells. TB-500 mimics the signal by which the body calls cells to the site of injury.\n\nThe rationale for the blend is that the first substance repairs and the second brings in those who repair. On paper it makes sense and the mechanisms do not conflict.\n\nBut on closer inspection they partly overlap. Both substances promote new vessel formation. That is useful for healing, but from a safety standpoint it means the same concern adds up.\n\nAnd there is a difference in timing that listings do not mention. The two substances are given in different rhythms in community practice, because different durations of action are assumed for them. In a shared vial that difference is erased rather than resolved.\n\nIn other words: joining them in one vial arose not because the mechanisms aligned but because both substances are sold for the same thing."
+  },
+  "mechanismSimple": {
+    "cs": "Dvě látky v jedné vialce, obě prodávané na hojení. Odůvodnění zní, že se doplňují: jedna opravuje, druhá přivádí buňky do místa poranění. Studie kombinace ale neexistuje žádná a obě látky se navíc běžně podávají v jiném rytmu, což ve společné vialce sladit nejde.",
+    "en": "Two substances in one vial, both sold for healing. The rationale is that they complement each other: one repairs, the other brings cells to the injury site. But no study of the combination exists, and the two are usually given in different rhythms, which a shared vial cannot reconcile."
+  },
+  "claimedUses": [
+    {
+      "cs": "Hojení natržených šlach, vazů a svalů",
+      "en": "Healing of torn tendons, ligaments and muscles"
+    },
+    {
+      "cs": "Zmírnění bolesti kloubů",
+      "en": "Reducing joint pain"
+    },
+    {
+      "cs": "Rychlejší zotavení po zátěži a po operaci",
+      "en": "Faster recovery after exertion and after surgery"
+    },
+    {
+      "cs": "Střevní potíže",
+      "en": "Gut problems"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Pro kombinaci nebyl doložen žádný účinek, protože nebyla zkoumána",
+      "en": "No effect has been documented for the combination, because it has not been studied"
+    },
+    {
+      "cs": "Účinky jednotlivých složek u zvířat jsou popsány v jejich vlastních záznamech",
+      "en": "The effects of the individual components in animals are described in their own entries"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Ty dvě látky se doplňují, proto se prodávají spolu.",
+        "en": "The two substances complement each other, which is why they're sold together."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Pořadí je obrácené. Prodávají se spolu, a proto se říká, že se doplňují.\n\nSměs nevznikla z výzkumu, ale z nabídky. Obě látky se používaly na totéž a prodávaly se ve stejných obchodech, takže je bylo přirozené spojit. Odůvodnění vzniklo až potom.\n\nTo neznamená, že je nesprávné. Mechanismy si opravdu neodporují a úvaha o doplňování je hodnověrná. Znamená to, že nikdy nebyla otestována, protože nevznikla jako hypotéza.\n\nAby se dalo říct, že kombinace funguje lépe, musel by někdo porovnat kombinaci proti jedné složce a proti druhé. To se nestalo ani u zvířat, kde by to bylo levné a snadné.",
+        "en": "The order is reversed. They are sold together, and therefore they are said to complement each other.\n\nThe blend arose not from research but from a product range. Both substances were used for the same thing and sold in the same shops, so combining them was natural. The rationale came afterwards.\n\nThat does not make it wrong. The mechanisms genuinely do not conflict and the complementarity reasoning is plausible. It means it was never tested, because it did not arise as a hypothesis.\n\nTo say the combination works better, somebody would have to compare the combination against one component and against the other. That has not happened even in animals, where it would be cheap and easy."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Je to výhodnější, koupím dvě látky v jedné vialce.",
+        "en": "It's better value, two substances in one vial."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Cenově to obvykle výhodnější je a je to hlavní důvod, proč se směsi kupují.\n\nCo se za tu úsporu platí, jsou tři věci.\n\nZa prvé, poměr. Ve směsi je daný a nedá se změnit. Obě látky se přitom podávají v jiném rytmu, takže jedna z nich bude vždycky mimo obvyklé schéma.\n\nZa druhé, rozlišení. Pokud se objeví účinek nebo potíž, nedá se zjistit, která složka za to může. U samostatných vialek se to dá vyzkoušet, u směsi ne.\n\nZa třetí, ověření. U samostatné látky se dá aspoň u některých poznat, jestli něco dělá; u směsi se nedá poznat ani to, v jakém poměru je namíchaná.\n\nJinými slovy: úspora je skutečná, ale platí se za ni informací.",
+        "en": "In price terms it usually is better value, and that is the main reason blends are bought.\n\nThree things are paid for that saving.\n\nFirst, the ratio. In a blend it is fixed and cannot be changed. Yet the two substances are given in different rhythms, so one of them will always fall outside its usual scheme.\n\nSecond, discrimination. If an effect or a problem appears, which component is responsible cannot be established. With separate vials that can be tested; with a blend it cannot.\n\nThird, verification. With a single substance one can at least sometimes tell whether it does anything; with a blend not even the ratio it was mixed in can be established.\n\nIn other words: the saving is real, but it is paid for in information."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Používají to sportovci a profesionální týmy, tak to musí fungovat.",
+        "en": "Athletes and professional teams use it, so it must work."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Rozšířenost mezi sportovci není doklad účinnosti a v tomhle prostředí je to obzvlášť špatné vodítko.\n\nDůvod je v tom, jak se úspěch posuzuje. Zranění se hojí i samo a většina těch, na která se směs bere, se během čtyř až šesti týdnů zlepší bez ohledu na to, co se s nimi dělá. Kúra a přirozený průběh hojení tedy končí zhruba ve stejnou dobu.\n\nK tomu sportovec obvykle zároveň rehabilituje, upravuje zátěž a odpočívá. Přisoudit zlepšení injekci je pak snadné a nikdo to nezpochybní.\n\nA nakonec: obě složky jsou na seznamu zakázaných látek a jsou detekovatelné. Pro sportovce pod dopingovou kontrolou je to riziko sankce bez ohledu na to, jestli látky fungují.",
+        "en": "Prevalence among athletes is not evidence of efficacy and in this setting it is an especially poor guide.\n\nThe reason lies in how success is judged. Injuries heal on their own, and most of those the blend is taken for improve within four to six weeks regardless of what is done. The course and the natural course of healing therefore end at about the same time.\n\nOn top of that, an athlete is usually rehabilitating, adjusting load and resting at the same time. Attributing the improvement to an injection is then easy and nobody will question it.\n\nAnd finally: both components are on the prohibited list and are detectable. For an athlete under anti-doping testing that is a risk of sanction regardless of whether the substances work."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "community_practice",
+    "route": [
+      "subcutaneous",
+      "intramuscular"
+    ],
+    "unit": "mcg",
+    "startingDose": "komunitní praxe uvádí dávky odpovídající zhruba 250 až 500 mcg každé složky",
+    "maintenanceDose": "denně nebo obden po dobu kúry, obvykle čtyři až šest týdnů",
+    "maxReported": "1 mg každé složky denně v anekdotických zprávách",
+    "frequency": "denně nebo obden, podle toho, které složce chce člověk vyhovět",
+    "timing": {
+      "cs": "Doložený význam denní doby není. Komunitní praxe volí podání večer nebo po tréninku.",
+      "en": "The time of day has no documented significance. Community practice favours evening or post-training dosing."
+    },
+    "notes": {
+      "cs": "Uvedená čísla pocházejí z komunitní praxe a vycházejí z dávkování obou látek samostatně. Pro směs samotnou neexistuje žádné doporučení, protože nebyla zkoumána.\n\nA právě tady je jádro praktického problému. Obě látky se běžně podávají v jiném rytmu: u BPC-157 se uvádí denní podávání, u TB-500 dvakrát týdně v zaváděcí fázi a pak řidčeji.\n\nVe směsi to sladit nelze. Buď se podává denně, a pak druhá složka přichází několikanásobně častěji, než jak se běžně podává, nebo dvakrát týdně, a pak první složka přichází výrazně řidčeji. Třetí možnost není.\n\nPřepočet: vialka označená 5 mg plus 5 mg naředěná 2 ml bakteriostatické vody dá 2,5 mg/ml od každé složky, tedy 25 mcg od každé na jeden dílek inzulinové stříkačky U-100. Dávka 250 mcg každé složky je pak 10 dílků.\n\nA poznámka, která je u směsi užitečnější než dávkování: pokud si člověk chce vyzkoušet, jestli mu některá z látek pomáhá, samostatné vialky to umožní a směs ne. Rozdíl v ceně bývá menší než hodnota té informace.",
+      "en": "The figures above come from community practice and derive from dosing the two substances separately. For the blend itself there is no recommendation, because it has not been studied.\n\nAnd here lies the core of the practical problem. The two substances are usually given in different rhythms: BPC-157 daily, TB-500 twice weekly in a loading phase and then less often.\n\nIn a blend that cannot be reconciled. Either it is given daily, and the second component then arrives several times more often than usual, or twice weekly, and the first component arrives far less often. There is no third option.\n\nConversion: a vial labelled 5 mg plus 5 mg reconstituted with 2 ml of bacteriostatic water gives 2.5 mg/ml of each component, i.e. 25 mcg of each per mark on a U-100 insulin syringe. A 250 mcg dose of each component is then 10 marks.\n\nAnd a note more useful with a blend than dosing: if someone wants to test whether either substance helps them, separate vials allow it and a blend does not. The price difference is usually smaller than the value of that information."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "komunitní praxe uvádí čtyři až šest týdnů",
+    "washout": "několik týdnů mezi kúrami",
+    "notes": {
+      "cs": "Schémata kúr pocházejí z komunitní praxe u obou látek samostatně a na směs se přenášejí bez úprav.\n\nU směsi platí stejná nepohodlná okolnost, která je popsaná u TB-500: většina poranění, na která se bere, se během čtyř až šesti týdnů zlepší i bez zásahu. Kúra a přirozené hojení tedy končí zhruba ve stejnou dobu, což je pro posouzení účinku nejhorší možná situace.\n\nA u směsi je to horší ještě o stupeň: i kdyby se zlepšení dalo připsat přípravku, nedá se zjistit, která z jeho složek za to může.",
+      "en": "Course schemes come from community practice for the two substances separately and are carried over to the blend unchanged.\n\nThe same inconvenient circumstance described under TB-500 applies here: most injuries it is taken for improve within four to six weeks anyway. The course and natural healing therefore end at about the same time, the worst possible situation for judging an effect.\n\nAnd with a blend it is a degree worse: even if an improvement could be attributed to the product, which of its components is responsible cannot be established."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      10,
+      20
+    ],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce, chráněný před světlem. Vzhledem k tomu, že vialka obsahuje dvě látky, platí přísnější z požadavků obou.",
+      "en": "Powder in the refrigerator, protected from light. Since the vial contains two substances, the stricter of the two requirements applies."
+    },
+    "storageReconstituted": {
+      "cs": "Naředěný roztok v chladničce, chráněný před světlem. Údaje o stabilitě nejsou publikované ani pro jednu složku, natož pro jejich směs.",
+      "en": "The reconstituted solution refrigerated, protected from light. No stability data are published for either component, let alone for their mixture."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Postup je stejný jako u jednotlivých peptidů: voda po stěně vialky, převalovat mezi prsty, netřepat.\n\nU směsi je ale jedna okolnost navíc, kterou stojí za to znát. Označení na vialce, například pět plus pět miligramů, znamená deklarované množství každé složky. Ověřit se nedá ani celkové množství, ani poměr.\n\nU samostatných vialek platí, že se nedá poznat, co je uvnitř. U směsi se k tomu přidává, že se nedá poznat ani kolik čeho, a to i kdyby uvnitř bylo obojí.\n\nTo má praktický důsledek: pokud se objeví reakce v místě vpichu nebo jiná potíž, nedá se vyzkoušet, na kterou složku člověk reaguje. U samostatných vialek stačí jednu vynechat.",
+      "en": "The procedure is the same as for individual peptides: water down the vial wall, roll between the fingers, do not shake.\n\nBut a blend has one additional circumstance worth knowing. A label such as five plus five milligrams states the declared amount of each component. Neither the total amount nor the ratio can be verified.\n\nWith separate vials, what is inside cannot be told. With a blend, how much of what cannot be told either, even if both are in there.\n\nThat has a practical consequence: if an injection site reaction or another problem appears, it cannot be tested which component the person reacts to. With separate vials it is enough to leave one out."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [],
+    "uncommon": [],
+    "serious": [],
+    "frequencyDataSource": "none",
+    "onsetTiming": {
+      "cs": "Anekdotické zprávy zmiňují reakci v místě vpichu a únavu v prvních dnech. Nic z toho není ověřeno a u směsi nelze určit, ze které složky by to pocházelo.",
+      "en": "Anecdotal reports mention injection site reactions and fatigue in the first days. None of this is verified, and with a blend it cannot be determined which component it would come from."
+    },
+    "note": {
+      "cs": "Pro tuhle směs u lidí neexistuje žádný zdroj frekvencí nežádoucích účinků, stejně jako pro obě její složky samostatně.\n\nPrázdné sloupce tedy neznamenají, že přípravek nežádoucí účinky nemá. Znamenají, že je nikdo nesledoval.\n\nU směsi je ale jedna okolnost navíc. I kdyby někdo nežádoucí účinky sledoval, nedokázal by je přiřadit ke složce. Údaj by tedy platil pro směs jako celek a nedal by se použít pro nic jiného.\n\nJe to praktická nevýhoda, která přesahuje tenhle přípravek: jakmile se dvě neprozkoumané látky spojí, znemožní se tím i to málo, co by se o nich dalo zjistit.",
+      "en": "For this blend in humans there is no source of adverse effect frequencies, just as for either of its components separately.\n\nThe empty columns therefore do not mean the product has no adverse effects. They mean nobody monitored them.\n\nBut a blend has one additional circumstance. Even if somebody did monitor adverse effects, they could not attribute them to a component. The figure would apply to the blend as a whole and could not be used for anything else.\n\nIt is a practical drawback extending beyond this product: once two unstudied substances are joined, even the little that could be learned about them becomes impossible."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Aktivní nádorové onemocnění",
+        "en": "Active malignancy"
+      },
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Nádor v anamnéze",
+        "en": "History of cancer"
+      },
+      {
+        "cs": "Onemocnění sítnice spojené s novotvorbou cév",
+        "en": "Retinal disease involving new vessel formation"
+      },
+      {
+        "cs": "Sportovní zátěž pod dopingovou kontrolou",
+        "en": "Competitive sport under anti-doping testing"
+      },
+      {
+        "cs": "Nediagnostikované poranění, u kterého nebyl určen rozsah",
+        "en": "An undiagnosed injury whose extent has not been established"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Onkologická anamnéza",
+          "en": "History of cancer"
+        },
+        "concern": {
+          "cs": "Obě složky podporují tvorbu nových cév a přesun buněk. Teoretická obava se u směsi nezmírňuje, ale sčítá ze dvou stran.",
+          "en": "Both components promote new vessel growth and cell migration. In a blend the theoretical concern is not eased but adds up from two directions."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Registrovaní sportovci",
+          "en": "Registered athletes"
+        },
+        "concern": {
+          "cs": "Obě složky jsou na seznamu zakázaných látek a jsou detekovatelné. Pozitivní nález vede k sankci bez ohledu na to, jestli látky měly nějaký účinek.",
+          "en": "Both components are on the prohibited list and are detectable. A positive finding leads to sanction regardless of whether the substances had any effect."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé s poraněním, u kterého nebyl určen rozsah",
+          "en": "People with an injury whose extent has not been established"
+        },
+        "concern": {
+          "cs": "U natržené šlachy nebo vazu rozhoduje o dalším postupu rozsah poškození, který se určí vyšetřením. Část poranění vyžaduje operaci nebo znehybnění a čas v tom hraje roli. Úleva od bolesti bez určení rozsahu může vést k dřívějšímu zatížení, než tkáň snese.",
+          "en": "With a torn tendon or ligament, what determines the next step is the extent of the damage, established by examination. Some injuries require surgery or immobilisation and time matters. Pain relief without establishing the extent can lead to loading the tissue sooner than it can bear."
+        },
+        "severity": "caution"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Žádná data ani pro jednu složku. Obě zasahují do růstu cév a přesunu buněk, tedy do dějů, na kterých vývoj plodu stojí.",
+          "en": "No data for either component. Both interfere with vessel growth and cell migration, processes on which fetal development depends."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Léky proti novotvorbě cév používané v onkologii a oftalmologii",
+        "description": {
+          "cs": "Obě složky působí opačným směrem než tato léčba. Souběžné podávání by mohlo snižovat její účinek.",
+          "en": "Both components act in the opposite direction to that treatment. Concurrent use could reduce its effect."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "theoretical"
+      },
+      {
+        "with": "Další peptidy podporující hojení",
+        "description": {
+          "cs": "Směs už dvě takové látky obsahuje. Přidání třetí zvyšuje počet neznámých, aniž by přidalo cokoli doloženého.",
+          "en": "The blend already contains two such substances. Adding a third raises the number of unknowns without adding anything documented."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Otok, zarudnutí a bolest v místě vpichu, které se zhoršují",
+        "en": "Swelling, redness and pain at the injection site that are worsening"
+      },
+      {
+        "cs": "Vyrážka nebo otok obličeje po podání",
+        "en": "Rash or facial swelling after dosing"
+      },
+      {
+        "cs": "Nové nebo rychle rostoucí bulky kdekoli na těle",
+        "en": "New or rapidly growing lumps anywhere on the body"
+      },
+      {
+        "cs": "Zhoršení poranění při zátěži, kterou dřív snášelo",
+        "en": "Worsening of the injury under a load it previously tolerated"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Objektivní stav poranění, tedy rozsah pohybu a zátěž, kterou místo snese, místo pocitu úlevy",
+        "en": "The objective state of the injury, that is range of motion and the load the site tolerates, rather than a feeling of relief"
+      },
+      {
+        "cs": "Místo vpichu, kvůli riziku zánětu",
+        "en": "The injection site, for the risk of infection"
+      },
+      {
+        "cs": "Preventivní prohlídky odpovídající věku, vzhledem ke zdvojené podpoře tvorby cév",
+        "en": "Age-appropriate preventive screening, given the doubled promotion of vessel formation"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "bpc-157",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Směs už BPC-157 obsahuje. Přidávat ho zvlášť znamená zvyšovat dávku jedné složky nad to, co je ve vialce, a ztrácet i tu poslední jistotu o tom, kolik čeho člověk dostává.\n\nPokud je cílem podávat BPC-157 v jiném množství nebo v jiném rytmu, než umožňuje směs, je to důvod koupit obě látky zvlášť, ne kombinovat směs s jednou z jejích složek.",
+        "en": "The blend already contains BPC-157. Adding it separately means raising the dose of one component beyond what is in the vial, and losing even the last certainty about how much of what a person receives.\n\nIf the goal is to give BPC-157 in a different amount or rhythm than the blend allows, that is a reason to buy the two substances separately, not to combine the blend with one of its own components."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Celkové množství jedné složky se stává neznámým",
+          "en": "The total amount of one component becomes unknown"
+        },
+        {
+          "cs": "Zdvojené náklady za tutéž látku",
+          "en": "Doubled cost for the same substance"
+        }
+      ]
+    },
+    {
+      "partnerId": "ghk-cu",
+      "relationship": "theoretical_synergy",
+      "rationale": {
+        "cs": "Doplnění směsi o třetí regenerační látku je v komunitní praxi běžné a odůvodnění zní, že GHK-Cu navazuje na hojení v pozdější fázi, při přestavbě mezibuněčné hmoty.\n\nÚvaha je z mechanismů hodnověrná, ale studie neexistuje u žádné z těch tří látek v kombinaci, ani u dvojic.\n\nA přibývá tím další věc: všechny tři podporují tvorbu nových cév, takže se táž teoretická obava sčítá potřetí. GHK-Cu navíc přináší měď, což je zátěž, kterou zbylé dvě látky nemají.",
+        "en": "Adding a third regenerative substance to the blend is common in community practice, with the rationale that GHK-Cu takes over at a later stage of healing, during matrix remodelling.\n\nThe reasoning is mechanistically plausible, but no study exists of any of these three in combination, nor of the pairs.\n\nAnd something else is added: all three promote new vessel formation, so the same theoretical concern adds up a third time. GHK-Cu also brings copper, a burden the other two do not carry."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Trojnásobná podpora tvorby nových cév",
+          "en": "Threefold promotion of new vessel growth"
+        },
+        {
+          "cs": "Přidaná zátěž mědí, kterou zbylé dvě látky nenesou",
+          "en": "Added copper load, which the other two substances do not carry"
+        },
+        {
+          "cs": "Při potížích nelze určit, která ze tří látek je způsobila",
+          "en": "If problems arise, it is impossible to tell which of the three substances caused them"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "not_for_human_use",
+    "detail": {
+      "cs": "Směs není registrovaná nikde a ani nemůže být, protože nejde o definovaný léčivý přípravek. Obě její složky jsou americkou lékovou agenturou zařazeny mezi látky, které se nesmí použít ani k individuální přípravě léku v lékárně.\n\nProdává se s označením „pouze pro výzkumné účely\".",
+      "en": "The blend is registered nowhere and cannot be, because it is not a defined medicinal product. Both its components are placed by the US drug agency among substances that may not be used even for pharmacy compounding.\n\nIt is sold labelled \"for research use only\"."
+    },
+    "wadaProhibited": true,
+    "wadaCategory": "S2 — peptidové hormony, růstové faktory a příbuzné látky (obě složky, zakázáno stále)",
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaná a k humánnímu použití se prodávat nesmí. Totéž platí pro obě její složky samostatně.\n\nPro sportovce pod dopingovou kontrolou platí zákaz stále, tedy i mimo soutěž, a obě složky jsou detekovatelné.",
+      "en": "It is registered neither in Czechia nor in the European Union and may not be sold for human use. The same applies to both components separately.\n\nFor athletes under anti-doping testing the ban applies at all times, including out of competition, and both components are detectable."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 64,
+    "glyph": "repair"
+  },
+  "sources": [
+    {
+      "title": "Přehled publikací k BPC-157 na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=BPC-157",
+      "type": "pubmed"
+    },
+    {
+      "title": "Přehled publikací k thymosinu beta-4 na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=thymosin+beta-4",
+      "type": "pubmed"
+    },
+    {
+      "title": "FDA — látky vyloučené z magistraliter přípravy (kategorie 2)",
+      "url": "https://www.fda.gov/drugs/human-drug-compounding/bulk-drug-substances-nominated-use-compounding-under-section-503a-federal-food-drug-and-cosmetic-act",
+      "type": "regulatory"
+    },
+    {
+      "title": "WADA — seznam zakázaných látek",
+      "url": "https://www.wada-ama.org/en/prohibited-list",
+      "type": "regulatory"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

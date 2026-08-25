@@ -1,0 +1,596 @@
+{
+  "id": "ghrp-2",
+  "name": "GHRP-2",
+  "aliases": [
+    "pralmorelin",
+    "KP-102",
+    "growth hormone releasing peptide 2"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "synthetic_peptide_analog",
+  "classNote": {
+    "cs": "Syntetický hexapeptid ze stejné rodiny jako GHRP-6, ipamorelin a hexarelin. Obsahuje nepřirozené aminokyseliny, proto se zde neuvádí jednopísmenná sekvence.\n\nZ celé téhle skupiny je jediný, který se stal registrovaným lékem. V Japonsku se používá jako diagnostický test funkce podvěsku mozkového, ne jako léčba.",
+    "en": "A synthetic hexapeptide from the same family as GHRP-6, ipamorelin and hexarelin. It contains non-natural amino acids, so no single-letter sequence is given here.\n\nOf this whole class it is the only one to become a registered medicine. In Japan it is used as a diagnostic test of pituitary function, not as a treatment."
+  },
+  "aminoAcidCount": 6,
+  "molecularWeight": 818,
+  "categories": [
+    "gh_axis"
+  ],
+  "primaryCategory": "gh_axis",
+  "history": {
+    "discoveredYear": 1991,
+    "discoveredBy": "Cyril Bowers a kolegové",
+    "originalPurpose": {
+      "cs": "Vznikl jako pokračovatel GHRP-6 s cílem odstranit to, co z prvního peptidu téhle skupiny udělalo nepoužitelný lék: prudkou chuť k jídlu a výrazné zvýšení stresového hormonu.\n\nPodařilo se to jen zčásti, a právě proto je GHRP-2 v tomhle katalogu zajímavý. Ukazuje mezistupeň mezi špinavým GHRP-6 a čistým ipamorelinem.",
+      "en": "It arose as a successor to GHRP-6, aiming to remove what made the first peptide of this class an unusable drug: fierce appetite and a marked rise in stress hormone.\n\nThat succeeded only partly, and that is precisely what makes GHRP-2 interesting in this catalogue. It shows the intermediate step between the dirty GHRP-6 and the clean ipamorelin."
+    },
+    "milestones": [
+      {
+        "year": 1995,
+        "event": {
+          "cs": "Klinické studie potvrdily, že zvyšuje růstový hormon silněji než GHRP-6 a že chuť k jídlu ovlivňuje méně.",
+          "en": "Clinical trials confirmed it raises growth hormone more strongly than GHRP-6 and affects appetite less."
+        }
+      },
+      {
+        "year": 2005,
+        "event": {
+          "cs": "Registrován v Japonsku jako diagnostický test u podezření na nedostatek růstového hormonu u dětí. Je to jediná registrace, kterou kterákoli látka z téhle rodiny získala.",
+          "en": "Registered in Japan as a diagnostic test in suspected growth hormone deficiency in children. It is the only registration any substance in this family has obtained."
+        }
+      },
+      {
+        "year": 2008,
+        "event": {
+          "cs": "Vývoj jako léčebného přípravku ustává. Zvýšení kortizolu a prolaktinu zůstalo, jen mírnější než u GHRP-6, a mezitím se objevily selektivnější látky.",
+          "en": "Development as a therapeutic product ceases. The rise in cortisol and prolactin remained, only milder than with GHRP-6, and more selective substances had appeared in the meantime."
+        }
+      },
+      {
+        "year": 2012,
+        "event": {
+          "cs": "Objevuje se na šedém trhu, kde se prodává jako silnější varianta GHRP-6 s menším hladem.",
+          "en": "It appears on the grey market, sold as a stronger version of GHRP-6 with less hunger."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "V Japonsku registrovaný diagnostický přípravek, jinde ve světě neschválený. Vývoj jako léčby skončil.\n\nJe to poučný případ: látka, která se ukázala jako spolehlivý nástroj k měření, ale nikoli jako lék. Rozdíl mezi tím, co se dá použít k diagnostice, a tím, co se dá podávat dlouhodobě, je u téhle skupiny podstatný.",
+      "en": "A registered diagnostic product in Japan, unapproved elsewhere. Development as a treatment ended.\n\nIt is an instructive case: a substance that proved a reliable measuring tool but not a medicine. The difference between what can be used diagnostically and what can be given long-term matters in this class."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeHours": 0.5,
+    "halfLifeRange": "přibližně 30 minut",
+    "halfLifeSource": "manufacturer_label",
+    "halfLifeSourceCitation": "Souhrn údajů o japonském diagnostickém přípravku",
+    "halfLifeNote": {
+      "cs": "Poločas kolem půl hodiny je mezi GHRP-6 a hexarelinem. Podání vyvolá jeden nárůst růstového hormonu, který během několika hodin odezní.\n\nPro diagnostický test je to ideální vlastnost: podá se, změří se odpověď, a za pár hodin je po všem. Právě proto se z GHRP-2 stal test a ne lék.\n\nPro opakované podávání platí totéž co u ostatních látek téhle skupiny. Zásoba hormonu v podvěsku mozkovém je omezená a mezi nárazy se doplňuje několik hodin.",
+      "en": "A half-life of about half an hour sits between GHRP-6 and hexarelin. A dose produces a single growth hormone rise that subsides within hours.\n\nFor a diagnostic test that is an ideal property: give it, measure the response, and within hours it is over. That is precisely why GHRP-2 became a test rather than a drug.\n\nFor repeated dosing the same applies as for the other substances in this class. The pituitary's hormone store is limited and refills over several hours between bursts."
+    },
+    "tmaxHours": 0.25,
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje. Peptid se v trávicím traktu rozloží.",
+      "en": "It does not work by mouth. The peptide is broken down in the digestive tract."
+    },
+    "metabolism": {
+      "cs": "Rozkládá se štěpením peptidové vazby. Nepřirozené aminokyseliny rozklad zpomalují.",
+      "en": "Broken down by peptide bond cleavage. The non-natural amino acids slow that breakdown."
+    }
+  },
+  "evidence": {
+    "grade": "B",
+    "summary": {
+      "cs": "GHRP-2 má z celé své rodiny nejlepší postavení co do dokladů: prošel řádnými klinickými studiemi a v jedné zemi získal registraci.\n\nCo je doloženo výborně: spolehlivě zvyšuje růstový hormon a odpověď je natolik předvídatelná, že se dá použít k rozlišení, jestli podvěsek mozkový funguje. Přesně k tomu slouží jako registrovaný test.\n\nCo je doloženo méně příznivě: zvyšuje také kortizol a prolaktin. Míra je nižší než u GHRP-6, ale nenulová, a byl to důvod, proč se z něj nestal lék k dlouhodobému podávání.\n\nCo doloženo není: že by opakované podávání vedlo k přírůstku svalové hmoty, úbytku tuku nebo zpomalení stárnutí. Stejně jako u ostatních sekretagogů takové studie neproběhly.\n\nHodnocení „B\" tedy patří kvalitě dat o hormonálním účinku. Registrace se týká měření, ne léčby, a to je u téhle látky nejdůležitější rozlišení.",
+      "en": "GHRP-2 has the best evidential standing of its family: it went through proper clinical trials and gained registration in one country.\n\nExcellently documented: it reliably raises growth hormone, and the response is predictable enough to distinguish whether the pituitary works. That is exactly what it serves as, a registered test.\n\nDocumented less favourably: it also raises cortisol and prolactin. The degree is lower than with GHRP-6 but not zero, and it was the reason it never became a drug for long-term use.\n\nNot documented: that repeated dosing leads to muscle gain, fat loss or slowed ageing. As with the other secretagogues, such studies were never run.\n\nThe grade \"B\" therefore belongs to the quality of the hormonal data. The registration concerns measurement, not treatment, and that is the most important distinction with this substance."
+    },
+    "humanTrialCount": 20,
+    "largestHumanTrialN": 120,
+    "findings": [
+      {
+        "claim": {
+          "cs": "Podání spolehlivě vyvolá vzestup růstového hormonu u člověka s funkčním podvěskem mozkovým; toho se využívá jako registrovaného diagnostického testu.",
+          "en": "Administration reliably produces a growth hormone rise in a person with a functioning pituitary; this is used as a registered diagnostic test."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "positive",
+        "citation": "Registrační dokumentace japonského diagnostického přípravku."
+      },
+      {
+        "claim": {
+          "cs": "Zvyšuje růstový hormon výrazněji než GHRP-6 a chuť k jídlu ovlivňuje méně.",
+          "en": "It raises growth hormone more markedly than GHRP-6 and affects appetite less."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "positive",
+        "citation": "Srovnávací klinické studie látek skupiny GHRP."
+      },
+      {
+        "claim": {
+          "cs": "Podání zvyšuje kromě růstového hormonu i kortizol a prolaktin, méně než GHRP-6, ale více než ipamorelin.",
+          "en": "Besides growth hormone, administration also raises cortisol and prolactin, less than GHRP-6 but more than ipamorelin."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "negative",
+        "citation": "Hormonální profil GHRP-2 v klinických studiích."
+      },
+      {
+        "claim": {
+          "cs": "Při opakovaném podávání zůstává odpověď zachovaná déle než u hexarelinu, ale postupně klesá.",
+          "en": "With repeated dosing the response is preserved longer than with hexarelin, but declines gradually."
+        },
+        "species": "human",
+        "studyType": "open_label",
+        "outcome": "mixed",
+        "citation": "Studie opakovaného podávání látek skupiny GHRP."
+      }
+    ],
+    "replicationStatus": "independently_replicated"
+  },
+  "risk": {
+    "tier": "R2",
+    "reasons": [
+      {
+        "cs": "Humánní bezpečnostní data existují z klinických studií i z registrovaného diagnostického použití.",
+        "en": "Human safety data exist from clinical trials and from registered diagnostic use."
+      },
+      {
+        "cs": "Ta data se ale týkají jednorázového podání při vyšetření, ne opakovaného podávání po měsíce.",
+        "en": "But those data concern a single dose during an examination, not repeated dosing over months."
+      },
+      {
+        "cs": "Zvyšuje kortizol a prolaktin. Míra je nižší než u GHRP-6, ale při opakovaném podávání se následky hromadí.",
+        "en": "It raises cortisol and prolactin. The degree is lower than with GHRP-6, but with repeated dosing the consequences accumulate."
+      },
+      {
+        "cs": "Zvyšuje IGF-1, což nese stejné teoretické riziko jako u ostatních látek téhle skupiny.",
+        "en": "It raises IGF-1, carrying the same theoretical risk as other substances in this class."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "V klinických studiích ani při diagnostickém použití nebyla zaznamenána závažná příhoda přisouzená látce.",
+        "en": "No serious event attributed to the substance was recorded in clinical trials or in diagnostic use."
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Opakované zvyšování kortizolu má vlastní následky: zhoršenou citlivost na inzulin, horší spánek a úbytek svalové hmoty. U GHRP-2 je mírnější než u GHRP-6, ale při denním podávání se sčítá.",
+        "en": "Repeatedly raising cortisol has its own consequences: worsened insulin sensitivity, poorer sleep and muscle loss. With GHRP-2 it is milder than with GHRP-6, but with daily dosing it adds up."
+      },
+      {
+        "cs": "Zvýšený prolaktin může u mužů způsobit potíže se sexuální funkcí a růst prsní žlázy.",
+        "en": "Raised prolactin can cause sexual dysfunction and breast tissue growth in men."
+      },
+      {
+        "cs": "Zvýšené IGF-1 je teoretickým rizikem u člověka s nepoznaným nádorem.",
+        "en": "Raised IGF-1 is a theoretical risk in someone with an undetected tumour."
+      },
+      {
+        "cs": "Registrace se týká jednoho podání při vyšetření. Přenášet z ní cokoli na dlouhodobé podávání není namístě.",
+        "en": "The registration concerns a single dose during an examination. Carrying anything from it over to long-term dosing is not appropriate."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "GHRP-2 sedá na ghrelinový receptor v podvěsku mozkovém a spouští výdej růstového hormonu, stejně jako ostatní látky téhle rodiny.\n\nJeho místo v ní se dá popsat jednou větou: je uprostřed. GHRP-6 osloví kromě receptoru i všechny sousední okruhy, takže zvedne hlad, kortizol i prolaktin. Ipamorelin byl navržen tak, aby zasáhl jen jeden. GHRP-2 leží mezi nimi: hlad ovlivňuje málo, kortizol a prolaktin trochu.\n\nZ toho plyne, proč se z něj stal diagnostický test. Odpověď na jeho podání je silná a předvídatelná, takže se dá změřit, jestli podvěsek mozkový funguje. K tomu se hodí i látka, která zvedne kortizol, protože se podává jednou.\n\nA plyne z toho i důvod, proč se z něj nestal lék. Pro dlouhodobé podávání je zvýšení kortizolu nežádoucí, a jakmile se objevil selektivnější ipamorelin, přestal mít GHRP-2 v téhle roli smysl.\n\nJe to případ, kdy se táž vlastnost hodí k jednomu použití a diskvalifikuje z druhého.",
+    "en": "GHRP-2 binds the ghrelin receptor in the pituitary and triggers growth hormone release, like the other substances in this family.\n\nIts place among them can be described in one sentence: it is in the middle. GHRP-6 engages not only the receptor but all the neighbouring circuits, so it raises hunger, cortisol and prolactin. Ipamorelin was designed to hit only one. GHRP-2 lies between them: it affects appetite little, cortisol and prolactin somewhat.\n\nHence why it became a diagnostic test. The response to it is strong and predictable, so it can measure whether the pituitary works. A substance that raises cortisol is fine for that, because it is given once.\n\nAnd hence why it never became a drug. For long-term dosing a cortisol rise is undesirable, and once the more selective ipamorelin appeared, GHRP-2 ceased to make sense in that role.\n\nIt is a case where the same property suits one use and disqualifies it from another."
+  },
+  "mechanismSimple": {
+    "cs": "Zmáčkne stejný spínač jako ipamorelin a GHRP-6, ale svým profilem leží mezi nimi: hlad zvedá málo, stresový hormon a prolaktin trochu. Právě ta předvídatelná odpověď z něj udělala registrovaný diagnostický test v Japonsku. Lék se z něj nestal, protože pro dlouhodobé podávání je zvýšení kortizolu na obtíž.",
+    "en": "It flips the same switch as ipamorelin and GHRP-6, but its profile sits between them: it raises hunger little, stress hormone and prolactin somewhat. That predictable response made it a registered diagnostic test in Japan. It never became a drug, because for long-term dosing a cortisol rise is a nuisance."
+  },
+  "claimedUses": [
+    {
+      "cs": "Test funkce podvěsku mozkového",
+      "en": "A test of pituitary function"
+    },
+    {
+      "cs": "Přírůstek svalové hmoty",
+      "en": "Muscle mass gain"
+    },
+    {
+      "cs": "Zlepšení kvality spánku a regenerace",
+      "en": "Improved sleep quality and recovery"
+    },
+    {
+      "cs": "Zpomalení stárnutí",
+      "en": "Slowing ageing"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Spolehlivé zvýšení hladiny růstového hormonu",
+      "en": "Reliable increase in growth hormone"
+    },
+    {
+      "cs": "Zvýšení IGF-1 při opakovaném podávání",
+      "en": "Raised IGF-1 with repeated administration"
+    },
+    {
+      "cs": "Mírné zvýšení kortizolu a prolaktinu",
+      "en": "Mild rise in cortisol and prolactin"
+    },
+    {
+      "cs": "Menší vliv na chuť k jídlu než u GHRP-6",
+      "en": "Less effect on appetite than GHRP-6"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Je registrovaný jako lék, takže je z celé skupiny prověřený.",
+        "en": "It's registered as a medicine, so it's the proven one in the class."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Registrace existuje a je to skutečně jediná v celé téhle rodině. Do té míry tvrzení sedí.\n\nCo bylo prověřeno, je ale jedno podání při vyšetření a měření odpovědi. Diagnostický přípravek se posuzuje podle toho, jestli spolehlivě odliší člověka s funkčním podvěskem mozkovým od člověka bez něj. Nic víc se u něj nezkoumá.\n\nBezpečnost při opakovaném podávání po měsíce, tedy to, jak se látka na šedém trhu používá, registrace neřeší vůbec.\n\nJe to podobné, jako kdyby se z registrace kontrastní látky používané při vyšetření vyvozovalo, že je bezpečné ji brát denně.",
+        "en": "The registration exists and is indeed the only one in this whole family. To that extent the claim holds.\n\nBut what was validated is a single dose during an examination and a measured response. A diagnostic product is judged on whether it reliably distinguishes someone with a functioning pituitary from someone without. Nothing more is examined.\n\nSafety with repeated dosing over months, which is how the substance is used on the grey market, the registration does not address at all.\n\nIt is rather like inferring from the registration of a contrast agent used in an examination that it is safe to take daily."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Je jako GHRP-6, ale bez toho hladu, takže lepší volba.",
+        "en": "It's like GHRP-6 but without the hunger, so a better choice."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Na hlad to platí. GHRP-2 chuť k jídlu ovlivňuje výrazně méně a je to doložené srovnávacími studiemi.\n\nCo se ale při tomhle srovnání vynechává, je druhá polovina. Zvýšení kortizolu a prolaktinu u GHRP-2 zůstalo, jen v menší míře. Ipamorelin je nemá vůbec.\n\nSprávné pořadí tedy zní: GHRP-6 zvedá hlad, kortizol i prolaktin, GHRP-2 kortizol a prolaktin mírně, ipamorelin nic z toho.\n\nA k tomu obvyklá výhrada: u žádné z těch tří látek není doloženo, že by opakované podávání vedlo k čemukoli, kvůli čemu se berou. Volba mezi nimi je tedy volbou mezi profily vedlejších účinků, ne mezi mírami přínosu.",
+        "en": "On hunger it holds. GHRP-2 affects appetite markedly less and comparative studies document it.\n\nWhat this comparison omits is the other half. The rise in cortisol and prolactin remained with GHRP-2, only to a lesser degree. Ipamorelin has none of it.\n\nThe correct ordering is therefore: GHRP-6 raises hunger, cortisol and prolactin; GHRP-2 raises cortisol and prolactin mildly; ipamorelin raises none of them.\n\nPlus the usual reservation: for none of the three is it documented that repeated dosing leads to anything they are taken for. Choosing between them is therefore choosing between side effect profiles, not between degrees of benefit."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "community_practice",
+    "route": [
+      "subcutaneous",
+      "intravenous"
+    ],
+    "unit": "mcg",
+    "startingDose": "diagnostický test: jednorázové nitrožilní podání v dávce přepočtené na hmotnost",
+    "maintenanceDose": "komunitní praxe uvádí 100 až 200 mcg jednou až třikrát denně",
+    "maxReported": "300 mcg na jedno podání",
+    "frequency": "u testu jednorázově; v komunitní praxi jednou až třikrát denně",
+    "timing": {
+      "cs": "S odstupem od jídla, protože cukr a inzulin po jídle tlumí výdej růstového hormonu. Večerní podání se volí kvůli souběhu s nočním vrcholem.",
+      "en": "Away from meals, since post-meal sugar and insulin blunt growth hormone release. Evening dosing is chosen to coincide with the nocturnal peak."
+    },
+    "foodInteraction": {
+      "cs": "Jídlo před podáním tlumí očekávaný vzestup.",
+      "en": "Food before dosing blunts the expected rise."
+    },
+    "notes": {
+      "cs": "Registrované dávkování se týká jednorázového podání při diagnostickém testu a na opakované podávání se nepřenáší.\n\nČísla používaná v komunitní praxi pocházejí z odhadu. Platí u nich stejná fyziologická úvaha jako u ostatních sekretagogů: zásoba hormonu v podvěsku mozkovém je omezená a zvyšování dávky nad určitou mez nevede k většímu vyplavení, jen k vyššímu kortizolu a prolaktinu.\n\nPřepočet: vialka 5 mg naředěná 2 ml bakteriostatické vody dá 2,5 mg/ml, tedy 25 mcg na jeden dílek inzulinové stříkačky U-100. Dávka 100 mcg je pak 4 dílky.\n\nA poznámka k volbě mezi látkami téhle rodiny: pokud jde o dlouhodobé podávání, je ipamorelin jedinou z nich, která nezvyšuje kortizol ani prolaktin. GHRP-2 je mezi ním a GHRP-6, což znamená menší potíže než u GHRP-6, ale ne žádné.",
+      "en": "The registered dosing concerns a single dose during a diagnostic test and does not carry over to repeated administration.\n\nThe figures used in community practice come from estimation. The same physiological reasoning applies as with other secretagogues: the pituitary's hormone store is limited and raising the dose beyond a point produces no greater release, only more cortisol and prolactin.\n\nConversion: a 5 mg vial reconstituted with 2 ml of bacteriostatic water gives 2.5 mg/ml, i.e. 25 mcg per mark on a U-100 insulin syringe. A 100 mcg dose is then 4 marks.\n\nAnd a note on choosing among this family: for long-term dosing, ipamorelin is the only one that raises neither cortisol nor prolactin. GHRP-2 sits between it and GHRP-6, meaning fewer problems than GHRP-6, but not none."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "komunitní praxe uvádí osm až dvanáct týdnů",
+    "washout": "obvykle čtyři týdny",
+    "notes": {
+      "cs": "Cyklování se odůvodňuje obavou z otupení receptoru. U GHRP-2 klesá odpověď pomaleji než u hexarelinu, ale rychleji než u ipamorelinu, takže délky kúr se odhadují někde mezi.\n\nVěcnější důvod k pauze je jiný: opakované zvyšování kortizolu má následky, které se hromadí, a pauza je jediné, co je přeruší.",
+      "en": "Cycling is justified by concern over receptor blunting. With GHRP-2 the response declines more slowly than with hexarelin but faster than with ipamorelin, so course lengths are estimated somewhere in between.\n\nA more substantive reason for a break is different: repeatedly raising cortisol has accumulating consequences, and a break is the only thing that interrupts them."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      2,
+      5,
+      10
+    ],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce, chráněný před světlem.",
+      "en": "Powder in the refrigerator, protected from light."
+    },
+    "storageReconstituted": {
+      "cs": "Naředěný roztok v chladničce, chráněný před světlem.",
+      "en": "The reconstituted solution refrigerated, protected from light."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Postup je obvyklý: voda po stěně vialky, převalovat mezi prsty, netřepat.\n\nU téhle rodiny platí stejná praktická poznámka jako u GHRP-6 a hexarelinu: všechny tři se prodávají ve stejně vypadajících vialkách a názvy se liší jedinou číslicí. Přitom se liší profilem vedlejších účinků natolik, že záměna změní, co člověk dostane.\n\nOznačit si vialky je proto rozumné opatření.",
+      "en": "The procedure is the usual one: water down the vial wall, roll between the fingers, do not shake.\n\nThe same practical note applies to this family as to GHRP-6 and hexarelin: all three are sold in identical-looking vials with names differing by one digit. Yet their side effect profiles differ enough that a mix-up changes what a person gets.\n\nLabelling the vials is therefore a sensible precaution."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [
+      {
+        "cs": "Návaly tepla a mravenčení krátce po podání",
+        "en": "Flushing and tingling shortly after dosing"
+      },
+      {
+        "cs": "Zarudnutí v místě vpichu",
+        "en": "Redness at the injection site"
+      },
+      {
+        "cs": "Ospalost po večerní dávce",
+        "en": "Drowsiness after an evening dose"
+      },
+      {
+        "cs": "Mírné zvýšení chuti k jídlu",
+        "en": "Mild increase in appetite"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Zadržování vody a otoky",
+        "en": "Water retention and swelling"
+      },
+      {
+        "cs": "Brnění prstů",
+        "en": "Tingling fingers"
+      },
+      {
+        "cs": "Zvýšení hladiny cukru v krvi",
+        "en": "Raised blood sugar"
+      },
+      {
+        "cs": "Citlivost prsní žlázy u mužů při zvýšeném prolaktinu",
+        "en": "Breast tenderness in men with raised prolactin"
+      }
+    ],
+    "serious": [],
+    "frequencyDataSource": "anecdotal",
+    "onsetTiming": {
+      "cs": "Návaly a mravenčení nastupují během několika minut po podání. Zadržování vody se objevuje po týdnech pravidelného podávání.",
+      "en": "Flushing and tingling begin within minutes of dosing. Water retention appears after weeks of regular use."
+    },
+    "reversibility": {
+      "cs": "Popsané účinky po vysazení odezní během jednoho dne.",
+      "en": "The described effects resolve within a day of stopping."
+    },
+    "note": {
+      "cs": "Roztřídění podle frekvence vychází z anekdotických zpráv. Výjimkou je zvýšení kortizolu a prolaktinu, které bylo v klinických studiích změřeno.\n\nPři diagnostickém použití, tedy při jednom podání, je snášenlivost velmi dobrá a to je také to, co registrace potvrzuje. Data o opakovaném podávání po měsíce nejsou.",
+      "en": "The frequency grouping comes from anecdotal reports. The exception is the rise in cortisol and prolactin, which was measured in clinical trials.\n\nIn diagnostic use, that is a single dose, tolerability is very good, and that is what the registration confirms. There are no data on repeated dosing over months."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Aktivní nádorové onemocnění",
+        "en": "Active malignancy"
+      },
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Nedospělý věk mimo diagnostické použití pod dohledem",
+        "en": "Minors, outside supervised diagnostic use"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Cukrovka nebo porucha glukózové tolerance",
+        "en": "Diabetes or impaired glucose tolerance"
+      },
+      {
+        "cs": "Zvýšený prolaktin nebo nádor podvěsku mozkového",
+        "en": "Raised prolactin or a pituitary tumour"
+      },
+      {
+        "cs": "Nádor v anamnéze",
+        "en": "History of cancer"
+      },
+      {
+        "cs": "Stavy spojené se zvýšeným kortizolem",
+        "en": "Conditions involving raised cortisol"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Onkologická anamnéza",
+          "en": "History of cancer"
+        },
+        "concern": {
+          "cs": "Zvýšení IGF-1 je teoretickým rizikem, protože IGF-1 podporuje dělení buněk.",
+          "en": "Raised IGF-1 is a theoretical risk because IGF-1 promotes cell division."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Cukrovka",
+          "en": "Diabetes"
+        },
+        "concern": {
+          "cs": "Zvýšený růstový hormon i kortizol působí proti inzulinu a jejich vliv na hladinu cukru se sčítá.",
+          "en": "Raised growth hormone and cortisol both counteract insulin and their effects on blood sugar add up."
+        },
+        "severity": "caution"
+      },
+      {
+        "population": {
+          "cs": "Mladiství",
+          "en": "Adolescents"
+        },
+        "concern": {
+          "cs": "Diagnostické použití u dětí je registrované a probíhá pod dohledem. Opakované podávání zdravému dospívajícímu kvůli svalové hmotě je něco jiného a nemá opodstatnění.",
+          "en": "Diagnostic use in children is registered and supervised. Repeated dosing in a healthy adolescent for muscle is a different matter and has no justification."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Žádná data. Zásah do hormonální osy v těhotenství není namístě.",
+          "en": "No data. Interfering with a hormonal axis in pregnancy is not appropriate."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Léky na cukrovku",
+        "description": {
+          "cs": "Zvýšený růstový hormon a kortizol působí proti inzulinu, takže může být potřeba častější kontrola glykémie.",
+          "en": "Raised growth hormone and cortisol counteract insulin, so more frequent glucose checks may be needed."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Kortikosteroidy",
+        "description": {
+          "cs": "Účinek na kortizol se sčítá a kortikosteroidy zároveň tlumí výdej růstového hormonu, takže očekávaný účinek oslabí.",
+          "en": "The effect on cortisol adds up, and corticosteroids also suppress growth hormone release, blunting the expected effect."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Léky zvyšující prolaktin",
+        "description": {
+          "cs": "Účinky na prolaktin se sčítají, což může zesílit potíže se sexuální funkcí.",
+          "en": "Effects on prolactin add up, which can amplify sexual dysfunction."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Trvalé brnění nebo slabost v rukou",
+        "en": "Persistent tingling or weakness in the hands"
+      },
+      {
+        "cs": "Otoky, které neustupují",
+        "en": "Swelling that does not subside"
+      },
+      {
+        "cs": "Výtok z prsní bradavky nebo citlivost prsní žlázy",
+        "en": "Nipple discharge or breast tenderness"
+      },
+      {
+        "cs": "Výrazná žízeň a časté močení",
+        "en": "Marked thirst and frequent urination"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "IGF-1 před zahájením a po několika týdnech",
+        "en": "IGF-1 before starting and after several weeks"
+      },
+      {
+        "cs": "Prolaktin a ranní kortizol, protože právě tím se GHRP-2 liší od ipamorelinu",
+        "en": "Prolactin and morning cortisol, since that is exactly how GHRP-2 differs from ipamorelin"
+      },
+      {
+        "cs": "Hladina cukru nalačno",
+        "en": "Fasting blood sugar"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "cjc-1295-dac",
+      "relationship": "community_practice",
+      "rationale": {
+        "cs": "Obvyklá dvojice: analog GHRH plus látka působící na ghrelinový receptor. U téhle třídy je doloženo, že současné podráždění obou drah dá vyšší vyplavení růstového hormonu než součet obou samostatně.\n\nProti dvojici s ipamorelinem přináší GHRP-2 navíc mírné zvýšení kortizolu a prolaktinu. Proti dvojici s GHRP-6 je naopak mírnější.\n\nHumánní studie téhle konkrétní dvojice neexistuje a nikdo neměřil, jestli vyšší vrchol znamená praktický rozdíl.",
+        "en": "The usual pairing: a GHRH analog plus a substance acting on the ghrelin receptor. For this class it is documented that stimulating both pathways at once releases more growth hormone than their separate sum.\n\nAgainst the ipamorelin pairing, GHRP-2 adds a mild rise in cortisol and prolactin. Against the GHRP-6 pairing it is milder.\n\nNo human study of this specific pair exists and nobody has measured whether a higher peak makes a practical difference."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Vyšší IGF-1, než jakého dosáhne kterákoli látka sama",
+          "en": "Higher IGF-1 than either substance achieves alone"
+        },
+        {
+          "cs": "Přidaný kortizol a prolaktin, které dvojice s ipamorelinem nepřináší",
+          "en": "Added cortisol and prolactin, which the ipamorelin pairing does not bring"
+        },
+        {
+          "cs": "Výraznější zadržování vody a otoky",
+          "en": "More pronounced water retention and swelling"
+        }
+      ]
+    },
+    {
+      "partnerId": "ghrp-6",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Obě látky sedají na tentýž ghrelinový receptor a jsou z téže rodiny. Nejde o dvě páky, ale o dvě ruce na jedné.\n\nKombinace nepřidává mechanismus, jen sečte to, čím se od sebe liší: hlad a kortizol z GHRP-6 k mírnějšímu profilu GHRP-2. Výsledkem je horší profil než u kterékoli látky samotné.",
+        "en": "Both substances bind the same ghrelin receptor and come from the same family. These are not two levers but two hands on one.\n\nThe combination adds no mechanism, only sums what distinguishes them: hunger and cortisol from GHRP-6 added to GHRP-2's milder profile. The result is a worse profile than either substance alone."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Zdvojená stimulace téhož receptoru bez přidaného mechanismu",
+          "en": "Doubled stimulation of the same receptor with no added mechanism"
+        },
+        {
+          "cs": "Sečtené zvýšení kortizolu, prolaktinu a chuti k jídlu",
+          "en": "Additive rises in cortisol, prolactin and appetite"
+        },
+        {
+          "cs": "Zdvojené náklady bez doloženého přínosu",
+          "en": "Doubled cost with no documented benefit"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "approved_drug",
+    "detail": {
+      "cs": "Registrovaný diagnostický přípravek v Japonsku, používaný k testu funkce podvěsku mozkového u dětí. Je to jediná registrace, kterou kterákoli látka z téhle rodiny získala.\n\nJako léčebný přípravek schválen není nikde a jeho vývoj v této roli skončil.",
+      "en": "A registered diagnostic product in Japan, used to test pituitary function in children. It is the only registration any substance in this family has obtained.\n\nAs a therapeutic product it is approved nowhere and its development in that role ended."
+    },
+    "approvedIndications": [
+      {
+        "cs": "Diagnostický test při podezření na nedostatek růstového hormonu",
+        "en": "A diagnostic test in suspected growth hormone deficiency"
+      }
+    ],
+    "approvedIn": [
+      "JP"
+    ],
+    "wadaProhibited": true,
+    "wadaCategory": "S2 — peptidové hormony, růstové faktory a příbuzné látky (sekretagogy růstového hormonu)",
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaný a k humánnímu použití se prodávat nesmí.\n\nJaponská registrace se týká jednorázového diagnostického podání a na evropský trh ani na opakované podávání se nevztahuje.\n\nPro sportovce pod dopingovou kontrolou platí zákaz stále, tedy i mimo soutěž.",
+      "en": "It is registered neither in Czechia nor in the European Union and may not be sold for human use.\n\nThe Japanese registration concerns a single diagnostic dose and extends neither to the European market nor to repeated dosing.\n\nFor athletes under anti-doping testing the ban applies at all times, including out of competition."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 348,
+    "glyph": "gh_axis"
+  },
+  "sources": [
+    {
+      "title": "Přehled publikací ke GHRP-2 na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=GHRP-2+pralmorelin",
+      "type": "pubmed"
+    },
+    {
+      "title": "Growth hormone releasing peptides — comparative pharmacology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=growth+hormone+releasing+peptides+comparative+GHRP-2+GHRP-6",
+      "type": "review"
+    },
+    {
+      "title": "WADA — seznam zakázaných látek",
+      "url": "https://www.wada-ama.org/en/prohibited-list",
+      "type": "regulatory"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

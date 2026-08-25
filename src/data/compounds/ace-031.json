@@ -1,0 +1,603 @@
+{
+  "id": "ace-031",
+  "name": "ACE-031",
+  "aliases": [
+    "ACVR2B-Fc",
+    "ramatercept",
+    "past na myostatin"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "fusion_protein",
+  "classNote": {
+    "cs": "Není to peptid, ale velký fúzní protein. Vznikl spojením dvou kusů: vnější části receptoru, na který se váže myostatin, a části protilátky, která molekulu v krvi udrží déle.\n\nFunguje jako past. Nezasahuje do buňky ani neblokuje receptor; místo toho zachytává myostatin v krvi dřív, než se ke svému receptoru dostane.\n\nJe to největší molekula v tomhle katalogu, řádově dvacetkrát větší než růstový hormon.",
+    "en": "This is not a peptide but a large fusion protein. It was made by joining two pieces: the outer part of the receptor myostatin binds to, and a piece of an antibody that keeps the molecule in the blood longer.\n\nIt works as a trap. It does not enter the cell or block a receptor; instead it captures myostatin in the blood before it reaches its receptor.\n\nIt is the largest molecule in this catalogue, roughly twenty times the size of growth hormone."
+  },
+  "molecularWeight": 110000,
+  "categories": [
+    "muscle"
+  ],
+  "primaryCategory": "muscle",
+  "history": {
+    "discoveredYear": 2008,
+    "discoveredBy": "Acceleron Pharma",
+    "originalPurpose": {
+      "cs": "Vyvinut jako lék na svalové dystrofie, tedy na dědičná onemocnění, při kterých sval postupně chřadne. U dětí s Duchennovou dystrofií vede ztráta svalu k tomu, že přestanou chodit a později selhává dýchání.\n\nMyšlenka byla odstranit z těla brzdu růstu svalu a dát tak chřadnoucí tkáni prostor. Pro pacienty, kterým nezbývalo nic jiného, to byla vážná naděje.",
+      "en": "Developed as a drug for muscular dystrophies, hereditary diseases in which muscle progressively wastes. In children with Duchenne dystrophy, muscle loss means they stop walking and later their breathing fails.\n\nThe idea was to remove the brake on muscle growth from the body and thereby give the wasting tissue room. For patients with nothing else left, it was a serious hope."
+    },
+    "milestones": [
+      {
+        "year": 2009,
+        "event": {
+          "cs": "Studie fáze 1 u zdravých dobrovolnic ukázala po jediné dávce nárůst svalové hmoty o několik procent a pokles tuku. Byl to výsledek, jaký do té doby žádná látka nedosáhla.",
+          "en": "A phase 1 trial in healthy female volunteers showed a several-percent gain in muscle mass and a fall in fat after a single dose. It was a result no substance had achieved before."
+        }
+      },
+      {
+        "year": 2010,
+        "event": {
+          "cs": "Zahájena studie u chlapců s Duchennovou svalovou dystrofií. Očekávání byla velká, protože jiná léčba neexistovala.",
+          "en": "A trial began in boys with Duchenne muscular dystrophy. Expectations were high, because no other treatment existed."
+        }
+      },
+      {
+        "year": 2011,
+        "event": {
+          "cs": "Studie zastavena z bezpečnostních důvodů. U léčených dětí se objevovalo krvácení z nosu a rozšířené drobné cévky na kůži a na dásních. Nešlo o život ohrožující příhody, ale o jasný signál, že látka zasahuje do cév.",
+          "en": "The trial was halted for safety reasons. Treated children developed nosebleeds and dilated small blood vessels on the skin and gums. These were not life-threatening events, but a clear signal that the substance affects blood vessels."
+        }
+      },
+      {
+        "year": 2013,
+        "event": {
+          "cs": "Vývoj ukončen definitivně. Firma se zaměřila na příbuzné molekuly upravené tak, aby cévy neovlivňovaly, a z těch později vznikly registrované léky na jiná onemocnění.",
+          "en": "Development was terminated definitively. The company turned to related molecules modified so as not to affect blood vessels, and registered medicines for other diseases later grew from those."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Vývoj byl ukončen z bezpečnostních důvodů a nikdo v něm nepokračuje. Látka není nikde schválená a nikdy nebude.\n\nPříběh má ale pokračování, které stojí za zmínku. Poznatek, proč ACE-031 způsoboval cévní potíže, vedl k úpravě molekuly tak, aby zachytávala jen část toho, co zachytávala původní verze. Z těch upravených molekul se staly registrované léky, jen na úplně jiná onemocnění než na svalové dystrofie.",
+      "en": "Development was terminated for safety reasons and nobody is continuing it. The substance is approved nowhere and never will be.\n\nThe story has a sequel worth mentioning, though. Understanding why ACE-031 caused vascular problems led to modifying the molecule so it captures only part of what the original captured. Those modified molecules became registered medicines, but for entirely different diseases than muscular dystrophies."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeHours": 336,
+    "halfLifeRange": "přibližně 10 až 15 dní",
+    "halfLifeSource": "human_pk_study",
+    "halfLifeSourceCitation": "Farmakokinetická data ze studií fáze 1 a 2",
+    "halfLifeNote": {
+      "cs": "Poločas kolem dvou týdnů je nejdelší v tomhle katalogu a je to důsledek toho, jak je molekula postavená. Připojená část protilátky ji chrání před odbouráním stejně, jako chrání protilátky v těle.\n\nZ toho plyne důsledek, který je u téhle látky vážnější než jinde. Podání se nedá vzít zpět a nedá se ani rychle ukončit. Když se ve studii objevily cévní potíže, trvalo týdny, než látka z těla zmizela.\n\nA druhý důsledek: účinek na sval je pomalý a projeví se po týdnech, takže se dávkování nedá řídit průběžně. Do doby, než se ukáže výsledek, je v těle už další dávka.",
+      "en": "A half-life of about two weeks is the longest in this catalogue and follows from how the molecule is built. The attached antibody piece protects it from clearance just as it protects antibodies in the body.\n\nA consequence follows that is graver here than elsewhere. A dose cannot be taken back nor stopped quickly. When vascular problems appeared in the trial, it took weeks for the substance to leave the body.\n\nAnd a second consequence: the effect on muscle is slow and shows after weeks, so dosing cannot be steered as it goes. By the time the result appears, another dose is already in the body."
+    },
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje. Jde o velký protein, který se v trávicím traktu rozloží.",
+      "en": "It does not work by mouth. It is a large protein, broken down in the digestive tract."
+    },
+    "metabolism": {
+      "cs": "Odbourává se jako jiné velké bílkoviny s připojenou částí protilátky, tedy pomalu. U opakovaného podávání hrozí tvorba protilátek proti samotné molekule.",
+      "en": "Cleared like other large proteins with an attached antibody piece, that is slowly. With repeated administration, antibodies against the molecule itself are a risk."
+    }
+  },
+  "evidence": {
+    "grade": "B",
+    "summary": {
+      "cs": "ACE-031 je v tomhle katalogu vzácný případ: látka, u které se ví, že u lidí funguje, a zároveň se ví, proč se přesto nepoužívá.\n\nCo je doloženo: u zdravých dobrovolnic vedla jediná dávka k nárůstu svalové hmoty o několik procent a k poklesu tuku. To je u jedné injekce pozoruhodné a je to nejsilnější doklad účinku na svalovou hmotu, jaký v celém tomhle katalogu je.\n\nCo je doloženo zároveň: ve studii u dětí se svalovou dystrofií se objevilo krvácení z nosu a rozšířené drobné cévky. Studie byla proto zastavena a vývoj skončil.\n\nA co je z toho podstatné: nešlo o náhodu, ale o důsledek mechanismu. Past zachytávala kromě myostatinu i příbuzné bílkoviny, které mají v cévách vlastní úlohu. Odstranit je znamenalo zasáhnout do něčeho, co s nárůstem svalu nesouviselo.\n\nStejné poučení platí i pro follistatin, který v tomhle katalogu také je: čím širší past, tím víc věcí do ní spadne.",
+      "en": "ACE-031 is a rare case in this catalogue: a substance known to work in humans, and known at the same time why it is nonetheless not used.\n\nDocumented: in healthy female volunteers a single dose produced a several-percent gain in muscle mass and a fall in fat. For one injection that is remarkable, and it is the strongest evidence of an effect on muscle mass anywhere in this catalogue.\n\nDocumented equally: in the trial in children with muscular dystrophy, nosebleeds and dilated small blood vessels appeared. The trial was halted and development ended.\n\nAnd what matters about it: this was not chance but a consequence of the mechanism. The trap captured, besides myostatin, related proteins with their own roles in blood vessels. Removing them meant interfering with something unrelated to muscle gain.\n\nThe same lesson applies to follistatin, also in this catalogue: the broader the trap, the more falls into it."
+    },
+    "humanTrialCount": 4,
+    "largestHumanTrialN": 48,
+    "findings": [
+      {
+        "claim": {
+          "cs": "U zdravých dobrovolnic vedla jediná dávka k nárůstu svalové hmoty o několik procent a k poklesu tělesného tuku.",
+          "en": "In healthy female volunteers a single dose produced a several-percent gain in muscle mass and a fall in body fat."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "participantCount": 48,
+        "outcome": "positive",
+        "citation": "Studie fáze 1 ACE-031 u zdravých dobrovolnic, 2009."
+      },
+      {
+        "claim": {
+          "cs": "U dětí s Duchennovou svalovou dystrofií se objevilo krvácení z nosu a rozšířené drobné cévky na kůži a dásních; studie byla z těchto důvodů zastavena.",
+          "en": "In children with Duchenne muscular dystrophy, nosebleeds and dilated small blood vessels on skin and gums appeared; the trial was halted for these reasons."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "halted",
+        "citation": "Studie fáze 2 u Duchennovy svalové dystrofie, zastavena 2011."
+      },
+      {
+        "claim": {
+          "cs": "Molekula zachytává kromě myostatinu i příbuzné bílkoviny z téže rodiny, které mají vlastní úlohu v cévách.",
+          "en": "The molecule captures, besides myostatin, related proteins from the same family that have their own roles in blood vessels."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "negative",
+        "citation": "Práce k vazebné specificitě receptorové pasti."
+      },
+      {
+        "claim": {
+          "cs": "Blokáda myostatinu u lidí zvyšuje svalovou hmotu, ale nevede ke zlepšení svalové síly ani schopnosti pohybu.",
+          "en": "Blocking myostatin in humans increases muscle mass but does not improve muscle strength or mobility."
+        },
+        "species": "human",
+        "studyType": "review",
+        "outcome": "mixed",
+        "citation": "Souhrn klinických programů blokády myostatinu."
+      }
+    ],
+    "replicationStatus": "independently_replicated"
+  },
+  "risk": {
+    "tier": "R4",
+    "reasons": [
+      {
+        "cs": "Vývoj byl zastaven z bezpečnostních důvodů poté, co se u léčených dětí objevily cévní potíže. To je jedna z mála látek v tomhle katalogu, u které se dá říct přesně, co a proč se stalo.",
+        "en": "Development was halted for safety reasons after treated children developed vascular problems. It is one of the few substances in this catalogue where exactly what happened and why can be stated."
+      },
+      {
+        "cs": "Příčinou nebyla nečekaná náhoda, ale mechanismus. Past zachytávala i bílkoviny, které mají v cévách vlastní úlohu, a jejich odstranění vedlo ke krvácení a k rozšíření drobných cév.",
+        "en": "The cause was not an unexpected accident but the mechanism. The trap also captured proteins with their own roles in blood vessels, and removing them led to bleeding and dilated small vessels."
+      },
+      {
+        "cs": "Poločas kolem dvou týdnů znamená, že podání se nedá vzít zpět. Když se potíže objeví, trvá týdny, než látka z těla zmizí.",
+        "en": "A half-life of about two weeks means a dose cannot be taken back. When problems appear, it takes weeks for the substance to clear."
+      },
+      {
+        "cs": "Jde o velký fúzní protein vyráběný v buňkách. Opakované podávání může vést k tvorbě protilátek a prodávaný produkt může obsahovat zbytky buněčného materiálu.",
+        "en": "It is a large fusion protein produced in cells. Repeated administration can raise antibodies, and the product sold may contain residual cellular material."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Krvácení z nosu u léčených dětí",
+        "en": "Nosebleeds in treated children"
+      },
+      {
+        "cs": "Rozšířené drobné cévky na kůži a dásních",
+        "en": "Dilated small blood vessels on the skin and gums"
+      },
+      {
+        "cs": "Imunitní reakce proti podávanému proteinu",
+        "en": "Immune reaction against the administered protein"
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "developmentHalted": {
+      "halted": true,
+      "reason": {
+        "cs": "Klinická studie u dětí s Duchennovou svalovou dystrofií byla v roce 2011 zastavena poté, co se u léčených objevilo krvácení z nosu a rozšířené drobné cévky na kůži a dásních. Vývoj byl následně ukončen definitivně.\n\nNešlo o život ohrožující příhody, ale o zřetelný signál, že látka zasahuje do cév. U dětí s onemocněním, které nemá jinou léčbu, se přesto rozhodlo studii nedokončit, a to samo o sobě ukazuje, jak byl ten signál brán vážně.",
+        "en": "The clinical trial in children with Duchenne muscular dystrophy was halted in 2011 after treated participants developed nosebleeds and dilated small blood vessels on skin and gums. Development was subsequently terminated definitively.\n\nThese were not life-threatening events but a clear signal that the substance affects blood vessels. In children with a disease that has no other treatment, the decision was nonetheless not to complete the trial, which itself shows how seriously that signal was taken."
+      },
+      "phase": "fáze 2"
+    },
+    "theoreticalConcerns": [
+      {
+        "cs": "Cévní potíže jsou u téhle látky doložené a plynou z mechanismu. U zdravého člověka podávajícího si ji bez dohledu není důvod čekat, že se neobjeví.",
+        "en": "The vascular problems are documented here and follow from the mechanism. In a healthy person injecting it unsupervised there is no reason to expect they will not appear."
+      },
+      {
+        "cs": "Bílkoviny, které past zachytává vedle myostatinu, se podílejí i na regulaci krvetvorby a na hospodaření se železem. Právě tenhle poznatek vedl k tomu, že se z upravených verzí staly léky na krevní onemocnění.",
+        "en": "The proteins the trap captures alongside myostatin also help regulate blood formation and iron handling. That very insight led to modified versions becoming medicines for blood disorders."
+      },
+      {
+        "cs": "Přírůstek svalové hmoty bez odpovídajícího nárůstu síly je u blokády myostatinu doložený. Sval, který přibude bez přizpůsobení šlach a kloubů, zvyšuje riziko jejich poranění.",
+        "en": "Muscle gain without a matching gain in strength is documented for myostatin blockade. Muscle gained without adaptation of tendons and joints raises the risk of injuring them."
+      },
+      {
+        "cs": "Dlouhý poločas znamená, že se dávky při opakovaném podávání hromadí. U látky, jejíž nežádoucí účinky se rozvíjejí postupně, je to nepříznivá kombinace.",
+        "en": "The long half-life means doses accumulate with repeated administration. For a substance whose adverse effects develop gradually, that is an unfavourable combination."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Myostatin je bílkovina, která brzdí růst svalu. Aby působila, musí se navázat na svůj receptor na povrchu svalové buňky.\n\nACE-031 využívá jednoduchý trik. Je to kopie vnější části toho receptoru, tedy právě té části, na kterou se myostatin váže, jenže volně plovoucí v krvi. Myostatin se na ni naváže dřív, než dorazí ke skutečnému receptoru, a tím je vyřazen. Odborně se takové molekule říká past.\n\nJe to elegantní přístup a u lidí funguje. Jediná dávka zvýšila u zdravých dobrovolnic svalovou hmotu o několik procent.\n\nProblém je v tom, že past není přesná. Receptor, ze kterého byla vyrobena, neváže jen myostatin. Váže i příbuzné bílkoviny z téže rodiny, které mají v těle úplně jiné úlohy: podílejí se na stavu cév, na krvetvorbě a na hospodaření se železem.\n\nPast tedy vytáhla z oběhu i je. Následkem bylo krvácení z nosu a rozšíření drobných cév na kůži a dásních, tedy potíže, které se svalem nesouvisely vůbec.\n\nJe to učebnicový příklad problému, který má i follistatin: molekula zachytávající celou rodinu bílkovin nemůže vybírat.",
+    "en": "Myostatin is a protein that restrains muscle growth. To act, it must bind its receptor on the muscle cell surface.\n\nACE-031 uses a simple trick. It is a copy of the outer part of that receptor, precisely the part myostatin binds to, but floating freely in the blood. Myostatin binds it before reaching the real receptor and is thereby taken out of action. Such a molecule is technically called a trap.\n\nIt is an elegant approach and it works in humans. A single dose raised muscle mass by several percent in healthy volunteers.\n\nThe problem is that the trap is not precise. The receptor it was made from does not bind myostatin alone. It also binds related proteins from the same family with entirely different roles in the body: they participate in the state of blood vessels, in blood formation and in iron handling.\n\nThe trap therefore pulled those out of circulation too. The consequence was nosebleeds and dilated small vessels on skin and gums, problems with nothing to do with muscle.\n\nIt is a textbook example of the problem follistatin also has: a molecule capturing a whole protein family cannot choose."
+  },
+  "mechanismSimple": {
+    "cs": "Past, která vychytává z krve myostatin, tedy brzdu růstu svalu. U lidí to prokazatelně funguje: jedna dávka zvýšila svalovou hmotu o několik procent. Past ale zachytává i příbuzné bílkoviny, které mají roli v cévách, a proto se u léčených dětí objevilo krvácení z nosu. Studie byla zastavena a vývoj skončil.",
+    "en": "A trap that pulls myostatin, the brake on muscle growth, out of the blood. In humans it demonstrably works: one dose raised muscle mass by several percent. But the trap also captures related proteins with roles in blood vessels, which is why treated children developed nosebleeds. The trial was halted and development ended."
+  },
+  "claimedUses": [
+    {
+      "cs": "Rychlý přírůstek svalové hmoty",
+      "en": "Rapid muscle mass gain"
+    },
+    {
+      "cs": "Svalové dystrofie a úbytek svalu",
+      "en": "Muscular dystrophies and muscle wasting"
+    },
+    {
+      "cs": "Úbytek tuku",
+      "en": "Fat loss"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Nárůst svalové hmoty o několik procent po jediné dávce u lidí",
+      "en": "A several-percent gain in muscle mass after a single dose in humans"
+    },
+    {
+      "cs": "Pokles tělesného tuku",
+      "en": "A fall in body fat"
+    },
+    {
+      "cs": "Krvácení z nosu a rozšířené drobné cévky u léčených dětí",
+      "en": "Nosebleeds and dilated small blood vessels in treated children"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Je to nejúčinnější látka na svalovou hmotu, jaká kdy byla u lidí změřena.",
+        "en": "It's the most effective substance for muscle mass ever measured in humans."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Co do naměřeného nárůstu svalové hmoty po jediné dávce to pravděpodobně platí a je to skutečný výsledek z řádné studie.\n\nDvě věci ho ale zásadně omezují.\n\nZa prvé, přibývá hmota, ne síla. Napříč celým oborem blokády myostatinu se ukázalo, že sval sice roste, ale síla a schopnost pohybu se nezlepšují. Přibývá tkáň, která není propojená a natrénovaná tak, aby se dala použít.\n\nZa druhé, a to je rozhodující, vývoj byl zastaven kvůli krvácení u dětí. Účinnost není hodnota sama o sobě; posuzuje se spolu s tím, co ji provází.\n\nLátka, která funguje a zároveň způsobuje cévní potíže, není nejlepší volba. Je to důvod, proč se přestala vyvíjet.",
+        "en": "In terms of measured muscle mass gain after a single dose it probably holds, and it is a real result from a proper trial.\n\nTwo things limit it fundamentally, though.\n\nFirst, mass increases, not strength. Across the whole myostatin blockade field it emerged that muscle grows while strength and mobility do not improve. The tissue gained is not wired and trained to be usable.\n\nSecond, and decisively, development was halted because of bleeding in children. Efficacy is not a value in itself; it is judged together with what accompanies it.\n\nA substance that works and causes vascular problems is not the best choice. It is the reason it stopped being developed."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Ty potíže byly jen krvácení z nosu, to není nic vážného.",
+        "en": "The problems were just nosebleeds; that's nothing serious."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Samotné krvácení z nosu vážné není a nikdo netvrdí, že děti ve studii byly v ohrožení života. Podstatné je něco jiného.\n\nKrvácení a rozšířené drobné cévky byly příznakem, ne nemocí. Ukazovaly, že látka narušuje stěnu cév, a to v celém těle, ne jen v nose. Co se v nose projeví krvácením, se jinde projevit nemusí vůbec, dokud se něco nestane.\n\nA teď to, co dodává celé věci váhu. Studie probíhala u dětí s onemocněním, které nemá jinou léčbu a končí předčasnou smrtí. V takové situaci se laťka pro zastavení studie nastavuje vysoko, protože alternativou je nedělat nic.\n\nPřesto se rozhodlo studii zastavit. To není rozhodnutí, které by se dělalo kvůli krvácení z nosu.",
+        "en": "A nosebleed itself is not serious and nobody claims the children in the trial were in danger of their lives. Something else matters.\n\nThe bleeding and dilated small vessels were a symptom, not the disease. They showed the substance disrupts the vessel wall, and does so throughout the body, not only in the nose. What shows as bleeding in the nose may not show at all elsewhere until something happens.\n\nAnd now what gives the matter its weight. The trial was in children with a disease that has no other treatment and ends in early death. In that situation the bar for halting a trial is set high, because the alternative is doing nothing.\n\nThe decision was nonetheless to halt it. That is not a decision made over nosebleeds."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Firma na tom vydělala jinde, takže to nebylo o bezpečnosti, ale o penězích.",
+        "en": "The company made money elsewhere, so it wasn't about safety but about money."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Je pravda, že z příbuzných molekul později vznikly registrované léky, a je pravda, že vydělaly. Závěr z toho ale neplyne.\n\nTy pozdější molekuly vznikly právě proto, že se pochopilo, co u ACE-031 selhalo. Byly upravené tak, aby zachytávaly jen část toho, co zachytávala původní past, a vyhnuly se tím cévním potížím.\n\nJinými slovy: bezpečnostní problém byl skutečný, byl pochopen a řešením byla jiná molekula. Kdyby šlo jen o peníze, bylo by jednodušší pokračovat s látkou, která už byla ve fázi 2.\n\nA k tomu: onemocnění, na které se ACE-031 vyvíjel, patří mezi ta, pro která platí zvláštní pobídky. Trh tam nebyl překážkou.",
+        "en": "It is true that registered medicines later grew from related molecules, and true that they made money. The conclusion does not follow.\n\nThose later molecules arose precisely because what failed with ACE-031 was understood. They were modified to capture only part of what the original trap captured, and thereby avoided the vascular problems.\n\nIn other words: the safety problem was real, it was understood, and the solution was a different molecule. If it were only about money, continuing with a substance already in phase 2 would have been simpler.\n\nAnd besides: the disease ACE-031 was developed for is among those with special incentives. The market was not the obstacle there."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "human_trials",
+    "route": [
+      "subcutaneous"
+    ],
+    "unit": "mg",
+    "startingDose": "ve studiích se podávaly dávky přepočtené na tělesnou hmotnost, řádově 1 až 3 mg na kilogram",
+    "maintenanceDose": "ve studii u dětí se podávalo jednou za dva týdny",
+    "maxReported": "3 mg na kilogram tělesné hmotnosti",
+    "frequency": "jednou za dva až čtyři týdny, vzhledem k dlouhému poločasu",
+    "timing": {
+      "cs": "Denní doba nemá u látky s poločasem dvou týdnů žádný význam.",
+      "en": "The time of day has no significance for a substance with a two-week half-life."
+    },
+    "notes": {
+      "cs": "Dávky ze studií existují a jsou známé, což je v tomhle katalogu spíš výjimka. Jenže právě při nich se objevily cévní potíže, které vedly k zastavení vývoje.\n\nTo staví dávkování u téhle látky do zvláštní polohy: čísla jsou k dispozici a zároveň jsou to čísla, u kterých se ví, co způsobila.\n\nPřepočet: vialka 1 mg naředěná 1 ml bakteriostatické vody dá 1 mg/ml, tedy 0,01 mg na jeden dílek inzulinové stříkačky U-100. Dávka odpovídající studijnímu rozmezí by u člověka o hmotnosti 80 kg znamenala desítky až stovky miligramů, tedy množství, které je u fúzního proteinu prakticky i finančně nedosažitelné.\n\nProto se v praxi podávají dávky řádově nižší, o kterých se neví nic.\n\nA praktická poznámka: první příznaky, které ve studii vedly k jejímu zastavení, byly krvácení z nosu a drobné rozšířené cévky na kůži nebo na dásních. Jsou to viditelné známky a stojí za to o nich vědět.",
+      "en": "Trial doses exist and are known, which in this catalogue is rather the exception. But it was at those very doses that the vascular problems leading to termination appeared.\n\nThat places dosing here in a peculiar position: the figures are available and are at the same time figures whose consequences are known.\n\nConversion: a 1 mg vial reconstituted with 1 ml of bacteriostatic water gives 1 mg/ml, i.e. 0.01 mg per mark on a U-100 insulin syringe. A dose matching the trial range would mean tens to hundreds of milligrams for an 80 kg person, an amount practically and financially unattainable for a fusion protein.\n\nSo in practice doses orders of magnitude lower are given, about which nothing is known.\n\nAnd a practical note: the first signs that led to the trial's termination were nosebleeds and small dilated vessels on the skin or gums. They are visible and worth knowing about."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "ve studiích se podávalo jednou za dva týdny po dobu několika měsíců",
+    "washout": "vzhledem k poločasu dvou týdnů trvá vymizení z těla přes měsíc",
+    "notes": {
+      "cs": "U látky s poločasem dvou týdnů má pojem pauzy jiný obsah než u peptidů. Po posledním podání zůstává v těle měsíc a při opakovaném podávání se dávky hromadí.\n\nTo znamená, že se nedá zastavit včas. Nežádoucí účinky, které se ve studii objevily, se rozvíjely postupně a v době, kdy byly patrné, byla v těle už další dávka.",
+      "en": "For a substance with a two-week half-life the notion of a break means something different than for peptides. After the last dose it stays in the body for a month, and with repeated administration doses accumulate.\n\nThat means it cannot be stopped in time. The adverse effects seen in the trial developed gradually, and by the time they were apparent another dose was already in the body."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      1,
+      5
+    ],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce, chráněný před světlem a mrazem. U velkého fúzního proteinu je skladování citlivější než u peptidů.",
+      "en": "Powder refrigerated, protected from light and freezing. For a large fusion protein, storage is more delicate than for peptides."
+    },
+    "storageReconstituted": {
+      "cs": "Po naředění v chladničce, rozhodně netřepat. Velký protein se prudkým mícháním a pěněním poškodí a ztratí funkci, aniž by to bylo na roztoku vidět.",
+      "en": "Refrigerated after reconstitution, and definitely not shaken. A large protein is damaged by vigorous mixing and foaming and loses function without the solution looking any different."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Technicky platí přísnější pravidla než u peptidů: netřepat, nepěnit, nevystavovat teplu.\n\nPodstatnější je ale něco jiného, stejně jako u follistatinu. Fúzní protein téhle velikosti musí vyrobit živé buňky a musí být správně poskládaný, aby fungoval. Špatně poskládaný protein vypadá v roztoku stejně, odměří se stejně přesně a buď nedělá nic, nebo vyvolá imunitní reakci.\n\nVýroba a čištění takové molekuly jsou nákladné postupy z biotechnologické výroby léků. Cena, za kterou se ACE-031 na šedém trhu nabízí, tomu obvykle neodpovídá.\n\nOvěřit obsah vialky nelze. U látky, u které se ví, jak vypadají první příznaky problému, je to obzvlášť nepříjemné: člověk neví, jestli riskuje, nebo si píchá vodu.",
+      "en": "Technically, stricter rules apply than for peptides: do not shake, do not foam, do not expose to heat.\n\nBut something else matters more, as with follistatin. A fusion protein of this size must be made by living cells and must be folded correctly to work. A misfolded protein looks identical in solution, measures out just as precisely, and either does nothing or provokes an immune reaction.\n\nMaking and purifying such a molecule are costly processes from biotech drug manufacture. The price ACE-031 is offered at on the grey market usually does not match that.\n\nThe vial's contents cannot be verified. For a substance whose first warning signs are known, that is particularly awkward: a person does not know whether they are taking a risk or injecting water."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [
+      {
+        "cs": "Krvácení z nosu",
+        "en": "Nosebleeds"
+      },
+      {
+        "cs": "Rozšířené drobné cévky na kůži nebo na dásních",
+        "en": "Dilated small blood vessels on the skin or gums"
+      }
+    ],
+    "common": [
+      {
+        "cs": "Reakce v místě vpichu",
+        "en": "Injection site reactions"
+      },
+      {
+        "cs": "Bolest hlavy",
+        "en": "Headache"
+      },
+      {
+        "cs": "Únava",
+        "en": "Fatigue"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Krvácení z dásní",
+        "en": "Bleeding gums"
+      },
+      {
+        "cs": "Tvorba modřin",
+        "en": "Easy bruising"
+      }
+    ],
+    "serious": [
+      {
+        "cs": "Krvácivé projevy, které vedly k zastavení klinické studie",
+        "en": "Bleeding manifestations that led to the trial being halted"
+      },
+      {
+        "cs": "Imunitní reakce proti podávanému proteinu",
+        "en": "Immune reaction against the administered protein"
+      }
+    ],
+    "frequencyDataSource": "clinical_trials",
+    "onsetTiming": {
+      "cs": "Cévní potíže se ve studii rozvíjely postupně, během několika podání. Nebyly to okamžité reakce, ale příznaky, které se objevovaly a přibývaly.",
+      "en": "The vascular problems developed gradually over several doses in the trial. They were not immediate reactions but signs that appeared and accumulated."
+    },
+    "reversibility": {
+      "cs": "Po zastavení podávání potíže ustupovaly, ale vzhledem k poločasu dvou týdnů to trvalo déle než u kratších látek.",
+      "en": "After dosing stopped the problems regressed, but given the two-week half-life it took longer than with shorter-acting substances."
+    },
+    "note": {
+      "cs": "Frekvence pocházejí z klinických studií a jsou to jedna z mála položek v tomhle katalogu, kde sloupec závažných účinků není odhad, ale záznam toho, co se skutečně stalo.\n\nZa zmínku stojí, kde se ty účinky objevily: u dětí s onemocněním, které nemá jinou léčbu, tedy ve skupině, kde se s rizikem počítá víc než jinde. Přesto vedly k zastavení studie.\n\nU zdravého člověka, který si látku podává kvůli svalové hmotě, se poměr přínosu a rizika posouvá ještě dál nepříznivým směrem.",
+      "en": "The frequencies come from clinical trials, and this is one of the few entries in this catalogue where the serious-effects column is not an estimate but a record of what actually happened.\n\nIt is worth noting where those effects appeared: in children with a disease that has no other treatment, a group where risk is accepted more readily than elsewhere. They nonetheless led to the trial being halted.\n\nIn a healthy person injecting the substance for muscle mass, the benefit-risk balance shifts further in the unfavourable direction."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Poruchy srážlivosti krve nebo sklon ke krvácení",
+        "en": "Bleeding disorders or a tendency to bleed"
+      },
+      {
+        "cs": "Užívání léků proti srážení krve",
+        "en": "Use of anticoagulants"
+      },
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Nedospělý věk",
+        "en": "Minors"
+      },
+      {
+        "cs": "Onemocnění cév",
+        "en": "Vascular disease"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Vysoký krevní tlak",
+        "en": "High blood pressure"
+      },
+      {
+        "cs": "Chudokrevnost nebo poruchy krvetvorby",
+        "en": "Anaemia or blood-forming disorders"
+      },
+      {
+        "cs": "Autoimunitní onemocnění",
+        "en": "Autoimmune disease"
+      },
+      {
+        "cs": "Sportovní zátěž pod dopingovou kontrolou",
+        "en": "Competitive sport under anti-doping testing"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Kdokoli užívající léky proti srážení krve",
+          "en": "Anyone taking anticoagulants"
+        },
+        "concern": {
+          "cs": "Látka narušuje stěnu cév a ve studii vedla ke krvácení i u lidí, kteří žádné takové léky neužívali. Souběh s léky proti srážení je nejrizikovější kombinace, jaká u téhle látky přichází v úvahu.",
+          "en": "The substance disrupts the vessel wall and in the trial caused bleeding even in people taking no such drugs. Combining it with anticoagulants is the riskiest combination this substance allows."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Zdraví lidé užívající látku kvůli svalové hmotě",
+          "en": "Healthy people using it for muscle mass"
+        },
+        "concern": {
+          "cs": "Cévní potíže se objevily u dětí, u kterých byla alternativou žádná léčba. U zdravého člověka je jedinou výhrou nárůst svalové hmoty bez odpovídajícího nárůstu síly, a to riziko krvácení nevyváží.",
+          "en": "The vascular problems appeared in children whose alternative was no treatment at all. In a healthy person the only gain is muscle mass without a matching gain in strength, and that does not outweigh a bleeding risk."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Mladiství",
+          "en": "Adolescents"
+        },
+        "concern": {
+          "cs": "Cévní potíže se ve studii objevily právě u dětí. Podávat látku dospívajícímu mimo klinickou studii je zásah bez jakéhokoli opodstatnění.",
+          "en": "The vascular problems in the trial appeared precisely in children. Giving the substance to an adolescent outside a clinical trial is an intervention without any justification."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Žádná data. Bílkoviny, které past zachytává, mají v těhotenství vlastní úlohy ve vývoji tkání i cév.",
+          "en": "No data. The proteins the trap captures have their own roles in pregnancy, in the development of tissues and blood vessels."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Léky proti srážení krve a protidestičkové léky",
+        "description": {
+          "cs": "Krvácivé projevy se sčítají. U látky, která k zastavení studie vedla právě kvůli krvácení, je to nejzávažnější možná kombinace.",
+          "en": "Bleeding manifestations add up. For a substance whose trial was halted precisely because of bleeding, that is the gravest possible combination."
+        },
+        "severity": "high",
+        "evidenceBasis": "theoretical"
+      },
+      {
+        "with": "Protizánětlivé léky ze skupiny nesteroidních",
+        "description": {
+          "cs": "Zvyšují sklon ke krvácení a dráždí sliznice. Souběh s látkou narušující cévní stěnu riziko zvyšuje.",
+          "en": "They increase bleeding tendency and irritate mucous membranes. Combining them with a substance that disrupts the vessel wall raises the risk."
+        },
+        "severity": "high",
+        "evidenceBasis": "theoretical"
+      },
+      {
+        "with": "Follistatin a jiné látky blokující myostatin",
+        "description": {
+          "cs": "Působí na stejnou rodinu bílkovin. Součet znamená širší past a s ní i větší pravděpodobnost, že se zachytí něco, co zachyceno být nemělo.",
+          "en": "They act on the same protein family. The combination means a broader trap and with it a greater likelihood of capturing something that should not have been captured."
+        },
+        "severity": "high",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Krvácení z nosu, zejména opakované",
+        "en": "Nosebleeds, especially recurrent ones"
+      },
+      {
+        "cs": "Drobné rozšířené cévky na kůži, na rtech nebo na dásních",
+        "en": "Small dilated blood vessels on the skin, lips or gums"
+      },
+      {
+        "cs": "Krvácení z dásní nebo snadná tvorba modřin",
+        "en": "Bleeding gums or easy bruising"
+      },
+      {
+        "cs": "Bolest šlachy nebo kloubu při zátěži",
+        "en": "Tendon or joint pain under load"
+      },
+      {
+        "cs": "Vyrážka, horečka nebo otok po podání",
+        "en": "Rash, fever or swelling after dosing"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Sliznice nosu a dásní a kůže, protože právě tam se první příznaky ve studii objevily",
+        "en": "The nasal and gum mucosa and the skin, since that is where the first signs appeared in the trial"
+      },
+      {
+        "cs": "Krevní obraz včetně krevních destiček",
+        "en": "Blood count including platelets"
+      },
+      {
+        "cs": "Objektivní síla, ne obvod svalu, protože právě v tom rozdílu spočívá výsledek celého oboru",
+        "en": "Objective strength rather than muscle circumference, since that distinction is the finding of the whole field"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "follistatin-344",
+      "relationship": "avoid",
+      "rationale": {
+        "cs": "Obě látky vyřazují myostatin, jen jinou cestou: ACE-031 ho zachytává v krvi, follistatin blokuje jeho i příbuzné bílkoviny.\n\nKombinace tedy nepřidává mechanismus, jen rozšiřuje past. A právě šířka pasti byla důvodem, proč se ACE-031 přestal vyvíjet: zachytávala i bílkoviny s úlohou v cévách a následkem bylo krvácení.\n\nSpojit dvě látky, které obě zachytávají celou rodinu bílkovin, znamená zvýšit pravděpodobnost, že se odstraní něco, co odstraněno být nemělo. U ACE-031 se ví, jak to dopadlo.",
+        "en": "Both substances take myostatin out of action, by different routes: ACE-031 captures it in the blood, follistatin blocks it and related proteins.\n\nThe combination therefore adds no mechanism, only widens the trap. And the width of the trap was precisely why ACE-031 stopped being developed: it captured proteins with roles in blood vessels and the consequence was bleeding.\n\nJoining two substances that both capture a whole protein family raises the likelihood of removing something that should not have been removed. With ACE-031 it is known how that turned out."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Rozšířená past zachytávající víc bílkovin z téže rodiny",
+          "en": "A widened trap capturing more proteins from the same family"
+        },
+        {
+          "cs": "Zvýšené riziko krvácivých projevů, které u ACE-031 vedly k zastavení studie",
+          "en": "Increased risk of the bleeding manifestations that halted the ACE-031 trial"
+        },
+        {
+          "cs": "Přírůstek hmoty bez odpovídajícího nárůstu síly z obou látek",
+          "en": "Mass gain without a matching gain in strength from both substances"
+        },
+        {
+          "cs": "Blokáda aktivinu z follistatinu zůstává v plné míře",
+          "en": "Follistatin's activin blockade remains in full"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "not_for_human_use",
+    "detail": {
+      "cs": "Není a nikdy nebyl léčivem. Klinický vývoj byl zastaven z bezpečnostních důvodů ve fázi 2 a definitivně ukončen.\n\nProdává se jako reagencie pro laboratorní použití nebo s označením „pouze pro výzkumné účely\".",
+      "en": "It is not and never was a medicine. Clinical development was halted for safety reasons in phase 2 and terminated definitively.\n\nIt is sold as a laboratory reagent or labelled \"for research use only\"."
+    },
+    "wadaProhibited": true,
+    "wadaCategory": "S4 — hormonální a metabolické modulátory (látky snižující účinek myostatinu)",
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaný a k humánnímu použití se prodávat nesmí.\n\nPro sportovce platí zákaz stále, tedy i mimo soutěž. Látky snižující účinek myostatinu jsou na seznamu zakázaných látek uvedeny výslovně.",
+      "en": "It is registered neither in Czechia nor in the European Union and may not be sold for human use.\n\nFor athletes the ban applies at all times, including out of competition. Substances that reduce myostatin's effect are named explicitly on the prohibited list."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 20,
+    "glyph": "muscle"
+  },
+  "sources": [
+    {
+      "title": "A soluble activin type IIB receptor improves muscle mass in healthy volunteers",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=ACE-031+ACVR2B+healthy+volunteers+muscle",
+      "type": "pubmed"
+    },
+    {
+      "title": "ACE-031 in Duchenne muscular dystrophy — halted trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=ACE-031+Duchenne+muscular+dystrophy+trial",
+      "type": "pubmed"
+    },
+    {
+      "title": "Myostatin inhibition in humans — muscle mass without strength",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=myostatin+inhibitor+clinical+trial+muscle+mass+strength",
+      "type": "review"
+    },
+    {
+      "title": "WADA — seznam zakázaných látek",
+      "url": "https://www.wada-ama.org/en/prohibited-list",
+      "type": "regulatory"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}
