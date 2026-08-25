@@ -568,5 +568,18 @@
       "count_other": "{{count}} tvrzení"
     },
     "whatIsPeptideLink": "Co je vlastně peptid a proč to není totéž"
+  },
+  "stack": {
+    "title": "Sestava",
+    "intro": "Přidejte další látky a uvidíte, co katalog říká o jednotlivých dvojicích. Není to nástroj na skládání protokolů: ukazuje jen to, co je v datech, a nejužitečnější bývá tam, kde upozorní na překryv nebo na chybějící údaje.",
+    "add": "Přidat látku",
+    "choose": "Vyberte látku",
+    "remove": "Odebrat ze sestavy",
+    "awaitingInput": "Přidejte aspoň jednu další látku.",
+    "summary": "{{total}} dvojic, z toho {{avoid}} k vyhnutí, {{redundant}} s překrývajícím se mechanismem a {{unknown}} bez záznamu.",
+    "noRecord": "bez záznamu",
+    "noRecordDetail": "O společném podávání téhle dvojice katalog neuvádí nic. Je to nejčastější případ a znamená to, že se o kombinaci neví, ne že je v pořádku.",
+    "recordedIn": "Vztah je zapsaný u látky",
+    "disclaimer": "Absence záznamu není doporučení. U většiny dvojic v tomhle katalogu neexistují humánní data o společném podávání, takže každá kombinace je krok do neznáma, i když obě látky zvlášť vypadají prozkoumaně."
   }
 }

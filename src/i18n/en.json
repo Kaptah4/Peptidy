@@ -550,5 +550,18 @@
       "count_other": "{{count}} claims"
     },
     "whatIsPeptideLink": "What a peptide actually is, and why this is not one"
+  },
+  "stack": {
+    "title": "Stack",
+    "intro": "Add further substances and see what the catalogue says about each pair. This is not a tool for building protocols: it shows only what is in the data, and it is most useful where it points out an overlap or missing information.",
+    "add": "Add a substance",
+    "choose": "Choose a substance",
+    "remove": "Remove from the stack",
+    "awaitingInput": "Add at least one more substance.",
+    "summary": "{{total}} pairs, of which {{avoid}} to avoid, {{redundant}} with an overlapping mechanism and {{unknown}} with no record.",
+    "noRecord": "no record",
+    "noRecordDetail": "The catalogue says nothing about giving this pair together. That is the most common case, and it means the combination is unknown, not that it is fine.",
+    "recordedIn": "The relationship is recorded under",
+    "disclaimer": "An absent record is not a recommendation. For most pairs in this catalogue there are no human data on combined use, so every combination is a step into the unknown, even when both substances look well studied on their own."
   }
 }

@@ -11,6 +11,7 @@ import {
   SubHeading,
 } from "@/components/sections/CompoundSection";
 import { EmptySection } from "@/components/sections/EmptySection";
+import { StackBuilder } from "@/components/detail/StackBuilder";
 import { CombinationsNotice, Notice } from "@/components/disclaimers/Notices";
 
 const RELATIONSHIP_COLOR: Record<Relationship, string> = {
@@ -235,6 +236,9 @@ export function SafetySections({ compound }: { compound: Compound }) {
             })}
           </ul>
         )}
+
+        {/* Sestava je součástí téhle sekce, ne samostatná obrazovka. */}
+        <StackBuilder compoundId={compound.id} />
       </CompoundSection>
 
       <CompoundSection index={14} title={t("section.myths")}>
