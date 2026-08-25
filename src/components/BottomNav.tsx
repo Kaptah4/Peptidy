@@ -22,7 +22,13 @@ export function BottomNav() {
   return (
     <nav
       className="shrink-0 border-t border-line bg-surface/95 backdrop-blur"
-      style={{ paddingBottom: "env(safe-area-inset-bottom)" }}
+      /*
+       * Pod ikonami zůstává jen tolik místa, aby se klepnutí nepralo
+       * s gestem domovského indikátoru. Celý pruh iOS bezpečné zóny by
+       * navigaci odsunul zhruba centimetr nad okraj a vypadala by,
+       * jako by se vznášela.
+       */
+      style={{ paddingBottom: "max(calc(env(safe-area-inset-bottom) - 14px), 6px)" }}
       aria-label={t("nav.catalog")}
     >
       <ul className="mx-auto flex max-w-lg">
