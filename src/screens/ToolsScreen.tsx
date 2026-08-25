@@ -2,6 +2,7 @@ import { useTranslation } from "react-i18next";
 import { useSearchParams } from "react-router";
 
 import { LevelChartTool } from "@/components/tools/LevelChartTool";
+import { TierListTool } from "@/components/tools/TierListTool";
 import { ReconstitutionTool } from "@/components/tools/ReconstitutionTool";
 
 /**
@@ -13,6 +14,7 @@ import { ReconstitutionTool } from "@/components/tools/ReconstitutionTool";
 const TOOLS = [
   { id: "redeni", labelKey: "tools.reconstitution.title" },
   { id: "hladina", labelKey: "tools.levels.title" },
+  { id: "tier-list", labelKey: "tierList.title" },
 ] as const;
 
 type ToolId = (typeof TOOLS)[number]["id"];
@@ -36,7 +38,10 @@ export function ToolsScreen() {
     <section>
       <h1 className="mb-4 text-xl text-ink">{t("screens.tools.title")}</h1>
 
-      <div role="tablist" className="mb-6 flex border-b border-line">
+      <div
+        role="tablist"
+        className="mb-6 flex gap-6 overflow-x-auto border-b border-line whitespace-nowrap"
+      >
         {TOOLS.map((tool) => (
           <button
             key={tool.id}
@@ -44,18 +49,20 @@ export function ToolsScreen() {
             role="tab"
             aria-selected={active === tool.id}
             onClick={() => select(tool.id)}
-            className={`-mb-px border-b px-1 pb-2.5 text-sm transition-colors ${
+            className={`-mb-px shrink-0 border-b px-1 pb-2.5 text-sm transition-colors ${
               active === tool.id
                 ? "border-accent text-ink"
                 : "border-transparent text-ink-dim hover:text-ink-muted"
-            } ${tool.id === TOOLS[0].id ? "mr-6" : ""}`}
+            }`}
           >
             {t(tool.labelKey)}
           </button>
         ))}
       </div>
 
-      {active === "redeni" ? <ReconstitutionTool /> : <LevelChartTool />}
+      {active === "redeni" && <ReconstitutionTool />}
+      {active === "hladina" && <LevelChartTool />}
+      {active === "tier-list" && <TierListTool />}
     </section>
   );
 }

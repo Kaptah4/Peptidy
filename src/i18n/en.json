@@ -574,8 +574,7 @@
     "pool": "Unassigned",
     "poolHint": "Tap a substance and then the row it belongs to.",
     "pickedHint": "Now tap the row it belongs to.",
-    "export": "Save as image",
-    "link": "Tier list"
+    "export": "Save as image"
   },
   "marketPresence": {
     "widespread": "widely sold",

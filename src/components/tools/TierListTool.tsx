@@ -1,6 +1,5 @@
 import { useMemo, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
-import { Link } from "react-router";
 
 import { COMPOUNDS } from "@/data/compounds";
 import type { Category } from "@/data/schema";
@@ -41,13 +40,13 @@ function loadAssignments(): Stored {
 }
 
 /**
- * Tier list nad katalogem.
+ * Tier list nad katalogem, jako jeden z nástrojů.
  *
  * Zařazení se u subjektivních os dělá klepnutím: nejdřív látka, potom pruh.
  * Přetahování by na mobilu bylo nespolehlivé a tahle aplikace se používá
  * hlavně na telefonu.
  */
-export function TierListScreen() {
+export function TierListTool() {
   const { t } = useTranslation();
 
   const [axis, setAxis] = useState<Axis>("evidence");
@@ -160,11 +159,6 @@ export function TierListScreen() {
 
   return (
     <section>
-      <Link to="/" className="mb-4 inline-block text-xs text-ink-dim underline underline-offset-2">
-        {t("common.backToCatalog")}
-      </Link>
-
-      <h1 className="mb-2 text-xl text-ink">{t("tierList.title")}</h1>
       <p className="mb-5 text-sm leading-relaxed text-ink-muted">{t("tierList.intro")}</p>
 
       <div className="mb-4 flex flex-wrap gap-2">
