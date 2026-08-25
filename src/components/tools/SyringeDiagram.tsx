@@ -3,15 +3,19 @@
  *
  * Kreslí se tenkými linkami jako technický nákres, ve stejném jazyce jako
  * ikony kategorií a záhlaví detailu. Smyslem není hezký obrázek, ale odpověď
- * na jedinou otázku: kam až natáhnout píst. Dílky odpovídají skutečnému
- * dělení stříkačky, takže rozdíl mezi U-100 a U-40 je vidět na první pohled.
+ * na jedinou otázku: kam až natáhnout píst.
+ *
+ * Orientace odpovídá skutečné stříkačce: jehla vlevo, píst vpravo a nula na
+ * stupnici u jehly, protože prázdná stříkačka má píst zaražený dopředu.
+ * Natažený objem tedy přibývá od jehly směrem k pístu, stejně jako se plní
+ * doopravdy.
  */
 
 const WIDTH = 320;
 const HEIGHT = 74;
 
 /** Tělo válce, do kterého se kreslí stupnice. */
-const BARREL_X = 26;
+const BARREL_X = 62;
 const BARREL_Y = 24;
 const BARREL_W = 232;
 const BARREL_H = 22;
@@ -51,7 +55,7 @@ export function SyringeDiagram({
     );
   }
 
-  // Popisky jen po pětině stupnice, aby se čísla nemačkala.
+  // Popisky jen po čtvrtinách stupnice, aby se čísla nemačkala.
   const labels = [0, 0.25, 0.5, 0.75, 1].map((fraction) => (
     <text
       key={fraction}
@@ -68,13 +72,8 @@ export function SyringeDiagram({
 
   return (
     <figure className="mt-4">
-      <svg
-        viewBox={`0 0 ${WIDTH} ${HEIGHT}`}
-        className="w-full"
-        role="img"
-        aria-label={label}
-      >
-        {/* Píst vlevo */}
+      <svg viewBox={`0 0 ${WIDTH} ${HEIGHT}`} className="w-full" role="img" aria-label={label}>
+        {/* Jehla vlevo, u ní je na stupnici nula */}
         <line
           x1={6}
           y1={BARREL_Y + BARREL_H / 2}
@@ -83,16 +82,8 @@ export function SyringeDiagram({
           stroke="var(--color-line-strong)"
           strokeWidth="1.2"
         />
-        <line
-          x1={6}
-          y1={BARREL_Y - 2}
-          x2={6}
-          y2={BARREL_Y + BARREL_H + 2}
-          stroke="var(--color-line-strong)"
-          strokeWidth="1.2"
-        />
 
-        {/* Natažený objem */}
+        {/* Natažený objem: přibývá od jehly směrem k pístu */}
         {fillW > 0 && (
           <rect
             x={BARREL_X}
@@ -117,17 +108,25 @@ export function SyringeDiagram({
         {ticks}
         {labels}
 
-        {/* Jehla vpravo */}
+        {/* Píst vpravo: dřík a opěrka palce */}
         <line
           x1={BARREL_X + BARREL_W}
           y1={BARREL_Y + BARREL_H / 2}
-          x2={WIDTH - 6}
+          x2={WIDTH - 8}
           y2={BARREL_Y + BARREL_H / 2}
           stroke="var(--color-line-strong)"
           strokeWidth="1.2"
         />
+        <line
+          x1={WIDTH - 8}
+          y1={BARREL_Y - 2}
+          x2={WIDTH - 8}
+          y2={BARREL_Y + BARREL_H + 2}
+          stroke="var(--color-line-strong)"
+          strokeWidth="1.2"
+        />
 
-        {/* Ryska v místě dávky */}
+        {/* Ryska v místě dávky, tedy tam, kam sahá píst */}
         <line
           x1={markerX}
           y1={BARREL_Y - 12}
@@ -138,12 +137,13 @@ export function SyringeDiagram({
         />
         <circle cx={markerX} cy={BARREL_Y - 12} r="2.2" fill="var(--color-accent)" />
 
-        {/* Když se dávka do stříkačky nevejde, ryska stojí na konci a pokračuje čárkovaně. */}
+        {/* Když se dávka do stříkačky nevejde, ryska stojí na konci stupnice
+            a pokračuje čárkovaně za ni. */}
         {units > capacity && (
           <line
             x1={BARREL_X + BARREL_W}
             y1={BARREL_Y + BARREL_H / 2}
-            x2={WIDTH - 6}
+            x2={WIDTH - 8}
             y2={BARREL_Y + BARREL_H / 2}
             stroke="var(--color-risk-4)"
             strokeWidth="1.4"

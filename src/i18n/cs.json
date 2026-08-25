@@ -490,10 +490,18 @@
         "aboveSyringe": "Dávka se do jedné stříkačky nevejde, strop je {{capacity}} dílků. Musela by se natahovat na víckrát, což je zbytečný zdroj chyb.",
         "doseExceedsVial": "Dávka je větší než celý obsah vialky. Zkontrolujte, jestli jsou čísla ve stejných jednotkách."
       },
-      "suggestion": "Při naředění {{ml}} ml by dávka vyšla na deset dílků, tedy do dobře čitelného pásma.",
       "unitsNote": "Dílky na inzulinové stříkačce jsou jednotky inzulinu, ne jednotky látky. S obsahem vialky nemají nic společného a při jiném objemu vody vyjde všechno jinak.",
       "stabilityNote": "Bez údaje o stabilitě se datum spotřeby nedá spočítat. U většiny látek v tomhle katalogu stabilita naředěného roztoku publikovaná není, a čísla, která kolují po internetu, pocházejí z obecných doporučení, ne z měření.",
-      "openFromDetail": "Otevřít v kalkulačce ředění"
+      "openFromDetail": "Otevřít v kalkulačce ředění",
+      "reverse": {
+        "title": "Kolika ml ředit",
+        "intro": "Obrácený výpočet: zadejte, na kolik dílků má dávka vyjít, a kalkulačka spočítá objem rozpouštědla.",
+        "targetUnits": "Cílový počet dílků",
+        "apply": "Použít",
+        "awaitingInput": "Vyplňte obsah vialky, cílovou dávku a počet dílků.",
+        "result": "Naředit {{ml}} ml, dávka pak vyjde na {{units}} dílků.",
+        "note": "Pásmo kolem deseti dílků se odměřuje pohodlně a je daleko od obou mezí. Pod dvěma dílky je odměření nepřesné, nad kapacitou stříkačky se dávka nevejde."
+      }
     },
     "levels": {
       "title": "Graf hladiny v čase",
