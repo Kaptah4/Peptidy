@@ -1,0 +1,611 @@
+{
+  "id": "gonadorelin",
+  "name": "Gonadorelin",
+  "aliases": [
+    "GnRH",
+    "LHRH",
+    "luteinizing hormone releasing hormone"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "peptide_hormone",
+  "classNote": {
+    "cs": "Přirozený hormon o deseti aminokyselinách, který v hypotalamu řídí celou pohlavní osu. Gonadorelin je jeho přesná syntetická kopie, ne upravený analog.\n\nZačátek i konec řetězce nesou chemické úpravy, které tělo provádí samo, a proto se zde neuvádí jednopísmenná sekvence: běžnými kódy je zapsat nelze.\n\nJe to hormon, který u kisspeptinu stojí o patro níž. Kisspeptin říká hypotalamu, aby vydal tenhle povel; gonadorelin je ten povel sám.",
+    "en": "A natural ten-amino-acid hormone that governs the entire reproductive axis from the hypothalamus. Gonadorelin is its exact synthetic copy, not a modified analog.\n\nBoth ends of the chain carry chemical modifications the body performs itself, which is why no single-letter sequence is given here: standard codes cannot express them.\n\nIt is the hormone one storey below kisspeptin. Kisspeptin tells the hypothalamus to issue this command; gonadorelin is that command itself."
+  },
+  "aminoAcidCount": 10,
+  "molecularWeight": 1182,
+  "categories": [
+    "reproductive"
+  ],
+  "primaryCategory": "reproductive",
+  "history": {
+    "discoveredYear": 1971,
+    "discoveredBy": "Andrew Schally a Roger Guillemin",
+    "originalPurpose": {
+      "cs": "Objeven při pátrání po hormonech hypotalamu, které řídí podvěsek mozkový. Bylo k tomu potřeba zpracovat statisíce zvířecích hypotalamů, aby se získalo množství, které stačilo k určení stavby molekuly.\n\nZa tenhle objev byla udělena Nobelova cena a otevřel celý obor. Gonadorelin byl použit nejprve jako diagnostický nástroj a jako léčba neplodnosti.",
+      "en": "Discovered while searching for the hypothalamic hormones that govern the pituitary. Hundreds of thousands of animal hypothalami had to be processed to obtain enough material to determine the molecule's structure.\n\nThat discovery earned a Nobel Prize and opened an entire field. Gonadorelin was first used as a diagnostic tool and as a treatment for infertility."
+    },
+    "milestones": [
+      {
+        "year": 1971,
+        "event": {
+          "cs": "Určena stavba molekuly. Ukázalo se, že jediný hormon o deseti aminokyselinách řídí uvolňování obou hormonů, které pak ovládají pohlavní žlázy.",
+          "en": "The molecule's structure was determined. A single ten-amino-acid hormone turned out to govern release of both hormones that in turn control the gonads."
+        }
+      },
+      {
+        "year": 1980,
+        "event": {
+          "cs": "Zaveden do praxe jako test funkce podvěsku mozkového a jako léčba neplodnosti podávaná pumpou, která napodobuje přirozený nárazový rytmus.",
+          "en": "Introduced into practice as a test of pituitary function and as an infertility treatment given by a pump mimicking the natural pulsatile rhythm."
+        }
+      },
+      {
+        "year": 1985,
+        "event": {
+          "cs": "Zjištění, které obor obrátilo naruby: analogy téhož hormonu podávané trvale osu nestimulují, ale vypínají. Z hormonu, který pohlavní osu zapíná, se tak stal základ léků, které ji potlačují.",
+          "en": "A finding that turned the field on its head: analogs of the same hormone given continuously do not stimulate the axis but shut it down. The hormone that switches the reproductive axis on thus became the basis of drugs that suppress it."
+        }
+      },
+      {
+        "year": 2020,
+        "event": {
+          "cs": "Objevuje se na šedém trhu jako náhrada za HCG při obnovování osy po anabolikách. Poločas dvou až čtyř minut přitom tenhle způsob použití zásadně komplikuje.",
+          "en": "It appears on the grey market as a substitute for HCG when restarting the axis after anabolic steroids. Yet a half-life of two to four minutes fundamentally complicates that use."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Registrovaný lék s úzkým a přesně vymezeným použitím: jako diagnostický test a jako léčba neplodnosti podávaná pumpou.\n\nJeho analogy, tedy upravené verze s dlouhým působením, jsou naopak široce používané, ale k opačnému účelu. Potlačují tvorbu pohlavních hormonů u nádoru prostaty, u endometriózy a u předčasné puberty.\n\nTenhle rozpor je u gonadorelinu klíčem ke všemu ostatnímu.",
+      "en": "A registered medicine with narrow, precisely defined use: as a diagnostic test and as an infertility treatment given by pump.\n\nIts analogs, modified long-acting versions, are by contrast widely used, but for the opposite purpose. They suppress sex hormone production in prostate cancer, endometriosis and precocious puberty.\n\nThat contradiction is the key to everything else about gonadorelin."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeHours": 0.05,
+    "halfLifeRange": "přibližně 2 až 4 minuty",
+    "halfLifeSource": "manufacturer_label",
+    "halfLifeSourceCitation": "Souhrn údajů o přípravcích s gonadorelinem",
+    "halfLifeNote": {
+      "cs": "Poločas dvou až čtyř minut je jeden z nejkratších v tomhle katalogu a je to hlavní vlastnost, ze které plyne všechno ostatní.\n\nPřirozený hormon se vyplavuje v nárazech, zhruba jednou za devadesát minut. Mezi nárazy hladina klesá téměř k nule a právě to je způsob, jakým celý systém funguje. Podvěsek mozkový na opakovaný nárazový podnět odpovídá; na trvalý přestane odpovídat úplně.\n\nProto se gonadorelin v léčbě neplodnosti podává pumpou, která nárazy napodobuje. Není to složitost navíc, je to jediný způsob, jak léčba funguje.\n\nA proto je jeho použití mimo tenhle rámec obtížné. Jednotlivá injekce vyvolá jeden krátký vzestup, který za pár hodin nezanechá stopu. Časté injekce se blíží trvalému podnětu, tedy tomu, co osu vypíná.",
+      "en": "A half-life of two to four minutes is among the shortest in this catalogue and it is the main property from which everything else follows.\n\nThe natural hormone is released in bursts, roughly every ninety minutes. Between bursts the level falls almost to zero, and that is how the whole system works. The pituitary responds to a repeated pulsatile stimulus; to a continuous one it stops responding entirely.\n\nHence in infertility treatment gonadorelin is given by a pump that mimics the bursts. That is not added complexity; it is the only way the treatment works.\n\nAnd hence its use outside that framework is difficult. A single injection produces one brief rise that leaves no trace within hours. Frequent injections approach a continuous stimulus, which is what shuts the axis down."
+    },
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje. Peptid se v trávicím traktu rozloží.",
+      "en": "It does not work by mouth. The peptide is broken down in the digestive tract."
+    },
+    "metabolism": {
+      "cs": "Velmi rychle se rozkládá peptidázami. Analogy používané k potlačení osy jsou upraveny právě proto, aby tomuhle rozkladu odolaly a působily trvale.",
+      "en": "Broken down very rapidly by peptidases. The analogs used to suppress the axis are modified precisely to resist that breakdown and act continuously."
+    }
+  },
+  "evidence": {
+    "grade": "A",
+    "summary": {
+      "cs": "Gonadorelin je hormon popsaný do detailu a jeho registrovaná použití jsou dobře doložená. Data jsou solidní; podstatné je, čeho se týkají.\n\nCo je doloženo: podání spolehlivě vyvolá vzestup luteinizačního a folikuly stimulujícího hormonu u člověka s funkčním podvěskem mozkovým. Toho se využívá jako diagnostického testu. A při podávání pumpou v nárazovém rytmu obnovuje ovulaci u žen s poruchou na úrovni hypotalamu.\n\nCo je doloženo neméně dobře a je to nejdůležitější: trvalé podávání látek téhle skupiny osu potlačuje. Na tom stojí léčba nádoru prostaty, endometriózy i předčasné puberty. Je to jeden z nejlépe prozkoumaných paradoxů v endokrinologii.\n\nCo doloženo není: použití k obnovování osy po anabolikách, kvůli kterému se gonadorelin na šedém trhu kupuje. Žádná studie u téhle skupiny neproběhla a fyziologie napovídá, že běžné schéma podávání je spíš na straně potlačení než stimulace.",
+      "en": "Gonadorelin is a hormone described in detail and its registered uses are well documented. The data are solid; what matters is what they cover.\n\nDocumented: administration reliably produces a rise in luteinising and follicle-stimulating hormone in a person with a functioning pituitary. That is used as a diagnostic test. And given by pump in a pulsatile rhythm it restores ovulation in women with a hypothalamic-level disorder.\n\nEqually well documented and most important: continuous administration of substances in this class suppresses the axis. Treatment of prostate cancer, endometriosis and precocious puberty rests on this. It is one of the best-studied paradoxes in endocrinology.\n\nNot documented: use for restarting the axis after anabolic steroids, the reason gonadorelin is bought on the grey market. No study in that group has been run, and physiology suggests the usual dosing scheme lies on the side of suppression rather than stimulation."
+    },
+    "humanTrialCount": 30,
+    "largestHumanTrialN": 300,
+    "findings": [
+      {
+        "claim": {
+          "cs": "Podání spolehlivě vyvolá vzestup luteinizačního hormonu u člověka s funkčním podvěskem mozkovým; využívá se to jako diagnostický test.",
+          "en": "Administration reliably produces a rise in luteinising hormone in a person with a functioning pituitary; this is used as a diagnostic test."
+        },
+        "species": "human",
+        "studyType": "open_label",
+        "outcome": "positive",
+        "citation": "Registrační dokumentace a klinická praxe stimulačního testu."
+      },
+      {
+        "claim": {
+          "cs": "Podávání pumpou v nárazovém rytmu obnovuje ovulaci u žen s poruchou na úrovni hypotalamu.",
+          "en": "Pump administration in a pulsatile rhythm restores ovulation in women with a hypothalamic-level disorder."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "positive",
+        "citation": "Klinické studie pulzního podávání gonadorelinu u hypotalamické amenorey."
+      },
+      {
+        "claim": {
+          "cs": "Trvalé podávání látek této skupiny vede k útlumu osy a k poklesu pohlavních hormonů; na tom stojí léčba nádoru prostaty a endometriózy.",
+          "en": "Continuous administration of substances in this class suppresses the axis and lowers sex hormones; treatment of prostate cancer and endometriosis rests on this."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "mixed",
+        "citation": "Klinická dokumentace analogů GnRH používaných k potlačení osy."
+      },
+      {
+        "claim": {
+          "cs": "Pro použití k obnovení osy po podávání anabolik nebyla publikována žádná klinická studie.",
+          "en": "For use in restarting the axis after anabolic steroid use, no clinical study has been published."
+        },
+        "species": "human",
+        "studyType": "review",
+        "outcome": "negative",
+        "citation": "Rešerše publikované literatury ke gonadorelinu."
+      }
+    ],
+    "replicationStatus": "independently_replicated"
+  },
+  "risk": {
+    "tier": "R2",
+    "reasons": [
+      {
+        "cs": "Registrovaný lék s dobře popsaným bezpečnostním profilem, ale pro použití jako diagnostický test a pro léčbu pumpou pod dohledem.",
+        "en": "A registered medicine with a well-characterised safety profile, but for use as a diagnostic test and for pump treatment under supervision."
+      },
+      {
+        "cs": "Sám o sobě je látka mírná: krátký poločas, přesná kopie vlastního hormonu, minimum vedlejších účinků.",
+        "en": "In itself the substance is mild: a short half-life, an exact copy of the body's own hormone, minimal side effects."
+      },
+      {
+        "cs": "Hlavní riziko neleží v látce, ale ve schématu podávání. Časté injekce se blíží trvalému podnětu a ten osu potlačuje, tedy dělá opak toho, co uživatel zamýšlí.",
+        "en": "The main risk lies not in the substance but in the dosing scheme. Frequent injections approach a continuous stimulus, and that suppresses the axis, doing the opposite of what the user intends."
+      },
+      {
+        "cs": "U člověka, který se snaží obnovit osu po anabolikách, je útlum osy nejhorší možný výsledek a přitom se pozná až po týdnech.",
+        "en": "In someone trying to restart the axis after steroids, axis suppression is the worst possible outcome, and it becomes apparent only after weeks."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Alergická reakce, u přípravku podávaného opakovaně možná i závažná",
+        "en": "Allergic reaction, potentially severe with repeated administration"
+      },
+      {
+        "cs": "Nadměrná odpověď vaječníků při léčbě neplodnosti",
+        "en": "Excessive ovarian response in fertility treatment"
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Útlum osy při častém podávání je hlavní obava a není teoretická. U analogů téhle látky je tenhle jev základem léčby a využívá se záměrně.",
+        "en": "Axis suppression with frequent dosing is the main concern and it is not theoretical. With analogs of this substance the phenomenon is the basis of treatment and is used deliberately."
+      },
+      {
+        "cs": "U analogů se popisuje takzvané počáteční vzplanutí: první podání osu nakrátko rozjede, než ji utlumí. U krátce působícího gonadorelinu tenhle jev nenastává stejným způsobem, ale ukazuje, jak snadno se u téhle dráhy převrátí účinek v opak.",
+        "en": "With the analogs, an initial flare is described: the first dose briefly drives the axis before suppressing it. With short-acting gonadorelin that does not occur in the same way, but it shows how easily the effect on this pathway inverts."
+      },
+      {
+        "cs": "Obnova osy po anabolikách je stav, kde na postupu záleží a kde jsou dostupné doložené možnosti. Experimentování s látkou, která může osu potlačit, tuhle situaci zhoršuje.",
+        "en": "Restarting the axis after steroids is a state where approach matters and documented options exist. Experimenting with a substance that can suppress the axis makes that situation worse."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Gonadorelin je povel, kterým hypotalamus říká podvěsku mozkovému, aby vyplavil luteinizační a folikuly stimulující hormon. Ty pak řídí varlata nebo vaječníky.\n\nPodstatné je, jak ten povel vypadá. Hypotalamus ho nevysílá trvale, ale v nárazech, zhruba jednou za hodinu a půl. Mezi nárazy je ticho a to ticho je stejně důležité jako povel sám.\n\nDůvod je v tom, jak receptor v podvěsku mozkovém funguje. Při nárazovém podnětu odpovídá spolehlivě. Při trvalém podnětu se během dnů uzavře a přestane reagovat úplně, takže se výdej obou hormonů zastaví a pohlavní žlázy se vypnou.\n\nTohle není vedlejší jev, ale nejlépe prozkoumaný paradox v endokrinologii, a medicína ho využívá záměrně. Léky odvozené od gonadorelinu s dlouhým působením se podávají právě proto, aby osu potlačily: u nádoru prostaty, u endometriózy a při zastavení předčasné puberty.\n\nZ toho plyne to nejdůležitější, co se dá o téhle látce říct. Rozdíl mezi tím, jestli osu zapne nebo vypne, neurčuje dávka, ale rytmus. A jednotlivé injekce podávané několikrát denně jsou blíž trvalému podnětu než nárazovému.",
+    "en": "Gonadorelin is the command by which the hypothalamus tells the pituitary to release luteinising and follicle-stimulating hormone. Those then govern the testes or ovaries.\n\nWhat matters is what that command looks like. The hypothalamus does not send it continuously but in bursts, roughly every ninety minutes. Between bursts there is silence, and that silence matters as much as the command.\n\nThe reason lies in how the pituitary receptor works. To a pulsatile stimulus it responds reliably. To a continuous one it closes down within days and stops responding entirely, so release of both hormones halts and the gonads switch off.\n\nThis is not a side phenomenon but the best-studied paradox in endocrinology, and medicine uses it deliberately. Long-acting drugs derived from gonadorelin are given precisely to suppress the axis: in prostate cancer, in endometriosis and to halt precocious puberty.\n\nFrom which follows the most important thing that can be said about this substance. What decides whether the axis switches on or off is not the dose but the rhythm. And single injections given several times a day are closer to a continuous stimulus than a pulsatile one."
+  },
+  "mechanismSimple": {
+    "cs": "Je to povel, kterým mozek objednává pohlavní hormony, a funguje jen v nárazech s pauzami. Při trvalém podávání osu naopak vypne, a přesně tak se v medicíně používají jeho analogy k potlačení tvorby testosteronu. Rozdíl mezi zapnutím a vypnutím nedělá dávka, ale rytmus.",
+    "en": "It is the command by which the brain orders sex hormones, and it works only in bursts with pauses. Given continuously it shuts the axis down instead, and that is exactly how its analogs are used in medicine to suppress testosterone production. What separates on from off is not the dose but the rhythm."
+  },
+  "claimedUses": [
+    {
+      "cs": "Test funkce podvěsku mozkového",
+      "en": "A test of pituitary function"
+    },
+    {
+      "cs": "Léčba neplodnosti podávaná pumpou",
+      "en": "Infertility treatment given by pump"
+    },
+    {
+      "cs": "Obnovení osy po podávání anabolik",
+      "en": "Restarting the axis after anabolic steroids"
+    },
+    {
+      "cs": "Zvýšení testosteronu",
+      "en": "Raising testosterone"
+    },
+    {
+      "cs": "Udržení funkce varlat při podávání testosteronu",
+      "en": "Maintaining testicular function during testosterone therapy"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Vzestup luteinizačního a folikuly stimulujícího hormonu po jednorázovém podání",
+      "en": "A rise in luteinising and follicle-stimulating hormone after a single dose"
+    },
+    {
+      "cs": "Obnovení ovulace při podávání pumpou v nárazovém rytmu",
+      "en": "Restored ovulation with pump administration in a pulsatile rhythm"
+    },
+    {
+      "cs": "Útlum osy při trvalém podávání látek této skupiny",
+      "en": "Axis suppression with continuous administration of substances in this class"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Je to lepší než HCG na obnovu osy, protože působí výš a přirozeněji.",
+        "en": "It's better than HCG for restarting the axis, because it acts higher up and more naturally."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Působí opravdu výš a je to přesná kopie vlastního hormonu. Obojí sedí. Závěr z toho ale neplyne.\n\nHCG napodobuje luteinizační hormon a působí přímo na varlata. Jeho poločas je řádově dny a jedna injekce působí dlouho, takže se dá podávat obden.\n\nGonadorelin působí na podvěsek mozkový a jeho poločas jsou minuty. Aby napodobil přirozený rytmus, musel by se podávat pumpou zhruba každou hodinu a půl, což je způsob, jakým se v léčbě neplodnosti skutečně podává.\n\nInjekce několikrát denně nejsou nárazový rytmus. Jsou to buď příliš řídké podněty, které nic nezmění, nebo, při větší četnosti, podnět blížící se trvalému, který osu potlačuje.\n\nA k tomu: pro použití při obnově osy po anabolikách neexistuje u gonadorelinu žádná studie. U HCG existuje aspoň klinická praxe.",
+        "en": "It does act higher up and is an exact copy of the body's own hormone. Both are true. The conclusion does not follow.\n\nHCG mimics luteinising hormone and acts directly on the testes. Its half-life is measured in days and one injection acts for a long time, so it can be given every other day.\n\nGonadorelin acts on the pituitary and its half-life is minutes. To mimic the natural rhythm it would have to be given by pump roughly every ninety minutes, which is how it is actually given in infertility treatment.\n\nInjections several times a day are not a pulsatile rhythm. They are either stimuli too sparse to change anything or, at greater frequency, a stimulus approaching a continuous one, which suppresses the axis.\n\nAnd besides: for use in restarting the axis after steroids there is no study of gonadorelin. For HCG there is at least clinical practice."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Když je to přesná kopie vlastního hormonu, nemůže osu poškodit.",
+        "en": "Since it's an exact copy of the body's own hormone, it can't damage the axis."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Tohle je u gonadorelinu obzvlášť názorně vyvrácené, protože důkaz je součástí běžné medicíny.\n\nLéky používané k potlačení tvorby testosteronu u nádoru prostaty jsou analogy téhož hormonu. Nejsou to látky s opačným účinkem; je to tentýž signál podávaný jinak. Rozdíl je pouze v tom, že působí trvale místo nárazově.\n\nStejný princip se používá u endometriózy a při zastavení předčasné puberty u dětí. Ve všech případech se osa vypne a pohlavní hormony klesnou.\n\nJinými slovy: hormon, který osu zapíná, se podáváním v nesprávném rytmu stává lékem, který ji vypíná. To, že jde o kopii vlastního hormonu, na tom nic nemění, spíš naopak.",
+        "en": "With gonadorelin this is refuted particularly clearly, because the proof is part of ordinary medicine.\n\nThe drugs used to suppress testosterone production in prostate cancer are analogs of this same hormone. They are not substances with an opposite effect; they are the same signal given differently. The only difference is that they act continuously rather than in bursts.\n\nThe same principle is used in endometriosis and to halt precocious puberty in children. In every case the axis shuts down and sex hormones fall.\n\nIn other words: the hormone that switches the axis on becomes, when given in the wrong rhythm, a drug that switches it off. That it is a copy of the body's own hormone changes nothing about this, rather the reverse."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Píchám ho jednou denně, to je přece nárazové podávání.",
+        "en": "I inject it once a day, so that's pulsatile dosing."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Nárazový rytmus, na který osa odpovídá, je zhruba jeden podnět za devadesát minut. Jedna injekce denně tedy není nárazové podávání, ale jeden ojedinělý podnět.\n\nCo se po něm stane, je krátký vzestup obou hormonů, který za několik hodin odezní. Osa se tím nerozjede, protože rozjezd vyžaduje opakovaný podnět ve správném rytmu.\n\nA při snaze rytmus napodobit častějšími injekcemi se člověk blíží k opačnému konci: k trvalému podnětu, který osu potlačuje.\n\nProto se gonadorelin v léčbě neplodnosti podává pumpou. Není to komfort, je to jediný způsob, jak se rytmus dá dodržet.",
+        "en": "The pulsatile rhythm the axis responds to is roughly one stimulus every ninety minutes. One injection a day is therefore not pulsatile dosing but a single isolated stimulus.\n\nWhat follows is a brief rise in both hormones that subsides within hours. That does not start the axis, because starting it requires a repeated stimulus in the right rhythm.\n\nAnd trying to mimic the rhythm with more frequent injections moves one towards the opposite end: a continuous stimulus that suppresses the axis.\n\nThat is why gonadorelin is given by pump in infertility treatment. It is not a convenience; it is the only way the rhythm can be maintained."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "approved_label",
+    "route": [
+      "subcutaneous",
+      "intravenous"
+    ],
+    "unit": "mcg",
+    "startingDose": "diagnostický test: 100 mcg jednorázově nitrožilně",
+    "maintenanceDose": "léčba neplodnosti: 5 až 20 mcg pumpou každých 90 minut",
+    "maxReported": "komunitní praxe uvádí 100 až 200 mcg denně, což s registračním schématem nemá společného nic",
+    "frequency": "u testu jednorázově; u léčby pumpou každých 90 minut nepřetržitě",
+    "timing": {
+      "cs": "U diagnostického testu se odebírá krev v přesných odstupech po podání, protože se sleduje průběh vzestupu hormonu.",
+      "en": "For the diagnostic test, blood is drawn at precise intervals after dosing, since the course of the hormone rise is what is being tracked."
+    },
+    "notes": {
+      "cs": "Registrované dávkování se týká dvou zcela odlišných situací. U diagnostického testu jde o jedno podání a měření odpovědi. U léčby neplodnosti jde o nepřetržité podávání pumpou v devadesátiminutových intervalech, což je zařízení nošené na těle.\n\nU téhle látky je rytmus podávání důležitější než dávka a je to výjimka srovnatelná jen s kisspeptinem. Rozdíl mezi zapnutím a vypnutím osy nedělá množství, ale rozestupy.\n\nJak se to dělá mimo lékárnu: na šedém trhu se gonadorelin prodává jako prášek a podává se injekcí jednou až několikrát denně. Ani jedno neodpovídá registračnímu schématu: pro jednorázový test je to zbytečné, pro napodobení rytmu nedostatečné.\n\nPřepočet: vialka 2 mg naředěná 2 ml bakteriostatické vody dá 1 mg/ml, tedy 10 mcg na jeden dílek inzulinové stříkačky U-100. Dávka 100 mcg je pak 10 dílků.\n\nA poznámka, která je tu podstatnější než dávkování: pokud je cílem obnovit osu po anabolikách, patří to k lékaři. Je to stav, který se dá změřit odběrem, má doložené postupy a jeho zanedbání může vést k trvalému postižení plodnosti.",
+      "en": "The registered dosing covers two entirely different situations. For the diagnostic test it is a single dose and a measured response. For infertility treatment it is continuous pump administration at ninety-minute intervals, from a device worn on the body.\n\nWith this substance the rhythm matters more than the dose, an exception comparable only with kisspeptin. What separates switching the axis on from off is not the amount but the intervals.\n\nHow it is done outside a pharmacy: on the grey market gonadorelin is sold as powder and injected once to several times daily. Neither matches the registered scheme: for a one-off test it is unnecessary, for mimicking the rhythm it is insufficient.\n\nConversion: a 2 mg vial reconstituted with 2 ml of bacteriostatic water gives 1 mg/ml, i.e. 10 mcg per mark on a U-100 insulin syringe. A 100 mcg dose is then 10 marks.\n\nAnd a note more important here than dosing: if the goal is restarting the axis after steroids, that belongs with a doctor. It is a state that can be measured by a blood test, has documented approaches, and neglecting it can lead to permanent impairment of fertility."
+    }
+  },
+  "cycling": {
+    "notes": {
+      "cs": "U registrovaných použití se necykluje: test je jednorázový a léčba pumpou trvá, dokud je potřeba.\n\nU šedotržního použití se schémata liší a nemají oporu v datech. Podstatnější než délka kúry je ale u téhle látky něco jiného: jestli podávání osu stimuluje, nebo potlačuje. To se pozná jedině měřením.\n\nTestosteron a luteinizační hormon před zahájením a po několika týdnech ukážou, kterým směrem se věci vyvíjejí. Bez toho měření se u gonadorelinu nedá poznat vůbec nic.",
+      "en": "Registered uses are not cycled: the test is a single dose and pump treatment continues as long as needed.\n\nGrey-market schemes vary and have no basis in data. But with this substance something matters more than course length: whether the dosing stimulates or suppresses the axis. That can only be established by measurement.\n\nTestosterone and luteinising hormone before starting and after a few weeks will show which way things are going. Without that measurement nothing at all can be discerned with gonadorelin."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      0.1,
+      0.5,
+      2
+    ],
+    "diluent": "registrovaný přípravek se ředí rozpouštědlem dodaným v balení; prášek z neregulovaného trhu bakteriostatickou vodou",
+    "storageLyophilized": {
+      "cs": "Prášek podle pokynů výrobce, obvykle v chladničce, chráněný před světlem.",
+      "en": "Powder per the manufacturer's instructions, usually refrigerated, protected from light."
+    },
+    "storageReconstituted": {
+      "cs": "Naředěný roztok v chladničce. U registrovaného přípravku se podává bezprostředně po naředění; pro vlastnoručně naředěný prášek ověřená lhůta neexistuje.",
+      "en": "The reconstituted solution refrigerated. The registered product is given immediately after reconstitution; for self-reconstituted powder no validated period exists."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Postup je obvyklý: voda po stěně vialky, převalovat, netřepat.\n\nU gonadorelinu je ale namístě zmínit něco, co technika nevyřeší. Přesnost ředění je tu méně důležitá než rytmus podávání, a ten se injekcemi napodobit nedá.\n\nPro srovnání: přístroj, kterým se gonadorelin podává při léčbě neplodnosti, je pumpa nošená na těle, která uvolňuje dávku každých devadesát minut po celý den i noc. Existuje právě proto, že jiný způsob nefunguje.\n\nKdo si podává gonadorelin injekčně a čeká rozjezd osy, dělá něco, co se od registrovaného použití liší v tom, co je u téhle látky rozhodující.",
+      "en": "The procedure is the usual one: water down the vial wall, roll, do not shake.\n\nWith gonadorelin, though, something technique cannot solve deserves mention. Accuracy of reconstitution matters less here than the dosing rhythm, and that cannot be mimicked by injections.\n\nFor comparison: the device by which gonadorelin is given in infertility treatment is a pump worn on the body that releases a dose every ninety minutes, day and night. It exists precisely because no other way works.\n\nSomeone injecting gonadorelin and expecting the axis to start is doing something that differs from the registered use in exactly what is decisive for this substance."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [
+      {
+        "cs": "Bolest hlavy",
+        "en": "Headache"
+      },
+      {
+        "cs": "Návaly",
+        "en": "Flushing"
+      },
+      {
+        "cs": "Reakce v místě vpichu",
+        "en": "Injection site reactions"
+      },
+      {
+        "cs": "Bolest břicha",
+        "en": "Abdominal pain"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Nevolnost",
+        "en": "Nausea"
+      },
+      {
+        "cs": "Závrať",
+        "en": "Dizziness"
+      },
+      {
+        "cs": "Změny menstruačního cyklu",
+        "en": "Changes in the menstrual cycle"
+      }
+    ],
+    "serious": [
+      {
+        "cs": "Alergická reakce",
+        "en": "Allergic reaction"
+      },
+      {
+        "cs": "Nadměrná odpověď vaječníků při léčbě neplodnosti",
+        "en": "Excessive ovarian response in fertility treatment"
+      }
+    ],
+    "frequencyDataSource": "clinical_trials",
+    "onsetTiming": {
+      "cs": "Popsané potíže se objevují krátce po podání a odezní během desítek minut, vzhledem ke krátkému poločasu.\n\nÚtlum osy při nesprávném schématu se neprojeví hned. Rozvíjí se během týdnů a pozná se jedině odběrem.",
+      "en": "The described problems appear shortly after dosing and subside within tens of minutes, given the short half-life.\n\nAxis suppression from an incorrect scheme does not appear at once. It develops over weeks and is detectable only by a blood test."
+    },
+    "reversibility": {
+      "cs": "Popsané účinky odezní rychle. Útlum osy se po vysazení upravuje, ale trvá to týdny až měsíce.",
+      "en": "The described effects resolve quickly. Axis suppression normalises after stopping, but it takes weeks to months."
+    },
+    "note": {
+      "cs": "Frekvence pocházejí z registrační dokumentace a z klinické praxe, tedy z dobrého zdroje. Samotná látka je dobře snášená a její vedlejší účinky jsou mírné.\n\nTo je u gonadorelinu zavádějící údaj, pokud se čte samostatně. Nejzávažnější následek nesprávného použití, tedy útlum osy, se v žádném seznamu nežádoucích účinků neobjeví, protože to není nežádoucí účinek látky. Je to očekávatelný důsledek nesprávného rytmu podávání.\n\nA neprojeví se pocitem. Projeví se poklesem testosteronu, únavou a ztrátou libida, tedy tím, čemu se člověk snaží vyhnout, a pozná se jedině odběrem.",
+      "en": "The frequencies come from registration documentation and clinical practice, a good source. The substance itself is well tolerated and its side effects are mild.\n\nWith gonadorelin that is a misleading figure if read on its own. The gravest consequence of incorrect use, axis suppression, appears in no adverse effect list, because it is not an adverse effect of the substance. It is an expectable consequence of the wrong dosing rhythm.\n\nAnd it will not announce itself as a feeling. It will show as falling testosterone, fatigue and loss of libido, the very things one is trying to avoid, and it is detectable only by a blood test."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Hormonálně závislé nádorové onemocnění",
+        "en": "Hormone-dependent cancer"
+      },
+      {
+        "cs": "Těhotenství",
+        "en": "Pregnancy"
+      },
+      {
+        "cs": "Známá přecitlivělost na látku",
+        "en": "Known hypersensitivity to the substance"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Nádor podvěsku mozkového",
+        "en": "Pituitary tumour"
+      },
+      {
+        "cs": "Probíhající léčba potlačující pohlavní hormony",
+        "en": "Ongoing treatment suppressing sex hormones"
+      },
+      {
+        "cs": "Syndrom polycystických vaječníků",
+        "en": "Polycystic ovary syndrome"
+      },
+      {
+        "cs": "Sportovní zátěž pod dopingovou kontrolou",
+        "en": "Competitive sport under anti-doping testing"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Muži obnovující osu po anabolikách",
+          "en": "Men restarting the axis after anabolic steroids"
+        },
+        "concern": {
+          "cs": "Pro tohle použití neexistují data a schéma podávání injekcemi neodpovídá rytmu, na který osa odpovídá. Hrozí, že podávání osu potlačí místo obnoví, což je přesně opačný výsledek, než jaký člověk potřebuje.\n\nÚtlum osy po anabolikách přitom může být trvalý a týká se plodnosti. Je to situace, kde se vyplatí odběr a odborná rada víc než jakákoli látka z internetu.",
+          "en": "For this use there are no data, and injecting does not match the rhythm the axis responds to. There is a risk that dosing suppresses the axis rather than restoring it, exactly the opposite of what is needed.\n\nAxis suppression after steroids can be permanent and concerns fertility. It is a situation where a blood test and expert advice pay off more than any substance from the internet."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Ženy v léčbě neplodnosti",
+          "en": "Women in fertility treatment"
+        },
+        "concern": {
+          "cs": "Látka je pro tuhle indikaci registrovaná, ale podává se pumpou a pod dohledem, s kontrolou odpovědi vaječníků. Podávání mimo dohled může vést k nadměrné odpovědi, což je stav vyžadující lékařskou péči.",
+          "en": "The substance is registered for this indication, but is given by pump and under supervision, with monitoring of ovarian response. Unsupervised use can lead to excessive response, a state requiring medical care."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Mladiství",
+          "en": "Adolescents"
+        },
+        "concern": {
+          "cs": "Analogy téhle látky se u dětí používají k zastavení předčasné puberty, tedy k potlačení osy. Zasahovat do dozrávající osy bez diagnózy a dohledu je zásah s nepředvídatelnými následky.",
+          "en": "Analogs of this substance are used in children to halt precocious puberty, that is to suppress the axis. Interfering with a maturing axis without a diagnosis and supervision has unpredictable consequences."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství",
+          "en": "Pregnancy"
+        },
+        "concern": {
+          "cs": "Kontraindikováno. Zásah do hormonální regulace v těhotenství není namístě.",
+          "en": "Contraindicated. Interfering with hormonal regulation in pregnancy is not appropriate."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Analogy GnRH používané k potlačení osy",
+        "description": {
+          "cs": "Působí na tentýž receptor. U pacienta léčeného například pro nádor prostaty by souběžné podávání šlo proti smyslu léčby, i když by ji nejspíš nepřebilo.",
+          "en": "They act on the same receptor. In a patient treated for prostate cancer, say, concurrent use would work against the purpose of treatment, even if it would probably not override it."
+        },
+        "severity": "high",
+        "evidenceBasis": "theoretical"
+      },
+      {
+        "with": "Testosteron a anabolika",
+        "description": {
+          "cs": "Podávání pohlavních hormonů zvenčí osu zpětnou vazbou tlumí. Gonadorelin proti tomu nemá šanci, dokud se přísun hormonů zvenčí nezastaví.",
+          "en": "Giving sex hormones from outside suppresses the axis by feedback. Gonadorelin stands no chance against that until the external hormone supply stops."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Léky zvyšující prolaktin",
+        "description": {
+          "cs": "Zvýšený prolaktin sám o sobě tlumí odpověď osy. Může tedy vysvětlit, proč podávání nemá očekávaný účinek.",
+          "en": "Raised prolactin itself blunts the axis response. It may therefore explain why dosing does not have the expected effect."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Pokles libida, únava nebo zmenšení varlat, což může znamenat útlum osy",
+        "en": "Falling libido, fatigue or testicular shrinkage, which may mean axis suppression"
+      },
+      {
+        "cs": "Bolest v podbřišku nebo zvětšení břicha u žen",
+        "en": "Lower abdominal pain or abdominal distension in women"
+      },
+      {
+        "cs": "Vyrážka, otok obličeje nebo dušnost po podání",
+        "en": "Rash, facial swelling or breathlessness after dosing"
+      },
+      {
+        "cs": "Bolest hlavy s poruchou vidění",
+        "en": "Headache with visual disturbance"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Testosterón a luteinizační hormon před zahájením a po několika týdnech, protože jinak se nepozná, jestli osa naskočila nebo se utlumila",
+        "en": "Testosterone and luteinising hormone before starting and after a few weeks, since otherwise there is no telling whether the axis started or became suppressed"
+      },
+      {
+        "cs": "Prolaktin, pokud podávání nemá očekávaný účinek",
+        "en": "Prolactin, if dosing does not have the expected effect"
+      },
+      {
+        "cs": "U žen sledování odpovědi vaječníků, které patří do rukou lékaře",
+        "en": "In women, monitoring of ovarian response, which belongs in a physician's hands"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "hcg",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Obě látky míří na tutéž osu, ale v jiných patrech. Gonadorelin říká podvěsku mozkovému, aby vydal povel; HCG ten povel obchází a působí přímo na varlata.\n\nPřidání gonadorelinu k HCG nemá co přidat, a to z konkrétního důvodu. HCG zvyšuje hladinu testosteronu a ta zpětnou vazbou tlumí právě to patro, na které gonadorelin působí. Jedna látka tedy druhé odebírá půdu pod nohama.\n\nStudie kombinace u lidí neexistuje.",
+        "en": "Both substances target the same axis, at different storeys. Gonadorelin tells the pituitary to issue the command; HCG bypasses that command and acts directly on the testes.\n\nAdding gonadorelin to HCG has nothing to add, for a specific reason. HCG raises testosterone, which by feedback suppresses the very storey gonadorelin acts on. One substance thus cuts the ground from under the other.\n\nNo human study of the combination exists."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Zpětná vazba z testosteronu vyvolaného HCG tlumí patro, na které gonadorelin působí",
+          "en": "Feedback from HCG-induced testosterone suppresses the storey gonadorelin acts on"
+        },
+        {
+          "cs": "Při potížích nelze určit, která z látek je způsobila",
+          "en": "If problems arise, it is impossible to tell which substance caused them"
+        },
+        {
+          "cs": "Náklady navíc bez doloženého přínosu",
+          "en": "Extra cost with no documented benefit"
+        }
+      ]
+    },
+    {
+      "partnerId": "kisspeptin-10",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Kisspeptin stojí v ose o patro výš než gonadorelin a jeho jediným úkolem je spustit právě jeho výdej. Podávat obojí znamená posílat týž povel dvakrát.\n\nA obě látky mají navíc tentýž zásadní problém: působí jen v nárazovém rytmu a při častém podávání osu potlačují. Kombinace tedy nezdvojuje účinek, ale riziko.",
+        "en": "Kisspeptin sits one storey above gonadorelin in the axis and its only job is to trigger its release. Giving both means sending the same command twice.\n\nAnd both substances share the same fundamental problem: they act only in a pulsatile rhythm and suppress the axis with frequent dosing. The combination therefore doubles not the effect but the risk."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Týž povel vysílaný dvakrát bez přidaného mechanismu",
+          "en": "The same command sent twice with no added mechanism"
+        },
+        {
+          "cs": "Zdvojené riziko útlumu osy při častém podávání",
+          "en": "Doubled risk of axis suppression with frequent dosing"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "approved_drug",
+    "detail": {
+      "cs": "Registrovaný lék na předpis ve dvou úzkých použitích: jako diagnostický test funkce podvěsku mozkového a jako léčba neplodnosti podávaná pumpou.\n\nDostupnost je omezená, protože obě použití jsou vzácná a v části zemí přípravky z trhu odešly.\n\nJeho analogy s dlouhým působením jsou naproti tomu široce používané, ale k opačnému účelu: k potlačení tvorby pohlavních hormonů.",
+      "en": "A registered prescription medicine in two narrow uses: as a diagnostic test of pituitary function and as an infertility treatment given by pump.\n\nAvailability is limited, because both uses are rare and in some countries the products have left the market.\n\nIts long-acting analogs, by contrast, are widely used, but for the opposite purpose: suppressing sex hormone production."
+    },
+    "approvedIndications": [
+      {
+        "cs": "Test funkce podvěsku mozkového",
+        "en": "A test of pituitary function"
+      },
+      {
+        "cs": "Léčba neplodnosti při poruše na úrovni hypotalamu, podávaná pumpou",
+        "en": "Infertility treatment in hypothalamic-level disorders, given by pump"
+      }
+    ],
+    "approvedIn": [
+      "EU",
+      "US"
+    ],
+    "wadaProhibited": true,
+    "wadaCategory": "S2 — peptidové hormony a jejich uvolňující faktory (u mužů zakázány látky vedoucí k výdeji luteinizačního hormonu)",
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice je dostupnost přípravků s gonadorelinem omezená, protože obě registrovaná použití jsou vzácná.\n\nNabídky ze šedého trhu se registrovaného použití netýkají. U člověka, který řeší útlum osy po anabolikách, je podstatnější než dostupnost látky to, že jde o stav, který se dá změřit a pro který existují doložené postupy vedené lékařem.\n\nPro sportovce platí, že u mužů jsou zakázané látky vedoucí k výdeji luteinizačního hormonu.",
+      "en": "In Czechia the availability of gonadorelin products is limited, because both registered uses are rare.\n\nGrey-market offerings do not concern the registered use. For someone dealing with axis suppression after steroids, what matters more than the substance's availability is that it is a state that can be measured and for which documented, physician-led approaches exist.\n\nFor athletes, substances causing luteinising hormone release are prohibited in men."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 336,
+    "glyph": "reproductive"
+  },
+  "sources": [
+    {
+      "title": "Přehled publikací ke gonadorelinu na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=gonadorelin+GnRH",
+      "type": "pubmed"
+    },
+    {
+      "title": "Pulsatile GnRH administration in hypothalamic amenorrhoea",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=pulsatile+GnRH+pump+hypothalamic+amenorrhea",
+      "type": "pubmed"
+    },
+    {
+      "title": "GnRH agonists and receptor desensitisation — review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=GnRH+agonist+desensitization+pituitary+review",
+      "type": "review"
+    },
+    {
+      "title": "WADA — seznam zakázaných látek",
+      "url": "https://www.wada-ama.org/en/prohibited-list",
+      "type": "regulatory"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

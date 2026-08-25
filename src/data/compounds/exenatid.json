@@ -1,0 +1,606 @@
+{
+  "id": "exenatid",
+  "name": "Exenatid",
+  "aliases": [
+    "exenatide",
+    "exendin-4",
+    "Byetta",
+    "Bydureon"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "synthetic_peptide_analog",
+  "classNote": {
+    "cs": "Peptid o 39 aminokyselinách, který má neobvyklý původ. Není to upravený lidský hormon, ale kopie látky ze slin korovce jedovatého, ještěra žijícího v pouštích jihozápadu Spojených států.\n\nS lidským GLP-1 se shoduje zhruba z poloviny, což stačí k tomu, aby působil na tentýž receptor. Ta druhá polovina, tedy odlišnost, mu dává odolnost vůči enzymu, který lidský hormon rozkládá během minut.\n\nJe to jediná látka v tomhle katalogu, která pochází z jedovatého živočicha.",
+    "en": "A 39-amino-acid peptide with an unusual origin. It is not a modified human hormone but a copy of a substance from the saliva of the Gila monster, a lizard living in the deserts of the southwestern United States.\n\nIt matches human GLP-1 by about half, which suffices for it to act on the same receptor. The other half, the difference, gives it resistance to the enzyme that degrades the human hormone within minutes.\n\nIt is the only substance in this catalogue that comes from a venomous animal."
+  },
+  "sequence": "HGEGTFTSDLSKQMEEEAVRLFIEWLKNGGPSSGAPPPS",
+  "aminoAcidCount": 39,
+  "molecularWeight": 4187,
+  "categories": [
+    "metabolic"
+  ],
+  "primaryCategory": "metabolic",
+  "history": {
+    "discoveredYear": 1992,
+    "discoveredBy": "John Eng",
+    "originalPurpose": {
+      "cs": "Objeven při pátrání po látkách v jedech a slinách zvířat. Korovec jedovatý žere jen několikrát do roka a mezitím musí zvládat dlouhé hladovění, takže se předpokládalo, že jeho sliny obsahují něco, co pomáhá řídit hladinu cukru.\n\nUkázalo se, že ano. A na rozdíl od lidského GLP-1, který se rozpadá během minut, ta látka vydržela hodiny. To z ní udělalo první použitelný lék svého druhu.",
+      "en": "Discovered while searching animal venoms and salivas for substances. The Gila monster eats only a few times a year and must endure long fasts in between, so its saliva was suspected of containing something that helps regulate blood sugar.\n\nIt turned out to. And unlike human GLP-1, which breaks down within minutes, that substance lasted hours. That made it the first usable drug of its kind."
+    },
+    "milestones": [
+      {
+        "year": 2005,
+        "event": {
+          "cs": "Schválen jako první lék odvozený od GLP-1 vůbec. Podával se dvakrát denně a otevřel cestu celé skupině, ze které dnes pocházejí semaglutid i tirzepatid.",
+          "en": "Approved as the first GLP-1-derived drug of any kind. It was given twice daily and opened the way for the whole class from which semaglutide and tirzepatide now come."
+        }
+      },
+      {
+        "year": 2012,
+        "event": {
+          "cs": "Schválena podoba s pomalým uvolňováním, podávaná jednou týdně. Byl to první týdenní lék této skupiny.",
+          "en": "A slow-release form given once weekly was approved. It was the first weekly drug in this class."
+        }
+      },
+      {
+        "year": 2017,
+        "event": {
+          "cs": "Rozsáhlá studie srdečně-cévních výsledků nepřinesla průkazný přínos, na rozdíl od pozdějších léků téže skupiny.",
+          "en": "A large cardiovascular outcomes trial produced no demonstrable benefit, unlike later drugs of the same class."
+        }
+      },
+      {
+        "year": 2021,
+        "event": {
+          "cs": "Výrobce začíná přípravky stahovat z trhu. Důvod není bezpečnostní: novější léky téže skupiny jsou účinnější a exenatid o své místo přišel.",
+          "en": "The manufacturer begins withdrawing the products from the market. The reason is not safety: newer drugs of the same class are more effective and exenatide lost its place."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Přípravky s exenatidem se z trhu postupně stahují a v mnoha zemích už dostupné nejsou. Nahradily je novější léky téže skupiny, které vedou k výraznějšímu poklesu hmotnosti i cukru a mají doložený vliv na srdeční příhody.\n\nJe to poučný osud: látka, která obor založila, z něj odešla první.",
+      "en": "Exenatide products are being gradually withdrawn and in many countries are no longer available. They were replaced by newer drugs of the same class that produce greater falls in weight and blood sugar and have a documented effect on cardiac events.\n\nIt is an instructive fate: the substance that founded the field was the first to leave it."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeHours": 2.4,
+    "halfLifeRange": "přibližně 2 až 3 hodiny u dvakrát denní formy; týdenní forma se uvolňuje z mikročástic postupně",
+    "halfLifeSource": "manufacturer_label",
+    "halfLifeSourceCitation": "Souhrn údajů o přípravcích Byetta a Bydureon",
+    "halfLifeNote": {
+      "cs": "Poločas dvě až tři hodiny je proti dnešním lékům téže skupiny krátký a byl to hlavní důvod, proč se exenatid podával dvakrát denně.\n\nZajímavé je, jak se z toho udělal týdenní lék. Neupravila se molekula, jak to udělal semaglutid navázáním mastné kyseliny. Místo toho se peptid uzavřel do drobných kuliček z rozložitelného materiálu, ze kterých se uvolňuje postupně několik týdnů.\n\nTo má důsledek, který se u léků s dlouhým poločasem neobjevuje: po vysazení se látka uvolňuje dál z kuliček, které v podkoží zbyly. Trvá to týdny a nedá se to zastavit.",
+      "en": "A half-life of two to three hours is short compared with today's drugs of the same class, and it was the main reason exenatide was given twice daily.\n\nHow it was turned into a weekly drug is interesting. The molecule was not modified, as semaglutide's was by attaching a fatty acid. Instead the peptide was enclosed in tiny spheres of degradable material from which it is released gradually over several weeks.\n\nThat has a consequence not seen with long half-life drugs: after stopping, the substance keeps being released from the spheres left in the subcutaneous tissue. It takes weeks and cannot be halted."
+    },
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje. Peptid se v trávicím traktu rozloží.",
+      "en": "It does not work by mouth. The peptide is broken down in the digestive tract."
+    },
+    "metabolism": {
+      "cs": "Vylučuje se převážně ledvinami, což je proti ostatním lékům téže skupiny rozdíl. Při porušené funkci ledvin se hromadí a jeho použití je omezeno.",
+      "en": "Excreted mainly by the kidneys, a difference from other drugs of the same class. With impaired kidney function it accumulates and its use is restricted."
+    }
+  },
+  "evidence": {
+    "grade": "A",
+    "summary": {
+      "cs": "Dobře doložený lék s desítkami studií a s registrací, která trvala patnáct let. Data jsou solidní; problém je v tom, co říkají.\n\nCo je doloženo: snižuje hladinu cukru u cukrovky 2. typu a vede k mírnému úbytku hmotnosti, řádově dva až tři kilogramy. To bylo v roce 2005 pozoruhodné, protože do té doby léky na cukrovku hmotnost spíš zvyšovaly.\n\nCo je doloženo méně příznivě: rozsáhlá studie srdečně-cévních výsledků nepřinesla průkazný přínos. To ho odlišuje od semaglutidu i liraglutidu, u kterých se přínos prokázal.\n\nCo je u něj zvláštní: u části pacientů se vytvořily protilátky proti látce. Je to cizorodá bílkovina ze slin ještěra, ne kopie lidského hormonu, a imunitní systém ji jako cizí rozpoznává. U některých lidí to účinek oslabilo.\n\nDnes je exenatid poučný hlavně jako srovnání. Ukazuje, jak velký rozdíl je mezi prvním lékem svého druhu a těmi, které přišly po něm: dva až tři kilogramy proti patnácti až pětadvaceti procentům tělesné hmotnosti.",
+      "en": "A well-documented medicine with dozens of trials and a registration that lasted fifteen years. The data are solid; the problem is what they say.\n\nDocumented: it lowers blood sugar in type 2 diabetes and produces mild weight loss, on the order of two to three kilograms. In 2005 that was remarkable, because until then diabetes drugs tended to raise weight.\n\nDocumented less favourably: a large cardiovascular outcomes trial produced no demonstrable benefit. That sets it apart from semaglutide and liraglutide, where benefit was demonstrated.\n\nWhat is peculiar to it: some patients developed antibodies against the substance. It is a foreign protein from lizard saliva, not a copy of a human hormone, and the immune system recognises it as foreign. In some people that weakened the effect.\n\nToday exenatide is instructive mainly as a comparison. It shows how large the gap is between the first drug of its kind and those that came after: two to three kilograms against fifteen to twenty-five percent of body weight."
+    },
+    "humanTrialCount": 40,
+    "largestHumanTrialN": 14752,
+    "findings": [
+      {
+        "claim": {
+          "cs": "U pacientů s cukrovkou 2. typu snižuje podávání glykovaný hemoglobin zhruba o jeden procentní bod a vede k úbytku dvou až tří kilogramů.",
+          "en": "In type 2 diabetes patients, treatment lowers glycated haemoglobin by roughly one percentage point and produces a loss of two to three kilograms."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "positive",
+        "citation": "Registrační studie exenatidu u cukrovky 2. typu."
+      },
+      {
+        "claim": {
+          "cs": "Rozsáhlá studie srdečně-cévních výsledků u více než čtrnácti tisíc pacientů nepřinesla průkazné snížení výskytu srdečních příhod.",
+          "en": "A large cardiovascular outcomes trial in over fourteen thousand patients produced no demonstrable reduction in cardiac events."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "participantCount": 14752,
+        "outcome": "mixed",
+        "citation": "Studie kardiovaskulárních výsledků exenatidu, 2017."
+      },
+      {
+        "claim": {
+          "cs": "U části pacientů se vytvořily protilátky proti podávané látce; u některých z nich se účinek oslabil.",
+          "en": "Some patients developed antibodies against the administered substance; in some of them the effect weakened."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "negative",
+        "citation": "Data o imunogenicitě z registračních studií."
+      },
+      {
+        "claim": {
+          "cs": "V přímém srovnání s novějšími léky téže skupiny vedl exenatid k menšímu poklesu hmotnosti i glykovaného hemoglobinu.",
+          "en": "In head-to-head comparison with newer drugs of the same class, exenatide produced smaller falls in weight and glycated haemoglobin."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "mixed",
+        "citation": "Srovnávací studie GLP-1 analogů."
+      }
+    ],
+    "replicationStatus": "independently_replicated"
+  },
+  "risk": {
+    "tier": "R2",
+    "reasons": [
+      {
+        "cs": "Registrovaný lék s bezpečnostním profilem popsaným na desetitisících pacientů a s patnácti lety používání.",
+        "en": "A registered medicine with a safety profile characterised in tens of thousands of patients and fifteen years of use."
+      },
+      {
+        "cs": "Vylučuje se ledvinami, což ho odlišuje od ostatních léků téže skupiny. Při porušené funkci ledvin se hromadí a jeho použití je omezeno.",
+        "en": "It is excreted by the kidneys, which sets it apart from other drugs of the same class. With impaired kidney function it accumulates and its use is restricted."
+      },
+      {
+        "cs": "Jde o cizorodou bílkovinu, takže na rozdíl od analogů lidského hormonu vyvolává u části pacientů tvorbu protilátek.",
+        "en": "It is a foreign protein, so unlike analogs of the human hormone it raises antibodies in some patients."
+      },
+      {
+        "cs": "U týdenní formy se látka uvolňuje z podkoží ještě týdny po vysazení. Při potížích se účinek nedá rychle ukončit.",
+        "en": "With the weekly form the substance continues to be released from subcutaneous tissue for weeks after stopping. If problems arise, the effect cannot be stopped quickly."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Zánět slinivky břišní",
+        "en": "Pancreatitis"
+      },
+      {
+        "cs": "Těžká hypoglykemie při současném užívání inzulinu nebo derivátů sulfonylurey",
+        "en": "Severe hypoglycaemia when used with insulin or sulfonylureas"
+      },
+      {
+        "cs": "Zhoršení funkce ledvin, zejména po epizodě zvracení nebo průjmu",
+        "en": "Worsening kidney function, especially after an episode of vomiting or diarrhoea"
+      },
+      {
+        "cs": "Uzlíky v podkoží v místě vpichu u týdenní formy",
+        "en": "Subcutaneous nodules at the injection site with the weekly form"
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Tvorba protilátek je u téhle látky doložená a je to vlastnost, kterou novější léky téže skupiny nemají. Kromě oslabení účinku není známo, co dlouhodobá přítomnost takových protilátek znamená.",
+        "en": "Antibody formation is documented here and is a property newer drugs of the class lack. Beyond weakening the effect, what long-term presence of such antibodies means is unknown."
+      },
+      {
+        "cs": "U hlodavců bylo u této skupiny pozorováno nádorové bujení buněk štítné žlázy; u lidí potvrzeno nebylo.",
+        "en": "In rodents this class produced thyroid C-cell tumours; this has not been confirmed in humans."
+      },
+      {
+        "cs": "Vylučování ledvinami znamená, že při odvodnění z trávicích potíží se látka hromadí právě tehdy, kdy jsou ledviny nejzranitelnější.",
+        "en": "Kidney excretion means that during dehydration from digestive problems the substance accumulates exactly when the kidneys are most vulnerable."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Exenatid působí na receptor pro GLP-1, tedy na tentýž, na který působí semaglutid a část účinku tirzepatidu. Zpomaluje vyprazdňování žaludku, v mozku hlásí sytost a slinivce říká, aby uvolnila inzulin, ale jen když je cukr vysoký.\n\nZajímavý je jeho původ. Korovec jedovatý jí několikrát do roka a mezi jídly musí zvládat dlouhé hladovění. Jeho sliny obsahují látku, která pomáhá regulovat hladinu cukru, a shodou okolností je natolik podobná lidskému GLP-1, že na lidský receptor sedne.\n\nRozdíl mezi oběma molekulami je ale zásadní právě tam, kde na tom záleží. Lidský GLP-1 má na druhém místě aminokyselinu, kterou enzym v krvi rozpozná a molekulu rozstřihne. Ještěří peptid má na témž místě jinou a enzym s ním nic neudělá.\n\nProto vydrží hodiny místo minut. A proto se z něj dal udělat lék, zatímco z lidského hormonu ne.\n\nPozdější léky téhle skupiny tenhle problém vyřešily jinak: vzaly lidský hormon a upravily ho. Výsledek je účinnější a nevyvolává tvorbu protilátek, protože ho tělo pozná jako svůj.",
+    "en": "Exenatide acts on the GLP-1 receptor, the same one semaglutide acts on and part of tirzepatide's action. It slows stomach emptying, signals fullness in the brain, and tells the pancreas to release insulin, but only when blood sugar is high.\n\nIts origin is interesting. The Gila monster eats a few times a year and must endure long fasts between meals. Its saliva contains a substance that helps regulate blood sugar and, as it happens, resembles human GLP-1 closely enough to bind the human receptor.\n\nThe difference between the two molecules is fundamental exactly where it matters. Human GLP-1 has an amino acid in the second position that an enzyme in the blood recognises before cutting the molecule. The lizard peptide has a different one there and the enzyme does nothing to it.\n\nHence it lasts hours instead of minutes. And hence it could be made into a drug while the human hormone could not.\n\nLater drugs of this class solved the problem differently: they took the human hormone and modified it. The result is more effective and raises no antibodies, because the body recognises it as its own."
+  },
+  "mechanismSimple": {
+    "cs": "Kopie látky ze slin pouštního ještěra, která shodou okolností sedí na lidský receptor pro hormon sytosti. Byl to první lék svého druhu a otevřel cestu semaglutidu i tirzepatidu. Proti nim je ale výrazně slabší: úbytek dvou až tří kilogramů místo desítek procent hmotnosti.",
+    "en": "A copy of a substance from a desert lizard's saliva that happens to fit the human receptor for the satiety hormone. It was the first drug of its kind and opened the way for semaglutide and tirzepatide. Against them it is markedly weaker: a two to three kilogram loss instead of tens of percent of body weight."
+  },
+  "claimedUses": [
+    {
+      "cs": "Cukrovka 2. typu",
+      "en": "Type 2 diabetes"
+    },
+    {
+      "cs": "Hubnutí",
+      "en": "Weight loss"
+    },
+    {
+      "cs": "Zlepšení citlivosti na inzulin",
+      "en": "Improved insulin sensitivity"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Snížení glykovaného hemoglobinu u cukrovky 2. typu",
+      "en": "Reduced glycated haemoglobin in type 2 diabetes"
+    },
+    {
+      "cs": "Úbytek dvou až tří kilogramů tělesné hmotnosti",
+      "en": "Loss of two to three kilograms of body weight"
+    },
+    {
+      "cs": "Tvorba protilátek proti látce u části pacientů",
+      "en": "Antibody formation against the substance in some patients"
+    },
+    {
+      "cs": "Žádný průkazný přínos na srdečně-cévní příhody",
+      "en": "No demonstrable benefit on cardiovascular events"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Je to přírodní GLP-1, protože pochází ze zvířete, ne z laboratoře.",
+        "en": "It's natural GLP-1, because it comes from an animal rather than a laboratory."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Původ ve slinách ještěra je skutečný a je to dobrý příběh, ale závěr je obrácený.\n\nPrávě proto, že jde o zvířecí bílkovinu a ne o kopii lidského hormonu, ji imunitní systém rozpoznává jako cizí. U části pacientů se proto vytvořily protilátky, které u některých z nich účinek oslabily.\n\nSemaglutid a liraglutid jsou naopak upravené kopie lidského hormonu, a právě proto se proti nim protilátky netvoří.\n\nPřírodní původ je tady tedy nevýhoda, ne přednost. A vyrábí se stejně jako ostatní peptidy, chemickou syntézou; nikdo ještěry nedojí.",
+        "en": "The origin in lizard saliva is real and makes a good story, but the conclusion is inverted.\n\nPrecisely because it is an animal protein and not a copy of a human hormone, the immune system recognises it as foreign. Some patients therefore developed antibodies, which in some of them weakened the effect.\n\nSemaglutide and liraglutide, by contrast, are modified copies of the human hormone, and that is why no antibodies form against them.\n\nNatural origin is a disadvantage here, not a merit. And it is made like other peptides, by chemical synthesis; nobody milks lizards."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Stáhli ho z trhu, takže musel být nebezpečný.",
+        "en": "It was pulled from the market, so it must have been dangerous."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Stažení bylo obchodní rozhodnutí, ne bezpečnostní. Exenatid patnáct let fungoval jako řádně registrovaný lék a jeho bezpečnostní profil se nezhoršil.\n\nCo se změnilo, bylo okolí. Novější léky téže skupiny vedou k výraznějšímu poklesu hmotnosti i cukru, podávají se jednou týdně a mají doložený vliv na srdeční příhody. Vedle nich přestal mít exenatid komerční smysl.\n\nJe to podobný osud jako u sermorelinu: z trhu neodešel proto, že by škodil, ale proto, že se objevilo něco lepšího.",
+        "en": "The withdrawal was a commercial decision, not a safety one. Exenatide worked for fifteen years as a properly registered medicine and its safety profile did not deteriorate.\n\nWhat changed was its surroundings. Newer drugs of the same class produce greater falls in weight and blood sugar, are given once weekly and have a documented effect on cardiac events. Beside them exenatide ceased to make commercial sense.\n\nIt is a fate similar to sermorelin's: it left the market not because it caused harm but because something better appeared."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "approved_label",
+    "route": [
+      "subcutaneous"
+    ],
+    "unit": "mcg",
+    "startingDose": "5 mcg dvakrát denně po dobu jednoho měsíce u krátkodobé formy",
+    "maintenanceDose": "10 mcg dvakrát denně; týdenní forma 2 mg jednou týdně",
+    "maxReported": "10 mcg dvakrát denně u krátkodobé formy",
+    "titrationSchedule": "zvýšení z 5 na 10 mcg po měsíci, kvůli snášenlivosti",
+    "frequency": "dvakrát denně u krátkodobé formy, jednou týdně u formy s pomalým uvolňováním",
+    "timing": {
+      "cs": "Krátkodobá forma se podává do hodiny před hlavním jídlem, ne po něm. To je proti ostatním lékům téže skupiny rozdíl a plyne z krátkého poločasu.",
+      "en": "The short-acting form is given within an hour before a main meal, not after. That differs from other drugs of the class and follows from the short half-life."
+    },
+    "foodInteraction": {
+      "cs": "Zpomaluje vyprazdňování žaludku, což může ovlivnit vstřebávání léků užívaných ústy. Léky, u kterých na rychlosti záleží, se mají užívat s odstupem.",
+      "en": "It slows stomach emptying, which can affect absorption of medicines taken by mouth. Drugs where timing matters should be taken at a distance."
+    },
+    "notes": {
+      "cs": "Registrované dávkování předpokládá lékařský dohled a u téhle látky navíc kontrolu funkce ledvin, protože se jimi vylučuje.\n\nJak se to dělá mimo lékárnu: exenatid se na šedém trhu objevuje jako prášek k naředění, protože registrovaná pera jsou v mnoha zemích už nedostupná.\n\nPřepočet: vialka 5 mg naředěná 2 ml bakteriostatické vody dá 2,5 mg/ml, tedy 25 mcg na jeden dílek inzulinové stříkačky U-100. Dávka 10 mcg je pak necelý půl dílku, což je objem, který se odečíst nedá.\n\nTohle je u exenatidu praktický problém: dávky v mikrogramech vyžadují ředění větším objemem. Při naředění 10 ml vychází 0,5 mg/ml, tedy 5 mcg na dílek, a dávka 10 mcg je 2 dílky. I to je málo a chyba o jeden dílek znamená polovinu dávky.\n\nA poznámka pro srovnání: pokud je cílem hubnutí, exenatid vede k úbytku dvou až tří kilogramů. Registrované léky téže skupiny dostupné dnes vedou k úbytku desítek procent tělesné hmotnosti a jsou dostupné na předpis.",
+      "en": "The registered dosing assumes medical supervision and, with this substance, monitoring of kidney function too, since it is excreted by them.\n\nHow it is done outside a pharmacy: on the grey market exenatide appears as powder for reconstitution, because the registered pens are no longer available in many countries.\n\nConversion: a 5 mg vial reconstituted with 2 ml of bacteriostatic water gives 2.5 mg/ml, i.e. 25 mcg per mark on a U-100 insulin syringe. A 10 mcg dose is then under half a mark, a volume that cannot be read off.\n\nThis is a practical problem with exenatide: microgram doses require reconstitution in a larger volume. With 10 ml the concentration is 0.5 mg/ml, i.e. 5 mcg per mark, and a 10 mcg dose is 2 marks. Even that is little, and an error of one mark means half the dose.\n\nAnd a note for comparison: if the goal is weight loss, exenatide produces a loss of two to three kilograms. Registered drugs of the same class available today produce losses of tens of percent of body weight and are available on prescription."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "dlouhodobé souvislé podávání",
+    "notes": {
+      "cs": "Necykluje se. U cukrovky jde o dlouhodobou léčbu a po vysazení se hladina cukru i hmotnost vracejí.\n\nU týdenní formy je navíc vysazení pozvolné samo od sebe: látka se z kuliček v podkoží uvolňuje ještě týdny poté, co se podávání ukončí.",
+      "en": "It is not cycled. In diabetes it is long-term treatment, and after stopping both blood sugar and weight return.\n\nWith the weekly form, stopping is also gradual by itself: the substance continues to be released from the spheres in the subcutaneous tissue for weeks after dosing ends."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      2,
+      5
+    ],
+    "diluent": "registrovaný přípravek se neředí; prášek z neregulovaného trhu se ředí bakteriostatickou vodou",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce, chráněný před světlem.",
+      "en": "Powder in the refrigerator, protected from light."
+    },
+    "storageReconstituted": {
+      "cs": "Naředěný roztok v chladničce při 2 až 8 °C, chráněný před světlem, netřepat.",
+      "en": "The reconstituted solution refrigerated at 2 to 8 °C, protected from light, not shaken."
+    },
+    "stabilityDaysReconstituted": 30,
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Registrovaný přípravek se dodává jako hotový roztok v peru a neředí se.\n\nU prášku ze šedého trhu platí obvyklý postup, ale s jednou zvláštností: dávky v mikrogramech vyžadují ředění větším objemem, než je u peptidů běžné. Naředit vialku 5 mg jedním mililitrem znamená, že celá denní dávka je zlomek dílku a odečíst se nedá.\n\nA jedna praktická poznámka: pokud je cílem léčba cukrovky nebo hubnutí, jsou dnes na předpis dostupné léky téže skupiny, které jsou účinnější a u kterých odpadá počítání i nejistota, co je ve vialce.",
+      "en": "The registered product comes as a ready solution in a pen and is not reconstituted.\n\nFor grey-market powder the usual procedure applies, with one peculiarity: microgram doses require a larger reconstitution volume than is usual for peptides. Reconstituting a 5 mg vial with one millilitre means the whole daily dose is a fraction of a mark and cannot be read off.\n\nAnd a practical note: if the goal is treating diabetes or losing weight, drugs of the same class are available on prescription today that are more effective and dispense with both the calculation and the uncertainty about what is in the vial."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [
+      {
+        "cs": "Nevolnost",
+        "en": "Nausea"
+      },
+      {
+        "cs": "Zvracení",
+        "en": "Vomiting"
+      },
+      {
+        "cs": "Průjem",
+        "en": "Diarrhoea"
+      }
+    ],
+    "common": [
+      {
+        "cs": "Snížená chuť k jídlu",
+        "en": "Reduced appetite"
+      },
+      {
+        "cs": "Bolest hlavy",
+        "en": "Headache"
+      },
+      {
+        "cs": "Reakce v místě vpichu",
+        "en": "Injection site reactions"
+      },
+      {
+        "cs": "Uzlíky v podkoží u týdenní formy",
+        "en": "Subcutaneous nodules with the weekly form"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Zhoršení funkce ledvin",
+        "en": "Worsening kidney function"
+      },
+      {
+        "cs": "Onemocnění žlučníku",
+        "en": "Gallbladder disease"
+      },
+      {
+        "cs": "Kopřivka a vyrážka",
+        "en": "Hives and rash"
+      }
+    ],
+    "serious": [
+      {
+        "cs": "Zánět slinivky břišní",
+        "en": "Pancreatitis"
+      },
+      {
+        "cs": "Těžká hypoglykemie při současném užívání inzulinu nebo derivátů sulfonylurey",
+        "en": "Severe hypoglycaemia when used with insulin or sulfonylureas"
+      },
+      {
+        "cs": "Selhání ledvin, zejména po odvodnění",
+        "en": "Kidney failure, especially after dehydration"
+      }
+    ],
+    "frequencyDataSource": "clinical_trials",
+    "onsetTiming": {
+      "cs": "Nevolnost je nejsilnější v prvních týdnech a s časem obvykle slábne. Uzlíky v podkoží u týdenní formy se objevují po několika podáních a odezní během měsíců.",
+      "en": "Nausea is strongest in the first weeks and usually eases with time. Subcutaneous nodules with the weekly form appear after several doses and resolve over months."
+    },
+    "reversibility": {
+      "cs": "Trávicí potíže po vysazení odezní. U týdenní formy to trvá déle, protože se látka z podkoží uvolňuje ještě týdny.",
+      "en": "Digestive problems resolve after stopping. With the weekly form it takes longer, because the substance keeps being released from the subcutaneous tissue for weeks."
+    },
+    "note": {
+      "cs": "Frekvence pocházejí z registračních studií a z patnácti let hlášení po uvedení na trh, tedy z velmi dobrého zdroje.\n\nProti novějším lékům téže skupiny je exenatid hůř snášený: nevolnost byla častější a vylučování ledvinami přidává riziko, které ostatní léky téhle skupiny nemají.\n\nUzlíky v podkoží jsou zvláštností týdenní formy a nesouvisejí s peptidem, ale s kuličkami, ze kterých se uvolňuje.",
+      "en": "The frequencies come from registration trials and fifteen years of post-marketing reporting, a very good source.\n\nCompared with newer drugs of the class, exenatide is less well tolerated: nausea was more frequent and kidney excretion adds a risk the others do not carry.\n\nSubcutaneous nodules are a peculiarity of the weekly form and relate not to the peptide but to the spheres it is released from."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Závažné onemocnění ledvin",
+        "en": "Severe kidney disease"
+      },
+      {
+        "cs": "Prodělaný zánět slinivky břišní",
+        "en": "History of pancreatitis"
+      },
+      {
+        "cs": "Cukrovka 1. typu",
+        "en": "Type 1 diabetes"
+      },
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Závažné onemocnění trávicího traktu s poruchou vyprazdňování žaludku",
+        "en": "Severe digestive tract disease with impaired stomach emptying"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Mírná porucha funkce ledvin",
+        "en": "Mild kidney impairment"
+      },
+      {
+        "cs": "Onemocnění žlučníku",
+        "en": "Gallbladder disease"
+      },
+      {
+        "cs": "Léčba inzulinem nebo deriváty sulfonylurey",
+        "en": "Treatment with insulin or sulfonylureas"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Lidé s onemocněním ledvin",
+          "en": "People with kidney disease"
+        },
+        "concern": {
+          "cs": "Exenatid se vylučuje ledvinami, což ho odlišuje od ostatních léků téže skupiny. Při porušené funkci se hromadí a jeho podávání je omezeno nebo vyloučeno.",
+          "en": "Exenatide is excreted by the kidneys, which sets it apart from other drugs of the class. With impaired function it accumulates and its use is restricted or excluded."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé užívající inzulin",
+          "en": "People taking insulin"
+        },
+        "concern": {
+          "cs": "Kombinace zvyšuje riziko hypoglykemie. Dávky inzulinu je při zahájení potřeba upravit.",
+          "en": "The combination raises the risk of hypoglycaemia. Insulin doses need adjusting at initiation."
+        },
+        "severity": "caution"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Kontraindikováno. U týdenní formy je navíc namístě vysadit ji s předstihem, protože se z podkoží uvolňuje ještě týdny.",
+          "en": "Contraindicated. With the weekly form it should also be stopped well in advance, since it keeps being released from subcutaneous tissue for weeks."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Inzulin a deriváty sulfonylurey",
+        "description": {
+          "cs": "Kombinace výrazně zvyšuje riziko hypoglykemie. Dávky se při zahájení snižují.",
+          "en": "The combination markedly raises the risk of hypoglycaemia. Doses are reduced at initiation."
+        },
+        "severity": "high",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Léky podávané ústy, u nichž záleží na rychlosti vstřebání",
+        "description": {
+          "cs": "Zpomalené vyprazdňování žaludku mění rychlost vstřebávání. U antibiotik a léků proti srážení krve je namístě podávat je s odstupem.",
+          "en": "Delayed stomach emptying changes absorption rate. Antibiotics and anticoagulants should be taken at a distance."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Léky zatěžující ledviny",
+        "description": {
+          "cs": "Exenatid se vylučuje ledvinami a při jejich zhoršené funkci se hromadí. Souběžná zátěž riziko zvyšuje.",
+          "en": "Exenatide is excreted by the kidneys and accumulates when their function worsens. Concurrent burden raises the risk."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Trvalá silná bolest v nadbřišku vystřelující do zad",
+        "en": "Persistent severe upper abdominal pain radiating to the back"
+      },
+      {
+        "cs": "Zvracení, které nedovolí pít, nebo výrazně snížené močení",
+        "en": "Vomiting that prevents drinking, or markedly reduced urination"
+      },
+      {
+        "cs": "Otoky a snížené množství moči",
+        "en": "Swelling and reduced urine output"
+      },
+      {
+        "cs": "Příznaky nízké hladiny cukru",
+        "en": "Signs of low blood sugar"
+      },
+      {
+        "cs": "Bolestivý uzel v místě vpichu, který se zvětšuje",
+        "en": "A painful, enlarging lump at the injection site"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Ledvinné funkce, u téhle látky víc než u ostatních léků téže skupiny",
+        "en": "Kidney function, more so here than with other drugs of the class"
+      },
+      {
+        "cs": "Glykémie a glykovaný hemoglobin",
+        "en": "Blood glucose and glycated haemoglobin"
+      },
+      {
+        "cs": "Tělesná hmotnost",
+        "en": "Body weight"
+      },
+      {
+        "cs": "Místa vpichu u týdenní formy",
+        "en": "Injection sites with the weekly form"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "semaglutid",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Obě látky působí na tentýž receptor pro GLP-1. Nejde o dva mechanismy, ale o dvě molekuly na jednom místě.\n\nU exenatidu je navíc situace jednoznačná: semaglutid je v každém ohledu účinnější, snáší se lépe a nevyvolává tvorbu protilátek. Přidání exenatidu k němu nemá co přidat.\n\nJediná situace, kdy se obě látky v těle potkají, je přechod z jedné na druhou.",
+        "en": "Both substances act on the same GLP-1 receptor. These are not two mechanisms but two molecules at one site.\n\nWith exenatide the situation is also unambiguous: semaglutide is more effective in every respect, better tolerated and raises no antibodies. Adding exenatide has nothing to add.\n\nThe only situation where both are present in the body is a switch from one to the other."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Sečtené trávicí potíže bez přidaného mechanismu",
+          "en": "Additive digestive problems with no added mechanism"
+        },
+        {
+          "cs": "Vyšší riziko hypoglykemie u člověka užívajícího antidiabetika",
+          "en": "Higher risk of hypoglycaemia in someone taking diabetes medicines"
+        },
+        {
+          "cs": "U týdenní formy exenatidu se překryv protahuje na týdny",
+          "en": "With the weekly exenatide form the overlap stretches to weeks"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "approved_drug",
+    "detail": {
+      "cs": "Registrovaný lék na předpis, jehož přípravky se ale z trhu postupně stahují a v řadě zemí už dostupné nejsou. Důvod je obchodní, ne bezpečnostní.\n\nJe to první lék odvozený od GLP-1 vůbec a otevřel cestu celé skupině, ze které dnes pocházejí nejúčinnější léky na obezitu a cukrovku.",
+      "en": "A registered prescription medicine whose products are being gradually withdrawn and are no longer available in many countries. The reason is commercial, not safety-related.\n\nIt is the first GLP-1-derived drug of any kind and opened the way for the whole class from which today's most effective obesity and diabetes drugs come."
+    },
+    "approvedIndications": [
+      {
+        "cs": "Cukrovka 2. typu u dospělých",
+        "en": "Type 2 diabetes in adults"
+      }
+    ],
+    "approvedIn": [
+      "EU",
+      "US"
+    ],
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice byl registrovaný, ale dostupnost přípravků se stažením z trhu omezila.\n\nPro člověka, který hledá lék této skupiny, je podstatnější něco jiného: dostupné jsou dnes na předpis novější léky, které jsou účinnější, lépe se snášejí a mají doložený vliv na srdeční příhody.",
+      "en": "It was registered in Czechia, but availability has narrowed with the market withdrawal.\n\nFor someone looking for a drug of this class, something else matters more: newer drugs are available on prescription today that are more effective, better tolerated and have a documented effect on cardiac events."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 178,
+    "glyph": "metabolic"
+  },
+  "sources": [
+    {
+      "title": "Přehled publikací k exenatidu na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=exenatide",
+      "type": "pubmed"
+    },
+    {
+      "title": "Effects of once-weekly exenatide on cardiovascular outcomes in type 2 diabetes",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=exenatide+cardiovascular+outcomes+EXSCEL",
+      "type": "pubmed"
+    },
+    {
+      "title": "Exendin-4 from Heloderma suspectum venom",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=exendin-4+Heloderma+suspectum+venom",
+      "type": "pubmed"
+    },
+    {
+      "title": "EMA — informace o přípravcích s exenatidem",
+      "url": "https://www.ema.europa.eu/en/medicines",
+      "type": "regulatory"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

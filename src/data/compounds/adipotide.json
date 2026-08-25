@@ -1,0 +1,546 @@
+{
+  "id": "adipotide",
+  "name": "Adipotide",
+  "aliases": [
+    "prohibitin-TP01",
+    "FTPP",
+    "adipotid"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "synthetic_peptide_analog",
+  "classNote": {
+    "cs": "Syntetický peptid složený ze dvou spojených částí s odlišnou úlohou. První je krátký úsek, který se váže na bílkovinu vyskytující se v cévách zásobujících tukovou tkáň. Druhá je úsek, který v buňce spustí její zánik.\n\nJe to tedy naváděcí adresa a nálož v jedné molekule. Konstrukce pochází z výzkumu, kde se hledal způsob, jak zasáhnout cíleně jednu tkáň a ostatní nechat být.\n\nDruhá část obsahuje zrcadlově obrácené aminokyseliny, proto se zde neuvádí jednopísmenná sekvence.",
+    "en": "A synthetic peptide of two joined parts with different roles. The first is a short stretch that binds a protein found in the blood vessels supplying fat tissue. The second is a stretch that triggers a cell's death.\n\nIt is therefore a homing address and a payload in one molecule. The design comes from research seeking a way to strike one tissue specifically and leave the rest alone.\n\nThe second part contains mirror-image amino acids, so no single-letter sequence is given here."
+  },
+  "aminoAcidCount": 26,
+  "molecularWeight": 2600,
+  "categories": [
+    "metabolic"
+  ],
+  "primaryCategory": "metabolic",
+  "history": {
+    "discoveredYear": 2004,
+    "discoveredBy": "Mikhail Kolonin, Wadih Arap a Renata Pasqualini",
+    "originalPurpose": {
+      "cs": "Vznikl z výzkumu, který hledal způsob, jak najít v těle adresu konkrétní tkáně. Tým prohledával krevní řečiště a hledal krátké peptidy, které se usadí jen v cévách jednoho orgánu.\n\nKdyž se taková adresa pro tukovou tkáň našla, připojili k ní část, která buňku zabíjí. Cílem bylo léčit obezitu jinak než přes chuť k jídlu: odstranit cévy, které tuk zásobují, a nechat ho tím odumřít.",
+      "en": "It arose from research seeking a way to find the address of a specific tissue in the body. The team searched the bloodstream for short peptides that lodge only in the vessels of one organ.\n\nWhen such an address for fat tissue was found, they attached to it a part that kills the cell. The aim was to treat obesity differently than through appetite: remove the vessels supplying fat and let it die off."
+    },
+    "milestones": [
+      {
+        "year": 2004,
+        "event": {
+          "cs": "Publikován pokus na myších. Podávání vedlo k úbytku tukové tkáně a k normalizaci látkové výměny. Práce vyšla v předním časopise a myšlenka cíleného odstranění tuku vzbudila velkou pozornost.",
+          "en": "A mouse experiment was published. Administration reduced fat tissue and normalised metabolism. The paper appeared in a leading journal and the idea of targeted fat removal drew great attention."
+        }
+      },
+      {
+        "year": 2011,
+        "event": {
+          "cs": "Zveřejněna studie na obézních opicích. Za čtyři týdny podávání zhubly zhruba o jedenáct procent tělesné hmotnosti, aniž by se sledovaně omezoval příjem potravy.\n\nV téže studii se ale u vyšších dávek objevila zátěž ledvin, konkrétně změny na ledvinných kanálcích, které po vysazení ustupovaly.",
+          "en": "A study in obese monkeys was published. Over four weeks of treatment they lost about eleven percent of body weight without a monitored restriction of food intake.\n\nIn the same study, however, higher doses produced a burden on the kidneys, specifically changes in the renal tubules that regressed after stopping."
+        }
+      },
+      {
+        "year": 2012,
+        "event": {
+          "cs": "Ohlášen záměr zahájit klinickou studii u obézních pacientů s nádorem prostaty. Studie se nerozvinula a další klinický program nenásledoval.",
+          "en": "An intention to begin a clinical trial in obese patients with prostate cancer was announced. The trial did not develop and no further clinical programme followed."
+        }
+      },
+      {
+        "year": 2015,
+        "event": {
+          "cs": "Objevuje se na šedém trhu jako prostředek na hubnutí, s odvoláním na opičí studii. To, co je v ní o ledvinách, se v nabídkách neuvádí.",
+          "en": "It appears on the grey market as a weight-loss agent, citing the monkey study. What that study says about kidneys does not appear in the listings."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Klinický vývoj nezačal a od opičí studie uplynulo přes deset let. Látka není nikde schválená a žádný program s ní neběží.\n\nMezitím se oblast léčby obezity zásadně proměnila. Léky odvozené od GLP-1 přinášejí úbytek hmotnosti kolem patnácti až pětadvaceti procent, mají doložený vliv na srdeční příhody a jejich bezpečnost je popsaná na desetitisících pacientů.\n\nDůvod, proč se adipotide nevyvíjí dál, tedy nemusí být jen v ledvinách. Prostě už není proti čemu soutěžit.",
+      "en": "Clinical development never began and more than a decade has passed since the monkey study. The substance is approved nowhere and no programme with it is running.\n\nMeanwhile the field of obesity treatment has transformed. GLP-1-derived drugs deliver weight loss of around fifteen to twenty-five percent, have a documented effect on cardiac events, and their safety is characterised in tens of thousands of patients.\n\nThe reason adipotide is not being developed further may therefore not be only the kidneys. There is simply nothing left to compete against."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeSource": "animal_pk_study",
+    "halfLifeRange": "u zvířat řádově minuty až desítky minut",
+    "halfLifeSourceCitation": "Farmakokinetická data ze studií na hlodavcích a opicích",
+    "halfLifeNote": {
+      "cs": "Pro podávání u lidí neexistuje žádná farmakokinetická studie. Údaje pocházejí ze zvířat.\n\nU téhle látky ale poločas v krvi nevypovídá o délce účinku. Peptid se naváže na cévy tukové tkáně a spustí v nich zánik buněk; jakmile se to stane, děj pokračuje sám, i když látka z krve dávno zmizela.\n\nÚčinek tedy netrvá minuty, ale dny až týdny. To je zásadní rozdíl proti látkám, kde hladina odpovídá působení, a znamená to, že chybu nelze vzít zpět.\n\nA pro ledviny má tahle vlastnost přímý důsledek. Peptid se v nich hromadí, protože jimi prochází, a právě tam se u opic ukázala jeho zátěž.",
+      "en": "There is no pharmacokinetic study of administration in humans. The figures come from animals.\n\nWith this substance, though, the blood half-life says nothing about the duration of the effect. The peptide binds the vessels of fat tissue and triggers cell death in them; once that happens the process continues on its own, long after the substance has left the blood.\n\nThe effect therefore lasts not minutes but days to weeks. That is a fundamental difference from substances where the level tracks the action, and it means a mistake cannot be taken back.\n\nAnd for the kidneys this property has a direct consequence. The peptide accumulates in them because it passes through them, and that is exactly where its burden showed in monkeys."
+    },
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje. Peptid se v trávicím traktu rozloží.",
+      "en": "It does not work by mouth. The peptide is broken down in the digestive tract."
+    },
+    "metabolism": {
+      "cs": "Vylučuje se ledvinami a hromadí se v jejich kanálcích. Právě tohle hromadění vysvětluje zátěž ledvin pozorovanou u opic.",
+      "en": "Excreted by the kidneys and accumulating in their tubules. That accumulation explains the kidney burden observed in monkeys."
+    }
+  },
+  "evidence": {
+    "grade": "D",
+    "summary": {
+      "cs": "Veškerá data pocházejí ze zvířat. U lidí neproběhla jediná studie, ani fáze 1.\n\nCo je doloženo: u myší i u obézních opic vedlo podávání k úbytku tukové tkáně. U opic šlo za čtyři týdny zhruba o jedenáct procent tělesné hmotnosti, a to bez sledovaného omezení příjmu potravy. To je působivé číslo a ten pokus je skutečný.\n\nCo je doloženo z druhé strany a v nabídkách se to neuvádí: v téže opičí studii se u vyšších dávek objevily změny na ledvinných kanálcích. Byly závislé na dávce a po vysazení ustupovaly, ale byly to změny, které si vyžádaly pozornost.\n\nCo doloženo není: cokoli u člověka. Neproběhla ani studie, kterou by se ověřilo, jestli je bezpečné látku podat.\n\nA k tomu okolnost, která u téhle látky váží nejvíc. Zamýšlený mechanismus spočívá v tom, že se zničí cévy zásobující tukovou tkáň. Je to destruktivní zásah a to je něco jiného než ovlivnit chuť k jídlu. Odstranit tkáň je nevratné.",
+      "en": "All data come from animals. Not a single study has been run in humans, not even phase 1.\n\nDocumented: in mice and in obese monkeys, administration reduced fat tissue. In monkeys that was about eleven percent of body weight over four weeks, without a monitored restriction of food intake. That is a striking figure and the experiment is real.\n\nDocumented from the other side, and absent from the listings: in the same monkey study, higher doses produced changes in the renal tubules. They were dose-dependent and regressed after stopping, but they were changes that demanded attention.\n\nNot documented: anything in a human. Not even a study to establish whether it is safe to give.\n\nAnd one circumstance weighs most here. The intended mechanism consists of destroying the vessels supplying fat tissue. It is a destructive intervention, and that is different from influencing appetite. Removing tissue is irreversible."
+    },
+    "humanTrialCount": 0,
+    "findings": [
+      {
+        "claim": {
+          "cs": "U myší vedlo podávání k úbytku bílé tukové tkáně a k úpravě látkové výměny.",
+          "en": "In mice, administration reduced white fat tissue and normalised metabolism."
+        },
+        "species": "mouse",
+        "studyType": "animal",
+        "outcome": "positive",
+        "citation": "Původní práce o cíleném odstranění tukové tkáně, Nature Medicine, 2004."
+      },
+      {
+        "claim": {
+          "cs": "U obézních opic vedlo čtyřtýdenní podávání k úbytku zhruba jedenácti procent tělesné hmotnosti.",
+          "en": "In obese monkeys, four weeks of treatment produced a loss of about eleven percent of body weight."
+        },
+        "species": "primate",
+        "studyType": "animal",
+        "durationWeeks": 4,
+        "outcome": "positive",
+        "citation": "Studie adipotidu u obézních opic, Science Translational Medicine, 2011."
+      },
+      {
+        "claim": {
+          "cs": "U vyšších dávek se v téže opičí studii objevily změny na ledvinných kanálcích, závislé na dávce a po vysazení ustupující.",
+          "en": "At higher doses in the same monkey study, dose-dependent changes in the renal tubules appeared, regressing after stopping."
+        },
+        "species": "primate",
+        "studyType": "animal",
+        "outcome": "negative",
+        "citation": "Bezpečnostní data z opičí studie, 2011."
+      },
+      {
+        "claim": {
+          "cs": "Naváděcí část peptidu se váže na bílkovinu vyskytující se v cévách zásobujících bílou tukovou tkáň.",
+          "en": "The homing part of the peptide binds a protein found in the vessels supplying white fat tissue."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "positive",
+        "citation": "Práce k vazbě naváděcího peptidu na prohibitin."
+      }
+    ],
+    "replicationStatus": "single_group_only"
+  },
+  "risk": {
+    "tier": "R4",
+    "reasons": [
+      {
+        "cs": "Pro podávání u lidí neexistují žádná bezpečnostní data. Neproběhla ani studie fáze 1.",
+        "en": "For administration in humans there are no safety data. Not even a phase 1 study has been run."
+      },
+      {
+        "cs": "U opic se objevila zátěž ledvin závislá na dávce. To je konkrétní, změřený nález u primáta, tedy u zvířete blízkého člověku, a je to nejzávažnější údaj v celém záznamu.",
+        "en": "In monkeys a dose-dependent kidney burden appeared. That is a concrete, measured finding in a primate, an animal close to humans, and it is the gravest datum in this entry."
+      },
+      {
+        "cs": "Mechanismus spočívá ve zničení cév zásobujících tkáň. Je to destruktivní zásah a odstranění tkáně je nevratné, na rozdíl od látek, které jen ovlivňují chuť k jídlu.",
+        "en": "The mechanism consists of destroying the vessels supplying a tissue. It is a destructive intervention, and removing tissue is irreversible, unlike substances that merely influence appetite."
+      },
+      {
+        "cs": "Účinek pokračuje i poté, co látka z těla zmizí, protože zánik buněk už běží sám. Chybu v dávkování nelze vzít zpět.",
+        "en": "The effect continues after the substance leaves the body, because the cell death process is already running. A dosing error cannot be taken back."
+      },
+      {
+        "cs": "Naváděcí část míří na bílkovinu, která se nevyskytuje jen v cévách tukové tkáně. Kde všude v lidském těle je a co to znamená, zkoumáno nebylo.",
+        "en": "The homing part targets a protein that does not occur only in fat tissue vessels. Where else it is in the human body and what that means has not been studied."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Změny na ledvinných kanálcích u opic, závislé na dávce",
+        "en": "Dose-dependent changes in the renal tubules in monkeys"
+      },
+      {
+        "cs": "U lidí nejsou příhody zaznamenány, protože podávání u lidí nikdo nesleduje",
+        "en": "No events in humans are recorded, because nobody monitors human use"
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Poškození ledvin je hlavní obava a není teoretická. U opic se objevila při dávkách, které vedly k úbytku hmotnosti, tedy ne až daleko za účinnou dávkou. Prostor mezi účinkem a poškozením tedy nemusí být velký.",
+        "en": "Kidney damage is the main concern and it is not theoretical. In monkeys it appeared at doses that produced weight loss, that is not far beyond the effective dose. The margin between effect and harm may therefore not be large."
+      },
+      {
+        "cs": "Zničení cév v tukové tkáni znamená odumření tkáně, kterou musí tělo uklidit. Rozsáhlé odumření tkáně je zátěž pro ledviny a pro látkovou výměnu.",
+        "en": "Destroying vessels in fat tissue means the tissue dies and the body must clear it. Extensive tissue death burdens the kidneys and metabolism."
+      },
+      {
+        "cs": "Tuková tkáň není jen zásoba. Vyrábí hormony a podílí se na regulaci látkové výměny. Její odstranění bez ohledu na to, kde a kolik, nemá stejné důsledky jako postupné hubnutí.",
+        "en": "Fat tissue is not merely a store. It makes hormones and participates in metabolic regulation. Removing it irrespective of where and how much does not have the same consequences as gradual weight loss."
+      },
+      {
+        "cs": "U opic byl úbytek hmotnosti rychlý. Rychlé hubnutí nese vlastní rizika bez ohledu na to, čím je způsobeno: ztrátu svalové hmoty a žlučové kameny.",
+        "en": "In monkeys the weight loss was rapid. Rapid weight loss carries its own risks regardless of cause: muscle loss and gallstones."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Každá tkáň v těle má vlastní cévní zásobení a povrch těch cév se mezi orgány liší. Výzkum, ze kterého adipotide vzešel, hledal krátké peptidy, které se usadí jen v cévách jednoho orgánu, tedy jakési poštovní adresy tkání.\n\nPro bílou tukovou tkáň se taková adresa našla. Je to krátký úsek, který se váže na bílkovinu vyskytující se na povrchu cév zásobujících tuk.\n\nK té adrese pak byla připojena druhá část, jejíž úlohou je zabít buňku, do které se dostane. Sama o sobě je poměrně nespecifická, ale bez adresy se nikam nedostane.\n\nVýsledek je molekula, která najde cévy zásobující tuk a zničí je. Tuková tkáň pak odumře, protože přijde o přívod krve.\n\nJe to promyšlené a u zvířat to funguje. Zároveň je to nejdestruktivnější mechanismus v tomhle katalogu: nejde o ovlivnění chuti k jídlu ani o zrychlení spalování, ale o odstranění tkáně zničením jejího zásobení.\n\nA právě z toho plyne problém s ledvinami. Peptid se vylučuje ledvinami a hromadí se v jejich kanálcích, kde je jeho druhá část stejně nebezpečná jako v tukových cévách.",
+    "en": "Every tissue in the body has its own blood supply, and the surface of those vessels differs between organs. The research adipotide came from searched for short peptides that lodge only in the vessels of one organ, a kind of postal address for tissues.\n\nSuch an address was found for white fat tissue. It is a short stretch that binds a protein present on the surface of the vessels supplying fat.\n\nA second part was then attached to that address, whose job is to kill whatever cell it gets into. On its own it is fairly unspecific, but without an address it goes nowhere.\n\nThe result is a molecule that finds the vessels supplying fat and destroys them. The fat tissue then dies because it loses its blood supply.\n\nIt is well thought out and in animals it works. It is also the most destructive mechanism in this catalogue: not influencing appetite or speeding up burning, but removing tissue by destroying its supply.\n\nAnd from that comes the kidney problem. The peptide is excreted by the kidneys and accumulates in their tubules, where its second part is as dangerous as in fat vessels."
+  },
+  "mechanismSimple": {
+    "cs": "Najde cévy, které zásobují tukovou tkáň, a zničí je, takže tuk odumře. U opic to za čtyři týdny znamenalo úbytek jedenácti procent hmotnosti. V téže studii se ale při vyšších dávkách objevila zátěž ledvin, protože peptid se v nich hromadí a působí tam stejně jako v tukových cévách.",
+    "en": "It finds the vessels supplying fat tissue and destroys them, so the fat dies off. In monkeys that meant an eleven percent weight loss over four weeks. But in the same study higher doses burdened the kidneys, because the peptide accumulates there and acts as it does in fat vessels."
+  },
+  "claimedUses": [
+    {
+      "cs": "Rychlý úbytek tělesného tuku",
+      "en": "Rapid body fat loss"
+    },
+    {
+      "cs": "Odstranění tuku v konkrétních místech",
+      "en": "Removing fat in specific areas"
+    },
+    {
+      "cs": "Léčba obezity bez omezení jídla",
+      "en": "Treating obesity without restricting food"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Úbytek bílé tukové tkáně u myší a opic",
+      "en": "Loss of white fat tissue in mice and monkeys"
+    },
+    {
+      "cs": "Úbytek zhruba jedenácti procent tělesné hmotnosti u opic za čtyři týdny",
+      "en": "Loss of about eleven percent of body weight in monkeys over four weeks"
+    },
+    {
+      "cs": "Změny na ledvinných kanálcích u opic při vyšších dávkách",
+      "en": "Changes in the renal tubules in monkeys at higher doses"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "U opic to fungovalo skvěle, zhubly jedenáct procent za měsíc.",
+        "en": "It worked brilliantly in monkeys; they lost eleven percent in a month."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Ta studie je skutečná a číslo sedí. Je to jeden z nejpůsobivějších výsledků, jaké se u látky na hubnutí u primátů podařilo dosáhnout.\n\nCo se z ní ale při přebírání vynechává, je druhá polovina. Ve stejné studii se u vyšších dávek objevily změny na ledvinných kanálcích. Byly závislé na dávce a po vysazení ustupovaly, ale objevily se při dávkách, které vedly k tomu úbytku hmotnosti.\n\nJinými slovy: účinek a zátěž ledvin nebyly daleko od sebe.\n\nA je tu ještě jedna okolnost. Od té studie uplynulo přes deset let a klinická studie u lidí nezačala. U látky s takhle působivým výsledkem to samo o sobě něco naznačuje.",
+        "en": "That study is real and the number is right. It is one of the most striking results achieved for a weight-loss substance in primates.\n\nWhat is omitted in the retelling is the other half. In the same study, higher doses produced changes in the renal tubules. They were dose-dependent and regressed after stopping, but they appeared at doses that produced that weight loss.\n\nIn other words: the effect and the kidney burden were not far apart.\n\nAnd one more circumstance. More than a decade has passed since that study and no human trial has begun. For a substance with such a striking result, that in itself is suggestive."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Ta zátěž ledvin byla vratná, takže o nic nejde.",
+        "en": "The kidney burden was reversible, so it's no big deal."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Vratnost je skutečná a je to důležitý údaj. Změny u opic po vysazení ustupovaly.\n\nJenže vratnost byla pozorována ve studii, kde se zvířata sledovala, dávky byly přesně dané a při potížích se podávání zastavilo. To jsou tři věci, které u člověka podávajícího si látku doma neplatí.\n\nČlověk nepozná, že se něco děje s ledvinami. Poškození ledvin nebolí a projeví se až tehdy, když je rozsáhlé. Bez krevního odběru se o něm nedozví.\n\nA je tu ještě druhá věc: vratnost byla pozorována u dávek použitých ve studii. Co se stane při vyšších dávkách nebo delším podávání, nikdo nezkoumal, protože k tomu nebyl důvod.",
+        "en": "The reversibility is real and it is an important datum. The changes in monkeys regressed after stopping.\n\nBut the reversibility was observed in a study where the animals were monitored, the doses were precisely set, and dosing was stopped when problems arose. Those are three things that do not apply to a person injecting at home.\n\nA person cannot tell that something is happening to their kidneys. Kidney damage does not hurt and shows only once it is extensive. Without a blood test they will not know about it.\n\nAnd a second point: the reversibility was observed at the doses used in the study. What happens at higher doses or with longer dosing has not been studied, because there was no reason to."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Odstraní tuk přesně tam, kde ho mám, protože cílí na tukové cévy.",
+        "en": "It removes fat exactly where I have it, because it targets fat vessels."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Naváděcí část míří na tukovou tkáň jako celek, ne na konkrétní místo na těle. Cévy zásobující tuk na břiše a na stehnech vypadají stejně.\n\nCílenost téhle látky spočívá v rozlišení tukové tkáně od ostatních orgánů, ne v rozlišení jedné tukové oblasti od druhé. Představa hubnutí na míru z toho neplyne.\n\nA nakonec: u opic ubývalo hlavně útrobní tuk, tedy ten kolem orgánů, ne ten podkožní, který je vidět. Z hlediska zdraví je to lepší, z hlediska vzhledu opak toho, co se od látky čeká.",
+        "en": "The homing part targets fat tissue as a whole, not a particular spot on the body. The vessels supplying belly fat and thigh fat look the same.\n\nThis substance's targeting lies in distinguishing fat tissue from other organs, not one fat region from another. Tailored slimming does not follow from it.\n\nAnd finally: in monkeys it was mainly visceral fat that decreased, the fat around organs, not the subcutaneous fat that shows. Healthwise that is better; appearance-wise it is the opposite of what is expected."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "animal_extrapolation",
+    "route": [
+      "subcutaneous"
+    ],
+    "unit": "mg",
+    "startingDose": "komunitní praxe uvádí přepočet z opičích dávek, obvykle kolem 0,4 mg na kilogram tělesné hmotnosti",
+    "maintenanceDose": "denně po dobu kúry, obvykle čtrnáct až dvacet osm dní",
+    "maxReported": "0,6 mg na kilogram denně",
+    "frequency": "denně po dobu kúry",
+    "timing": {
+      "cs": "Doložený význam denní doby není. Ve zvířecích studiích se podávalo jednou denně.",
+      "en": "The time of day has no documented significance. In animal studies it was given once daily."
+    },
+    "notes": {
+      "cs": "Uvedená čísla vycházejí z přepočtu dávek použitých u opic. U člověka nebyla látka nikdy podána v rámci studie, takže žádná ověřená dávka neexistuje.\n\nU téhle látky je přepočet zvlášť ošemetný, a to z důvodu, který u ostatních položek neplatí. Zátěž ledvin se u opic objevila v pásmu dávek, které vedly k úbytku hmotnosti. Prostor mezi dávkou, která hubne, a dávkou, která zatěžuje ledviny, tedy může být úzký. Přepočítat ho mezi druhy s přesností, kterou by taková situace vyžadovala, nelze.\n\nPřepočet na stříkačku: vialka 10 mg naředěná 2 ml bakteriostatické vody dá 5 mg/ml, tedy 0,05 mg na jeden dílek inzulinové stříkačky U-100. Dávka 30 mg, tedy přibližná denní dávka pro člověka o hmotnosti 75 kg, by byla 600 dílků, tedy šest plných stříkaček.\n\nTohle číslo stojí za pozornost samo o sobě. Množství, které by odpovídalo opičím dávkám, je u člověka nepraktické i nákladné, a v praxi se proto používají dávky výrazně nižší, o kterých se neví nic.\n\nA praktická poznámka, která je tu důležitější než dávka: poškození ledvin nebolí. Jediný způsob, jak o něm vědět, je krevní odběr s vyšetřením ledvinných funkcí, a to před zahájením a v průběhu.",
+      "en": "The figures above derive from converting doses used in monkeys. The substance was never given to a human within a study, so no validated dose exists.\n\nThe conversion is particularly treacherous here, for a reason that does not apply to other entries. The kidney burden in monkeys appeared in the dose range that produced weight loss. The margin between a dose that slims and one that burdens the kidneys may therefore be narrow. Converting it between species with the precision such a situation would demand is impossible.\n\nSyringe conversion: a 10 mg vial reconstituted with 2 ml of bacteriostatic water gives 5 mg/ml, i.e. 0.05 mg per mark on a U-100 insulin syringe. A 30 mg dose, roughly the daily dose for a 75 kg person, would be 600 marks, six full syringes.\n\nThat number is worth noting in itself. An amount matching the monkey doses is impractical and expensive in a human, so in practice much lower doses are used, about which nothing is known.\n\nAnd a practical note more important here than a dose: kidney damage does not hurt. The only way to know about it is a blood test of kidney function, before starting and during."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "komunitní praxe uvádí čtrnáct až dvacet osm dní",
+    "washout": "několik měsíců mezi kúrami",
+    "notes": {
+      "cs": "Krátké kúry vycházejí ze zvířecích studií, kde se podávalo čtyři týdny.\n\nU téhle látky má omezení délky jiný důvod než u ostatních: nejde o otupení receptoru, ale o hromadění peptidu v ledvinách. Čím déle se podává, tím víc se ho tam nastřádá.\n\nPo vysazení účinek nekončí hned. Tkáň, které bylo zničeno zásobení, odumírá dál, takže úbytek pokračuje i po skončení kúry. To znamená, že se výsledek nedá řídit průběžně.",
+      "en": "Short courses derive from the animal studies, where dosing lasted four weeks.\n\nHere the reason for limiting duration differs from other substances: it is not receptor blunting but accumulation of the peptide in the kidneys. The longer it is given, the more accumulates there.\n\nAfter stopping, the effect does not end at once. Tissue whose supply was destroyed keeps dying, so the loss continues after the course ends. That means the result cannot be steered as it goes."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      10,
+      20
+    ],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce, chráněný před světlem.",
+      "en": "Powder in the refrigerator, protected from light."
+    },
+    "storageReconstituted": {
+      "cs": "Naředěný roztok v chladničce. Údaje o stabilitě publikované nejsou.",
+      "en": "The reconstituted solution refrigerated. No stability data are published."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Postup je obvyklý: voda po stěně vialky, převalovat mezi prsty, netřepat.\n\nU adipotidu je ale namístě zmínit něco, co se týká množství. Dávky odpovídající zvířecím studiím by u člověka znamenaly desítky miligramů denně, tedy několik vialek. To je v praxi neúnosné, takže se podávají dávky výrazně nižší.\n\nZ toho plyne zvláštní situace: buď se podává množství, o kterém se neví nic, nebo množství, u kterého se u opic objevila zátěž ledvin. Třetí možnost neexistuje.\n\nA obsah vialky nelze ověřit. U látky, jejíž mechanismus spočívá v ničení cév, je to neznámá, která se od ostatních položek liší povahou.",
+      "en": "The procedure is the usual one: water down the vial wall, roll between the fingers, do not shake.\n\nWith adipotide, though, something about quantity deserves mention. Doses matching the animal studies would mean tens of milligrams a day in a human, several vials' worth. That is unsustainable in practice, so much lower doses are given.\n\nA peculiar situation follows: either an amount is given about which nothing is known, or one at which monkeys showed a kidney burden. There is no third option.\n\nAnd the vial's contents cannot be verified. For a substance whose mechanism is destroying blood vessels, that is an unknown differing from other entries in kind."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [],
+    "uncommon": [],
+    "serious": [
+      {
+        "cs": "Poškození ledvinných kanálků, doložené u opic při vyšších dávkách",
+        "en": "Damage to the renal tubules, documented in monkeys at higher doses"
+      }
+    ],
+    "frequencyDataSource": "none",
+    "onsetTiming": {
+      "cs": "U opic se změny na ledvinách rozvíjely v průběhu čtyřtýdenního podávání. Anekdotické zprávy od uživatelů zmiňují nevolnost, únavu a bolest v místě vpichu.",
+      "en": "In monkeys, kidney changes developed over four weeks of dosing. Anecdotal user reports mention nausea, fatigue and injection site pain."
+    },
+    "reversibility": {
+      "cs": "Změny na ledvinách po vysazení u opic ustupovaly. Úbytek tukové tkáně vratný není: tkáň, které bylo zničeno zásobení, se neobnoví.",
+      "en": "The kidney changes regressed after stopping in monkeys. The loss of fat tissue is not reversible: tissue whose supply was destroyed does not return."
+    },
+    "note": {
+      "cs": "Pro adipotide u lidí neexistují žádná data o nežádoucích účincích, protože nikdy neproběhla studie.\n\nSloupec závažných účinků ale není prázdný, a to je u téhle položky podstatné. Poškození ledvinných kanálků je změřený nález u opic, tedy u zvířete blízkého člověku, a objevil se v pásmu dávek, které vedly k úbytku hmotnosti.\n\nA je tu ještě jedna věc, kterou stojí za to říct. Poškození ledvin nemá příznaky, dokud není rozsáhlé. Nebolí, nesvědí a člověk se cítí dobře. Zjistí se jedině krevním odběrem.\n\nU látky, u které je právě tohle hlavní riziko, je to nejnepříjemnější možná kombinace: nejzávažnější účinek je zároveň neviditelný.",
+      "en": "For adipotide in humans there are no adverse effect data, because no study was ever run.\n\nBut the serious-effects column is not empty, and that matters here. Damage to the renal tubules is a measured finding in monkeys, an animal close to humans, and it appeared in the dose range that produced weight loss.\n\nAnd one more thing is worth saying. Kidney damage has no symptoms until it is extensive. It does not hurt, it does not itch, and a person feels fine. It is found only by a blood test.\n\nFor a substance where this is the main risk, that is the most awkward possible combination: the gravest effect is also invisible."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Onemocnění ledvin jakéhokoli stupně",
+        "en": "Kidney disease of any degree"
+      },
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Nedospělý věk",
+        "en": "Minors"
+      },
+      {
+        "cs": "Cukrovka s postižením ledvin",
+        "en": "Diabetes with kidney involvement"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Vysoký krevní tlak",
+        "en": "High blood pressure"
+      },
+      {
+        "cs": "Užívání léků zatěžujících ledviny",
+        "en": "Use of medicines that burden the kidneys"
+      },
+      {
+        "cs": "Nízká tělesná hmotnost",
+        "en": "Low body weight"
+      },
+      {
+        "cs": "Poruchy příjmu potravy v anamnéze",
+        "en": "History of an eating disorder"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Lidé s jakýmkoli postižením ledvin",
+          "en": "People with any kidney impairment"
+        },
+        "concern": {
+          "cs": "Peptid se vylučuje ledvinami a hromadí se v jejich kanálcích. U opic tam způsobil změny. Podávat ho člověku, jehož ledviny už nefungují dobře, je nejrizikovější kombinace, jaká u téhle látky přichází v úvahu.",
+          "en": "The peptide is excreted by the kidneys and accumulates in their tubules. In monkeys it caused changes there. Giving it to someone whose kidneys already work poorly is the riskiest combination this substance allows."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé s cukrovkou nebo vysokým tlakem",
+          "en": "People with diabetes or high blood pressure"
+        },
+        "concern": {
+          "cs": "Obě onemocnění ledviny zatěžují a poškození ledvin je u nich časté i bez další látky. Přidat peptid, který se v ledvinách hromadí, znamená zátěž na zátěž.",
+          "en": "Both conditions burden the kidneys and kidney damage is common in them even without another substance. Adding a peptide that accumulates in the kidneys means burden upon burden."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé s normální tělesnou hmotností",
+          "en": "People of normal body weight"
+        },
+        "concern": {
+          "cs": "Mechanismus spočívá v nevratném odstranění tukové tkáně. U člověka, který nemá co ubrat, je to zásah bez důvodu a s trvalým následkem.",
+          "en": "The mechanism consists of irreversibly removing fat tissue. In someone with nothing to lose, that is an intervention without reason and with a permanent consequence."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Žádná data. Látka záměrně ničí cévy a spouští zánik buněk, což je v době vývoje plodu nepřijatelné.",
+          "en": "No data. The substance deliberately destroys blood vessels and triggers cell death, which is unacceptable during fetal development."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Léky zatěžující ledviny, například protizánětlivé léky nebo některá antibiotika",
+        "description": {
+          "cs": "Zátěž ledvin se sčítá. U látky, jejíž hlavní riziko leží právě v ledvinách, je to nejzávažnější možná kombinace.",
+          "en": "The kidney burden adds up. For a substance whose main risk lies precisely in the kidneys, that is the gravest possible combination."
+        },
+        "severity": "high",
+        "evidenceBasis": "theoretical"
+      },
+      {
+        "with": "Odvodňovací léky",
+        "description": {
+          "cs": "Snížení objemu tekutin zvyšuje koncentraci látky v ledvinných kanálcích, kde působí. Rizikové zejména při rychlém hubnutí, kdy se tekutiny ztrácejí i tak.",
+          "en": "Reducing fluid volume raises the substance's concentration in the renal tubules where it acts. Particularly risky during rapid weight loss, when fluids are lost anyway."
+        },
+        "severity": "high",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Výrazně snížené močení nebo změna barvy moči",
+        "en": "Markedly reduced urination or a change in urine colour"
+      },
+      {
+        "cs": "Otoky nohou nebo kolem očí",
+        "en": "Swelling of the legs or around the eyes"
+      },
+      {
+        "cs": "Nevysvětlitelná únava a nevolnost",
+        "en": "Unexplained fatigue and nausea"
+      },
+      {
+        "cs": "Bolest v zádech nebo v boku",
+        "en": "Back or flank pain"
+      },
+      {
+        "cs": "Rychlý úbytek hmotnosti nad únosné tempo",
+        "en": "Weight loss faster than a sustainable pace"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Ledvinné funkce před zahájením a pak průběžně, protože poškození ledvin nemá příznaky a jinak se o něm nedozvíte",
+        "en": "Kidney function before starting and then throughout, since kidney damage has no symptoms and there is no other way to learn of it"
+      },
+      {
+        "cs": "Množství moči a její vzhled",
+        "en": "Urine volume and appearance"
+      },
+      {
+        "cs": "Krevní tlak",
+        "en": "Blood pressure"
+      },
+      {
+        "cs": "Rychlost úbytku hmotnosti",
+        "en": "The rate of weight loss"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "retatrutid",
+      "relationship": "avoid",
+      "rationale": {
+        "cs": "Kombinace se objevuje s cílem zesílit úbytek hmotnosti, ale spojuje dvě látky, u kterých se rizika sčítají nejnepříznivějším možným způsobem.\n\nRetatrutid působí přes chuť k jídlu a jeho nejčastějším nežádoucím účinkem je zvracení a průjem, které vedou k odvodnění. Odvodnění zvyšuje koncentraci adipotidu v ledvinných kanálcích, tedy přesně tam, kde je jeho zátěž doložená.\n\nK tomu se přidává rychlost. Obě látky vedou k úbytku hmotnosti a společně by ho zrychlily nad únosné tempo, se ztrátou svalové hmoty a rizikem žlučových kamenů.",
+        "en": "The combination appears with the aim of amplifying weight loss, but it joins two substances whose risks add up in the most unfavourable possible way.\n\nRetatrutide acts through appetite and its most common adverse effects are vomiting and diarrhoea leading to dehydration. Dehydration raises adipotide's concentration in the renal tubules, exactly where its burden is documented.\n\nSpeed is added to this. Both substances produce weight loss and together would accelerate it beyond a sustainable pace, with muscle loss and a risk of gallstones."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Odvodnění z trávicích potíží zvyšuje zátěž ledvin adipotidem",
+          "en": "Dehydration from digestive problems increases adipotide's burden on the kidneys"
+        },
+        {
+          "cs": "Rychlejší úbytek hmotnosti, než tělo snese bez ztráty svalové hmoty",
+          "en": "Weight loss faster than the body can sustain without losing muscle"
+        },
+        {
+          "cs": "Při potížích nelze určit, která z látek je způsobila",
+          "en": "If problems arise, it is impossible to tell which substance caused them"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "not_for_human_use",
+    "detail": {
+      "cs": "Není a nikdy nebyl léčivem. Klinický vývoj nezačal, ohlášená studie se nerozvinula a látka není nikde schválena.\n\nProdává se s označením „pouze pro výzkumné účely\".",
+      "en": "It is not and never was a medicine. Clinical development never began, an announced trial did not materialise, and the substance is approved nowhere.\n\nIt is sold labelled \"for research use only\"."
+    },
+    "wadaProhibited": true,
+    "wadaCategory": "S0 — neschválené látky",
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaný a k humánnímu použití se prodávat nesmí.\n\nPro srovnání stojí za zmínku, že pro léčbu obezity jsou dnes v České republice dostupné registrované léky s doloženým úbytkem hmotnosti v desítkách procent a s bezpečností popsanou na desetitisících pacientů. Adipotide vznikl v době, kdy nic takového neexistovalo.",
+      "en": "It is registered neither in Czechia nor in the European Union and may not be sold for human use.\n\nBy way of comparison it is worth noting that registered medicines for obesity are now available in Czechia with documented weight loss in the tens of percent and safety characterised in tens of thousands of patients. Adipotide arose at a time when nothing of the kind existed."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 267,
+    "glyph": "metabolic"
+  },
+  "sources": [
+    {
+      "title": "Reversal of obesity by targeted ablation of adipose tissue",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15133506/",
+      "type": "pubmed"
+    },
+    {
+      "title": "A peptidomimetic targeting white fat causes weight loss in obese monkeys",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=adipotide+obese+monkeys+weight+loss",
+      "type": "pubmed"
+    },
+    {
+      "title": "Prohibitin ligands in cell death and survival — mode of action and therapeutic potential",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23521790/",
+      "type": "review"
+    },
+    {
+      "title": "Přehled publikací k adipotidu na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=adipotide",
+      "type": "pubmed"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

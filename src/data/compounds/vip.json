@@ -1,0 +1,563 @@
+{
+  "id": "vip",
+  "name": "VIP",
+  "aliases": [
+    "vazoaktivní intestinální peptid",
+    "aviptadil",
+    "vasoactive intestinal peptide"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "peptide_hormone",
+  "classNote": {
+    "cs": "Přirozený peptid o 28 aminokyselinách, který si tělo vyrábí. Patří do stejné rodiny jako sekretin a glukagon.\n\nNázev je zavádějící a nese ho z historických důvodů. Objeven byl ve střevě a poprvé se popsal jeho účinek na cévy, odtud vazoaktivní intestinální. Dnes se ale ví, že vzniká hlavně v nervech, v plicích a v imunitních buňkách a že jeho hlavní úlohy jsou jinde než ve střevě.\n\nSyntetická podoba se v lékařství nazývá aviptadil.",
+    "en": "A natural 28-amino-acid peptide the body makes. It belongs to the same family as secretin and glucagon.\n\nIts name is misleading and historical. It was discovered in the intestine and its effect on blood vessels was described first, hence vasoactive intestinal. Today it is known to arise mainly in nerves, in the lungs and in immune cells, and that its main roles lie elsewhere than the gut.\n\nThe synthetic form is called aviptadil in medicine."
+  },
+  "sequence": "HSDAVFTDNYTRLRKQMAVKKYLNSILN",
+  "aminoAcidCount": 28,
+  "molecularWeight": 3326,
+  "categories": [
+    "immune"
+  ],
+  "primaryCategory": "immune",
+  "history": {
+    "discoveredYear": 1970,
+    "discoveredBy": "Sami Said a Viktor Mutt",
+    "originalPurpose": {
+      "cs": "Objeven při hledání látek ve střevní tkáni. Zaujal tím, že rozšiřoval cévy, což tehdy vysvětlovalo některé nádory způsobující vodnaté průjmy.\n\nTeprve později se ukázalo, že jde o jeden z hlavních peptidů nervového systému a že se podílí na řízení zánětu, na uvolňování průdušek i na vnitřních hodinách těla.",
+      "en": "Discovered while searching intestinal tissue for substances. It drew interest by dilating blood vessels, which at the time explained certain tumours causing watery diarrhoea.\n\nOnly later did it emerge as one of the principal peptides of the nervous system, involved in regulating inflammation, in relaxing the airways and in the body's internal clock."
+    },
+    "milestones": [
+      {
+        "year": 1990,
+        "event": {
+          "cs": "Popsáno protizánětlivé působení. VIP tlumí zánětlivou odpověď a podporuje buňky, které ji drží na uzdě. Tím se z něj stal kandidát na léčbu zánětlivých a autoimunitních onemocnění.",
+          "en": "Anti-inflammatory action was described. VIP dampens the inflammatory response and supports the cells that keep it in check. That made it a candidate for treating inflammatory and autoimmune diseases."
+        }
+      },
+      {
+        "year": 2000,
+        "event": {
+          "cs": "Syntetická podoba se objevuje v registrovaném přípravku na poruchu erekce, podávaném injekcí přímo do pohlavního údu spolu s další látkou.",
+          "en": "The synthetic form appears in a registered product for erectile dysfunction, injected directly into the penis together with another substance."
+        }
+      },
+      {
+        "year": 2010,
+        "event": {
+          "cs": "Zkoušen v inhalační podobě u plicní hypertenze a u sarkoidózy. Studie byly malé a k registraci nevedly.",
+          "en": "Tested in inhaled form in pulmonary hypertension and sarcoidosis. The trials were small and did not lead to registration."
+        }
+      },
+      {
+        "year": 2021,
+        "event": {
+          "cs": "Zkoušen u těžkého plicního postižení při covidu-19, ve velkých studiích a s velkou pozorností. Výsledky nebyly přesvědčivé a registraci nezískal.",
+          "en": "Tested in severe lung involvement in COVID-19, in large trials and with great attention. The results were not convincing and it did not gain registration."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Syntetická podoba je součástí registrovaného přípravku v jedné úzké indikaci. Ostatní klinické programy skončily bez registrace.\n\nNa šedém trhu se VIP prodává jako nosní sprej, hlavně v souvislosti s diagnózou, kterou lékařská obec neuznává. To je u téhle látky specifická situace, která se v katalogu jinde neopakuje.",
+      "en": "The synthetic form is part of a registered product in one narrow indication. The other clinical programmes ended without registration.\n\nOn the grey market VIP is sold as a nasal spray, mainly in connection with a diagnosis the medical community does not recognise. That is a situation specific to this substance and not repeated elsewhere in the catalogue."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeHours": 0.03,
+    "halfLifeRange": "přibližně 1 až 2 minuty",
+    "halfLifeSource": "human_pk_study",
+    "halfLifeSourceCitation": "Farmakokinetická data k aviptadilu",
+    "halfLifeNote": {
+      "cs": "Poločas jedné až dvou minut je nejkratší v celém tomhle katalogu, kratší i než u kisspeptinu. Peptid je z krve pryč prakticky okamžitě.\n\nZ toho plyne, jak se s ním v medicíně zachází. Podává se buď přímo do místa, kde má působit, nebo nepřetržitou infuzí. Registrovaný přípravek na poruchu erekce se vpichuje přímo do pohlavního údu; u plicních onemocnění se zkoušelo vdechování, tedy podání rovnou do plic.\n\nOboje má společné to, že se peptid dostane k cíli dřív, než se stihne rozložit.\n\nA právě proto je podání do nosu u téhle látky problematické. Aby VIP působil na zánět v celém těle, musel by se dostat do krve a vydržet v ní. Při poločase dvou minut je to obtížné a doložené to není.",
+      "en": "A half-life of one to two minutes is the shortest in this entire catalogue, shorter even than kisspeptin's. The peptide is gone from the blood almost immediately.\n\nHow medicine handles it follows from that. It is given either directly to the site where it should act, or by continuous infusion. The registered erectile dysfunction product is injected directly into the penis; for lung disease, inhalation was tried, delivering it straight to the lungs.\n\nBoth have in common that the peptide reaches its target before it can break down.\n\nAnd that is why nasal administration is problematic here. For VIP to act on inflammation throughout the body it would have to reach the blood and persist there. With a two-minute half-life that is difficult and it is not documented."
+    },
+    "routeSpecific": [
+      {
+        "route": "intranasal",
+        "bioavailability": "sporná; peptid téhle velikosti prochází nosní sliznicí omezeně a v krvi vydrží minuty"
+      }
+    ],
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje. Peptid se v trávicím traktu rozloží.",
+      "en": "It does not work by mouth. The peptide is broken down in the digestive tract."
+    },
+    "metabolism": {
+      "cs": "Rozkládá se velmi rychle peptidázami v krvi a v plicích. Rychlost rozkladu je hlavní překážkou jeho použití jako léku.",
+      "en": "Broken down very rapidly by peptidases in the blood and lungs. That speed of breakdown is the main obstacle to its use as a medicine."
+    }
+  },
+  "evidence": {
+    "grade": "B",
+    "summary": {
+      "cs": "U VIP je situace nezvyklá: základní biologie je výborně popsaná, jedna registrace existuje, a přesto se nic z toho netýká toho, k čemu se látka na šedém trhu kupuje.\n\nCo je doloženo skvěle: VIP je jeden z hlavních peptidů nervového systému, tlumí zánět, uvolňuje průdušky a podílí se na řízení vnitřních hodin. Základní výzkum je rozsáhlý a nesporný.\n\nCo je doloženo klinicky: syntetická podoba je součástí registrovaného přípravku na poruchu erekce, podávaného injekcí přímo do místa. Funguje, protože se peptid dostane přesně tam, kde má působit.\n\nCo doloženo není: přínos u zánětlivých a autoimunitních onemocnění. Studie u plicní hypertenze, sarkoidózy i u těžkého průběhu covidu-19 proběhly a k registraci nevedly. U covidu šlo o velké studie s velkou pozorností a výsledky nebyly přesvědčivé.\n\nA co doloženo není vůbec: účinek nosního spreje na cokoli. Tahle forma se v klinickém výzkumu nezkoušela a při poločase dvou minut je otázka, jestli se peptid vůbec dostane dál než do nosní sliznice.",
+      "en": "The situation with VIP is unusual: the basic biology is excellently described, one registration exists, and yet none of it concerns what the substance is bought for on the grey market.\n\nExcellently documented: VIP is one of the principal peptides of the nervous system, dampens inflammation, relaxes the airways and helps govern the internal clock. The basic research is extensive and undisputed.\n\nDocumented clinically: the synthetic form is part of a registered product for erectile dysfunction, injected directly at the site. It works because the peptide reaches exactly where it should act.\n\nNot documented: benefit in inflammatory and autoimmune diseases. Trials in pulmonary hypertension, sarcoidosis and severe COVID-19 were run and did not lead to registration. In COVID these were large trials with great attention and the results were not convincing.\n\nAnd not documented at all: any effect of a nasal spray on anything. That form was never tested in clinical research, and with a two-minute half-life it is questionable whether the peptide gets further than the nasal lining."
+    },
+    "humanTrialCount": 15,
+    "largestHumanTrialN": 200,
+    "findings": [
+      {
+        "claim": {
+          "cs": "Injekce syntetické podoby přímo do pohlavního údu, v kombinaci s další látkou, vyvolává erekci; jde o registrovaný přípravek.",
+          "en": "Injection of the synthetic form directly into the penis, combined with another substance, produces an erection; this is a registered product."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "positive",
+        "citation": "Registrační dokumentace přípravku s aviptadilem a fentolaminem."
+      },
+      {
+        "claim": {
+          "cs": "U těžkého plicního postižení při covidu-19 nepřinesly studie s nitrožilním podáváním přesvědčivý výsledek.",
+          "en": "In severe lung involvement in COVID-19, trials of intravenous administration produced no convincing result."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "mixed",
+        "citation": "Klinické studie aviptadilu u respiračního selhání při covidu-19, 2021."
+      },
+      {
+        "claim": {
+          "cs": "V laboratorních podmínkách a u zvířat tlumí VIP zánětlivou odpověď a podporuje buňky, které ji regulují.",
+          "en": "In laboratory conditions and in animals, VIP dampens the inflammatory response and supports the cells that regulate it."
+        },
+        "species": "mouse",
+        "studyType": "animal",
+        "outcome": "positive",
+        "citation": "Práce k protizánětlivému působení VIP."
+      },
+      {
+        "claim": {
+          "cs": "Inhalační podání bylo zkoušeno u plicní hypertenze a u sarkoidózy; studie byly malé a k registraci nevedly.",
+          "en": "Inhaled administration was tested in pulmonary hypertension and sarcoidosis; the trials were small and did not lead to registration."
+        },
+        "species": "human",
+        "studyType": "open_label",
+        "outcome": "mixed",
+        "citation": "Studie inhalačního aviptadilu u plicních onemocnění."
+      }
+    ],
+    "replicationStatus": "independently_replicated"
+  },
+  "risk": {
+    "tier": "R2",
+    "reasons": [
+      {
+        "cs": "Humánní bezpečnostní data existují z klinických studií i z registrovaného přípravku. Snášenlivost je při krátkodobém podání dobrá.",
+        "en": "Human safety data exist from clinical trials and from the registered product. Short-term tolerability is good."
+      },
+      {
+        "cs": "Hlavní účinek je rozšíření cév, takže očekávatelným nežádoucím účinkem je pokles krevního tlaku, návaly a bušení srdce.",
+        "en": "The main action is vasodilation, so an expectable adverse effect is a drop in blood pressure, flushing and palpitations."
+      },
+      {
+        "cs": "Bezpečnostní data se týkají podání do místa určení nebo řízené infuze. Nosní sprej, ve kterém se látka prodává, zkoumán nebyl.",
+        "en": "The safety data concern administration to the target site or a controlled infusion. The nasal spray in which the substance is sold has not been studied."
+      },
+      {
+        "cs": "Látka se prodává lidem s obtížemi, které jsou přisuzovány diagnóze, jež v lékařských klasifikacích neexistuje. Riziko tedy neleží jen v látce, ale i v tom, co se jejím užíváním odkládá.",
+        "en": "The substance is sold to people with complaints attributed to a diagnosis that does not exist in medical classifications. The risk therefore lies not only in the substance but in what its use postpones."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Výrazný pokles krevního tlaku při nitrožilním podání",
+        "en": "Marked blood pressure drop with intravenous administration"
+      },
+      {
+        "cs": "Dlouhotrvající bolestivá erekce u přípravku podávaného do pohlavního údu",
+        "en": "Prolonged painful erection with the product injected into the penis"
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Tlumení zánětu je zásah do obrany. U dlouhodobého podávání není známo, jestli neovlivní schopnost zvládat infekce.",
+        "en": "Dampening inflammation is an intervention in defence. With long-term use it is unknown whether it affects the ability to handle infections."
+      },
+      {
+        "cs": "VIP se podílí na řízení vnitřních hodin těla. Podávání zvenčí by teoreticky mohlo ovlivnit rytmus spánku a bdění, ale zkoumáno to nebylo.",
+        "en": "VIP participates in governing the body's internal clock. Administration from outside could in theory affect the sleep-wake rhythm, but this has not been studied."
+      },
+      {
+        "cs": "Rozšíření cév u člověka s nízkým tlakem nebo s onemocněním srdce může vést k závrati a k mdlobě.",
+        "en": "Vasodilation in someone with low blood pressure or heart disease can cause dizziness and fainting."
+      },
+      {
+        "cs": "Přisouzení potíží diagnóze, kterou lékařská obec neuznává, znamená, že skutečná příčina zůstává nehledaná. To je u dlouhotrvajících obtíží nejzávažnější riziko.",
+        "en": "Attributing complaints to a diagnosis the medical community does not recognise means the real cause goes unsought. With persistent symptoms that is the gravest risk."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "VIP je signální peptid nervového systému a působí na dvou receptorech rozmístěných po celém těle. Dělá několik věcí najednou.\n\nRozšiřuje cévy, což byl první popsaný účinek a dal mu jméno. Uvolňuje hladké svalstvo průdušek. Tlumí zánětlivou odpověď a podporuje buňky, které zánět regulují. A v části mozku řídící vnitřní hodiny se podílí na sladění denního rytmu.\n\nJe to tedy látka s širokým působením, což z ní dělá zajímavého kandidáta na spoustu použití a zároveň špatného kandidáta na lék: široké působení znamená hodně vedlejších účinků.\n\nHlavní překážkou je ale něco jiného. VIP se v krvi rozkládá během jedné až dvou minut. Aby působil, musí se dostat k cíli okamžitě.\n\nProto jediné klinicky funkční použití spočívá v injekci přímo do místa, kde má rozšířit cévy. A proto zůstávají ostatní použití nedořešená: dostat peptid s takhle krátkým poločasem do plic, do kloubů nebo do celého těla je technický problém, který se zatím nepodařilo vyřešit.",
+    "en": "VIP is a signalling peptide of the nervous system acting on two receptors distributed throughout the body. It does several things at once.\n\nIt dilates blood vessels, the first effect described and the source of its name. It relaxes the smooth muscle of the airways. It dampens the inflammatory response and supports the cells that regulate inflammation. And in the part of the brain governing the internal clock it helps synchronise the daily rhythm.\n\nIt is therefore a substance of broad action, which makes it an interesting candidate for many uses and at the same time a poor candidate for a medicine: broad action means many side effects.\n\nThe main obstacle, though, is something else. VIP breaks down in the blood within one to two minutes. To act, it must reach its target immediately.\n\nHence the only clinically working use consists of injecting it directly where it should dilate vessels. And hence the other uses remain unresolved: getting a peptide with such a short half-life into the lungs, into joints or throughout the body is a technical problem that has not yet been solved."
+  },
+  "mechanismSimple": {
+    "cs": "Signální peptid nervového systému, který rozšiřuje cévy, uvolňuje průdušky a tlumí zánět. Jeho problém je rychlost rozkladu: v krvi vydrží jednu až dvě minuty. Proto funguje jen tam, kam se podá přímo, a proto zůstala většina zamýšlených použití nedořešená.",
+    "en": "A signalling peptide of the nervous system that dilates vessels, relaxes the airways and dampens inflammation. Its problem is how fast it breaks down: one to two minutes in the blood. Hence it works only where it is delivered directly, and hence most of its intended uses remain unresolved."
+  },
+  "claimedUses": [
+    {
+      "cs": "Chronický zánět a autoimunitní onemocnění",
+      "en": "Chronic inflammation and autoimmune disease"
+    },
+    {
+      "cs": "Obtíže přisuzované plísním a vlhkému prostředí",
+      "en": "Complaints attributed to mould and damp environments"
+    },
+    {
+      "cs": "Plicní onemocnění a dušnost",
+      "en": "Lung disease and breathlessness"
+    },
+    {
+      "cs": "Porucha erekce",
+      "en": "Erectile dysfunction"
+    },
+    {
+      "cs": "Únava a poruchy spánku",
+      "en": "Fatigue and sleep disorders"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Rozšíření cév a vyvolání erekce při podání přímo do místa",
+      "en": "Vasodilation and induction of erection when injected at the site"
+    },
+    {
+      "cs": "Tlumení zánětlivé odpovědi v laboratorních a zvířecích podmínkách",
+      "en": "Dampening of the inflammatory response in laboratory and animal conditions"
+    },
+    {
+      "cs": "Uvolnění hladkého svalstva průdušek",
+      "en": "Relaxation of airway smooth muscle"
+    },
+    {
+      "cs": "Žádný přesvědčivý přínos u těžkého plicního postižení při covidu-19",
+      "en": "No convincing benefit in severe lung involvement in COVID-19"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Nosní sprej s VIP léčí chronický zánět z plísní.",
+        "en": "A VIP nasal spray treats chronic inflammation from mould."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Tady se sešly dvě věci, které je potřeba rozebrat zvlášť.\n\nTa první je látka. Nosní sprej s VIP nebyl klinicky zkoušen a při poločase jedné až dvou minut není zřejmé, jak by se peptid dostal dál než do nosní sliznice. Klinicky funguje jen podání přímo do místa určení.\n\nTa druhá je diagnóza. Obtíže přisuzované vlhkému prostředí a plísním jsou v komunitě popisovány jako samostatné onemocnění, ale lékařské klasifikace ho neuznávají a diagnostická kritéria, která se používají, nebyla nezávisle ověřena.\n\nTo neznamená, že potíže nejsou skutečné. Dlouhotrvající únava, dechové obtíže nebo poruchy soustředění skutečné jsou a mají příčiny, které se dají hledat: alergie, astma, onemocnění štítné žlázy, spánková apnoe, deprese, chudokrevnost. Všechny se dají vyšetřit a řadu z nich léčit.\n\nRiziko tedy neleží ve spreji, ale v tom, že se hledání příčiny nahradí něčím, co ji nenajde.",
+        "en": "Two things have come together here and need taking apart separately.\n\nThe first is the substance. A VIP nasal spray has not been tested clinically, and with a one to two minute half-life it is unclear how the peptide would get further than the nasal lining. Clinically, only delivery directly to the target site works.\n\nThe second is the diagnosis. Complaints attributed to damp environments and mould are described in the community as a distinct illness, but medical classifications do not recognise it and the diagnostic criteria used have not been independently validated.\n\nThat does not mean the symptoms are not real. Persistent fatigue, breathing difficulties or concentration problems are real and have causes that can be sought: allergy, asthma, thyroid disease, sleep apnoea, depression, anaemia. All can be investigated and many treated.\n\nThe risk therefore lies not in the spray but in replacing the search for a cause with something that will not find it."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Je to registrovaný lék, takže je prověřený.",
+        "en": "It's a registered medicine, so it's proven."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Registrace existuje a je skutečná. Syntetická podoba VIP je součástí přípravku na poruchu erekce, který se podává injekcí přímo do pohlavního údu spolu s další látkou.\n\nTo, co bylo prověřeno, je ale právě tohle: konkrétní dávka, konkrétní kombinace a konkrétní místo podání. Peptid funguje proto, že se dostane přímo tam, kde má rozšířit cévy, a nemusí nikam cestovat.\n\nNa nosní sprej nebo na podkožní injekci se registrace nevztahuje v žádném ohledu. Jsou to jiné cesty podání, u kterých se peptid musí dostat k cíli krví, a při jeho poločase je to ta nejtěžší varianta.\n\nA k tomu jedna okolnost: ostatní klinické programy s touhle látkou, včetně velkých studií u covidu-19, k registraci nevedly.",
+        "en": "The registration exists and is real. The synthetic form of VIP is part of a product for erectile dysfunction, injected directly into the penis together with another substance.\n\nBut what was validated is exactly that: a specific dose, a specific combination and a specific site. The peptide works because it goes straight to where it should dilate vessels and does not have to travel.\n\nThe registration does not extend to a nasal spray or a subcutaneous injection in any respect. Those are different routes where the peptide must reach its target through the blood, and given its half-life that is the hardest variant.\n\nAnd one circumstance: the other clinical programmes with this substance, large COVID-19 trials included, did not lead to registration."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Tlumí zánět v celém těle, což je u chronických potíží přesně to, co potřebuju.",
+        "en": "It dampens inflammation throughout the body, exactly what I need for chronic problems."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Protizánětlivé působení VIP je doloženo v laboratorních podmínkách a u zvířat a je to zajímavá vlastnost. Dvě věci ale mezi tím a chronickými potížemi u člověka stojí.\n\nZa prvé, doprava. Aby látka tlumila zánět v celém těle, musí se do těla dostat a vydržet tam. Při poločase dvou minut je to problém, který se v klinickém vývoji nepodařilo vyřešit, přestože se o to pokoušely velké studie.\n\nZa druhé, samotný předpoklad. Dlouhotrvající únava a podobné obtíže nemusí být způsobené zánětem. Zánět se dá změřit a pokud se u konkrétního člověka najde, existují pro něj léky s doloženým účinkem. Pokud se nenajde, není co tlumit.\n\nJinými slovy: než se hledá látka na zánět, stojí za to zjistit, jestli tam zánět je.",
+        "en": "VIP's anti-inflammatory action is documented in laboratory conditions and in animals and it is an interesting property. But two things stand between that and chronic complaints in a human.\n\nFirst, delivery. For the substance to dampen inflammation throughout the body it must get into the body and persist there. With a two-minute half-life that is a problem clinical development failed to solve, despite large trials attempting it.\n\nSecond, the premise itself. Persistent fatigue and similar complaints need not be caused by inflammation. Inflammation can be measured, and if it is found in a given person there are medicines for it with documented effects. If it is not found, there is nothing to dampen.\n\nIn other words: before looking for an anti-inflammatory substance, it is worth establishing whether there is inflammation."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "approved_label",
+    "route": [
+      "intranasal",
+      "subcutaneous",
+      "intravenous"
+    ],
+    "unit": "mcg",
+    "startingDose": "registrovaný přípravek na poruchu erekce obsahuje 25 mcg aviptadilu v kombinaci s další látkou, podáno do místa",
+    "maintenanceDose": "komunitní praxe u nosního spreje uvádí 50 mcg jednou až čtyřikrát denně",
+    "maxReported": "200 mcg denně u nosního spreje",
+    "frequency": "u registrovaného přípravku podle potřeby; u nosního spreje denně",
+    "timing": {
+      "cs": "U nosního spreje se v komunitní praxi doporučuje podání ráno a večer. Doložený význam to nemá.",
+      "en": "With the nasal spray, community practice recommends morning and evening dosing. It has no documented significance."
+    },
+    "notes": {
+      "cs": "Registrované dávkování se týká přípravku podávaného injekcí přímo do pohlavního údu a na jiné cesty podání se nepřenáší.\n\nČísla používaná u nosního spreje pocházejí z protokolu, který vznikl mimo klinický výzkum, a nemají oporu ve studiích.\n\nU téhle látky je ale podstatnější než dávka otázka, jestli se peptid vůbec dostane tam, kde má působit. Při poločase jedné až dvou minut je to u nosního podání sporné.\n\nPřepočet pro nosní sprej: vialka 5 mg naředěná 5 ml fyziologického roztoku dá 1 mg/ml. Rozprašovač dodá zhruba 0,1 ml na stisk, tedy asi 100 mcg na dávku.\n\nA poznámka, která je u dlouhotrvajících potíží užitečnější než jakékoli číslo: únava, dušnost nebo poruchy soustředění trvající měsíce patří k lékaři. Existuje řada příčin, které se dají najít vyšetřením a léčit, a jejich hledání je to, co u takových potíží rozhoduje.",
+      "en": "The registered dosing concerns a product injected directly into the penis and does not carry over to other routes.\n\nThe figures used for the nasal spray come from a protocol that arose outside clinical research and have no basis in trials.\n\nWith this substance, though, a more important question than dose is whether the peptide reaches where it should act at all. With a one to two minute half-life that is doubtful for nasal delivery.\n\nConversion for a nasal spray: a 5 mg vial reconstituted with 5 ml of saline gives 1 mg/ml. A pump delivers about 0.1 ml per actuation, so roughly 100 mcg per dose.\n\nAnd a note more useful for persistent complaints than any number: fatigue, breathlessness or concentration problems lasting months belong with a doctor. There are many causes that investigation can find and treat, and finding them is what decides matters with such complaints."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "komunitní praxe uvádí měsíce až roky",
+    "notes": {
+      "cs": "U protokolů, ve kterých se nosní sprej používá, se počítá s dlouhodobým podáváním, často po mnoho měsíců.\n\nTo je u látky bez doložených dat pro tuhle formu podávání dlouhá doba. A je to zároveň doba, po kterou zůstává nehledaná příčina potíží, kvůli kterým se sprej používá.",
+      "en": "The protocols in which the nasal spray is used assume long-term administration, often over many months.\n\nFor a substance without documented data for this route, that is a long time. And it is also the time during which the cause of the complaints it is used for remains unsought."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      5,
+      10
+    ],
+    "diluent": "fyziologický roztok pro nosní podání",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce, chráněný před světlem.",
+      "en": "Powder in the refrigerator, protected from light."
+    },
+    "storageReconstituted": {
+      "cs": "Naředěný roztok v chladničce. U doma připravovaných nosních sprejů je namístě otázka mikrobiální čistoty, protože se používají týdny a rozprašovač se dotýká sliznice.",
+      "en": "The reconstituted solution refrigerated. For home-made nasal sprays the question of microbial cleanliness arises, since they are used for weeks and the pump touches the mucosa."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Postup je stejný jako u semaxu a selanku: voda po stěně vialky, převalovat, netřepat, a u nosního spreje je fyziologický roztok bez konzervantu.\n\nU VIP je ale zvláštní ještě jedna okolnost. Přípravky se často připravují v lékárnách na míru podle protokolu, který vznikl mimo klinický výzkum. Vypadá to jako lékárenská příprava léku na předpis, ale podklad pro to schéma není klinický.\n\nTo je situace, která se v tomhle katalogu jinde neopakuje a stojí za pozornost: forma připomíná běžnou léčbu, obsah nikoli.",
+      "en": "The procedure is the same as for semax and selank: water down the vial wall, roll, do not shake, and for a nasal spray the saline contains no preservative.\n\nBut one further circumstance is peculiar to VIP. Preparations are often compounded in pharmacies to order, following a protocol that arose outside clinical research. It looks like pharmacy compounding of a prescription medicine, but the basis for that scheme is not clinical.\n\nThat situation is not repeated elsewhere in this catalogue and deserves attention: the form resembles ordinary treatment, the substance behind it does not."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [
+      {
+        "cs": "Návaly a zčervenání",
+        "en": "Flushing and reddening"
+      },
+      {
+        "cs": "Podráždění nosní sliznice při nosním podání",
+        "en": "Nasal irritation with nasal administration"
+      },
+      {
+        "cs": "Bolest hlavy",
+        "en": "Headache"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Pokles krevního tlaku a závrať",
+        "en": "Blood pressure drop and dizziness"
+      },
+      {
+        "cs": "Bušení srdce",
+        "en": "Palpitations"
+      },
+      {
+        "cs": "Průjem",
+        "en": "Diarrhoea"
+      }
+    ],
+    "serious": [
+      {
+        "cs": "Výrazný pokles krevního tlaku při nitrožilním podání",
+        "en": "Marked blood pressure drop with intravenous administration"
+      },
+      {
+        "cs": "Dlouhotrvající bolestivá erekce u přípravku podávaného do pohlavního údu",
+        "en": "Prolonged painful erection with the product injected into the penis"
+      }
+    ],
+    "frequencyDataSource": "clinical_trials",
+    "onsetTiming": {
+      "cs": "Návaly a pokles tlaku nastupují během minut po podání, protože rozšíření cév je okamžitý účinek. Odezní stejně rychle, jak se peptid rozloží.",
+      "en": "Flushing and a blood pressure drop begin within minutes of dosing, since vasodilation is an immediate effect. They subside as fast as the peptide breaks down."
+    },
+    "reversibility": {
+      "cs": "Popsané účinky odezní během minut, vzhledem k mimořádně krátkému poločasu.",
+      "en": "The described effects resolve within minutes, given the exceptionally short half-life."
+    },
+    "note": {
+      "cs": "Frekvence pocházejí z klinických studií a z registrované dokumentace, tedy z dobrého zdroje. Týkají se ale podání do místa určení nebo nitrožilní infuze.\n\nU nosního spreje měřená data nejsou. Dá se čekat, že bude mírnější, protože se do těla dostane méně látky. To je ale zároveň důvod, proč je sporné, jestli může něco ovlivnit.",
+      "en": "The frequencies come from clinical trials and registration documentation, a good source. But they concern delivery to the target site or intravenous infusion.\n\nFor the nasal spray there are no measured data. It can be expected to be milder, because less of the substance enters the body. That is at the same time why it is doubtful whether it can influence anything."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Nízký krevní tlak nebo sklon ke mdlobám",
+        "en": "Low blood pressure or a tendency to faint"
+      },
+      {
+        "cs": "Nestabilní onemocnění srdce",
+        "en": "Unstable heart disease"
+      },
+      {
+        "cs": "Známá přecitlivělost na látku",
+        "en": "Known hypersensitivity to the substance"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Užívání léků na snížení krevního tlaku",
+        "en": "Use of blood pressure medicines"
+      },
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Nediagnostikované dlouhotrvající potíže",
+        "en": "Undiagnosed persistent complaints"
+      },
+      {
+        "cs": "Onemocnění nosní sliznice",
+        "en": "Nasal mucosa disease"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Lidé s dlouhotrvajícími nediagnostikovanými potížemi",
+          "en": "People with persistent undiagnosed complaints"
+        },
+        "concern": {
+          "cs": "U únavy, dušnosti nebo poruch soustředění trvajících měsíce je nejdůležitější najít příčinu. Řada z nich se dá vyšetřit a léčit. Přisoudit potíže diagnóze, kterou lékařské klasifikace neuznávají, a léčit je látkou bez dat pro danou formu podání, znamená hledání příčiny odložit.",
+          "en": "With fatigue, breathlessness or concentration problems lasting months, finding the cause matters most. Many can be investigated and treated. Attributing the complaints to a diagnosis medical classifications do not recognise, and treating them with a substance lacking data for the route used, postpones that search."
+        },
+        "severity": "caution"
+      },
+      {
+        "population": {
+          "cs": "Lidé s nízkým tlakem nebo s onemocněním srdce",
+          "en": "People with low blood pressure or heart disease"
+        },
+        "concern": {
+          "cs": "Hlavní účinek látky je rozšíření cév, takže pokles tlaku je očekávatelný, ne náhodný. U člověka, který má tlak nízký i bez ní, to může vést k mdlobě.",
+          "en": "The substance's main action is vasodilation, so a blood pressure drop is expectable rather than incidental. In someone whose pressure is low without it, that can lead to fainting."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Data pro tuhle skupinu chybí a látka ovlivňuje krevní tlak.",
+          "en": "Data for this group are lacking and the substance affects blood pressure."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Léky na snížení krevního tlaku",
+        "description": {
+          "cs": "Účinky na tlak se sčítají. Rozšíření cév je hlavní působení téhle látky, takže jde o očekávatelnou interakci.",
+          "en": "The effects on blood pressure add up. Vasodilation is this substance's main action, so the interaction is expectable."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Léky na poruchu erekce",
+        "description": {
+          "cs": "Obojí rozšiřuje cévy a účinky se sčítají. U přípravku podávaného do pohlavního údu je to riziko dlouhotrvající bolestivé erekce.",
+          "en": "Both dilate blood vessels and the effects add up. With the product injected into the penis that means a risk of prolonged painful erection."
+        },
+        "severity": "high",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Alkohol",
+        "description": {
+          "cs": "Rozšiřuje cévy také, takže může zesílit závrať a pokles tlaku.",
+          "en": "It dilates vessels too, so it can amplify dizziness and a blood pressure drop."
+        },
+        "severity": "low",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Závrať, mdloba nebo pocit na omdlení po podání",
+        "en": "Dizziness, fainting or feeling faint after dosing"
+      },
+      {
+        "cs": "Bušení srdce nebo bolest na hrudi",
+        "en": "Palpitations or chest pain"
+      },
+      {
+        "cs": "Erekce trvající déle než čtyři hodiny u přípravku podávaného do pohlavního údu",
+        "en": "An erection lasting more than four hours with the product injected into the penis"
+      },
+      {
+        "cs": "Krvácení nebo bolestivé podráždění nosní sliznice",
+        "en": "Bleeding or painful irritation of the nasal mucosa"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Krevní tlak, zejména při prvních podáních",
+        "en": "Blood pressure, especially with the first doses"
+      },
+      {
+        "cs": "Zánětlivé ukazatele v krvi, pokud se látka bere kvůli zánětu, protože jinak není co sledovat",
+        "en": "Blood inflammatory markers, if the substance is taken for inflammation, since otherwise there is nothing to track"
+      },
+      {
+        "cs": "Vyšetření příčiny obtíží u lékaře, pokud trvají měsíce",
+        "en": "Medical investigation of the cause of complaints, if they last months"
+      }
+    ]
+  },
+  "combinations": [],
+  "regulatory": {
+    "status": "approved_drug",
+    "detail": {
+      "cs": "Syntetická podoba VIP je součástí registrovaného přípravku na poruchu erekce v několika evropských zemích, podávaného injekcí přímo do pohlavního údu v kombinaci s další látkou.\n\nOstatní použití schválena nejsou. Studie u plicních onemocnění i u těžkého průběhu covidu-19 k registraci nevedly a nosní sprej registrovaný není nikde.",
+      "en": "The synthetic form of VIP is part of a registered erectile dysfunction product in several European countries, injected directly into the penis in combination with another substance.\n\nOther uses are not approved. Trials in lung disease and in severe COVID-19 did not lead to registration, and a nasal spray is registered nowhere."
+    },
+    "approvedIndications": [
+      {
+        "cs": "Porucha erekce, v kombinovaném přípravku podávaném do pohlavního údu",
+        "en": "Erectile dysfunction, in a combination product injected into the penis"
+      }
+    ],
+    "approvedIn": [
+      "EU"
+    ],
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice registrovaný přípravek s aviptadilem dostupný není. V některých evropských zemích ano, v uvedené úzké indikaci.\n\nNosní spreje připravované podle protokolů vzniklých mimo klinický výzkum nejsou registrovanými léky, i když se připravují v lékárně. Lékárenská příprava na míru je legální postup, ale neznamená, že schéma, podle kterého se připravuje, prošlo klinickým ověřením.",
+      "en": "No product with aviptadil is available in Czechia. In some European countries there is one, in the narrow indication described.\n\nNasal sprays compounded according to protocols that arose outside clinical research are not registered medicines, even when prepared in a pharmacy. Compounding to order is a legal procedure, but it does not mean the scheme it follows has passed clinical validation."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 125,
+    "glyph": "immune"
+  },
+  "sources": [
+    {
+      "title": "Přehled publikací k VIP na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=vasoactive+intestinal+peptide",
+      "type": "pubmed"
+    },
+    {
+      "title": "Aviptadil in COVID-19 respiratory failure — clinical trials",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=aviptadil+COVID-19+respiratory+failure+trial",
+      "type": "pubmed"
+    },
+    {
+      "title": "VIP and immune regulation — review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=vasoactive+intestinal+peptide+immune+regulation+review",
+      "type": "review"
+    },
+    {
+      "title": "Klinické studie s aviptadilem",
+      "url": "https://clinicaltrials.gov/search?intr=aviptadil",
+      "type": "clinicaltrials"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

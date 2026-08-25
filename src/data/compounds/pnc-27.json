@@ -1,0 +1,473 @@
+{
+  "id": "pnc-27",
+  "name": "PNC-27",
+  "aliases": [
+    "p53-penetratin peptid",
+    "anticancer peptide PNC-27"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "synthetic_peptide_analog",
+  "classNote": {
+    "cs": "Syntetický peptid složený ze dvou spojených částí. První je úsek bílkoviny p53, druhá je úsek umožňující průchod buněčnou membránou.\n\nJe to výzkumný nástroj, ne lék. Vznikl proto, aby se dala v laboratoři ověřit myšlenka o rozdílu mezi nádorovou a zdravou buňkou, a nikdy neopustil laboratorní prostředí.\n\nV tomhle katalogu je proto, že se přesto prodává lidem, a to lidem s nádorovým onemocněním.",
+    "en": "A synthetic peptide made of two joined parts. The first is a stretch of the p53 protein, the second a stretch that allows passage through a cell membrane.\n\nIt is a research tool, not a medicine. It was created to test an idea in the laboratory about the difference between a cancer cell and a healthy one, and it never left the laboratory setting.\n\nIt is in this catalogue because it is nonetheless sold to people, and to people with cancer."
+  },
+  "aminoAcidCount": 32,
+  "molecularWeight": 3900,
+  "categories": [
+    "longevity"
+  ],
+  "primaryCategory": "longevity",
+  "history": {
+    "discoveredYear": 2000,
+    "discoveredBy": "Josef Michl, Matthew Pincus a kolegové",
+    "originalPurpose": {
+      "cs": "Vznikl jako nástroj k ověření konkrétní laboratorní otázky. Bílkovina p53 hlídá poškozené buňky a v mnoha nádorech je vyřazená. Otázka zněla, jestli by se dal do buňky vpravit její úsek a tím obnovit její funkci.\n\nPři pokusech se ukázalo něco nečekaného. Peptid nádorové buňky zabíjel, ale ne tím, co se předpokládalo: nefungoval uvnitř buňky, nýbrž na její membráně, kterou proděravěl.",
+      "en": "It arose as a tool to test a specific laboratory question. The p53 protein polices damaged cells and is disabled in many tumours. The question was whether a stretch of it could be delivered into a cell to restore that function.\n\nThe experiments turned up something unexpected. The peptide killed cancer cells, but not by the presumed route: it did not work inside the cell but on its membrane, which it perforated."
+    },
+    "milestones": [
+      {
+        "year": 2004,
+        "event": {
+          "cs": "Popsáno, že peptid zabíjí nádorové buňky v kultuře a nechává zdravé buňky být. Vysvětlením je bílkovina, která se v membráně nádorových buněk vyskytuje, zatímco v membránách zdravých buněk chybí.",
+          "en": "It was described that the peptide kills cancer cells in culture while leaving healthy cells alone. The explanation is a protein present in the membranes of cancer cells but absent from those of healthy cells."
+        }
+      },
+      {
+        "year": 2010,
+        "event": {
+          "cs": "Podrobné práce ukázaly, jak přesně peptid membránu proděraví: váže se na tu bílkovinu a spolu s ní vytvoří v membráně póry. Mechanismus je popsán do detailu a je elegantní.",
+          "en": "Detailed work showed exactly how the peptide perforates the membrane: it binds that protein and together they form pores in the membrane. The mechanism is described in detail and is elegant."
+        }
+      },
+      {
+        "year": 2015,
+        "event": {
+          "cs": "Peptid byl zkoušen na buňkách odebraných pacientkám s nádorem vaječníku, tedy v laboratoři na lidských nádorových buňkách. To je nejdál, kam se výzkum dostal.",
+          "en": "The peptide was tested on cells taken from patients with ovarian cancer, that is in the laboratory on human tumour cells. That is as far as the research got."
+        }
+      },
+      {
+        "year": 2024,
+        "event": {
+          "cs": "Práce pokračují na úrovni buněk a zvířat. Klinická studie u lidí neproběhla, a to ani v podobě první fáze zaměřené na bezpečnost.",
+          "en": "Work continues at the level of cells and animals. No clinical trial in humans has been run, not even a first phase focused on safety."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Po víc než dvaceti letech výzkumu zůstává látka v laboratoři. Neproběhla ani studie fáze 1, tedy ta, kterou se u nové látky ověřuje, jestli je vůbec bezpečné ji člověku podat.\n\nTo je u peptidu, o kterém se mluví jako o protinádorovém, informace, kterou nelze přejít. Pokud by látka byla nadějná a bezpečná, dvacet let je dost dlouhá doba na to, aby se dostala aspoň k prvním dobrovolníkům.\n\nPřesto se prodává, a to lidem, kteří mají nádorové onemocnění.",
+      "en": "After more than twenty years of research the substance remains in the laboratory. Not even a phase 1 study has been run, the one that establishes whether it is safe to give a new substance to a human at all.\n\nFor a peptide spoken of as anticancer, that is information that cannot be passed over. If the substance were promising and safe, twenty years is long enough for it to have reached at least first volunteers.\n\nIt is sold nonetheless, and to people who have cancer."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeSource": "unknown",
+    "halfLifeNote": {
+      "cs": "Pro podávání u lidí neexistuje žádná farmakokinetická studie. Neví se, jak dlouho peptid v těle vydrží, kam se dostane ani v jaké koncentraci.\n\nU látky, jejíž mechanismus spočívá v děravění buněčných membrán, je tohle zásadní neznámá. Koncentrace rozhoduje o tom, jestli se rozliší nádorová buňka od zdravé; při vyšších koncentracích se selektivita ztrácí i v laboratorní misce.\n\nProto se u téhle látky nezobrazuje graf hladiny v čase. Vstupní hodnota by byla vymyšlená a její význam by byl klamný.",
+      "en": "There is no pharmacokinetic study of administration in humans. It is unknown how long the peptide lasts in the body, where it goes, or at what concentration.\n\nFor a substance whose mechanism is perforating cell membranes, that is a fundamental unknown. Concentration determines whether a cancer cell is distinguished from a healthy one; at higher concentrations the selectivity is lost even in a laboratory dish.\n\nThis is why no concentration-over-time chart is shown for this substance. The input value would be invented and its meaning misleading."
+    },
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje. Peptid o desítkách aminokyselin se v trávicím traktu rozloží.",
+      "en": "It does not work by mouth. A peptide of dozens of amino acids is broken down in the digestive tract."
+    },
+    "metabolism": {
+      "cs": "Rozkládá se peptidázami. Podrobnosti u člověka popsány nejsou.",
+      "en": "Broken down by peptidases. The details in humans are not described."
+    }
+  },
+  "evidence": {
+    "grade": "E",
+    "summary": {
+      "cs": "Veškerá data pocházejí z laboratorních misek a ze zvířat. U lidí neproběhla jediná studie.\n\nCo je doloženo dobře: v buněčné kultuře peptid usmrcuje nádorové buňky a zdravé buňky nechává být. Mechanismus je popsaný podrobně, včetně toho, jak vypadají póry, které v membráně vzniknou. Jsou to skutečné práce publikované v odborných časopisech.\n\nCo je doloženo dál: účinek na buňky odebrané pacientkám s nádorem vaječníku, tedy na lidské nádorové buňky, ale v laboratoři. A účinek u myší s nasazenými lidskými nádory.\n\nCo doloženo není: cokoli u člověka. Neproběhla ani studie fáze 1.\n\nA teď to, co je u téhle látky nejdůležitější. Historie protinádorového výzkumu je plná látek, které v misce zabíjely nádorové buňky a u lidí nefungovaly. Je to nejběžnější výsledek, jaký v tomhle oboru existuje. Zabít buňku v misce je snadné; zabít nádor v těle, aniž by se poškodil pacient, je to nejtěžší, co medicína zná.\n\nMezi laboratorním nálezem a lékem leží dvě desetiletí zkoušení a devět z deseti látek tou cestou neprojde. PNC-27 se na ni ještě nevydal.",
+      "en": "All data come from laboratory dishes and from animals. Not a single study has been run in humans.\n\nWell documented: in cell culture the peptide kills cancer cells and leaves healthy cells alone. The mechanism is described in detail, including what the pores formed in the membrane look like. These are real papers published in scientific journals.\n\nDocumented further: an effect on cells taken from patients with ovarian cancer, that is on human tumour cells, but in the laboratory. And an effect in mice bearing implanted human tumours.\n\nNot documented: anything in a human. Not even a phase 1 study has been run.\n\nAnd now what matters most here. The history of cancer research is full of substances that killed cancer cells in a dish and did not work in people. It is the most common outcome this field has. Killing a cell in a dish is easy; killing a tumour in a body without harming the patient is the hardest thing medicine knows.\n\nBetween a laboratory finding and a medicine lie two decades of testing, and nine out of ten substances do not survive the journey. PNC-27 has not set out on it."
+    },
+    "humanTrialCount": 0,
+    "findings": [
+      {
+        "claim": {
+          "cs": "V buněčných kulturách peptid usmrcuje nádorové buňky a zdravé buňky přežívají; rozdíl závisí na bílkovině přítomné v membráně nádorových buněk.",
+          "en": "In cell cultures the peptide kills cancer cells while healthy cells survive; the difference depends on a protein present in the membranes of cancer cells."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "positive",
+        "citation": "Michl J, Pincus MR a kolektiv, práce k mechanismu PNC-27, 2004 až 2010."
+      },
+      {
+        "claim": {
+          "cs": "Zdravé buňky, do kterých byla uměle vpravena ta bílkovina na povrch, se staly citlivými vůči peptidu; to potvrzuje navržený mechanismus.",
+          "en": "Healthy cells into which that protein was artificially placed on the surface became susceptible to the peptide, confirming the proposed mechanism."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "positive",
+        "citation": "Práce s transfekcí membránové formy bílkoviny do netransformovaných buněk."
+      },
+      {
+        "claim": {
+          "cs": "Peptid usmrcoval nádorové buňky odebrané pacientkám s nádorem vaječníku v laboratorních podmínkách.",
+          "en": "The peptide killed tumour cells taken from patients with ovarian cancer under laboratory conditions."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "positive",
+        "citation": "Práce s buňkami odebranými pacientkám s epiteliálním nádorem vaječníku, 2015."
+      },
+      {
+        "claim": {
+          "cs": "U myší s nasazenými lidskými nádory zpomalilo podávání růst nádoru.",
+          "en": "In mice bearing implanted human tumours, administration slowed tumour growth."
+        },
+        "species": "mouse",
+        "studyType": "animal",
+        "outcome": "positive",
+        "citation": "Zvířecí modely s xenotransplantovanými nádory."
+      }
+    ],
+    "replicationStatus": "single_group_only"
+  },
+  "risk": {
+    "tier": "R4",
+    "reasons": [
+      {
+        "cs": "Pro podávání u lidí neexistují žádná bezpečnostní data. Neproběhla ani studie fáze 1, tedy ta, která se u nové látky dělá právě proto, aby se zjistilo, co se stane při prvním podání člověku.",
+        "en": "For administration in humans there are no safety data. Not even a phase 1 study has been run, the very study done with a new substance to learn what happens on first administration to a person."
+      },
+      {
+        "cs": "Mechanismus spočívá v proděravění buněčných membrán. Selektivita, tedy rozlišení nádorové a zdravé buňky, je doložena v laboratorní misce; při vyšších koncentracích se ztrácí i tam.",
+        "en": "The mechanism consists of perforating cell membranes. Selectivity, the distinction between cancer and healthy cells, is documented in a laboratory dish; at higher concentrations it is lost even there."
+      },
+      {
+        "cs": "Nejzávažnější riziko není v látce, ale v tom, komu se prodává. Člověk s nádorovým onemocněním, který sáhne po tomhle peptidu, odkládá nebo nahrazuje léčbu, u které záleží na týdnech.",
+        "en": "The gravest risk lies not in the substance but in who it is sold to. A person with cancer who reaches for this peptide delays or replaces treatment where weeks matter."
+      },
+      {
+        "cs": "Veškeré publikované práce pocházejí prakticky z jedné výzkumné skupiny. Nezávislé potvrzení mimo ni chybí.",
+        "en": "All published work comes essentially from a single research group. Independent confirmation from outside it is lacking."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "U lidí nejsou příhody zaznamenány, protože podávání u lidí nikdo nesleduje",
+        "en": "No events in humans are recorded, because nobody monitors human use"
+      },
+      {
+        "cs": "Odklad nebo nahrazení onkologické léčby, který u nádorového onemocnění znamená ztrátu času, jenž se nedá vrátit",
+        "en": "Delaying or replacing cancer treatment, which with a malignancy means a loss of time that cannot be regained"
+      }
+    ],
+    "requiresMedicalAdministration": true,
+    "theoreticalConcerns": [
+      {
+        "cs": "Ztráta selektivity při vyšších koncentracích je hlavní obava plynoucí z mechanismu. Peptid, který děraví membrány, může při dost vysoké koncentraci proděravět i membrány zdravých buněk, včetně červených krvinek.",
+        "en": "Loss of selectivity at higher concentrations is the main mechanistic concern. A peptide that perforates membranes can, at a high enough concentration, perforate the membranes of healthy cells too, red blood cells included."
+      },
+      {
+        "cs": "Rychlé usmrcení velkého množství buněk najednou je stav, který v onkologii má jméno a je nebezpečný sám o sobě. Uvolněný obsah rozpadlých buněk zatěžuje ledviny a mění složení krve.",
+        "en": "Rapidly killing a large number of cells at once is a state that has a name in oncology and is dangerous in itself. The released contents of disintegrated cells burden the kidneys and alter blood composition."
+      },
+      {
+        "cs": "Bílkovina, na kterou peptid v membráně cílí, se nevyskytuje jen v nádorech. Její výskyt v jiných tkáních u člověka nebyl v souvislosti s touhle látkou zkoumán.",
+        "en": "The membrane protein the peptide targets does not occur only in tumours. Its presence in other tissues in humans has not been examined in connection with this substance."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Bílkovina p53 je jedním z hlavních strážců buňky. Když je buňka poškozená, p53 rozhodne, že se nebude dělit, nebo že zanikne. V mnoha nádorech je tahle funkce vyřazená, a proto se poškozené buňky množí dál.\n\nPůvodní myšlenka byla vpravit do buňky úsek p53 a tím funkci obnovit. K tomu byl k němu připojen kus umožňující průchod membránou.\n\nPři pokusech se ale ukázalo, že peptid působí jinak, než se čekalo. Nefunguje uvnitř buňky. Zůstává na její membráně a tam se váže na bílkovinu, která je v membránách nádorových buněk přítomná, zatímco v membránách zdravých buněk chybí.\n\nSpolu s ní vytvoří v membráně póry a buňka se rozpadne.\n\nJe to elegantní a v laboratorní misce to funguje spolehlivě. Rozdíl mezi nádorovou a zdravou buňkou je tu skutečný a byl ověřen i obráceně: když se ta bílkovina uměle umístila na povrch zdravých buněk, staly se vůči peptidu citlivými.\n\nA teď to, co v propagaci nezaznívá. Selektivita platí do určité koncentrace. Nad ní peptid děraví membrány bez rozdílu, protože děravění membrán je fyzikální děj. Jaká koncentrace vznikne u člověka po injekci, nikdo neměřil.",
+    "en": "The p53 protein is one of a cell's principal guardians. When a cell is damaged, p53 decides that it will not divide, or that it will die. In many tumours that function is disabled, which is why damaged cells keep multiplying.\n\nThe original idea was to deliver a stretch of p53 into the cell and thereby restore the function. A piece allowing membrane passage was attached for that purpose.\n\nThe experiments showed the peptide acts differently than expected. It does not work inside the cell. It stays on the membrane, where it binds a protein present in the membranes of cancer cells but absent from those of healthy cells.\n\nTogether with it, it forms pores in the membrane and the cell disintegrates.\n\nIt is elegant and in a laboratory dish it works reliably. The difference between a cancer cell and a healthy one is real here and was verified in reverse too: when that protein was artificially placed on the surface of healthy cells, they became susceptible to the peptide.\n\nAnd now what promotion leaves out. The selectivity holds up to a certain concentration. Above it the peptide perforates membranes indiscriminately, because perforating membranes is a physical process. What concentration arises in a human after an injection has never been measured."
+  },
+  "mechanismSimple": {
+    "cs": "Váže se na bílkovinu, kterou mají nádorové buňky ve své membráně a zdravé buňky ne, a proděraví jim membránu, takže se rozpadnou. V laboratorní misce to funguje spolehlivě a zdravé buňky přežívají. U člověka to nikdo nezkoušel, ani v první fázi, kterou se ověřuje bezpečnost.",
+    "en": "It binds a protein that cancer cells have in their membrane and healthy cells do not, and perforates that membrane so the cell disintegrates. In a laboratory dish it works reliably and healthy cells survive. Nobody has tried it in a human, not even in the first phase that establishes safety."
+  },
+  "claimedUses": [
+    {
+      "cs": "Léčba nádorových onemocnění",
+      "en": "Cancer treatment"
+    },
+    {
+      "cs": "Doplněk k chemoterapii",
+      "en": "An adjunct to chemotherapy"
+    },
+    {
+      "cs": "Prevence nádorových onemocnění",
+      "en": "Cancer prevention"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Usmrcení nádorových buněk v buněčné kultuře",
+      "en": "Killing of cancer cells in cell culture"
+    },
+    {
+      "cs": "Přežití zdravých buněk v témže pokusu",
+      "en": "Survival of healthy cells in the same experiment"
+    },
+    {
+      "cs": "Zpomalení růstu nádoru u myší s nasazenými lidskými nádory",
+      "en": "Slowed tumour growth in mice bearing implanted human tumours"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Zabíjí nádorové buňky a zdravé nechá být, je to prokázané.",
+        "en": "It kills cancer cells and leaves healthy ones alone; that's proven."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "V laboratorní misce je to prokázané a ty práce jsou skutečné. Rozdíl mezi nádorovou a zdravou buňkou tu má konkrétní vysvětlení a bylo ověřeno i obráceně.\n\nJenže mezi miskou a člověkem je vzdálenost, kterou tenhle obor zná lépe než kterýkoli jiný. Látek, které v misce spolehlivě zabíjely nádorové buňky a u lidí nefungovaly, jsou tisíce. Není to výjimka, je to pravidlo.\n\nDůvodů je několik. Látka se v těle nemusí dostat k nádoru. Může se rozložit dřív. Koncentrace, která v misce funguje, může být v těle nedosažitelná nebo jedovatá. A tělo není soubor buněk v živném roztoku.\n\nProto se dělají klinické studie a proto trvají roky. U PNC-27 neproběhla ani ta první.",
+        "en": "In a laboratory dish it is proven and those papers are real. The difference between a cancer cell and a healthy one has a concrete explanation here and was verified in reverse too.\n\nBut between a dish and a human lies a distance this field knows better than any other. Substances that reliably killed cancer cells in a dish and did not work in people number in the thousands. It is not an exception; it is the rule.\n\nThere are several reasons. The substance may not reach the tumour in the body. It may break down first. The concentration that works in a dish may be unattainable or toxic in a body. And a body is not a set of cells in nutrient solution.\n\nThat is why clinical trials are done and why they take years. For PNC-27 not even the first one has been run."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Farmaceutické firmy o něj nemají zájem, protože se nedá patentovat.",
+        "en": "Pharmaceutical companies aren't interested because it can't be patented."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Tenhle argument se u protinádorových látek objevuje často a u PNC-27 neplatí. Peptid patentovatelný je a patenty na něj existují; je to uměle vytvořená molekula, ne přírodní látka.\n\nJe pravda, že vývoj léku stojí obrovské peníze a že se do něj nikdo nepustí bez vyhlídky, že se vrátí. Ale u protinádorové látky, která by fungovala, je ta vyhlídka mimořádná. Onkologické léky patří k nejdražším a nejvýnosnějším vůbec.\n\nPravděpodobnější vysvětlení je prostší a v tomhle oboru běžné: mezi slibným laboratorním nálezem a lékem projde devět z deseti látek neúspěšně, a nejčastěji proto, že se v těle nechovají jako v misce.\n\nA k tomu jedna okolnost: akademický výzkum PNC-27 pokračuje. Kdyby existovala data, která by opravňovala k první klinické studii, byla by cesta k ní otevřená.",
+        "en": "This argument appears often with cancer substances and does not hold for PNC-27. The peptide is patentable and patents on it exist; it is an artificially created molecule, not a natural substance.\n\nIt is true that developing a drug costs enormous sums and that nobody starts without a prospect of return. But for a cancer substance that worked, that prospect is exceptional. Oncology drugs are among the most expensive and most profitable of all.\n\nThe likelier explanation is simpler and routine in this field: between a promising laboratory finding and a medicine, nine out of ten substances fail, most often because they do not behave in a body as they do in a dish.\n\nAnd one circumstance: academic research on PNC-27 continues. If data existed to justify a first clinical trial, the route to it would be open."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Nemám co ztratit, klasická léčba mi nepomohla.",
+        "en": "I have nothing to lose; conventional treatment didn't help me."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Tohle není tvrzení o látce, ale situace, ve které se člověk může ocitnout, a zaslouží si odpověď bez povýšenosti.\n\nCo ztratit lze, i když se to tak nejeví: čas, síly a peníze. A také možnost účastnit se klinické studie. Nové onkologické léky se zkoušejí právě u pacientů, u nichž dosavadní léčba selhala, a účast v takové studii znamená dostat látku, která prošla ověřením bezpečnosti, pod dohledem a bez placení.\n\nPodmínkou účasti bývá, že pacient neužívá nezaregistrované přípravky. Sáhnout po peptidu z internetu tedy může tuhle cestu uzavřít.\n\nA druhá věc: pokud už není na místě léčba mířící proti nádoru, zbývá péče mířící na potíže, a ta má prokazatelný přínos pro to, jak se člověk cítí. To není totéž jako nedělat nic.",
+        "en": "This is not a claim about the substance but a situation a person may find themselves in, and it deserves an answer without condescension.\n\nWhat can be lost, even when it does not seem so: time, strength and money. And also the chance to take part in a clinical trial. New cancer drugs are tested precisely in patients whose previous treatment has failed, and taking part means receiving a substance that has passed safety testing, under supervision and without paying.\n\nA condition of participation is usually that the patient is not taking unregistered preparations. Reaching for a peptide from the internet can therefore close that route.\n\nAnd a second point: if treatment aimed at the tumour is no longer appropriate, care aimed at symptoms remains, and it has demonstrable benefit for how a person feels. That is not the same as doing nothing."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": false,
+    "suppressionReason": {
+      "cs": "Dávkování se zde neuvádí, a je to nejsnadnější rozhodnutí v celém tomhle katalogu.\n\nDůvod není v tom, že by čísla chyběla, ačkoli u člověka skutečně chybí. Důvod je v tom, komu by sloužila. Uvést dávkovací schéma u látky, která se prodává lidem s nádorovým onemocněním a neprošla ani první fází klinického zkoušení, by znamenalo dát návod k něčemu, co nikdo nikdy neověřil.\n\nJakékoli číslo uvedené vedle protinádorového tvrzení působí jako doporučení, i když je opatřeno výhradami. U onemocnění, kde na čase záleží, je to riziko, které tenhle katalog podstupovat nemůže.\n\nCo uvést lze: nádorová onemocnění se dnes léčí postupy, jejichž účinnost je měřená a jejichž rizika jsou známá. U řady z nich se výsledky za posledních dvacet let výrazně zlepšily. A pro pacienty, u nichž dosavadní léčba selhala, existují klinické studie, které jsou dostupné, bezplatné a probíhají pod dohledem.",
+      "en": "Dosing is not given here, and it is the easiest decision in this entire catalogue.\n\nThe reason is not that figures are missing, although in humans they genuinely are. The reason is who they would serve. Printing a dosing scheme for a substance sold to people with cancer that has not passed even the first phase of clinical testing would mean giving instructions for something nobody has ever verified.\n\nAny number printed beside an anticancer claim reads as a recommendation, however hedged. In a disease where time matters, that is a risk this catalogue cannot take.\n\nWhat can be said: cancers today are treated by approaches whose efficacy is measured and whose risks are known. For many of them, outcomes have improved markedly over the past twenty years. And for patients whose previous treatment has failed there are clinical trials, which are available, free of charge and conducted under supervision."
+    },
+    "dataAvailable": false,
+    "dataOrigin": "unknown",
+    "route": [
+      "subcutaneous",
+      "intravenous"
+    ],
+    "unit": "mg",
+    "notes": {
+      "cs": "Na tohle místo patří jiná informace než dávka.\n\nPokud někdo řeší nádorové onemocnění a uvažuje o látce z internetu, stojí za to vědět o klinických studiích. Jsou to studie nových léků, které už prošly ověřením bezpečnosti, probíhají v nemocnicích pod dohledem a pacient za ně neplatí. Přehled probíhajících studií vedou veřejné registry a informace o možnostech dá ošetřující onkolog.\n\nDruhá věc, kterou je namístě zmínit: účast v klinické studii bývá podmíněna tím, že pacient neužívá nezaregistrované přípravky. Peptid koupený na internetu tedy může uzavřít cestu k léčbě, která by jinak byla dostupná.\n\nA třetí: jakoukoli látku, kterou pacient užívá, je namístě sdělit ošetřujícímu lékaři. Ne kvůli posouzení, ale proto, že může ovlivnit výsledky vyšetření i účinek léčby.",
+      "en": "A different kind of information belongs in this place than a dose.\n\nIf someone is dealing with cancer and considering a substance from the internet, clinical trials are worth knowing about. They are trials of new drugs that have already passed safety testing, run in hospitals under supervision, and the patient does not pay for them. Public registries list ongoing trials, and a treating oncologist can advise on options.\n\nA second thing worth mentioning: participation in a clinical trial is usually conditional on the patient not taking unregistered preparations. A peptide bought online can therefore close off treatment that would otherwise be available.\n\nAnd a third: any substance a patient is taking should be told to their treating physician. Not for judgement, but because it can affect both test results and the effect of treatment."
+    }
+  },
+  "cycling": {
+    "notes": {
+      "cs": "Schémata podávání pocházejí od prodejců a nemají oporu v žádných datech, protože u člověka nebyla látka nikdy podána v rámci studie.\n\nU protinádorové látky je navíc otázka schématu neoddělitelná od otázky, jestli látka vůbec působí. Bez možnosti změřit odpověď nádoru nemá opakování kúry žádné vodítko.",
+      "en": "Dosing schemes come from sellers and have no basis in any data, because the substance was never given to a human within a study.\n\nWith an anticancer substance the question of scheduling is also inseparable from whether the substance works at all. Without a way to measure tumour response, repeating a course has no guide."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      5,
+      10
+    ],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce, chráněný před světlem.",
+      "en": "Powder in the refrigerator, protected from light."
+    },
+    "storageReconstituted": {
+      "cs": "Naředěný roztok v chladničce. Údaje o stabilitě publikované nejsou.",
+      "en": "The reconstituted solution refrigerated. No stability data are published."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Technický postup je u téhle látky vedlejší.\n\nPodstatné je něco jiného. PNC-27 je peptid o desítkách aminokyselin, jehož syntéza je náročná, a prodává se s protinádorovým tvrzením lidem ve velmi obtížné situaci. To je kombinace, která přitahuje padělky víc než kterákoli jiná položka v tomhle katalogu.\n\nObsah vialky nelze ověřit a účinek nelze poznat. U nádorového onemocnění navíc probíhají změny, které se dají přisoudit čemukoli, a to oběma směry.\n\nJediné, co lze doporučit, je jiné než technické: cokoli, co pacient užívá, sdělit ošetřujícímu lékaři.",
+      "en": "The technical procedure is secondary with this substance.\n\nSomething else matters. PNC-27 is a peptide of dozens of amino acids whose synthesis is demanding, and it is sold with an anticancer claim to people in a very difficult situation. That combination attracts counterfeits more than any other entry in this catalogue.\n\nThe vial's contents cannot be verified and the effect cannot be discerned. With cancer, moreover, changes occur that can be attributed to anything, in either direction.\n\nThe only advisable thing is not technical: tell the treating physician about anything the patient is taking."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [],
+    "uncommon": [],
+    "serious": [],
+    "frequencyDataSource": "none",
+    "onsetTiming": {
+      "cs": "Anekdotické zprávy zmiňují bolestivou reakci v místě vpichu a chřipce podobné příznaky. Nic z toho není ověřeno.",
+      "en": "Anecdotal reports mention a painful injection site reaction and flu-like symptoms. None of this is verified."
+    },
+    "note": {
+      "cs": "Pro PNC-27 u lidí neexistují žádná data o nežádoucích účincích, protože nikdy neproběhla studie. Ani ta první, jejímž jediným účelem je zjistit, co se stane při podání člověku.\n\nPrázdné sloupce tedy neznamenají, že látka nežádoucí účinky nemá. U látky, která proděravuje buněčné membrány, je předpoklad nepřítomnosti účinků obzvlášť nepravděpodobný.\n\nA je tu ještě jedna okolnost, která odlišuje tuhle položku od ostatních. U člověka s nádorovým onemocněním probíhají změny stavu, které mohou být způsobené nemocí, léčbou nebo čímkoli jiným. Rozlišit mezi nimi je obtížné i pro lékaře se všemi vyšetřeními. Bez nich to nejde vůbec.",
+      "en": "For PNC-27 in humans there are no adverse effect data, because no study was ever run. Not even the first one, whose sole purpose is to learn what happens when it is given to a person.\n\nThe empty columns therefore do not mean the substance has no adverse effects. For a substance that perforates cell membranes, assuming an absence of effects is especially implausible.\n\nAnd one circumstance sets this entry apart from the others. In a person with cancer, changes in condition occur that may be caused by the disease, by treatment or by anything else. Telling them apart is hard even for a physician with every investigation available. Without them it is impossible."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Jakékoli použití mimo klinickou studii, protože žádná neproběhla",
+        "en": "Any use outside a clinical trial, since none has been run"
+      },
+      {
+        "cs": "Nahrazení nebo odklad onkologické léčby",
+        "en": "Replacing or delaying cancer treatment"
+      },
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Probíhající onkologická léčba, kterou může látka ovlivnit nepředvídatelným způsobem",
+        "en": "Ongoing cancer treatment, which the substance may affect unpredictably"
+      },
+      {
+        "cs": "Onemocnění ledvin",
+        "en": "Kidney disease"
+      },
+      {
+        "cs": "Poruchy krvetvorby",
+        "en": "Blood-forming disorders"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Lidé s nádorovým onemocněním",
+          "en": "People with cancer"
+        },
+        "concern": {
+          "cs": "Tohle je skupina, které se látka prodává, a zároveň ta, pro kterou je riziko největší. Nejde jen o neznámou bezpečnost. Jde o to, že čas strávený s neověřenou látkou je u nádorového onemocnění nenahraditelný a že užívání nezaregistrovaných přípravků může uzavřít cestu k účasti v klinické studii.",
+          "en": "This is the group the substance is sold to and at once the one for which the risk is greatest. It is not only the unknown safety. It is that time spent on an unverified substance is irreplaceable with cancer, and that taking unregistered preparations can close off participation in a clinical trial."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé v probíhající onkologické léčbě",
+          "en": "People undergoing cancer treatment"
+        },
+        "concern": {
+          "cs": "Souběžné podávání neznámé látky může ovlivnit výsledky vyšetření, snášenlivost léčby i její účinek. Ošetřující lékař musí vědět o všem, co pacient užívá.",
+          "en": "Concurrent use of an unknown substance can affect test results, treatment tolerability and its effect. The treating physician must know about everything a patient is taking."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé užívající látku preventivně",
+          "en": "People taking it preventively"
+        },
+        "concern": {
+          "cs": "Žádná data a žádný důvod. Prevence nádorových onemocnění má doložené postupy: očkování proti některým virům, screeningová vyšetření, nekouření. Látka, která děraví buněčné membrány, mezi ně nepatří.",
+          "en": "No data and no rationale. Cancer prevention has documented approaches: vaccination against certain viruses, screening examinations, not smoking. A substance that perforates cell membranes is not among them."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Protinádorová léčba",
+        "description": {
+          "cs": "Souběžné podávání nebylo zkoumáno. U léčby, kde se účinek i snášenlivost pečlivě sledují, může neznámá látka obojí ovlivnit.",
+          "en": "Concurrent use has not been studied. In treatment where both effect and tolerability are carefully monitored, an unknown substance can affect both."
+        },
+        "severity": "high",
+        "evidenceBasis": "theoretical"
+      },
+      {
+        "with": "Léky ovlivňující ledviny",
+        "description": {
+          "cs": "Pokud by látka usmrcovala buňky ve větším množství, zatížilo by to ledviny. Souběžné podávání léků, které je zatěžují také, by riziko zvýšilo.",
+          "en": "If the substance killed cells in larger numbers, that would burden the kidneys. Concurrent use of drugs that also burden them would raise the risk."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Jakékoli zhoršení stavu, které je namístě sdělit ošetřujícímu lékaři",
+        "en": "Any deterioration, which should be reported to the treating physician"
+      },
+      {
+        "cs": "Horečka, zimnice nebo výrazná únava po podání",
+        "en": "Fever, chills or marked fatigue after administration"
+      },
+      {
+        "cs": "Snížené močení nebo tmavá moč",
+        "en": "Reduced urination or dark urine"
+      },
+      {
+        "cs": "Vyrážka, otok nebo dušnost",
+        "en": "Rash, swelling or breathlessness"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Sdělit ošetřujícímu onkologovi vše, co pacient užívá, protože to může ovlivnit výsledky vyšetření i léčbu",
+        "en": "Tell the treating oncologist everything the patient is taking, since it can affect both test results and treatment"
+      },
+      {
+        "cs": "Ledvinné funkce a krevní obraz",
+        "en": "Kidney function and blood count"
+      },
+      {
+        "cs": "Objektivní vyšetření nádoru podle plánu onkologa, protože pocit není v téhle situaci vodítkem",
+        "en": "Objective tumour assessment according to the oncologist's plan, since how one feels is no guide in this situation"
+      }
+    ]
+  },
+  "combinations": [],
+  "regulatory": {
+    "status": "not_for_human_use",
+    "detail": {
+      "cs": "Není a nikdy nebyl léčivem. Neprošel klinickým vývojem v žádné fázi a k humánnímu použití není schválen nikde.\n\nProdává se s označením „pouze pro výzkumné účely\", ale s protinádorovým tvrzením. To je kombinace, která u téhle látky nese zvláštní tíhu: označení říká jedno a prodejní argument druhé, a rozhoduje se podle něj v situaci, kde chyba stojí nejvíc.",
+      "en": "It is not and never was a medicine. It went through no phase of clinical development and is approved for human use nowhere.\n\nIt is sold labelled \"for research use only\" but with an anticancer claim. That combination carries particular weight here: the label says one thing and the sales pitch another, and decisions are made on it in a situation where a mistake costs most."
+    },
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaný a k humánnímu použití se prodávat nesmí.\n\nNabízení nezaregistrovaného přípravku s tvrzením o léčbě nádorového onemocnění je nad rámec lékových předpisů také věcí, kterou právo posuzuje přísněji než u jiných látek.\n\nPro pacienta je ale podstatnější něco jiného: v České republice jsou dostupné klinické studie nových onkologických léků a informace o nich dá ošetřující onkolog. Je to cesta k látce, která prošla ověřením bezpečnosti, pod dohledem a bez placení.",
+      "en": "It is registered neither in Czechia nor in the European Union and may not be sold for human use.\n\nOffering an unregistered preparation with a claim of treating cancer is, beyond medicines regulation, also something the law judges more strictly than for other substances.\n\nFor a patient, though, something else matters more: clinical trials of new cancer drugs are available in Czechia and a treating oncologist can advise on them. That is a route to a substance that has passed safety testing, under supervision and without payment."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 21,
+    "glyph": "longevity"
+  },
+  "sources": [
+    {
+      "title": "PNC-27, a chimeric p53-penetratin peptide, induces selective membrane-pore formation and cancer cell lysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35625682/",
+      "type": "pubmed"
+    },
+    {
+      "title": "Anticancer peptide PNC-27 kills cancer cells by binding to HDM-2 in their membranes",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20080680/",
+      "type": "pubmed"
+    },
+    {
+      "title": "Ex vivo efficacy of PNC-27 in patient-derived epithelial ovarian cancer",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26663795/",
+      "type": "pubmed"
+    },
+    {
+      "title": "Přehled publikací k PNC-27 na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=PNC-27",
+      "type": "pubmed"
+    },
+    {
+      "title": "Registr klinických studií",
+      "url": "https://clinicaltrials.gov/",
+      "type": "clinicaltrials"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}
