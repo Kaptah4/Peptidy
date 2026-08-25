@@ -1,0 +1,537 @@
+{
+  "id": "red-lip-balm",
+  "name": "Red Lip Balm",
+  "aliases": [
+    "red lip balm",
+    "injekce na rty",
+    "lip lightening injection"
+  ],
+  "isPeptide": false,
+  "chemicalClass": "undisclosed_formulation",
+  "classNote": {
+    "cs": "Není to peptid a název klame. Nejde o balzám, který se maže, ale o injekční roztok určený k vpichu do rtů a jejich okolí.\n\nSložení výrobce nezveřejnil. V nabídkách se objevují zmínky o vitaminech, kyselině hyaluronové a látkách ovlivňujících barvu rtů, ale úplný seznam složek dostupný není a žádný nezávislý rozbor publikován nebyl.\n\nDo této databáze patří ze stejného důvodu jako Lemon Bottle: ne kvůli tomu, co obsahuje, ale kvůli tomu, že se to neví, a přesto se to píchá do obličeje.",
+    "en": "It is not a peptide and the name misleads. This is not a balm you apply but an injectable solution meant to be injected into the lips and around them.\n\nThe manufacturer has not disclosed the composition. Listings mention vitamins, hyaluronic acid and substances affecting lip colour, but no complete ingredient list is available and no independent analysis has been published.\n\nIt belongs in this database for the same reason as Lemon Bottle: not for what it contains, but because that is unknown and it is nonetheless injected into the face."
+  },
+  "categories": [
+    "cosmetic"
+  ],
+  "primaryCategory": "cosmetic",
+  "history": {
+    "discoveredYear": 2023,
+    "discoveredBy": "asijský výrobce kosmetických přípravků",
+    "originalPurpose": {
+      "cs": "Vznikl jako kosmetický přípravek, který má rtům dodat sytější barvu, hydrataci a mírný objem, aniž by šlo o klasickou výplň.\n\nZ pohledu prodeje je to výhodný slib. Klasické výplně rtů jsou v mnoha zemích zdravotnický prostředek a jejich podání patří lékaři. Přípravek, který se prodává jako kosmetika a nese v názvu slovo balzám, tuhle překážku obchází, přestože se stejně píchá.",
+      "en": "It was created as a cosmetic product meant to give lips a deeper colour, hydration and slight volume without being a classic filler.\n\nFrom a sales point of view that is a convenient promise. Classic lip fillers are a medical device in many countries and their administration belongs to a doctor. A product sold as a cosmetic and carrying the word balm in its name sidesteps that obstacle, even though it is injected all the same."
+    },
+    "milestones": [
+      {
+        "year": 2023,
+        "event": {
+          "cs": "Přípravek se objevuje v asijských a evropských salonech a na internetových tržištích, obvykle v sadě s jehlami.",
+          "en": "The product appears in Asian and European salons and on online marketplaces, usually in a set with needles."
+        }
+      },
+      {
+        "year": 2024,
+        "event": {
+          "cs": "Šíří se prostřednictvím krátkých videí, ve kterých si přípravek aplikují lidé bez zdravotnického vzdělání, často sami sobě.",
+          "en": "It spreads through short videos in which people with no medical training apply the product, often to themselves."
+        }
+      },
+      {
+        "year": 2024,
+        "event": {
+          "cs": "Regulační orgány v Evropě i ve Spojených státech opakovaně varují před výplněmi a injekčními přípravky prodávanými přímo veřejnosti. Konkrétně tenhle přípravek posouzen nebyl, protože se o jeho posouzení nikdo nepokusil.",
+          "en": "Regulators in Europe and the United States repeatedly warn against fillers and injectables sold directly to the public. This particular product has not been assessed, because nobody has sought its assessment."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Není a nikdy nebyl v klinickém vývoji. Neexistuje registrační dokumentace, studie ani nezávislý rozbor složení.\n\nProdává se přes internet a v salonech, v části případů přímo laikům k domácímu použití.",
+      "en": "It is not and never was in clinical development. There is no registration dossier, no study and no independent analysis of its composition.\n\nIt is sold online and in salons, in some cases directly to laypeople for home use."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeSource": "unknown",
+    "halfLifeNote": {
+      "cs": "Poločas uvést nelze, protože se neví, co je uvnitř.\n\nU přípravku podávaného do tkáně by navíc samotný poločas v krvi mnoho neřekl. Podstatnější otázka zní, jak dlouho zůstane látka v místě vpichu a co po sobě zanechá. Na tu odpověď u přípravku s nezveřejněným složením nikdo nemá.",
+      "en": "No half-life can be given, because what is inside is unknown.\n\nFor a product administered into tissue, a blood half-life would say little anyway. The more relevant question is how long the substance stays at the injection site and what it leaves behind. For a product with undisclosed composition, nobody has that answer."
+    },
+    "oralBioavailability": {
+      "cs": "Nevztahuje se, přípravek je určen k vpichu.",
+      "en": "Not applicable, the product is intended for injection."
+    },
+    "metabolism": {
+      "cs": "Neznámý.",
+      "en": "Unknown."
+    }
+  },
+  "evidence": {
+    "grade": "E",
+    "summary": {
+      "cs": "Neexistuje žádná studie tohoto přípravku, ani humánní, ani zvířecí, ani buněčná. Nic v odborné literatuře, nic u žádného úřadu.\n\nCo existuje, jsou videa a fotografie. U rtů je to obzvlášť ošidný druh dokladu, protože rty po jakémkoli vpichu otečou. Otok se přitom projeví přesně tím, co má být výsledkem: zvětšením a sytější barvou. Tenhle efekt nastane bez ohledu na to, co se píchlo, a odezní během dnů.\n\nRozlišit skutečnou změnu od otoku by šlo srovnáním s odstupem několika týdnů. Takové snímky se v nabídkách neobjevují.\n\nHodnocení E tady znamená totéž co u Lemon Bottle: chybí nejen důkazy, ale i možnost je získat, protože se neví, co by se vlastně zkoumalo.",
+      "en": "No study of this product exists, human, animal or cell-based. Nothing in the scientific literature, nothing with any authority.\n\nWhat exists are videos and photographs. With lips that is a particularly treacherous kind of evidence, because lips swell after any injection. And swelling manifests as exactly what the result is supposed to be: greater size and deeper colour. That effect occurs regardless of what was injected and subsides within days.\n\nTelling a real change from swelling would require a comparison several weeks later. Such photographs do not appear in the listings.\n\nA grade of E here means the same as with Lemon Bottle: not only is the evidence missing, so is the possibility of obtaining it, because what would be studied is unknown."
+    },
+    "humanTrialCount": 0,
+    "findings": [
+      {
+        "claim": {
+          "cs": "Regulační orgány opakovaně varovaly před injekčními kosmetickými přípravky prodávanými přímo veřejnosti, protože nejsou schválené a mohou obsahovat neuvedené látky nebo být kontaminované.",
+          "en": "Regulators have repeatedly warned against injectable cosmetic products sold directly to the public, because they are unapproved and may contain undeclared substances or be contaminated."
+        },
+        "species": "other",
+        "studyType": "review",
+        "outcome": "negative",
+        "citation": "Varování FDA k výplním a injekčním přípravkům prodávaným veřejnosti."
+      }
+    ],
+    "replicationStatus": "unknown"
+  },
+  "risk": {
+    "tier": "R4",
+    "reasons": [
+      {
+        "cs": "Složení není zveřejněné. Riziko tedy nelze posoudit a při komplikaci lékař neví, proti čemu zasahuje.",
+        "en": "The composition is undisclosed. The risk therefore cannot be assessed, and in a complication a doctor does not know what they are working against."
+      },
+      {
+        "cs": "Rty a jejich okolí jsou bohatě prokrvená oblast s cévami, které mají spojení směrem k oku. Vpravení látky do cévy v téhle krajině může vést k odumření tkáně a ve vzácných případech k poškození zraku. Právě proto patří výplně rtů do rukou lékaře.",
+        "en": "The lips and their surroundings are a richly vascularised area with vessels connected towards the eye. Injecting a substance into a vessel here can lead to tissue death and, rarely, to damage to vision. That is precisely why lip fillers belong in a doctor's hands."
+      },
+      {
+        "cs": "Přípravek se v části případů podává doma a sám sobě, tedy bez sterilního prostředí a bez znalosti anatomie.",
+        "en": "In some cases the product is administered at home and to oneself, i.e. with no sterile setting and no knowledge of anatomy."
+      },
+      {
+        "cs": "Neexistuje nikdo, komu by se dala komplikace nahlásit, a nikdo, kdo by za obsah lahvičky ručil.",
+        "en": "There is nobody to whom a complication could be reported and nobody vouching for the contents of the vial."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Odumření tkáně rtu při vpravení látky do cévy",
+        "en": "Lip tissue death when the substance is injected into a vessel"
+      },
+      {
+        "cs": "Poškození zraku při zanesení látky cévním řečištěm k oku, vzácně",
+        "en": "Damage to vision when the substance travels through vessels towards the eye, rarely"
+      },
+      {
+        "cs": "Hluboký zánět a absces v oblasti rtů",
+        "en": "Deep inflammation and abscess in the lip area"
+      },
+      {
+        "cs": "Granulomy a trvalé uzly v rtu",
+        "en": "Granulomas and permanent nodules in the lip"
+      }
+    ],
+    "requiresMedicalAdministration": true,
+    "theoreticalConcerns": [
+      {
+        "cs": "Kterákoli neznámá složka se může do tkáně uložit natrvalo a vyvolat reakci s odstupem měsíců. U výplní s nejasným složením jsou takové pozdní reakce v literatuře popsané.",
+        "en": "Any unknown ingredient can lodge in the tissue permanently and provoke a reaction months later. With fillers of unclear composition, such delayed reactions are described in the literature."
+      },
+      {
+        "cs": "Přípravky slibující změnu barvy rtů mohou obsahovat látky ovlivňující pigment. U kůže obličeje se s takovými látkami zachází opatrně, protože nerovnoměrné výsledky se špatně napravují.",
+        "en": "Products promising a change in lip colour may contain substances affecting pigment. Such substances are handled cautiously on facial skin, because uneven results are hard to correct."
+      },
+      {
+        "cs": "Pokud přípravek obsahuje kyselinu hyaluronovou, lze ji rozpustit enzymem. Pokud obsahuje něco jiného, tahle záchranná možnost odpadá. A protože se neví, co obsahuje, neví se ani to, jestli je odstranitelný.",
+        "en": "If the product contains hyaluronic acid, it can be dissolved with an enzyme. If it contains something else, that rescue option disappears. And because its contents are unknown, so is whether it can be removed."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Deklarovaný účinek zní jednoduše: sytější barva, hydratace a mírné zvětšení rtů.\n\nCo tenhle účinek má zajistit, se ale z veřejných zdrojů zjistit nedá. U kosmetických injekcí se obvykle používá kyselina hyaluronová, která na sebe váže vodu a tkáň nadzvedne. Ta v přípravku být může a nemusí; nezveřejněné složení odpověď neumožňuje.\n\nJedna věc je ale jistá bez ohledu na obsah: rty po vpichu otečou. Otok sám o sobě rty zvětší a díky prokrvení i zbarví, a to během minut. Přesně tenhle jev vidí divák na videu.\n\nTo neznamená, že přípravek nic nedělá. Znamená to, že mezi „něco se stalo\" a „stalo se to, co bylo slíbeno\" je tady mezera, kterou zatím nikdo nezaplnil.",
+    "en": "The declared effect sounds simple: deeper colour, hydration and slight enlargement of the lips.\n\nWhat is supposed to produce that effect cannot be established from public sources. Cosmetic injections usually use hyaluronic acid, which binds water and lifts the tissue. It may or may not be in the product; undisclosed composition allows no answer.\n\nOne thing is certain regardless of the contents: lips swell after an injection. Swelling by itself enlarges the lips and, through increased blood flow, colours them too, within minutes. That is exactly the phenomenon a viewer sees in a video.\n\nThis does not mean the product does nothing. It means that between \"something happened\" and \"what was promised happened\" there is a gap here that nobody has yet filled."
+  },
+  "mechanismSimple": {
+    "cs": "Má rtům dodat barvu a objem, ale čím, to výrobce neuvádí. Rty přitom otečou po jakémkoli vpichu, takže to, co je vidět hned po zákroku, není důkaz účinku.",
+    "en": "It is meant to give lips colour and volume, but the manufacturer does not say with what. Lips swell after any injection, so what is visible right after the procedure is not evidence of an effect."
+  },
+  "claimedUses": [
+    {
+      "cs": "Sytější barva rtů",
+      "en": "Deeper lip colour"
+    },
+    {
+      "cs": "Zvětšení objemu rtů",
+      "en": "Increased lip volume"
+    },
+    {
+      "cs": "Hydratace rtů",
+      "en": "Lip hydration"
+    },
+    {
+      "cs": "Levnější náhrada výplně od lékaře",
+      "en": "A cheaper substitute for a filler from a doctor"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Otok rtů po vpichu, který zvětší objem i barvu na několik dní",
+      "en": "Swelling of the lips after injection, increasing volume and colour for a few days"
+    },
+    {
+      "cs": "Doložený trvalý účinek nikde publikován není",
+      "en": "No documented lasting effect is published anywhere"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Je to jen balzám, jak říká název, takže je to neškodné.",
+        "en": "It is just a balm, as the name says, so it is harmless."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Název je zavádějící a v tomhle případě je to podstatné. Přípravek se nemaže, ale píchá jehlou do rtu.\n\nRozdíl není v podrobnostech. Cokoli, co se maže na kůži, může nejhůř podráždit povrch. Cokoli, co se dostane pod kůži, může skončit v cévě, vyvolat hluboký zánět nebo se ve tkáni usadit natrvalo.\n\nSlovo balzám v názvu nemá s obsahem lahvičky nic společného. Je to obchodní označení, ne popis toho, co se s přípravkem dělá.",
+        "en": "The name is misleading and here that matters. The product is not applied but injected into the lip with a needle.\n\nThe difference is not a detail. Anything applied to the skin can at worst irritate the surface. Anything that gets under the skin can end up in a vessel, provoke deep inflammation or lodge in the tissue permanently.\n\nThe word balm in the name has nothing to do with what is in the vial. It is a trade label, not a description of what is done with the product."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Je to bezpečnější než výplň od lékaře, protože je to jen kosmetika.",
+        "en": "It is safer than a filler from a doctor, because it is only a cosmetic."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Označení kosmetika neznamená, že je přípravek mírnější. Znamená, že neprošel posouzením.\n\nVýplň od lékaře má známé složení, prošla schvalováním jako zdravotnický prostředek a lékař, který ji podává, zná anatomii cév v obličeji a má po ruce enzym, kterým výplň rozpustí, když se něco pokazí.\n\nU tohoto přípravku neplatí ani jedno. Neznámé složení znamená, že se nedá poznat, jestli je odstranitelný. A pokud odstranitelný není, je jakýkoli nežádoucí výsledek trvalý.",
+        "en": "The label cosmetic does not mean the product is milder. It means it has not been assessed.\n\nA filler from a doctor has a known composition, passed approval as a medical device, and the doctor administering it knows the anatomy of facial vessels and has to hand an enzyme that dissolves the filler if something goes wrong.\n\nWith this product none of that applies. Unknown composition means there is no way to tell whether it can be removed. And if it cannot, any unwanted result is permanent."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Na videích je vidět, že to funguje hned.",
+        "en": "The videos show it works immediately."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Právě to „hned\" je důvod k pochybnostem, ne k důvěře.\n\nRty otečou po každém vpichu, ať už se do nich dostane cokoli, i sterilní fyziologický roztok. Otok je zvětší a prokrvením ztmaví, a to během minut. Video natočené hned po zákroku tedy ukazuje otok, ne účinek.\n\nCo by se ukázalo za dva týdny, kdy otok odezní, se v nabídkách neobjevuje. A právě to je jediný snímek, na kterém by bylo něco vidět.",
+        "en": "The word immediately is precisely a reason for doubt, not for trust.\n\nLips swell after any injection, whatever gets into them, including sterile saline. Swelling enlarges them and, through blood flow, darkens them, within minutes. A video shot right after the procedure therefore shows swelling, not effect.\n\nWhat would show two weeks later, once the swelling has gone, does not appear in the listings. And that is the only photograph on which anything would be visible."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": false,
+    "dataAvailable": false,
+    "dataOrigin": "unknown",
+    "route": [
+      "subcutaneous"
+    ],
+    "unit": "mg",
+    "suppressionReason": {
+      "cs": "Dávkování se tu neuvádí a je to záměr.\n\nZa prvé: u přípravku, jehož složení není zveřejněné, není co dávkovat. Objem v mililitrech nevypovídá o množství účinné látky, protože není známo, která to je.\n\nZa druhé, a to je tady důležitější než u ostatních přípravků: rty jsou bohatě prokrvená krajina s cévami, které mají spojení směrem k oku. Vpravení jakékoli látky do cévy v tomhle místě je komplikace, která se řeší v hodinách a může skončit odumřením tkáně nebo poškozením zraku. Popsat postup vpichu by znamenalo napsat návod k výkonu, jehož nejhorší varianta je nevratná.\n\nKdo o úpravě rtů uvažuje, má k dispozici zákroky prováděné lékařem, u kterých je známo, co se píchá, a existuje enzym, kterým se dá výsledek rozpustit, když se nepovede.",
+      "en": "No dosing is given here, and that is deliberate.\n\nFirst: for a product whose composition is undisclosed, there is nothing to dose. A volume in millilitres says nothing about the amount of active substance, because which one it is is unknown.\n\nSecond, and here this matters more than with other products: the lips are a richly vascularised area with vessels connected towards the eye. Injecting any substance into a vessel here is a complication measured in hours that can end in tissue death or damage to vision. Describing an injection technique would mean writing instructions for a procedure whose worst outcome is irreversible.\n\nAnyone considering work on their lips has procedures performed by a doctor available, where what is injected is known and an enzyme exists that can dissolve the result if it goes wrong."
+    },
+    "frequency": "nevztahuje se",
+    "timing": {
+      "cs": "Nevztahuje se.",
+      "en": "Not applicable."
+    },
+    "notes": {
+      "cs": "Praktická poznámka pro případ, že si už někdo přípravek nechal píchnout a objevily se potíže: k lékaři je namístě přinést obal nebo jeho fotografii. Při komplikaci po injekci do rtů se rozhoduje v řádu hodin a každá informace o obsahu pomáhá.\n\nVarovné znamení, se kterým se nečeká do rána: bledost nebo bílá skvrna na rtu, silná bolest neodpovídající zákroku, nebo jakákoli změna vidění.",
+      "en": "A practical note in case someone has already had the product injected and problems appear: bring the packaging or a photograph of it to the doctor. With a complication after a lip injection, decisions are made within hours and every piece of information about the contents helps.\n\nA warning sign not to sleep on: pallor or a white patch on the lip, severe pain out of proportion to the procedure, or any change in vision."
+    }
+  },
+  "cycling": {
+    "notes": {
+      "cs": "Nevztahuje se. V salonech se přípravek nabízí v sériích sezení, ale podklad pro takový rozvrh neexistuje, protože neexistuje ani doklad o účinku jednoho sezení.",
+      "en": "Not applicable. Salons offer the product in series of sessions, but there is no basis for such a schedule, because there is not even evidence of an effect from one session."
+    }
+  },
+  "reconstitution": {
+    "applicable": false,
+    "commonVialSizes": [],
+    "diluent": "nevztahuje se; přípravek se dodává jako hotový roztok",
+    "storageLyophilized": {
+      "cs": "",
+      "en": ""
+    },
+    "storageReconstituted": {
+      "cs": "",
+      "en": ""
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Přípravek se dodává jako hotový roztok a neředí se.\n\nU neregistrovaného přípravku ale nikdo nekontroluje sterilitu obsahu ani to, jestli jedna lahvička odpovídá druhé ze stejné šarže. U roztoku určeného k vpichu do rtů to není formalita, protože ústa jsou oblast s vysokým počtem bakterií a zanesení infekce se tu hojí obtížně.",
+      "en": "The product comes as a ready solution and is not reconstituted.\n\nWith an unregistered product, though, nobody checks the sterility of the contents nor whether one vial matches another from the same batch. For a solution meant to be injected into the lips that is not a formality, because the mouth is an area with a high bacterial count and an introduced infection heals poorly here."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [
+      {
+        "cs": "Otok rtů, obvykle několik dní",
+        "en": "Swelling of the lips, usually for several days"
+      },
+      {
+        "cs": "Bolest a pálení během podání",
+        "en": "Pain and burning during administration"
+      },
+      {
+        "cs": "Modřiny",
+        "en": "Bruising"
+      }
+    ],
+    "common": [
+      {
+        "cs": "Nerovnoměrný tvar rtů po odeznění otoku",
+        "en": "Uneven lip shape once swelling subsides"
+      },
+      {
+        "cs": "Citlivost a napětí rtů",
+        "en": "Tenderness and tightness of the lips"
+      },
+      {
+        "cs": "Vzplanutí oparu u lidí, kteří jím trpí",
+        "en": "A cold sore flare in people prone to them"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Hmatné uzlíky v rtu",
+        "en": "Palpable nodules in the lip"
+      },
+      {
+        "cs": "Přetrvávající změna zbarvení",
+        "en": "Persistent discoloration"
+      }
+    ],
+    "serious": [
+      {
+        "cs": "Odumření tkáně rtu při vpravení látky do cévy",
+        "en": "Lip tissue death when the substance is injected into a vessel"
+      },
+      {
+        "cs": "Poškození zraku, vzácně",
+        "en": "Damage to vision, rarely"
+      },
+      {
+        "cs": "Hluboký zánět nebo absces",
+        "en": "Deep inflammation or abscess"
+      },
+      {
+        "cs": "Granulom, tedy trvalý uzel v tkáni",
+        "en": "Granuloma, i.e. a permanent nodule in the tissue"
+      }
+    ],
+    "frequencyDataSource": "case_reports",
+    "onsetTiming": {
+      "cs": "Otok a bolest přicházejí ihned. Cévní komplikace se projeví během hodin a to je zároveň doba, kdy se s nimi dá něco dělat. Granulomy a pozdní reakce se objevují s odstupem týdnů až měsíců.",
+      "en": "Swelling and pain come at once. A vascular complication manifests within hours, which is also the window in which something can be done about it. Granulomas and delayed reactions appear weeks to months later."
+    },
+    "reversibility": {
+      "cs": "Otok odezní během dnů. Zda se dá odstranit samotný přípravek, není známo, protože se neví, co obsahuje. Odumření tkáně a jizvy vratné nejsou.",
+      "en": "Swelling subsides within days. Whether the product itself can be removed is unknown, because its contents are unknown. Tissue death and scarring are not reversible."
+    },
+    "note": {
+      "cs": "Údaje pocházejí z kazuistik po neschválených injekcích do rtů obecně, ne z pozorování tohoto konkrétního přípravku. O něm nikdo nic nesbírá.",
+      "en": "The data come from case reports after unapproved lip injections in general, not from observation of this particular product. Nobody is collecting anything about it."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Podání kýmkoli bez zdravotnického vzdělání, tedy včetně podání sobě samému",
+        "en": "Administration by anyone without medical training, including self-administration"
+      },
+      {
+        "cs": "Probíhající opar nebo jiný zánět v oblasti rtů",
+        "en": "An active cold sore or other inflammation in the lip area"
+      },
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Dříve podaná výplň neznámého složení ve stejné oblasti",
+        "en": "A previously injected filler of unknown composition in the same area"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Poruchy srážlivosti nebo léčba proti srážení krve",
+        "en": "Clotting disorders or anticoagulant treatment"
+      },
+      {
+        "cs": "Autoimunitní onemocnění",
+        "en": "Autoimmune disease"
+      },
+      {
+        "cs": "Sklon k tvorbě jizev",
+        "en": "A tendency to form scars"
+      },
+      {
+        "cs": "Opakované opary",
+        "en": "Recurrent cold sores"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Všichni",
+          "en": "Everyone"
+        },
+        "concern": {
+          "cs": "U přípravku s nezveřejněným složením, který se píchá do bohatě prokrvené oblasti obličeje, neexistuje skupina, pro kterou by bylo riziko posouzené.",
+          "en": "For a product with undisclosed composition injected into a richly vascularised area of the face, there is no group for whom the risk has been assessed."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé, kteří si přípravek podávají sami",
+          "en": "People administering the product to themselves"
+        },
+        "concern": {
+          "cs": "Cévní komplikace v oblasti rtů se pozná podle bledosti, nepřiměřené bolesti a změn vidění a řeší se v řádu hodin. Kdo si píchá sám doma, tyhle příznaky obvykle nezná a nemá je kdo posoudit.",
+          "en": "A vascular complication in the lip area is recognised by pallor, disproportionate pain and changes in vision and is dealt with within hours. Someone injecting themselves at home usually does not know these signs and has nobody to assess them."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé s dřívější výplní rtů",
+          "en": "People with a previous lip filler"
+        },
+        "concern": {
+          "cs": "Nová látka podaná do místa, kde už něco je, může vyvolat reakci na obojí. U výplně neznámého složení navíc nelze odhadnout, jak se s předchozím materiálem snese.",
+          "en": "A new substance injected where something already sits can provoke a reaction to both. With a filler of unknown composition it is also impossible to estimate how it will get on with the earlier material."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Léky proti srážení krve",
+        "description": {
+          "cs": "Vpichy do rtů u člověka na antikoagulaci znamenají výrazné modřiny a vyšší riziko krvácení do tkáně.",
+          "en": "Lip injections in someone on anticoagulation mean marked bruising and a higher risk of bleeding into the tissue."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Léky tlumící imunitu",
+        "description": {
+          "cs": "Snížená obranyschopnost zvyšuje riziko infekce po vpichu do oblasti úst, která je bohatá na bakterie.",
+          "en": "Reduced immune defence raises the risk of infection after injection into the mouth area, which is rich in bacteria."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Bledá nebo bílá skvrna na rtu po vpichu, možné přerušení cévního zásobení: vyhledat pomoc ihned, ne ráno",
+        "en": "A pale or white patch on the lip after injection, possible interrupted blood supply: seek help at once, not in the morning"
+      },
+      {
+        "cs": "Silná bolest neodpovídající zákroku",
+        "en": "Severe pain out of proportion to the procedure"
+      },
+      {
+        "cs": "Jakákoli změna vidění",
+        "en": "Any change in vision"
+      },
+      {
+        "cs": "Narůstající otok, zarudnutí a teplo s horečkou, možná infekce",
+        "en": "Increasing swelling, redness and warmth with fever, possible infection"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Vzhled rtů a jejich prokrvení v prvních hodinách po zákroku",
+        "en": "The appearance of the lips and their blood supply in the first hours after the procedure"
+      },
+      {
+        "cs": "Uschovat obal přípravku pro případ, že bude potřeba lékařské ošetření",
+        "en": "Keep the product packaging in case medical treatment is needed"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "lemon-bottle",
+      "relationship": "avoid",
+      "rationale": {
+        "cs": "Oba přípravky mají tutéž vadu: nezveřejněné složení a žádné posouzení. Jejich současné použití znamená dvakrát tutéž neznámou.\n\nRiziko není v tom, že by spolu látky reagovaly. Je v tom, že se sčítá počet vpichů a že při jakékoli reakci nelze určit, který přípravek ji vyvolal.",
+        "en": "Both products share the same flaw: undisclosed composition and no assessment. Using them together means the same unknown twice over.\n\nThe risk is not that the substances would react with each other. It is that the number of injections adds up and that in any reaction it cannot be determined which product caused it."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Dva přípravky s neznámým složením naráz",
+          "en": "Two products of unknown composition at once"
+        },
+        {
+          "cs": "Nemožnost určit původ jakékoli reakce",
+          "en": "No way to determine the origin of any reaction"
+        }
+      ]
+    },
+    {
+      "partnerId": "botox",
+      "relationship": "avoid",
+      "rationale": {
+        "cs": "Kombinace se v salonech objevuje jako úprava celé oblasti úst naráz. Botulotoxin je přitom léčivý přípravek, jehož podání patří lékaři, a jeho použití v okolí úst je i pro lékaře náročné, protože ovlivňuje mimiku a řeč.\n\nSpojit ho s přípravkem neznámého složení znamená, že se do stejné oblasti dostanou dvě látky, z nichž o jedné se neví nic. Když se objeví potíž, nelze rozlišit, co ji způsobilo, a jedna z možných příčin je neznámá.",
+        "en": "The combination appears in salons as treatment of the whole mouth area at once. But botulinum toxin is a medicinal product whose administration belongs to a doctor, and using it around the mouth is demanding even for a doctor, because it affects expression and speech.\n\nJoining it to a product of unknown composition means two substances reach the same area, one of which is entirely unknown. When a problem appears, what caused it cannot be distinguished, and one of the possible causes is unknown."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Do jedné oblasti se dostanou dvě látky, z nichž jedna má neznámé složení",
+          "en": "Two substances reach one area, one of them of unknown composition"
+        },
+        {
+          "cs": "Při potížích s mimikou nebo řečí nelze určit příčinu",
+          "en": "If problems with expression or speech occur, the cause cannot be determined"
+        },
+        {
+          "cs": "Vyšší počet vpichů v oblasti bohaté na bakterie",
+          "en": "More injections in an area rich in bacteria"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "cosmetic_unregulated",
+    "detail": {
+      "cs": "Není schválený jako léčivý přípravek ani jako zdravotnický prostředek nikde. Prodává se jako kosmetika, přestože je určen k vpichu do tkáně.",
+      "en": "It is approved neither as a medicinal product nor as a medical device anywhere. It is sold as a cosmetic, despite being intended for injection into tissue."
+    },
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V Evropské unii není registrovaný. Výplně rtů jsou v Evropské unii zdravotnickým prostředkem a jejich podání podléhá pravidlům; přípravek prodávaný jako kosmetika se těmhle pravidlům vyhýbá tím, že se za výplň neoznačuje.\n\nPraktický důsledek pro kupujícího je jednoduchý: nikdo neručí za obsah lahvičky, nikdo nekontroluje sterilitu a v případě újmy neexistuje výrobce, na kterého by se dalo obrátit.",
+      "en": "It is not registered in the European Union. Lip fillers are a medical device in the European Union and their administration is subject to rules; a product sold as a cosmetic avoids those rules by not calling itself a filler.\n\nThe practical consequence for a buyer is simple: nobody vouches for the contents of the vial, nobody checks sterility, and in case of harm there is no manufacturer to turn to."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 358,
+    "glyph": "cosmetic"
+  },
+  "sources": [
+    {
+      "title": "FDA: výplně a injekční přípravky prodávané přímo veřejnosti",
+      "url": "https://www.fda.gov/consumers/consumer-updates/dermal-filler-dos-and-donts-wrinkles-lips-and-more",
+      "type": "regulatory"
+    },
+    {
+      "title": "Komplikace po injekčních výplních rtů v odborné literatuře",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=lip+filler+complications+vascular+occlusion",
+      "type": "pubmed"
+    },
+    {
+      "title": "Granulomy a pozdní reakce po výplních neznámého složení",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=filler+granuloma+delayed+reaction+unknown+product",
+      "type": "pubmed"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

@@ -1,0 +1,584 @@
+{
+  "id": "mgf",
+  "name": "MGF",
+  "aliases": [
+    "mechano growth factor",
+    "IGF-1Ec",
+    "mechanický růstový faktor"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "synthetic_peptide_analog",
+  "classNote": {
+    "cs": "Syntetický peptid o 24 aminokyselinách, který odpovídá koncové části zvláštní varianty IGF-1 vznikající ve svalu po zátěži.\n\nV těle to není samostatná látka. Je to konec delší molekuly, který se od ní odštěpí. Co se prodává, je právě jen ten odštěpený konec vyrobený chemicky, tedy něco, co v těle samostatně nikdy nekoluje.\n\nDelší verze s navázaným polyetylenglykolem má vlastní záznam pod názvem PEG-MGF.",
+    "en": "A synthetic 24-amino-acid peptide corresponding to the end portion of a special variant of IGF-1 that arises in muscle after exercise.\n\nIn the body it is not a separate substance. It is the tail of a longer molecule, cleaved off from it. What is sold is exactly that cleaved tail made chemically, i.e. something that never circulates on its own in the body.\n\nA longer version with polyethylene glycol attached has its own entry under the name PEG-MGF."
+  },
+  "sequence": "YQPPSTNKNTKSQRRKGSTFEERK",
+  "aminoAcidCount": 24,
+  "molecularWeight": 2867,
+  "categories": [
+    "muscle",
+    "repair"
+  ],
+  "primaryCategory": "muscle",
+  "history": {
+    "discoveredYear": 1996,
+    "discoveredBy": "Geoffrey Goldspink a kolektiv",
+    "originalPurpose": {
+      "cs": "Vznikl z pozorování, které bylo samo o sobě zajímavé: sval po neobvyklé zátěži přepne výrobu IGF-1 na jinou variantu, než jakou vyrábí jinak. Tuhle variantu tým pojmenoval mechano growth factor, tedy růstový faktor spouštěný mechanicky.\n\nZáměrem výzkumu bylo pochopit, jak sval pozná, že má růst. Léčebné použití se zvažovalo u svalové dystrofie a u úbytku svalů ve stáří, ale nikdy nedošlo dál než k pokusům na zvířatech.",
+      "en": "It came from an observation interesting in its own right: after unusual loading, muscle switches production of IGF-1 to a different variant from the one it otherwise makes. The team named this variant mechano growth factor, a growth factor triggered mechanically.\n\nThe aim of the research was to understand how muscle knows it should grow. Therapeutic use was considered in muscular dystrophy and age-related muscle loss, but never went further than animal experiments."
+    },
+    "milestones": [
+      {
+        "year": 1996,
+        "event": {
+          "cs": "Popsána zvláštní varianta IGF-1 vznikající ve svalu po zátěži a poškození.",
+          "en": "A special variant of IGF-1 arising in muscle after loading and damage is described."
+        }
+      },
+      {
+        "year": 2002,
+        "event": {
+          "cs": "Pokusy na zvířatech ukazují, že vpravení genu pro tuhle variantu do svalu zvětší svalová vlákna. Šlo o genovou manipulaci, ne o injekci peptidu.",
+          "en": "Animal experiments show that introducing the gene for this variant into muscle enlarges muscle fibres. This was gene manipulation, not a peptide injection."
+        }
+      },
+      {
+        "year": 2008,
+        "event": {
+          "cs": "Syntetický 24aminokyselinový peptid se objevuje na trhu s látkami pro kulturisty. Odůvodnění se opírá o zvířecí pokusy s genem, nikoli s peptidem.",
+          "en": "The synthetic 24-amino-acid peptide appears on the bodybuilding substance market. The rationale rests on animal experiments with the gene, not with the peptide."
+        }
+      },
+      {
+        "year": 2015,
+        "event": {
+          "cs": "Antidopingové organizace zařazují MGF mezi zakázané látky. Ve stejné době se ukazuje, že peptid má v krvi poločas v řádu minut.",
+          "en": "Anti-doping organisations place MGF among prohibited substances. Around the same time it emerges that the peptide has a half-life of minutes in the blood."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Jako lék se nevyvíjí a nikdy se nevyvíjel dál než k pokusům na zvířatech. Žádná firma o registraci neusilovala.\n\nProdává se výhradně na šedém trhu jako prášek pro kulturisty, obvykle s návodem na podání do namáhaného svalu po tréninku.",
+      "en": "It is not being developed as a medicine and never went further than animal experiments. No company sought registration.\n\nIt is sold exclusively on the grey market as powder for bodybuilders, usually with instructions to inject it into the worked muscle after training."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeHours": 0.1,
+    "halfLifeRange": "několik minut",
+    "halfLifeSource": "estimated",
+    "halfLifeSourceCitation": "Odhad z chování krátkých peptidů v krvi; přímé měření u lidí publikováno nebylo",
+    "halfLifeNote": {
+      "cs": "Poločas v řádu minut je u téhle látky ta nejdůležitější informace a zároveň ta, kterou nabídky nezmiňují.\n\nKrátký peptid bez jakékoli ochrany se v krvi rozpadne dřív, než stihne někam dojít. To je zároveň důvod, proč vznikla verze s navázaným polyetylenglykolem: PEG-MGF má vydržet déle, právě proto, že samotný MGF nevydrží.\n\nZ toho plyne komunitní praxe podávat MGF přímo do svalu, který se má zvětšit, a to hned po tréninku. Úvaha je, že peptid stačí zapůsobit lokálně dřív, než se rozloží. Doložená ale není, protože nikdo neměřil, kolik ho v tom svalu skutečně zůstane.",
+      "en": "A half-life of minutes is the single most important fact about this substance and also the one the listings do not mention.\n\nA short peptide with no protection falls apart in the blood before it can get anywhere. That is also why the version with polyethylene glycol attached exists: PEG-MGF is meant to last longer precisely because plain MGF does not.\n\nHence the community practice of injecting MGF directly into the muscle meant to grow, right after training. The reasoning is that the peptide manages to act locally before it degrades. It is not documented, though, because nobody has measured how much of it actually stays in that muscle."
+    },
+    "routeSpecific": [
+      {
+        "route": "intramuscular",
+        "halfLifeHours": 0.1
+      },
+      {
+        "route": "subcutaneous",
+        "halfLifeHours": 0.1
+      }
+    ],
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje. Peptid se v trávicím traktu rozloží.",
+      "en": "It does not work by mouth. The peptide is broken down in the digestive tract."
+    },
+    "metabolism": {
+      "cs": "Rozkládá se peptidázami v krvi a ve tkáních. Žádný ochranný prvek, který by rozklad zpomalil, molekula nemá.",
+      "en": "Broken down by peptidases in the blood and tissues. The molecule has no protective feature to slow degradation."
+    }
+  },
+  "evidence": {
+    "grade": "E",
+    "summary": {
+      "cs": "Humánní studie podávání syntetického MGF neexistuje. Ani jedna.\n\nTo, co se jako doklad uvádí, je jiný typ pokusu: do svalu zvířete se vpravil gen pro tuhle variantu IGF-1 a svalová vlákna se zvětšila. To je zajímavý nález o tom, jak sval funguje, ale říká málo o tom, co udělá injekce hotového peptidu. Gen v buňce vyrábí bílkovinu trvale a uvnitř; injekce dodá hotovou molekulu zvenčí a ta se během minut rozpadne.\n\nRozdíl mezi „gen v myším svalu udělal tohle\" a „injekce peptidu udělá totéž u člověka\" je tady celá vzdálenost mezi laboratoří a vialkou.\n\nCo se ví o samotném peptidu: v buněčné kultuře podporuje množení svalových kmenových buněk. To je doložené a vysvětluje, proč se o něj vůbec někdo zajímá. Cesta od buněčné kultury k výsledku v posilovně tím ale otevřená není.",
+      "en": "No human study of administering synthetic MGF exists. Not one.\n\nWhat is cited as evidence is a different kind of experiment: the gene for this IGF-1 variant was introduced into animal muscle and the muscle fibres grew larger. That is an interesting finding about how muscle works, but it says little about what injecting a finished peptide does. A gene in a cell makes protein continuously and from inside; an injection delivers a finished molecule from outside and it falls apart within minutes.\n\nThe gap between \"a gene in mouse muscle did this\" and \"a peptide injection does the same in a human\" is the whole distance from the laboratory to the vial.\n\nWhat is known about the peptide itself: in cell culture it promotes the multiplication of muscle stem cells. That is documented and explains why anyone is interested at all. It does not open the road from cell culture to a result in the gym."
+    },
+    "humanTrialCount": 0,
+    "findings": [
+      {
+        "claim": {
+          "cs": "V buněčné kultuře podporuje MGF množení svalových kmenových buněk a brzdí jejich přeměnu ve zralá vlákna, čímž se zvětšuje zásoba buněk dostupných k růstu.",
+          "en": "In cell culture, MGF promotes the multiplication of muscle stem cells and delays their maturation into fibres, enlarging the pool of cells available for growth."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "positive",
+        "citation": "Buněčné studie s C-terminálním peptidem IGF-1Ec."
+      },
+      {
+        "claim": {
+          "cs": "Vpravení genu pro tuhle variantu IGF-1 do svalu hlodavce vedlo ke zvětšení svalových vláken. Šlo o genovou manipulaci, nikoli o podání peptidu.",
+          "en": "Introducing the gene for this IGF-1 variant into rodent muscle enlarged the muscle fibres. This was gene manipulation, not peptide administration."
+        },
+        "species": "mouse",
+        "studyType": "animal",
+        "outcome": "positive",
+        "citation": "Goldspink a kol., pokusy s přenosem genu pro MGF."
+      },
+      {
+        "claim": {
+          "cs": "Peptid se v krvi rozkládá během minut, což omezuje, kolik ho může dorazit do cílové tkáně.",
+          "en": "The peptide degrades in the blood within minutes, limiting how much can reach the target tissue."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "negative",
+        "citation": "Stabilitní studie krátkých peptidů IGF-1Ec v plazmě."
+      }
+    ],
+    "replicationStatus": "not_replicated"
+  },
+  "risk": {
+    "tier": "R4",
+    "reasons": [
+      {
+        "cs": "Žádná humánní data. Ani jedna studie u lidí, tedy žádná informace o bezpečnosti, dávce ani o tom, co dělá opakované podávání.",
+        "en": "No human data. Not a single human study, therefore no information on safety, dose, or what repeated administration does."
+      },
+      {
+        "cs": "Působí přes dráhu IGF-1, tedy přes signál, který podporuje množení buněk. U látek této rodiny je hlavní teoretická obava růst buněk, které by růst neměly.",
+        "en": "It acts through the IGF-1 pathway, a signal that promotes cell multiplication. With this family of substances the main theoretical concern is the growth of cells that should not grow."
+      },
+      {
+        "cs": "Podává se do svalu, tedy hlouběji než většina peptidů v této databázi. Opakované vpichy do stejného místa nesou riziko zánětu a jizvení.",
+        "en": "It is injected into muscle, i.e. deeper than most peptides in this database. Repeated injections into the same site carry a risk of inflammation and scarring."
+      },
+      {
+        "cs": "Prášek z neregulovaného zdroje nemá ověřenou totožnost ani čistotu. U peptidu, který se stejně během minut rozpadne, je navíc obtížné poznat, jestli byl vůbec účinný.",
+        "en": "Powder from an unregulated source has neither verified identity nor purity. With a peptide that degrades within minutes anyway, it is additionally hard to tell whether it was ever active."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "U lidí nejsou systematicky sledovány, protože žádná studie neproběhla",
+        "en": "None systematically monitored in humans, because no study has been done"
+      },
+      {
+        "cs": "Zánět a zatvrdnutí v místě opakovaných vpichů do svalu",
+        "en": "Inflammation and induration at sites of repeated intramuscular injection"
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Signál IGF-1 podporuje množení a přežívání buněk. U člověka s nepoznaným nádorovým onemocněním je to obava, kterou nelze vyloučit, protože o lokálním podávání téhle varianty nic nevíme.",
+        "en": "The IGF-1 signal promotes cell multiplication and survival. In someone with an undetected tumour that is a concern which cannot be ruled out, because nothing is known about local administration of this variant."
+      },
+      {
+        "cs": "Opakované podávání peptidu z neregulované výroby může vyvolat tvorbu protilátek. U molekuly odvozené od tělu vlastní bílkoviny je to o důvod nepříjemnější.",
+        "en": "Repeated administration of a peptide from unregulated production can provoke antibody formation. With a molecule derived from a protein native to the body that is all the more awkward."
+      },
+      {
+        "cs": "Podání přímo do svalu se v komunitě dělá kvůli krátkému poločasu. Injekce do svalové tkáně jehlou, která na to není určená, ale nese vlastní riziko: krvácení do svalu a zavlečení infekce hlouběji, než kam sahá podkožní vpich.",
+        "en": "Injecting directly into muscle is done in the community because of the short half-life. But injecting into muscle tissue with a needle not meant for it carries its own risk: bleeding into the muscle and carrying infection deeper than a subcutaneous injection reaches."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Když sval dostane neobvyklou zátěž a část vláken se drobně poškodí, přepne se v něm výroba IGF-1 na jinou variantu. Ta má na konci kousek, který se odštěpí a působí sám. Tomuhle kousku se říká MGF.\n\nJeho úloha je zřejmě spustit první fázi opravy. V buněčné kultuře nutí svalové kmenové buňky, aby se množily, a zároveň odkládá jejich dozrání. Výsledkem je větší zásoba buněk, které pak mohou splynout s poškozeným vláknem a zvětšit ho.\n\nZatím to zní jako přesně to, co by chtěl každý, kdo cvičí. Háček je v tom, co se stane, když se ten kousek vyrobí chemicky a píchne se do svalu.\n\nV těle vzniká uvnitř buňky, v přesnou chvíli a v mizivém množství, přímo tam, kde je potřeba. Injekce dodá zvenčí velké množství naráz do mezibuněčného prostoru a molekula se během minut rozpadne. To jsou dvě různé situace a druhá z nich nebyla u člověka nikdy vyzkoušena.",
+    "en": "When a muscle takes unusual loading and some fibres are slightly damaged, its IGF-1 production switches to a different variant. That variant has a tail which is cleaved off and acts on its own. This tail is what is called MGF.\n\nIts role is apparently to start the first phase of repair. In cell culture it drives muscle stem cells to multiply and at the same time delays their maturation. The result is a larger pool of cells that can then fuse with the damaged fibre and enlarge it.\n\nSo far this sounds like exactly what anyone who trains would want. The catch is what happens when that tail is made chemically and injected into muscle.\n\nIn the body it arises inside the cell, at a precise moment and in a minute quantity, right where it is needed. An injection delivers a large amount from outside all at once into the space between cells, and the molecule falls apart within minutes. Those are two different situations, and the second has never been tried in a human."
+  },
+  "mechanismSimple": {
+    "cs": "Je to kousek molekuly, kterou si sval vyrobí sám po tvrdém tréninku, aby zahájil opravu. Podat ho injekcí ale znamená něco jiného než nechat ho vzniknout uvnitř buňky, a co z toho vyjde u člověka, nikdo nezkoumal.",
+    "en": "It is a fragment of a molecule the muscle makes itself after hard training to start repair. Injecting it, though, is not the same as letting it arise inside a cell, and what comes of that in a human nobody has studied."
+  },
+  "claimedUses": [
+    {
+      "cs": "Růst svalové hmoty po tréninku",
+      "en": "Muscle growth after training"
+    },
+    {
+      "cs": "Cílené zvětšení konkrétního svalu",
+      "en": "Targeted enlargement of a specific muscle"
+    },
+    {
+      "cs": "Rychlejší zotavení po zátěži",
+      "en": "Faster recovery after exercise"
+    },
+    {
+      "cs": "Hojení svalového zranění",
+      "en": "Healing of muscle injury"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Množení svalových kmenových buněk v buněčné kultuře",
+      "en": "Multiplication of muscle stem cells in cell culture"
+    },
+    {
+      "cs": "Zvětšení svalových vláken u zvířat po vpravení genu, nikoli po injekci peptidu",
+      "en": "Enlargement of muscle fibres in animals after gene transfer, not after peptide injection"
+    },
+    {
+      "cs": "U lidí nic doloženého",
+      "en": "Nothing documented in humans"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "MGF zvětší přesně ten sval, do kterého se píchne.",
+        "en": "MGF enlarges exactly the muscle it is injected into."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Představa lokálního růstu je hlavní důvod, proč se MGF prodává, a zároveň nemá oporu v žádném měření u člověka.\n\nÚvaha vychází ze zvířecích pokusů, ve kterých se do svalu vpravil gen. Ten pak v buňkách trvale vyráběl bílkovinu a vlákna se zvětšila. Injekce hotového peptidu je jiná situace: dodá se jednorázově, do prostoru mezi buňkami, a během minut se rozloží.\n\nMimo to platí obecná zkušenost s lokálním zvětšováním svalů: to, co v posilovně vypadá jako lokální přírůstek po injekci, bývá otok a podráždění tkáně. Rozlišit jedno od druhého bez měření nejde.",
+        "en": "The notion of local growth is the main reason MGF is sold and at the same time has no support in any human measurement.\n\nThe reasoning comes from animal experiments in which a gene was introduced into muscle. It then made protein continuously inside the cells and the fibres grew. Injecting a finished peptide is a different situation: it is delivered as a one-off, into the space between cells, and degrades within minutes.\n\nBesides, the general experience with local muscle enlargement applies: what looks like a local gain after an injection in the gym is usually swelling and tissue irritation. Telling the two apart without measurement is impossible."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Píchá se hned po tréninku, protože tehdy je sval nejcitlivější.",
+        "en": "It is injected right after training, because that is when muscle is most receptive."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Časování vychází z pozorování, že si sval tuhle variantu IGF-1 vyrábí právě po zátěži. Úvaha, že tehdy tedy bude i injekce nejúčinnější, je logická a zároveň neprověřená.\n\nStudie, která by porovnala podání po tréninku s podáním v jinou dobu, u lidí ani u zvířat neproběhla. Doporučení „do 30 minut po tréninku\", které koluje po fórech, tedy nemá zdroj.\n\nDruhá věc: pokud si sval tuhle molekulu po zátěži vyrábí sám, není zřejmé, co přidá injekce navíc. Ta otázka nikdy nebyla položena, natož zodpovězena.",
+        "en": "The timing derives from the observation that muscle makes this IGF-1 variant precisely after loading. The inference that an injection would therefore be most effective then is logical and equally untested.\n\nNo study comparing post-training administration with another time was done, in humans or animals. The \"within 30 minutes of training\" recommendation circulating on forums therefore has no source.\n\nA second point: if the muscle makes this molecule itself after loading, it is not obvious what an injection adds. That question was never asked, let alone answered."
+      }
+    },
+    {
+      "claim": {
+        "cs": "PEG-MGF je lepší, protože vydrží déle.",
+        "en": "PEG-MGF is better, because it lasts longer."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Že navázaný polyetylenglykol prodlouží dobu, po kterou molekula v krvi vydrží, je pravda a je to důvod, proč verze vznikla.\n\nJenže tady vzniká rozpor s tím, kvůli čemu se MGF podává. Celý smysl téhle látky měl být krátký, silný a místní signál v poškozeném svalu. Prodloužit ho na dny znamená vyrobit něco jiného: molekulu, která koluje po těle a působí všude.\n\nA hlavně: ani u PEG-MGF neexistuje humánní studie. Delší poločas je vlastnost, ne důkaz účinku. Podrobnosti k téhle verzi jsou v jejím vlastním záznamu.",
+        "en": "That attached polyethylene glycol lengthens how long the molecule survives in the blood is true, and it is why the version exists.\n\nBut a contradiction arises with the reason MGF is given at all. The whole point of this substance was supposed to be a short, strong, local signal in damaged muscle. Stretching it to days makes something different: a molecule that circulates through the body and acts everywhere.\n\nAnd above all: no human study exists for PEG-MGF either. A longer half-life is a property, not evidence of effect. Details of that version are in its own entry."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "community_practice",
+    "route": [
+      "intramuscular",
+      "subcutaneous"
+    ],
+    "unit": "mcg",
+    "startingDose": "v komunitní praxi 100 až 200 mcg do namáhaného svalu",
+    "maintenanceDose": "v komunitní praxi 200 až 400 mcg v tréninkové dny",
+    "maxReported": "500 mcg v jednom podání, bez jakéhokoli podkladu",
+    "frequency": "v komunitní praxi po tréninku, obvykle třikrát až čtyřikrát týdně",
+    "timing": {
+      "cs": "V komunitní praxi bezprostředně po tréninku, do svalu, který se zrovna cvičil. Časování vychází z úvahy, ne z měření.",
+      "en": "In community practice immediately after training, into the muscle just worked. The timing derives from reasoning, not measurement."
+    },
+    "notes": {
+      "cs": "Tahle čísla nejsou dávkování. Jsou to údaje z fór a z nabídek prodejců, uvedené proto, aby bylo vidět, co lidé dělají, ne proto, aby to někdo napodobil.\n\nŽádné z nich nevychází z měření. Neexistuje humánní studie, ze které by šlo odvodit dávku, a neexistuje ani zvířecí studie s injekčním podáním peptidu, ze které by šlo přepočítat.\n\nDva praktické body, které se v nabídkách neuvádějí. Za prvé, podání do svalu je hlubší vpich než u většiny peptidů a nese vlastní rizika. Za druhé, u látky s poločasem v řádu minut se nedá poznat, jestli byla vialka vůbec účinná; nedostatek účinku vypadá stejně jako správně fungující peptid, který se rozpadl dřív, než něco udělal.",
+      "en": "These figures are not dosing. They are numbers from forums and sellers' listings, given so it is visible what people do, not so anyone imitates it.\n\nNone of them comes from measurement. No human study exists from which a dose could be derived, and no animal study of injecting the peptide exists from which one could be converted.\n\nTwo practical points the listings omit. First, an intramuscular injection is a deeper stick than most peptides need and carries its own risks. Second, with a substance whose half-life is minutes there is no way to tell whether the vial was active at all; a lack of effect looks exactly like a properly working peptide that degraded before it did anything."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "v komunitní praxi kúry čtyř až šesti týdnů",
+    "notes": {
+      "cs": "Cyklování vychází z analogie s jinými látkami, ne z pozorování. U peptidu, který se rozkládá během minut, nemá úvaha o hromadění v těle oporu, takže není zřejmé, čemu by se pauza měla vyhýbat.\n\nJediné, co by pauza smysluplně řešila, je opakované píchání do stejného svalu a s tím spojené jizvení.",
+      "en": "Cycling derives from analogy with other substances, not from observation. For a peptide degrading within minutes, the idea of accumulation in the body has no support, so it is unclear what a break would be avoiding.\n\nThe one thing a break would sensibly address is repeated injecting into the same muscle and the scarring that comes with it."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      2,
+      5
+    ],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce nebo mrazáku, chráněný před světlem.",
+      "en": "Powder in the refrigerator or freezer, protected from light."
+    },
+    "storageReconstituted": {
+      "cs": "Po naředění v chladničce. Údaje o stabilitě naředěného roztoku u téhle látky publikované nejsou; čísla z fór jsou přenesená od jiných peptidů.",
+      "en": "Refrigerated after reconstitution. No stability data for the reconstituted solution of this substance are published; the figures on forums are carried over from other peptides."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Postup je stejný jako u ostatních peptidů: voda po stěně vialky, převalovat mezi prsty, netřepat.\n\nPříklad převodu: vialka 2 mg naředěná 2 ml bakteriostatické vody dá koncentraci 1 mg/ml, tedy 1 000 mcg/ml. Jeden dílek inzulinové stříkačky U-100 je pak 10 mcg a dávka 200 mcg odpovídá 20 dílkům.\n\nJedna poznámka navíc oproti ostatním peptidům: MGF se v komunitní praxi podává do svalu, na což je běžná inzulinová stříkačka krátká. Používat na to delší jehlu bez znalosti anatomie znamená riziko zásahu cévy nebo nervu, které se u podkožního vpichu prakticky neřeší.",
+      "en": "The procedure is the same as for other peptides: water down the vial wall, roll between the fingers, no shaking.\n\nA worked conversion: a 2 mg vial reconstituted with 2 ml of bacteriostatic water gives 1 mg/ml, i.e. 1,000 mcg/ml. One mark on a U-100 insulin syringe is then 10 mcg, and a 200 mcg dose is 20 marks.\n\nOne note beyond the other peptides: in community practice MGF is injected into muscle, for which an ordinary insulin syringe is too short. Using a longer needle for it without knowing the anatomy risks hitting a vessel or a nerve, which practically never arises with a subcutaneous injection."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [
+      {
+        "cs": "Bolest a pálení v místě vpichu",
+        "en": "Pain and burning at the injection site"
+      },
+      {
+        "cs": "Otok a zatvrdnutí ve svalu po vpichu",
+        "en": "Swelling and induration in the muscle after injection"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Zarudnutí a zánět v místě opakovaných vpichů",
+        "en": "Redness and inflammation at sites of repeated injection"
+      },
+      {
+        "cs": "Přechodná únava a bolest hlavy",
+        "en": "Transient fatigue and headache"
+      }
+    ],
+    "serious": [
+      {
+        "cs": "Infekce ve svalu po vpichu nesterilní technikou",
+        "en": "Muscle infection after injection with non-sterile technique"
+      },
+      {
+        "cs": "Krvácení do svalu při zásahu cévy",
+        "en": "Bleeding into the muscle if a vessel is hit"
+      }
+    ],
+    "frequencyDataSource": "anecdotal",
+    "onsetTiming": {
+      "cs": "Potíže v místě vpichu se objevují bezprostředně po podání. O jiných účincích nejsou u lidí žádná data.",
+      "en": "Injection site problems appear immediately after administration. About other effects there are no human data."
+    },
+    "reversibility": {
+      "cs": "Podráždění v místě vpichu odezní během dnů. O čemkoli jiném se nedá říct nic, protože se to nesledovalo.",
+      "en": "Injection site irritation resolves within days. About anything else nothing can be said, because it has not been monitored."
+    },
+    "note": {
+      "cs": "Všechno, co je v tomhle seznamu, pochází z hlášení uživatelů, ne ze studií. Krátký seznam neznamená bezpečnou látku, znamená nesledovanou látku.",
+      "en": "Everything in this list comes from user reports, not from studies. A short list does not mean a safe substance, it means an unmonitored one."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Probíhající nebo prodělané nádorové onemocnění",
+        "en": "Current or past cancer"
+      },
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Dětský a dospívající věk",
+        "en": "Childhood and adolescence"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Nevyšetřený útvar kdekoli v těle",
+        "en": "Any uninvestigated lump anywhere in the body"
+      },
+      {
+        "cs": "Cukrovka nebo porucha glukózové tolerance",
+        "en": "Diabetes or impaired glucose tolerance"
+      },
+      {
+        "cs": "Poruchy srážlivosti nebo léčba proti srážení krve, kvůli vpichu do svalu",
+        "en": "Clotting disorders or anticoagulant treatment, because of the intramuscular injection"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Lidé s nádorovým onemocněním v anamnéze",
+          "en": "People with a history of cancer"
+        },
+        "concern": {
+          "cs": "Signál IGF-1 podporuje množení a přežívání buněk. U látky, o jejímž působení u člověka nic nevíme, je tohle riziko, které nelze odhadnout ani vyloučit.",
+          "en": "The IGF-1 signal promotes cell multiplication and survival. With a substance whose action in humans is unknown, this is a risk that can neither be estimated nor ruled out."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Sportovci v soutěžích s dopingovou kontrolou",
+          "en": "Athletes in competition subject to doping control"
+        },
+        "concern": {
+          "cs": "MGF je zakázaná látka. Nejde o to, jestli funguje, ale o to, že je na seznamu.",
+          "en": "MGF is a prohibited substance. The point is not whether it works, but that it is on the list."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Mladiství",
+          "en": "Adolescents"
+        },
+        "concern": {
+          "cs": "Zásah do růstových signálů v období, kdy tělo ještě roste, nebyl u téhle látky zkoumán vůbec.",
+          "en": "Interfering with growth signals while the body is still growing has not been studied at all for this substance."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Žádná data. U látky bez humánních studií a s působením na růstové signály není o čem uvažovat.",
+          "en": "No data. With a substance lacking human studies and acting on growth signals, there is nothing to consider."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Růstový hormon a jeho stimulátory",
+        "description": {
+          "cs": "Obojí zvyšuje působení dráhy IGF-1, jen z jiné strany. Souběh znamená silnější celkový růstový signál, o jehož důsledcích u téhle látky nic nevíme.",
+          "en": "Both increase signalling through the IGF-1 pathway, just from different directions. Running them together means a stronger overall growth signal, whose consequences for this substance are unknown."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "theoretical"
+      },
+      {
+        "with": "Léky proti srážení krve",
+        "description": {
+          "cs": "Podání do svalu u člověka na antikoagulaci nese riziko krvácení do svalu.",
+          "en": "Intramuscular injection in someone on anticoagulation risks bleeding into the muscle."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Narůstající bolest, zarudnutí a teplo ve svalu po vpichu, možná infekce",
+        "en": "Increasing pain, redness and warmth in the muscle after injection, possible infection"
+      },
+      {
+        "cs": "Horečka nebo zimnice po podání",
+        "en": "Fever or chills after administration"
+      },
+      {
+        "cs": "Rychle rostoucí otok nebo modřina v místě vpichu",
+        "en": "Rapidly growing swelling or bruise at the injection site"
+      },
+      {
+        "cs": "Jakýkoli nový útvar kdekoli v těle",
+        "en": "Any new lump anywhere in the body"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Místa vpichů a jejich hojení",
+        "en": "Injection sites and their healing"
+      },
+      {
+        "cs": "Glykemie u každého, kdo současně používá růstový hormon nebo jeho stimulátory",
+        "en": "Blood glucose in anyone also using growth hormone or its stimulators"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "peg-mgf",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Jde o tutéž molekulu ve dvou verzích, kratší a delší. Podávat obě znamená dodat stejný signál dvakrát.\n\nV komunitní praxi se to odůvodňuje tím, že MGF zapůsobí hned a PEG-MGF pak drží účinek dál. To zní chytře, ale opírá se to o dvě neověřené věci najednou: že působí ta kratší verze, a že delší verze v komunitně používaných dávkách skutečně drží.",
+        "en": "These are the same molecule in two versions, shorter and longer. Giving both means delivering the same signal twice.\n\nIn community practice this is justified by saying MGF acts at once while PEG-MGF then sustains the effect. That sounds clever, but it rests on two unverified things at once: that the shorter version acts at all, and that the longer version really sustains anything at the doses used."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Dvojnásobný počet vpichů do svalu a s ním riziko zánětu a jizvení",
+          "en": "Double the number of intramuscular injections and with it the risk of inflammation and scarring"
+        },
+        {
+          "cs": "Vyšší celková zátěž dráhou IGF-1 bez jakéhokoli doloženého přínosu",
+          "en": "Higher total load on the IGF-1 pathway with no documented benefit"
+        }
+      ]
+    },
+    {
+      "partnerId": "igf-1-lr3",
+      "relationship": "avoid",
+      "rationale": {
+        "cs": "Obě látky působí na tutéž dráhu, ale IGF-1 LR3 je navržený tak, aby v těle vydržel dlouho a působil všude. MGF měl být krátký a místní signál.\n\nSpojením se ztrácí to jediné, čím se MGF odůvodňuje, tedy místní působení, a přidává se celotělový růstový signál, u kterého je hlavní obava růst buněk, které by růst neměly.",
+        "en": "Both act on the same pathway, but IGF-1 LR3 is designed to persist in the body and act everywhere. MGF was supposed to be a short, local signal.\n\nCombining them loses the one thing that justifies MGF, its local action, and adds a whole-body growth signal whose main concern is the growth of cells that should not grow."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Silný a dlouhodobý celotělový signál IGF-1 bez jakéhokoli sledování",
+          "en": "A strong and sustained whole-body IGF-1 signal with no monitoring whatsoever"
+        },
+        {
+          "cs": "Riziko poklesu hladiny cukru, které přináší IGF-1 LR3",
+          "en": "The risk of falling blood sugar that IGF-1 LR3 brings"
+        },
+        {
+          "cs": "Při nežádoucí reakci nelze určit, která látka ji vyvolala",
+          "en": "If an adverse reaction occurs, it cannot be attributed to either substance"
+        }
+      ]
+    },
+    {
+      "partnerId": "bpc-157",
+      "relationship": "community_practice",
+      "rationale": {
+        "cs": "Kombinace se objevuje u lidí po svalovém zranění: BPC-157 na hojení, MGF na obnovu svalových vláken. Mechanismy si neodporují a obojí míří na jiný krok téhož děje.\n\nDoloženo to ale není u ani jedné látky. BPC-157 nemá humánní studii injekčního podání a MGF nemá humánní studii vůbec. Kombinace dvou nedoložených látek nedává doložený výsledek, jen zdvojnásobuje nejistotu.",
+        "en": "The combination appears in people after a muscle injury: BPC-157 for healing, MGF for rebuilding muscle fibres. The mechanisms do not contradict each other and each targets a different step of the same process.\n\nBut it is documented for neither substance. BPC-157 has no human study of injected administration and MGF has no human study at all. Combining two undocumented substances does not produce a documented result, it only doubles the uncertainty."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Dvě látky bez humánních dat naráz, takže se nedá určit, co způsobilo případnou reakci",
+          "en": "Two substances without human data at once, so any reaction cannot be attributed"
+        },
+        {
+          "cs": "Vyšší počet vpichů do poraněné oblasti a s ním riziko infekce",
+          "en": "More injections into an injured area and with them a risk of infection"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "not_for_human_use",
+    "detail": {
+      "cs": "Není léčivým přípravkem nikde na světě. Prodává se jako chemikálie pro výzkumné účely.",
+      "en": "It is a medicinal product nowhere in the world. It is sold as a chemical for research purposes."
+    },
+    "wadaProhibited": true,
+    "wadaCategory": "S2",
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaný a prodej k humánnímu použití je nelegální. Nabídky to obcházejí označením „pouze pro výzkumné účely\".\n\nPro sportovce je podstatnější druhá věc: MGF patří mezi zakázané látky v kategorii růstových faktorů. Pozitivní nález znamená sankci bez ohledu na to, jestli látka měla nějaký účinek.",
+      "en": "It is not registered in Czechia or the European Union and selling it for human use is illegal. Listings dodge this with a \"research use only\" label.\n\nFor athletes the second point matters more: MGF is among prohibited substances in the growth factor category. A positive finding means a sanction regardless of whether the substance had any effect."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 44,
+    "glyph": "muscle"
+  },
+  "sources": [
+    {
+      "title": "Mechano growth factor and satellite cell activation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=mechano+growth+factor+satellite+cells",
+      "type": "pubmed"
+    },
+    {
+      "title": "Expression of a local IGF-1 splice variant in loaded muscle",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=IGF-1Ec+splice+variant+muscle+loading",
+      "type": "pubmed"
+    },
+    {
+      "title": "Seznam zakázaných látek WADA, kategorie růstových faktorů",
+      "url": "https://www.wada-ama.org/en/prohibited-list",
+      "type": "regulatory"
+    },
+    {
+      "title": "Přehled publikací k MGF na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=mechano+growth+factor",
+      "type": "pubmed"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

@@ -1,0 +1,544 @@
+{
+  "id": "lemon-bottle",
+  "name": "Lemon Bottle",
+  "aliases": [
+    "lemon bottle",
+    "žlutá injekce na tuk",
+    "fat dissolving injection"
+  ],
+  "isPeptide": false,
+  "chemicalClass": "undisclosed_formulation",
+  "classNote": {
+    "cs": "Není to peptid a není to ani jedna látka. Je to injekční kosmetický koktejl korejského původu, jehož úplné složení výrobce nezveřejnil.\n\nNa obalu a na webu se uvádějí tři složky: riboflavin, tedy vitamin B2, který dává přípravku žlutou barvu, bromelain, což je enzym z ananasu, a lecitin. Zda a v jakém množství přípravek obsahuje ještě něco dalšího, se z veřejných zdrojů zjistit nedá.\n\nPrávě tohle je důvod, proč má záznam v této databázi. Nepatří sem kvůli tomu, co obsahuje, ale kvůli tomu, že se to neví.",
+    "en": "It is not a peptide and it is not a single substance. It is an injectable cosmetic cocktail of Korean origin whose full composition the manufacturer has not disclosed.\n\nThe packaging and website list three ingredients: riboflavin, i.e. vitamin B2, which gives the product its yellow colour, bromelain, an enzyme from pineapple, and lecithin. Whether and in what quantity the product contains anything else cannot be established from public sources.\n\nThat is precisely why it has an entry in this database. It belongs here not for what it contains, but because that is not known."
+  },
+  "categories": [
+    "cosmetic"
+  ],
+  "primaryCategory": "cosmetic",
+  "history": {
+    "discoveredYear": 2022,
+    "discoveredBy": "korejský výrobce kosmetických přípravků",
+    "originalPurpose": {
+      "cs": "Vznikl jako kosmetický přípravek na rozpouštění tuku, tedy jako levnější a snadněji dostupná obdoba injekcí, které se v estetické medicíně používají na malá tuková ložiska.\n\nZ pohledu výrobce je zásadní, že se prodával jako kosmetika, ne jako lék. Rozdíl není jen právní: kosmetický přípravek nemusí projít žádným hodnocením účinnosti ani bezpečnosti a nemusí zveřejnit úplné složení. Přesto se píchá pod kůži.",
+      "en": "It was created as a cosmetic product for dissolving fat, i.e. a cheaper and more accessible counterpart to the injections used in aesthetic medicine for small fat deposits.\n\nFrom the manufacturer's point of view the crucial thing is that it was sold as a cosmetic, not a medicine. The difference is not merely legal: a cosmetic product need not pass any assessment of efficacy or safety and need not disclose its full composition. Yet it is injected under the skin."
+    },
+    "milestones": [
+      {
+        "year": 2023,
+        "event": {
+          "cs": "Přípravek se rychle šíří po evropských a britských salonech krásy, často v rukou lidí bez zdravotnického vzdělání. Prodává se i mezi laiky k domácímu použití.",
+          "en": "The product spreads rapidly through European and British beauty salons, often in the hands of people with no medical training. It is also sold to laypeople for home use."
+        }
+      },
+      {
+        "year": 2024,
+        "event": {
+          "cs": "Britské úřady varují před nelicencovanými injekcemi na rozpouštění tuku. Lékárnická komora upozorňuje, že se jde o neregulované přípravky bez úplného seznamu složek a bez klinických bezpečnostních dat.",
+          "en": "British authorities warn against unlicensed fat-dissolving injections. The pharmacy regulator points out that these are unregulated products with no complete ingredient list and no clinical safety data."
+        }
+      },
+      {
+        "year": 2024,
+        "event": {
+          "cs": "Objevují se hlášení komplikací: dlouhotrvající otoky, tvrdé uzlíky pod kůží, zánět a v části případů odumření tkáně vyžadující chirurgické ošetření.",
+          "en": "Reports of complications appear: prolonged swelling, hard nodules under the skin, inflammation and, in some cases, tissue death requiring surgical treatment."
+        }
+      },
+      {
+        "year": 2025,
+        "event": {
+          "cs": "Přípravek zůstává neschválený v Evropské unii, ve Spojeném království i ve Spojených státech. Prodej ale pokračuje, protože se formálně nejedná o léčivý přípravek.",
+          "en": "The product remains unapproved in the European Union, the United Kingdom and the United States. Sales nevertheless continue, because it is formally not a medicinal product."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Není a nikdy nebyl v klinickém vývoji. Neexistuje žádná registrační dokumentace, žádná studie a žádný úřad, který by přípravek posoudil.\n\nProdává se dál, převážně přes salony a přes internet.",
+      "en": "It is not and never was in clinical development. There is no registration dossier, no study and no authority that has assessed the product.\n\nIt continues to be sold, mainly through salons and online."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeSource": "unknown",
+    "halfLifeNote": {
+      "cs": "Poločas nelze uvést, a to hned ze dvou důvodů.\n\nZa prvé, u směsi několika látek nedává jedno číslo smysl, protože každá složka se chová jinak. Za druhé a hlavně: neví se, co všechno je uvnitř.\n\nTohle není detail, který by se dal obejít. U přípravku, jehož složení není zveřejněné, nelze říct, jak dlouho v těle zůstane, čím se rozloží, ani co po sobě zanechá.",
+      "en": "No half-life can be given, for two reasons.\n\nFirst, for a mixture of several substances a single figure makes no sense, because each component behaves differently. Second and above all: what is inside is not known.\n\nThis is not a detail that can be worked around. For a product whose composition is undisclosed, it cannot be said how long it stays in the body, what breaks it down, or what it leaves behind."
+    },
+    "oralBioavailability": {
+      "cs": "Nevztahuje se, přípravek je určen k vpichu pod kůži.",
+      "en": "Not applicable, the product is intended for injection under the skin."
+    },
+    "metabolism": {
+      "cs": "Neznámý. U složek uvedených na obalu by se dal odhadnout, ale úplný seznam složek k dispozici není.",
+      "en": "Unknown. For the ingredients listed on the packaging it could be estimated, but the complete ingredient list is not available."
+    }
+  },
+  "evidence": {
+    "grade": "E",
+    "summary": {
+      "cs": "Klinická studie tohoto přípravku neexistuje. Ani jedna, ani u lidí, ani u zvířat. Nic není publikováno v odborném časopise a nic neprošlo posouzením nezávislého úřadu.\n\nCo existuje, jsou fotografie před a po, marketingové materiály výrobce a vyprávění lidí, kteří si přípravek nechali píchnout. Žádný z těchto zdrojů neumožňuje odlišit skutečný úbytek tuku od otoku, zánětu a přechodné změny tvaru tkáně, což je u zákroků tohoto typu běžná záměna.\n\nJe tu ale ještě jedna vrstva, kterou stojí za to říct nahlas. I kdyby existovala studie, nevěděli bychom, co v ní bylo zkoumáno, protože složení není zveřejněné. Studie přípravku s neznámým složením by nešla zopakovat ani ověřit.\n\nHodnocení E tady tedy neznamená, že se to zatím nezkoumalo. Znamená, že to zkoumat v současné podobě nejde.",
+      "en": "No clinical study of this product exists. Not one, in humans or animals. Nothing is published in a scientific journal and nothing has passed assessment by an independent authority.\n\nWhat exists are before-and-after photographs, the manufacturer's marketing materials, and accounts from people who had the product injected. None of these sources allows real fat loss to be distinguished from swelling, inflammation and a temporary change in tissue shape, which is a common confusion with procedures of this type.\n\nThere is one further layer worth stating out loud. Even if a study existed, we would not know what had been studied, because the composition is undisclosed. A study of a product with unknown composition could be neither repeated nor verified.\n\nA grade of E here therefore does not mean it has not been studied yet. It means it cannot be studied in its present form."
+    },
+    "humanTrialCount": 0,
+    "findings": [
+      {
+        "claim": {
+          "cs": "Regulační orgány upozornily, že jde o neregulovaný přípravek, který nemusí uvádět úplné složení a nemá klinická bezpečnostní data.",
+          "en": "Regulators pointed out that this is an unregulated product which need not disclose its full composition and has no clinical safety data."
+        },
+        "species": "other",
+        "studyType": "review",
+        "outcome": "negative",
+        "citation": "Varování britské lékárnické komory k nelicencovaným injekcím na rozpouštění tuku, 2024."
+      }
+    ],
+    "replicationStatus": "unknown"
+  },
+  "risk": {
+    "tier": "R4",
+    "reasons": [
+      {
+        "cs": "Složení není zveřejněné. Nelze tedy posoudit riziko, předvídat reakci ani cíleně léčit komplikaci, protože se neví, na co se reaguje.",
+        "en": "The composition is undisclosed. Risk cannot be assessed, a reaction cannot be predicted, and a complication cannot be treated in a targeted way, because what is being reacted to is unknown."
+      },
+      {
+        "cs": "Přípravek se vpichuje pod kůži, často v salonu a v části případů doma. Nesterilní podání zanáší do tkáně, co je na kůži a na rukou.",
+        "en": "The product is injected under the skin, often in a salon and in some cases at home. Non-sterile administration carries whatever is on the skin and hands into the tissue."
+      },
+      {
+        "cs": "Hlášené komplikace nejsou kosmetické. Odumření tkáně a hluboký zánět vyžadují chirurgické ošetření a zanechávají jizvy.",
+        "en": "The reported complications are not cosmetic. Tissue death and deep inflammation require surgical treatment and leave scars."
+      },
+      {
+        "cs": "Neexistuje výrobce, kterému by se dalo hlásit, ani úřad, který by přípravek sledoval. Kdo utrpí újmu, nemá se na koho obrátit s reklamací ani s hlášením.",
+        "en": "There is no manufacturer to report to and no authority monitoring the product. Anyone harmed has nobody to turn to with a complaint or a report."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Odumření tkáně v místě podání",
+        "en": "Tissue death at the injection site"
+      },
+      {
+        "cs": "Hluboký zánět a absces vyžadující chirurgické ošetření",
+        "en": "Deep inflammation and abscess requiring surgical treatment"
+      },
+      {
+        "cs": "Tvrdé uzlíky pod kůží přetrvávající měsíce",
+        "en": "Hard subcutaneous nodules persisting for months"
+      },
+      {
+        "cs": "Nepravidelné prohlubně a hrbolky po odeznění otoku",
+        "en": "Irregular dents and lumps once swelling subsides"
+      }
+    ],
+    "requiresMedicalAdministration": true,
+    "theoreticalConcerns": [
+      {
+        "cs": "Látky, které rozpouštějí tuk, nerozlišují mezi tukovou buňkou a jinou buňkou. Pokud se přípravek dostane mimo tukovou vrstvu, poškodí to, kam se dostane.",
+        "en": "Substances that dissolve fat do not distinguish a fat cell from any other cell. If the product goes outside the fat layer, it damages whatever it reaches."
+      },
+      {
+        "cs": "Alergická reakce na neznámou složku se nedá předvídat ani vyloučit a při jejím zvládání lékař neví, co ji vyvolalo.",
+        "en": "An allergic reaction to an unknown ingredient can neither be predicted nor ruled out, and when managing it a doctor does not know what caused it."
+      },
+      {
+        "cs": "Uvolněný tuk se musí z těla odvést. Při větším objemu podání to znamená zátěž, o jejíchž mezích u tohoto přípravku nic nevíme.",
+        "en": "Released fat has to be cleared from the body. With a larger volume administered that is a load whose limits for this product are unknown."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Deklarovaný mechanismus zní tak, že přípravek rozruší stěnu tukových buněk, obsah se uvolní a tělo ho odvede.\n\nU látek, které se v estetické medicíně na tuhle práci opravdu používají, tenhle mechanismus doložený je. Jde o soli žlučových kyselin, které rozpouštějí tukovou membránu, a jejich použití je vázané na lékaře, protože rozpouštějí i jiné buňky.\n\nU tohoto přípravku ale nevíme, co ten účinek má zajistit. Ze složek uvedených na obalu žádná známým rozpouštědlem tuku není: riboflavin je vitamin, bromelain je enzym štěpící bílkoviny a lecitin je emulgátor.\n\nTo vede k jednomu ze dvou závěrů. Buď přípravek obsahuje ještě něco, co se neuvádí, nebo deklarovaný účinek nemá čím vzniknout. Ani jedna možnost není uklidňující a rozhodnout mezi nimi nelze, protože složení není zveřejněné.",
+    "en": "The declared mechanism is that the product disrupts the wall of fat cells, the contents are released and the body clears them.\n\nFor the substances actually used in aesthetic medicine for this job, that mechanism is documented. They are bile salts, which dissolve the fat membrane, and their use is restricted to doctors, because they dissolve other cells too.\n\nWith this product, though, we do not know what is supposed to produce the effect. None of the ingredients listed on the packaging is a known fat solvent: riboflavin is a vitamin, bromelain is a protein-splitting enzyme and lecithin is an emulsifier.\n\nThat leads to one of two conclusions. Either the product contains something further that is not stated, or the declared effect has nothing to arise from. Neither possibility is reassuring, and choosing between them is impossible because the composition is undisclosed."
+  },
+  "mechanismSimple": {
+    "cs": "Má rozpouštět tukové buňky, ale žádná ze složek uvedených na obalu to neumí. Buď je uvnitř ještě něco jiného, nebo přípravek nemá čím fungovat. Zjistit to nelze, protože složení není zveřejněné.",
+    "en": "It is supposed to dissolve fat cells, but none of the ingredients on the label can do that. Either something else is inside, or the product has nothing to work with. There is no way to find out, because the composition is undisclosed."
+  },
+  "claimedUses": [
+    {
+      "cs": "Rozpuštění tuku v místě vpichu",
+      "en": "Dissolving fat at the injection site"
+    },
+    {
+      "cs": "Tvarování obličeje a podbradku",
+      "en": "Contouring the face and under-chin area"
+    },
+    {
+      "cs": "Odstranění malých tukových polštářků",
+      "en": "Removing small fat pads"
+    },
+    {
+      "cs": "Alternativa k liposukci",
+      "en": "An alternative to liposuction"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Otok a zánětlivá reakce v místě vpichu",
+      "en": "Swelling and an inflammatory reaction at the injection site"
+    },
+    {
+      "cs": "Doložený úbytek tuku nikde publikován není",
+      "en": "No documented fat loss is published anywhere"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Je to přírodní přípravek, obsahuje jen vitamin, ananasový enzym a lecitin.",
+        "en": "It is a natural product, containing only a vitamin, a pineapple enzyme and lecithin."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Seznam na obalu není totéž co úplné složení. U kosmetického přípravku není výrobce povinen zveřejnit vše a v tomhle případě to neudělal.\n\nA i kdyby ten seznam byl úplný, byl by to argument proti přípravku, ne pro něj. Žádná z uvedených složek tukové buňky nerozpouští. Kdyby uvnitř nebylo nic dalšího, nemělo by co fungovat.\n\nSlovo přírodní tu navíc nic neznamená. Do podkoží se nepíchá salát, ale roztok, který má něco rozpustit, a přírodní původ o bezpečnosti takového zákroku nevypovídá.",
+        "en": "The list on the packaging is not the same as the full composition. A cosmetic manufacturer is not obliged to disclose everything, and in this case did not.\n\nAnd even if that list were complete, it would be an argument against the product, not for it. None of the listed ingredients dissolves fat cells. If nothing else were inside, there would be nothing to work.\n\nThe word natural also means nothing here. What is injected under the skin is not a salad but a solution meant to dissolve something, and natural origin says nothing about the safety of such a procedure."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Je bezpečnější než liposukce, protože je to jen injekce.",
+        "en": "It is safer than liposuction, because it is just an injection."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Srovnání kulhá hned na začátku. Liposukce je zákrok prováděný lékařem, s posouzením před výkonem, se sterilním prostředím a s možností řešit komplikaci na místě.\n\nTenhle přípravek si často píchá kosmetička nebo sám zákazník, přípravkem neznámého složení a bez toho, aby kdokoli věděl, co se stane, když se něco pokazí.\n\nA hlásené komplikace nejsou mírnější než u liposukce. Odumření tkáně a hluboký zánět jsou zákroky, které končí u chirurga, jen bez toho, že by na začátku nějaký chirurg byl.",
+        "en": "The comparison fails at the outset. Liposuction is a procedure performed by a doctor, with pre-procedure assessment, a sterile setting and the ability to deal with a complication on the spot.\n\nThis product is often injected by a beautician or by the customer themselves, with a product of unknown composition and without anyone knowing what happens if something goes wrong.\n\nAnd the reported complications are not milder than those of liposuction. Tissue death and deep inflammation end up with a surgeon, only without any surgeon being involved at the start."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Fotky před a po mluví jasně, výsledky jsou vidět.",
+        "en": "The before-and-after photos speak for themselves, the results are visible."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Fotografie před a po jsou u kosmetických zákroků nejméně spolehlivý druh dokladu, jaký existuje. Ovlivní je světlo, úhel, postoj, denní doba a otok.\n\nU zákroku, který vyvolává zánětlivou reakci, přistupuje ještě jedna past: tkáň po podání otéká a pak splaskne, což při srovnání dvou snímků vypadá jako úbytek. Rozlišit to od skutečné ztráty tukové tkáně by šlo měřením tloušťky podkoží nebo zobrazením, a to nikdo neudělal.\n\nA nejsou zveřejněné fotky lidí, u kterých to dopadlo špatně. Ty se objevují jinde, v kazuistikách.",
+        "en": "Before-and-after photographs are the least reliable kind of evidence there is for cosmetic procedures. They are affected by lighting, angle, posture, time of day and swelling.\n\nWith a procedure that provokes an inflammatory reaction, one more trap is added: the tissue swells after administration and then subsides, which in a two-photo comparison looks like a loss. Distinguishing that from a real loss of fat tissue would require measuring subcutaneous thickness or imaging, and nobody has done that.\n\nAnd photographs of the people for whom it went badly are not published. Those appear elsewhere, in case reports."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": false,
+    "dataAvailable": false,
+    "dataOrigin": "unknown",
+    "route": [
+      "subcutaneous"
+    ],
+    "unit": "mg",
+    "suppressionReason": {
+      "cs": "Dávkování se tu neuvádí záměrně, a to ze dvou důvodů.\n\nPrvní: u přípravku, jehož složení není zveřejněné, není co dávkovat. Číslo v mililitrech nevypovídá o množství účinné látky, protože se neví, která to je.\n\nDruhý: jde o zákrok, ne o injekci, kterou si člověk podá jako inzulin. Uvést objem a počet vpichů by znamenalo napsat návod k výkonu, jehož komplikace končí u chirurga. Tomu se tahle databáze vyhýbá u všech přípravků, které se podávají do tkáně bez odborného posouzení.\n\nKdo o zmenšení tukového polštářku uvažuje, má k dispozici postupy prováděné lékařem, u kterých je známo, co se píchá, a je komu hlásit, když se něco pokazí.",
+      "en": "Dosing is deliberately not given here, for two reasons.\n\nFirst: for a product whose composition is undisclosed, there is nothing to dose. A figure in millilitres says nothing about the amount of active substance, because which one it is is unknown.\n\nSecond: this is a procedure, not an injection someone gives themselves like insulin. Stating a volume and a number of injection points would mean writing instructions for a procedure whose complications end up with a surgeon. This database avoids that for every product administered into tissue without professional assessment.\n\nAnyone considering reducing a fat pad has procedures performed by a doctor available, where what is being injected is known and there is someone to report to when something goes wrong."
+    },
+    "frequency": "nevztahuje se",
+    "timing": {
+      "cs": "Nevztahuje se.",
+      "en": "Not applicable."
+    },
+    "notes": {
+      "cs": "Jedna praktická poznámka pro případ, že si přípravek někdo nechal píchnout a objevily se potíže: při návštěvě lékaře je namístě přinést obal nebo alespoň jeho fotografii. Neznámé složení je pro ošetřujícího lékaře zásadní překážka a každá informace navíc pomůže.",
+      "en": "One practical note in case someone has had the product injected and problems appear: when seeing a doctor it is right to bring the packaging or at least a photograph of it. Unknown composition is a fundamental obstacle for the treating doctor, and every extra piece of information helps."
+    }
+  },
+  "cycling": {
+    "notes": {
+      "cs": "Nevztahuje se. Přípravky se v salonech nabízejí v sériích několika sezení s odstupem týdnů, ale žádný podklad pro takový rozvrh neexistuje, protože neexistuje ani doklad o účinku jednoho sezení.",
+      "en": "Not applicable. Salons offer these products in series of several sessions weeks apart, but there is no basis for such a schedule, because there is not even evidence of an effect from a single session."
+    }
+  },
+  "reconstitution": {
+    "applicable": false,
+    "commonVialSizes": [],
+    "diluent": "nevztahuje se; přípravek se dodává jako hotový roztok",
+    "storageLyophilized": {
+      "cs": "",
+      "en": ""
+    },
+    "storageReconstituted": {
+      "cs": "",
+      "en": ""
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Přípravek se dodává jako hotový roztok a neředí se.\n\nStojí za zmínku, že u kosmetického přípravku bez registrace nikdo nekontroluje ani sterilitu obsahu, ani to, jestli je v lahvičce totéž co v jiné lahvičce ze stejné šarže. U roztoku určeného k vpichu pod kůži to není formalita.",
+      "en": "The product comes as a ready solution and is not reconstituted.\n\nIt is worth noting that with an unregistered cosmetic product nobody checks the sterility of the contents, nor whether one vial holds the same as another from the same batch. For a solution meant to be injected under the skin, that is not a formality."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [
+      {
+        "cs": "Otok v místě podání, často několik dní",
+        "en": "Swelling at the injection site, often for several days"
+      },
+      {
+        "cs": "Bolest a pálení během podání i po něm",
+        "en": "Pain and burning during and after administration"
+      },
+      {
+        "cs": "Zarudnutí a modřiny",
+        "en": "Redness and bruising"
+      }
+    ],
+    "common": [
+      {
+        "cs": "Tvrdé uzlíky pod kůží",
+        "en": "Hard nodules under the skin"
+      },
+      {
+        "cs": "Citlivost a napětí v ošetřené oblasti",
+        "en": "Tenderness and tightness in the treated area"
+      },
+      {
+        "cs": "Zvýšená teplota v místě podání",
+        "en": "Increased warmth at the injection site"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Nepravidelný povrch kůže po odeznění otoku",
+        "en": "Irregular skin surface once swelling subsides"
+      },
+      {
+        "cs": "Změna zbarvení kůže přetrvávající měsíce",
+        "en": "Skin discoloration persisting for months"
+      }
+    ],
+    "serious": [
+      {
+        "cs": "Odumření tkáně vyžadující chirurgické ošetření",
+        "en": "Tissue death requiring surgical treatment"
+      },
+      {
+        "cs": "Hluboký zánět nebo absces",
+        "en": "Deep inflammation or abscess"
+      },
+      {
+        "cs": "Alergická reakce na neznámou složku",
+        "en": "Allergic reaction to an unknown ingredient"
+      },
+      {
+        "cs": "Trvalé jizvení a deformace obrysu",
+        "en": "Permanent scarring and contour deformity"
+      }
+    ],
+    "frequencyDataSource": "case_reports",
+    "onsetTiming": {
+      "cs": "Otok a bolest přicházejí bezprostředně po podání. Závažné komplikace se objevují v řádu dnů, tedy ve chvíli, kdy zákazník salon dávno opustil.",
+      "en": "Swelling and pain come immediately after administration. Serious complications appear within days, i.e. long after the customer has left the salon."
+    },
+    "reversibility": {
+      "cs": "Otok odezní během dnů až týdnů. Uzlíky mohou přetrvávat měsíce. Jizvy a nepravidelnosti obrysu po odumření tkáně vratné nejsou.",
+      "en": "Swelling resolves within days to weeks. Nodules can persist for months. Scars and contour irregularities after tissue death are not reversible."
+    },
+    "note": {
+      "cs": "Uvedené frekvence pocházejí z kazuistik a z hlášení, ne ze sledování. To znamená, že se popisuje, co se stalo někomu, ne jak často se to stává. U přípravku, který nikdo nesleduje, se druhá otázka zodpovědět nedá.",
+      "en": "The frequencies given come from case reports and notifications, not from surveillance. That means what is described is what happened to someone, not how often it happens. For a product nobody monitors, the second question cannot be answered."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Podání kýmkoli bez zdravotnického vzdělání, tedy včetně podání sobě samému",
+        "en": "Administration by anyone without medical training, including self-administration"
+      },
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Zánět nebo poranění kůže v ošetřované oblasti",
+        "en": "Inflammation or injury of the skin in the area to be treated"
+      },
+      {
+        "cs": "Autoimunitní onemocnění s postižením kůže",
+        "en": "Autoimmune disease affecting the skin"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Poruchy srážlivosti nebo léčba proti srážení krve",
+        "en": "Clotting disorders or anticoagulant treatment"
+      },
+      {
+        "cs": "Sklon k tvorbě hypertrofických jizev",
+        "en": "A tendency to form hypertrophic scars"
+      },
+      {
+        "cs": "Alergie v anamnéze",
+        "en": "A history of allergy"
+      },
+      {
+        "cs": "Cukrovka s horším hojením",
+        "en": "Diabetes with impaired healing"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Všichni",
+          "en": "Everyone"
+        },
+        "concern": {
+          "cs": "Tohle není opatrnost pro určitou skupinu. U přípravku, jehož složení není zveřejněné a který se vpichuje do tkáně, neexistuje skupina, pro kterou by riziko bylo posouzené.",
+          "en": "This is not caution for a particular group. For a product whose composition is undisclosed and which is injected into tissue, there is no group for whom the risk has been assessed."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé, kteří si přípravek chtějí píchnout sami doma",
+          "en": "People planning to inject the product themselves at home"
+        },
+        "concern": {
+          "cs": "Domácí podání spojuje všechna rizika naráz: neznámé složení, nesterilní prostředí, neznalost anatomie a nikoho, kdo by komplikaci rozpoznal včas.",
+          "en": "Home administration combines every risk at once: unknown composition, a non-sterile setting, no knowledge of anatomy, and nobody to recognise a complication in time."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé s alergií v anamnéze",
+          "en": "People with a history of allergy"
+        },
+        "concern": {
+          "cs": "Alergii na neznámou složku nelze předem vyloučit a při jejím zvládání lékař neví, proti čemu zasahuje.",
+          "en": "An allergy to an unknown ingredient cannot be ruled out in advance, and in managing it a doctor does not know what they are working against."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Léky proti srážení krve",
+        "description": {
+          "cs": "Vpichy do podkoží u člověka na antikoagulaci znamenají větší modřiny a vyšší riziko krvácení do tkáně.",
+          "en": "Subcutaneous injections in someone on anticoagulation mean larger bruises and a higher risk of bleeding into the tissue."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Léky tlumící imunitu",
+        "description": {
+          "cs": "Snížená obranyschopnost zvyšuje riziko infekce po vpichu nesterilním přípravkem.",
+          "en": "Reduced immune defence raises the risk of infection after injection of a non-sterile product."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Narůstající bolest, zarudnutí a teplo v ošetřené oblasti, možná infekce",
+        "en": "Increasing pain, redness and warmth in the treated area, possible infection"
+      },
+      {
+        "cs": "Horečka nebo zimnice po zákroku",
+        "en": "Fever or chills after the procedure"
+      },
+      {
+        "cs": "Šedavé nebo tmavé zbarvení kůže v místě podání, možné odumírání tkáně",
+        "en": "Greyish or dark skin discoloration at the injection site, possible tissue death"
+      },
+      {
+        "cs": "Otok obličeje nebo krku a dušnost, možná alergická reakce",
+        "en": "Swelling of the face or neck and breathlessness, possible allergic reaction"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Vzhled a hojení ošetřené oblasti v prvních dnech",
+        "en": "The appearance and healing of the treated area in the first days"
+      },
+      {
+        "cs": "Uschovat obal přípravku pro případ, že bude potřeba lékařské ošetření",
+        "en": "Keep the product packaging in case medical treatment is needed"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "glutathion-iv",
+      "relationship": "avoid",
+      "rationale": {
+        "cs": "Obojí se v salonech nabízí vedle sebe jako kosmetické zákroky s injekcí a obojí má tentýž problém: podává se do těla mimo zdravotnický systém, bez posouzení a bez toho, aby někdo hlídal, co se stane.\n\nSpojení není nebezpečné kvůli tomu, že by látky spolu reagovaly. Nebezpečné je proto, že se sčítá počet příležitostí zavléct infekci a že při komplikaci nelze určit, který ze dvou přípravků ji vyvolal.",
+        "en": "Both are offered side by side in salons as injectable cosmetic procedures and both have the same problem: they are administered into the body outside the healthcare system, without assessment and without anyone watching what happens.\n\nCombining them is not dangerous because the substances would react together. It is dangerous because the number of opportunities to introduce infection adds up, and because when a complication occurs it cannot be attributed to either product."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Vyšší počet vpichů a s ním riziko zavlečení infekce",
+          "en": "More injections and with them a risk of introducing infection"
+        },
+        {
+          "cs": "Při komplikaci nelze určit, který přípravek ji způsobil",
+          "en": "When a complication occurs it cannot be attributed to either product"
+        },
+        {
+          "cs": "Dva přípravky bez kontroly jakosti naráz",
+          "en": "Two products with no quality control at once"
+        }
+      ]
+    },
+    {
+      "partnerId": "red-lip-balm",
+      "relationship": "avoid",
+      "rationale": {
+        "cs": "Oba přípravky pocházejí ze stejného prostředí a mají stejnou vadu: nezveřejněné složení a žádné posouzení.\n\nJejich současné použití znamená dvakrát tutéž neznámou. Kdyby se objevila reakce, nedalo by se říct ani to, jestli šlo o reakci na složku, kterou mají oba společnou.",
+        "en": "Both products come from the same environment and share the same flaw: undisclosed composition and no assessment.\n\nUsing them together means the same unknown twice over. If a reaction occurred, it could not even be said whether it was a reaction to an ingredient both share."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Dva přípravky s neznámým složením naráz",
+          "en": "Two products of unknown composition at once"
+        },
+        {
+          "cs": "Nemožnost určit původ jakékoli reakce",
+          "en": "No way to determine the origin of any reaction"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "cosmetic_unregulated",
+    "detail": {
+      "cs": "Není schválený jako léčivý přípravek nikde. Prodává se jako kosmetika, což znamená, že neprošel žádným posouzením účinnosti ani bezpečnosti.",
+      "en": "It is approved as a medicinal product nowhere. It is sold as a cosmetic, meaning it has passed no assessment of efficacy or safety."
+    },
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V Evropské unii není registrovaný jako léčivý přípravek. Injekční podání přípravku, který má měnit stavbu tkáně, přitom má znaky léčebného zákroku, takže se prodej a používání pohybují v šedé zóně mezi kosmetikou a léčivem.\n\nBritské úřady na to v roce 2024 upozornily a varovaly před nelicencovanými injekcemi na rozpouštění tuku. Prodej ale pokračuje, protože se přípravek formálně tváří jako kosmetika.\n\nPro člověka, který o zákrok uvažuje, z toho plyne jediné praktické poučení: pokud přípravek není lék, nikdo neručí za to, co je uvnitř.",
+      "en": "It is not registered as a medicinal product in the European Union. Yet injecting a product meant to change the structure of tissue has the hallmarks of a medical procedure, so its sale and use sit in a grey zone between cosmetics and medicines.\n\nBritish authorities pointed this out in 2024 and warned against unlicensed fat-dissolving injections. Sales nevertheless continue, because the product formally presents itself as a cosmetic.\n\nFor someone considering the procedure, one practical lesson follows: if the product is not a medicine, nobody vouches for what is inside."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 232,
+    "glyph": "cosmetic"
+  },
+  "sources": [
+    {
+      "title": "Varování britské lékárnické komory k prodeji nelicencovaných injekcí na rozpouštění tuku",
+      "url": "https://www.pharmacyregulation.org/",
+      "type": "regulatory"
+    },
+    {
+      "title": "FDA: informace o injekcích a výplních prodávaných přímo veřejnosti",
+      "url": "https://www.fda.gov/consumers/consumer-updates/dermal-filler-dos-and-donts-wrinkles-lips-and-more",
+      "type": "regulatory"
+    },
+    {
+      "title": "Komplikace po lipolytických injekcích v odborné literatuře",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=injection+lipolysis+complications+skin+necrosis",
+      "type": "pubmed"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

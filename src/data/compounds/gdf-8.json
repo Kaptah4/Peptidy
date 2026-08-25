@@ -1,0 +1,427 @@
+{
+  "id": "gdf-8",
+  "name": "GDF-8 (myostatin)",
+  "aliases": [
+    "myostatin",
+    "growth differentiation factor 8",
+    "GDF8"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "growth_factor",
+  "classNote": {
+    "cs": "Tělu vlastní růstový faktor ze skupiny TGF-beta. Vzniká ve svalových buňkách jako neaktivní předstupeň, ze kterého se teprve odštěpením uvolní účinná část. Ta pak funguje jako brzda růstu svalu.\n\nUž tady je zdroj největšího nedorozumění kolem téhle látky. Myostatin sval nezvětšuje, on ho zmenšuje. Co se pod názvem GDF-8 nabízí, tedy buď není myostatin, nebo je to látka, jejíž podání by mělo přesně opačný účinek, než kupující očekává.",
+    "en": "A growth factor native to the body, from the TGF-beta family. It is made in muscle cells as an inactive precursor from which the active part is only released by cleavage. That part then acts as a brake on muscle growth.\n\nHere already lies the source of the biggest misunderstanding about this substance. Myostatin does not enlarge muscle, it shrinks it. What is offered under the name GDF-8 is therefore either not myostatin, or it is a substance whose administration would have exactly the opposite effect to what the buyer expects."
+  },
+  "categories": [
+    "muscle"
+  ],
+  "primaryCategory": "muscle",
+  "history": {
+    "discoveredYear": 1997,
+    "discoveredBy": "Se-Jin Lee a Alexandra McPherron",
+    "originalPurpose": {
+      "cs": "Nikdy nevznikl jako lék. Byl objeven při hledání nových členů rodiny růstových faktorů a jeho úloha se ukázala až na myších, kterým gen pro něj chyběl. Ty myši měly dvojnásobek svalové hmoty.\n\nOd té chvíle se výzkum netočil kolem podávání myostatinu, ale kolem jeho blokování. Cílem byly nemoci provázené úbytkem svalstva: svalová dystrofie, ztráta svalů při nádorovém onemocnění, křehkost ve stáří.",
+      "en": "It was never created as a medicine. It was discovered while searching for new members of the growth factor family, and its role only became clear in mice lacking the gene for it. Those mice had twice the muscle mass.\n\nFrom that moment research revolved not around giving myostatin but around blocking it. The targets were diseases marked by muscle loss: muscular dystrophy, muscle wasting in cancer, frailty in old age."
+    },
+    "milestones": [
+      {
+        "year": 1997,
+        "event": {
+          "cs": "Popis myostatinu a myší bez jeho genu s dvojnásobnou svalovou hmotou. Objev vzbudil obrovský zájem.",
+          "en": "Myostatin is described along with mice lacking its gene and carrying double the muscle mass. The discovery drew enormous interest."
+        }
+      },
+      {
+        "year": 1997,
+        "event": {
+          "cs": "Ukáže se, že plemena skotu s nápadně vyvinutým svalstvem, například belgické modrobílé, mají poruchu právě v tomto genu. Šlechtitelé ji nevědomky vybírali desítky let.",
+          "en": "It turns out that cattle breeds with strikingly developed musculature, Belgian Blue for instance, carry a defect in exactly this gene. Breeders had unknowingly been selecting for it for decades."
+        }
+      },
+      {
+        "year": 2004,
+        "event": {
+          "cs": "Popsán první případ dítěte s vrozeným výpadkem myostatinu. Mělo nápadně vyvinuté svaly a normální ostatní vývoj.",
+          "en": "The first case of a child with a congenital myostatin defect is described. The child had strikingly developed muscles and otherwise normal development."
+        }
+      },
+      {
+        "year": 2011,
+        "event": {
+          "cs": "Vývoj látek blokujících myostatin naráží na bezpečnostní potíže. U přípravku ACE-031 se ve studii u dětí objevilo krvácení z nosu a rozšířené cévky, vývoj byl zastaven.",
+          "en": "Development of myostatin-blocking substances runs into safety problems. In a trial in children, ACE-031 produced nosebleeds and dilated blood vessels, and development was halted."
+        }
+      },
+      {
+        "year": 2020,
+        "event": {
+          "cs": "Přes dvacet let výzkumu neskončilo ani jedno blokování myostatinu schváleným lékem. Studie u svalové dystrofie i u křehkosti ve stáří opakovaně ukázaly přírůstek svalové hmoty bez odpovídajícího přírůstku síly nebo funkce.",
+          "en": "After more than twenty years of research, no myostatin blockade has ended in an approved medicine. Trials in muscular dystrophy and in frailty repeatedly showed a gain in muscle mass without a matching gain in strength or function."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Myostatin sám o sobě není a nikdy nebyl vyvíjen jako lék. Je to cíl, ne přípravek.\n\nCo se na šedém trhu prodává pod označením GDF-8, nemá jasnou totožnost. Někdy jde o rekombinantní myostatin určený jako laboratorní standard, tedy látku, jejíž podání by svalovou hmotu potlačovalo. Jindy je to jen matoucí název na vialce, ve které je něco jiného.",
+      "en": "Myostatin itself is not and never was developed as a medicine. It is a target, not a product.\n\nWhat is sold on the grey market as GDF-8 has no clear identity. Sometimes it is recombinant myostatin intended as a laboratory standard, i.e. a substance whose administration would suppress muscle mass. Other times it is just a confusing label on a vial containing something else."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeSource": "unknown",
+    "halfLifeNote": {
+      "cs": "Poločas podaného myostatinu u lidí nikdo nezměřil, protože se lidem záměrně nepodává.\n\nZ výzkumu je známo, že v krvi koluje ve formě navázané na další bílkoviny, které ho drží neaktivní, a že se z tohohle rezervoáru uvolňuje postupně. Odhadovat z toho, jak dlouho by působila injekce, nejde.",
+      "en": "Nobody has measured the half-life of administered myostatin in humans, because it is not deliberately given to humans.\n\nResearch shows that in the blood it circulates bound to other proteins that keep it inactive, and that it is released from this reservoir gradually. That cannot be turned into an estimate of how long an injection would act."
+    },
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje. Jde o bílkovinu, která se v trávicím traktu rozloží.",
+      "en": "It does not work by mouth. It is a protein and is broken down in the digestive tract."
+    },
+    "metabolism": {
+      "cs": "V krvi je vázán na bílkoviny, které ho udržují v neaktivní podobě, mimo jiné na follistatin. Účinná část se uvolňuje až po odštěpení.",
+      "en": "In the blood it is bound to proteins that keep it inactive, follistatin among them. The active part is released only after cleavage."
+    }
+  },
+  "evidence": {
+    "grade": "E",
+    "summary": {
+      "cs": "O myostatinu samotném jako o podávané látce neexistuje u lidí žádná studie. Nikdo ji nedělal a nikdo ji dělat nebude, protože podávat člověku brzdu růstu svalu nedává terapeutický smysl.\n\nRozsáhlý výzkum se týká něčeho jiného: co se stane, když se myostatin zablokuje. Tenhle výzkum probíhal dvacet let, prošel několika látkami a skončil bez schváleného léku. To je samo o sobě poučný výsledek.\n\nOpakovaně se v něm objevil stejný vzorec. Blokování myostatinu spolehlivě přidá svalovou hmotu, měřitelnou na váze i na zobrazení. Přírůstek síly a schopnosti něco dělat ale zaostával nebo chyběl úplně. Sval, který takhle přiroste, není totéž co sval vytrénovaný.\n\nO tom, co je ve vialce označené GDF-8 a co by udělalo její podání, neexistuje žádný doklad ani z jedné strany.",
+      "en": "For myostatin itself as an administered substance, no human study exists. Nobody has done one and nobody will, because giving a person a brake on muscle growth makes no therapeutic sense.\n\nExtensive research concerns something else: what happens when myostatin is blocked. That research ran for twenty years, went through several substances, and ended without an approved medicine. That in itself is an instructive result.\n\nThe same pattern recurred throughout. Blocking myostatin reliably adds muscle mass, measurable on the scales and on imaging. The gain in strength and in the ability to do things lagged behind or was absent altogether. Muscle gained this way is not the same as trained muscle.\n\nAs for what is in a vial labelled GDF-8 and what giving it would do, no evidence exists in either direction."
+    },
+    "humanTrialCount": 0,
+    "findings": [
+      {
+        "claim": {
+          "cs": "Myši s vyřazeným genem pro myostatin mají přibližně dvojnásobek svalové hmoty proti běžným myším.",
+          "en": "Mice with the myostatin gene knocked out have roughly twice the muscle mass of ordinary mice."
+        },
+        "species": "mouse",
+        "studyType": "animal",
+        "outcome": "positive",
+        "citation": "McPherron a Lee, Nature, 1997."
+      },
+      {
+        "claim": {
+          "cs": "Podání myostatinu dospělým myším vedlo k výraznému úbytku svalové a tukové hmoty, tedy ke stavu podobnému chřadnutí při těžké nemoci.",
+          "en": "Giving myostatin to adult mice produced marked loss of muscle and fat mass, i.e. a state resembling the wasting of severe illness."
+        },
+        "species": "mouse",
+        "studyType": "animal",
+        "outcome": "negative",
+        "citation": "Zimmers a kol., Science, 2002."
+      },
+      {
+        "claim": {
+          "cs": "Plemena skotu s výpadkem tohoto genu mají nápadně vyvinuté svalstvo, ale také častější potíže při porodu a nižší odolnost.",
+          "en": "Cattle breeds with a defect in this gene have strikingly developed musculature but also more frequent calving difficulties and lower hardiness."
+        },
+        "species": "other",
+        "studyType": "observational",
+        "outcome": "mixed",
+        "citation": "Chovatelská a veterinární literatura k plemenům s dvojitým osvalením."
+      }
+    ],
+    "replicationStatus": "independently_replicated"
+  },
+  "risk": {
+    "tier": "R4",
+    "reasons": [
+      {
+        "cs": "Podání myostatinu člověku nemá žádné odůvodnění. Ve zvířecím pokusu vedlo k úbytku svalové a tukové hmoty, tedy k opaku toho, kvůli čemu si ho někdo kupuje.",
+        "en": "Giving myostatin to a person has no rationale whatsoever. In an animal experiment it produced loss of muscle and fat mass, the opposite of why anyone would buy it."
+      },
+      {
+        "cs": "Není známo, co je ve vialce označené GDF-8. Nabídky nerozlišují mezi myostatinem a látkami, které ho blokují, přestože jde o pravý opak.",
+        "en": "What is in a vial labelled GDF-8 is unknown. Listings do not distinguish between myostatin and substances that block it, though they are exact opposites."
+      },
+      {
+        "cs": "Žádná humánní data neexistují, tedy ani o dávce, ani o bezpečnosti, ani o tom, co dělá opakované podávání.",
+        "en": "No human data exist at all, neither on dose, nor on safety, nor on what repeated administration does."
+      },
+      {
+        "cs": "Rekombinantní bílkovina z neregulovaného zdroje může vyvolat imunitní reakci. U tělu vlastní molekuly to nese zvláštní riziko: protilátky vytvořené proti podané verzi mohou napadnout i tu vlastní.",
+        "en": "A recombinant protein from an unregulated source can provoke an immune reaction. With a molecule native to the body that carries a particular risk: antibodies formed against the administered version may also attack the body's own."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "U lidí nejsou hlášeny, protože se látka nepodává",
+        "en": "None reported in humans, because the substance is not administered"
+      },
+      {
+        "cs": "U zvířat úbytek svalové a tukové hmoty po podání",
+        "en": "Loss of muscle and fat mass after administration in animals"
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Vytvoření protilátek proti podané bílkovině, které by mohly zasáhnout i vlastní myostatin. Následky by se projevily až s odstupem a nedaly by se vzít zpět.",
+        "en": "Formation of antibodies against the administered protein that could also hit the body's own myostatin. The consequences would appear only later and could not be undone."
+      },
+      {
+        "cs": "Myostatin patří do rodiny TGF-beta, jejíž členové se podílejí na hojení, jizvení a na regulaci buněčného dělení. Zasahovat do téhle rodiny naslepo je riziko, jehož rozsah nikdo neodhadl.",
+        "en": "Myostatin belongs to the TGF-beta family, whose members take part in healing, scarring and the regulation of cell division. Interfering with that family blindly is a risk whose scope nobody has estimated."
+      },
+      {
+        "cs": "Pokud je ve vialce místo myostatinu nějaký jeho blokátor, platí obavy z toho druhého konce: krvácení z nosu a rozšířené cévky, které zastavily vývoj látky ACE-031.",
+        "en": "If the vial contains a blocker instead of myostatin, the concerns from that other end apply: the nosebleeds and dilated vessels that halted the development of ACE-031."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Myostatin je brzda. Svalová buňka ho sama vyrábí a vypouští do okolí, kde se váže na receptor zvaný ACVR2B. Tím spustí vnitřní signál, který utlumí tvorbu nových svalových bílkovin a omezí množení buněk, ze kterých sval roste.\n\nSmysl téhle brzdy je regulační. Tělo si hlídá, kolik svalu si může dovolit uživit, protože sval je energeticky drahá tkáň.\n\nCo se stane, když brzda chybí, ukázaly myši bez tohoto genu a plemena skotu s jeho poruchou: svalu je zhruba dvakrát tolik. Co se stane, když se brzdy přidá, ukázal pokus, ve kterém se myostatin dospělým myším podával: svalová i tuková hmota ubyla.\n\nTady je jádro věci. Kdo si kupuje „GDF-8\" v naději na větší svaly, kupuje si molekulu, jejíž doložený účinek je opačný. Látky, které svalovou hmotu skutečně přidávaly, jsou blokátory myostatinu, tedy follistatin a přípravky typu ACE-031, a ty mají vlastní záznamy a vlastní potíže.",
+    "en": "Myostatin is a brake. A muscle cell makes it itself and releases it into its surroundings, where it binds a receptor called ACVR2B. That triggers an internal signal which dampens the making of new muscle proteins and limits the multiplication of the cells from which muscle grows.\n\nThe point of this brake is regulatory. The body keeps track of how much muscle it can afford to feed, because muscle is an energetically expensive tissue.\n\nWhat happens when the brake is missing was shown by mice lacking the gene and by cattle breeds with a defect in it: roughly twice as much muscle. What happens when more brake is added was shown by an experiment giving myostatin to adult mice: muscle and fat mass both fell.\n\nThat is the crux. Someone buying \"GDF-8\" hoping for bigger muscles is buying a molecule whose documented effect is the opposite. The substances that really did add muscle mass are myostatin blockers, follistatin and products like ACE-031, and those have their own entries and their own problems."
+  },
+  "mechanismSimple": {
+    "cs": "Je to tělu vlastní brzda růstu svalu. Myši, kterým chybí, mají dvojnásobek svalové hmoty; myši, kterým se přidá, o svaly přicházejí. Kdo si ho kupuje kvůli růstu svalů, má molekulu s opačným účinkem, než čeká.",
+    "en": "It is the body's own brake on muscle growth. Mice lacking it have twice the muscle mass; mice given extra lose muscle. Anyone buying it to grow muscle has a molecule with the opposite effect to what they expect."
+  },
+  "claimedUses": [
+    {
+      "cs": "Růst svalové hmoty",
+      "en": "Muscle growth"
+    },
+    {
+      "cs": "Prolomení genetického stropu růstu svalů",
+      "en": "Breaking the genetic ceiling on muscle growth"
+    },
+    {
+      "cs": "Léčba svalové dystrofie",
+      "en": "Treatment of muscular dystrophy"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "U zvířat úbytek svalové a tukové hmoty po podání",
+      "en": "Loss of muscle and fat mass after administration in animals"
+    },
+    {
+      "cs": "U lidí žádný doložený účinek, protože se nepodává",
+      "en": "No documented effect in humans, because it is not administered"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "GDF-8 zvětšuje svaly, jak se ukázalo na myších bez myostatinu.",
+        "en": "GDF-8 enlarges muscles, as shown in myostatin-free mice."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Tady došlo k záměně, která je v nabídkách běžná a v důsledcích zásadní.\n\nMyši s dvojnásobkem svalů myostatin nedostávaly. Naopak jim chyběl, protože jim byl vyřazen gen. Dvojnásobná svalová hmota je tedy důsledek nepřítomnosti té látky, ne jejího podání.\n\nKdyž se myostatin dospělým myším skutečně podal, ubyla jim svalová i tuková hmota. Tenhle pokus proběhl a je publikovaný.\n\nCo svalovou hmotu přidávalo, byly látky myostatin blokující. Ty mají vlastní záznamy a jejich vývoj skončil bez schváleného léku, mimo jiné kvůli bezpečnostním potížím.",
+        "en": "A confusion occurred here that is common in listings and fundamental in its consequences.\n\nThe mice with double the muscle were not given myostatin. On the contrary, they lacked it, because the gene was knocked out. Double muscle mass is therefore a consequence of the substance's absence, not of its administration.\n\nWhen myostatin actually was given to adult mice, they lost both muscle and fat mass. That experiment was done and is published.\n\nWhat did add muscle mass were myostatin-blocking substances. They have their own entries and their development ended without an approved medicine, partly because of safety problems."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Vypnutí myostatinu je bezpečná cesta k větším svalům, vždyť lidé s vrozeným výpadkem jsou zdraví.",
+        "en": "Switching off myostatin is a safe route to bigger muscles; after all, people with a congenital defect are healthy."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Popsané případy vrozeného výpadku u lidí jsou vzácné a ti lidé skutečně vyrostli s nápadně vyvinutým svalstvem a bez zjevného onemocnění. To je pravda.\n\nZ toho ale neplyne, že je bezpečné myostatin vypnout dospělému člověku. Vrozený stav znamená, že se tělo vyvíjelo od začátku bez něj a přizpůsobilo se. Zásah v dospělosti je něco jiného.\n\nA hlavně: ve studiích u lidí přinášelo blokování myostatinu svalovou hmotu, ale nikoli odpovídající sílu a funkci. U skotu s dvojitým osvalením se navíc popisují potíže při porodu a nižší odolnost, což naznačuje, že brzda nějakou úlohu má.",
+        "en": "The described cases of congenital deficiency in humans are rare, and those people did grow up with strikingly developed musculature and no evident illness. That is true.\n\nIt does not follow that switching myostatin off in an adult is safe. A congenital state means the body developed without it from the start and adapted. Intervening in adulthood is a different matter.\n\nAnd above all: in human trials, blocking myostatin delivered muscle mass but not matching strength and function. In double-muscled cattle, calving difficulties and lower hardiness are also described, suggesting the brake serves some purpose."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Je to tělu vlastní bílkovina, takže s ní tělo nemá problém.",
+        "en": "It is a protein native to the body, so the body has no problem with it."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "U rekombinantních bílkovin z neregulované výroby platí opak. Bílkovina se musí složit do správného tvaru; když se složí jinak nebo obsahuje zbytky z výrobního organismu, tělo ji rozpozná jako cizí.\n\nU molekuly, kterou si tělo samo vyrábí, má tvorba protilátek zvláštní důsledek: mohou zasáhnout i vlastní verzi. Takový zásah se neprojeví hned a vzít zpět se nedá.\n\nArgument „je to tělu vlastní\" vypovídá o molekule z učebnice, ne o obsahu vialky od dodavatele.",
+        "en": "With recombinant proteins from unregulated production the opposite holds. A protein has to fold into the right shape; if it folds differently or carries residues from the production organism, the body recognises it as foreign.\n\nWith a molecule the body makes itself, antibody formation has a particular consequence: they may also hit the body's own version. Such a hit does not show up at once and cannot be undone.\n\nThe argument \"it is native to the body\" says something about the textbook molecule, not about the contents of a supplier's vial."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": false,
+    "dataAvailable": false,
+    "dataOrigin": "unknown",
+    "route": [
+      "subcutaneous"
+    ],
+    "unit": "mcg",
+    "suppressionReason": {
+      "cs": "Dávkování se tu neuvádí, protože žádné neexistuje a existovat nemůže. Myostatin se lidem nepodává a účinek, kvůli kterému si ho někdo kupuje, je opakem jeho doloženého působení.\n\nUvést jakékoli číslo by znamenalo tvářit se, že tahle látka má smysluplné použití. Nemá. Ani komunitní dávkování, které u jiných látek alespoň naznačuje, co lidé dělají, tu není použitelné, protože se pod tímhle názvem prodávají různé věci a kupující obvykle neví, kterou z nich má.",
+      "en": "No dosing is given here, because none exists and none can. Myostatin is not administered to people, and the effect for which someone buys it is the opposite of its documented action.\n\nGiving any figure would imply this substance has a meaningful use. It does not. Even community dosing, which for other substances at least indicates what people do, is unusable here, because different things are sold under this name and the buyer usually does not know which one they have."
+    },
+    "frequency": "nevztahuje se",
+    "timing": {
+      "cs": "Nevztahuje se.",
+      "en": "Not applicable."
+    },
+    "notes": {
+      "cs": "Pokud někoho zajímá, co se v téhle oblasti skutečně zkoumalo, jsou to blokátory myostatinu. Mají v databázi vlastní záznamy: follistatin 344 a ACE-031. U obou je popsáno, jak jejich vývoj dopadl a proč.",
+      "en": "For anyone interested in what was actually researched in this area, it is myostatin blockers. They have their own entries in this database: follistatin 344 and ACE-031. Both describe how their development ended and why."
+    }
+  },
+  "cycling": {
+    "notes": {
+      "cs": "Nevztahuje se. U látky, která se nepodává, nemá cyklování obsah.",
+      "en": "Not applicable. For a substance that is not administered, cycling has no content."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Rekombinantní bílkoviny se skladují zmrazené a snášejí špatně opakované rozmrazování. U vialky z neregulovaného zdroje ale není známo, co obsahuje, takže se skladovací pokyny nemají k čemu vztahovat.",
+      "en": "Recombinant proteins are stored frozen and tolerate repeated thawing poorly. For a vial from an unregulated source, though, its contents are unknown, so storage instructions have nothing to attach to."
+    },
+    "storageReconstituted": {
+      "cs": "Nevztahuje se, protože ředění k podání zde nemá opodstatnění.",
+      "en": "Not applicable, because reconstitution for administration has no justification here."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Tenhle oddíl je tu jen kvůli úplnosti. Postup ředění se popisuje u látek, u kterých má smysl je podat, a myostatin mezi ně nepatří.",
+      "en": "This section is here only for completeness. Reconstitution procedures are described for substances it makes sense to administer, and myostatin is not one of them."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [],
+    "uncommon": [],
+    "serious": [
+      {
+        "cs": "U lidí nejsou hlášeny, protože se látka nepodává; u zvířat úbytek svalové a tukové hmoty",
+        "en": "None reported in humans, because the substance is not administered; loss of muscle and fat mass in animals"
+      }
+    ],
+    "frequencyDataSource": "none",
+    "onsetTiming": {
+      "cs": "Neznámé. Žádné pozorování u lidí neexistuje.",
+      "en": "Unknown. No human observation exists."
+    },
+    "reversibility": {
+      "cs": "Neznámá. U případné imunitní odpovědi proti vlastnímu myostatinu by ale vratná být nemusela.",
+      "en": "Unknown. In the case of an immune response against the body's own myostatin, it might not be reversible."
+    },
+    "note": {
+      "cs": "Prázdný seznam nežádoucích účinků tady neznamená, že látka žádné nemá. Znamená, že nikdo nesledoval, co dělá, protože ji nikdo lidem nepodává.",
+      "en": "An empty list of adverse effects here does not mean the substance has none. It means nobody has observed what it does, because nobody gives it to people."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Podání člověku, protože pro ně neexistuje žádné odůvodnění",
+        "en": "Administration to a person, because there is no justification for it"
+      }
+    ],
+    "relative": [],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Všichni",
+          "en": "Everyone"
+        },
+        "concern": {
+          "cs": "Doložený účinek myostatinu je potlačení růstu svalu. Kdo si ho kupuje kvůli opaku, kupuje si nedorozumění. A protože není jisté, co je ve vialce skutečně, není jisté ani to, co by podání způsobilo.",
+          "en": "The documented effect of myostatin is suppression of muscle growth. Anyone buying it for the opposite is buying a misunderstanding. And because what is really in the vial is uncertain, so is what administration would cause."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [],
+    "stopSignals": [
+      {
+        "cs": "Jakákoli reakce po podání látky, o jejímž obsahu není nic známo, patří do rukou lékaře",
+        "en": "Any reaction after administering a substance of unknown content belongs in a doctor's hands"
+      }
+    ],
+    "monitoringSuggested": []
+  },
+  "combinations": [
+    {
+      "partnerId": "follistatin-344",
+      "relationship": "avoid",
+      "rationale": {
+        "cs": "Follistatin myostatin váže a tím ho vyřazuje z hry. Podávat obojí současně tedy znamená přidat brzdu a zároveň látku, která ji má odstranit.\n\nVýsledek se nedá odhadnout ani teoreticky, protože nikdo neví, v jakém poměru by se obě látky ve tkáni sešly. Praktický důsledek je jistější: dvě rekombinantní bílkoviny z neregulovaného zdroje znamenají dvojnásobnou pravděpodobnost imunitní reakce.",
+        "en": "Follistatin binds myostatin and thereby takes it out of play. Giving both at once therefore means adding a brake and simultaneously a substance meant to remove it.\n\nThe outcome cannot be predicted even in theory, because nobody knows in what ratio the two would meet in the tissue. The practical consequence is more certain: two recombinant proteins from an unregulated source mean double the chance of an immune reaction."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Dvě rekombinantní bílkoviny z neregulované výroby znamenají dvojnásobnou pravděpodobnost imunitní reakce",
+          "en": "Two recombinant proteins from unregulated production mean double the chance of an immune reaction"
+        },
+        {
+          "cs": "Protichůdné působení, jehož výsledek nelze odhadnout ani teoreticky",
+          "en": "Opposing actions whose net result cannot be estimated even in theory"
+        },
+        {
+          "cs": "Při nežádoucí reakci nelze určit, která látka ji vyvolala",
+          "en": "If an adverse reaction occurs, it cannot be attributed to either substance"
+        }
+      ]
+    },
+    {
+      "partnerId": "ace-031",
+      "relationship": "avoid",
+      "rationale": {
+        "cs": "ACE-031 je past na myostatin: zachytává ho dřív, než se dostane k receptoru. Podávat oboje současně je stejný nesmysl jako v předchozím případě, jen s látkou, jejíž vývoj byl zastaven kvůli krvácení z nosu a rozšířeným cévkám u dětí.\n\nStojí za to si všimnout, co tahle dvojice v nabídkách znamená: prodává se brzda i její blokátor vedle sebe, obojí jako prostředek k růstu svalů.",
+        "en": "ACE-031 is a trap for myostatin: it catches it before it reaches the receptor. Giving both at once is the same nonsense as in the previous case, only with a substance whose development was halted because of nosebleeds and dilated vessels in children.\n\nIt is worth noticing what this pair means in the listings: the brake and its blocker are sold side by side, both as a means to grow muscle."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Rizika, kvůli kterým byl vývoj ACE-031 zastaven, tedy krvácení a rozšířené cévky",
+          "en": "The risks that halted ACE-031 development, namely bleeding and dilated vessels"
+        },
+        {
+          "cs": "Dvě rekombinantní bílkoviny naráz a s nimi vyšší pravděpodobnost imunitní reakce",
+          "en": "Two recombinant proteins at once and with them a higher chance of an immune reaction"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "not_for_human_use",
+    "detail": {
+      "cs": "Není a nikdy nebyl léčivým přípravkem. Rekombinantní myostatin se vyrábí jako laboratorní činidlo a jako takový se prodává pro výzkumné účely.",
+      "en": "It is not and never was a medicinal product. Recombinant myostatin is made as a laboratory reagent and is sold as such for research purposes."
+    },
+    "wadaProhibited": true,
+    "wadaCategory": "S2",
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaný žádný přípravek s touto látkou a ani se o to nikdo nepokusil. Prodej k humánnímu použití je nelegální.\n\nAntidopingová pravidla se týkají hlavně druhé strany věci: zakázané jsou látky ovlivňující myostatin, tedy jeho blokátory. Nabídky, které slibují „obejití myostatinu\", se pohybují právě v tomhle zakázaném poli.",
+      "en": "No product with this substance is registered in Czechia or the European Union, and nobody has attempted it. Selling it for human use is illegal.\n\nAnti-doping rules mainly concern the other side of the matter: substances affecting myostatin, i.e. its blockers, are prohibited. Listings promising to \"bypass myostatin\" operate in exactly that prohibited field."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 76,
+    "glyph": "muscle"
+  },
+  "sources": [
+    {
+      "title": "Regulation of skeletal muscle mass in mice by a new TGF-beta superfamily member",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=McPherron+myostatin+1997",
+      "type": "pubmed"
+    },
+    {
+      "title": "Induction of cachexia in mice by systemically administered myostatin",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Zimmers+myostatin+cachexia+2002",
+      "type": "pubmed"
+    },
+    {
+      "title": "Myostatin mutation associated with gross muscle hypertrophy in a child",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=myostatin+mutation+child+muscle+hypertrophy",
+      "type": "pubmed"
+    },
+    {
+      "title": "Přehled publikací k myostatinu na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=myostatin+GDF-8",
+      "type": "pubmed"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

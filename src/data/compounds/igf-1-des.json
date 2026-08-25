@@ -1,0 +1,624 @@
+{
+  "id": "igf-1-des",
+  "name": "IGF-1 DES",
+  "aliases": [
+    "DES(1-3)IGF-1",
+    "des IGF-1",
+    "IGF-1 des(1-3)"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "growth_factor",
+  "classNote": {
+    "cs": "Zkrácená verze lidského IGF-1. Chybí jí první tři aminokyseliny, což je celý rozdíl proti přírodní molekule.\n\nTa drobná změna má nečekaně velký důsledek. IGF-1 v krvi koluje navázaný na vazebné bílkoviny, které ho drží v neaktivní podobě, dokud není potřeba. Odstraněné tři aminokyseliny jsou právě to místo, kterým se na ně váže. Zkrácená verze se tedy naváže mnohem hůř, zůstane volná a působí silněji, ale krátce.\n\nDruhá upravená verze, IGF-1 LR3, míří opačným směrem: má vydržet dlouho a působit všude. Má vlastní záznam.",
+    "en": "A shortened version of human IGF-1. It lacks the first three amino acids, and that is the whole difference from the natural molecule.\n\nThat small change has an unexpectedly large consequence. IGF-1 circulates in the blood bound to binding proteins that keep it inactive until needed. The three removed amino acids are exactly the site through which it binds them. The shortened version therefore binds them far less well, stays free and acts more strongly, but briefly.\n\nThe other modified version, IGF-1 LR3, aims in the opposite direction: it is meant to last long and act everywhere. It has its own entry."
+  },
+  "sequence": "TLCGAELVDALQFVCGDRGFYFNKPTGYGSSSRRAPQTGIVDECCFRSCDLRRLEMYCAPLKPAKSA",
+  "aminoAcidCount": 67,
+  "molecularWeight": 7371,
+  "categories": [
+    "muscle",
+    "gh_axis"
+  ],
+  "primaryCategory": "muscle",
+  "history": {
+    "discoveredYear": 1986,
+    "discoveredBy": "výzkumníci popisující přirozeně se vyskytující variantu IGF-1",
+    "originalPurpose": {
+      "cs": "Nevznikla jako lék, ale jako nález. Zkrácená forma IGF-1 byla nalezena v hovězím mlezivu a v lidském mozku, tedy jako přirozeně se vyskytující varianta.\n\nVýzkum se pak zaměřil na to, proč je účinnější než běžný IGF-1 v buněčné kultuře. Odpověď byla v nedostatečné vazbě na vazebné bílkoviny. K léčebnému využití nikdy nedošlo; jako lék se vyvíjel jiný IGF-1, ten neupravený.",
+      "en": "It arose not as a medicine but as a finding. The shortened form of IGF-1 was found in bovine colostrum and in human brain, i.e. as a naturally occurring variant.\n\nResearch then focused on why it is more potent than ordinary IGF-1 in cell culture. The answer was its poor binding to the binding proteins. Therapeutic use never followed; the IGF-1 developed as a medicine was the unmodified one."
+    },
+    "milestones": [
+      {
+        "year": 1986,
+        "event": {
+          "cs": "Popsána zkrácená varianta IGF-1 v hovězím mlezivu.",
+          "en": "The shortened variant of IGF-1 is described in bovine colostrum."
+        }
+      },
+      {
+        "year": 1989,
+        "event": {
+          "cs": "V buněčných pokusech se ukazuje, že je několikanásobně účinnější než běžný IGF-1, protože ji nezadržují vazebné bílkoviny.",
+          "en": "Cell experiments show it is several times more potent than ordinary IGF-1, because the binding proteins do not hold it back."
+        }
+      },
+      {
+        "year": 2005,
+        "event": {
+          "cs": "Objevuje se na trhu s látkami pro kulturisty, obvykle s návodem na podání do svalu bezprostředně po tréninku.",
+          "en": "It appears on the bodybuilding substance market, usually with instructions to inject into muscle immediately after training."
+        }
+      },
+      {
+        "year": 2015,
+        "event": {
+          "cs": "Antidopingové organizace zahrnují upravené formy IGF-1 mezi zakázané látky.",
+          "en": "Anti-doping organisations include modified forms of IGF-1 among prohibited substances."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Jako lék se nevyvíjí a nikdy nevyvíjela. Žádná firma o registraci neusilovala a žádná klinická studie neproběhla.\n\nProdává se výhradně na šedém trhu jako prášek pro kulturisty. Je to jedna z látek, u kterých se prodejní argumentace opírá o buněčné pokusy z osmdesátých let.",
+      "en": "It is not and never was developed as a medicine. No company sought registration and no clinical trial was run.\n\nIt is sold exclusively on the grey market as powder for bodybuilders. It is one of those substances whose sales pitch rests on cell experiments from the 1980s."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeHours": 0.4,
+    "halfLifeRange": "přibližně 20 až 30 minut",
+    "halfLifeSource": "estimated",
+    "halfLifeSourceCitation": "Odhad z chování volného IGF-1 v krvi; přímé měření zkrácené formy u lidí publikováno nebylo",
+    "halfLifeNote": {
+      "cs": "Krátký poločas je přímý důsledek toho, čím se tahle molekula liší. Běžný IGF-1 vydrží v krvi hodiny právě proto, že ho vazebné bílkoviny drží jako v zásobníku a pouštějí postupně. Zkrácená forma se na ně naváže špatně, takže zůstane volná a rychle se ztratí.\n\nOdtud plyne komunitní praxe podávat ji přímo do svalu a hned po tréninku. Úvaha je, že stihne zapůsobit místně dřív, než zmizí.\n\nJe to zároveň důvod, proč se nedá poznat, jestli vialka obsahovala účinnou látku. Nepřítomnost efektu vypadá stejně jako správně fungující molekula, která se rozpadla dřív, než něco udělala.",
+      "en": "The short half-life is a direct consequence of what makes this molecule different. Ordinary IGF-1 lasts hours in the blood precisely because the binding proteins hold it as in a reservoir and release it gradually. The shortened form binds them poorly, so it stays free and is quickly lost.\n\nHence the community practice of injecting it directly into muscle right after training. The reasoning is that it manages to act locally before disappearing.\n\nIt is also why there is no way to tell whether a vial contained active substance. The absence of an effect looks exactly like a properly working molecule that degraded before doing anything."
+    },
+    "routeSpecific": [
+      {
+        "route": "intramuscular",
+        "halfLifeHours": 0.4
+      },
+      {
+        "route": "subcutaneous",
+        "halfLifeHours": 0.4
+      }
+    ],
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje. Jde o bílkovinu, která se v trávicím traktu rozloží.",
+      "en": "It does not work by mouth. It is a protein and is broken down in the digestive tract."
+    },
+    "metabolism": {
+      "cs": "Rozkládá se peptidázami v krvi a ve tkáních. Bez ochrany vazebných bílkovin je odbourávání rychlé.",
+      "en": "Broken down by peptidases in the blood and tissues. Without the protection of the binding proteins, clearance is fast."
+    }
+  },
+  "evidence": {
+    "grade": "E",
+    "summary": {
+      "cs": "Humánní studie podávání téhle látky neexistuje. Ani jedna.\n\nCo existuje, je poctivý a zajímavý buněčný výzkum ze osmdesátých a devadesátých let. Ukázal, že zkrácená forma IGF-1 je v buněčné kultuře několikanásobně účinnější než běžná, a vysvětlil proč. To je dobrá věda a nikdo ji nezpochybňuje.\n\nProblém je v tom, co se z ní vyvozuje. „Několikanásobně účinnější v buněčné kultuře\" znamená, že v misce s buňkami vyvolá stejnou reakci menší množství. Neznamená to, že injekce do svalu člověka přidá svalovou hmotu, ani že to vyzkoušel někdo, kdo to měřil.\n\nZ užitečné informace o vazebných bílkovinách se v nabídkách stalo tvrzení o lokálním růstu svalu. Mezi tím dvojím leží třicet let, ve kterých se nikdo neobtěžoval ověřit ten druhý konec.",
+      "en": "No human study of administering this substance exists. Not one.\n\nWhat exists is honest and interesting cell research from the 1980s and 1990s. It showed that the shortened form of IGF-1 is several times more potent in cell culture than the ordinary one, and explained why. That is good science and nobody disputes it.\n\nThe problem is what is inferred from it. \"Several times more potent in cell culture\" means that in a dish of cells a smaller amount produces the same reaction. It does not mean that injecting it into a person's muscle adds muscle mass, nor that anyone who measured has tried it.\n\nA useful piece of information about binding proteins has become, in the listings, a claim about local muscle growth. Between the two lie thirty years in which nobody bothered to verify the second end."
+    },
+    "humanTrialCount": 0,
+    "findings": [
+      {
+        "claim": {
+          "cs": "V buněčné kultuře je zkrácená forma IGF-1 několikanásobně účinnější než běžný IGF-1, protože se špatně váže na vazebné bílkoviny.",
+          "en": "In cell culture the shortened form of IGF-1 is several times more potent than ordinary IGF-1, because it binds the binding proteins poorly."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "positive",
+        "citation": "Buněčné studie porovnávající DES(1-3)IGF-1 a IGF-1."
+      },
+      {
+        "claim": {
+          "cs": "Zkrácená forma IGF-1 se přirozeně vyskytuje v hovězím mlezivu a v lidské mozkové tkáni.",
+          "en": "The shortened form of IGF-1 occurs naturally in bovine colostrum and in human brain tissue."
+        },
+        "species": "other",
+        "studyType": "in_vitro",
+        "outcome": "positive",
+        "citation": "Původní práce popisující variantu IGF-1 bez prvních tří aminokyselin."
+      },
+      {
+        "claim": {
+          "cs": "U hlodavců podávání IGF-1 zvyšovalo hmotnost svalů, ale šlo o systémové podání běžné formy, ne o lokální podání zkrácené verze.",
+          "en": "In rodents, IGF-1 administration increased muscle mass, but that was systemic administration of the ordinary form, not local administration of the shortened version."
+        },
+        "species": "rat",
+        "studyType": "animal",
+        "outcome": "mixed",
+        "citation": "Zvířecí studie se systémovým podáním IGF-1."
+      }
+    ],
+    "replicationStatus": "not_replicated"
+  },
+  "risk": {
+    "tier": "R4",
+    "reasons": [
+      {
+        "cs": "Žádná humánní data. Ani jedna studie, tedy žádná informace o bezpečné dávce ani o následcích opakovaného podávání.",
+        "en": "No human data. Not a single study, therefore no information on a safe dose or on the consequences of repeated administration."
+      },
+      {
+        "cs": "IGF-1 podporuje množení a přežívání buněk. To je jeho podstata a zároveň hlavní obava: buňky, které by růst neměly, dostanou stejný signál jako ty ostatní.",
+        "en": "IGF-1 promotes cell multiplication and survival. That is its essence and also the main concern: cells that should not grow receive the same signal as the rest."
+      },
+      {
+        "cs": "IGF-1 snižuje hladinu cukru v krvi, protože působí i na inzulinový receptor. U volné formy, kterou nezadržují vazebné bílkoviny, je tenhle účinek výraznější a rychlejší.",
+        "en": "IGF-1 lowers blood sugar, because it also acts on the insulin receptor. With the free form, unrestrained by binding proteins, that effect is stronger and faster."
+      },
+      {
+        "cs": "Podává se do svalu na základě úvahy, ne měření, prostředkem z neregulovaného zdroje s neověřenou totožností a čistotou.",
+        "en": "It is injected into muscle on the basis of reasoning, not measurement, with material from an unregulated source of unverified identity and purity."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Pokles hladiny cukru s třesem, pocením a zmateností",
+        "en": "A fall in blood sugar with trembling, sweating and confusion"
+      },
+      {
+        "cs": "Zánět a zatvrdnutí v místě opakovaných vpichů do svalu",
+        "en": "Inflammation and induration at sites of repeated intramuscular injection"
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Růstový signál nerozlišuje mezi zdravou a nemocnou buňkou. U člověka s nepoznaným nádorem je to obava, kterou nelze vyloučit a která se u této skupiny látek uvádí jako hlavní.",
+        "en": "The growth signal does not distinguish a healthy cell from a diseased one. In someone with an undetected tumour that is a concern which cannot be ruled out and is cited as the main one for this class."
+      },
+      {
+        "cs": "Právě to, čím se tahle verze chlubí, tedy nedostatečná vazba na vazebné bílkoviny, znamená, že chybí přirozená pojistka. Vazebné bílkoviny nejsou překážka, ale regulace: drží hormon v zásobě a pouštějí ho, když je potřeba. Molekula, která se jim vyhne, působí bez ní.",
+        "en": "The very thing this version boasts of, poor binding to the binding proteins, means the natural safeguard is missing. The binding proteins are not an obstacle but a regulator: they keep the hormone in reserve and release it when needed. A molecule that evades them acts without it."
+      },
+      {
+        "cs": "Opakované podávání bílkoviny z neregulované výroby může vyvolat tvorbu protilátek. U molekuly odvozené od tělu vlastní bílkoviny to nese riziko, že zasáhnou i vlastní verzi.",
+        "en": "Repeated administration of a protein from unregulated production can provoke antibody formation. With a molecule derived from a protein native to the body, that risks them hitting the body's own version too."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "IGF-1 je hlavní vykonavatel účinku růstového hormonu. Váže se na vlastní receptor a spouští signál, který v buňce podporuje tvorbu bílkovin, dělení a přežívání.\n\nV krvi ale nekoluje volně. Drží ho vazebné bílkoviny, které fungují jako zásobník s regulací: hormon je uložený, chráněný před rozkladem a uvolňuje se tam a tehdy, kde je potřeba. Volného IGF-1 je v krvi jen zlomek.\n\nZkrácená verze má odstraněné právě to místo, kterým se na zásobník váže. Zůstane tedy volná. V buněčné kultuře je proto několikanásobně účinnější: buňky dostanou celou dávku najednou, bez zdržení.\n\nA tady je celý spor. Prodejce z toho vyvozuje větší účinek. Druhé čtení téhož faktu ale zní: molekula obchází regulaci, která existuje z nějakého důvodu, a přitom se během desítek minut ztratí. Které z těch dvou čtení platí u člověka, nikdo neověřil.",
+    "en": "IGF-1 is the main executor of growth hormone's effect. It binds its own receptor and triggers a signal that promotes protein synthesis, division and survival in the cell.\n\nBut it does not circulate freely in the blood. Binding proteins hold it, functioning as a regulated reservoir: the hormone is stored, protected from degradation and released where and when it is needed. Only a fraction of blood IGF-1 is free.\n\nThe shortened version has precisely the site removed by which it binds that reservoir. It therefore stays free. In cell culture it is consequently several times more potent: the cells get the whole dose at once, with no delay.\n\nAnd here is the whole dispute. A seller infers a greater effect from this. The other reading of the same fact runs: the molecule bypasses a regulation that exists for a reason, and disappears within tens of minutes anyway. Which of those two readings holds in a human, nobody has verified."
+  },
+  "mechanismSimple": {
+    "cs": "Je to IGF-1 zbavený místa, kterým se v krvi váže na svůj přenašeč. Zůstane proto volný a v buněčné kultuře působí silněji, ale v těle se rychle ztratí. Zároveň tím obchází regulaci, která hormon normálně drží na uzdě.",
+    "en": "It is IGF-1 stripped of the site by which it binds its carrier in the blood. It therefore stays free and acts more strongly in cell culture, but disappears quickly in the body. It also bypasses the regulation that normally keeps the hormone in check."
+  },
+  "claimedUses": [
+    {
+      "cs": "Lokální růst svalu po tréninku",
+      "en": "Local muscle growth after training"
+    },
+    {
+      "cs": "Zvětšení konkrétní svalové partie",
+      "en": "Enlargement of a specific muscle group"
+    },
+    {
+      "cs": "Zvýšení počtu svalových buněk",
+      "en": "Increasing the number of muscle cells"
+    },
+    {
+      "cs": "Rychlejší regenerace",
+      "en": "Faster recovery"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Silnější působení na buňky v kultuře než u běžného IGF-1",
+      "en": "Stronger action on cells in culture than ordinary IGF-1"
+    },
+    {
+      "cs": "Snížení hladiny cukru v krvi, sdílené celou skupinou IGF-1",
+      "en": "A fall in blood sugar, shared by the whole IGF-1 class"
+    },
+    {
+      "cs": "U lidí nic doloženého",
+      "en": "Nothing documented in humans"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Je desetkrát silnější než běžný IGF-1.",
+        "en": "It is ten times more potent than ordinary IGF-1."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Číslo pochází z buněčných pokusů a v tomhle kontextu je pravdivé: v misce s buňkami vyvolá stejnou odpověď mnohem menší množství.\n\nCo se při přenosu do nabídek ztratilo, je význam toho slova. Silnější tam znamená, že buňky dostanou dávku bez zdržení, ne že výsledek bude desetkrát větší. A hlavně: v misce s buňkami nejsou vazebné bílkoviny, ledviny, játra ani peptidázy.\n\nDruhá polovina věty se navíc neuvádí vůbec: běžný IGF-1 vydrží v těle hodiny, tahle verze desítky minut. Silnější a kratší je jiná bilance než jen silnější.",
+        "en": "The figure comes from cell experiments and in that context it is true: in a dish of cells a much smaller amount produces the same response.\n\nWhat was lost in translation to the listings is the meaning of the word. Potent there means the cells get the dose without delay, not that the result will be tenfold. And above all: a dish of cells has no binding proteins, kidneys, liver or peptidases.\n\nThe second half of the sentence is also never quoted: ordinary IGF-1 lasts hours in the body, this version tens of minutes. Stronger and shorter is a different balance from simply stronger."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Působí jen místně, takže je bezpečnější než IGF-1 LR3.",
+        "en": "It acts only locally, so it is safer than IGF-1 LR3."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Kratší doba působení skutečně znamená, že se molekula rozšíří po těle méně než verze navržená na dlouhé přežívání. V tomhle je úvaha rozumná.\n\nJenže „méně systémový\" není totéž co „místní\". Sval je prokrvená tkáň a část podané látky odejde do oběhu bez ohledu na to, kam se píchla. Kolik jí odejde, u člověka nikdo neměřil.\n\nA hlavně: menší riziko není totéž co malé riziko. Obě verze působí na tentýž receptor a nesou tutéž základní obavu z podpory růstu buněk. Porovnávat dvě látky bez humánních dat a určit, která je bezpečnější, není možné.",
+        "en": "A shorter duration does mean the molecule spreads through the body less than a version designed for long persistence. In that respect the reasoning is sound.\n\nBut \"less systemic\" is not the same as \"local\". Muscle is perfused tissue and some of the administered substance leaves into the circulation regardless of where it was injected. How much leaves, nobody has measured in a human.\n\nAnd above all: a smaller risk is not the same as a small risk. Both versions act on the same receptor and carry the same fundamental concern about promoting cell growth. Comparing two substances with no human data and declaring which is safer is not possible."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Zvyšuje počet svalových buněk, takže přírůstek zůstane natrvalo.",
+        "en": "It increases the number of muscle cells, so the gain is permanent."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Tvrzení o trvalém přírůstku je nejlákavější část prodejní argumentace a zároveň ta nejméně podložená.\n\nIGF-1 skutečně podporuje množení svalových kmenových buněk, což je v buněčné kultuře doloženo. Cesta od téhle skutečnosti k trvale většímu svalu u člověka ale vede přes několik kroků, z nichž ani jeden nebyl u téhle látky ověřen.\n\nA i kdyby fungovaly všechny, platilo by pořád, co se ví o svalu obecně: sval, který se přestane používat, ubývá bez ohledu na to, jak vznikl.",
+        "en": "The claim of a permanent gain is the most enticing part of the sales pitch and equally the least supported.\n\nIGF-1 does promote the multiplication of muscle stem cells, which is documented in cell culture. The road from that fact to a permanently larger muscle in a human runs through several steps, none of which has been verified for this substance.\n\nAnd even if all of them worked, what is known about muscle generally would still hold: a muscle that stops being used shrinks, regardless of how it came about."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "community_practice",
+    "route": [
+      "intramuscular",
+      "subcutaneous"
+    ],
+    "unit": "mcg",
+    "startingDose": "v komunitní praxi 50 až 100 mcg do namáhaného svalu",
+    "maintenanceDose": "v komunitní praxi 100 mcg v tréninkové dny",
+    "maxReported": "150 mcg v jednom podání, bez jakéhokoli podkladu",
+    "frequency": "v komunitní praxi po tréninku, obvykle čtyřikrát až pětkrát týdně",
+    "timing": {
+      "cs": "V komunitní praxi bezprostředně po tréninku a spolu s jídlem obsahujícím sacharidy, protože látka snižuje hladinu cukru. Časování vychází z úvahy, ne z měření.",
+      "en": "In community practice immediately after training and together with a carbohydrate-containing meal, because the substance lowers blood sugar. The timing derives from reasoning, not measurement."
+    },
+    "notes": {
+      "cs": "Tahle čísla nejsou dávkování. Jsou to údaje z fór a z nabídek, uvedené proto, aby bylo vidět, co lidé dělají.\n\nŽádné z nich nevychází z měření u člověka a přepočítat je z čeho jiného nelze, protože zvířecí studie s lokálním podáním téhle verze neexistuje.\n\nTři věci, které v nabídkách nebývají. Za prvé: látka snižuje hladinu cukru, a to rychleji než běžný IGF-1, protože ji nezadržují vazebné bílkoviny. Kdo si ji píchne nalačno nebo před delší pauzou v jídle, si vytvoří přesně tu situaci, ve které pokles cukru nemá co vyrovnat.\n\nZa druhé: podání do svalu je hlubší vpich, než na jaký stačí inzulinová stříkačka, a nese vlastní riziko zásahu cévy.\n\nZa třetí: u molekuly s poločasem desítek minut nelze poznat, jestli byla vialka účinná. Chybějící výsledek vypadá stejně jako správná látka, která se rozpadla dřív, než něco udělala.",
+      "en": "These figures are not dosing. They are numbers from forums and listings, given so it is visible what people do.\n\nNone of them comes from human measurement, and there is nothing else to convert from, because no animal study of local administration of this version exists.\n\nThree things the listings usually omit. First: the substance lowers blood sugar, and faster than ordinary IGF-1, because the binding proteins do not restrain it. Injecting it on an empty stomach or before a long gap without food creates exactly the situation in which a falling sugar has nothing to counter it.\n\nSecond: an intramuscular injection is a deeper stick than an insulin syringe manages, and carries its own risk of hitting a vessel.\n\nThird: with a molecule whose half-life is tens of minutes there is no way to tell whether the vial was active. A missing result looks exactly like the right substance degrading before it did anything."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "v komunitní praxi kúry čtyř týdnů",
+    "notes": {
+      "cs": "Cyklování vychází z analogie s jinými látkami. U molekuly, která se rozkládá během desítek minut, nemá úvaha o hromadění oporu, takže není zřejmé, čemu by pauza měla předcházet.\n\nCo pauza smysluplně řeší, je opakované píchání do stejného svalu a s ním spojené jizvení.",
+      "en": "Cycling derives from analogy with other substances. For a molecule degrading within tens of minutes, the idea of accumulation has no support, so it is unclear what a break would be preventing.\n\nWhat a break does sensibly address is repeated injecting into the same muscle and the scarring that comes with it."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      1
+    ],
+    "diluent": "bakteriostatická voda; u této skupiny látek se v komunitní praxi objevuje i slabý roztok kyseliny octové",
+    "storageLyophilized": {
+      "cs": "Prášek v mrazáku, chráněný před světlem. Rekombinantní bílkoviny snášejí opakované rozmrazování špatně.",
+      "en": "Powder in the freezer, protected from light. Recombinant proteins tolerate repeated thawing poorly."
+    },
+    "storageReconstituted": {
+      "cs": "Po naředění v chladničce a krátkodobě. Publikovaná data o stabilitě naředěného roztoku u téhle látky neexistují; čísla z fór jsou přenesená odjinud.",
+      "en": "Refrigerated after reconstitution and only briefly. No published stability data for the reconstituted solution of this substance exist; the figures on forums are carried over from elsewhere."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Postup je stejný jako u ostatních peptidů: voda po stěně vialky, převalovat mezi prsty, netřepat.\n\nPříklad převodu: vialka 1 mg naředěná 1 ml bakteriostatické vody dá koncentraci 1 mg/ml, tedy 1 000 mcg/ml. Jeden dílek inzulinové stříkačky U-100 je pak 10 mcg a dávka 50 mcg odpovídá 5 dílkům.\n\nPět dílků je málo a chyba o jeden dílek je tu chyba o dvacet procent. U látky, která snižuje hladinu cukru, to není zanedbatelné. Naředit větším objemem znamená víc dílků na stejnou dávku a menší dopad nepřesnosti.\n\nPoznámka ke kyselině octové: v komunitní praxi se u této skupiny látek objevuje ředění slabým octovým roztokem s odůvodněním lepší rozpustnosti. Kyselý roztok ale v místě vpichu pálí a dráždí tkáň, což se opakovanými vpichy sčítá.",
+      "en": "The procedure is the same as for other peptides: water down the vial wall, roll between the fingers, no shaking.\n\nA worked conversion: a 1 mg vial reconstituted with 1 ml of bacteriostatic water gives 1 mg/ml, i.e. 1,000 mcg/ml. One mark on a U-100 insulin syringe is then 10 mcg, and a 50 mcg dose is 5 marks.\n\nFive marks is few, and being one mark out is a twenty percent error. For a substance that lowers blood sugar, that is not negligible. Reconstituting with a larger volume means more marks for the same dose and a smaller impact from imprecision.\n\nA note on acetic acid: in community practice this class is sometimes reconstituted with a weak acetic solution, justified by better solubility. An acidic solution stings and irritates the tissue at the injection site, which adds up with repeated injections."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [
+      {
+        "cs": "Pokles hladiny cukru s hladem, třesem a pocením",
+        "en": "A fall in blood sugar with hunger, trembling and sweating"
+      },
+      {
+        "cs": "Bolest a pálení v místě vpichu",
+        "en": "Pain and burning at the injection site"
+      },
+      {
+        "cs": "Otok a zatvrdnutí ve svalu",
+        "en": "Swelling and induration in the muscle"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Bolest hlavy a únava",
+        "en": "Headache and fatigue"
+      },
+      {
+        "cs": "Zadržování vody",
+        "en": "Water retention"
+      },
+      {
+        "cs": "Bolest kloubů",
+        "en": "Joint pain"
+      }
+    ],
+    "serious": [
+      {
+        "cs": "Těžký pokles hladiny cukru s poruchou vědomí",
+        "en": "Severe fall in blood sugar with impaired consciousness"
+      },
+      {
+        "cs": "Infekce ve svalu po vpichu nesterilní technikou",
+        "en": "Muscle infection after injection with non-sterile technique"
+      },
+      {
+        "cs": "Krvácení do svalu při zásahu cévy",
+        "en": "Bleeding into the muscle if a vessel is hit"
+      }
+    ],
+    "frequencyDataSource": "anecdotal",
+    "onsetTiming": {
+      "cs": "Pokles hladiny cukru přichází během desítek minut po podání a je nejvýraznější u někoho, kdo mezitím nejedl. Potíže v místě vpichu jsou okamžité.",
+      "en": "The fall in blood sugar comes within tens of minutes of the dose and is most marked in someone who has not eaten since. Injection site problems are immediate."
+    },
+    "reversibility": {
+      "cs": "Pokles cukru se upraví po snědení sacharidů. Podráždění v místě vpichu odezní během dnů. O dlouhodobých následcích se nedá říct nic, protože se nesledovaly.",
+      "en": "The blood sugar dip corrects after eating carbohydrate. Injection site irritation resolves within days. About long-term consequences nothing can be said, because they have not been monitored."
+    },
+    "note": {
+      "cs": "Všechno v tomhle seznamu pochází z hlášení uživatelů, ne ze studií. Krátký seznam neznamená bezpečnou látku, znamená nesledovanou látku.",
+      "en": "Everything in this list comes from user reports, not studies. A short list does not mean a safe substance, it means an unmonitored one."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Probíhající nebo prodělané nádorové onemocnění",
+        "en": "Current or past cancer"
+      },
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Dětský a dospívající věk",
+        "en": "Childhood and adolescence"
+      },
+      {
+        "cs": "Diabetická retinopatie",
+        "en": "Diabetic retinopathy"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Nevyšetřený útvar kdekoli v těle",
+        "en": "Any uninvestigated lump anywhere in the body"
+      },
+      {
+        "cs": "Cukrovka nebo léčba ovlivňující hladinu cukru",
+        "en": "Diabetes or treatment affecting blood sugar"
+      },
+      {
+        "cs": "Poruchy srážlivosti nebo léčba proti srážení krve",
+        "en": "Clotting disorders or anticoagulant treatment"
+      },
+      {
+        "cs": "Nádorové onemocnění v rodinné anamnéze",
+        "en": "A family history of cancer"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Lidé s nádorovým onemocněním v anamnéze",
+          "en": "People with a history of cancer"
+        },
+        "concern": {
+          "cs": "IGF-1 podporuje množení a přežívání buněk. U verze, kterou nezadržují vazebné bílkoviny, je tenhle signál silnější a chybí u něj přirozená regulace.",
+          "en": "IGF-1 promotes cell multiplication and survival. With a version unrestrained by the binding proteins, that signal is stronger and lacks its natural regulation."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé s cukrovkou nebo užívající inzulin",
+          "en": "People with diabetes or taking insulin"
+        },
+        "concern": {
+          "cs": "Látka působí i na inzulinový receptor a hladinu cukru snižuje. U někoho, kdo si zároveň píchá inzulin, se účinky sčítají a výsledek nelze odhadnout.",
+          "en": "The substance also acts on the insulin receptor and lowers blood sugar. In someone also injecting insulin the effects add up and the result cannot be predicted."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Mladiství",
+          "en": "Adolescents"
+        },
+        "concern": {
+          "cs": "Zásah do růstových signálů v období, kdy tělo ještě roste, nebyl u téhle látky zkoumán vůbec.",
+          "en": "Interfering with growth signals while the body is still growing has not been studied at all for this substance."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Sportovci v soutěžích s dopingovou kontrolou",
+          "en": "Athletes in competition subject to doping control"
+        },
+        "concern": {
+          "cs": "Upravené formy IGF-1 jsou na seznamu zakázaných látek. Pozitivní nález znamená sankci bez ohledu na to, jestli látka měla účinek.",
+          "en": "Modified forms of IGF-1 are on the prohibited list. A positive finding means a sanction regardless of whether the substance had any effect."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Inzulin",
+        "description": {
+          "cs": "Obojí snižuje hladinu cukru a působí na příbuzné receptory. Souběh znamená vysoké riziko hypoglykemie, přičemž nástup u téhle verze IGF-1 je rychlý.",
+          "en": "Both lower blood sugar and act on related receptors. Together they mean a high risk of hypoglycaemia, and the onset with this version of IGF-1 is fast."
+        },
+        "severity": "high",
+        "evidenceBasis": "theoretical"
+      },
+      {
+        "with": "Růstový hormon a jeho stimulátory",
+        "description": {
+          "cs": "Růstový hormon zvyšuje tvorbu vlastního IGF-1. Souběh znamená silnější celkový růstový signál, o jehož důsledcích u téhle látky nic nevíme.",
+          "en": "Growth hormone increases the body's own IGF-1 production. Together they mean a stronger overall growth signal, whose consequences for this substance are unknown."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "theoretical"
+      },
+      {
+        "with": "Antidiabetika",
+        "description": {
+          "cs": "Účinky na hladinu cukru se sčítají a mohou vést k jejímu prudkému poklesu.",
+          "en": "The effects on blood sugar add up and can lead to a sharp fall."
+        },
+        "severity": "high",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Příznaky nízkého cukru: třes, pocení, zmatenost, prudký hlad",
+        "en": "Signs of low blood sugar: trembling, sweating, confusion, sudden hunger"
+      },
+      {
+        "cs": "Narůstající bolest, zarudnutí a teplo ve svalu po vpichu",
+        "en": "Increasing pain, redness and warmth in the muscle after injection"
+      },
+      {
+        "cs": "Jakýkoli nový útvar kdekoli v těle",
+        "en": "Any new lump anywhere in the body"
+      },
+      {
+        "cs": "Zhoršení vidění",
+        "en": "Worsening vision"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Hladina cukru, zejména v prvních hodinách po podání",
+        "en": "Blood sugar, especially in the first hours after a dose"
+      },
+      {
+        "cs": "Místa vpichů a jejich hojení",
+        "en": "Injection sites and their healing"
+      },
+      {
+        "cs": "Jakékoli nové útvary, u látky působící na růst buněk",
+        "en": "Any new lumps, given a substance acting on cell growth"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "igf-1-lr3",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Jde o dvě upravené verze téže molekuly, které působí na tentýž receptor. Podávat obě znamená dodat stejný signál dvakrát, jen s jinou dobou trvání.\n\nV komunitní praxi se to odůvodňuje tím, že jedna zapůsobí hned a druhá drží účinek dál. Sečte se tím ale hlavně to, co obě sdílejí: pokles hladiny cukru a podpora růstu buněk bez jakéhokoli sledování.",
+        "en": "These are two modified versions of the same molecule acting on the same receptor. Giving both means delivering the same signal twice, only with different durations.\n\nIn community practice this is justified by saying one acts at once while the other sustains the effect. What mainly adds up, though, is what they share: a fall in blood sugar and promotion of cell growth with no monitoring whatsoever."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Sečtený pokles hladiny cukru s rychlým i pozdním nástupem",
+          "en": "Additive falls in blood sugar, with both a fast and a delayed onset"
+        },
+        {
+          "cs": "Silnější a delší růstový signál bez jakéhokoli sledování",
+          "en": "A stronger and longer growth signal with no monitoring whatsoever"
+        },
+        {
+          "cs": "Při nežádoucí reakci nelze určit, která látka ji vyvolala",
+          "en": "If an adverse reaction occurs, it cannot be attributed to either substance"
+        }
+      ]
+    },
+    {
+      "partnerId": "hgh",
+      "relationship": "avoid",
+      "rationale": {
+        "cs": "Růstový hormon zvyšuje tvorbu vlastního IGF-1 v játrech. Přidat k tomu injekci upraveného IGF-1 znamená zvýšit tentýž signál ze dvou stran naráz.\n\nRozdíl proti přirozenému stavu je zásadní. Když IGF-1 stoupá po růstovém hormonu, roste současně i množství vazebných bílkovin, které ho drží na uzdě. Podaná zkrácená verze tuhle regulaci obchází, takže se přidává právě ta část, kterou tělo neumí zpomalit.",
+        "en": "Growth hormone increases the liver's production of the body's own IGF-1. Adding an injection of modified IGF-1 raises the same signal from two directions at once.\n\nThe difference from the natural state is fundamental. When IGF-1 rises after growth hormone, the amount of binding protein that keeps it in check rises with it. An injected shortened version bypasses that regulation, so what is added is exactly the part the body cannot slow down."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Silný růstový signál bez přirozené protiváhy vazebných bílkovin",
+          "en": "A strong growth signal without the natural counterweight of the binding proteins"
+        },
+        {
+          "cs": "Protichůdné působení na hladinu cukru, jehož výsledek nelze odhadnout",
+          "en": "Opposing effects on blood sugar whose net result cannot be estimated"
+        },
+        {
+          "cs": "Sečtené zadržování vody a bolesti kloubů",
+          "en": "Additive water retention and joint pain"
+        }
+      ]
+    },
+    {
+      "partnerId": "mgf",
+      "relationship": "community_practice",
+      "rationale": {
+        "cs": "Obě látky se podávají do svalu po tréninku a obě vycházejí z rodiny IGF-1. Odůvodnění zní, že každá zasahuje jiný krok obnovy svalu.\n\nAni u jedné z nich ale neexistuje humánní studie. Kombinace dvou nedoložených látek nedává doložený výsledek, jen zdvojnásobuje počet neznámých a počet vpichů.",
+        "en": "Both are injected into muscle after training and both come from the IGF-1 family. The rationale is that each targets a different step of muscle rebuilding.\n\nNeither, though, has a human study. Combining two undocumented substances does not produce a documented result, it only doubles the number of unknowns and the number of injections."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Dvě látky bez humánních dat naráz, takže se nedá určit původ případné reakce",
+          "en": "Two substances without human data at once, so any reaction cannot be attributed"
+        },
+        {
+          "cs": "Vyšší počet hlubokých vpichů do stejného svalu",
+          "en": "More deep injections into the same muscle"
+        },
+        {
+          "cs": "Sečtené působení na dráhu IGF-1 bez jakéhokoli sledování",
+          "en": "Additive action on the IGF-1 pathway with no monitoring whatsoever"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "not_for_human_use",
+    "detail": {
+      "cs": "Není léčivým přípravkem nikde na světě. Prodává se jako chemikálie pro výzkumné účely.",
+      "en": "It is a medicinal product nowhere in the world. It is sold as a chemical for research purposes."
+    },
+    "wadaProhibited": true,
+    "wadaCategory": "S2",
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaný a prodej k humánnímu použití je nelegální. Nabídky to obcházejí označením „pouze pro výzkumné účely\".\n\nPro sportovce platí, že upravené formy IGF-1 jsou zakázané. Pozitivní nález znamená sankci bez ohledu na to, jestli látka fungovala.",
+      "en": "It is not registered in Czechia or the European Union and selling it for human use is illegal. Listings dodge this with a \"research use only\" label.\n\nFor athletes, modified forms of IGF-1 are prohibited. A positive finding means a sanction regardless of whether the substance worked."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 249,
+    "glyph": "muscle"
+  },
+  "sources": [
+    {
+      "title": "DES(1-3)IGF-1 and reduced binding to IGF binding proteins",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=des(1-3)IGF-1+binding+protein",
+      "type": "pubmed"
+    },
+    {
+      "title": "Naturally occurring truncated IGF-1 in colostrum and brain tissue",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=truncated+IGF-1+colostrum+brain",
+      "type": "pubmed"
+    },
+    {
+      "title": "Seznam zakázaných látek WADA, kategorie růstových faktorů",
+      "url": "https://www.wada-ama.org/en/prohibited-list",
+      "type": "regulatory"
+    },
+    {
+      "title": "Přehled publikací k IGF-1 DES na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=des+IGF-1",
+      "type": "pubmed"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}
