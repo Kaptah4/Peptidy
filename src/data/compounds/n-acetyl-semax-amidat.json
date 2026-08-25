@@ -1,0 +1,425 @@
+{
+  "id": "n-acetyl-semax-amidat",
+  "name": "N-acetyl semax amidát",
+  "aliases": [
+    "NA-Semax-amidate",
+    "N-acetyl semax amide",
+    "acetylovaný semax"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "synthetic_peptide_analog",
+  "classNote": {
+    "cs": "Semax se dvěma chemickými úpravami na koncích řetězce. Na začátku je navázaná acetylová skupina, na konci amidová.\n\nObě úpravy mají stejný účel: ubránit peptid před enzymy, které ho ukusují právě od konců. Molekula díky tomu vydrží déle a v pokusech na buňkách působí silněji.\n\nJe to ale jiná látka než semax. Registrovaný ruský přípravek obsahuje neupravený semax a všechna data, která se k semaxu vztahují, se vztahují k němu, ne k téhle molekule.",
+    "en": "Semax with two chemical modifications at the ends of the chain. An acetyl group is attached at the start and an amide group at the end.\n\nBoth modifications serve the same purpose: to protect the peptide from the enzymes that nibble it precisely from its ends. The molecule therefore lasts longer and acts more strongly in cell experiments.\n\nBut it is a different substance from semax. The registered Russian product contains unmodified semax, and all the data relating to semax relate to that, not to this molecule."
+  },
+  "categories": [
+    "nootropic"
+  ],
+  "primaryCategory": "nootropic",
+  "history": {
+    "discoveredYear": 2010,
+    "originalPurpose": {
+      "cs": "Nevznikl jako lék, ale jako pokus vylepšit stávající molekulu. Semax se v Rusku používá od devadesátých let jako nosní roztok a jeho slabinou je krátké působení: v těle vydrží jednotky minut.\n\nAcetylace a amidace koncových skupin je běžný chemický postup, kterým se peptidy stabilizují. Myšlenka byla jednoduchá: udělat totéž, co dělá semax, ale déle.",
+      "en": "It did not arise as a drug but as an attempt to improve an existing molecule. Semax has been used in Russia since the 1990s as a nasal solution, and its weakness is short action: it lasts only minutes in the body.\n\nAcetylating and amidating the terminal groups is a common chemical way of stabilising peptides. The idea was simple: do what semax does, but for longer."
+    },
+    "milestones": [
+      {
+        "year": 1982,
+        "event": {
+          "cs": "V Sovětském svazu vzniká semax jako fragment hormonu ACTH zbavený hormonálního působení. Později se registruje jako nosní roztok.",
+          "en": "Semax is created in the Soviet Union as a fragment of the hormone ACTH stripped of hormonal action. It is later registered as a nasal solution."
+        }
+      },
+      {
+        "year": 2010,
+        "event": {
+          "cs": "Na trhu výzkumných chemikálií se objevují upravené verze semaxu a selanku s acetylovou a amidovou skupinou. Vznikly mimo klinický vývoj, jako produkt dodavatelů peptidů.",
+          "en": "Modified versions of semax and selank with acetyl and amide groups appear on the research chemical market. They arose outside clinical development, as products of peptide suppliers."
+        }
+      },
+      {
+        "year": 2015,
+        "event": {
+          "cs": "Upravené verze se stávají v komunitě oblíbenější než původní molekuly, protože se prodávají jako silnější a déle působící. Klinické studie k nim ale nevznikly žádné.",
+          "en": "The modified versions become more popular in the community than the originals, because they are sold as stronger and longer-acting. No clinical studies of them were ever produced."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Nikdy nebyl v klinickém vývoji a v žádné zemi není registrovaný. Vznikl a existuje výhradně na trhu výzkumných chemikálií.\n\nTo je podstatný rozdíl proti semaxu, který v Rusku a v několika dalších zemích registraci má. V nabídkách se ale obojí popisuje společně, jako by šlo o dvě balení téže věci.",
+      "en": "It has never been in clinical development and is registered in no country. It arose and exists solely on the research chemical market.\n\nThat is an important difference from semax, which is registered in Russia and a few other countries. In listings, however, the two are described together, as if they were two packagings of the same thing."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeRange": "delší než u semaxu, u člověka neměřeno",
+    "halfLifeSource": "estimated",
+    "halfLifeNote": {
+      "cs": "Publikovaná farmakokinetická studie u člověka neexistuje. Co se dá říct, vychází z chemie, ne z měření.\n\nSemax se v krvi rozkládá během minut, protože ho peptidázy ukusují od obou konců řetězce. Acetylová a amidová skupina tyhle konce chrání, takže rozklad je pomalejší. O kolik, u téhle molekuly nikdo nezměřil.\n\nZajímavé je, že u semaxu samotného krátký poločas účinku nevadí. Předpokládá se, že funguje jako spouštěč: rozloží se rychle, ale stihne nastartovat tvorbu neurotrofických faktorů, které působí podstatně déle. Pokud to platí, není delší poločas výhodou, jak se v nabídkách tvrdí, ale jen jinou vlastností.",
+      "en": "No published human pharmacokinetic study exists. What can be said comes from chemistry, not from measurement.\n\nSemax breaks down in the blood within minutes, because peptidases nibble it from both ends of the chain. The acetyl and amide groups protect those ends, so breakdown is slower. By how much has never been measured for this molecule.\n\nInterestingly, the short half-life does not matter for semax itself. It is assumed to work as a trigger: it breaks down quickly but manages to start the production of neurotrophic factors that act considerably longer. If that holds, a longer half-life is not the advantage listings claim but simply a different property."
+    },
+    "oralBioavailability": {
+      "cs": "Ústy nemá smysl. Peptid se v trávicím traktu rozloží, i když pomaleji než neupravený semax. Podává se do nosu.",
+      "en": "By mouth it makes no sense. The peptide is broken down in the digestive tract, though more slowly than unmodified semax. It is given intranasally."
+    },
+    "metabolism": {
+      "cs": "Rozkládá se peptidázami, jen pomaleji než původní molekula. Chráněné konce řetězce zpomalují první krok rozkladu, ne rozklad celý.",
+      "en": "It is broken down by peptidases, only more slowly than the original molecule. The protected chain ends slow the first step of breakdown, not breakdown as a whole."
+    }
+  },
+  "evidence": {
+    "grade": "E",
+    "summary": {
+      "cs": "Pro tuhle molekulu neexistuje jediná publikovaná studie, ani humánní, ani zvířecí.\n\nCo doloženo je: acetylace a amidace koncových skupin obecně zpomalují rozklad peptidů. To je dobře popsaný chemický princip, který platí napříč peptidy.\n\nCo doloženo není: cokoli o téhle konkrétní molekule. Ani dávka, ani účinek, ani bezpečnost, ani jak dlouho vydrží v těle.\n\nA je tu jedna věc, kterou stojí za to říct rovnou. Všechno, co se o téhle látce tvrdí, je přenesené ze semaxu. Semax má za sebou ruskou registraci, třicet let používání a klinické studie u pacientů s poškozením mozku. Jenže ty studie proběhly s jinou molekulou.\n\nStupeň E znamená pouze laboratorní pokusy nebo teorii. U téhle látky je to přesný popis: víme, co ta chemická úprava obecně dělá, a nic víc.",
+      "en": "Not a single published study exists for this molecule, human or animal.\n\nWhat is documented: acetylation and amidation of terminal groups generally slow peptide breakdown. That is a well-described chemical principle holding across peptides.\n\nWhat is not documented: anything about this particular molecule. Not the dose, not the effect, not safety, not how long it lasts in the body.\n\nAnd one thing should be said plainly. Everything claimed about this substance is carried over from semax. Semax has Russian registration, thirty years of use and clinical trials in patients with brain damage behind it. But those trials were run with a different molecule.\n\nGrade E means laboratory work or theory only. For this substance that is accurate: we know what the chemical modification generally does, and nothing more."
+    },
+    "humanTrialCount": 0,
+    "findings": [
+      {
+        "claim": {
+          "cs": "Acetylace začátku a amidace konce peptidového řetězce zpomalují rozklad peptidázami.",
+          "en": "Acetylating the start and amidating the end of a peptide chain slows breakdown by peptidases."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "positive",
+        "citation": "Obecné práce o stabilizaci peptidů úpravou koncových skupin."
+      }
+    ],
+    "replicationStatus": "unknown"
+  },
+  "risk": {
+    "tier": "R3",
+    "reasons": [
+      {
+        "cs": "Pro tuhle molekulu neexistují žádná bezpečnostní data. Ani humánní, ani zvířecí.",
+        "en": "No safety data exist for this molecule, human or animal."
+      },
+      {
+        "cs": "Data, kterými se prodej odůvodňuje, patří semaxu. Ten má za sebou třicet let používání v Rusku, ale je to jiná molekula s jiným chováním v těle.",
+        "en": "The data used to justify sales belong to semax. That has thirty years of Russian use behind it, but it is a different molecule with different behaviour in the body."
+      },
+      {
+        "cs": "Delší působení znamená i to, že případný nežádoucí účinek odezní později. U původní molekuly je z těla pryč během minut.",
+        "en": "Longer action also means any adverse effect subsides later. The original molecule is out of the body within minutes."
+      },
+      {
+        "cs": "Prášek ze šedého trhu nemá zaručený obsah a domácí příprava nosního spreje přidává otázku mikrobiální čistoty.",
+        "en": "Grey-market powder has no guaranteed content, and preparing a nasal spray at home adds the question of microbial cleanliness."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Nejsou publikovány, protože látka nikdy neprošla žádnou studií.",
+        "en": "None published, because the substance has never been through any study."
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Předpoklad, že delší působení znamená lepší účinek, u semaxu nemusí platit. Pokud molekula funguje jako spouštěč, může být prodloužení bez užitku a jen prodlouží dobu, po kterou se něco děje.",
+        "en": "The assumption that longer action means a better effect need not hold for semax. If the molecule works as a trigger, prolonging it may be useless and merely extend the period during which something is happening."
+      },
+      {
+        "cs": "Semax pochází z ACTH, hormonu řídícího stresovou osu. Hormonální působení bylo z molekuly odstraněno, ale u upravené verze to nikdo neověřoval.",
+        "en": "Semax derives from ACTH, the hormone governing the stress axis. The hormonal action was removed from the molecule, but nobody verified this for the modified version."
+      },
+      {
+        "cs": "Nosní podání dopravuje látku blízko k mozku. To je u nedostatečně prozkoumané molekuly spíš důvod k opatrnosti než výhoda.",
+        "en": "Intranasal delivery brings the substance close to the brain. For an inadequately studied molecule that is a reason for caution rather than an advantage."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Základ molekuly je semax, tedy krátký úsek hormonu ACTH doplněný o tři aminokyseliny na konci. Z původního hormonu zbyla jen ta část, která působí na nervovou tkáň, hormonální působení bylo odstraněno.\n\nPopisovaný účinek semaxu stojí na tvorbě neurotrofických faktorů, tedy bílkovin, kterými mozek opravuje a přestavuje spoje. Semax sám se rozloží rychle, ale tyhle bílkoviny působí podstatně déle.\n\nÚpravy na koncích řetězce mechanismus nemění. Mění jen to, jak dlouho molekula v těle vydrží, než ji enzymy rozeberou.\n\nA právě tady je otázka, kterou nabídky přeskakují. Pokud je krátké působení u semaxu součástí toho, jak funguje, není jasné, jestli je jeho prodloužení výhodou. Nikdo to neměřil.",
+    "en": "The base of the molecule is semax, a short stretch of the hormone ACTH with three amino acids added at the end. Only the part acting on nerve tissue remains of the original hormone; the hormonal action was removed.\n\nThe described effect of semax rests on the production of neurotrophic factors, the proteins with which the brain repairs and rebuilds connections. Semax itself breaks down quickly, but those proteins act considerably longer.\n\nThe modifications at the chain ends do not change the mechanism. They change only how long the molecule lasts before enzymes take it apart.\n\nAnd here is the question the listings skip. If short action is part of how semax works, it is unclear whether prolonging it is an advantage. Nobody has measured it."
+  },
+  "mechanismSimple": {
+    "cs": "Je to semax se dvěma chemickými zámky na koncích, aby ho tělo nerozložilo tak rychle. Mechanismus je stejný, doba působení delší. Studie o něm ale žádná neexistuje, protože všechny se týkají neupraveného semaxu.",
+    "en": "It is semax with two chemical locks on its ends so the body does not break it down so quickly. The mechanism is the same, the duration longer. But no study of it exists, because all of them concern unmodified semax."
+  },
+  "claimedUses": [
+    {
+      "cs": "Lepší soustředění a paměť",
+      "en": "Better focus and memory"
+    },
+    {
+      "cs": "Podpora obnovy nervové tkáně",
+      "en": "Support for nerve tissue repair"
+    },
+    {
+      "cs": "Silnější a déle působící alternativa semaxu",
+      "en": "A stronger and longer-acting alternative to semax"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Pomalejší rozklad peptidu, doložený obecným chemickým principem",
+      "en": "Slower peptide breakdown, documented by a general chemical principle"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Semax je v Rusku registrovaný a používá se třicet let, takže tahle verze je taky prověřená.",
+        "en": "Semax is registered in Russia and has been used for thirty years, so this version is proven too."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Registrace i třicet let používání patří jiné molekule. Neupravený semax je to, co se v Rusku prodává v lékárně jako nosní roztok, a to, co bylo předmětem tamních studií.\n\nJakmile se molekula chemicky upraví, přestávají pro ni data měřená u té původní platit. Je to stejné pravidlo jako u CJC-1295 s DAC a bez DAC nebo u TB-500 a thymosinu beta-4: podobný název neznamená stejná data.\n\nA co se z toho v praxi ztrácí, je právě to nejcennější. U semaxu je hlavní přednost dlouhá historie používání bez závažných potíží. Tahle přednost se na upravenou verzi nepřenáší.",
+        "en": "The registration and the thirty years of use belong to a different molecule. Unmodified semax is what is sold in Russian pharmacies as a nasal solution and what the studies there examined.\n\nOnce a molecule is chemically modified, data measured on the original stop applying to it. It is the same rule as with CJC-1295 with and without DAC, or with TB-500 and thymosin beta-4: a similar name does not mean the same data.\n\nAnd what is lost in practice is precisely the most valuable part. Semax's main strength is a long history of use without serious problems. That strength does not transfer to the modified version."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Vydrží v těle déle, takže funguje líp.",
+        "en": "It lasts longer in the body, so it works better."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Že vydrží déle, je hodnověrné a plyne to z chemie: chráněné konce řetězce zpomalují rozklad.\n\nDruhá část je ale předpoklad. U semaxu se soudí, že působí jako spouštěč: sám zmizí rychle, ale nastartuje tvorbu bílkovin, které v nervové tkáni působí podstatně déle. Pokud to tak je, nemusí být delší přítomnost molekuly k ničemu.\n\nA je tu druhá strana téže mince: delší působení znamená i to, že případná nesnášenlivost neodezní za pár minut.",
+        "en": "That it lasts longer is plausible and follows from chemistry: protected chain ends slow breakdown.\n\nThe second part is an assumption. Semax is thought to act as a trigger: it disappears quickly but starts the production of proteins that act in nerve tissue considerably longer. If so, the molecule's longer presence may serve no purpose.\n\nAnd there is the other side of the same coin: longer action also means any intolerance will not pass in a few minutes."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": false,
+    "dataOrigin": "community_practice",
+    "route": [
+      "intranasal",
+      "subcutaneous"
+    ],
+    "unit": "mcg",
+    "notes": {
+      "cs": "Ověřené dávkování neexistuje a čísla se zde proto neuvádějí.\n\nČísla, která kolují v komunitních zdrojích, vznikla vydělením dávek semaxu podle domněnky, že je upravená verze několikanásobně silnější. Ten násobek nikdo nezměřil, takže se dělí odhadem.\n\nPro srovnání je užitečné vědět, jak vypadá registrované dávkování semaxu: ruský nosní roztok 0,1 % se kape po dvou až třech kapkách do každé nosní dírky. Kdo si připravuje sprej z prášku, snadno se dostane na několikanásobek téhle dávky, aniž by si toho všiml.",
+      "en": "No validated dosing exists, so no figures are given here.\n\nThe numbers circulating in community sources were produced by dividing semax doses on the assumption that the modified version is several times stronger. Nobody measured that multiple, so the division is guesswork.\n\nFor comparison it helps to know what registered semax dosing looks like: the Russian 0.1 % nasal solution is given as two to three drops in each nostril. Anyone preparing a spray from powder easily ends up at several times that dose without noticing."
+    }
+  },
+  "cycling": {
+    "notes": {
+      "cs": "U semaxu má otázka kúry smysl a je popsaná: v původním použití se nikdy nebral trvale, kúra byla vázaná na konkrétní situaci a měla konec.\n\nU upravené verze se tenhle rámec ztrácí. Prodává se jako každodenní podpora soustředění, tedy v režimu, pro který ani u původní molekuly data nejsou.",
+      "en": "For semax the question of a course makes sense and is described: in its original use it was never taken continuously, a course was tied to a specific situation and had an end.\n\nWith the modified version that framing is lost. It is sold as everyday focus support, a regimen for which even the original molecule has no data."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      10,
+      30
+    ],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce, chráněný před světlem.",
+      "en": "Powder refrigerated, protected from light."
+    },
+    "storageReconstituted": {
+      "cs": "Naředěný roztok v chladničce. U domácích nosních sprejů je namístě otázka mikrobiální čistoty, protože rozprašovač se dotýká sliznice a roztok se používá opakovaně.",
+      "en": "Reconstituted solution refrigerated. For home-made nasal sprays the question of microbial cleanliness arises, because the pump touches the mucosa and the solution is used repeatedly."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Většina uživatelů si připravuje nosní sprej. Postup je stejný jako u semaxu: prášek se rozpustí v bakteriostatické vodě a přelije do rozprašovače.\n\nPozor na dvě věci. Za prvé, dávka na jedno stisknutí závisí čistě na objemu, kterým se vialka naředila, a běžný rozprašovač vydá kolem 0,1 ml. Za druhé, semax a selank i jejich upravené verze se často kupují společně a vypadají stejně. Zřetelně označit lahvičky je namístě, protože dva podobně pojmenované spreje jsou předvídatelný zdroj záměny.",
+      "en": "Most users prepare a nasal spray. The procedure is the same as for semax: the powder is dissolved in bacteriostatic water and poured into a pump bottle.\n\nWatch two things. First, the dose per actuation depends purely on the volume used to reconstitute the vial, and a typical pump delivers about 0.1 ml. Second, semax and selank and their modified versions are often bought together and look identical. Labelling the bottles clearly is worth the trouble, because two similarly named sprays are a predictable source of mix-ups."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [
+      {
+        "cs": "Podráždění nosní sliznice",
+        "en": "Nasal irritation"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Bolest hlavy",
+        "en": "Headache"
+      },
+      {
+        "cs": "Podrážděnost nebo horší usínání po podání pozdě odpoledne",
+        "en": "Irritability or difficulty falling asleep after a late afternoon dose"
+      }
+    ],
+    "serious": [],
+    "frequencyDataSource": "anecdotal",
+    "onsetTiming": {
+      "cs": "Popisované potíže se objevují krátce po podání. U upravené verze se dá čekat, že budou trvat déle než u semaxu, protože molekula v těle déle vydrží.",
+      "en": "The reported complaints appear shortly after dosing. With the modified version they can be expected to last longer than with semax, because the molecule persists longer in the body."
+    },
+    "reversibility": {
+      "cs": "Popsané potíže po vysazení odezní. Jak rychle, u téhle molekuly nikdo neměřil.",
+      "en": "The reported complaints resolve after stopping. How quickly has never been measured for this molecule."
+    },
+    "note": {
+      "cs": "Pro tuhle molekulu neexistuje žádný zdroj frekvencí nežádoucích účinků. Roztřídění výše vychází z anekdotických zpráv a z toho, co je popsané u semaxu.\n\nTady je ale potřeba být přesný. To, co u semaxu vypadá jako uklidňující bezpečnostní bilance, tedy třicet let používání včetně dětí bez závažných problémů, se na upravenou verzi nevztahuje.\n\nPrázdný sloupec závažných účinků proto odráží stav literatury, ne prokázanou nepřítomnost rizika.",
+      "en": "For this molecule there is no source of adverse effect frequencies. The grouping above comes from anecdotal reports and from what is described for semax.\n\nBut precision is needed here. What looks like a reassuring safety record for semax, thirty years of use including in children without serious problems, does not apply to the modified version.\n\nAn empty column of serious effects therefore reflects the state of the literature, not a demonstrated absence of risk."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Dětský a dospívající věk mimo lékařský dohled",
+        "en": "Childhood and adolescence outside medical supervision"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Úzkostné poruchy a nespavost",
+        "en": "Anxiety disorders and insomnia"
+      },
+      {
+        "cs": "Nevyšetřené potíže s pamětí nebo soustředěním",
+        "en": "Uninvestigated problems with memory or concentration"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Nedospělí",
+          "en": "Minors"
+        },
+        "concern": {
+          "cs": "V Rusku se semax u dětí používá v rámci registrovaných indikací. Tahle upravená molekula ale registrovaná není nikde a u dětí nebyla zkoušena vůbec.",
+          "en": "In Russia semax is used in children within registered indications. But this modified molecule is registered nowhere and has never been tested in children."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Žádná data. Nosní podání navíc dopravuje látku blízko k mozku, což je u neprozkoumané molekuly další důvod k opatrnosti.",
+          "en": "No data. Intranasal delivery also brings the substance close to the brain, a further reason for caution with an unstudied molecule."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé s nevyšetřenými potížemi s pamětí",
+          "en": "People with uninvestigated memory problems"
+        },
+        "concern": {
+          "cs": "Zhoršující se paměť má příčinu, kterou je potřeba najít, od nedostatku vitaminu B12 po poruchy štítné žlázy. Tlumit příznak látkou bez doloženého účinku znamená odložit vyšetření.",
+          "en": "Worsening memory has a cause that needs finding, from vitamin B12 deficiency to thyroid disorders. Masking the symptom with a substance of undocumented effect means postponing investigation."
+        },
+        "severity": "caution"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Stimulanty",
+        "description": {
+          "cs": "Kombinace s látkami zvyšujícími bdělost se v komunitní praxi objevuje běžně. Co dělá dohromady, nikdo neměřil ani u semaxu, natož u upravené verze.",
+          "en": "Combining with substances that increase alertness is common in community practice. What the pair does together has never been measured, not even for semax, let alone the modified version."
+        },
+        "severity": "low",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Zhoršení úzkosti nebo spánku",
+        "en": "Worsening anxiety or sleep"
+      },
+      {
+        "cs": "Přetrvávající bolest hlavy",
+        "en": "Persistent headache"
+      },
+      {
+        "cs": "Krvácení z nosu nebo trvalé podráždění sliznice",
+        "en": "Nosebleeds or persistent mucosal irritation"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Objektivní záznam toho, co se má zlepšit, protože jinak se změna posuzuje jen podle dojmu",
+        "en": "An objective record of what is meant to improve, because otherwise change is judged only by impression"
+      },
+      {
+        "cs": "Kvalita spánku, tedy první věc, která se u téhle skupiny látek obvykle zhorší",
+        "en": "Sleep quality, the first thing that usually worsens with this group of substances"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "semax",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Jsou to dvě verze téže molekuly. Kombinace nepřidává mechanismus, jen zvyšuje množství.\n\nV praxi se objevuje hlavně proto, že se obojí prodává vedle sebe a rozdíl mezi nimi bývá v nabídce popsaný nepřesně.\n\nPokud si někdo vybírá, stojí za zvážení, že u neupraveného semaxu je za sebou třicet let používání a ruská registrace, kdežto u upravené verze není nic.",
+        "en": "These are two versions of the same molecule. The combination adds no mechanism, only quantity.\n\nIn practice it appears mainly because the two are sold side by side and the difference between them is described imprecisely in listings.\n\nIf someone is choosing, it is worth considering that unmodified semax has thirty years of use and Russian registration behind it, while the modified version has nothing."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Nelze rozlišit, co dělá která verze",
+          "en": "It becomes impossible to tell which version does what"
+        },
+        {
+          "cs": "Vyšší celková dávka, než jakou si člověk myslí, že bere",
+          "en": "A higher total dose than the person believes they are taking"
+        }
+      ]
+    },
+    {
+      "partnerId": "n-acetyl-selank-amidat",
+      "relationship": "community_practice",
+      "rationale": {
+        "cs": "Dvojice se v komunitní praxi prodává společně, se zdůvodněním, že jeden peptid je na soustředění a druhý na klid.\n\nTohle rozdělení rolí je zjednodušení převzaté z fór. U původních molekul, tedy u semaxu a selanku, žádná studie obě látky společně nezkoumala, ani v Rusku. U upravených verzí neexistují studie vůbec žádné.\n\nPraktická poznámka: oba spreje vypadají stejně a mají podobný název. Zřetelné označení lahviček je namístě.",
+        "en": "The pair is sold together in community practice, justified by the idea that one peptide is for focus and the other for calm.\n\nThis division of roles is a simplification taken from forums. For the original molecules, semax and selank, no study examined the two together, not even in Russia. For the modified versions there are no studies at all.\n\nA practical note: both sprays look identical and have similar names. Labelling the bottles clearly is worth the trouble."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Záměna dvou podobně vypadajících nosních sprejů",
+          "en": "Mixing up two similar-looking nasal sprays"
+        },
+        {
+          "cs": "Dvojnásobná nejistota v obsahu obou vialek",
+          "en": "Doubled uncertainty about the content of both vials"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "research_chemical",
+    "detail": {
+      "cs": "Není registrovaným léčivem nikde na světě. Registraci má neupravený semax, a to v Rusku a v několika zemích bývalého Sovětského svazu.\n\nProdává se jako výzkumná chemikálie. Nabídky přitom běžně používají obrázky ruského registrovaného přípravku, což je zavádějící: v lahvičce z lékárny je jiná molekula.",
+      "en": "It is not a registered medicine anywhere in the world. Unmodified semax holds registration, in Russia and a few post-Soviet countries.\n\nIt is sold as a research chemical. Listings commonly use images of the registered Russian product, which is misleading: the pharmacy bottle contains a different molecule."
+    },
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaný přípravek s touhle látkou a prodej k humánnímu použití je nezákonný. Totéž platí i pro neupravený semax.",
+      "en": "There is no registered product with this substance in Czechia or the European Union and sale for human use is unlawful. The same holds for unmodified semax."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 287,
+    "glyph": "nootropic"
+  },
+  "sources": [
+    {
+      "title": "Semax: mechanismy působení a klinické použití, přehledová práce",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=semax+ACTH+4-10+neuroprotective+review",
+      "type": "review"
+    },
+    {
+      "title": "Stabilizace peptidů acetylací a amidací koncových skupin",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=peptide+N-terminal+acetylation+C-terminal+amidation+stability",
+      "type": "pubmed"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

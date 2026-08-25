@@ -1,0 +1,509 @@
+{
+  "id": "melatonin-injekcni",
+  "name": "Melatonin injekční",
+  "aliases": [
+    "injekční melatonin",
+    "melatonin pro parenterální podání",
+    "N-acetyl-5-methoxytryptamin"
+  ],
+  "isPeptide": false,
+  "chemicalClass": "hormone_non_peptide",
+  "classNote": {
+    "cs": "Není to peptid. Melatonin je malá molekula odvozená od aminokyseliny tryptofanu, tedy hormon, ale chemicky úplně jiného druhu než peptidové hormony.\n\nV peptidových nabídkách se objevuje ve své injekční podobě, protože se prodává na stejných místech jako peptidy a ředí se stejně. Ústy je přitom melatonin běžně dostupný jako doplněk stravy i jako registrovaný lék.\n\nPrávě v tomhle rozdílu je celý smysl tohohle záznamu. Látka je dobře prozkoumaná, ale cesta podání, kterou se prodává tady, prozkoumaná není.",
+    "en": "It is not a peptide. Melatonin is a small molecule derived from the amino acid tryptophan, a hormone, but chemically of an entirely different kind from peptide hormones.\n\nIt appears in peptide listings in its injectable form, because it is sold in the same places as peptides and reconstituted the same way. By mouth, melatonin is widely available both as a supplement and as a registered medicine.\n\nThat difference is the whole point of this entry. The substance is well studied, but the route of administration it is sold by here is not."
+  },
+  "categories": [
+    "sleep"
+  ],
+  "primaryCategory": "sleep",
+  "history": {
+    "discoveredYear": 1958,
+    "discoveredBy": "Aaron Lerner",
+    "originalPurpose": {
+      "cs": "Melatonin byl objeven při hledání látky z epifýzy, která zesvětluje kůži žab. Teprve později se ukázalo, že u savců je to hormon tmy: vyplavuje se večer a tělu sděluje, kolik je hodin.\n\nInjekční podání nikdy nebylo hlavní cestou. Používalo se ve výzkumu, kde bylo potřeba obejít trávicí trakt a přesně řídit hladinu, a v nemocničních studiích u kriticky nemocných.",
+      "en": "Melatonin was discovered while searching for a substance from the pineal gland that lightens frog skin. Only later did it become clear that in mammals it is the hormone of darkness: released in the evening, telling the body what time it is.\n\nInjection was never the main route. It was used in research where the digestive tract had to be bypassed and levels precisely controlled, and in hospital trials in critically ill patients."
+    },
+    "milestones": [
+      {
+        "year": 1958,
+        "event": {
+          "cs": "Melatonin je izolován z epifýzy skotu. Jeho úloha jako hormonu řídícího denní rytmus se popisuje až v následujících desetiletích.",
+          "en": "Melatonin is isolated from bovine pineal gland. Its role as a hormone governing the daily rhythm is described only in the following decades."
+        }
+      },
+      {
+        "year": 1995,
+        "event": {
+          "cs": "V USA se melatonin prodává jako doplněk stravy a vzniká kolem něj vlna zájmu. V Evropě se přitom rozjíždí cesta k jeho registraci jako léku.",
+          "en": "Melatonin is sold in the US as a supplement and a wave of interest builds around it. In Europe, meanwhile, the path towards its registration as a medicine begins."
+        }
+      },
+      {
+        "year": 2007,
+        "event": {
+          "cs": "V Evropské unii je registrován přípravek s prodlouženým uvolňováním pro nespavost u lidí nad 55 let. Tím se z melatoninu stává v Evropě lék, ne jen doplněk.",
+          "en": "A prolonged-release product for insomnia in people over 55 is approved in the European Union. Melatonin thereby becomes a medicine in Europe, not just a supplement."
+        }
+      },
+      {
+        "year": 2020,
+        "event": {
+          "cs": "Objevují se studie s nitrožilním melatoninem u kriticky nemocných a v období kolem operací. Jde o malé soubory a výsledky jsou smíšené.",
+          "en": "Trials of intravenous melatonin in critically ill patients and around surgery appear. The samples are small and the results mixed."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Ústy podávaný melatonin je registrovaný lék i běžný doplněk stravy a patří k nejlépe prozkoumaným látkám na spánek.\n\nInjekční forma registrovaná není prakticky nikde pro běžné použití. Existují nemocniční a výzkumné přípravky a několik menších studií u kriticky nemocných, ale běžnému uživateli se nabízí jen prášek ze šedého trhu.\n\nProdejní argument obvykle zní, že injekce obejde trávicí trakt a hladina je díky tomu vyšší a předvídatelnější. To je pravda. Otázka je, k čemu je to u látky, jejíž účinek nezávisí na výši hladiny, ale na tom, kdy přijde.",
+      "en": "Oral melatonin is both a registered medicine and a common supplement, and it is among the best studied substances for sleep.\n\nThe injectable form is registered practically nowhere for ordinary use. Hospital and research preparations exist, along with several smaller trials in critically ill patients, but an ordinary user is offered only grey-market powder.\n\nThe sales argument is usually that an injection bypasses the digestive tract, making levels higher and more predictable. That is true. The question is what use that is for a substance whose effect depends not on how high the level is but on when it arrives."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeHours": 0.75,
+    "halfLifeRange": "přibližně 30 až 60 minut",
+    "halfLifeSource": "human_pk_study",
+    "halfLifeSourceCitation": "Farmakokinetické studie melatoninu u zdravých dobrovolníků.",
+    "halfLifeNote": {
+      "cs": "Poločas melatoninu je krátký, řádově desítky minut. To odpovídá jeho úloze: je to signál o čase, ne látka, která má něco držet v chodu celou noc.\n\nPodání ústy má nízkou a hodně proměnlivou vstřebatelnost, protože velkou část dávky zachytí játra při prvním průchodu. Právě proto se u přípravků s prodlouženým uvolňováním pracuje s tím, aby hladina napodobila přirozený noční průběh, ne aby byla co nejvyšší.\n\nInjekce tenhle první průchod obejde a hladina je vyšší i předvídatelnější. Z toho ale automaticky neplyne lepší účinek: melatonin nefunguje podle toho, kolik ho je, ale podle toho, kdy se objeví.",
+      "en": "Melatonin's half-life is short, on the order of tens of minutes. That matches its role: it is a signal about time, not a substance meant to keep something running all night.\n\nOral dosing has low and highly variable absorption, because the liver captures much of the dose on first pass. That is why prolonged-release products aim to make the level mimic the natural nocturnal profile rather than be as high as possible.\n\nAn injection bypasses that first pass and the level is both higher and more predictable. But better effect does not automatically follow: melatonin works not by how much there is but by when it appears."
+    },
+    "oralBioavailability": {
+      "cs": "Ústy se vstřebá jen malá a mezi lidmi hodně proměnlivá část dávky. To je hlavní argument zastánců injekčního podání a je věcně správný.",
+      "en": "By mouth only a small and highly variable fraction of the dose is absorbed. That is the main argument of proponents of injection and it is factually correct."
+    },
+    "metabolism": {
+      "cs": "Odbourává se v játrech, převážně jedním enzymem. Proto se jeho hladina výrazně zvyšuje u lidí užívajících některé léky, které tenhle enzym blokují, například fluvoxamin.",
+      "en": "It is cleared in the liver, mainly by a single enzyme. That is why its levels rise markedly in people taking certain drugs that block this enzyme, such as fluvoxamine."
+    }
+  },
+  "evidence": {
+    "grade": "B",
+    "summary": {
+      "cs": "U melatoninu je potřeba oddělit dvě otázky: co umí látka a co umí injekce.\n\nCo je doloženo u podání ústy: melatonin zkracuje dobu usínání, i když jen mírně, řádově o minuty. Podstatně lépe je doložený u poruch denního rytmu, tedy u posunutí spánkové fáze, u pásmové nemoci a u směnného provozu. Tam nejde o uspávání, ale o posunutí vnitřních hodin, a k tomu je melatonin velmi vhodný. Data pocházejí z desítek studií a ze souhrnných analýz.\n\nCo je doloženo u injekčního podání: podstatně méně. Existuje několik menších studií u kriticky nemocných a v období kolem operací, s výsledky smíšenými. Studie, která by u zdravého člověka srovnala injekci s tabletou, neexistuje.\n\nStupeň B tedy patří injekční formě, ne melatoninu jako takovému. Kdyby se hodnotil melatonin ústy, byl by stupeň vyšší.",
+      "en": "With melatonin two questions must be separated: what the substance can do and what an injection can do.\n\nWhat is documented for oral dosing: melatonin shortens the time to fall asleep, though only modestly, by minutes. It is far better documented in circadian rhythm disorders, in delayed sleep phase, jet lag and shift work. There the point is not sedation but shifting the internal clock, and melatonin is very well suited to that. The data come from dozens of trials and from pooled analyses.\n\nWhat is documented for injection: considerably less. Several smaller trials exist in critically ill patients and around surgery, with mixed results. No trial comparing an injection with a tablet in a healthy person exists.\n\nGrade B therefore applies to the injectable form, not to melatonin as such. Graded as an oral substance, it would score higher."
+    },
+    "humanTrialCount": 20,
+    "largestHumanTrialN": 800,
+    "findings": [
+      {
+        "claim": {
+          "cs": "Melatonin podávaný ústy zkracuje dobu usínání, průměrně o několik minut.",
+          "en": "Oral melatonin shortens the time to fall asleep, on average by a few minutes."
+        },
+        "species": "human",
+        "studyType": "meta_analysis",
+        "outcome": "positive",
+        "citation": "Souhrnné analýzy melatoninu u nespavosti."
+      },
+      {
+        "claim": {
+          "cs": "U poruch denního rytmu, tedy u posunuté spánkové fáze a u pásmové nemoci, je účinek melatoninu podstatně výraznější než u běžné nespavosti.",
+          "en": "In circadian rhythm disorders, delayed sleep phase and jet lag, melatonin's effect is considerably more marked than in ordinary insomnia."
+        },
+        "species": "human",
+        "studyType": "meta_analysis",
+        "outcome": "positive",
+        "citation": "Souhrnné analýzy melatoninu u poruch cirkadiánního rytmu."
+      },
+      {
+        "claim": {
+          "cs": "Nitrožilní melatonin byl zkoušen u kriticky nemocných a v období kolem operací, s malými soubory a smíšenými výsledky.",
+          "en": "Intravenous melatonin has been tried in critically ill patients and around surgery, with small samples and mixed results."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "mixed",
+        "citation": "Menší randomizované studie nitrožilního melatoninu v intenzivní péči."
+      }
+    ],
+    "replicationStatus": "independently_replicated"
+  },
+  "risk": {
+    "tier": "R2",
+    "reasons": [
+      {
+        "cs": "Melatonin sám o sobě patří k nejlépe prozkoumaným látkám v tomhle katalogu a při podání ústy má velmi příznivý bezpečnostní profil.",
+        "en": "Melatonin itself is among the best studied substances in this catalogue and by mouth has a very favourable safety profile."
+      },
+      {
+        "cs": "Injekční podání ale registrované není a bezpečnostní data z tabletové formy se na něj nevztahují. Injekce obchází bariéry těla a přidává riziko, které u tablety není.",
+        "en": "But injection is not registered and safety data from the tablet form do not apply to it. An injection bypasses the body's barriers and adds a risk the tablet does not have."
+      },
+      {
+        "cs": "Prášek ze šedého trhu nemá zaručený obsah ani čistotu, zatímco tentýž melatonin je běžně dostupný v lékárně v kontrolované podobě.",
+        "en": "Grey-market powder has no guaranteed content or purity, while the same melatonin is routinely available in a pharmacy in a controlled form."
+      },
+      {
+        "cs": "Hlavní riziko není v látce, ale v tom, co se jejím užíváním odkládá. Nespavost, která trvá, má obvykle příčinu, na kterou existuje účinná léčba.",
+        "en": "The main risk lies not in the substance but in what its use postpones. Persistent insomnia usually has a cause for which effective treatment exists."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "U melatoninu podávaného ústy se závažné příhody popisují vzácně. U injekčního podání ze šedého trhu chybí sledování, takže se o četnosti nedá říct nic.",
+        "en": "For oral melatonin, serious events are rarely described. For grey-market injection there is no monitoring, so nothing can be said about frequency."
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Melatonin je hormon, který tělu sděluje čas. Podání ve špatnou denní dobu může vnitřní hodiny posunout opačným směrem, než člověk zamýšlí, a spánek tím zhoršit.",
+        "en": "Melatonin is a hormone that tells the body the time. Dosing at the wrong hour can shift the internal clock in the opposite direction to what is intended and worsen sleep."
+      },
+      {
+        "cs": "Dlouhodobé podávání vysokých dávek u dětí a dospívajících je předmětem opatrnosti, protože melatonin se podílí i na řízení pohlavního dozrávání.",
+        "en": "Long-term high-dose use in children and adolescents is treated with caution, because melatonin also takes part in governing sexual maturation."
+      },
+      {
+        "cs": "Injekce obchází trávicí trakt i játra, takže hladina je několikanásobně vyšší než po tabletě. Co znamená opakované vytváření takové špičky, nikdo nesledoval.",
+        "en": "An injection bypasses the digestive tract and the liver, so levels are several times higher than after a tablet. What repeatedly creating such a peak means has not been followed."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Melatonin se v epifýze tvoří po setmění a v krvi stoupá několik hodin před usnutím. Tělu tím nedává povel spát, ale informaci, že nastala noc.\n\nPůsobí na dva receptory v mozku, převážně v oblasti, která řídí vnitřní hodiny. Odtud plyne to nejdůležitější: melatonin je posunovač hodin, ne uspávadlo. Jeho účinek závisí hlavně na tom, kdy se podá.\n\nZ toho vychází i rozdíl v účinnosti. U běžné nespavosti je účinek mírný, protože nespavost obvykle nevzniká z posunutých hodin. U pásmové nemoci nebo posunuté spánkové fáze je účinek podstatně větší, protože tam se hodiny posouvají doopravdy.\n\nInjekční podání na tomhle mechanismu nic nemění. Vytvoří jen vyšší a rychlejší špičku hladiny, tedy silnější signál ve stejný okamžik.",
+    "en": "Melatonin is made in the pineal gland after dark and rises in the blood for several hours before sleep. It does not give the body an order to sleep but the information that night has come.\n\nIt acts on two receptors in the brain, mainly in the region governing the internal clock. From this follows the most important point: melatonin is a clock-shifter, not a sedative. Its effect depends chiefly on when it is given.\n\nThe difference in efficacy follows from this too. In ordinary insomnia the effect is modest, because insomnia usually does not arise from a shifted clock. In jet lag or delayed sleep phase the effect is considerably larger, because there the clock really is shifted.\n\nInjection changes nothing about this mechanism. It only creates a higher and faster peak, a stronger signal at the same moment."
+  },
+  "mechanismSimple": {
+    "cs": "Je to hormon tmy, kterým tělo pozná, že je noc. Neuspává, posouvá vnitřní hodiny, a proto funguje nejlépe na pásmovou nemoc a posunutý spánkový režim. Injekční podání mechanismus nemění, jen obejde trávení. Ústy je přitom melatonin běžně dostupný v lékárně.",
+    "en": "It is the hormone of darkness by which the body knows it is night. It does not sedate; it shifts the internal clock, which is why it works best for jet lag and a shifted sleep schedule. Injection changes nothing about the mechanism, it only bypasses digestion. Meanwhile melatonin is routinely available by mouth in a pharmacy."
+  },
+  "claimedUses": [
+    {
+      "cs": "Rychlejší usínání",
+      "en": "Falling asleep faster"
+    },
+    {
+      "cs": "Úprava spánkového režimu po přeletu nebo po směnách",
+      "en": "Adjusting the sleep schedule after flights or shift work"
+    },
+    {
+      "cs": "Silnější a předvídatelnější účinek než u tablet",
+      "en": "A stronger and more predictable effect than tablets"
+    },
+    {
+      "cs": "Antioxidační působení a podpora imunity",
+      "en": "Antioxidant action and immune support"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Zkrácení doby usínání při podání ústy, mírné",
+      "en": "A modest shortening of time to fall asleep with oral dosing"
+    },
+    {
+      "cs": "Posunutí vnitřních hodin u poruch denního rytmu",
+      "en": "Shifting of the internal clock in circadian rhythm disorders"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Injekce funguje líp, protože se vstřebá celá dávka.",
+        "en": "An injection works better because the whole dose is absorbed."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "První část je věcně správná. Po injekci je hladina vyšší a předvídatelnější, protože se obejde trávicí trakt i zachycení v játrech.\n\nDruhá část ale neplyne z první. Melatonin nefunguje podle toho, kolik ho v krvi je, ale podle toho, kdy se objeví. Je to signál o čase, ne uspávadlo, u kterého by silnější dávka znamenala hlubší spánek.\n\nSrovnávací studie injekce proti tabletě u zdravého člověka navíc neexistuje. Takže i kdyby vyšší hladina k něčemu byla, nikdo to nezměřil.\n\nA je tu poslední vrstva, praktická. Tentýž melatonin je v lékárně dostupný v kontrolované podobě a bez jehly.",
+        "en": "The first part is factually correct. After an injection the level is higher and more predictable, because the digestive tract and hepatic capture are bypassed.\n\nBut the second part does not follow from the first. Melatonin works not by how much is in the blood but by when it appears. It is a signal about time, not a sedative where a bigger dose would mean deeper sleep.\n\nMoreover, no trial comparing injection with a tablet in a healthy person exists. So even if a higher level were good for something, nobody has measured it.\n\nAnd there is a final, practical layer. The same melatonin is available in a pharmacy in controlled form and without a needle."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Je to přírodní hormon, takže na něm nezáleží, kolik se ho vezme.",
+        "en": "It is a natural hormone, so how much you take does not matter."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Záleží, ale jinak, než se čeká. U melatoninu nezáleží ani tak na dávce jako na čase podání, a ve větší dávce se účinek nezlepšuje.\n\nNaopak: vysoké dávky prodlužují dobu, po kterou je hladina zvýšená, takže signál noci může zasahovat do rána. Výsledkem bývá ospalost přes den a posunuté hodiny opačným směrem, než člověk chtěl.\n\nRegistrovaný evropský přípravek obsahuje 2 mg s prodlouženým uvolňováním, zatímco doplňky se běžně prodávají po 3 až 10 mg. To je několikanásobek dávky, u které se účinek prokazoval.",
+        "en": "It does matter, but differently than expected. With melatonin the timing matters more than the dose, and a larger dose does not improve the effect.\n\nQuite the opposite: high doses extend the period of elevated levels, so the night signal can reach into the morning. The result tends to be daytime sleepiness and a clock shifted the other way from what was wanted.\n\nThe registered European product contains 2 mg in prolonged-release form, while supplements are commonly sold at 3 to 10 mg. That is several times the dose at which the effect was demonstrated."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Melatonin je bezpečný, takže na něm není co řešit.",
+        "en": "Melatonin is safe, so there is nothing to consider."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Podání ústy má opravdu příznivý bezpečnostní profil a v tomhle katalogu patří mezi nejlépe doložené látky.\n\nDvě věci to ale nepokrývá. Injekční podání ze šedého trhu není totéž co tableta z lékárny: přidává riziko nesterility a nejistotu v obsahu, a bezpečnostní data z tabletové formy se na něj nevztahují.\n\nA druhá věc je důležitější. Trvající nespavost má obvykle příčinu, na kterou existuje účinná léčba. U chronické nespavosti je nejlépe doloženým postupem kognitivně behaviorální terapie, ne látka. Melatonin sám o sobě nikomu neublíží, ale může odložit hledání toho, o co doopravdy jde.",
+        "en": "Oral dosing genuinely has a favourable safety profile and is among the best documented substances in this catalogue.\n\nBut that does not cover two things. Grey-market injection is not the same as a pharmacy tablet: it adds the risk of non-sterility and uncertainty about content, and safety data from the tablet form do not apply to it.\n\nAnd the second point matters more. Persistent insomnia usually has a cause for which effective treatment exists. For chronic insomnia the best-documented approach is cognitive behavioural therapy, not a substance. Melatonin itself will harm nobody, but it can postpone the search for what is really going on."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": false,
+    "dataOrigin": "community_practice",
+    "route": [
+      "subcutaneous",
+      "intravenous",
+      "oral"
+    ],
+    "unit": "mg",
+    "notes": {
+      "cs": "Pro injekční podání u zdravého člověka neexistuje ověřené dávkování a čísla se zde proto neuvádějí.\n\nPro srovnání je ale užitečné vědět, s čím se pracuje u registrované formy. Evropský přípravek s prodlouženým uvolňováním obsahuje 2 mg a užívá se jedna až dvě hodiny před spaním. Doplňky stravy se běžně prodávají v dávkách 3 až 10 mg, tedy několikanásobně vyšších, než u kterých se účinek prokazoval.\n\nU melatoninu je přitom čas podání důležitější než dávka. Na posunutí spánkové fáze se malá dávka podává několik hodin před zamýšleným usnutím, ne těsně před ním. Tohle rozlišení dělá u téhle látky větší rozdíl než jakékoli číslo v miligramech.",
+      "en": "For injection in a healthy person there is no validated dosing, so no figures are given here.\n\nFor comparison it helps to know what the registered form works with. The European prolonged-release product contains 2 mg and is taken one to two hours before bed. Supplements are commonly sold at 3 to 10 mg, several times higher than the doses at which the effect was demonstrated.\n\nWith melatonin the timing matters more than the dose. To shift the sleep phase, a small dose is given several hours before the intended bedtime, not just before it. That distinction makes more difference here than any number in milligrams."
+    }
+  },
+  "cycling": {
+    "notes": {
+      "cs": "Kúry a pauzy nemají u melatoninu obvyklý smysl. Nevzniká na něj závislost v běžném slova smyslu a tělo si na něj nevytváří toleranci tak, jak to dělá u léků na spaní.\n\nCo se doporučuje, je jiné: používat ho cíleně a časově omezeně. U pásmové nemoci několik dnů po přeletu, u posunuté spánkové fáze po dobu, než se režim srovná.\n\nDlouhodobé každodenní užívání se zpravidla nedoporučuje ne kvůli riziku, ale proto, že u trvající nespavosti obvykle neřeší příčinu.",
+      "en": "Cycles and breaks have no usual meaning with melatonin. It does not create dependence in the ordinary sense and the body does not build tolerance to it the way it does with sleeping pills.\n\nWhat is recommended is different: use it deliberately and for a limited time. For jet lag, a few days after the flight; for a delayed sleep phase, until the schedule settles.\n\nLong-term daily use is generally not recommended, not because of risk but because in persistent insomnia it usually does not address the cause."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      10,
+      20
+    ],
+    "diluent": "bakteriostatická voda, ale u melatoninu je rozpustnost omezená",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce, chráněný před světlem. Melatonin je na světlo citlivý.",
+      "en": "Powder refrigerated, protected from light. Melatonin is light-sensitive."
+    },
+    "storageReconstituted": {
+      "cs": "Naředěný roztok v chladničce a ve tmě. Data o stabilitě u domácí přípravy publikována nejsou.",
+      "en": "Reconstituted solution refrigerated and in the dark. No stability data for home preparation are published."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "U melatoninu vzniká praktický problém, který u peptidů není: ve vodě se rozpouští špatně. Nemocniční přípravky pro nitrožilní podání se proto připravují v lékárně za kontrolovaných podmínek.\n\nProdejci ze šedého trhu to řeší přidáním rozpouštědel, o kterých se z označení obvykle nedozvíte, co jsou a kolik jich je. To je jiný typ nejistoty než u peptidu ředěného čistou vodou.\n\nA jedna poznámka, která u téhle položky převáží nad všemi ostatními. Tentýž melatonin je dostupný v lékárně jako tableta a v tabletě není potřeba nic ředit, nic sterilně připravovat a nic si píchat.",
+      "en": "With melatonin a practical problem arises that peptides do not have: it dissolves poorly in water. Hospital preparations for intravenous use are therefore compounded in a pharmacy under controlled conditions.\n\nGrey-market sellers solve this by adding solvents whose identity and quantity the label usually does not reveal. That is a different kind of uncertainty from a peptide reconstituted with plain water.\n\nAnd one note that outweighs all the others here. The same melatonin is available in a pharmacy as a tablet, and with a tablet there is nothing to reconstitute, nothing to prepare sterilely and nothing to inject."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [
+      {
+        "cs": "Ospalost přes den, zejména po vyšších dávkách",
+        "en": "Daytime sleepiness, especially after higher doses"
+      },
+      {
+        "cs": "Bolest hlavy",
+        "en": "Headache"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Živé sny nebo noční můry",
+        "en": "Vivid dreams or nightmares"
+      },
+      {
+        "cs": "Závrať",
+        "en": "Dizziness"
+      },
+      {
+        "cs": "Reakce v místě vpichu u injekčního podání",
+        "en": "Injection site reaction with injectable use"
+      }
+    ],
+    "serious": [],
+    "frequencyDataSource": "clinical_trials",
+    "onsetTiming": {
+      "cs": "Ospalost a bolest hlavy se objevují krátce po podání. Posunutí vnitřních hodin se projeví až po několika dnech.",
+      "en": "Sleepiness and headache appear shortly after dosing. A shift of the internal clock shows up only after several days."
+    },
+    "reversibility": {
+      "cs": "Popsané potíže po vysazení odezní během jednoho až dvou dnů. Posunutý spánkový režim se srovnává déle.",
+      "en": "The reported complaints resolve within a day or two of stopping. A shifted sleep schedule takes longer to settle."
+    },
+    "note": {
+      "cs": "Frekvence pocházejí z klinických studií s melatoninem podávaným ústy, tedy z dobrého zdroje. Na injekční podání ze šedého trhu se ale nevztahují.\n\nRozdíl není teoretický. U injekce se přidávají rizika, která u tablety nejsou vůbec: nesterilní příprava, neznámé rozpouštědlo a nejistý obsah.\n\nZ hlediska snášenlivosti je melatonin jednou z nejmírnějších látek v tomhle katalogu. To ale platí pro formu, kterou lze koupit v lékárně.",
+      "en": "The frequencies come from clinical trials of oral melatonin, a good source. But they do not apply to grey-market injection.\n\nThe difference is not theoretical. Injection adds risks a tablet does not have at all: non-sterile preparation, an unknown solvent and uncertain content.\n\nIn terms of tolerability melatonin is one of the mildest substances in this catalogue. But that holds for the form available in a pharmacy."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Autoimunitní onemocnění v aktivní fázi, kde je zásah do imunity nevhodný",
+        "en": "Active autoimmune disease, where interfering with immunity is inappropriate"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Užívání léků blokujících jaterní enzym, kterým se melatonin odbourává",
+        "en": "Use of drugs blocking the liver enzyme that clears melatonin"
+      },
+      {
+        "cs": "Epilepsie",
+        "en": "Epilepsy"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Lidé s dlouhodobou nespavostí",
+          "en": "People with long-term insomnia"
+        },
+        "concern": {
+          "cs": "Dlouhodobá nespavost má obvykle příčinu a existuje pro ni léčba s doloženou účinností. U chronické nespavosti je nejlépe doloženým postupem kognitivně behaviorální terapie, ne látka.",
+          "en": "Long-term insomnia usually has a cause and there is treatment with documented efficacy. For chronic insomnia the best-documented approach is cognitive behavioural therapy, not a substance."
+        },
+        "severity": "caution"
+      },
+      {
+        "population": {
+          "cs": "Děti a dospívající",
+          "en": "Children and adolescents"
+        },
+        "concern": {
+          "cs": "Melatonin se u dětí v některých indikacích používá, ale pod lékařským vedením a v přesně daných dávkách. Injekční podání u nedospělých nemá žádné opodstatnění.",
+          "en": "Melatonin is used in children for certain indications, but under medical guidance and at precisely defined doses. Injection in minors has no justification whatsoever."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Data jsou omezená. Melatonin prochází placentou a podílí se na předávání informace o denní době plodu.",
+          "en": "Data are limited. Melatonin crosses the placenta and takes part in passing information about time of day to the fetus."
+        },
+        "severity": "caution"
+      },
+      {
+        "population": {
+          "cs": "Řidiči a lidé obsluhující stroje",
+          "en": "Drivers and machine operators"
+        },
+        "concern": {
+          "cs": "Ospalost po podání může přetrvávat do dalšího dne, zejména po vyšších dávkách.",
+          "en": "Sleepiness after dosing can persist into the next day, especially after higher doses."
+        },
+        "severity": "caution"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Fluvoxamin a další blokátory jaterního enzymu CYP1A2",
+        "description": {
+          "cs": "Blokují enzym, kterým se melatonin odbourává, takže jeho hladina může stoupnout několikanásobně. Je to nejlépe doložená léková interakce melatoninu.",
+          "en": "They block the enzyme that clears melatonin, so its level can rise several-fold. It is melatonin's best documented drug interaction."
+        },
+        "severity": "high",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Léky proti srážení krve",
+        "description": {
+          "cs": "Popisuje se možné zesílení účinku. Data jsou omezená, ale u současného užívání je namístě opatrnost.",
+          "en": "A possible potentiation is described. The data are limited, but caution is appropriate with concurrent use."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "theoretical"
+      },
+      {
+        "with": "Léky na spaní a alkohol",
+        "description": {
+          "cs": "Útlum se sčítá, zejména při vyšších dávkách melatoninu.",
+          "en": "Sedation adds up, especially at higher melatonin doses."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Ospalost, která přetrvává i přes den",
+        "en": "Sleepiness that persists through the day"
+      },
+      {
+        "cs": "Zhoršení spánku místo zlepšení",
+        "en": "Worsening rather than improving sleep"
+      },
+      {
+        "cs": "Zarudnutí, bolest nebo otok v místě vpichu",
+        "en": "Redness, pain or swelling at the injection site"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Spánkový deník, protože u melatoninu je čas podání důležitější než dávka",
+        "en": "A sleep diary, because with melatonin timing matters more than dose"
+      },
+      {
+        "cs": "Zhodnocení, jestli nespavost nemá příčinu, kterou lze léčit, například spánkovou apnoi nebo úzkost",
+        "en": "An assessment of whether the insomnia has a treatable cause, such as sleep apnoea or anxiety"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "dsip",
+      "relationship": "community_practice",
+      "rationale": {
+        "cs": "Obě látky se prodávají na spánek a v komunitní praxi se kombinují.\n\nRozdíl v podkladu je ale velký. Melatonin má desítky studií, souhrnné analýzy a registraci jako lék. U DSIP se za padesát let nezjistilo ani to, jak působí, a že by prohluboval spánek, se v měřeních nepotvrdilo.\n\nKombinovat je tedy znamená přidat k látce s doloženým, byť mírným účinkem látku bez doloženého účinku. A protože ani jedna nemá okamžitý zřetelný efekt, nedá se poznat, co dělá co.",
+        "en": "Both substances are sold for sleep and are combined in community practice.\n\nBut the difference in basis is large. Melatonin has dozens of trials, pooled analyses and registration as a medicine. With DSIP, fifty years have not established even how it acts, and that it deepens sleep was not confirmed by measurement.\n\nCombining them therefore means adding a substance without a documented effect to one with a documented, if modest, effect. And since neither has an immediate clear effect, there is no way to tell what does what."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Nelze rozlišit, co dělá která látka",
+          "en": "It becomes impossible to tell which substance does what"
+        },
+        {
+          "cs": "Odklad hledání příčiny, pokud spánkové potíže trvají",
+          "en": "Delay in finding the cause if sleep problems persist"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "prescription_only",
+    "detail": {
+      "cs": "Situace je u melatoninu neobvyklá tím, že tatáž látka spadá do několika režimů zároveň.\n\nV Evropské unii je registrovaným lékem přípravek s prodlouženým uvolňováním pro nespavost u lidí nad 55 let. Zároveň se melatonin běžně prodává jako doplněk stravy, tedy v režimu, kde se účinnost nedokládá.\n\nInjekční forma pro běžné použití registrovaná není. Existují nemocniční přípravky připravované v lékárně pro konkrétní účel, ale to je něco jiného než prášek z internetu.",
+      "en": "Melatonin's situation is unusual in that the same substance falls under several regimes at once.\n\nIn the European Union a prolonged-release product for insomnia in people over 55 is a registered medicine. At the same time melatonin is routinely sold as a supplement, a regime in which efficacy is not demonstrated.\n\nAn injectable form for ordinary use is not registered. Hospital preparations compounded in a pharmacy for a specific purpose exist, but that is something other than powder from the internet."
+    },
+    "approvedIndications": [
+      {
+        "cs": "Krátkodobá léčba nespavosti u dospělých nad 55 let, u přípravku s prodlouženým uvolňováním",
+        "en": "Short-term treatment of insomnia in adults over 55, for the prolonged-release product"
+      }
+    ],
+    "approvedIn": [
+      "EU",
+      "CZ"
+    ],
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice je melatonin dostupný jako doplněk stravy volně a jako registrovaný lék s prodlouženým uvolňováním na předpis.\n\nInjekční forma registrovaná není a její prodej k humánnímu použití je nezákonný. Je to jeden z mála případů v tomhle katalogu, kdy má člověk legální a kontrolovanou alternativu na dosah ruky.",
+      "en": "In Czechia melatonin is available over the counter as a supplement and as a registered prolonged-release medicine on prescription.\n\nThe injectable form is not registered and its sale for human use is unlawful. This is one of the few cases in this catalogue where a legal and controlled alternative is within arm's reach."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 181,
+    "glyph": "sleep"
+  },
+  "sources": [
+    {
+      "title": "Meta-analysis of the effects of exogenous melatonin on sleep onset latency and sleep quality",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=melatonin+meta-analysis+sleep+onset+latency",
+      "type": "pubmed"
+    },
+    {
+      "title": "Melatonin for circadian rhythm sleep disorders: přehled",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=melatonin+circadian+rhythm+sleep+disorders+review",
+      "type": "review"
+    },
+    {
+      "title": "Souhrn údajů o přípravku: melatonin s prodlouženým uvolňováním",
+      "url": "https://www.ema.europa.eu/en/medicines",
+      "type": "regulatory"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

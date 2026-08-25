@@ -1,0 +1,472 @@
+{
+  "id": "p21",
+  "name": "P21",
+  "aliases": [
+    "P021",
+    "peptid 021",
+    "CNTF-derived peptide"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "synthetic_peptide_analog",
+  "classNote": {
+    "cs": "Krátký peptid o jedenácti aminokyselinách, odvozený z účinné části hormonu CNTF. Na jednu aminokyselinu je navázaná adamantanová skupina, tedy objemná uhlovodíková struktura, která má molekule pomoci projít do mozku a ubránit ji před enzymy.\n\nPůvodní CNTF je růstový faktor pro nervovou tkáň a jako lék selhal na dvou věcech: špatně se dostával do mozku a tlumil chuť k jídlu. P21 měl obojí obejít a ponechat jen působení na nervové buňky.\n\nKvůli nepeptidové součásti se zde neuvádí jednopísmenná sekvence.",
+    "en": "A short eleven-amino-acid peptide derived from the active part of the hormone CNTF. One amino acid carries an adamantane group, a bulky hydrocarbon structure meant to help the molecule cross into the brain and protect it from enzymes.\n\nThe original CNTF is a growth factor for nerve tissue and failed as a drug on two counts: it entered the brain poorly and suppressed appetite. P21 was meant to bypass both and keep only the action on nerve cells.\n\nBecause of the non-peptide component, no single-letter sequence is given here."
+  },
+  "categories": [
+    "nootropic"
+  ],
+  "primaryCategory": "nootropic",
+  "history": {
+    "discoveredYear": 2013,
+    "discoveredBy": "Khalid Iqbal",
+    "originalPurpose": {
+      "cs": "Vznikl jako kandidát na lék proti Alzheimerově chorobě a příbuzným onemocněním. Výchozí myšlenkou bylo podpořit tvorbu nových nervových buněk v hipokampu, tedy v oblasti, která u téhle nemoci trpí jako první.\n\nCNTF, tedy hormon, ze kterého molekula vychází, tohle uměl, ale jako lék se nedal použít. P21 měl být jeho zmenšenou a lépe použitelnou verzí.",
+      "en": "It arose as a candidate drug for Alzheimer's disease and related conditions. The starting idea was to support the formation of new nerve cells in the hippocampus, the region that suffers first in this disease.\n\nCNTF, the hormone the molecule derives from, could do this but was unusable as a drug. P21 was meant to be its smaller and more workable version."
+    },
+    "milestones": [
+      {
+        "year": 1990,
+        "event": {
+          "cs": "CNTF se zkouší jako lék na onemocnění motorických neuronů. Studie selhávají mimo jiné proto, že látka tlumí chuť k jídlu a pacienti hubnou.",
+          "en": "CNTF is tried as a drug for motor neuron disease. The trials fail partly because the substance suppresses appetite and patients lose weight."
+        }
+      },
+      {
+        "year": 2013,
+        "event": {
+          "cs": "Publikován P21 jako krátký peptid odvozený z účinné části CNTF, upravený tak, aby prošel do mozku a netlumil chuť k jídlu.",
+          "en": "P21 is published as a short peptide derived from the active part of CNTF, modified to cross into the brain and not suppress appetite."
+        }
+      },
+      {
+        "year": 2017,
+        "event": {
+          "cs": "Vycházejí další práce téže skupiny: u myších modelů Alzheimerovy choroby popisují zlepšení paměti, více nových nervových buněk a méně chorobně změněného tau proteinu.",
+          "en": "Further papers from the same group appear: in mouse models of Alzheimer's disease they describe improved memory, more new nerve cells and less pathologically altered tau protein."
+        }
+      },
+      {
+        "year": 2020,
+        "event": {
+          "cs": "Výzkum se rozšiřuje na další modely, například na vzácné vývojové onemocnění a na následky úrazu mozku. Literatura ale zůstává soustředěná kolem jednoho pracoviště.",
+          "en": "Research extends to further models, such as a rare developmental disorder and the aftermath of brain injury. The literature nevertheless remains concentrated around one laboratory."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "U člověka nebyl P21 nikdy zkoušen. Neexistuje publikovaná klinická studie žádné fáze, tedy ani farmakokinetika, ani dávkování, ani účinnost.\n\nVýzkum pokračuje na zvířatech, ale prakticky celá literatura pochází z pracoviště, kde molekula vznikla. Nezávislé zopakování je vzácné, a právě to je u téhle látky hlavní slabina.\n\nNa šedém trhu se prodává jako nootropikum a jako látka podporující tvorbu nervových buněk, obvykle draze a v malých množstvích.",
+      "en": "P21 has never been tested in humans. No published clinical trial of any phase exists, so there is no pharmacokinetics, no dosing and no efficacy data.\n\nResearch continues in animals, but practically the whole literature comes from the laboratory where the molecule was created. Independent replication is rare, and that is this substance's main weakness.\n\nOn the grey market it is sold as a nootropic and as a substance promoting the formation of nerve cells, usually at a high price and in small quantities."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeRange": "u člověka neměřeno",
+    "halfLifeSource": "unknown",
+    "halfLifeNote": {
+      "cs": "Farmakokinetika u člověka změřena nebyla, takže se poločas neuvádí jako číslo.\n\nZ toho, jak byla molekula navržena, se dá říct záměr: adamantanová skupina má peptid chránit před rozkladem a pomoci mu projít do mozku. Ve zvířecích pracích se podával podkožně i nitrožilně a účinek se hodnotil po týdnech podávání.\n\nPro praxi to znamená, že u téhle látky nejde o okamžitý účinek. Cokoli, co má dělat, se má odehrát v přestavbě nervové tkáně, tedy v týdnech.",
+      "en": "Human pharmacokinetics have not been measured, so the half-life is not given as a number.\n\nThe intent can be read from how the molecule was designed: the adamantane group is meant to protect the peptide from breakdown and help it cross into the brain. In animal work it was given subcutaneously and intravenously and the effect was assessed after weeks of dosing.\n\nIn practice that means this substance is not about an immediate effect. Whatever it is meant to do would happen in the remodelling of nerve tissue, over weeks."
+    },
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje. Ve zvířecích pracích se podával injekčně.",
+      "en": "It does not work by mouth. Animal work gave it by injection."
+    },
+    "metabolism": {
+      "cs": "Podrobné údaje publikované nejsou. Peptidová část podléhá štěpení peptidázami, adamantanová skupina rozklad zpomaluje.",
+      "en": "No detailed data are published. The peptide part is cleaved by peptidases; the adamantane group slows breakdown."
+    }
+  },
+  "evidence": {
+    "grade": "D",
+    "summary": {
+      "cs": "Data pocházejí výhradně ze zvířat a z buněk. U člověka neproběhla jediná studie.\n\nCo doloženo je: v myších modelech Alzheimerovy choroby a příbuzných onemocnění zlepšovalo podávání výsledky v testech paměti, zvyšovalo počet nově vznikajících nervových buněk v hipokampu a snižovalo množství chorobně změněného tau proteinu. Popsané je i to, že látka na rozdíl od původního CNTF netlumí chuť k jídlu.\n\nCo doloženo není: cokoli u člověka. Ani dávka, ani bezpečnost, ani to, jestli se podaný peptid dostane do mozku.\n\nA je tu jedna okolnost, která platí pro celý záznam. Prakticky všechny publikace pocházejí z pracoviště, kde molekula vznikla. Nezávislé zopakování je u vědeckého nálezu to, co ho promění z tvrzení v poznatek, a tady chybí.",
+      "en": "The data come exclusively from animals and cells. Not a single study has been done in humans.\n\nWhat is documented: in mouse models of Alzheimer's disease and related conditions, dosing improved memory test performance, increased the number of newly forming nerve cells in the hippocampus and reduced pathologically altered tau protein. It is also described that, unlike the original CNTF, the substance does not suppress appetite.\n\nWhat is not documented: anything in humans. Not the dose, not safety, not whether the injected peptide reaches the brain.\n\nAnd one circumstance applies to the whole entry. Practically all publications come from the laboratory where the molecule was created. Independent replication is what turns a scientific finding from a claim into knowledge, and here it is missing."
+    },
+    "humanTrialCount": 0,
+    "findings": [
+      {
+        "claim": {
+          "cs": "U myších modelů Alzheimerovy choroby zlepšovalo podávání výsledky v testech paměti.",
+          "en": "In mouse models of Alzheimer's disease, dosing improved memory test performance."
+        },
+        "species": "mouse",
+        "studyType": "animal",
+        "outcome": "positive",
+        "citation": "Práce skupiny, která P21 vyvinula, myší modely Alzheimerovy choroby."
+      },
+      {
+        "claim": {
+          "cs": "Podávání zvyšovalo počet nově vznikajících nervových buněk v hipokampu.",
+          "en": "Dosing increased the number of newly forming nerve cells in the hippocampus."
+        },
+        "species": "mouse",
+        "studyType": "animal",
+        "outcome": "positive",
+        "citation": "Táž skupina, hodnocení neurogeneze v gyrus dentatus."
+      },
+      {
+        "claim": {
+          "cs": "Na rozdíl od původního CNTF látka u zvířat netlumila chuť k jídlu.",
+          "en": "Unlike the original CNTF, the substance did not suppress appetite in animals."
+        },
+        "species": "mouse",
+        "studyType": "animal",
+        "outcome": "positive",
+        "citation": "Srovnání P21 s CNTF v hlodavčích modelech."
+      }
+    ],
+    "replicationStatus": "single_group_only"
+  },
+  "risk": {
+    "tier": "R3",
+    "reasons": [
+      {
+        "cs": "Neexistují žádná humánní data, ani o účinku, ani o bezpečnosti. Látka nebyla nikdy podána člověku v publikované studii.",
+        "en": "No human data exist, on effect or on safety. The substance has never been given to a human in a published study."
+      },
+      {
+        "cs": "Prakticky celá literatura pochází z jednoho pracoviště. Nezávislé zopakování chybí, takže i zvířecí nálezy stojí na jednom zdroji.",
+        "en": "Practically the whole literature comes from one laboratory. Independent replication is missing, so even the animal findings rest on a single source."
+      },
+      {
+        "cs": "Molekula je navržená tak, aby prošla do mozku. To je u látky bez bezpečnostních dat důvod k opatrnosti, ne prodejní argument.",
+        "en": "The molecule is designed to cross into the brain. For a substance without safety data that is a reason for caution, not a selling point."
+      },
+      {
+        "cs": "Prášek ze šedého trhu nemá zaručený obsah a u vzácně prodávané látky je riziko záměny vyšší než u běžného zboží.",
+        "en": "Grey-market powder has no guaranteed content, and for a rarely sold substance the risk of substitution is higher than for common goods."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Nejsou publikovány, protože se látka u lidí nikdy nepodávala.",
+        "en": "None published, because the substance has never been given to humans."
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Podpora vzniku nových nervových buněk zní neškodně, ale u zdravého dospělého mozku není jasné, co znamená. Hipokampus přestavuje spoje podle toho, co se používá, a zásah do téhle regulace nikdo nesledoval.",
+        "en": "Promoting the formation of new nerve cells sounds harmless, but in a healthy adult brain it is unclear what it means. The hippocampus rebuilds connections according to what is used, and nobody has followed what interfering with that regulation does."
+      },
+      {
+        "cs": "Popisovaný mechanismus zasahuje do signální dráhy sdílené s imunitním systémem. Dlouhodobé důsledky nikdo nezkoumal.",
+        "en": "The described mechanism interferes with a signalling pathway shared with the immune system. Nobody has studied the long-term consequences."
+      },
+      {
+        "cs": "Původní CNTF u pacientů selhal mimo jiné kvůli hubnutí a dalším potížím. Že se u P21 tyhle potíže u zvířat neobjevily, neznamená, že se neobjeví u člověka.",
+        "en": "The original CNTF failed in patients partly because of weight loss and other problems. That these problems did not appear with P21 in animals does not mean they will not appear in a human."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "CNTF je růstový faktor pro nervovou tkáň. V pokusech chrání nervové buňky a podporuje vznik nových, ale jako lék neuspěl: špatně se dostával do mozku a tlumil chuť k jídlu natolik, že pacienti ve studiích hubli.\n\nP21 je pokus vzít z téhle molekuly jen tu část, která působí na nervové buňky. Z CNTF byl vybrán krátký úsek a doplněn o adamantanovou skupinu, která má peptid ochránit a pomoci mu projít do mozku.\n\nPopisované působení jde přes částečné tlumení jedné signální dráhy, čímž se podle autorů uvolní brzda vzniku nových nervových buněk. V myších modelech se to projevilo více nově vznikajícími buňkami v hipokampu a lepšími výsledky v testech paměti.\n\nCo z toho platí u člověka, neví nikdo. Tvorba nových nervových buněk v dospělém lidském hipokampu je sama o sobě předmětem sporu mezi odborníky.",
+    "en": "CNTF is a growth factor for nerve tissue. In experiments it protects nerve cells and promotes the formation of new ones, but it failed as a drug: it entered the brain poorly and suppressed appetite enough that patients in trials lost weight.\n\nP21 is an attempt to take from that molecule only the part acting on nerve cells. A short stretch was selected from CNTF and given an adamantane group meant to protect the peptide and help it cross into the brain.\n\nThe described action goes through partially suppressing one signalling pathway, which according to the authors releases a brake on the formation of new nerve cells. In mouse models this showed up as more newly forming cells in the hippocampus and better memory test performance.\n\nWhat of this holds in humans nobody knows. Whether new nerve cells form in the adult human hippocampus at all is itself a matter of dispute among specialists."
+  },
+  "mechanismSimple": {
+    "cs": "Je to zkrácená verze růstového faktoru pro nervovou tkáň, upravená tak, aby prošla do mozku a netlumila chuť k jídlu. U myší přibylo nových nervových buněk a zlepšila se paměť. U člověka nebyla nikdy zkoušena a téměř všechny práce pocházejí z jednoho pracoviště.",
+    "en": "It is a shortened version of a nerve tissue growth factor, modified to cross into the brain and not suppress appetite. In mice new nerve cells increased and memory improved. It has never been tested in a human and almost all the papers come from one laboratory."
+  },
+  "claimedUses": [
+    {
+      "cs": "Zlepšení paměti a učení",
+      "en": "Improved memory and learning"
+    },
+    {
+      "cs": "Podpora vzniku nových nervových buněk",
+      "en": "Support for the formation of new nerve cells"
+    },
+    {
+      "cs": "Pomoc při demenci a po úrazu mozku",
+      "en": "Help with dementia and after brain injury"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "U myší lepší výsledky v testech paměti",
+      "en": "Better memory test performance in mice"
+    },
+    {
+      "cs": "U myší více nově vznikajících nervových buněk v hipokampu",
+      "en": "More newly forming nerve cells in the mouse hippocampus"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Zvyšuje tvorbu nových nervových buněk, takže zlepší paměť i zdravému člověku.",
+        "en": "It increases the formation of new nerve cells, so it will improve memory even in a healthy person."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "První část je doložená u myší a je to slušný nález. Druhá část je krok, který data neunesou.\n\nVšechny pokusy proběhly na modelech nemoci, tedy u zvířat s poškozenou nervovou tkání. Tam má podpora obnovy co napravovat. U zdravého mozku takový nález neexistuje.\n\nA je tu ještě jedna vrstva. Jestli v dospělém lidském hipokampu vůbec nové nervové buňky vznikají, je mezi odborníky předmětem sporu. Stavět na tom očekávání u zdravého člověka je předčasné.",
+        "en": "The first part is documented in mice and is a decent finding. The second part is a step the data cannot bear.\n\nAll the experiments were in disease models, in animals with damaged nerve tissue. There, supporting repair has something to repair. No such finding exists for a healthy brain.\n\nAnd there is one more layer. Whether new nerve cells form in the adult human hippocampus at all is disputed among specialists. Building expectations for a healthy person on that is premature."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Je to CNTF bez jeho vedlejších účinků.",
+        "en": "It is CNTF without its side effects."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Přesně tak byla molekula navržena a u zvířat to vyšlo: P21 na rozdíl od CNTF chuť k jídlu netlumil.\n\nZ toho ale neplyne, že nemá vedlejší účinky žádné. Znamená to jen, že jeden konkrétní účinek, kvůli kterému původní látka selhala, se u zvířat neobjevil.\n\nCo se u člověka objeví, se neví, protože se to nikdy nezkoušelo. A platí tu obecné pravidlo z tohohle katalogu: absence hlášených potíží u látky, kterou nikdo nesleduje, není důkaz bezpečnosti.",
+        "en": "That is exactly how the molecule was designed, and in animals it worked: unlike CNTF, P21 did not suppress appetite.\n\nBut it does not follow that it has no side effects at all. It means only that one specific effect, the one that sank the original substance, did not appear in animals.\n\nWhat will appear in a human is unknown, because it has never been tried. And the general rule of this catalogue applies: the absence of reported problems for a substance nobody monitors is not evidence of safety."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Studie ukázaly, že snižuje tau protein, takže funguje na Alzheimerovu chorobu.",
+        "en": "Studies showed it lowers tau protein, so it works for Alzheimer's disease."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Nález o tau proteinu je z myších modelů a je zajímavý. Cesta od myšího modelu k léku na Alzheimerovu chorobu je ale poseta neúspěchy a je jednou z nejdelších v celé medicíně.\n\nMyší modely téhle nemoci navíc nejsou samotnou nemocí. Jsou to zvířata upravená tak, aby se u nich objevily některé znaky, a řada látek, které v nich fungovaly, u pacientů nezměnila nic.\n\nU P21 navíc chybí i první krok, tedy studie u lidí jakéhokoli rozsahu.",
+        "en": "The tau finding comes from mouse models and is interesting. But the road from a mouse model to an Alzheimer's drug is littered with failures and is one of the longest in all of medicine.\n\nMouse models of this disease are also not the disease itself. They are animals engineered to show some of its features, and many substances that worked in them changed nothing in patients.\n\nWith P21 even the first step is missing, namely a human study of any size."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": false,
+    "dataOrigin": "animal_extrapolation",
+    "route": [
+      "subcutaneous",
+      "intranasal"
+    ],
+    "unit": "mcg",
+    "notes": {
+      "cs": "Ověřené dávkování pro člověka neexistuje a čísla se zde neuvádějí.\n\nČísla, která kolují v komunitních zdrojích, vznikla přepočtem z myších dávek na kilogram tělesné hmotnosti. Takový přepočet je odhad i v nejlepším případě, a tady k němu chybí jakákoli humánní kontrola.\n\nZa zmínku stojí, že ve zvířecích pracích se podávalo dlouhodobě, řádově týdny až měsíce, a účinek se hodnotil až na konci. Krátké vyzkoušení tedy nemá u téhle látky co ukázat.",
+      "en": "No validated human dosing exists and no figures are given here.\n\nThe numbers circulating in community sources were produced by converting mouse doses per kilogram of body weight. Such a conversion is a guess at best, and here it has no human check at all.\n\nWorth noting that animal work dosed long-term, over weeks to months, and assessed the effect only at the end. A brief trial therefore has nothing to show with this substance."
+    }
+  },
+  "cycling": {
+    "notes": {
+      "cs": "Doporučení k délce podávání neexistují. Ve zvířecích pracích se podávalo souvisle po dobu pokusu.\n\nCo z toho plyne pro pauzy, nikdo neřešil. U látky zasahující do přestavby nervové tkáně by případný účinek nastupoval i odeznívat v týdnech, takže krátké kúry s pauzami nedávají zvláštní smysl.",
+      "en": "There are no recommendations on dosing length. Animal work dosed continuously for the duration of the experiment.\n\nWhat that implies for breaks has not been addressed. For a substance interfering with nerve tissue remodelling, any effect would both build and fade over weeks, so short courses with breaks make little sense."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      5,
+      10
+    ],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce nebo v mrazáku, chráněný před světlem.",
+      "en": "Powder refrigerated or frozen, protected from light."
+    },
+    "storageReconstituted": {
+      "cs": "Po naředění v chladničce, netřepat. Data o stabilitě naředěného roztoku publikována nejsou, proto zde není uveden počet dnů.",
+      "en": "Refrigerated after reconstitution, do not shake. No stability data for the reconstituted solution are published, so no number of days is given here."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Ředí se jako ostatní peptidy. Voda se nechá stékat po stěně vialky a vialka se převaluje mezi prsty, netřepe.\n\nU téhle látky je ale praktičtější poznámka jiná. P21 se prodává vzácně a draze, nemá barvu, měřitelný ukazatel ani okamžitý účinek. Ověřit, co je ve vialce, tedy nelze ničím, co má člověk doma. To platí i o tom, jestli je v ní vůbec peptid s adamantanovou skupinou, nebo jen něco levnějšího.",
+      "en": "It is reconstituted like other peptides. The water is let run down the vial wall and the vial is rolled between the fingers, not shaken.\n\nBut a different note is more practical here. P21 is sold rarely and expensively, has no colour, no measurable marker and no immediate effect. Nothing available at home can verify what is in the vial, including whether it holds a peptide with an adamantane group at all rather than something cheaper."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [
+      {
+        "cs": "Reakce v místě vpichu",
+        "en": "Injection site reaction"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Bolest hlavy",
+        "en": "Headache"
+      },
+      {
+        "cs": "Přechodná únava",
+        "en": "Transient fatigue"
+      }
+    ],
+    "serious": [],
+    "frequencyDataSource": "anecdotal",
+    "onsetTiming": {
+      "cs": "Popisované potíže se objevují krátce po podání. Cokoli, co má látka podle tvrzení dělat, by se projevovalo v týdnech.",
+      "en": "The reported complaints appear shortly after dosing. Anything the substance is claimed to do would show up over weeks."
+    },
+    "reversibility": {
+      "cs": "Popsané potíže po vysazení odezní. O čemkoli, co by se odehrávalo v nervové tkáni, data nejsou.",
+      "en": "The reported complaints resolve after stopping. About anything happening in nerve tissue there are no data."
+    },
+    "note": {
+      "cs": "Pro P21 u lidí neexistuje žádný zdroj frekvencí nežádoucích účinků. Žádná klinická studie, žádná hlášení, žádný registr.\n\nRoztřídění výše proto vychází z anekdotických zpráv a týká se toho, co se dá zaznamenat hned po injekci.\n\nZa zmínku stojí, co se sledovat nedá. Zásah do přestavby nervové tkáně by se neprojevil jako reakce po podání, ale pomalu a nenápadně, a bez cíleného sledování by ho nikdo se zdrojem nespojil.",
+      "en": "For P21 in humans there is no source of adverse effect frequencies. No clinical trial, no reporting, no registry.\n\nThe grouping above therefore comes from anecdotal reports and concerns what can be noticed right after an injection.\n\nWorth noting what cannot be monitored. Interference with nerve tissue remodelling would not show up as a reaction after dosing but slowly and inconspicuously, and without deliberate follow-up nobody would connect it to the source."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Dětský a dospívající věk",
+        "en": "Childhood and adolescence"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Aktivní nádorové onemocnění",
+        "en": "Active malignancy"
+      },
+      {
+        "cs": "Nevyšetřené potíže s pamětí",
+        "en": "Uninvestigated memory problems"
+      },
+      {
+        "cs": "Autoimunitní onemocnění",
+        "en": "Autoimmune disease"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Lidé s nevyšetřenými potížemi s pamětí",
+          "en": "People with uninvestigated memory problems"
+        },
+        "concern": {
+          "cs": "Zhoršující se paměť má příčinu, kterou je potřeba najít. Řada příčin je léčitelná a odklad vyšetření je u nich to nejhorší, co se dá udělat.",
+          "en": "Worsening memory has a cause that needs finding. Many causes are treatable, and delaying investigation is the worst thing that can be done about them."
+        },
+        "severity": "caution"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Žádná data. Zásah do růstových signálů nervové tkáně v době vývoje plodu není namístě.",
+          "en": "No data. Interfering with nerve tissue growth signals while a fetus is developing is not appropriate."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Nedospělí",
+          "en": "Minors"
+        },
+        "concern": {
+          "cs": "Žádná data. Mozek dospívajícího přestavuje spoje sám a intenzivně.",
+          "en": "No data. An adolescent brain remodels connections intensively on its own."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Léky tlumící imunitu",
+        "description": {
+          "cs": "Popisovaný mechanismus zasahuje do signální dráhy sdílené s imunitním systémem. Jestli se působení sčítá, nikdo neměřil.",
+          "en": "The described mechanism interferes with a signalling pathway shared with the immune system. Whether the effects add up nobody has measured."
+        },
+        "severity": "low",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Zhoršení paměti nebo zmatenost",
+        "en": "Worsening memory or confusion"
+      },
+      {
+        "cs": "Přetrvávající bolest hlavy",
+        "en": "Persistent headache"
+      },
+      {
+        "cs": "Vyrážka nebo otok obličeje po podání",
+        "en": "Rash or facial swelling after dosing"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Vyšetření příčiny potíží s pamětí dřív, než se začne cokoli podávat",
+        "en": "Investigation of the cause of memory problems before anything is given"
+      },
+      {
+        "cs": "Objektivní záznam toho, co se má zlepšit, protože jinak zbývá jen dojem",
+        "en": "An objective record of what is meant to improve, because otherwise only impression remains"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "cerebrolysin",
+      "relationship": "theoretical_synergy",
+      "rationale": {
+        "cs": "Obě látky mají podporovat nervovou tkáň, každá jinou cestou. Cerebrolysin je směs peptidů z mozkové tkáně, P21 cílená molekula odvozená od jednoho růstového faktoru.\n\nÚvaha o doplnění je hodnověrná, ale studie neexistuje. A rozdíl v podkladu je výrazný: cerebrolysin má za sebou klinické studie u pacientů, byť rozporuplné, a v některých zemích registraci. P21 nemá u člověka nic.",
+        "en": "Both substances are meant to support nerve tissue, each by a different route. Cerebrolysin is a mixture of peptides from brain tissue; P21 is a targeted molecule derived from one growth factor.\n\nThe complementarity argument is plausible but no study exists. And the difference in basis is stark: cerebrolysin has clinical trials in patients behind it, contradictory though they are, and registration in some countries. P21 has nothing in humans."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Nelze rozlišit, co dělá která látka",
+          "en": "It becomes impossible to tell which substance does what"
+        },
+        {
+          "cs": "Vysoké náklady u dvojice bez doloženého přínosu u zdravého člověka",
+          "en": "High cost for a pair with no documented benefit in a healthy person"
+        }
+      ]
+    },
+    {
+      "partnerId": "semax",
+      "relationship": "community_practice",
+      "rationale": {
+        "cs": "Kombinace se objevuje v nabídkách nootropik. Odůvodnění zní, že semax podporuje tvorbu neurotrofických faktorů a P21 vznik nových nervových buněk.\n\nJe to úvaha z mechanismů. Žádná studie dvojici nezkoumala a u P21 chybí humánní data i samostatně.\n\nPokud si někdo vybírá, u semaxu je aspoň ruská registrace a dlouhá historie používání. U P21 není ani jedno.",
+        "en": "The combination appears in nootropic listings. The rationale is that semax supports the production of neurotrophic factors and P21 the formation of new nerve cells.\n\nIt is reasoning from mechanisms. No study examined the pair, and P21 lacks human data even on its own.\n\nIf someone is choosing, semax at least has Russian registration and a long history of use. P21 has neither."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Sečtené zásahy do přestavby nervové tkáně bez možnosti je posoudit",
+          "en": "Summed interference with nerve tissue remodelling with no way to assess it"
+        },
+        {
+          "cs": "Dvojnásobná nejistota v obsahu obou vialek",
+          "en": "Doubled uncertainty about the content of both vials"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "research_chemical",
+    "detail": {
+      "cs": "Není registrovaným léčivem nikde na světě a nikdy nebyl v klinickém vývoji. Prodává se jako výzkumná chemikálie.\n\nU téhle látky je to označení výstižné: skutečně jde o molekulu, se kterou se dosud pracovalo jen v laboratoři a na zvířatech.",
+      "en": "It is not a registered medicine anywhere in the world and has never been in clinical development. It is sold as a research chemical.\n\nHere the label is apt: this really is a molecule so far worked with only in the laboratory and in animals."
+    },
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaný přípravek s touhle látkou a prodej k humánnímu použití je nezákonný.",
+      "en": "There is no registered product with this substance in Czechia or the European Union and sale for human use is unlawful."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 151,
+    "glyph": "nootropic"
+  },
+  "sources": [
+    {
+      "title": "Neurotrophic peptide P021 and its effects in models of Alzheimer's disease",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=P021+peptide+CNTF+neurogenesis+Alzheimer",
+      "type": "pubmed"
+    },
+    {
+      "title": "Ciliary neurotrophic factor: klinické neúspěchy a jejich příčiny",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=ciliary+neurotrophic+factor+clinical+trial+weight+loss",
+      "type": "review"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

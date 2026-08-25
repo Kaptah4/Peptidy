@@ -1,0 +1,467 @@
+{
+  "id": "dihexa",
+  "name": "Dihexa",
+  "aliases": [
+    "N-hexanoic-Tyr-Ile-(6) aminohexanoic amide",
+    "PNB-0408",
+    "analog angiotensinu IV"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "synthetic_peptide_analog",
+  "classNote": {
+    "cs": "Není to přirozený peptid, ale takzvaný peptidomimetikum: molekula postavená kolem krátkého peptidového základu, doplněná o mastné řetězce na obou koncích.\n\nVychází z angiotensinu IV, tedy z části hormonálního systému řídícího krevní tlak, u které se popsalo působení na paměť. Přidané řetězce mají zajistit dvě věci: aby molekula přežila v trávicím traktu a aby prošla do mozku.\n\nKvůli nepeptidovým součástem se zde neuvádí jednopísmenná sekvence.",
+    "en": "It is not a natural peptide but a so-called peptidomimetic: a molecule built around a short peptide core with fatty chains added at both ends.\n\nIt derives from angiotensin IV, part of the hormonal system governing blood pressure, in which an effect on memory was described. The added chains are meant to do two things: let the molecule survive the digestive tract and let it pass into the brain.\n\nBecause of the non-peptide parts, no single-letter sequence is given here."
+  },
+  "categories": [
+    "nootropic"
+  ],
+  "primaryCategory": "nootropic",
+  "history": {
+    "discoveredYear": 2012,
+    "discoveredBy": "Washington State University",
+    "originalPurpose": {
+      "cs": "Vznikl jako kandidát na lék proti Alzheimerově chorobě. Vycházelo se z pozorování, že angiotensin IV, tedy fragment hormonu řídícího krevní tlak, zlepšuje u zvířat učení.\n\nCílem bylo z něj vyrobit molekulu, která vydrží v těle, projde do mozku a dá se podávat ústy. Právě tahle kombinace vlastností z dihexy udělala nadějného kandidáta.",
+      "en": "It arose as a candidate drug for Alzheimer's disease. The starting point was the observation that angiotensin IV, a fragment of the hormone governing blood pressure, improves learning in animals.\n\nThe aim was to build from it a molecule that survives in the body, crosses into the brain and can be given by mouth. That combination of properties is what made dihexa a promising candidate."
+    },
+    "milestones": [
+      {
+        "year": 2012,
+        "event": {
+          "cs": "Publikována práce popisující dihexu jako mimořádně účinnou látku podporující tvorbu nervových spojů. Tvrdilo se, že působí přes růstový faktor HGF a jeho receptor c-Met.",
+          "en": "A paper is published describing dihexa as an extraordinarily potent substance promoting the formation of nerve connections. It was claimed to act through the growth factor HGF and its receptor c-Met."
+        }
+      },
+      {
+        "year": 2014,
+        "event": {
+          "cs": "Následuje práce, která tenhle mechanismus rozvádí a spojuje ho se zlepšením paměti u zvířat. Kolem dihexy vzniká pověst nejsilnějšího nootropika, jaké existuje.",
+          "en": "A further paper elaborates the mechanism and links it to improved memory in animals. Dihexa acquires a reputation as the strongest nootropic in existence."
+        }
+      },
+      {
+        "year": 2021,
+        "event": {
+          "cs": "K oběma pracím vydávají časopisy upozornění na pochybnosti o jejich údajích. Ve stejném roce odchází z čela firmy Athira Pharma její ředitelka, spoluautorka těchto prací, kvůli vyšetřování úprav obrázků ve své disertaci a v publikacích.",
+          "en": "The journals issue notices of concern about the data in both papers. In the same year the CEO of Athira Pharma, a co-author of those papers, steps down over an investigation into image manipulation in her dissertation and publications."
+        }
+      },
+      {
+        "year": 2023,
+        "event": {
+          "cs": "Athira Pharma uzavírá za deset milionů dolarů hromadnou žalobu investorů. Univerzita spoluautorce odebírá doktorát.",
+          "en": "Athira Pharma settles an investor class action for ten million dollars. The university revokes the co-author's doctorate."
+        }
+      },
+      {
+        "year": 2024,
+        "event": {
+          "cs": "Fosgonimeton, jiná molekula postavená na téže myšlence o HGF a c-Met, neuspěl ve studii u 315 pacientů s Alzheimerovou chorobou. Hlavní cíl nebyl splněn.",
+          "en": "Fosgonimeton, a different molecule built on the same HGF and c-Met idea, failed in a trial of 315 patients with Alzheimer's disease. The primary endpoint was not met."
+        }
+      },
+      {
+        "year": 2025,
+        "event": {
+          "cs": "Obě zakládající práce o dihexe jsou staženy. Důvodem jsou zfalšované nebo vymyšlené obrázky a data.",
+          "en": "Both foundational dihexa papers are retracted. The reason is falsified or fabricated images and data."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "U člověka nebyla dihexa nikdy zkoušena. Neexistuje dokončená studie účinnosti ani bezpečnosti a žádná není zaregistrovaná jako probíhající.\n\nCo se změnilo, je stav literatury. Práce, ze kterých pověst dihexy vyrostla, byly v roce 2025 staženy kvůli zfalšovaným datům. Zůstávají jiné, pozdější publikace na zvířatech, ale mechanismus, kterým se působení vysvětlovalo, přišel o svůj původní podklad.\n\nNa šedém trhu se dihexa prodává dál, obvykle jako nejsilnější nootropikum. Prodejní materiály citují právě ty stažené práce, včetně tvrzení o mnohonásobně vyšší účinnosti než u přirozených růstových faktorů.",
+      "en": "Dihexa has never been tested in humans. No completed efficacy or safety trial exists and none is registered as ongoing.\n\nWhat has changed is the state of the literature. The papers from which dihexa's reputation grew were retracted in 2025 over falsified data. Other, later animal publications remain, but the mechanism used to explain the effect lost its original support.\n\nDihexa is still sold on the grey market, usually as the strongest nootropic available. The sales material cites precisely those retracted papers, including the claim of potency many times that of natural growth factors."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeRange": "u člověka neměřeno",
+    "halfLifeSource": "unknown",
+    "halfLifeNote": {
+      "cs": "Farmakokinetika u člověka změřena nebyla. Údaje ze zvířat existují, ale část z nich pochází z prací, jejichž spolehlivost je dnes zpochybněná.\n\nCo se dá říct s jistotou, je záměr: mastné řetězce na koncích molekuly měly zajistit, aby přežila v trávicím traktu a prošla do mozku. Právě proto se dihexa prodává jako látka k užívání ústy, na rozdíl od většiny peptidů v tomhle katalogu.\n\nStojí za zmínku i praktická vlastnost, o které se v nabídkách mlčí: molekula se špatně rozpouští ve vodě. Prodejci proto dodávají roztoky v rozpouštědlech, o jejichž složení a množství se u zboží ze šedého trhu neví nic.",
+      "en": "Human pharmacokinetics have not been measured. Animal data exist, but some come from papers whose reliability is now in question.\n\nWhat can be said with certainty is the intent: the fatty chains at the ends of the molecule were meant to let it survive the digestive tract and cross into the brain. That is why dihexa is sold for oral use, unlike most peptides in this catalogue.\n\nA practical property the listings stay silent about is worth mentioning: the molecule dissolves poorly in water. Sellers therefore supply solutions in solvents whose composition and quantity are unknown for grey-market goods."
+    },
+    "oralBioavailability": {
+      "cs": "Podání ústy bylo hlavním záměrem při návrhu molekuly a zvířecí práce s ním pracují. U člověka to ověřeno nebylo.",
+      "en": "Oral administration was the main design intent and animal work uses it. It has not been verified in humans."
+    },
+    "metabolism": {
+      "cs": "Podrobné údaje publikované nejsou. Molekula obsahuje peptidový základ i nepeptidové části, takže se na jejím odbourávání podílejí jak peptidázy, tak jaterní enzymy.",
+      "en": "No detailed data are published. The molecule contains both a peptide core and non-peptide parts, so both peptidases and liver enzymes take part in its clearance."
+    }
+  },
+  "evidence": {
+    "grade": "D",
+    "summary": {
+      "cs": "U tohohle záznamu je stav důkazů sám o sobě tím nejdůležitějším sdělením.\n\nCo doloženo je: v hlodavčích modelech zlepšovala dihexa výsledky v testech učení a paměti. Takových prací je několik a nepocházejí všechny z jednoho zdroje.\n\nCo bylo staženo: dvě zakládající práce z let 2012 a 2014, tedy právě ty, které popisovaly mechanismus přes růstový faktor HGF a receptor c-Met a tvrdily mimořádnou účinnost. Staženy byly v dubnu 2025 kvůli zfalšovaným nebo vymyšleným obrázkům. Univerzita v téže věci odebrala spoluautorce doktorát.\n\nCo doloženo není: cokoli u člověka. Žádná studie účinnosti, žádná studie bezpečnosti, žádné dávkování.\n\nA je tu ještě jeden údaj, který k celkovému obrazu patří. Fosgonimeton, jiná molekula postavená na téže myšlence o HGF a c-Met, prošel řádnou studií u 315 pacientů s Alzheimerovou chorobou a hlavní cíl nesplnil.",
+      "en": "For this entry the state of the evidence is itself the most important message.\n\nWhat is documented: in rodent models dihexa improved performance in learning and memory tests. There are several such papers and they do not all come from one source.\n\nWhat was retracted: the two foundational papers from 2012 and 2014, precisely those describing the mechanism through the growth factor HGF and the receptor c-Met and claiming extraordinary potency. They were retracted in April 2025 over falsified or fabricated images. The university revoked the co-author's doctorate in the same matter.\n\nWhat is not documented: anything in humans. No efficacy trial, no safety trial, no dosing.\n\nAnd one further fact belongs to the overall picture. Fosgonimeton, a different molecule built on the same HGF and c-Met idea, went through a proper trial in 315 patients with Alzheimer's disease and missed its primary endpoint."
+    },
+    "humanTrialCount": 0,
+    "findings": [
+      {
+        "claim": {
+          "cs": "V hlodavčích modelech poškození paměti zlepšovala dihexa výsledky v testech učení.",
+          "en": "In rodent models of memory impairment, dihexa improved performance in learning tests."
+        },
+        "species": "rat",
+        "studyType": "animal",
+        "outcome": "positive",
+        "citation": "Zvířecí práce o vlivu analogů angiotensinu IV na paměť."
+      },
+      {
+        "claim": {
+          "cs": "Tvrzení o mechanismu přes růstový faktor HGF a receptor c-Met pochází z prací, které byly v roce 2025 staženy kvůli zfalšovaným datům.",
+          "en": "The claim of a mechanism through the growth factor HGF and the c-Met receptor comes from papers retracted in 2025 over falsified data."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "halted",
+        "citation": "Stažení prací z let 2012 a 2014, duben 2025."
+      }
+    ],
+    "replicationStatus": "single_group_only"
+  },
+  "risk": {
+    "tier": "R4",
+    "reasons": [
+      {
+        "cs": "Popisovaný mechanismus zapíná dráhu HGF a c-Met. To je jedna z nejlépe popsaných drah podporujících růst a šíření nádorových buněk, cíl řady protinádorových léků.",
+        "en": "The described mechanism switches on the HGF and c-Met pathway. That is one of the best described pathways promoting tumour growth and spread, the target of a number of anticancer drugs."
+      },
+      {
+        "cs": "Neexistují žádná humánní data, ani o účinku, ani o bezpečnosti. Látka nebyla nikdy podána člověku v žádné publikované studii.",
+        "en": "No human data exist, on effect or on safety. The substance has never been given to a human in any published study."
+      },
+      {
+        "cs": "Zakládající práce byly staženy kvůli zfalšovaným datům. To znamená, že i mechanismus, ze kterého se odvozuje dávka a očekávaný účinek, stojí na podkladu, který neobstál.",
+        "en": "The foundational papers were retracted over falsified data. That means even the mechanism from which the dose and the expected effect are derived rests on support that did not hold."
+      },
+      {
+        "cs": "Molekula je navržená tak, aby prošla do mozku a vydržela v těle. U látky bez bezpečnostních dat to není výhoda, ale důvod k opatrnosti.",
+        "en": "The molecule is designed to cross into the brain and persist in the body. For a substance without safety data that is not an advantage but a reason for caution."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Nejsou publikovány, protože se látka u lidí nikdy nesledovala.",
+        "en": "None published, because the substance has never been monitored in humans."
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Dráha c-Met je v onkologii natolik zavedeným cílem, že se proti ní vyvíjejí léky. Látka, která ji zapíná, je z tohohle pohledu opakem toho, co se u nádorů chce.",
+        "en": "The c-Met pathway is such an established target in oncology that drugs are developed against it. A substance that switches it on is, from that angle, the opposite of what is wanted in cancer."
+      },
+      {
+        "cs": "Podpora tvorby nervových spojů zní neškodně, ale znamená zásah do přestavby mozkové tkáně. Co to dělá u zdravého dospělého člověka, nikdo nesledoval.",
+        "en": "Promoting the formation of nerve connections sounds harmless, but it means interfering with the remodelling of brain tissue. What that does in a healthy adult has not been followed."
+      },
+      {
+        "cs": "Špatná rozpustnost ve vodě znamená, že se prodávají roztoky v rozpouštědlech. U přípravku ze šedého trhu není známo, o jaké rozpouštědlo jde a kolik ho člověk s dávkou spolyká.",
+        "en": "Poor water solubility means solutions in solvents are sold. For a grey-market product it is unknown which solvent it is and how much of it a person swallows with the dose."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Výchozí myšlenka je poctivá a starší než dihexa sama. Angiotensin IV, fragment hormonálního systému řídícího krevní tlak, zlepšuje u zvířat učení. Hledala se molekula, která by tenhle účinek zesílila a dala se podávat ústy.\n\nJak přesně dihexa působí, je ale dnes otevřená otázka. Vysvětlení, které se roky opakovalo, znělo, že zesiluje působení růstového faktoru HGF na jeho receptor c-Met, a tím podporuje vznik nových spojů mezi nervovými buňkami. Právě práce, které tohle popisovaly, byly v roce 2025 staženy kvůli zfalšovaným obrázkům.\n\nZůstává tedy pozorování ze zvířat, že něco s pamětí dělá, a chybí spolehlivý popis proč.\n\nA právě u téhle dráhy je ta mezera nepříjemná. HGF a c-Met patří mezi nejlépe popsané dráhy podporující růst a šíření nádorových buněk. Kdyby se potvrdilo, že dihexa tuhle dráhu zapíná, znamenalo by to riziko, které se u nootropika nečeká.",
+    "en": "The starting idea is honest and older than dihexa itself. Angiotensin IV, a fragment of the hormonal system governing blood pressure, improves learning in animals. The search was for a molecule that would amplify that effect and could be taken by mouth.\n\nBut how dihexa actually works is an open question today. The explanation repeated for years was that it amplifies the action of the growth factor HGF on its receptor c-Met, thereby promoting new connections between nerve cells. The very papers describing this were retracted in 2025 over falsified images.\n\nWhat remains is the animal observation that it does something to memory, without a reliable account of why.\n\nAnd with this particular pathway that gap is uncomfortable. HGF and c-Met are among the best described pathways promoting tumour growth and spread. If it were confirmed that dihexa switches this pathway on, it would mean a risk nobody expects from a nootropic."
+  },
+  "mechanismSimple": {
+    "cs": "Je to uměle vyrobená molekula odvozená od hormonu ovlivňujícího krevní tlak, navržená tak, aby prošla do mozku a šla užívat ústy. U zvířat zlepšovala paměť. Práce, které vysvětlovaly proč, byly staženy kvůli falšování dat, a u člověka nebyla nikdy zkoušena.",
+    "en": "It is an artificial molecule derived from a blood pressure hormone, designed to cross into the brain and be taken by mouth. It improved memory in animals. The papers explaining why were retracted for data falsification, and it has never been tested in a human."
+  },
+  "claimedUses": [
+    {
+      "cs": "Zlepšení paměti a učení",
+      "en": "Improved memory and learning"
+    },
+    {
+      "cs": "Podpora tvorby nervových spojů",
+      "en": "Support for the formation of nerve connections"
+    },
+    {
+      "cs": "Pomoc při poškození mozku a při demenci",
+      "en": "Help with brain damage and dementia"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "U hlodavců lepší výsledky v testech učení a paměti",
+      "en": "Better performance in learning and memory tests in rodents"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Je mnohonásobně silnější než přirozené růstové faktory v mozku.",
+        "en": "It is many times stronger than the brain's natural growth factors."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Tohle tvrzení pochází přímo z prací, které byly v roce 2025 staženy kvůli zfalšovaným nebo vymyšleným obrázkům.\n\nČíslo o mnohonásobné převaze nad přirozeným růstovým faktorem se přitom v nabídkách opakuje dodnes a bývá hlavním prodejním argumentem. Opírá se o zdroj, který byl stažen.\n\nStažení práce neznamená, že látka nefunguje. Znamená, že konkrétní data, kterými se to dokládalo, neobstála. U tvrzení o síle účinku tedy nezbylo nic, o co by se dalo opřít.",
+        "en": "This claim comes directly from the papers retracted in 2025 over falsified or fabricated images.\n\nThe figure about being many times more potent than a natural growth factor is still repeated in listings and tends to be the main selling point. It rests on a source that has been retracted.\n\nA retraction does not mean the substance does not work. It means the specific data used to show it did not hold. For claims about potency, nothing is left to rest on."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Je to nejsilnější nootropikum, jaké existuje.",
+        "en": "It is the strongest nootropic there is."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Tahle pověst vznikla ze stejného zdroje jako předchozí tvrzení a stojí na stejném podkladu.\n\nU člověka přitom nebyla dihexa nikdy zkoušena. Neexistuje jediná studie, ze které by šlo sílu účinku odvodit, natož ji s něčím srovnat.\n\nA co je pro celý obor podstatnější: jiná molekula postavená na téže myšlence prošla řádnou studií u 315 pacientů s Alzheimerovou chorobou a hlavní cíl nesplnila. To nevyvrací dihexu přímo, ale ukazuje, že cesta přes HGF a c-Met zatím u lidí nikam nevedla.",
+        "en": "This reputation comes from the same source as the previous claim and rests on the same foundation.\n\nMeanwhile dihexa has never been tested in a human. There is not a single study from which potency could be inferred, let alone compared with anything.\n\nAnd something more important for the whole field: another molecule built on the same idea went through a proper trial in 315 Alzheimer's patients and missed its primary endpoint. That does not refute dihexa directly, but it shows the HGF and c-Met route has so far led nowhere in humans."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Podporuje růst nervových spojů, což je jednoznačně dobře.",
+        "en": "It promotes the growth of nerve connections, which is unambiguously good."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "U poškozené tkáně dává podpora obnovy smysl a je to celý důvod, proč se látka vyvíjela jako lék na Alzheimerovu chorobu.\n\nU zdravého člověka je situace jiná. Mozek nepřestavuje spoje náhodně, ale podle toho, co se používá, a zásah do téhle regulace není samozřejmě prospěšný.\n\nA je tu druhá vrstva, která se v diskusích ztrácí. Dráha, přes kterou má látka působit, patří mezi nejznámější dráhy podporující růst nádorů. Podpora růstu není v těle vlastnost, která by se dala zapnout jen tam, kde ji člověk chce.",
+        "en": "In damaged tissue, supporting repair makes sense, and it is the whole reason the substance was developed as an Alzheimer's drug.\n\nIn a healthy person the situation differs. The brain does not rebuild connections at random but according to what is used, and interfering with that regulation is not automatically beneficial.\n\nAnd there is a second layer that gets lost in discussions. The pathway the substance is meant to act through is among the best known pathways promoting tumour growth. Growth promotion is not a property that can be switched on only where a person wants it."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": false,
+    "dataOrigin": "animal_extrapolation",
+    "route": [
+      "oral",
+      "subcutaneous"
+    ],
+    "unit": "mg",
+    "notes": {
+      "cs": "Ověřené dávkování pro člověka neexistuje a čísla se zde neuvádějí.\n\nMá to jeden důvod navíc oproti ostatním látkám v katalogu. Čísla, která kolují v komunitních zdrojích, byla odvozena z předpokládané síly účinku, a ten předpoklad pochází ze stažených prací. Přepočet tedy nestojí jen na nejistém základu, ale na základu, který byl zpochybněn kvůli falšování dat.\n\nDruhá praktická poznámka se týká formy. Molekula se špatně rozpouští ve vodě, takže se prodává v rozpouštědlech nebo jako prášek k rozpuštění v nich. Kolik rozpouštědla člověk s dávkou spolkne, se z označení obvykle nepozná.",
+      "en": "No validated human dosing exists and no figures are given here.\n\nThere is one reason beyond those applying to other substances in the catalogue. The numbers circulating in community sources were derived from an assumed potency, and that assumption comes from the retracted papers. So the conversion rests not merely on uncertain ground but on ground called into question over data falsification.\n\nThe second practical note concerns the form. The molecule dissolves poorly in water, so it is sold in solvents or as powder to be dissolved in them. How much solvent a person swallows with a dose usually cannot be told from the label."
+    }
+  },
+  "cycling": {
+    "notes": {
+      "cs": "Doporučení k délce podávání neexistují, protože neexistuje ani dávkování.\n\nCo se v komunitní praxi objevuje, jsou krátké kúry s odůvodněním, že u látky podporující růst nervových spojů není trvalé podávání namístě. Ta úvaha je rozumná, ale změřená není.",
+      "en": "There are no recommendations on dosing length, because there is no dosing either.\n\nWhat appears in community practice are short courses, justified by the idea that continuous use is inappropriate for a substance promoting the growth of nerve connections. The reasoning is sensible but unmeasured."
+    }
+  },
+  "reconstitution": {
+    "applicable": false,
+    "commonVialSizes": [],
+    "diluent": "nevztahuje se, prodává se v roztoku nebo jako prášek do rozpouštědla",
+    "storageLyophilized": {
+      "cs": "",
+      "en": ""
+    },
+    "storageReconstituted": {
+      "cs": "",
+      "en": ""
+    },
+    "lightSensitive": false,
+    "notes": {
+      "cs": "Neředí se jako peptid v bakteriostatické vodě. Molekula je ve vodě špatně rozpustná a prodává se buď jako hotový roztok, nebo jako prášek určený k rozpuštění v organickém rozpouštědle.\n\nPrávě tady vzniká nejistota, která u ostatních položek v katalogu nemá obdobu. U peptidu se ředí čistou vodou a jediná otázka je, kolik jí použít. U dihexy člověk polyká i rozpouštědlo, o kterém neví, co je zač.",
+      "en": "It is not reconstituted like a peptide in bacteriostatic water. The molecule dissolves poorly in water and is sold either as a ready solution or as powder to be dissolved in an organic solvent.\n\nThis is where an uncertainty arises with no parallel elsewhere in the catalogue. With a peptide, plain water is used and the only question is how much. With dihexa a person also swallows a solvent whose identity is unknown."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [],
+    "uncommon": [],
+    "serious": [],
+    "frequencyDataSource": "none",
+    "note": {
+      "cs": "Pro dihexu u lidí neexistuje žádný zdroj údajů o nežádoucích účincích: žádná klinická studie, žádná hlášení, žádný registr.\n\nPrázdné sloupce tedy neznamenají bezpečnost, ale absenci sledování.\n\nU téhle látky je navíc namístě říct, jak by případný závažný účinek vypadal. Nešlo by o reakci po užití, ale o něco, co se rozvíjí měsíce až roky a co by nikdo se sedmi lety starým užíváním nootropika nespojil.",
+      "en": "For dihexa in humans there is no source of adverse effect data: no clinical trial, no reporting, no registry.\n\nEmpty columns therefore mean not safety but an absence of monitoring.\n\nAnd it is worth saying what a serious effect would look like here. It would not be a reaction after a dose but something developing over months to years, which nobody would connect with having taken a nootropic seven years earlier."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Aktivní nádorové onemocnění",
+        "en": "Active malignancy"
+      },
+      {
+        "cs": "Nádor v anamnéze",
+        "en": "History of cancer"
+      },
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Dětský a dospívající věk",
+        "en": "Childhood and adolescence"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Nevyšetřené potíže s pamětí",
+        "en": "Uninvestigated memory problems"
+      },
+      {
+        "cs": "Onemocnění jater",
+        "en": "Liver disease"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Onkologická anamnéza",
+          "en": "History of cancer"
+        },
+        "concern": {
+          "cs": "Dráha HGF a c-Met, přes kterou má látka působit, patří mezi nejlépe popsané dráhy podporující růst a šíření nádorů. U člověka s nádorem v anamnéze je to nejzávažnější obava v celém tomhle záznamu.",
+          "en": "The HGF and c-Met pathway the substance is meant to act through is among the best described pathways promoting tumour growth and spread. In someone with a history of cancer this is the gravest concern in this entire entry."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé s nevyšetřenými potížemi s pamětí",
+          "en": "People with uninvestigated memory problems"
+        },
+        "concern": {
+          "cs": "Zhoršující se paměť má příčinu, kterou je potřeba najít. Řada příčin je léčitelná, od nedostatku vitaminu B12 po poruchy štítné žlázy nebo spánkovou apnoi.",
+          "en": "Worsening memory has a cause that needs finding. Many causes are treatable, from vitamin B12 deficiency to thyroid disorders or sleep apnoea."
+        },
+        "severity": "caution"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Žádná data. Zásah do růstových drah v době vývoje plodu je obzvlášť nevhodný.",
+          "en": "No data. Interfering with growth pathways while a fetus is developing is especially inappropriate."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Nedospělí",
+          "en": "Minors"
+        },
+        "concern": {
+          "cs": "Žádná data. Mozek dospívajícího přestavuje spoje sám a intenzivně, zásah do téhle přestavby nemá čím být odůvodněn.",
+          "en": "No data. An adolescent brain remodels connections intensively on its own, and interfering with that remodelling has nothing to justify it."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Protinádorová léčba cílená na c-Met",
+        "description": {
+          "cs": "Řada protinádorových léků tuhle dráhu blokuje. Látka, která ji má zapínat, jde přímo proti smyslu takové léčby.",
+          "en": "A number of anticancer drugs block this pathway. A substance meant to switch it on works directly against such treatment."
+        },
+        "severity": "high",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Nový nebo zvětšující se útvar kdekoli na těle",
+        "en": "A new or growing lump anywhere on the body"
+      },
+      {
+        "cs": "Nevysvětlený úbytek hmotnosti",
+        "en": "Unexplained weight loss"
+      },
+      {
+        "cs": "Bolesti hlavy, které se stupňují, nebo změny vidění",
+        "en": "Escalating headaches or changes in vision"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Běžná preventivní vyšetření podle věku, protože u látky zapínající růstovou dráhu je to jediná smysluplná kontrola",
+        "en": "Routine age-appropriate screening, since for a substance switching on a growth pathway that is the only meaningful check"
+      },
+      {
+        "cs": "Vyšetření příčiny potíží s pamětí dřív, než se začne cokoli užívat",
+        "en": "Investigation of the cause of memory problems before taking anything"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "semax",
+      "relationship": "community_practice",
+      "rationale": {
+        "cs": "Obě látky se prodávají jako podpora paměti a v komunitní praxi se kombinují. Odůvodnění zní, že každá působí jinou cestou.\n\nRozdíl v kvalitě podkladu je ale výrazný. Semax má ruskou registraci, třicet let používání a klinické studie u pacientů s poškozením mozku. Dihexa nemá u člověka nic a její zakládající práce byly staženy.\n\nStojí za zmínku i to, že se u dihexy nedá poznat, jestli něco dělá. Nemá okamžitý účinek a jediné, co zbývá, je subjektivní dojem.",
+        "en": "Both substances are sold as memory support and are combined in community practice. The rationale is that each acts by a different route.\n\nBut the difference in the quality of the basis is stark. Semax has Russian registration, thirty years of use and clinical trials in patients with brain damage. Dihexa has nothing in humans and its foundational papers were retracted.\n\nIt is also worth noting that with dihexa there is no way to tell whether anything is happening. It has no immediate effect and all that remains is subjective impression."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Nelze rozlišit, co dělá která látka",
+          "en": "It becomes impossible to tell which substance does what"
+        },
+        {
+          "cs": "K neznámému riziku dihexy se přidává další neregistrovaná látka",
+          "en": "Another unregistered substance is added to dihexa's unknown risk"
+        }
+      ]
+    },
+    {
+      "partnerId": "cerebrolysin",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Obě látky mají podle tvrzení podporovat obnovu nervové tkáně, jen jinou cestou. Cerebrolysin je směs peptidů z mozkové tkáně, dihexa uměle vyrobená molekula.\n\nKombinace nepřidává mechanismus, který by se dal popsat, protože ani u jedné z látek není mechanismus u člověka spolehlivě doložený.\n\nRozdíl je ale v tom, co za nimi stojí. Cerebrolysin má za sebou klinické studie, byť rozporuplné, a v některých zemích registraci. Dihexa nemá ani jedno.",
+        "en": "Both substances are claimed to support nerve tissue repair, by different routes. Cerebrolysin is a mixture of peptides from brain tissue; dihexa is an artificial molecule.\n\nThe combination adds no describable mechanism, because for neither substance is the mechanism reliably documented in humans.\n\nThe difference lies in what stands behind them. Cerebrolysin has clinical trials behind it, contradictory though they are, and registration in some countries. Dihexa has neither."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Sečtené zásahy do přestavby nervové tkáně bez možnosti je posoudit",
+          "en": "Summed interference with nerve tissue remodelling with no way to assess it"
+        },
+        {
+          "cs": "Vysoké náklady bez doloženého přínosu",
+          "en": "High cost with no documented benefit"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "research_chemical",
+    "detail": {
+      "cs": "Není registrovaným léčivem nikde na světě a nikdy nebyla v klinickém vývoji u člověka. Prodává se jako výzkumná chemikálie.\n\nZa zmínku stojí, jak se prodejní materiály vyrovnávají se stažením zakládajících prací: většinou nijak. Citace na ně zůstávají a čísla o účinnosti se opakují dál.",
+      "en": "It is not a registered medicine anywhere in the world and has never been in clinical development in humans. It is sold as a research chemical.\n\nIt is worth noting how sales material deals with the retraction of the foundational papers: mostly not at all. The citations remain and the potency figures are still repeated."
+    },
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaný přípravek s touhle látkou a prodej k humánnímu použití je nezákonný.\n\nNabídky se pohybují v šedé zóně takzvaných výzkumných chemikálií a často je doprovázejí odkazy na vědecké práce, které dnes už neplatí.",
+      "en": "There is no registered product with this substance in Czechia or the European Union and sale for human use is unlawful.\n\nOfferings sit in the grey zone of so-called research chemicals and are often accompanied by references to scientific papers that no longer stand."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 267,
+    "glyph": "nootropic"
+  },
+  "sources": [
+    {
+      "title": "Dihexa: přehled dostupných dat a stavu výzkumu, Cognitive Vitality",
+      "url": "https://www.alzdiscovery.org/uploads/cognitive_vitality_media/Dihexa_1.pdf",
+      "type": "review"
+    },
+    {
+      "title": "Athira Pharma: topline results from phase 2/3 LIFT-AD trial of fosgonimeton",
+      "url": "https://www.globenewswire.com/news-release/2024/09/03/2940069/0/en/Athira-Pharma-Announces-Topline-Results-from-Phase-2-3-LIFT-AD-Clinical-Trial-of-Fosgonimeton-for-Mild-to-Moderate-Alzheimer-s-Disease.html",
+      "type": "other"
+    },
+    {
+      "title": "Retraction notices to the 2012 and 2014 dihexa papers, April 2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=dihexa+retraction+hepatocyte+growth+factor",
+      "type": "regulatory"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

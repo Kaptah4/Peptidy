@@ -1,0 +1,423 @@
+{
+  "id": "n-acetyl-selank-amidat",
+  "name": "N-acetyl selank amidát",
+  "aliases": [
+    "NA-Selank-amidate",
+    "N-acetyl selank amide",
+    "acetylovaný selank"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "synthetic_peptide_analog",
+  "classNote": {
+    "cs": "Selank se dvěma chemickými úpravami na koncích řetězce: acetylovou skupinou na začátku a amidovou na konci.\n\nObě mají chránit peptid před enzymy, které ho rozkládají od konců. Molekula tak vydrží déle než původní selank.\n\nJe to ale jiná látka. Registrovaný ruský přípravek obsahuje neupravený selank a všechna data se týkají jeho.",
+    "en": "Selank with two chemical modifications at the ends of the chain: an acetyl group at the start and an amide group at the end.\n\nBoth are meant to protect the peptide from the enzymes that break it down from its ends. The molecule therefore lasts longer than the original selank.\n\nBut it is a different substance. The registered Russian product contains unmodified selank and all the data concern that."
+  },
+  "categories": [
+    "nootropic"
+  ],
+  "primaryCategory": "nootropic",
+  "history": {
+    "discoveredYear": 2010,
+    "originalPurpose": {
+      "cs": "Vznikl stejnou cestou jako upravený semax a ve stejné době. Selank působí krátce, protože ho peptidázy rychle rozloží, a chemická ochrana konců řetězce je běžný způsob, jak tohle obejít.\n\nZáměr nebyl léčebný, ale obchodní: nabídnout na trhu výzkumných chemikálií verzi, která vydrží déle.",
+      "en": "It arose by the same route as modified semax and at the same time. Selank acts briefly because peptidases break it down quickly, and chemically protecting the chain ends is a common way around that.\n\nThe intent was not therapeutic but commercial: to offer a longer-lasting version on the research chemical market."
+    },
+    "milestones": [
+      {
+        "year": 1990,
+        "event": {
+          "cs": "V Rusku vzniká selank odvozený od tuftsinu, krátkého úseku protilátky. Později se registruje jako nosní roztok na úzkost.",
+          "en": "Selank is created in Russia, derived from tuftsin, a short stretch of an antibody. It is later registered as a nasal solution for anxiety."
+        }
+      },
+      {
+        "year": 2010,
+        "event": {
+          "cs": "Na trhu výzkumných chemikálií se objevuje upravená verze s acetylovou a amidovou skupinou. Klinický vývoj za tím žádný nestojí.",
+          "en": "The modified version with acetyl and amide groups appears on the research chemical market. No clinical development stands behind it."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Nikdy nebyl v klinickém vývoji a není registrovaný nikde. Existuje výhradně jako zboží na trhu výzkumných chemikálií.\n\nNeupravený selank má ruskou registraci a několik menších studií u úzkostných poruch. Ty se ale na tuhle molekulu nevztahují.",
+      "en": "It has never been in clinical development and is registered nowhere. It exists solely as a research chemical market product.\n\nUnmodified selank has Russian registration and several smaller studies in anxiety disorders. Those do not apply to this molecule."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeRange": "delší než u selanku, u člověka neměřeno",
+    "halfLifeSource": "estimated",
+    "halfLifeNote": {
+      "cs": "Publikovaná farmakokinetická studie neexistuje. Odhad delšího působení vychází z chemie, ne z měření.\n\nU selanku samotného je poločas krátký a jedna z popisovaných cest působení tomu odpovídá: selank brzdí rozklad enkefalinů, tedy tělu vlastních látek zmírňujících bolest a úzkost. Pokud molekula působí právě takhle, prodloužení její přítomnosti znamená i prodloužení tohoto zásahu.\n\nCo to udělá u člověka, nikdo neměřil.",
+      "en": "No published pharmacokinetic study exists. The estimate of longer action comes from chemistry, not measurement.\n\nSelank itself has a short half-life, and one described route of action matches that: selank slows the breakdown of enkephalins, the body's own substances that ease pain and anxiety. If the molecule acts that way, prolonging its presence also prolongs that interference.\n\nWhat this does in a human nobody has measured."
+    },
+    "oralBioavailability": {
+      "cs": "Ústy nemá smysl. Podává se do nosu, stejně jako původní molekula.",
+      "en": "By mouth it makes no sense. It is given intranasally, like the original molecule."
+    },
+    "metabolism": {
+      "cs": "Rozkládá se peptidázami, jen pomaleji. Chráněné konce zpomalují první krok rozkladu.",
+      "en": "It is broken down by peptidases, only more slowly. The protected ends slow the first step of breakdown."
+    }
+  },
+  "evidence": {
+    "grade": "E",
+    "summary": {
+      "cs": "Pro tuhle molekulu neexistuje žádná publikovaná studie.\n\nCo doloženo je: chemická úprava konců peptidového řetězce obecně zpomaluje jeho rozklad. Nic víc.\n\nCo doloženo není: účinek, dávka, bezpečnost ani doba působení téhle konkrétní látky.\n\nA je tu totéž, co u upraveného semaxu. Všechno, čím se prodej odůvodňuje, patří neupravenému selanku: ruská registrace, menší studie u úzkostných poruch, desetiletí používání. Jenže to je jiná molekula.\n\nStupeň E znamená pouze laboratorní pokusy nebo teorii, a to je tady přesný popis.",
+      "en": "No published study exists for this molecule.\n\nWhat is documented: chemically modifying the ends of a peptide chain generally slows its breakdown. Nothing more.\n\nWhat is not documented: the effect, dose, safety or duration of action of this particular substance.\n\nAnd the same applies as with modified semax. Everything used to justify sales belongs to unmodified selank: Russian registration, smaller trials in anxiety disorders, decades of use. But that is a different molecule.\n\nGrade E means laboratory work or theory only, and here that is accurate."
+    },
+    "humanTrialCount": 0,
+    "findings": [
+      {
+        "claim": {
+          "cs": "Acetylace a amidace koncových skupin zpomalují rozklad peptidu peptidázami.",
+          "en": "Acetylation and amidation of terminal groups slow peptide breakdown by peptidases."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "positive",
+        "citation": "Obecné práce o stabilizaci peptidů úpravou koncových skupin."
+      }
+    ],
+    "replicationStatus": "unknown"
+  },
+  "risk": {
+    "tier": "R3",
+    "reasons": [
+      {
+        "cs": "Pro tuhle molekulu neexistují žádná bezpečnostní data, ani humánní, ani zvířecí.",
+        "en": "No safety data exist for this molecule, human or animal."
+      },
+      {
+        "cs": "Data, kterými se prodej odůvodňuje, patří neupravenému selanku a na upravenou verzi se nevztahují.",
+        "en": "The data used to justify sales belong to unmodified selank and do not apply to the modified version."
+      },
+      {
+        "cs": "Působení přes enkefalinový systém je působení na týž okruh, na který působí opiáty, byť nepřímo a mnohem slaběji. Prodloužení tohoto zásahu nikdo nezkoumal.",
+        "en": "Acting through the enkephalin system means acting on the same circuit as opiates, albeit indirectly and far more weakly. Prolonging that interference has not been studied."
+      },
+      {
+        "cs": "Látka se používá k ovlivnění úzkosti, tedy stavu, který bývá příznakem něčeho jiného. Tlumit příznak bez zjištění příčiny je samostatné riziko.",
+        "en": "The substance is used to influence anxiety, a state that is often a symptom of something else. Masking a symptom without finding the cause is a risk in itself."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Nejsou publikovány, protože látka nikdy neprošla žádnou studií.",
+        "en": "None published, because the substance has never been through any study."
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Že se u selanku nepopisuje návyk, může být pravda, ale u prodloužené verze to nikdo neověřoval. U látek působících na enkefalinový systém je to otázka, kterou nelze odbýt.",
+        "en": "That no dependence is described for selank may be true, but nobody verified it for the prolonged version. For substances acting on the enkephalin system that question cannot be waved away."
+      },
+      {
+        "cs": "Uživatelé u selanku popisují při delším podávání pocit plochosti nebo snížené motivace. Je to hodnověrné, protože látka působí na okruhy, kde se úzkost a motivace potkávají, a u déle působící verze by se to mohlo projevit výrazněji.",
+        "en": "With selank, users describe a sense of flatness or reduced motivation with longer use. It is plausible, because the substance acts on circuits where anxiety and motivation meet, and it could be more pronounced with a longer-acting version."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Základ molekuly je selank, tedy syntetický peptid odvozený od tuftsinu, krátkého úseku protilátky.\n\nPopisovaných cest působení je několik a žádná není doložená tak, jak by bylo potřeba. Nejzajímavější je vliv na enkefaliny, látky, které si tělo vyrábí samo a které tlumí bolest a úzkost. Selank podle zvířecích prací brzdí jejich rozklad, takže neutlumí dodáním tlumivé látky, ale prodloužením účinku té, kterou tělo má.\n\nPopisuje se také vliv na systém GABA, tedy na tentýž tlumivý systém, na který působí benzodiazepiny, jen jinak a nepřímo.\n\nÚpravy na koncích řetězce žádnou z těchhle cest nemění. Mění jen dobu, po kterou molekula v těle vydrží.",
+    "en": "The base of the molecule is selank, a synthetic peptide derived from tuftsin, a short stretch of an antibody.\n\nSeveral routes of action are described and none is documented as it should be. The most interesting is an effect on enkephalins, substances the body makes itself that ease pain and anxiety. According to animal work selank slows their breakdown, so it calms not by supplying a sedating substance but by prolonging the action of the one the body already has.\n\nAn effect on the GABA system is also described, the same inhibitory system benzodiazepines act on, but differently and indirectly.\n\nThe modifications at the chain ends change none of these routes. They change only how long the molecule lasts in the body."
+  },
+  "mechanismSimple": {
+    "cs": "Je to selank se dvěma chemickými zámky na koncích, aby vydržel déle. Mechanismus je stejný, doba působení delší. Studie o něm žádná neexistuje.",
+    "en": "It is selank with two chemical locks on its ends so it lasts longer. The mechanism is the same, the duration longer. No study of it exists."
+  },
+  "claimedUses": [
+    {
+      "cs": "Zmírnění úzkosti bez útlumu",
+      "en": "Easing anxiety without sedation"
+    },
+    {
+      "cs": "Lepší zvládání stresu",
+      "en": "Better stress tolerance"
+    },
+    {
+      "cs": "Silnější a déle působící alternativa selanku",
+      "en": "A stronger and longer-acting alternative to selank"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Pomalejší rozklad peptidu, doložený obecným chemickým principem",
+      "en": "Slower peptide breakdown, documented by a general chemical principle"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Selank je v Rusku registrovaný, takže je tahle verze taky bezpečná.",
+        "en": "Selank is registered in Russia, so this version is safe too."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Registrace patří neupravenému selanku. Chemická úprava dělá z molekuly jinou látku a data se nepřenášejí.\n\nU téhle skupiny je to obzvlášť podstatné, protože hlavní argument ve prospěch ruských peptidů je právě dlouhá historie používání. Jakmile se molekula změní, tenhle argument mizí a zbývá jen chemická úvaha.\n\nA je tu ještě jedna vrstva. I u neupraveného selanku platí, že ruské studie jsou menší a metodicky slabší, než co by dnes stačilo k registraci v Evropě.",
+        "en": "The registration belongs to unmodified selank. A chemical modification makes it a different substance and the data do not transfer.\n\nFor this group that matters especially, because the main argument for the Russian peptides is precisely their long history of use. Once the molecule changes, that argument disappears and only chemical reasoning remains.\n\nAnd there is one more layer. Even for unmodified selank, the Russian studies are smaller and methodologically weaker than what would suffice for European approval today."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Působí déle, takže stačí dávkovat jednou denně.",
+        "en": "It acts longer, so dosing once a day is enough."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Delší působení je hodnověrné z chemie, ale konkrétní dávkovací interval z toho neplyne. K tomu by bylo potřeba změřit, jak dlouho molekula v těle skutečně vydrží, a to nikdo neudělal.\n\nČísla, která kolují po fórech, jsou odhady odvozené z dávkování neupraveného selanku vydělené domnělým násobkem síly.\n\nZa zmínku stojí i opačná strana: pokud látka opravdu působí déle, pak déle trvá i případný nežádoucí účinek, například pocit plochosti, který uživatelé u selanku popisují.",
+        "en": "Longer action is plausible from chemistry, but no specific dosing interval follows from it. That would require measuring how long the molecule actually lasts in the body, and nobody has done so.\n\nThe numbers circulating on forums are estimates derived from unmodified selank dosing divided by a presumed potency multiple.\n\nThe other side deserves mention too: if the substance really does act longer, then any adverse effect lasts longer as well, for instance the sense of flatness users describe with selank."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": false,
+    "dataOrigin": "community_practice",
+    "route": [
+      "intranasal",
+      "subcutaneous"
+    ],
+    "unit": "mcg",
+    "notes": {
+      "cs": "Ověřené dávkování neexistuje a čísla se zde proto neuvádějí.\n\nPro srovnání: registrovaný ruský selank je nosní roztok 0,15 %, obvykle dvě až tři kapky do každé nosní dírky. Domácí sprej z prášku se od téhle dávky snadno odchýlí, protože množství na jedno stisknutí závisí čistě na tom, kolika mililitry se vialka naředila.\n\nČísla z komunitních zdrojů pro upravenou verzi vznikla dělením dávek selanku podle domněnky o vyšší síle. Ten násobek nikdo nezměřil.",
+      "en": "No validated dosing exists, so no figures are given here.\n\nFor comparison: registered Russian selank is a 0.15 % nasal solution, usually two to three drops in each nostril. A home-made spray from powder easily departs from that dose, because the amount per actuation depends purely on how many millilitres were used to reconstitute the vial.\n\nThe community figures for the modified version were produced by dividing selank doses according to a presumed higher potency. Nobody measured that multiple."
+    }
+  },
+  "cycling": {
+    "notes": {
+      "cs": "Doporučení k délce podávání u téhle látky neexistují. U neupraveného selanku se v ruské praxi používaly kúry v řádu dvou týdnů.\n\nCo stojí za pozornost, je zpráva, která se u selanku opakuje: při delším podávání pocit plochosti nebo snížené motivace. Nikdo to neměřil, ale u déle působící verze je to důvod, proč nemá smysl brát ji trvale jen preventivně.",
+      "en": "There are no recommendations on dosing length for this substance. For unmodified selank, Russian practice used courses of about two weeks.\n\nWhat deserves attention is a report that recurs with selank: a sense of flatness or reduced motivation with longer use. Nobody measured it, but for a longer-acting version it is a reason not to take it continuously as a precaution."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      10,
+      30
+    ],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce, chráněný před světlem.",
+      "en": "Powder refrigerated, protected from light."
+    },
+    "storageReconstituted": {
+      "cs": "Naředěný roztok v chladničce. U domácích nosních sprejů je namístě otázka mikrobiální čistoty, protože rozprašovač se dotýká sliznice a roztok se používá opakovaně.",
+      "en": "Reconstituted solution refrigerated. For home-made nasal sprays the question of microbial cleanliness arises, because the pump touches the mucosa and the solution is used repeatedly."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Postup je stejný jako u semaxu a jeho upravené verze: prášek se rozpustí v bakteriostatické vodě a přelije do rozprašovače.\n\nDvě věci se vyplatí ohlídat. Dávka na jedno stisknutí závisí na objemu ředění, ne na tom, co je napsané na vialce. A obě dvojice, tedy semax se selankem i jejich upravené verze, se často kupují společně a vypadají stejně, takže zřetelné označení lahviček není zbytečná pečlivost.",
+      "en": "The procedure is the same as for semax and its modified version: the powder is dissolved in bacteriostatic water and poured into a pump bottle.\n\nTwo things are worth watching. The dose per actuation depends on the reconstitution volume, not on what is written on the vial. And both pairs, semax with selank and their modified versions, are often bought together and look identical, so labelling the bottles clearly is not needless fastidiousness."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [
+      {
+        "cs": "Podráždění nosní sliznice",
+        "en": "Nasal irritation"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Únava nebo útlum",
+        "en": "Fatigue or sedation"
+      },
+      {
+        "cs": "Pocit plochosti nebo snížené motivace při delším podávání",
+        "en": "A sense of flatness or reduced motivation with longer use"
+      }
+    ],
+    "serious": [],
+    "frequencyDataSource": "anecdotal",
+    "onsetTiming": {
+      "cs": "Podráždění sliznice se objevuje hned po podání. Pocit plochosti popisují uživatelé až po delším podávání.",
+      "en": "Mucosal irritation appears right after dosing. The sense of flatness is described by users only after longer use."
+    },
+    "reversibility": {
+      "cs": "Popsané potíže po vysazení odezní. U déle působící verze se dá čekat pomalejší odeznění než u původní molekuly.",
+      "en": "The reported complaints resolve after stopping. With a longer-acting version, slower resolution can be expected than with the original molecule."
+    },
+    "note": {
+      "cs": "Pro tuhle molekulu neexistuje žádný zdroj frekvencí nežádoucích účinků. Roztřídění výše vychází z anekdotických zpráv a z toho, co je popsané u neupraveného selanku.\n\nJedna věc stojí za zvláštní zmínku. U selanku popisují uživatelé při delším podávání pocit plochosti nebo snížené motivace. Je to hodnověrné, protože látka působí na okruhy, kde se úzkost a motivace potkávají, ale nikdo to neměřil. U verze, která má působit déle, je to očekávatelnější, ne méně.",
+      "en": "For this molecule there is no source of adverse effect frequencies. The grouping above comes from anecdotal reports and from what is described for unmodified selank.\n\nOne thing deserves particular mention. With selank, users describe a sense of flatness or reduced motivation with longer use. It is plausible, because the substance acts on circuits where anxiety and motivation meet, but nobody measured it. For a version meant to act longer it is more to be expected, not less."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Dětský a dospívající věk",
+        "en": "Childhood and adolescence"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Nevyšetřená úzkostná porucha nebo deprese",
+        "en": "Uninvestigated anxiety disorder or depression"
+      },
+      {
+        "cs": "Závislost na opioidech v anamnéze",
+        "en": "History of opioid dependence"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Lidé s nevyšetřenou úzkostí",
+          "en": "People with uninvestigated anxiety"
+        },
+        "concern": {
+          "cs": "Úzkost bývá příznakem něčeho, co má vlastní léčbu, od štítné žlázy po depresi. Tlumit ji látkou bez doloženého účinku znamená odložit vyšetření.",
+          "en": "Anxiety is often a symptom of something with its own treatment, from the thyroid to depression. Masking it with a substance of undocumented effect means postponing investigation."
+        },
+        "severity": "caution"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Žádná data. Zásah do okruhů řídících úzkost v době vývoje plodu není namístě.",
+          "en": "No data. Interfering with circuits governing anxiety while a fetus is developing is not appropriate."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Nedospělí",
+          "en": "Minors"
+        },
+        "concern": {
+          "cs": "Žádná data. Úzkostné potíže u dospívajícího patří do rukou odborníka, ne k samoléčbě neregistrovanou látkou.",
+          "en": "No data. Anxiety problems in an adolescent belong with a specialist, not to self-treatment with an unregistered substance."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Opioidy",
+        "description": {
+          "cs": "Selank působí na enkefalinový systém, tedy na týž okruh jako opioidy. Jak se působení sčítá, se neví, a u déle působící verze je otázka ještě otevřenější.",
+          "en": "Selank acts on the enkephalin system, the same circuit as opioids. How the actions add up is unknown, and for a longer-acting version the question is even more open."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "theoretical"
+      },
+      {
+        "with": "Benzodiazepiny a další tlumivé léky",
+        "description": {
+          "cs": "Popisuje se vliv na systém GABA, na který působí i benzodiazepiny. Sčítání útlumu nikdo neměřil.",
+          "en": "An effect on the GABA system is described, the same system benzodiazepines act on. Nobody has measured whether sedation adds up."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Pocit plochosti nebo ztráta zájmu o běžné činnosti",
+        "en": "A sense of flatness or loss of interest in ordinary activities"
+      },
+      {
+        "cs": "Zhoršení nálady nebo spánku",
+        "en": "Worsening mood or sleep"
+      },
+      {
+        "cs": "Krvácení z nosu nebo trvalé podráždění sliznice",
+        "en": "Nosebleeds or persistent mucosal irritation"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Záznam nálady a motivace, protože právě tam se u téhle skupiny objevují nejčastější potíže",
+        "en": "A record of mood and motivation, because that is where this group's most common problems appear"
+      },
+      {
+        "cs": "Kvalita spánku",
+        "en": "Sleep quality"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "selank",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Dvě verze téže molekuly. Kombinace nepřidává mechanismus, jen zvyšuje množství.\n\nObjevuje se hlavně proto, že se obojí prodává vedle sebe a v nabídkách se rozdíl popisuje nepřesně.\n\nPokud si někdo vybírá, u neupraveného selanku je aspoň ruská registrace a několik menších studií. U upravené verze není nic.",
+        "en": "Two versions of the same molecule. The combination adds no mechanism, only quantity.\n\nIt appears mainly because the two are sold side by side and listings describe the difference imprecisely.\n\nIf someone is choosing, unmodified selank at least has Russian registration and several smaller studies. The modified version has nothing."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Vyšší celková dávka, než jakou si člověk myslí, že bere",
+          "en": "A higher total dose than the person believes they are taking"
+        },
+        {
+          "cs": "Nelze rozlišit, co dělá která verze",
+          "en": "It becomes impossible to tell which version does what"
+        }
+      ]
+    },
+    {
+      "partnerId": "n-acetyl-semax-amidat",
+      "relationship": "community_practice",
+      "rationale": {
+        "cs": "Dvojice se prodává společně jako sada na soustředění a klid. Je to rozdělení rolí převzaté z fór, ne ze studií.\n\nAni u původních molekul žádná práce obě látky společně nezkoumala. U upravených verzí neexistují studie vůbec.\n\nPraktická poznámka je tady stejná jako u původní dvojice: dva podobně vypadající nosní spreje s podobným názvem jsou předvídatelný zdroj záměny.",
+        "en": "The pair is sold together as a focus and calm set. That division of roles is taken from forums, not from studies.\n\nNot even for the original molecules did any work examine the two together. For the modified versions there are no studies at all.\n\nThe practical note is the same as for the original pair: two similar-looking nasal sprays with similar names are a predictable source of mix-ups."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Záměna dvou podobně vypadajících sprejů",
+          "en": "Mixing up two similar-looking sprays"
+        },
+        {
+          "cs": "Dvojnásobná nejistota v obsahu obou vialek",
+          "en": "Doubled uncertainty about the content of both vials"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "research_chemical",
+    "detail": {
+      "cs": "Není registrovaným léčivem nikde na světě. Registraci má neupravený selank v Rusku.\n\nProdává se jako výzkumná chemikálie a nabídky často používají obrázky ruského lékárenského přípravku, ve kterém je ale jiná molekula.",
+      "en": "It is not a registered medicine anywhere in the world. Unmodified selank holds registration in Russia.\n\nIt is sold as a research chemical, and listings often use images of the Russian pharmacy product, which contains a different molecule."
+    },
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaný přípravek s touhle látkou a prodej k humánnímu použití je nezákonný. Totéž platí pro neupravený selank.",
+      "en": "There is no registered product with this substance in Czechia or the European Union and sale for human use is unlawful. The same holds for unmodified selank."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 41,
+    "glyph": "nootropic"
+  },
+  "sources": [
+    {
+      "title": "Selank: přehled mechanismů a ruských klinických prací",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=selank+anxiolytic+tuftsin+peptide",
+      "type": "review"
+    },
+    {
+      "title": "Stabilizace peptidů acetylací a amidací koncových skupin",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=peptide+N-terminal+acetylation+C-terminal+amidation+stability",
+      "type": "pubmed"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}
