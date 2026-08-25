@@ -476,16 +476,7 @@
       },
       "unitsNote": "Units on an insulin syringe are units of insulin, not units of the substance. They have nothing to do with the vial's contents, and a different volume of water changes everything.",
       "stabilityNote": "Without a stability figure the use-by date cannot be calculated. For most substances in this catalogue no stability data for the reconstituted solution are published, and the figures circulating online come from general guidance rather than measurement.",
-      "openFromDetail": "Open in the reconstitution calculator",
-      "reverse": {
-        "title": "How much water to use",
-        "intro": "The reverse calculation: enter how many syringe units the dose should come to, and the calculator works out the volume of diluent.",
-        "targetUnits": "Target units",
-        "apply": "Use",
-        "awaitingInput": "Enter the vial contents, the target dose and the number of units.",
-        "result": "Reconstitute with {{ml}} ml and the dose comes to {{units}} units.",
-        "note": "Around ten units the dose is comfortable to measure and far from both limits. Below two units measuring is imprecise; above the syringe's capacity the dose does not fit."
-      }
+      "openFromDetail": "Open in the reconstitution calculator"
     },
     "levels": {
       "title": "Levels over time",

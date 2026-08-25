@@ -109,3 +109,17 @@
     scroll-behavior: auto !important;
   }
 }
+
+/*
+ * Vstupní pole na mobilu.
+ *
+ * Písmo pod šestnácti pixely na iOS spustí automatické přiblížení stránky
+ * a rozhodí rozvržení, proto mají pole velikost základního textu. Odsazení
+ * při rolování zajistí, že se zaostřené pole neschová pod hlavičkou ani
+ * pod klávesnicí.
+ */
+input,
+select,
+textarea {
+  scroll-margin-block: 6rem 10rem;
+}

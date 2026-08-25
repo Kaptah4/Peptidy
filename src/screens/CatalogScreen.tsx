@@ -41,7 +41,7 @@ export function CatalogScreen() {
             value={filters.query}
             onChange={(e) => setFilters({ ...filters, query: e.target.value })}
             placeholder={t("catalog.searchPlaceholder")}
-            className="min-h-[2.75rem] w-full rounded-lg border border-line bg-surface px-3.5 text-sm text-ink placeholder:text-ink-dim focus:border-accent-line focus:outline-none"
+            className="min-h-[2.75rem] w-full rounded-lg border border-line bg-surface px-3.5 text-base text-ink placeholder:text-ink-dim focus:border-accent-line focus:outline-none"
           />
         </label>
 

@@ -23,7 +23,7 @@ export function Field({
           value={value}
           placeholder={placeholder}
           onChange={(event) => onChange(event.target.value)}
-          className="w-full bg-transparent text-sm text-ink tabular outline-none placeholder:text-ink-dim"
+          className="w-full bg-transparent text-base text-ink tabular outline-none placeholder:text-ink-dim"
         />
         {suffix && <span className="shrink-0 text-xs text-ink-dim">{suffix}</span>}
       </span>

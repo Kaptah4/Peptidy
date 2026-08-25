@@ -194,7 +194,7 @@ export function TierListScreen() {
         <select
           value={category}
           onChange={(event) => setCategory(event.target.value as Category | "all")}
-          className="w-full rounded-sm border border-line bg-surface px-3 py-2 text-sm text-ink"
+          className="w-full rounded-sm border border-line bg-surface px-3 py-2 text-base text-ink"
         >
           <option value="all">{t("tierList.allCategories")}</option>
           {CATEGORIES.map((option) => (

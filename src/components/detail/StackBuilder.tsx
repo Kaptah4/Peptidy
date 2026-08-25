@@ -61,7 +61,7 @@ export function StackBuilder({ compoundId }: { compoundId: string }) {
             const id = event.target.value;
             if (id) setAdded((current) => [...current, id]);
           }}
-          className="w-full rounded-sm border border-line bg-surface px-3 py-2 text-sm text-ink"
+          className="w-full rounded-sm border border-line bg-surface px-3 py-2 text-base text-ink"
         >
           <option value="">{t("stack.choose")}</option>
           {options.map((compound) => (

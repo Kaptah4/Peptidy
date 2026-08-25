@@ -8,7 +8,6 @@ import { SyringeDiagram } from "@/components/tools/SyringeDiagram";
 import { Field, Row, Switch } from "@/components/tools/FormBits";
 import {
   calculateReconstitution,
-  diluentForUnits,
   expiryDate,
   toIsoDate,
   UNITS_PER_ML,
@@ -34,7 +33,6 @@ export function ReconstitutionTool() {
   const [diluentMl, setDiluentMl] = useState(params.get("voda") ?? "");
   const [doseAmount, setDoseAmount] = useState(params.get("davka") ?? "");
   const [syringe, setSyringe] = useState<SyringeType>("U100");
-  const [targetUnits, setTargetUnits] = useState("10");
   const [stabilityDays, setStabilityDays] = useState(
     compound?.reconstitution.stabilityDaysReconstituted
       ? String(compound.reconstitution.stabilityDaysReconstituted)
@@ -53,21 +51,6 @@ export function ReconstitutionTool() {
   );
 
   const capacity = UNITS_PER_ML[syringe];
-
-  /**
-   * Obrácená úloha: nezná se objem vody, ale ví se, na kolik dílků má dávka
-   * vyjít. Právě tohle je v praxi ta užitečnější otázka, protože objem vody
-   * si člověk volí sám, kdežto dávku a velikost vialky obvykle ne.
-   */
-  const recommendedMl = useMemo(() => {
-    const ml = diluentForUnits(
-      Number(vialAmount.replace(",", ".")),
-      Number(doseAmount.replace(",", ".")),
-      Number(targetUnits.replace(",", ".")),
-      syringe,
-    );
-    return ml && Number.isFinite(ml) ? ml : null;
-  }, [vialAmount, doseAmount, targetUnits, syringe]);
 
   const expiry = useMemo(() => {
     const days = Number(stabilityDays.replace(",", "."));
@@ -161,52 +144,7 @@ export function ReconstitutionTool() {
             />
           </div>
 
-            <div className="mt-8 border-t border-line pt-5">
-              <h3 className="eyebrow mb-2.5">{t("tools.reconstitution.reverse.title")}</h3>
-              <p className="mb-3 text-sm leading-relaxed text-ink-muted">
-                {t("tools.reconstitution.reverse.intro")}
-              </p>
-
-              <div className="flex items-end gap-3">
-                <div className="w-32">
-                  <Field
-                    label={t("tools.reconstitution.reverse.targetUnits")}
-                    value={targetUnits}
-                    onChange={setTargetUnits}
-                    placeholder="10"
-                  />
-                </div>
-                {recommendedMl !== null && (
-                  <button
-                    type="button"
-                    onClick={() => setDiluentMl(number(recommendedMl, 2))}
-                    className="rounded-sm border border-line px-3 py-2 text-sm text-ink-muted transition-colors hover:text-ink"
-                  >
-                    {t("tools.reconstitution.reverse.apply")}
-                  </button>
-                )}
-              </div>
-
-              {recommendedMl === null ? (
-                <p className="mt-3 text-sm text-ink-dim">
-                  {t("tools.reconstitution.reverse.awaitingInput")}
-                </p>
-              ) : (
-                <>
-                  <p className="mt-3 text-lg text-ink tabular">
-                    {t("tools.reconstitution.reverse.result", {
-                      ml: number(recommendedMl, 2),
-                      units: targetUnits,
-                    })}
-                  </p>
-                  <p className="mt-2 text-xs leading-relaxed text-ink-dim">
-                    {t("tools.reconstitution.reverse.note")}
-                  </p>
-                </>
-              )}
-            </div>
-
-          {result === null ? (
+              {result === null ? (
             <p className="mt-8 text-sm text-ink-dim">{t("tools.reconstitution.awaitingInput")}</p>
           ) : (
             <div className="mt-8">
