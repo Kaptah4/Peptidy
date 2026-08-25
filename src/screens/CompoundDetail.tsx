@@ -1,5 +1,6 @@
 import { Link, useParams } from "react-router";
 import { useTranslation } from "react-i18next";
+import { CHAPTER_LINKS } from "@/education";
 import { getCompound } from "@/data/compounds";
 import { useLocalized } from "@/i18n/localized";
 import { AxisPair, PeptideTag } from "@/components/badges/Badges";
@@ -107,6 +108,14 @@ export function CompoundDetail() {
             <div className="mt-4">
               <Notice tone="warn" title={t("tag.nonPeptide")}>
                 <p className="whitespace-pre-line">{localized(compound.classNote)}</p>
+                {/* Štítek nepeptid vede rovnou do kapitoly, která vysvětluje,
+                    čím se jednotlivé chemické třídy liší. */}
+                <Link
+                  to={`/vzdelavani/${CHAPTER_LINKS.whatIsPeptide}`}
+                  className="mt-2 inline-block text-sm text-accent underline underline-offset-2"
+                >
+                  {t("education.whatIsPeptideLink")}
+                </Link>
               </Notice>
             </div>
           )}

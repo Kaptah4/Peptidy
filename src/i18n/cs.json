@@ -536,5 +536,37 @@
       "modelNote": "Jde o zjednodušený jednokompartmentový model pro ilustraci principu. Předpokládá, že se dávka objeví v těle naráz a odbourává se konstantním podílem za jednotku času. Skutečné tělo látku nejdřív vstřebává, rozděluje mezi tkáně a část váže na bílkoviny, takže naměřená hladina vypadá jinak. Co z modelu platí, je poměr: jak se s rozestupem mění míra hromadění a za jak dlouho se hladina ustálí.",
       "openFromDetail": "Zobrazit v grafu hladiny"
     }
+  },
+  "education": {
+    "intro": "Kapitoly, které mají smysl přečíst dřív než jednotlivé látky. Vysvětlují, jak se dá poznat, co která studie doopravdy ukázala, čím se peptidy liší od ostatních látek a co se v téhle oblasti nejčastěji plete.",
+    "backToList": "Zpět na seznam kapitol",
+    "notFound": "Taková kapitola neexistuje.",
+    "animalDose": {
+      "title": "Kalkulačka převodu dávky",
+      "species": "Zvíře",
+      "animal": {
+        "mouse": "myš",
+        "rat": "potkan",
+        "rabbit": "králík",
+        "monkey": "opice",
+        "dog": "pes"
+      },
+      "animalDose": "Dávka u zvířete",
+      "weight": "Hmotnost člověka",
+      "awaitingInput": "Vyplňte dávku u zvířete a hmotnost.",
+      "perKg": "Odpovídající dávka u člověka",
+      "total": "Celkem pro zadanou hmotnost",
+      "naive": "Chybný lineární přepočet",
+      "comparison": "Lineární přepočet přes hmotnost nadhodnotí dávku {{factor}}krát. Právě tenhle rozdíl stojí za většinou nesmyslných čísel, která kolují po fórech.",
+      "disclaimer": "Výsledek je akademická informace, ne dávkovací doporučení. Říká jen, jaká dávka u člověka odpovídá téže expozici. Neříká nic o tom, jestli se účinek pozorovaný u zvířete u člověka vůbec objeví, ani jestli je takové množství bezpečné."
+    },
+    "myths": {
+      "all": "vše",
+      "count_one": "{{count}} tvrzení",
+      "count_few": "{{count}} tvrzení",
+      "count_many": "{{count}} tvrzení",
+      "count_other": "{{count}} tvrzení"
+    },
+    "whatIsPeptideLink": "Co je vlastně peptid a proč to není totéž"
   }
 }

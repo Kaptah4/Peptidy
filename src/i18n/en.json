@@ -520,5 +520,35 @@
       "modelNote": "This is a simplified one-compartment model to illustrate the principle. It assumes the dose appears in the body all at once and is cleared at a constant proportion per unit of time. A real body first absorbs a substance, distributes it between tissues and binds part of it to proteins, so measured levels look different. What holds from the model is the ratio: how the interval changes the degree of accumulation and how long the level takes to settle.",
       "openFromDetail": "Show in the levels chart"
     }
+  },
+  "education": {
+    "intro": "Chapters worth reading before the individual substances. They explain how to tell what a study actually showed, how peptides differ from other substances, and what gets confused most often in this field.",
+    "backToList": "Back to the chapter list",
+    "notFound": "No such chapter exists.",
+    "animalDose": {
+      "title": "Dose conversion calculator",
+      "species": "Animal",
+      "animal": {
+        "mouse": "mouse",
+        "rat": "rat",
+        "rabbit": "rabbit",
+        "monkey": "monkey",
+        "dog": "dog"
+      },
+      "animalDose": "Dose in the animal",
+      "weight": "Human body weight",
+      "awaitingInput": "Enter the animal dose and the body weight.",
+      "perKg": "Corresponding human dose",
+      "total": "Total for the given weight",
+      "naive": "Incorrect linear scaling",
+      "comparison": "Linear scaling by weight overestimates the dose {{factor}}-fold. That difference is behind most of the nonsensical figures circulating on forums.",
+      "disclaimer": "The result is an academic figure, not a dosing recommendation. It says only what human dose corresponds to the same exposure. It says nothing about whether the effect seen in an animal appears in a human at all, or whether such an amount is safe."
+    },
+    "myths": {
+      "all": "all",
+      "count_one": "{{count}} claim",
+      "count_other": "{{count}} claims"
+    },
+    "whatIsPeptideLink": "What a peptide actually is, and why this is not one"
   }
 }
