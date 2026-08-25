@@ -29,7 +29,6 @@
   },
   "common": {
     "language": "Language",
-    "notYetBuilt": "This part is still being built.",
     "backToCatalog": "Back to catalog",
     "yes": "yes",
     "no": "no"

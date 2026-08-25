@@ -1,38 +1,11 @@
-import { useCallback, useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 
 import { COMPOUNDS } from "@/data/compounds";
 
 /**
- * Sdílené drobnosti obrazovky Záznamy.
- *
- * Všechna data jsou v zařízení a načítají se z IndexedDB, takže každá sekce
- * potřebuje totéž: seznam, načtení po zápisu a jednoduchý formulář.
+ * Sdílené drobnosti obrazovky Záznamy: formulářová pole a karta záznamu.
+ * Načítání dat je vedle v records.ts.
  */
-
-/** Načte záznamy a dá k dispozici obnovení po každém zápisu. */
-export function useRecords<T>(load: () => Promise<T[]>) {
-  const [items, setItems] = useState<T[]>([]);
-
-  const reload = useCallback(() => {
-    void load()
-      .then(setItems)
-      .catch(() => setItems([]));
-  }, [load]);
-
-  useEffect(() => {
-    reload();
-  }, [reload]);
-
-  return { items, reload };
-}
-
-/** Dnešek ve tvaru RRRR-MM-DD podle času zařízení. */
-export function today(): string {
-  const now = new Date();
-  const pad = (value: number) => String(value).padStart(2, "0");
-  return `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
-}
 
 export function Field({
   label,

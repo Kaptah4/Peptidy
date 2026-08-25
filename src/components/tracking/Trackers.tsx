@@ -22,9 +22,8 @@ import {
   QuietButton,
   RecordCard,
   TextArea,
-  today,
-  useRecords,
 } from "@/components/tracking/TrackingParts";
+import { today, useRecords } from "@/components/tracking/records";
 import { expiryDate, toIsoDate } from "@/tools/reconstitution";
 import {
   INJECTION_SITES,
