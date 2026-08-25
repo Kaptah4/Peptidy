@@ -62,12 +62,27 @@
     -webkit-text-size-adjust: 100%;
   }
 
+  /*
+   * Scrolluje obsahová oblast, ne okno. Na iOS je to podmínka toho, aby se
+   * po zavření klávesnice nezůstala aplikace odrolovaná: okno, které nemá
+   * kam scrollovat, nemá co pokazit.
+   */
+  html,
+  body {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+  }
+
   body {
     background-color: var(--color-bg);
     color: var(--color-ink);
     font-family: var(--font-sans);
-    /* Scrolluje obsahová oblast, ne body — jinak se bottom nav odlepuje. */
     overscroll-behavior-y: none;
+  }
+
+  #root {
+    height: 100%;
   }
 
   /* Čísla musí být pod sebou zarovnaná — dávky, poločasy, ceny. */

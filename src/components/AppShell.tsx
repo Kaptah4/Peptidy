@@ -1,6 +1,7 @@
 import { Link, Outlet, useLocation } from "react-router";
 import { useEffect, useRef } from "react";
 import { useTranslation } from "react-i18next";
+import { useAppHeight } from "@/tools/useAppHeight";
 import { BottomNav } from "./BottomNav";
 import { LanguageToggle } from "./LanguageToggle";
 
@@ -11,6 +12,7 @@ import { LanguageToggle } from "./LanguageToggle";
  */
 export function AppShell() {
   const location = useLocation();
+  useAppHeight();
   const mainRef = useRef<HTMLElement>(null);
   const { t } = useTranslation();
 
@@ -20,7 +22,10 @@ export function AppShell() {
   }, [location.pathname]);
 
   return (
-    <div className="flex h-[100dvh] flex-col bg-bg">
+    <div
+      className="flex flex-col bg-bg"
+      style={{ height: "var(--app-height, 100dvh)" }}
+    >
       <header
         className="shrink-0 border-b border-line bg-surface/95 backdrop-blur"
         style={{ paddingTop: "env(safe-area-inset-top)" }}
