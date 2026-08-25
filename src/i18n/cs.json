@@ -598,5 +598,105 @@
     "widespread": "běžně k sehnání",
     "occasional": "občas v nabídce",
     "rare": "okrajové"
+  },
+  "tracking": {
+    "chooseCompound": "Vyberte látku",
+    "note": "Poznámka",
+    "days": "dní",
+    "delete": "Smazat",
+    "notice": {
+      "title": "Záznamy jsou váš deník, ne dohled",
+      "body": "Aplikace nic nedoporučuje ani nehlídá. Ukazuje jen to, co si sami zapíšete, a data zůstávají v tomhle zařízení. Zhoršující se potíže patří k lékaři, ne do poznámky."
+    },
+    "tabs": {
+      "courses": "Kúry",
+      "vials": "Vialky",
+      "sites": "Vpichy",
+      "effects": "Nežádoucí účinky",
+      "biomarkers": "Biomarkery",
+      "data": "Záloha"
+    },
+    "courses": {
+      "compound": "Látka",
+      "fromRecord": "Ze záznamu látky:",
+      "noDuration": "délka kúry není uvedená",
+      "startedOn": "Začátek",
+      "plannedDays": "Plán ve dnech",
+      "washoutDays": "Pauza po skončení",
+      "dose": "Dávka",
+      "add": "Přidat kúru",
+      "empty": "Zatím žádná kúra.",
+      "dayOf": "den {{day}} z {{total}}",
+      "finished": "po skončení",
+      "end": "Ukončit dnes",
+      "washoutRunning": "Pauza běží, zbývá {{days}} dní.",
+      "washoutDone": "Pauza uplynula.",
+      "stopSignals": "Kdy přestat a jít k lékaři"
+    },
+    "vials": {
+      "compound": "Látka",
+      "amount": "Ve vialce",
+      "unit": "Jednotka",
+      "diluent": "Rozpouštědlo",
+      "reconstitutedOn": "Naředěno",
+      "stability": "Stabilita po naředění",
+      "noStability": "U téhle látky není stabilita naředěného roztoku publikovaná. Bez zadaného počtu dnů se datum spotřeby nepočítá.",
+      "add": "Přidat vialku",
+      "empty": "Zatím žádná vialka.",
+      "reconstituted": "Naředěno",
+      "noExpiry": "bez data spotřeby",
+      "expired": "prošlá",
+      "expiringSoon": "dochází"
+    },
+    "sites": {
+      "intro": "Opakované vpichy do jednoho místa vedou ke ztvrdnutí podkoží a k horšímu vstřebávání. Aplikace jen sleduje, kde jste naposledy píchali, a navrhne nejdéle nepoužité místo.",
+      "suggested": "Na řadě je",
+      "recent": "Poslední vpichy",
+      "never": "zatím nepoužito",
+      "empty": "Zatím žádný záznam.",
+      "site": {
+        "abdomen-left-upper": "Břicho vlevo nahoře",
+        "abdomen-right-upper": "Břicho vpravo nahoře",
+        "abdomen-left-lower": "Břicho vlevo dole",
+        "abdomen-right-lower": "Břicho vpravo dole",
+        "thigh-left": "Levé stehno",
+        "thigh-right": "Pravé stehno",
+        "glute-left": "Levá hýždě",
+        "glute-right": "Pravá hýždě"
+      }
+    },
+    "effects": {
+      "compound": "Látka",
+      "pickSignal": "Varovné signály u téhle látky",
+      "description": "Co se dělo",
+      "placeholder": "Popište vlastními slovy",
+      "occurredOn": "Datum",
+      "severity": "Závažnost",
+      "mild": "mírné",
+      "moderate": "středně silné",
+      "severe": "silné",
+      "add": "Přidat záznam",
+      "empty": "Zatím žádný záznam.",
+      "matchesSignal": "odpovídá varovnému signálu",
+      "stopSignalWarning": "Tenhle popis odpovídá varovnému signálu, u kterého záznam látky říká, že je důvod přestat. Pokud potíže trvají nebo se zhoršují, patří to k lékaři."
+    },
+    "biomarkers": {
+      "marker": "Ukazatel",
+      "value": "Hodnota",
+      "unit": "Jednotka",
+      "measuredOn": "Datum odběru",
+      "add": "Přidat hodnotu",
+      "empty": "Zatím žádná hodnota.",
+      "needTwo": "Graf se vykreslí od druhé hodnoty."
+    },
+    "data": {
+      "intro": "Záznamy zůstávají v tomhle zařízení. Zálohu si můžete stáhnout jako soubor a kdykoli ji nahrát zpátky, třeba v jiném prohlížeči.",
+      "export": "Stáhnout zálohu",
+      "import": "Nahrát zálohu",
+      "imported": "Záloha byla nahrána.",
+      "importFailed": "Soubor se nepodařilo přečíst. Musí to být záloha z téhle aplikace.",
+      "noStorage": "Prohlížeč nepovolil trvalé úložiště, nejspíš kvůli anonymnímu režimu. Záznamy zůstanou jen do zavření aplikace.",
+      "privacy": "Nic z tohohle se nikam neodesílá. Aplikace nemá přihlašování ani synchronizaci a záloha vzniká jen tehdy, když si ji sami stáhnete."
+    }
   }
 }

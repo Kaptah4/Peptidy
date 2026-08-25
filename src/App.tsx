@@ -7,6 +7,7 @@ import { CompoundDetail } from "./screens/CompoundDetail";
 import { Placeholder } from "./screens/Placeholder";
 import { EducationChapterScreen, EducationScreen } from "./screens/EducationScreen";
 import { ToolsScreen } from "./screens/ToolsScreen";
+import { TrackingScreen } from "./screens/TrackingScreen";
 
 export default function App() {
   return (
@@ -21,10 +22,7 @@ export default function App() {
           <Route path="vzdelavani" element={<EducationScreen />} />
           <Route path="vzdelavani/:slug" element={<EducationChapterScreen />} />
           <Route path="nastroje/*" element={<ToolsScreen />} />
-          <Route
-            path="zaznamy/*"
-            element={<Placeholder titleKey="screens.tracking.title" phase="Fáze 12" />}
-          />
+          <Route path="zaznamy/*" element={<TrackingScreen />} />
           <Route
             path="o-aplikaci"
             element={<Placeholder titleKey="screens.about.title" phase="Fáze 13" />}

@@ -580,5 +580,105 @@
     "widespread": "widely sold",
     "occasional": "sometimes offered",
     "rare": "marginal"
+  },
+  "tracking": {
+    "chooseCompound": "Choose a substance",
+    "note": "Note",
+    "days": "days",
+    "delete": "Delete",
+    "notice": {
+      "title": "These records are your diary, not supervision",
+      "body": "The app recommends nothing and watches nothing. It shows only what you write down, and the data stay on this device. Worsening problems belong with a doctor, not in a note."
+    },
+    "tabs": {
+      "courses": "Courses",
+      "vials": "Vials",
+      "sites": "Sites",
+      "effects": "Adverse effects",
+      "biomarkers": "Biomarkers",
+      "data": "Backup"
+    },
+    "courses": {
+      "compound": "Substance",
+      "fromRecord": "From the entry:",
+      "noDuration": "no course length given",
+      "startedOn": "Start",
+      "plannedDays": "Planned days",
+      "washoutDays": "Break afterwards",
+      "dose": "Dose",
+      "add": "Add course",
+      "empty": "No course yet.",
+      "dayOf": "day {{day}} of {{total}}",
+      "finished": "finished",
+      "end": "End today",
+      "washoutRunning": "Break running, {{days}} days left.",
+      "washoutDone": "The break has passed.",
+      "stopSignals": "When to stop and see a doctor"
+    },
+    "vials": {
+      "compound": "Substance",
+      "amount": "In the vial",
+      "unit": "Unit",
+      "diluent": "Diluent",
+      "reconstitutedOn": "Reconstituted",
+      "stability": "Stability once reconstituted",
+      "noStability": "No stability data for the reconstituted solution are published for this substance. Without a number of days, no use-by date is calculated.",
+      "add": "Add vial",
+      "empty": "No vial yet.",
+      "reconstituted": "Reconstituted",
+      "noExpiry": "no use-by date",
+      "expired": "expired",
+      "expiringSoon": "running out"
+    },
+    "sites": {
+      "intro": "Repeated injections into one spot lead to hardened tissue and worse absorption. The app only tracks where you last injected and suggests the site unused for longest.",
+      "suggested": "Next up",
+      "recent": "Recent injections",
+      "never": "not used yet",
+      "empty": "No record yet.",
+      "site": {
+        "abdomen-left-upper": "Abdomen, upper left",
+        "abdomen-right-upper": "Abdomen, upper right",
+        "abdomen-left-lower": "Abdomen, lower left",
+        "abdomen-right-lower": "Abdomen, lower right",
+        "thigh-left": "Left thigh",
+        "thigh-right": "Right thigh",
+        "glute-left": "Left buttock",
+        "glute-right": "Right buttock"
+      }
+    },
+    "effects": {
+      "compound": "Substance",
+      "pickSignal": "Stop signals for this substance",
+      "description": "What happened",
+      "placeholder": "Describe it in your own words",
+      "occurredOn": "Date",
+      "severity": "Severity",
+      "mild": "mild",
+      "moderate": "moderate",
+      "severe": "severe",
+      "add": "Add record",
+      "empty": "No record yet.",
+      "matchesSignal": "matches a stop signal",
+      "stopSignalWarning": "This description matches a stop signal for which the entry says there is reason to stop. If the problem persists or worsens, it belongs with a doctor."
+    },
+    "biomarkers": {
+      "marker": "Measure",
+      "value": "Value",
+      "unit": "Unit",
+      "measuredOn": "Date taken",
+      "add": "Add value",
+      "empty": "No value yet.",
+      "needTwo": "The chart appears from the second value."
+    },
+    "data": {
+      "intro": "Records stay on this device. You can download a backup as a file and load it back at any time, for instance in another browser.",
+      "export": "Download backup",
+      "import": "Load backup",
+      "imported": "The backup has been loaded.",
+      "importFailed": "The file could not be read. It must be a backup from this app.",
+      "noStorage": "The browser did not allow persistent storage, most likely because of private mode. Records will last only until the app is closed.",
+      "privacy": "None of this is sent anywhere. The app has no sign-in and no synchronisation, and a backup exists only when you download one yourself."
+    }
   }
 }
