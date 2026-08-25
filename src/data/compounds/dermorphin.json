@@ -1,0 +1,524 @@
+{
+  "id": "dermorphin",
+  "name": "Dermorphin",
+  "aliases": [
+    "dermorfin",
+    "žabí peptid",
+    "frog juice"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "natural_peptide",
+  "classNote": {
+    "cs": "Přirozený peptid o sedmi aminokyselinách, který se nachází v kůži jihoamerických žab rodu Phyllomedusa. Byl to první živočišný peptid, u kterého se zjistilo, že obsahuje aminokyselinu v zrcadlově obrácené podobě, jakou tvoří bakterie, ale ne obratlovci.\n\nZ té zvláštnosti plyne jeho odolnost vůči rozkladu a je to i důvod, proč tady není uvedena jednopísmenná sekvence: běžnými kódy se molekula zapsat nedá.\n\nÚčinkem jde o opioid, který je v pokusech mnohonásobně silnější než morfin.",
+    "en": "A natural seven-amino-acid peptide found in the skin of South American frogs of the genus Phyllomedusa. It was the first animal peptide found to contain an amino acid in its mirror-image form, the kind bacteria make but vertebrates do not.\n\nThat peculiarity gives it resistance to breakdown, and it is also why no single-letter sequence is given here: the molecule cannot be written in standard codes.\n\nIn its action it is an opioid, many times more potent than morphine in experiments."
+  },
+  "aminoAcidCount": 7,
+  "molecularWeight": 802.9,
+  "categories": [
+    "immune"
+  ],
+  "primaryCategory": "immune",
+  "history": {
+    "discoveredYear": 1980,
+    "discoveredBy": "Vittorio Erspamer a kolegové",
+    "originalPurpose": {
+      "cs": "Nebyl vyvinut, byl objeven. Italský farmakolog zkoumal kůži jihoamerických žab a našel v ní látku s mimořádně silným opioidním účinkem. Šlo o vědecký objev, ne o hledání léku.\n\nPro vědu byl objev významný ze dvou důvodů. Ukázal, že i obratlovci dokážou do peptidu vestavět zrcadlově obrácenou aminokyselinu, což se do té doby považovalo za výsadu bakterií. A ukázal, jak vypadá látka, která obsazuje opioidní receptor mimořádně selektivně.",
+      "en": "It was not developed but discovered. An Italian pharmacologist studying the skin of South American frogs found in it a substance with an exceptionally strong opioid effect. It was a scientific discovery, not a search for a drug.\n\nFor science the discovery mattered for two reasons. It showed that vertebrates too can build a mirror-image amino acid into a peptide, until then considered a bacterial prerogative. And it showed what a substance that binds the opioid receptor exceptionally selectively looks like."
+    },
+    "milestones": [
+      {
+        "year": 1980,
+        "event": {
+          "cs": "První popis. V pokusech na zvířatech se ukázalo, že látka tlumí bolest v dávkách mnohonásobně nižších než morfin.",
+          "en": "First description. In animal experiments the substance was shown to relieve pain at doses many times lower than morphine."
+        }
+      },
+      {
+        "year": 1985,
+        "event": {
+          "cs": "Zjištěno, že peptid obsahuje aminokyselinu v zrcadlově obrácené podobě, což u obratlovců nikdo nečekal. Objev změnil představu o tom, co dokáže živočišná buňka vyrobit.",
+          "en": "The peptide was found to contain a mirror-image amino acid, unexpected in a vertebrate. The discovery changed the view of what an animal cell can make."
+        }
+      },
+      {
+        "year": 2012,
+        "event": {
+          "cs": "Rozsáhlá kauza v americkém dostihovém sportu. U desítek koní byla látka nalezena při dopingových kontrolách; podávala se kvůli potlačení bolesti a povzbuzení. V médiích se objevil název žabí šťáva.",
+          "en": "A major affair in American horse racing. The substance was found in dozens of horses at doping controls; it was given to suppress pain and to stimulate. The name frog juice appeared in the media."
+        }
+      },
+      {
+        "year": 2015,
+        "event": {
+          "cs": "Objevuje se v nabídkách peptidových prodejců, kde se prodává vedle regeneračních a růstových peptidů, jako by šlo o látku téhož druhu.",
+          "en": "It appears in peptide sellers' listings, sold alongside regenerative and growth peptides as if it were the same kind of substance."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Není a nikdy nebyl předmětem klinického vývoje pro lidi. Žádná studie u člověka neproběhla a žádný program neběží.\n\nDůvod je prostý: opioidů s doloženou účinností a známým bezpečnostním profilem existuje celá řada a jsou dostupné na předpis. Vyvíjet další, jehož jedinou předností je vyšší síla, nemá pro medicínu smysl. Vyšší síla u opioidu není přednost, ale komplikace.",
+      "en": "It is not and never has been the subject of clinical development for humans. No human study has been run and no programme is under way.\n\nThe reason is simple: opioids with documented efficacy and known safety profiles exist in numbers and are available on prescription. Developing another whose only distinction is greater potency makes no medical sense. With an opioid, greater potency is not an advantage but a complication."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeSource": "animal_pk_study",
+    "halfLifeRange": "u zvířat řádově desítky minut až hodiny",
+    "halfLifeSourceCitation": "Farmakokinetické práce na hlodavcích a koních",
+    "halfLifeNote": {
+      "cs": "Pro podávání u lidí neexistuje žádná farmakokinetická studie. Údaje pocházejí ze zvířat, hlavně z hlodavců a z koní, u nichž se látka sledovala kvůli dopingovým kontrolám.\n\nJedna vlastnost je ale podstatná a plyne přímo ze stavby molekuly. Zrcadlově obrácená aminokyselina chrání peptid před rozkladem, takže vydrží déle než běžný peptid srovnatelné délky.\n\nU opioidu je délka působení zásadní údaj, protože rozhoduje o tom, jak dlouho trvá riziko útlumu dýchání. Že tenhle údaj u člověka není znám, je u téhle látky nejzávažnější neznámá vůbec.",
+      "en": "There is no pharmacokinetic study of administration in humans. The figures come from animals, mainly rodents and horses, in which the substance was tracked for doping control purposes.\n\nOne property matters and follows directly from the molecule's structure. The mirror-image amino acid protects the peptide from breakdown, so it lasts longer than an ordinary peptide of comparable length.\n\nFor an opioid, duration of action is a crucial figure, because it determines how long the risk of respiratory depression lasts. That this figure is unknown in humans is the gravest unknown about this substance."
+    },
+    "oralBioavailability": {
+      "cs": "Ústy je vstřebávání nízké. Odolnost vůči rozkladu je vyšší než u běžných peptidů, ale to neznamená, že se z trávicího traktu dostane do krve v předvídatelném množství.",
+      "en": "Oral absorption is low. Its resistance to breakdown is greater than that of ordinary peptides, but that does not mean a predictable amount reaches the blood from the digestive tract."
+    },
+    "metabolism": {
+      "cs": "Rozkládá se peptidázami, ale pomaleji než běžné peptidy, právě kvůli zrcadlově obrácené aminokyselině, kterou enzymy hůř rozpoznávají.",
+      "en": "Broken down by peptidases, but more slowly than ordinary peptides, precisely because of the mirror-image amino acid that enzymes recognise less readily."
+    }
+  },
+  "evidence": {
+    "grade": "D",
+    "summary": {
+      "cs": "Veškerá data o dermorphinu pocházejí ze zvířat. U lidí neproběhla jediná studie, ani ta nejmenší.\n\nCo je doloženo: v pokusech na hlodavcích tlumí bolest v dávkách mnohonásobně nižších než morfin a obsazuje opioidní receptor velmi selektivně. Tyhle nálezy jsou opakované a nesporné.\n\nCo je doloženo z jiné strany: u dostihových koní se látka používala a byla zachycena při dopingových kontrolách. To není studie, ale je to doklad, že u velkého savce působí.\n\nCo doloženo není: cokoli u člověka. Není známa účinná dávka, bezpečná dávka, doba působení ani to, jak rychle nastupuje útlum dýchání.\n\nU většiny látek v tomhle katalogu znamená absence dat nejistotu ohledně přínosu. Tady znamená něco jiného. Účinek je jistý, protože opioidní receptor je popsaný do detailu a látka na něj sedá. Neznámé je jen to, kolik je moc, a právě to je u opioidu ta jediná otázka, na které záleží.",
+      "en": "All data on dermorphin come from animals. Not a single study has been run in humans, not even the smallest.\n\nDocumented: in rodent experiments it relieves pain at doses many times lower than morphine and binds the opioid receptor very selectively. These findings are repeated and undisputed.\n\nDocumented from another angle: the substance was used in racehorses and detected at doping controls. That is not a study, but it is evidence that it acts in a large mammal.\n\nNot documented: anything in humans. The effective dose, the safe dose, the duration of action and how quickly respiratory depression sets in are all unknown.\n\nFor most substances in this catalogue, absent data means uncertainty about benefit. Here it means something else. The effect is certain, because the opioid receptor is described in detail and the substance binds it. What is unknown is only how much is too much, and with an opioid that is the one question that matters."
+    },
+    "humanTrialCount": 0,
+    "findings": [
+      {
+        "claim": {
+          "cs": "U hlodavců tlumí bolest v dávkách mnohonásobně nižších než morfin.",
+          "en": "In rodents it relieves pain at doses many times lower than morphine."
+        },
+        "species": "rat",
+        "studyType": "animal",
+        "outcome": "positive",
+        "citation": "Původní farmakologické práce k dermorphinu, 80. léta."
+      },
+      {
+        "claim": {
+          "cs": "Obsazuje opioidní receptor typu mí velmi selektivně, výrazněji než morfin.",
+          "en": "It binds the mu opioid receptor very selectively, more so than morphine."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "positive",
+        "citation": "Vazebné studie na opioidních receptorech."
+      },
+      {
+        "claim": {
+          "cs": "Peptid obsahuje aminokyselinu v zrcadlově obrácené podobě, což mu dodává odolnost proti rozkladu.",
+          "en": "The peptide contains a mirror-image amino acid, giving it resistance to breakdown."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "positive",
+        "citation": "Strukturní práce k dermorphinu."
+      },
+      {
+        "claim": {
+          "cs": "U koní se látka používala k potlačení bolesti a povzbuzení a byla opakovaně zachycena při dopingových kontrolách.",
+          "en": "In horses the substance was used to suppress pain and to stimulate, and was repeatedly detected at doping controls."
+        },
+        "species": "other",
+        "studyType": "observational",
+        "outcome": "negative",
+        "citation": "Dopingové kauzy v dostihovém sportu, 2012."
+      }
+    ],
+    "replicationStatus": "independently_replicated"
+  },
+  "risk": {
+    "tier": "R4",
+    "reasons": [
+      {
+        "cs": "Je to opioid, který je v pokusech mnohonásobně silnější než morfin. U opioidů je hlavní příčinou úmrtí útlum dýchání a ten závisí na dávce.",
+        "en": "It is an opioid many times more potent than morphine in experiments. With opioids the main cause of death is respiratory depression, and that depends on dose."
+      },
+      {
+        "cs": "U člověka není známa účinná ani bezpečná dávka. Nikdo ji nikdy neurčil, protože klinická studie neproběhla.",
+        "en": "In humans neither the effective nor the safe dose is known. Nobody ever determined them, because no clinical study was run."
+      },
+      {
+        "cs": "Prodává se jako prášek k naředění, tedy ve formě, kde si dávku odměřuje sám kupující. U látky s touhle silou je chyba v přepočtu jednotek na stříkačce život ohrožující.",
+        "en": "It is sold as powder for reconstitution, a form in which the buyer measures the dose themselves. With a substance of this potency, an error converting units on a syringe is life-threatening."
+      },
+      {
+        "cs": "Opioidy vedou k závislosti a k rychlému vzniku snášenlivosti, kdy je potřeba stále vyšší dávka. U látky bez známého dávkování je to obzvlášť nebezpečná kombinace.",
+        "en": "Opioids lead to dependence and to rapid tolerance, requiring ever higher doses. With a substance of unknown dosing that is an especially dangerous combination."
+      },
+      {
+        "cs": "Prodává se vedle regeneračních peptidů, jako by šlo o látku téhož druhu. To je samo o sobě zdroj nebezpečí: kupující nemusí vědět, že si pořizuje silný opioid.",
+        "en": "It is sold alongside regenerative peptides as if it were the same kind of substance. That is itself a source of danger: a buyer may not know they are acquiring a potent opioid."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Útlum dýchání, který je u opioidů hlavní příčinou úmrtí při předávkování",
+        "en": "Respiratory depression, the main cause of death in opioid overdose"
+      },
+      {
+        "cs": "Závislost a rozvoj snášenlivosti",
+        "en": "Dependence and the development of tolerance"
+      },
+      {
+        "cs": "Odvykací stav po vysazení",
+        "en": "Withdrawal on stopping"
+      },
+      {
+        "cs": "U koní byly hlášeny případy poškození v souvislosti s podáváním v dostizích",
+        "en": "In horses, cases of harm were reported in connection with administration in racing"
+      }
+    ],
+    "requiresMedicalAdministration": true,
+    "theoreticalConcerns": [
+      {
+        "cs": "Neznámá doba působení znamená, že není známo, jak dlouho trvá riziko útlumu dýchání. U opioidu je to nejzávažnější neznámá, jaká může být.",
+        "en": "An unknown duration of action means it is unknown how long the risk of respiratory depression lasts. For an opioid that is the gravest possible unknown."
+      },
+      {
+        "cs": "Kombinace s alkoholem, léky na spaní nebo jinými opioidy zesiluje útlum dýchání. Většina úmrtí na opioidy se odehrává právě v takové kombinaci.",
+        "en": "Combining it with alcohol, sleeping pills or other opioids intensifies respiratory depression. Most opioid deaths occur in exactly such a combination."
+      },
+      {
+        "cs": "Látka je peptid, takže se neobjeví v běžných testech na opioidy. To znamená, že při otravě nemusí být zdroj rozpoznán, což ztěžuje léčbu.",
+        "en": "The substance is a peptide, so it does not show up in routine opioid tests. That means the source may go unrecognised in a poisoning, which complicates treatment."
+      },
+      {
+        "cs": "U silného opioidu je rozdíl mezi dávkou, která tlumí bolest, a dávkou, která tlumí dýchání, menší než u slabších látek. Prostor pro chybu je tedy užší.",
+        "en": "With a potent opioid the gap between a dose that relieves pain and one that suppresses breathing is narrower than with weaker substances. The margin for error is therefore smaller."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Dermorphin obsazuje opioidní receptor typu mí, tedy tentýž, na který působí morfin, fentanyl a další silné léky proti bolesti. Účinek je proto předvídatelný: tlumí bolest, navozuje útlum a euforii a zpomaluje dýchání.\n\nDvě věci ho odlišují od běžných opioidů.\n\nPrvní je selektivita. Sedá téměř výhradně na jeden typ opioidního receptoru, zatímco morfin oslovuje i další. To je z hlediska výzkumu zajímavé, ale prakticky to nic nezjednodušuje, protože právě tenhle receptor je zodpovědný za útlum dýchání.\n\nDruhá je síla. V pokusech na zvířatech tlumí bolest v dávkách mnohonásobně nižších než morfin. U opioidu ale síla není přednost. Znamená totiž, že rozdíl mezi množstvím, které účinkuje, a množstvím, které zastaví dýchání, se počítá v menších číslech a chybu udělá snáz.\n\nJe tu ještě jedna praktická okolnost. Protože jde o peptid, běžné testy na opioidy ho nezachytí. Při otravě tedy nemusí být hned zřejmé, čím byla způsobena, ačkoli protilátka proti opioidům funguje i zde.",
+    "en": "Dermorphin binds the mu opioid receptor, the same one morphine, fentanyl and other potent painkillers act on. Its effect is therefore predictable: it relieves pain, produces sedation and euphoria, and slows breathing.\n\nTwo things distinguish it from ordinary opioids.\n\nThe first is selectivity. It binds almost exclusively one type of opioid receptor, whereas morphine engages others too. That is interesting for research but simplifies nothing in practice, because it is that receptor which is responsible for respiratory depression.\n\nThe second is potency. In animal experiments it relieves pain at doses many times lower than morphine. But with an opioid, potency is not an advantage. It means the gap between an amount that works and an amount that stops breathing is counted in smaller numbers and an error comes more easily.\n\nThere is one further practical circumstance. Being a peptide, it is not detected by routine opioid tests. In a poisoning it may therefore not be immediately clear what caused it, although the opioid antidote works here too."
+  },
+  "mechanismSimple": {
+    "cs": "Je to opioid, který působí na stejný receptor jako morfin, ale v pokusech je mnohonásobně silnější. To u opioidu není výhoda: čím silnější látka, tím menší rozdíl mezi dávkou, která tlumí bolest, a dávkou, která zastaví dýchání. U člověka není známa žádná dávka, protože žádná studie neproběhla.",
+    "en": "It is an opioid acting on the same receptor as morphine but many times more potent in experiments. With an opioid that is no advantage: the more potent the substance, the smaller the gap between a dose that relieves pain and one that stops breathing. In humans no dose is known, because no study was ever run."
+  },
+  "claimedUses": [
+    {
+      "cs": "Tlumení bolesti",
+      "en": "Pain relief"
+    },
+    {
+      "cs": "Zvládání bolesti u sportovní zátěže",
+      "en": "Managing pain during athletic exertion"
+    },
+    {
+      "cs": "Doping v dostihovém sportu",
+      "en": "Doping in horse racing"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Silné tlumení bolesti u zvířat",
+      "en": "Strong pain relief in animals"
+    },
+    {
+      "cs": "Vysoce selektivní obsazení opioidního receptoru",
+      "en": "Highly selective binding of the opioid receptor"
+    },
+    {
+      "cs": "Útlum dýchání, který je u opioidů závislý na dávce",
+      "en": "Respiratory depression, dose-dependent as with all opioids"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Je to peptid, ne opioid, takže nezpůsobuje závislost.",
+        "en": "It's a peptide, not an opioid, so it doesn't cause dependence."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Rozdělení na peptidy a opioidy nedává smysl, protože se netýká téže věci. Peptid je popis toho, z čeho je molekula složená. Opioid je popis toho, co dělá.\n\nDermorphin je peptid a zároveň opioid, protože obsazuje opioidní receptor. Tělo si ostatně vlastní opioidy vyrábí a jsou to také peptidy, konkrétně endorfiny.\n\nZávislost vzniká z obsazení receptoru, ne z chemické povahy molekuly. Dermorphin obsazuje tentýž receptor jako morfin, jen silněji, takže nemá důvod se v tomhle ohledu chovat jinak.\n\nTohle nedorozumění je u téhle látky nebezpečnější než u jiných, protože se prodává vedle regeneračních peptidů a název sám o sobě nenaznačuje, o co jde.",
+        "en": "Dividing substances into peptides and opioids makes no sense, because the two terms describe different things. Peptide describes what a molecule is made of. Opioid describes what it does.\n\nDermorphin is a peptide and an opioid, because it binds the opioid receptor. The body, after all, makes its own opioids and they too are peptides: endorphins.\n\nDependence arises from receptor binding, not from a molecule's chemical nature. Dermorphin binds the same receptor as morphine, only more strongly, so it has no reason to behave differently in this respect.\n\nThis misunderstanding is more dangerous here than elsewhere, because the substance is sold alongside regenerative peptides and the name itself gives no hint of what it is."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Je to přirozená látka ze žáby, takže je bezpečnější než syntetické opioidy.",
+        "en": "It's a natural substance from a frog, so it's safer than synthetic opioids."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Původ molekuly o bezpečnosti nevypovídá. Nejsilnější jedy, které známe, jsou přirozeného původu.\n\nU dermorphinu je situace naopak horší než u syntetických opioidů, a to ze dvou důvodů. Syntetické opioidy používané v medicíně mají určenou dávku, známou dobu působení a předepsaný postup pro případ předávkování. U dermorphinu není známo nic z toho.\n\nA druhý důvod je praktický. Lékařský opioid přichází v přesně odměřené formě, zatímco tenhle se prodává jako prášek, ze kterého si dávku odměřuje kupující. U látky, která je v pokusech mnohonásobně silnější než morfin, je to nejnebezpečnější možná kombinace.",
+        "en": "A molecule's origin says nothing about safety. The most potent poisons known are of natural origin.\n\nWith dermorphin the situation is in fact worse than with synthetic opioids, for two reasons. Synthetic opioids used in medicine have an established dose, a known duration of action and a prescribed procedure for overdose. For dermorphin none of that is known.\n\nThe second reason is practical. A medical opioid comes in a precisely metered form, while this one is sold as powder from which the buyer measures the dose. For a substance many times more potent than morphine in experiments, that is the most dangerous possible combination."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Neobjeví se v testech, takže je to bezpečnější volba pro sportovce.",
+        "en": "It doesn't show up in tests, so it's a safer choice for athletes."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Nezachytitelnost v běžných testech na opioidy je pravda, ale znamená pravý opak toho, co se naznačuje.\n\nZa prvé, antidopingové laboratoře látku detekovat umějí, což doložily dostihové kauzy, kde byla u desítek koní zachycena. Běžný nemocniční test na opioidy je něco jiného než cílená antidopingová analýza.\n\nZa druhé, a to je podstatnější: nezachytitelnost běžným testem je nebezpečná vlastnost. Když se člověk otráví a v nemocnici test na opioidy vyjde negativně, ztratí se čas, který je při útlumu dýchání to nejcennější.\n\nNaštěstí platí, že protilátka proti opioidům funguje i zde, protože působí na tentýž receptor. Ale musí být podána, a k tomu musí někdo vědět nebo si domyslet, oč jde.",
+        "en": "Being undetectable by routine opioid tests is true, but it means the opposite of what is implied.\n\nFirst, anti-doping laboratories can detect the substance, as the racing affairs showed, where it was found in dozens of horses. A routine hospital opioid test is a different thing from a targeted anti-doping analysis.\n\nSecond, and more importantly: being undetectable by a routine test is a dangerous property. If someone is poisoned and the hospital opioid test comes back negative, time is lost, and with respiratory depression time is the most valuable thing there is.\n\nFortunately the opioid antidote works here too, because it acts on the same receptor. But it has to be given, and for that somebody has to know or infer what is going on."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": false,
+    "suppressionReason": {
+      "cs": "Dávkování se zde neuvádí a je to jedno z mála míst v celém katalogu, kde by jeho uvedení mohlo přímo ublížit.\n\nDůvod není v tom, že by údaje chyběly, ačkoli u lidí skutečně chybí. Důvod je v povaze látky. Jde o opioid, který je v pokusech mnohonásobně silnější než morfin, a u opioidů je rozdíl mezi dávkou, která účinkuje, a dávkou, která zastaví dýchání, tím menší, čím je látka silnější.\n\nJakékoli číslo uvedené vedle látky, u níž se dávka odměřuje z vlastnoručně naředěného prášku inzulinovou stříkačkou, by vytvořilo dojem, že existuje bezpečný postup. Neexistuje.\n\nCo tady uvést lze: pro tlumení bolesti existují léky s určenou dávkou, se známou dobou působení a s dostupným protijedem, a předepisuje je lékař. To je jediná cesta, která u opioidů dává smysl.",
+      "en": "Dosing is not given here, and this is one of the few places in the whole catalogue where giving it could directly cause harm.\n\nThe reason is not that figures are missing, although in humans they genuinely are. The reason is the nature of the substance. It is an opioid many times more potent than morphine in experiments, and with opioids the gap between a dose that works and one that stops breathing narrows as potency rises.\n\nAny number printed next to a substance whose dose is drawn from self-reconstituted powder with an insulin syringe would create the impression that a safe procedure exists. It does not.\n\nWhat can be said here: for pain relief there are medicines with an established dose, a known duration of action and an available antidote, and a physician prescribes them. That is the only route that makes sense with opioids."
+    },
+    "dataAvailable": false,
+    "dataOrigin": "unknown",
+    "route": [
+      "subcutaneous",
+      "intramuscular"
+    ],
+    "unit": "mcg",
+    "notes": {
+      "cs": "Pro úplnost patří na tohle místo jiná informace než dávka.\n\nPři podezření na otravu opioidem se počítá čas. Příznaky jsou zpomalené a mělké dýchání, zúžené zorničky, nemožnost probrat postiženého a namodralé rty. V takové situaci se volá záchranná služba a je namístě uvést, že šlo o opioid, i když jde o látku, kterou v nemocnici neznají.\n\nProtijed proti opioidům, naloxon, působí i na dermorphin, protože obsazuje tentýž receptor. V některých zemích je dostupný bez předpisu.\n\nA jedna okolnost, kterou stojí za to zdůraznit: běžný test na opioidy tuhle látku nezachytí. Informace od doprovodu je proto to jediné, co personálu napoví, oč jde.",
+      "en": "For completeness, a different kind of information belongs in this place than a dose.\n\nWhen opioid poisoning is suspected, time counts. The signs are slowed, shallow breathing, constricted pupils, an unrousable person and bluish lips. In that situation, call emergency services and say it was an opioid, even if it is a substance the hospital does not know.\n\nThe opioid antidote, naloxone, works on dermorphin too, because it binds the same receptor. In some countries it is available without prescription.\n\nAnd one circumstance worth emphasising: a routine opioid test will not detect this substance. Information from whoever is present is therefore the only thing that will tell staff what they are dealing with."
+    }
+  },
+  "cycling": {
+    "notes": {
+      "cs": "U opioidů se nemluví o kúrách a pauzách, ale o snášenlivosti a závislosti.\n\nSnášenlivost znamená, že tělo si na látku zvyká a k dosažení stejného účinku je potřeba stále vyšší dávka. U opioidů vzniká rychle, během dnů až týdnů pravidelného podávání.\n\nProblém je v tom, že snášenlivost k útlumu dýchání se rozvíjí pomaleji než snášenlivost k účinku na bolest. S rostoucí dávkou se tedy rozdíl mezi účinnou a nebezpečnou dávkou zmenšuje. Právě proto k předávkování často dochází u lidí, kteří látku užívají dlouho a dávku postupně zvyšovali.\n\nPo vysazení nastupuje odvykací stav. U opioidů není sám o sobě životu nebezpečný, ale je velmi nepříjemný a bývá důvodem, proč se člověk k látce vrací.",
+      "en": "With opioids one does not speak of courses and breaks but of tolerance and dependence.\n\nTolerance means the body adapts to the substance and an ever higher dose is needed for the same effect. With opioids it develops rapidly, within days to weeks of regular use.\n\nThe problem is that tolerance to respiratory depression develops more slowly than tolerance to the pain effect. As the dose rises, the gap between an effective and a dangerous dose therefore narrows. This is precisely why overdose often occurs in people who have used the substance for a long time and gradually escalated.\n\nAfter stopping, withdrawal follows. With opioids it is not life-threatening in itself, but it is very unpleasant and is often the reason someone returns to the substance."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      1,
+      5
+    ],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce, chráněný před světlem. Zrcadlově obrácená aminokyselina dělá molekulu odolnější než běžné peptidy.",
+      "en": "Powder in the refrigerator, protected from light. The mirror-image amino acid makes the molecule more robust than ordinary peptides."
+    },
+    "storageReconstituted": {
+      "cs": "Naředěný roztok v chladničce. Údaje o stabilitě publikované nejsou.",
+      "en": "The reconstituted solution refrigerated. No stability data are published."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Technický postup je u téhle látky vedlejší a uvádět ho podrobně by bylo zavádějící.\n\nPodstatné je, co ředění u opioidu znamená. Roztok připravený z prášku má koncentraci, kterou určuje ten, kdo ho ředí, a odměřuje se inzulinovou stříkačkou s dílky po setinách mililitru. U látky, která je v pokusech mnohonásobně silnější než morfin, může chyba o jeden řád znamenat zástavu dechu.\n\nU peptidů popisovaných v tomhle katalogu bývá nejhorším následkem nesprávného přepočtu nevolnost nebo vyhozené peníze. Tady je to jinak.\n\nA ještě jedna okolnost: prášek prodávaný pod tímhle názvem nikdo nekontroluje. Co je ve vialce a jak je to silné, se bez laboratoře nezjistí. U opioidu je tohle neznámá, která se od ostatních položek v katalogu liší nikoli mírou, ale povahou.",
+      "en": "The technical procedure is secondary with this substance, and describing it in detail would be misleading.\n\nWhat matters is what reconstitution means for an opioid. A solution made from powder has a concentration set by whoever mixes it, and is measured with an insulin syringe whose marks are hundredths of a millilitre. For a substance many times more potent than morphine in experiments, an error of one order of magnitude can mean respiratory arrest.\n\nWith the peptides described in this catalogue, the worst consequence of a miscalculation is usually nausea or wasted money. Here it is different.\n\nAnd one further circumstance: nobody checks the powder sold under this name. What is in the vial and how strong it is cannot be established without a laboratory. For an opioid that is an unknown differing from other entries in this catalogue not in degree but in kind."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [],
+    "uncommon": [],
+    "serious": [
+      {
+        "cs": "Útlum dýchání až jeho zástava",
+        "en": "Respiratory depression up to respiratory arrest"
+      },
+      {
+        "cs": "Porucha vědomí",
+        "en": "Impaired consciousness"
+      },
+      {
+        "cs": "Závislost",
+        "en": "Dependence"
+      }
+    ],
+    "frequencyDataSource": "none",
+    "onsetTiming": {
+      "cs": "U opioidů nastupuje útlum dýchání během desítek minut po podání a může se prohlubovat i poté, co se člověk cítí dobře. U dermorphinu není doba působení u člověka známa, takže není známo ani to, jak dlouho riziko trvá.",
+      "en": "With opioids, respiratory depression sets in within tens of minutes of dosing and can deepen even after a person feels fine. For dermorphin the duration of action in humans is unknown, so how long the risk lasts is unknown too."
+    },
+    "reversibility": {
+      "cs": "Útlum dýchání lze zvrátit podáním protijedu, který působí na tentýž receptor. Následky proběhlé zástavy dechu vratné být nemusí.",
+      "en": "Respiratory depression can be reversed with the antidote that acts on the same receptor. The consequences of an episode of respiratory arrest may not be reversible."
+    },
+    "note": {
+      "cs": "Pro dermorphin u lidí neexistují žádná měřená data o nežádoucích účincích, protože nikdy neproběhla studie.\n\nPrázdné sloupce běžných účinků tady ale neznamenají totéž co u ostatních položek. Účinky opioidů jsou popsané do detailu u celé skupiny a není důvod čekat, že se dermorphin bude chovat jinak: útlum, zácpa, nevolnost, svědění, závislost a při vyšších dávkách útlum dýchání.\n\nDo sloupce závažných účinků jsou proto uvedeny ty, které plynou z povahy látky, i když u dermorphinu samotného změřeny nebyly. U opioidu je tohle jediný zodpovědný přístup: nečekat na hlášení a vycházet z toho, co se o téhle skupině ví.",
+      "en": "For dermorphin in humans there are no measured adverse effect data, because no study was ever run.\n\nBut the empty columns of common effects do not mean the same thing here as in other entries. Opioid effects are described in detail for the whole class and there is no reason to expect dermorphin to behave differently: sedation, constipation, nausea, itching, dependence, and at higher doses respiratory depression.\n\nThe serious-effects column therefore lists those that follow from the substance's nature, even though they were not measured for dermorphin itself. With an opioid that is the only responsible approach: not to wait for reports and to reason from what is known about the class."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Jakékoli použití mimo lékařský dohled",
+        "en": "Any use outside medical supervision"
+      },
+      {
+        "cs": "Současné užití alkoholu, léků na spaní nebo jiných opioidů",
+        "en": "Concurrent use of alcohol, sleeping pills or other opioids"
+      },
+      {
+        "cs": "Onemocnění dýchacích cest a spánková apnoe",
+        "en": "Respiratory disease and sleep apnoea"
+      },
+      {
+        "cs": "Závislost na opioidech v anamnéze",
+        "en": "History of opioid dependence"
+      },
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Onemocnění jater a ledvin",
+        "en": "Liver and kidney disease"
+      },
+      {
+        "cs": "Duševní onemocnění",
+        "en": "Mental illness"
+      },
+      {
+        "cs": "Užívání léků tlumících nervový systém",
+        "en": "Use of medicines that depress the nervous system"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Kdokoli podávající si látku bez lékařského dohledu",
+          "en": "Anyone administering the substance without medical supervision"
+        },
+        "concern": {
+          "cs": "Jde o silný opioid s neznámou dávkou u člověka, odměřovaný z vlastnoručně naředěného prášku. Riziko útlumu dýchání je reálné a bezprostřední, ne teoretické.",
+          "en": "This is a potent opioid with an unknown human dose, measured out from self-reconstituted powder. The risk of respiratory depression is real and immediate, not theoretical."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé užívající alkohol nebo léky tlumící nervový systém",
+          "en": "People using alcohol or nervous system depressants"
+        },
+        "concern": {
+          "cs": "Útlum dýchání se sčítá. Většina úmrtí spojených s opioidy se odehrává právě v kombinaci s alkoholem nebo s léky na spaní a úzkost.",
+          "en": "Respiratory depression adds up. Most opioid-related deaths occur precisely in combination with alcohol or with sleeping and anxiety medication."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé se zkušeností se závislostí",
+          "en": "People with a history of dependence"
+        },
+        "concern": {
+          "cs": "Opioidy vedou k závislosti a u člověka s předchozí zkušeností se rozvíjí rychleji. Látka bez známého dávkování to jen zhoršuje.",
+          "en": "Opioids lead to dependence, and in someone with prior experience it develops faster. A substance with no known dosing only makes that worse."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Opioidy procházejí k plodu a vedou k odvykacímu stavu novorozence. U látky bez jakýchkoli dat je to nepřijatelné riziko.",
+          "en": "Opioids cross to the fetus and lead to neonatal withdrawal. With a substance lacking any data that is an unacceptable risk."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Alkohol",
+        "description": {
+          "cs": "Sčítá se útlum dýchání. Je to nejčastější okolnost u úmrtí spojených s opioidy.",
+          "en": "Respiratory depression adds up. It is the most common circumstance in opioid-related deaths."
+        },
+        "severity": "high",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Benzodiazepiny a léky na spaní",
+        "description": {
+          "cs": "Sčítá se útlum dýchání. Tahle kombinace je u opioidů považována za jednu z nejnebezpečnějších vůbec.",
+          "en": "Respiratory depression adds up. With opioids this combination is regarded as among the most dangerous of all."
+        },
+        "severity": "high",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Jiné opioidy",
+        "description": {
+          "cs": "Účinky se sčítají na tomtéž receptoru. U látky s neznámou silou nelze celkovou dávku ani odhadnout.",
+          "en": "The effects add up at the same receptor. With a substance of unknown potency the total dose cannot even be estimated."
+        },
+        "severity": "high",
+        "evidenceBasis": "documented"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Zpomalené nebo mělké dýchání, namodralé rty, nemožnost postiženého probrat: jde o život ohrožující stav a je namístě volat záchrannou službu",
+        "en": "Slowed or shallow breathing, bluish lips, an unrousable person: this is a life-threatening state and emergency services should be called"
+      },
+      {
+        "cs": "Nadměrná ospalost, ze které se člověk nedokáže probrat",
+        "en": "Excessive sleepiness from which a person cannot rouse themselves"
+      },
+      {
+        "cs": "Zúžené zorničky spolu s útlumem",
+        "en": "Constricted pupils together with sedation"
+      },
+      {
+        "cs": "Potřeba zvyšovat dávku nebo neschopnost s látkou přestat",
+        "en": "A need to escalate the dose or an inability to stop"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "U opioidu nedává sledování laboratorních hodnot smysl; rozhoduje dýchání a stav vědomí",
+        "en": "With an opioid, monitoring laboratory values makes no sense; breathing and consciousness are what matter"
+      },
+      {
+        "cs": "Dostupnost protijedu proti opioidům a přítomnost někoho, kdo dokáže přivolat pomoc",
+        "en": "Availability of the opioid antidote and the presence of someone able to summon help"
+      }
+    ]
+  },
+  "combinations": [],
+  "regulatory": {
+    "status": "not_for_human_use",
+    "detail": {
+      "cs": "Není a nikdy nebyl léčivem. Neprošel klinickým vývojem a k humánnímu použití není schválen nikde.\n\nÚčinkem jde o silný opioid, což jej z hlediska právní úpravy staví do jiné skupiny než ostatní peptidy v tomhle katalogu. V řadě zemí mohou látky s opioidním účinkem spadat pod předpisy o návykových látkách bez ohledu na to, že nejsou jmenovitě uvedeny.",
+      "en": "It is not and never was a medicine. It went through no clinical development and is approved for human use nowhere.\n\nIn its action it is a potent opioid, which places it in a different legal category from the other peptides in this catalogue. In many countries substances with opioid activity can fall under narcotics legislation regardless of not being named explicitly."
+    },
+    "wadaProhibited": true,
+    "wadaCategory": "S7 — narkotika (v soutěži)",
+    "controlledSubstanceConcern": true,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaný a k humánnímu použití se prodávat nesmí.\n\nU látky s opioidním účinkem je namístě počítat s tím, že nakládání s ní může být posuzováno přísněji než u ostatních peptidů. Předpisy o návykových látkách bývají formulovány tak, aby zahrnuly i látky s obdobným účinkem, které v seznamech jmenovitě uvedeny nejsou.\n\nPro sportovce platí zákaz narkotik v soutěžním období.",
+      "en": "It is registered neither in Czechia nor in the European Union and may not be sold for human use.\n\nWith a substance that has opioid activity, it should be assumed that handling it may be judged more strictly than for other peptides. Narcotics legislation tends to be worded to capture substances with similar activity that are not named in the schedules.\n\nFor athletes, narcotics are prohibited in competition."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 180,
+    "glyph": "immune"
+  },
+  "sources": [
+    {
+      "title": "Přehled publikací k dermorphinu na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=dermorphin",
+      "type": "pubmed"
+    },
+    {
+      "title": "Dermorphin — an opioid peptide from amphibian skin",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=dermorphin+opioid+peptide+amphibian+skin",
+      "type": "review"
+    },
+    {
+      "title": "WADA — seznam zakázaných látek",
+      "url": "https://www.wada-ama.org/en/prohibited-list",
+      "type": "regulatory"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

@@ -1,0 +1,491 @@
+{
+  "id": "5-amino-1mq",
+  "name": "5-amino-1MQ",
+  "aliases": [
+    "5-amino-1-methylchinolinium",
+    "inhibitor NNMT",
+    "5A1MQ"
+  ],
+  "isPeptide": false,
+  "chemicalClass": "small_molecule",
+  "classNote": {
+    "cs": "Není to peptid. Je to malá chemická molekula, která nemá s aminokyselinami nic společného. Do peptidových nabídek se dostala proto, že se prodává na stejných místech a slibuje totéž co mitochondriální peptidy: úbytek tuku a zpomalení stárnutí.\n\nRozdíl je praktický. Malá molekula se vstřebává ústy, takže se prodává v kapslích, ne ve vialkách. A její rizika plynou z jiných dějů než u peptidů: neváže se na receptor, ale blokuje enzym.",
+    "en": "It is not a peptide. It is a small chemical molecule with nothing to do with amino acids. It entered peptide listings because it is sold in the same places and promises the same as mitochondrial peptides: fat loss and slower ageing.\n\nThe difference is practical. A small molecule is absorbed by mouth, so it is sold in capsules rather than vials. And its risks arise from different processes than a peptide's: it does not bind a receptor, it blocks an enzyme."
+  },
+  "molecularWeight": 159.2,
+  "categories": [
+    "metabolic",
+    "mitochondrial"
+  ],
+  "primaryCategory": "metabolic",
+  "history": {
+    "discoveredYear": 2018,
+    "discoveredBy": "výzkum enzymu NNMT",
+    "originalPurpose": {
+      "cs": "Vznikl jako nástroj k výzkumu enzymu, který se v tukové tkáni u obézních zvířat i lidí vyskytuje ve větším množství než u štíhlých. Otázka zněla, jestli je ten enzym příčinou, nebo důsledkem.\n\nAby se to dalo zjistit, bylo potřeba ho umět zablokovat. 5-amino-1MQ byl jednou z prvních látek, které to dokázaly.",
+      "en": "It arose as a tool for studying an enzyme present in fat tissue in larger amounts in obese animals and people than in lean ones. The question was whether that enzyme is a cause or a consequence.\n\nTo find out, a way to block it was needed. 5-amino-1MQ was among the first substances able to do so."
+    },
+    "milestones": [
+      {
+        "year": 2018,
+        "event": {
+          "cs": "Publikován pokus na obézních myších. Podávání látky vedlo k úbytku tělesného tuku, aniž by zvířata jedla méně. To je nález, který okamžitě vzbudil zájem, protože většina látek na hubnutí funguje přes chuť k jídlu.",
+          "en": "An experiment in obese mice was published. Administration reduced body fat without the animals eating less. That finding drew immediate interest, because most weight-loss substances work through appetite."
+        }
+      },
+      {
+        "year": 2020,
+        "event": {
+          "cs": "Objevuje se na trhu s doplňky, prodávaný v kapslích jako prostředek na hubnutí a proti stárnutí. Od publikace myší studie uplynuly dva roky.",
+          "en": "It appears on the supplement market, sold in capsules as a weight-loss and anti-ageing agent. Two years had passed since the mouse study was published."
+        }
+      },
+      {
+        "year": 2023,
+        "event": {
+          "cs": "Objevují se i injekční formy a kombinované přípravky s peptidy. Klinická studie u lidí přitom stále žádná neproběhla.",
+          "en": "Injectable forms and combination products with peptides appear too. Meanwhile, no clinical trial in humans has been run."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Předmětem akademického výzkumu, bez klinického vývoje. Blokování tohohle enzymu se zkoumá u obezity, u cukrovky a u některých nádorových onemocnění, ale všechno na úrovni zvířat a buněk.\n\nCesta od zajímavého nálezu na myších k použitelnému léku trvá roky a většina látek ji nedojde. 5-amino-1MQ se prodává lidem dva roky po první myší studii, tedy v době, kdy by běžný lék teprve začínal být zkoumán u prvních dobrovolníků.",
+      "en": "A subject of academic research, with no clinical development. Blocking this enzyme is studied in obesity, diabetes and some cancers, but all at the level of animals and cells.\n\nThe path from an interesting mouse finding to a usable drug takes years and most substances never complete it. 5-amino-1MQ was sold to people two years after the first mouse study, at a stage when an ordinary drug would only just be entering first-in-human testing."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeSource": "animal_pk_study",
+    "halfLifeRange": "u hlodavců řádově hodiny",
+    "halfLifeSourceCitation": "Farmakokinetická data z myších studií",
+    "halfLifeNote": {
+      "cs": "Pro podávání u lidí neexistuje žádná farmakokinetická studie. Údaje pocházejí z myší.\n\nNa rozdíl od peptidů v tomhle katalogu se malá molekula ústy vstřebává, takže podání v kapsli má smysl. Jak velký podíl se u člověka vstřebá a jaké hladiny vzniknou, ale nikdo neměřil.\n\nJe tu ještě jedna neznámá, která u peptidů nehrozí. Malé molekuly se odbourávají v játrech enzymy, které zpracovávají i běžné léky. Zda a jak 5-amino-1MQ do těchhle dějů zasahuje, zkoumáno nebylo, takže o možných lékových interakcích se nedá říct nic.",
+      "en": "There is no pharmacokinetic study of administration in humans. The figures come from mice.\n\nUnlike the peptides in this catalogue, a small molecule is absorbed by mouth, so a capsule makes sense. But how much is absorbed in a human and what levels result has never been measured.\n\nThere is one further unknown that does not arise with peptides. Small molecules are cleared in the liver by enzymes that also process ordinary drugs. Whether and how 5-amino-1MQ interferes with those processes has not been studied, so nothing can be said about possible drug interactions."
+    },
+    "oralBioavailability": {
+      "cs": "Ústy se vstřebává, což je proti peptidům podstatný rozdíl. Přesný podíl u člověka není znám, ale podání v kapsli má na rozdíl od peptidových tablet skutečný smysl.",
+      "en": "It is absorbed by mouth, a substantial difference from peptides. The exact proportion in humans is unknown, but a capsule genuinely makes sense here, unlike with peptide tablets."
+    },
+    "metabolism": {
+      "cs": "Malá molekula odbourávaná v játrech a vylučovaná ledvinami. Podrobnosti u člověka nejsou popsány.",
+      "en": "A small molecule cleared in the liver and excreted by the kidneys. The details in humans are not described."
+    }
+  },
+  "evidence": {
+    "grade": "D",
+    "summary": {
+      "cs": "Veškerá data pocházejí ze zvířat a z buněčných kultur. U lidí neproběhla jediná studie.\n\nCo je doloženo: enzym, který látka blokuje, se v tukové tkáni obézních lidí i zvířat vyskytuje ve větším množství. U obézních myší vedlo jeho zablokování k úbytku tělesného tuku bez změny příjmu potravy.\n\nProč to vzbudilo zájem: úbytek tuku bez snížení příjmu jídla je něco jiného než u všech ostatních látek na hubnutí. Kdyby to u lidí platilo, byl by to jiný přístup než všechno dosavadní.\n\nCo doloženo není: cokoli u člověka. Ani účinnost, ani bezpečnost, ani vstřebávání, ani dávkování.\n\nA teď věc, kterou stojí za to říct nahlas. Mezi objevem na myších a prodejem lidem uplynuly dva roky. U léku trvá cesta od myší k pacientům obvykle deset až patnáct let a většina látek ji nedojde, protože se cestou ukáže, že u lidí nefungují nebo škodí. Tahle látka celý ten proces přeskočila.",
+      "en": "All data come from animals and cell cultures. Not a single study has been run in humans.\n\nDocumented: the enzyme the substance blocks is present in larger amounts in the fat tissue of obese people and animals. In obese mice, blocking it reduced body fat without any change in food intake.\n\nWhy that drew interest: fat loss without reduced food intake is different from every other weight-loss substance. If it held in humans it would be a different approach from anything to date.\n\nNot documented: anything in humans. Not efficacy, not safety, not absorption, not dosing.\n\nAnd now something worth saying out loud. Two years passed between the mouse discovery and sale to people. For a drug, the path from mice to patients usually takes ten to fifteen years and most substances never complete it, because along the way they turn out not to work in humans or to cause harm. This substance skipped that entire process."
+    },
+    "humanTrialCount": 0,
+    "findings": [
+      {
+        "claim": {
+          "cs": "U obézních myší vedlo podávání k úbytku tělesného tuku, aniž by zvířata jedla méně.",
+          "en": "In obese mice, administration reduced body fat without the animals eating less."
+        },
+        "species": "mouse",
+        "studyType": "animal",
+        "outcome": "positive",
+        "citation": "Studie inhibice NNMT u obézních myší, 2018."
+      },
+      {
+        "claim": {
+          "cs": "Enzym, který látka blokuje, se v tukové tkáni obézních lidí i zvířat vyskytuje ve větším množství než u štíhlých.",
+          "en": "The enzyme the substance blocks is present in larger amounts in the fat tissue of obese people and animals than in lean ones."
+        },
+        "species": "in_vitro",
+        "studyType": "observational",
+        "outcome": "positive",
+        "citation": "Práce k expresi NNMT v tukové tkáni."
+      },
+      {
+        "claim": {
+          "cs": "Blokování enzymu zvyšuje v buňkách dostupnost nikotinamidu pro tvorbu NAD+ a šetří methylové skupiny.",
+          "en": "Blocking the enzyme increases the availability of nicotinamide for NAD+ production in cells and spares methyl groups."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "positive",
+        "citation": "Mechanistické práce k inhibici NNMT."
+      },
+      {
+        "claim": {
+          "cs": "Enzym se ve zvýšené míře vyskytuje i u některých nádorových onemocnění, kde souvisí s horším průběhem.",
+          "en": "The enzyme is also elevated in some cancers, where it is associated with a worse course."
+        },
+        "species": "in_vitro",
+        "studyType": "observational",
+        "outcome": "mixed",
+        "citation": "Práce k roli NNMT v nádorové biologii."
+      }
+    ],
+    "replicationStatus": "independently_replicated"
+  },
+  "risk": {
+    "tier": "R3",
+    "reasons": [
+      {
+        "cs": "Pro podávání u lidí neexistují žádná bezpečnostní data. Ani krátkodobá, ani z jednorázového podání.",
+        "en": "For administration in humans there are no safety data. Not short-term, not from a single dose."
+      },
+      {
+        "cs": "Látka blokuje enzym zapojený do methylačního metabolismu, tedy do dějů, kterými buňka řídí čtení genů a zpracovává řadu látek. Je to velmi obecný zásah.",
+        "en": "The substance blocks an enzyme involved in methylation metabolism, the processes by which a cell regulates gene reading and handles many substances. That is a very general intervention."
+      },
+      {
+        "cs": "Enzym není jen v tukové tkáni. Vyskytuje se v játrech, v mozku a v dalších orgánech, kde má vlastní úlohy. Blokovat ho v celém těle kvůli účinku v jedné tkáni je zásah s neznámým dosahem.",
+        "en": "The enzyme is not only in fat tissue. It occurs in the liver, the brain and other organs where it has its own roles. Blocking it throughout the body for an effect in one tissue is an intervention of unknown reach."
+      },
+      {
+        "cs": "Prodává se jako doplněk stravy, ale povolenou složkou doplňků není. Kontrola obsahu a čistoty tedy neprobíhá.",
+        "en": "It is sold as a dietary supplement but is not a permitted supplement ingredient. So no checks on content or purity take place."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Žádné závažné příhody u lidí nejsou zaznamenány, protože podávání u lidí nikdo nesleduje.",
+        "en": "No serious events in humans are recorded, because nobody monitors human use."
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Zásah do methylačního metabolismu je hlavní obava. Methylové skupiny buňka používá k označování genů, které se mají nebo nemají číst. Ovlivnit hospodaření s nimi znamená zasáhnout do řízení, jehož důsledky se projeví pomalu a nenápadně.",
+        "en": "Interfering with methylation metabolism is the main concern. A cell uses methyl groups to mark genes that should or should not be read. Affecting how it manages them means intervening in a control system whose consequences appear slowly and inconspicuously."
+      },
+      {
+        "cs": "Role blokovaného enzymu v nádorové biologii je dvojznačná. U některých nádorů je zvýšený a jeho blokáda by mohla být příznivá; u jiných tkání ale není známo, co jeho vyřazení znamená.",
+        "en": "The blocked enzyme's role in cancer biology is ambiguous. In some tumours it is elevated and blocking it might be favourable; in other tissues what its removal means is unknown."
+      },
+      {
+        "cs": "Malá molekula se odbourává jaterními enzymy, které zpracovávají i běžné léky. Lékové interakce nebyly zkoumány vůbec, takže u člověka užívajícího jakýkoli lék jde o zcela nezmapovanou oblast.",
+        "en": "A small molecule is cleared by liver enzymes that also process ordinary drugs. Drug interactions have not been studied at all, so for anyone taking any medicine this is entirely uncharted territory."
+      },
+      {
+        "cs": "U myší se podávalo několik týdnů. Co dělá dlouhodobé blokování enzymu, nezkoumal nikdo ani u zvířat.",
+        "en": "In mice it was given for several weeks. What long-term enzyme blockade does has not been studied even in animals."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Enzym s názvem NNMT má v buňce jednoduchý úkol: připojuje methylovou skupinu k nikotinamidu, tedy k formě vitaminu B3. Vzniklá látka se pak vyloučí.\n\nTím se dějí dvě věci zároveň. Ubývá nikotinamid, ze kterého by buňka mohla vyrobit NAD+, tedy palivo pro energetické reakce. A spotřebovává se methylová skupina, kterých má buňka omezenou zásobu a používá je i k označování genů.\n\nU obézních lidí a zvířat je tenhle enzym v tukové tkáni ve větším množství. Když se zablokuje, zůstane v tukové buňce víc nikotinamidu, víc NAD+ a buňka se chová, jako by měla víc energie k dispozici. U myší to vedlo k úbytku tuku, aniž by zvířata jedla méně.\n\nZ toho plyne, proč je látka zajímavá: nepůsobí přes chuť k jídlu, ale přímo v tukové buňce. To je jiný přístup než u všech ostatních prostředků na hubnutí.\n\nA z toho plyne i hlavní obava. Blokovat enzym, který hospodaří s methylovými skupinami, znamená zasáhnout do dějů, které mají v buňce mnohem širší dosah než tuk. Methylace řídí, které geny se čtou. U léku by se právě tohle prověřovalo léta, než by se dostal k prvnímu pacientovi.",
+    "en": "An enzyme called NNMT has a simple job in the cell: it attaches a methyl group to nicotinamide, a form of vitamin B3. The resulting substance is then excreted.\n\nTwo things happen at once. Nicotinamide is used up, from which the cell could have made NAD+, the fuel for energy reactions. And a methyl group is consumed, of which the cell has a limited supply and which it also uses to mark genes.\n\nIn obese people and animals this enzyme is present in larger amounts in fat tissue. When it is blocked, more nicotinamide remains in the fat cell, more NAD+, and the cell behaves as though it had more energy available. In mice that led to fat loss without the animals eating less.\n\nHence why the substance is interesting: it works not through appetite but directly in the fat cell. That is a different approach from every other weight-loss agent.\n\nAnd hence the main concern. Blocking an enzyme that manages methyl groups means intervening in processes with a far wider reach in the cell than fat. Methylation governs which genes are read. For a drug, exactly this would be examined for years before it reached a first patient."
+  },
+  "mechanismSimple": {
+    "cs": "Blokuje enzym, který v tukové buňce spotřebovává vitamin B3 a methylové skupiny. Když se zablokuje, zůstane v buňce víc paliva a u myší to vedlo k úbytku tuku bez toho, aby méně jedly. U lidí to nikdo nezkoušel a zásah do hospodaření s methylovými skupinami má v buňce mnohem širší dosah než tuk.",
+    "en": "It blocks an enzyme that consumes vitamin B3 and methyl groups in the fat cell. When blocked, more fuel remains in the cell, and in mice this led to fat loss without eating less. Nobody has tried it in humans, and interfering with methyl group management has a far wider reach in the cell than fat."
+  },
+  "claimedUses": [
+    {
+      "cs": "Úbytek tělesného tuku bez omezení jídla",
+      "en": "Body fat loss without dietary restriction"
+    },
+    {
+      "cs": "Zvýšení hladiny NAD+",
+      "en": "Raising NAD+ levels"
+    },
+    {
+      "cs": "Zpomalení stárnutí",
+      "en": "Slowing ageing"
+    },
+    {
+      "cs": "Zlepšení citlivosti na inzulin",
+      "en": "Improved insulin sensitivity"
+    },
+    {
+      "cs": "Přírůstek svalové hmoty",
+      "en": "Muscle mass gain"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Úbytek tělesného tuku u obézních myší beze změny příjmu potravy",
+      "en": "Body fat loss in obese mice with no change in food intake"
+    },
+    {
+      "cs": "Zvýšení dostupnosti nikotinamidu a NAD+ v buňkách",
+      "en": "Increased availability of nicotinamide and NAD+ in cells"
+    },
+    {
+      "cs": "Zablokování enzymu NNMT",
+      "en": "Blockade of the NNMT enzyme"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Spaluje tuk bez diety, u myší to zabralo.",
+        "en": "It burns fat without dieting; it worked in mice."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Ten myší pokus je skutečný a jeho výsledek pozoruhodný. Úbytek tuku bez snížení příjmu potravy je něco, co většina látek na hubnutí neumí.\n\nJenže myš není člověk a tady je ta vzdálenost obzvlášť velká. Myši v pokusu byly obézní z krmiva s vysokým obsahem tuku, měly jiný metabolismus a dostávaly dávky přepočtené na svoji hmotnost.\n\nA hlavně: v historii výzkumu obezity je myších látek, které fungovaly a u lidí ne, celá řada. Právě proto se dělají klinické studie. Tady žádná neproběhla, takže odpověď na otázku „funguje to u lidí?\" prostě neexistuje.\n\nDva roky mezi myší studií a prodejem lidem nejsou dost dlouhá doba na to, aby se cokoli ověřilo.",
+        "en": "That mouse experiment is real and its result remarkable. Fat loss without reduced food intake is something most weight-loss substances cannot manage.\n\nBut a mouse is not a human, and the distance is particularly large here. The mice in the experiment were obese from a high-fat diet, had a different metabolism, and received doses scaled to their body weight.\n\nAnd above all: the history of obesity research is full of substances that worked in mice and not in humans. That is exactly why clinical trials are done. None was run here, so the answer to \"does it work in humans?\" simply does not exist.\n\nTwo years between a mouse study and sale to people is not long enough for anything to be verified."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Zvedá NAD+, takže je to lepší než NAD+ doplňky.",
+        "en": "It raises NAD+, so it's better than NAD+ supplements."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Přístup je opravdu jiný a na papíře chytřejší. Doplňky dodávají surovinu, tahle látka brání jejímu odbourávání. To dává smysl.\n\nZ toho ale neplyne, že je to lepší. U NAD+ a jeho prekurzorů proběhly klinické studie u lidí, a přestože jejich výsledky nejsou nijak přesvědčivé, aspoň se ví, že hladiny stoupají a že se to snáší. U 5-amino-1MQ se neví ani to.\n\nA k tomu: zvyšování NAD+ samo o sobě není doložený přínos. Je to náhradní ukazatel, který se měří proto, že se měřit dá. Že vyšší NAD+ znamená u zdravého člověka lepší zdraví, doloženo není u žádné z těchhle látek.",
+        "en": "The approach really is different and, on paper, cleverer. Supplements supply the raw material; this substance prevents its breakdown. That makes sense.\n\nBut it does not follow that it is better. NAD+ and its precursors have been through clinical trials in humans, and although their results are hardly compelling, it is at least known that levels rise and that they are tolerated. For 5-amino-1MQ not even that is known.\n\nAnd besides: raising NAD+ is not in itself a documented benefit. It is a surrogate marker, measured because it can be measured. That higher NAD+ means better health in a healthy person is documented for none of these substances."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Prodává se jako doplněk stravy, takže je to prověřené jako jídlo.",
+        "en": "It's sold as a dietary supplement, so it's been vetted like food."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Označení doplněk stravy neznamená, že látku někdo posoudil. U doplňků se předpokládá, že jejich složky mají historii bezpečného používání, a právě proto se u nich nevyžadují klinické studie.\n\n5-amino-1MQ žádnou historii používání nemá. Je to nová molekula, kterou lidé začali užívat dva roky po jejím prvním popisu v pokusu na myších. Povolenou složkou doplňků stravy není a nikdo ji jako takovou neschválil.\n\nJinými slovy: prodává se ve formě, která budí dojem posouzení, ale posouzení se nekonalo. To je horší situace než u peptidů prodávaných otevřeně jako chemikálie pro výzkum, protože tam si kupující aspoň uvědomuje, do čeho jde.",
+        "en": "The label dietary supplement does not mean anyone assessed the substance. Supplements are presumed to contain ingredients with a history of safe use, which is precisely why clinical trials are not required for them.\n\n5-amino-1MQ has no history of use. It is a new molecule people began taking two years after its first description in a mouse experiment. It is not a permitted supplement ingredient and nobody approved it as one.\n\nIn other words: it is sold in a form that suggests assessment, but no assessment took place. That is a worse situation than with peptides sold openly as research chemicals, because there at least the buyer knows what they are getting into."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "animal_extrapolation",
+    "route": [
+      "oral",
+      "subcutaneous"
+    ],
+    "unit": "mg",
+    "startingDose": "prodávané kapsle obsahují obvykle 50 mg",
+    "maintenanceDose": "50 až 150 mg denně ústy",
+    "maxReported": "250 mg denně",
+    "frequency": "jednou denně, kúra obvykle osm až dvanáct týdnů",
+    "timing": {
+      "cs": "Prodejci doporučují podání ráno nalačno. Doložený význam to nemá, protože vstřebávání u člověka nikdo neměřil.",
+      "en": "Sellers recommend morning dosing on an empty stomach. It has no documented significance, because absorption in humans has never been measured."
+    },
+    "notes": {
+      "cs": "Uvedená čísla nepocházejí z žádné studie u lidí. Vznikla přepočtem z dávek použitých u myší a takový přepočet je u nové molekuly bez humánních dat nespolehlivý.\n\nU malé molekuly platí něco, co u peptidů v tomhle katalogu neplatí: podání ústy funguje. Kapsle tedy nejsou nesmysl jako u peptidových tablet. To ale zároveň znamená, že se látka snadno dostane do těla ve větším množství, než by se dostala injekcí, a bez jakéhokoli vodítka, kolik je moc.\n\nA jedna okolnost, která u téhle položky váží víc než dávkování. Jde o novou chemickou látku, ne o peptid a ne o něco, co se v jídle vyskytuje. U léku by se před prvním podáním člověku prověřovalo, jak se odbourává, jestli neovlivňuje jaterní enzymy zpracovávající jiné léky a co dělá v delším horizontu. Nic z toho se nestalo.",
+      "en": "The figures above come from no human study. They arose by converting doses used in mice, and such conversion is unreliable for a new molecule without human data.\n\nWith a small molecule something holds that does not for the peptides in this catalogue: oral administration works. Capsules are therefore not nonsense as peptide tablets are. But that also means the substance easily enters the body in larger amounts than an injection would deliver, and with no guide as to how much is too much.\n\nAnd one circumstance weighs more here than dosing. This is a new chemical substance, not a peptide and not something occurring in food. For a drug, before a first human dose one would examine how it is cleared, whether it affects the liver enzymes that process other medicines, and what it does over a longer horizon. None of that happened."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "prodejci uvádějí osm až dvanáct týdnů",
+    "washout": "několik týdnů mezi kúrami",
+    "notes": {
+      "cs": "Schémata kúr pocházejí od prodejců a nemají oporu v datech. U myší se podávalo souvisle po dobu pokusu.\n\nPauza má u téhle látky jeden věcný smysl: umožní zjistit, jestli se cokoli, co se přisuzuje látce, po vysazení vrátí. U hubnutí je to obzvlášť namístě, protože se se zahájením kúry obvykle mění i jídelníček a pohyb.",
+      "en": "Course schemes come from sellers and have no basis in data. In mice it was given continuously for the duration of the experiment.\n\nA break has one real purpose here: it reveals whether whatever is attributed to the substance returns after stopping. With weight loss that is especially apt, because starting a course usually changes diet and exercise too."
+    }
+  },
+  "reconstitution": {
+    "applicable": false,
+    "commonVialSizes": [],
+    "diluent": "nevztahuje se u kapslí; injekční formy se ředí bakteriostatickou vodou",
+    "storageLyophilized": {
+      "cs": "",
+      "en": ""
+    },
+    "storageReconstituted": {
+      "cs": "",
+      "en": ""
+    },
+    "lightSensitive": false,
+    "notes": {
+      "cs": "Prodává se převážně v kapslích, takže se nic neředí. To je proti peptidům v tomhle katalogu zásadní rozdíl a zdánlivá výhoda: odpadá počítání, stříkačky i otázka sterility.\n\nZdánlivá je proto, že jednoduchost užívání nemá s bezpečností nic společného. Kapsle vypadá jako doplněk stravy a užívá se jako doplněk stravy, ale obsahuje novou chemickou látku, kterou u člověka nikdo nezkoumal. Právě ta snadnost je u téhle položky největší past: nic nenutí kupujícího zastavit se a zeptat se, co vlastně polyká.\n\nU injekčních forem, které se také objevují, platí obvyklá pravidla pro ředění. Injekční podání ale u látky, která se vstřebává ústy, nedává smysl.",
+      "en": "It is sold mainly in capsules, so nothing is reconstituted. That is a fundamental difference from the peptides in this catalogue and an apparent advantage: no calculations, no syringes, no question of sterility.\n\nApparent because ease of use has nothing to do with safety. A capsule looks like a supplement and is taken like a supplement, but it contains a new chemical substance nobody has studied in humans. That very ease is the biggest trap in this entry: nothing prompts the buyer to stop and ask what they are actually swallowing.\n\nFor injectable forms, which also appear, the usual reconstitution rules apply. But injecting a substance that is absorbed by mouth makes no sense."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [],
+    "uncommon": [],
+    "serious": [],
+    "frequencyDataSource": "none",
+    "onsetTiming": {
+      "cs": "Anekdotické zprávy zmiňují zažívací potíže, bolest hlavy a u části lidí návaly. Nic z toho není ověřeno.",
+      "en": "Anecdotal reports mention digestive discomfort, headache and, in some people, flushing. None of this is verified."
+    },
+    "note": {
+      "cs": "Pro 5-amino-1MQ u lidí neexistuje žádný zdroj frekvencí nežádoucích účinků. Žádné klinické studie, žádná hlášení, žádný registr.\n\nPrázdné sloupce tedy neznamenají, že látka nežádoucí účinky nemá.\n\nU téhle položky je namístě zmínit něco, co se týká právě nových chemických látek. Nežádoucí účinky malé molekuly se často neprojeví jako reakce po podání, ale jako změna v laboratorních hodnotách nebo jako interakce s jiným lékem. Právě tyhle věci se u léku hledají v prvních fázích klinického zkoušení a právě ty tady chybí.\n\nA zásah do methylačního metabolismu je typ účinku, který by se projevil pomalu a nenápadně. Nikdo by ho nespojil s kapslí užívanou před rokem.",
+      "en": "For 5-amino-1MQ in humans there is no source of adverse effect frequencies. No clinical trials, no reporting, no registry.\n\nThe empty columns therefore do not mean the substance has no adverse effects.\n\nWith this entry something specific to new chemical substances deserves mention. A small molecule's adverse effects often appear not as a reaction after a dose but as a change in laboratory values or as an interaction with another medicine. These are exactly what early-phase clinical testing looks for, and exactly what is missing here.\n\nAnd interfering with methylation metabolism is the kind of effect that would appear slowly and inconspicuously. Nobody would connect it to a capsule taken a year earlier."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Nedospělý věk",
+        "en": "Minors"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Užívání jakýchkoli léků, protože lékové interakce nebyly zkoumány",
+        "en": "Taking any medicines, since drug interactions have not been studied"
+      },
+      {
+        "cs": "Onemocnění jater nebo ledvin",
+        "en": "Liver or kidney disease"
+      },
+      {
+        "cs": "Nádorové onemocnění",
+        "en": "Cancer"
+      },
+      {
+        "cs": "Poruchy příjmu potravy v anamnéze",
+        "en": "History of an eating disorder"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Lidé užívající jakékoli léky",
+          "en": "People taking any medicines"
+        },
+        "concern": {
+          "cs": "Malé molekuly se odbourávají jaterními enzymy, které zpracovávají i běžné léky, a mohou jejich hladiny ovlivnit. U 5-amino-1MQ nebyly interakce zkoumány vůbec, což u peptidů, kde tenhle typ interakce prakticky nehrozí, není běžná situace.",
+          "en": "Small molecules are cleared by liver enzymes that also process ordinary drugs and can affect their levels. For 5-amino-1MQ, interactions have not been studied at all, which is not the usual situation with peptides, where this type of interaction barely arises."
+        },
+        "severity": "caution"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Žádná data. Zásah do methylačního metabolismu je v době vývoje plodu obzvlášť citlivá oblast, protože methylace řídí, které geny se v jednotlivých tkáních čtou.",
+          "en": "No data. Interfering with methylation metabolism is a particularly sensitive area during fetal development, because methylation governs which genes are read in each tissue."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé s nádorovým onemocněním",
+          "en": "People with cancer"
+        },
+        "concern": {
+          "cs": "Role blokovaného enzymu v nádorové biologii je dvojznačná a u probíhající léčby by zásah do methylačního metabolismu mohl ovlivnit její účinek.",
+          "en": "The blocked enzyme's role in cancer biology is ambiguous, and during ongoing treatment interfering with methylation metabolism could affect its efficacy."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Jakýkoli lék odbourávaný v játrech",
+        "description": {
+          "cs": "Lékové interakce nebyly zkoumány. U nové malé molekuly je to podstatná mezera, protože právě tenhle typ interakce bývá u léků nejčastější.",
+          "en": "Drug interactions have not been studied. For a new small molecule that is a significant gap, because this type of interaction is the most common with medicines."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "theoretical"
+      },
+      {
+        "with": "Doplňky s nikotinamidem a prekurzory NAD+",
+        "description": {
+          "cs": "Působí na tutéž dráhu z opačné strany: doplňky dodávají surovinu, tahle látka brání jejímu odbourávání. Součet nebyl zkoumán.",
+          "en": "They act on the same pathway from opposite ends: supplements supply the raw material, this substance prevents its breakdown. The combination has not been studied."
+        },
+        "severity": "low",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Zežloutnutí kůže nebo očního bělma, tmavá moč",
+        "en": "Yellowing of the skin or whites of the eyes, dark urine"
+      },
+      {
+        "cs": "Vytrvalé zažívací potíže nebo bolest břicha",
+        "en": "Persistent digestive discomfort or abdominal pain"
+      },
+      {
+        "cs": "Nevysvětlitelná únava",
+        "en": "Unexplained fatigue"
+      },
+      {
+        "cs": "Změna účinku léku, který člověk zároveň užívá",
+        "en": "A change in the effect of a medicine being taken alongside"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Jaterní testy při delším užívání, protože jde o novou malou molekulu bez humánních dat",
+        "en": "Liver tests with longer use, since this is a new small molecule without human data"
+      },
+      {
+        "cs": "Tělesná hmotnost a složení těla sledované i v pauze",
+        "en": "Body weight and composition tracked during breaks too"
+      },
+      {
+        "cs": "Účinek souběžně užívaných léků",
+        "en": "The effect of any medicines taken alongside"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "nad-plus",
+      "relationship": "theoretical_synergy",
+      "rationale": {
+        "cs": "Obě látky míří na tutéž věc z opačných stran. Doplňky NAD+ a jeho prekurzory dodávají surovinu, 5-amino-1MQ brání jejímu odbourávání. Na papíře je to logická dvojice.\n\nStudie kombinace ale neexistuje a u 5-amino-1MQ neexistuje humánní studie ani samostatně.\n\nStojí za připomenutí, že zvyšování NAD+ samo o sobě není doložený přínos. Je to náhradní ukazatel a klinické studie s prekurzory NAD+ u lidí zatím přesvědčivý výsledek nepřinesly.",
+        "en": "Both substances target the same thing from opposite ends. NAD+ supplements and its precursors supply the raw material; 5-amino-1MQ prevents its breakdown. On paper it is a logical pairing.\n\nBut no study of the combination exists, and for 5-amino-1MQ no human study exists even on its own.\n\nIt bears repeating that raising NAD+ is not in itself a documented benefit. It is a surrogate marker, and clinical trials of NAD+ precursors in humans have so far produced no compelling result."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Součet dvou látek bez doloženého přínosu u zdravého člověka",
+          "en": "The sum of two substances with no documented benefit in a healthy person"
+        },
+        {
+          "cs": "Při potížích nelze určit, která z látek je způsobila",
+          "en": "If problems arise, it is impossible to tell which substance caused them"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "research_chemical",
+    "detail": {
+      "cs": "Není registrovaným léčivem nikde na světě a není ani povolenou složkou doplňků stravy. Prodává se přesto v kapslích, tedy ve formě, která budí dojem doplňku.\n\nTo je u téhle položky podstatné. U peptidů prodávaných jako chemikálie pro výzkum je aspoň zřejmé, že jde o nezaregistrovanou látku. Kapsle vypadající jako doplněk stravy tenhle signál nedává.",
+      "en": "It is not a registered medicine anywhere in the world, nor is it a permitted supplement ingredient. It is nonetheless sold in capsules, a form that suggests a supplement.\n\nThat matters in this entry. With peptides sold as research chemicals it is at least apparent that the substance is unregistered. A capsule that looks like a supplement gives no such signal."
+    },
+    "wadaProhibited": true,
+    "wadaCategory": "S0 — neschválené látky",
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaná jako léčivo ani povolená jako složka doplňků stravy.\n\nEvropská pravidla pro doplňky stravy vyžadují, aby nová složka prošla posouzením bezpečnosti dřív, než se smí prodávat. 5-amino-1MQ tímhle posouzením neprošlo, takže jeho prodej jako doplňku není v souladu s předpisy, přestože se tak běžně nabízí.",
+      "en": "In Czechia and the European Union it is neither registered as a medicine nor permitted as a supplement ingredient.\n\nEuropean supplement rules require a new ingredient to undergo a safety assessment before it may be sold. 5-amino-1MQ has not undergone that assessment, so selling it as a supplement does not comply with the rules, although it is routinely offered that way."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 238,
+    "glyph": "metabolic"
+  },
+  "sources": [
+    {
+      "title": "Selective NNMT inhibition reduces adiposity in diet-induced obese mice",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=NNMT+inhibitor+adiposity+obese+mice",
+      "type": "pubmed"
+    },
+    {
+      "title": "Přehled publikací k NNMT na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=nicotinamide+N-methyltransferase",
+      "type": "pubmed"
+    },
+    {
+      "title": "NNMT in metabolism and cancer — review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=NNMT+metabolism+cancer+review",
+      "type": "review"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

@@ -1,0 +1,589 @@
+{
+  "id": "kisspeptin-10",
+  "name": "Kisspeptin-10",
+  "aliases": [
+    "KP-10",
+    "metastin (1-10)",
+    "kisspeptin"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "natural_peptide",
+  "classNote": {
+    "cs": "Přirozený peptid o deseti aminokyselinách, koncový úsek delší molekuly, kterou tělo vyrábí. Právě tenhle úsek nese celý účinek.\n\nNázev je dílem náhody a místopisu: gen byl objeven v Hershey v Pensylvánii, kde se vyrábějí bonbony Hershey's Kisses. S polibky ani s láskou nemá jméno nic společného, přestože se to v nabídkách někdy naznačuje.",
+    "en": "A natural ten-amino-acid peptide, the terminal stretch of a longer molecule the body makes. That stretch carries the entire effect.\n\nThe name is an accident of geography: the gene was discovered in Hershey, Pennsylvania, home of Hershey's Kisses. It has nothing to do with kisses or love, though listings sometimes imply otherwise."
+  },
+  "sequence": "YNWNSFGLRF",
+  "aminoAcidCount": 10,
+  "molecularWeight": 1302.5,
+  "categories": [
+    "reproductive"
+  ],
+  "primaryCategory": "reproductive",
+  "history": {
+    "discoveredYear": 1996,
+    "discoveredBy": "Danny Welch a kolegové, Hershey",
+    "originalPurpose": {
+      "cs": "Objeven při výzkumu nádorů jako gen, který brání šíření melanomu. Se sexuální osou to nemělo nic společného a nikoho tehdy nenapadlo, že by mohlo.\n\nSouvislost s reprodukcí se ukázala až o šest let později a zcela jinou cestou: u rodin, ve kterých děti nedospívaly, se našla porucha receptoru pro tenhle peptid.",
+      "en": "Discovered in cancer research as a gene that blocks melanoma spread. It had nothing to do with the reproductive axis and nobody then suspected it might.\n\nThe link to reproduction emerged six years later by an entirely different route: in families whose children did not go through puberty, a defect in the receptor for this peptide was found."
+    },
+    "milestones": [
+      {
+        "year": 2003,
+        "event": {
+          "cs": "Zjištěno, že porucha receptoru pro kisspeptin způsobuje, že u člověka nenastoupí puberta. Tím se odhalilo, že tenhle peptid je hlavní spínač, kterým se celá pohlavní osa zapíná.",
+          "en": "It was found that a defect in the kisspeptin receptor prevents puberty from starting. This revealed that the peptide is the master switch turning on the entire reproductive axis."
+        }
+      },
+      {
+        "year": 2005,
+        "event": {
+          "cs": "První podání u lidí. Ukázalo se, že jediná injekce spolehlivě zvedne hladinu pohlavních hormonů, a to u mužů i u žen.",
+          "en": "First administration in humans. A single injection was shown to reliably raise sex hormone levels, in both men and women."
+        }
+      },
+      {
+        "year": 2014,
+        "event": {
+          "cs": "Zkoušen jako spouštěč zrání vajíček při umělém oplodnění, jako náhrada dosud používaného hormonu. Výhodou byl podstatně nižší výskyt nebezpečné komplikace, kterou je nadměrná odpověď vaječníků.",
+          "en": "Tested as a trigger for egg maturation in IVF, replacing the hormone used until then. Its advantage was a substantially lower rate of a dangerous complication: excessive ovarian response."
+        }
+      },
+      {
+        "year": 2023,
+        "event": {
+          "cs": "Studie u mužů i žen se sníženou sexuální touhou popsaly zvýšení odpovědi mozku na podněty a zlepšení subjektivních ukazatelů. Šlo o malé studie s jednorázovým podáním.",
+          "en": "Studies in men and women with reduced sexual desire described increased brain responses to stimuli and improved subjective measures. These were small studies with single doses."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Aktivně zkoumaná látka s otevřeným klinickým programem, což je v tomhle katalogu vzácné. Nejdál je vývoj u umělého oplodnění, kde nabízí bezpečnostní výhodu proti dosavadnímu postupu.\n\nNikde ale zatím není schválená a na šedém trhu se prodává k použití, které se od zkoumaného liší v tom nejdůležitějším: v tom, jak často se podává.",
+      "en": "An actively researched substance with an open clinical programme, which is rare in this catalogue. Development is furthest along in IVF, where it offers a safety advantage over the current approach.\n\nBut it is approved nowhere yet, and on the grey market it is sold for a use that differs from the one being studied in the most important respect: how often it is given."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeHours": 0.07,
+    "halfLifeRange": "přibližně 4 minuty",
+    "halfLifeSource": "human_pk_study",
+    "halfLifeSourceCitation": "Farmakokinetická data z klinických studií kisspeptinu",
+    "halfLifeNote": {
+      "cs": "Poločas kolem čtyř minut je nejkratší v celém tomhle katalogu. Peptid je z krve pryč dřív, než se člověk stačí obléknout.\n\nA to není nedostatek, ale podstata věci. Kisspeptin řídí pohlavní osu tím, že vydává krátké povely v pravidelném rytmu. Mezi povely musí být ticho, protože jinak přestane celý systém odpovídat.\n\nTohle je u téhle látky nejdůležitější informace vůbec. Pohlavní osa reaguje na nárazy a vypíná se při trvalé stimulaci. Přesně tenhle mechanismus se využívá v lékařství: léky, které se podávají trvale a působí na tutéž dráhu, se používají k potlačení tvorby pohlavních hormonů, například u nádoru prostaty.\n\nZ toho plyne varování, které se v nabídkách neobjevuje: časté nebo dlouhodobé podávání kisspeptinu může vést k opaku toho, co se od něj čeká.",
+      "en": "A half-life of about four minutes is the shortest in this entire catalogue. The peptide is gone from the blood before one can get dressed.\n\nAnd that is not a shortcoming but the essence of the matter. Kisspeptin governs the reproductive axis by issuing short commands in a regular rhythm. Between commands there must be silence, because otherwise the whole system stops responding.\n\nThis is the single most important piece of information about this substance. The reproductive axis responds to pulses and shuts down under continuous stimulation. That very mechanism is used in medicine: drugs given continuously that act on the same pathway are used to suppress sex hormone production, in prostate cancer for instance.\n\nHence a warning that never appears in listings: frequent or long-term kisspeptin dosing can lead to the opposite of what is expected from it."
+    },
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje. Peptid se v trávicím traktu rozloží.",
+      "en": "It does not work by mouth. The peptide is broken down in the digestive tract."
+    },
+    "metabolism": {
+      "cs": "Rychle se štěpí peptidázami v krvi. Delší verze téhož peptidu vydrží o něco déle, ale i tak jde o minuty.",
+      "en": "Rapidly cleaved by peptidases in the blood. A longer version of the same peptide lasts somewhat longer, but still only minutes."
+    }
+  },
+  "evidence": {
+    "grade": "B",
+    "summary": {
+      "cs": "Kisspeptin patří v tomhle katalogu k látkám s nejlépe pochopeným mechanismem a s probíhajícím seriózním výzkumem.\n\nCo je doloženo výborně: peptid je hlavním spínačem pohlavní osy. Bez funkčního receptoru pro něj nenastoupí puberta, a to je zjištění z genetiky, ne z pokusu. Jediná injekce spolehlivě zvedne hladinu luteinizačního hormonu a následně testosteronu nebo estrogenu.\n\nCo je doloženo v klinických studiích: použití jako spouštěče zrání vajíček při umělém oplodnění, kde funguje a přináší bezpečnostní výhodu. Dále menší studie u snížené sexuální touhy s příznivými, ale skromnými výsledky.\n\nCo doloženo není: cokoli o opakovaném podávání po týdny a měsíce, tedy o tom, jak se látka používá na šedém trhu. Studie pracovaly s jednorázovým podáním nebo s krátkými infuzemi.\n\nA právě tady je mezera, která u téhle látky není jen chybějícím údajem. Fyziologie napovídá, že opakované podávání může osu spíš utlumit než povzbudit, a je to podložená úvaha, ne spekulace.",
+      "en": "Kisspeptin is among the substances in this catalogue with the best-understood mechanism and serious ongoing research.\n\nExcellently documented: the peptide is the master switch of the reproductive axis. Without a functioning receptor for it, puberty does not begin, and that finding comes from genetics, not an experiment. A single injection reliably raises luteinising hormone and subsequently testosterone or oestrogen.\n\nDocumented in clinical trials: use as a trigger for egg maturation in IVF, where it works and brings a safety advantage. Also smaller studies in reduced sexual desire with favourable but modest results.\n\nNot documented: anything about repeated administration over weeks and months, which is how the substance is used on the grey market. The trials used single doses or short infusions.\n\nAnd here the gap is not merely a missing datum. Physiology suggests repeated dosing may suppress the axis rather than stimulate it, and that is reasoned inference, not speculation."
+    },
+    "humanTrialCount": 25,
+    "largestHumanTrialN": 60,
+    "findings": [
+      {
+        "claim": {
+          "cs": "Jediná injekce zvyšuje u zdravých mužů i žen hladinu luteinizačního hormonu a následně pohlavních hormonů.",
+          "en": "A single injection raises luteinising hormone and subsequently sex hormones in healthy men and women."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "positive",
+        "citation": "Studie fáze 1 kisspeptinu u zdravých dobrovolníků."
+      },
+      {
+        "claim": {
+          "cs": "Při umělém oplodnění spolehlivě vyvolá zrání vajíček a přináší nižší riziko nadměrné odpovědi vaječníků než dosud používaný hormon.",
+          "en": "In IVF it reliably triggers egg maturation and carries a lower risk of excessive ovarian response than the hormone used until now."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "positive",
+        "citation": "Klinické studie kisspeptinu jako spouštěče při umělém oplodnění."
+      },
+      {
+        "claim": {
+          "cs": "U mužů se sníženou sexuální touhou zvýšilo podání odpověď mozkových oblastí na podněty a zlepšilo subjektivní ukazatele; šlo o malou studii s jednorázovým podáním.",
+          "en": "In men with reduced sexual desire, administration increased brain region responses to stimuli and improved subjective measures; this was a small single-dose study."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "participantCount": 32,
+        "outcome": "positive",
+        "citation": "Studie kisspeptinu u snížené sexuální touhy s funkčním zobrazením mozku, 2023."
+      },
+      {
+        "claim": {
+          "cs": "Porucha receptoru pro kisspeptin způsobuje u člověka, že nenastoupí puberta.",
+          "en": "A defect in the kisspeptin receptor prevents puberty from starting in humans."
+        },
+        "species": "human",
+        "studyType": "observational",
+        "outcome": "positive",
+        "citation": "Genetické studie rodin s vrozeným hypogonadotropním hypogonadismem."
+      },
+      {
+        "claim": {
+          "cs": "Trvalá stimulace této dráhy vede u pohlavní osy k útlumu, nikoli k povzbuzení; jde o mechanismus využívaný v léčbě nádoru prostaty.",
+          "en": "Continuous stimulation of this pathway suppresses the reproductive axis rather than stimulating it; this mechanism is used in prostate cancer treatment."
+        },
+        "species": "human",
+        "studyType": "review",
+        "outcome": "mixed",
+        "citation": "Fyziologické práce k pulznímu řízení osy hypotalamus-hypofýza-gonády."
+      }
+    ],
+    "replicationStatus": "independently_replicated"
+  },
+  "risk": {
+    "tier": "R2",
+    "reasons": [
+      {
+        "cs": "Humánní bezpečnostní data existují z klinických studií a snášenlivost byla dobrá. Týkají se ale jednorázového podání nebo krátkých infuzí.",
+        "en": "Human safety data exist from clinical trials and tolerability was good. But they concern single doses or short infusions."
+      },
+      {
+        "cs": "Pro opakované podávání po týdny neexistují data žádná, a právě tak se látka na šedém trhu používá.",
+        "en": "For repeated dosing over weeks there are no data at all, and that is precisely how the substance is used on the grey market."
+      },
+      {
+        "cs": "Fyziologie napovídá, že časté podávání může osu utlumit místo povzbudit. Není to teoretická obava odvozená z ničeho: na stejném principu stojí léky používané k potlačení tvorby pohlavních hormonů.",
+        "en": "Physiology suggests frequent dosing may suppress the axis rather than stimulate it. That is not a concern conjured from nothing: drugs used to suppress sex hormone production rest on the same principle."
+      },
+      {
+        "cs": "Zásah do pohlavní osy má u mladých lidí a u lidí řešících plodnost důsledky, které se projeví později a hůř se napravují.",
+        "en": "Interfering with the reproductive axis has consequences in young people and in those addressing fertility that appear later and are harder to correct."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "V klinických studiích nebyly zaznamenány závažné příhody přisouzené látce.",
+        "en": "No serious events attributed to the substance were recorded in clinical trials."
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Útlum osy při častém podávání je hlavní obava. U jiných látek působících na tutéž dráhu je tenhle jev popsaný a využívaný záměrně; u kisspeptinu se předpokládá, ale u opakovaného podávání zdravému člověku nebyl změřen.",
+        "en": "Axis suppression with frequent dosing is the main concern. For other substances acting on the same pathway this phenomenon is described and used deliberately; for kisspeptin it is assumed but has not been measured with repeated dosing in a healthy person."
+      },
+      {
+        "cs": "U ženy zasahuje podání do menstruačního cyklu a může posunout ovulaci. To je u látky, která spouští zrání vajíček, očekávatelný účinek, ale mimo lékařský dohled je nepředvídatelný.",
+        "en": "In a woman, administration interferes with the menstrual cycle and can shift ovulation. For a substance that triggers egg maturation that is an expectable effect, but outside medical supervision it is unpredictable."
+      },
+      {
+        "cs": "Gen pro kisspeptin byl původně objeven jako gen bránící šíření nádoru. Co znamená dlouhodobě zvýšená hladina peptidu z tohohle pohledu, není známo; naznačuje to spíš příznivý než nepříznivý směr, ale změřeno to není.",
+        "en": "The kisspeptin gene was originally discovered as one that blocks tumour spread. What a persistently raised peptide level means from that angle is unknown; the direction suggested is favourable rather than not, but it has not been measured."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Pohlavní osa má tři patra. Hypotalamus vydává povel, podvěsek mozkový na něj odpoví vyplavením luteinizačního a folikuly stimulujícího hormonu, a pohlavní žlázy podle toho vyrábějí testosteron nebo estrogen.\n\nDlouho se předpokládalo, že nejvyšší patro je GnRH z hypotalamu. Kisspeptin ukázal, že je nad ním ještě jedno: on sám je to, co GnRH neurony spouští. Bez něj se osa nezapne, což se ukázalo u lidí s poruchou jeho receptoru, u kterých nenastoupí puberta.\n\nPodstatné je ale to, jak povel vypadá. Kisspeptin nepůsobí trvale, ale v krátkých nárazech s pravidelnými pauzami. Ten rytmus není detail. Je to způsob, jakým celý systém funguje, a když se poruší, systém se vypne.\n\nV lékařství se toho využívá záměrně. Léky, které působí na tuhle dráhu trvale místo nárazově, se používají právě k tomu, aby tvorbu pohlavních hormonů potlačily. Používají se u nádoru prostaty, u endometriózy a při potlačení předčasné puberty.\n\nZ toho plyne, proč je u kisspeptinu důležitější než dávka to, jak často se podává. Jednorázové podání osu povzbudí. Trvalé podávání ji podle vší dosavadní znalosti utlumí.",
+    "en": "The reproductive axis has three storeys. The hypothalamus issues a command, the pituitary responds by releasing luteinising and follicle-stimulating hormone, and the gonads accordingly make testosterone or oestrogen.\n\nFor a long time GnRH from the hypothalamus was assumed to be the top storey. Kisspeptin showed there is one above it: it is what triggers the GnRH neurons. Without it the axis does not switch on, as seen in people with a defective receptor for it, in whom puberty never starts.\n\nWhat matters, though, is what the command looks like. Kisspeptin does not act continuously but in short pulses with regular pauses. That rhythm is not a detail. It is how the whole system works, and when it is disrupted the system shuts down.\n\nMedicine uses this deliberately. Drugs that act on this pathway continuously rather than in pulses are used precisely to suppress sex hormone production. They are used in prostate cancer, in endometriosis and to halt precocious puberty.\n\nHence, with kisspeptin, how often it is given matters more than the dose. A single dose stimulates the axis. Continuous dosing, by everything known so far, suppresses it."
+  },
+  "mechanismSimple": {
+    "cs": "Je to hlavní spínač pohlavní osy, ten, který v dospívání zapíná pubertu. Funguje ale jen v krátkých nárazech s pauzami. Jednorázové podání zvýší testosteron nebo estrogen; při trvalém podávání se osa podle všeho naopak vypne, protože přesně tak se pohlavní osa v lékařství potlačuje.",
+    "en": "It is the master switch of the reproductive axis, the one that starts puberty in adolescence. But it works only in short pulses with pauses. A single dose raises testosterone or oestrogen; with continuous dosing the axis apparently shuts down instead, because that is exactly how the reproductive axis is suppressed in medicine."
+  },
+  "claimedUses": [
+    {
+      "cs": "Zvýšení testosteronu",
+      "en": "Raising testosterone"
+    },
+    {
+      "cs": "Zvýšení libida",
+      "en": "Increasing libido"
+    },
+    {
+      "cs": "Obnovení funkce osy po anabolikách",
+      "en": "Restoring axis function after anabolic steroids"
+    },
+    {
+      "cs": "Podpora plodnosti",
+      "en": "Supporting fertility"
+    },
+    {
+      "cs": "Spouštěč zrání vajíček při umělém oplodnění",
+      "en": "Trigger for egg maturation in IVF"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Zvýšení luteinizačního hormonu a následně testosteronu nebo estrogenu po jednorázovém podání",
+      "en": "Raised luteinising hormone and subsequently testosterone or oestrogen after a single dose"
+    },
+    {
+      "cs": "Spolehlivé vyvolání zrání vajíček při umělém oplodnění",
+      "en": "Reliable triggering of egg maturation in IVF"
+    },
+    {
+      "cs": "Zvýšení odpovědi mozku na sexuální podněty v malých studiích",
+      "en": "Increased brain responses to sexual stimuli in small studies"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Zvedne testosteron přirozenou cestou, tak ho stačí brát pravidelně.",
+        "en": "It raises testosterone naturally, so taking it regularly is enough."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "První část je pravda a je dobře doložená. Jednorázové podání testosteron skutečně zvýší, a to cestou, kterou používá tělo samo.\n\nDruhá část je ale v rozporu s tím, jak celá osa funguje. Kisspeptin působí v nárazech s pauzami a pravidelné podávání tenhle rytmus ruší.\n\nCo se stane pak, se dá odhadnout z lékařské praxe. Léky, které tutéž dráhu stimulují trvale, se používají k potlačení tvorby pohlavních hormonů. Nejsou to jiné látky s opačným účinkem, je to tentýž typ podnětu podávaný jinak. Právě to je na téhle skupině pozoruhodné: stejný signál v nárazech zapíná a v trvalém režimu vypíná.\n\nU kisspeptinu se to u dlouhodobého podávání zdravému člověku sice neměřilo, ale očekávat opak by znamenalo předpokládat, že se tahle osa zachová jinak než ve všech ostatních případech.",
+        "en": "The first part is true and well documented. A single dose really does raise testosterone, by the route the body itself uses.\n\nThe second part contradicts how the whole axis works. Kisspeptin acts in pulses with pauses, and regular dosing disrupts that rhythm.\n\nWhat happens then can be inferred from medical practice. Drugs that stimulate the same pathway continuously are used to suppress sex hormone production. They are not different substances with an opposite effect; they are the same kind of stimulus given differently. That is what is remarkable about this class: the same signal switches the system on in pulses and off when continuous.\n\nWith kisspeptin this has not been measured in long-term dosing in a healthy person, but expecting the opposite would mean assuming this axis behaves differently than in every other case."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Je to lepší než HCG na obnovení osy po anabolikách, protože působí výš.",
+        "en": "It's better than HCG for restarting the axis after steroids, because it acts higher up."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Působí opravdu výš. HCG napodobuje luteinizační hormon a působí přímo na varlata, zatímco kisspeptin působí na nejvyšším patře osy. V tomhle je tvrzení věcně správné.\n\nZ toho ale plyne opak, než se naznačuje. Právě proto, že kisspeptin působí na patře, které funguje nárazově, je u něj opakované podávání problematické. HCG na varlata působí přímo a otázka rytmu se u něj neklade stejným způsobem.\n\nA především: pro použití po anabolikách neexistují u kisspeptinu žádná data. Ani jedna studie u lidí, kteří si osu utlumili podáváním hormonů zvenčí. Je to použití odvozené z mechanismu, nikoli ověřené.",
+        "en": "It does act higher up. HCG mimics luteinising hormone and acts directly on the testes, while kisspeptin acts at the axis's top storey. In that respect the claim is factually right.\n\nBut the opposite of what is implied follows from it. Precisely because kisspeptin acts at a storey that works in pulses, repeated dosing is problematic for it. HCG acts directly on the testes and the question of rhythm does not arise the same way.\n\nAnd above all: for use after steroids there are no kisspeptin data at all. Not one study in people who suppressed their axis by taking hormones from outside. It is a use inferred from a mechanism, not verified."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Jmenuje se to podle polibků, je to hormon lásky.",
+        "en": "It's named after kisses; it's a love hormone."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Jméno pochází z názvu bonbonů vyráběných ve městě, kde byl gen objeven. Objevitelé si prostě zažertovali.\n\nStojí za to to uvést na pravou míru, protože se toho v nabídkách využívá. Kisspeptin skutečně ovlivňuje sexuální touhu a studie s funkčním zobrazením mozku to naznačují, takže tvrzení není úplně mimo. Ale s láskou ani s vazbou nemá nic společného, a přezdívka hormon lásky už jednou v tomhle katalogu figuruje u oxytocinu, kde se ukázala jako zavádějící.\n\nCo kisspeptin doopravdy je: spínač puberty a pohlavní osy. To je zajímavější než jakákoli přezdívka.",
+        "en": "The name comes from a brand of sweets made in the town where the gene was discovered. The discoverers were simply having a joke.\n\nIt is worth setting straight, because listings exploit it. Kisspeptin does influence sexual desire and brain imaging studies suggest as much, so the claim is not entirely off. But it has nothing to do with love or bonding, and the nickname love hormone already appears once in this catalogue, with oxytocin, where it proved misleading.\n\nWhat kisspeptin actually is: the switch for puberty and the reproductive axis. That is more interesting than any nickname."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "human_trials",
+    "route": [
+      "subcutaneous",
+      "intravenous"
+    ],
+    "unit": "mcg",
+    "startingDose": "ve studiích se podávalo v dávkách přepočtených na tělesnou hmotnost, jednorázově nebo krátkou infuzí",
+    "maintenanceDose": "komunitní praxe uvádí 100 až 200 mcg podkožně, obvykle ne častěji než jednou za několik dní",
+    "maxReported": "500 mcg v anekdotických zprávách",
+    "frequency": "ve studiích jednorázově; komunitní praxe se liší a v tom je jádro problému",
+    "timing": {
+      "cs": "Vzhledem k poločasu čtyř minut nastupuje účinek během desítek minut a hladina pohlavních hormonů stoupá několik hodin po podání.",
+      "en": "Given a four-minute half-life, the effect begins within tens of minutes and sex hormone levels rise for several hours after dosing."
+    },
+    "notes": {
+      "cs": "U téhle látky je četnost podávání důležitější než dávka a je to výjimka v celém katalogu.\n\nKlinické studie pracovaly s jednorázovým podáním nebo s krátkou infuzí a přesně tak je doložený účinek. Opakované podávání po týdny nebylo zkoumáno a fyziologie napovídá, že by mohlo vést k útlumu osy místo jejího povzbuzení.\n\nČísla používaná v komunitní praxi vznikla odhadem z klinických dávek. Doporučení nepodávat častěji než jednou za několik dní má smysl, ale je to odhad, ne ověřený postup.\n\nPřepočet: vialka 10 mg naředěná 2 ml bakteriostatické vody dá 5 mg/ml, tedy 0,05 mg na jeden dílek inzulinové stříkačky U-100. Dávka 200 mcg je pak 4 dílky.\n\nA praktická poznámka: u téhle látky se dá účinek změřit. Testosteron nebo luteinizační hormon před zahájením a po několika týdnech ukáže, jestli osa reaguje, nebo jestli se naopak utlumila. Je to jeden z mála případů v katalogu, kdy měření dá jasnou odpověď.",
+      "en": "With this substance the frequency of dosing matters more than the dose, and that is an exception in the whole catalogue.\n\nClinical trials used single doses or short infusions, and that is exactly how the effect is documented. Repeated dosing over weeks has not been studied, and physiology suggests it could suppress the axis rather than stimulate it.\n\nThe figures used in community practice arose by estimating from trial doses. The advice not to dose more often than once every few days makes sense, but it is a guess, not a validated approach.\n\nConversion: a 10 mg vial reconstituted with 2 ml of bacteriostatic water gives 5 mg/ml, i.e. 0.05 mg per mark on a U-100 insulin syringe. A 200 mcg dose is then 4 marks.\n\nAnd a practical note: with this substance the effect can be measured. Testosterone or luteinising hormone before starting and after a few weeks will show whether the axis is responding or has instead become suppressed. It is one of the few cases in this catalogue where a measurement gives a clear answer."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "ve studiích jednorázové podání; komunitní praxe uvádí kúry několika týdnů s podáváním obden",
+    "washout": "bez doporučení opřeného o data",
+    "notes": {
+      "cs": "Cyklování má u téhle látky jiný smysl než u ostatních. Nejde o otupení receptoru v obecné rovině, ale o konkrétní a dobře popsaný jev: pohlavní osa se při trvalé stimulaci vypíná.\n\nPauzy tedy nejsou opatrnost, ale podmínka, aby látka dělala to, co se od ní čeká. Jak dlouhá pauza stačí, se ale neví, protože opakované podávání nikdo nezkoumal.\n\nJediný spolehlivý způsob, jak to zjistit, je měřit. Testosteron nebo luteinizační hormon ukážou, jestli osa odpovídá, nebo se utlumila.",
+      "en": "Cycling means something different here than with other substances. It is not about receptor blunting in general terms but about a specific, well-described phenomenon: the reproductive axis shuts down under continuous stimulation.\n\nBreaks are therefore not caution but a condition for the substance doing what is expected of it. How long a break suffices is unknown, because nobody has studied repeated dosing.\n\nThe only reliable way to find out is to measure. Testosterone or luteinising hormone will show whether the axis is responding or has become suppressed."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      5,
+      10
+    ],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce, chráněný před světlem.",
+      "en": "Powder in the refrigerator, protected from light."
+    },
+    "storageReconstituted": {
+      "cs": "Naředěný roztok v chladničce, chráněný před světlem. Údaje o stabilitě publikované nejsou.",
+      "en": "The reconstituted solution refrigerated, protected from light. No stability data are published."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Postup je obvyklý: voda po stěně vialky, převalovat mezi prsty, netřepat.\n\nNa trhu se objevují dvě verze: kisspeptin-10 a delší kisspeptin-54. Liší se délkou působení, i když obě jsou krátkodobé. Označení bývá nepřesné a rozdíl se bez laboratoře nepozná.\n\nU téhle látky je ale nejdůležitější něco jiného než technika ředění. Než člověk začne, stojí za to nechat si změřit výchozí hladinu testosteronu nebo luteinizačního hormonu. Bez výchozí hodnoty se totiž později nedá poznat, jestli osa reaguje, nebo se utlumila, a u téhle konkrétní látky je právě tohle otázka, na které všechno záleží.",
+      "en": "The procedure is the usual one: water down the vial wall, roll between the fingers, do not shake.\n\nTwo versions appear on the market: kisspeptin-10 and the longer kisspeptin-54. They differ in duration of action, though both are short-acting. Labelling tends to be imprecise and the difference cannot be told without a laboratory.\n\nWith this substance, though, something other than reconstitution technique matters most. Before starting, it is worth having a baseline testosterone or luteinising hormone measured. Without a baseline there is no way to tell later whether the axis is responding or has become suppressed, and with this particular substance that is the question everything hinges on."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [
+      {
+        "cs": "Reakce v místě vpichu",
+        "en": "Injection site reactions"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Bolest hlavy",
+        "en": "Headache"
+      },
+      {
+        "cs": "Návaly",
+        "en": "Flushing"
+      },
+      {
+        "cs": "Změny menstruačního cyklu u žen",
+        "en": "Changes in the menstrual cycle in women"
+      }
+    ],
+    "serious": [],
+    "frequencyDataSource": "clinical_trials",
+    "onsetTiming": {
+      "cs": "Účinek na hladinu hormonů nastupuje během desítek minut. Popsané potíže se objevují krátce po podání a jsou mírné.",
+      "en": "The hormonal effect begins within tens of minutes. The described problems appear shortly after dosing and are mild."
+    },
+    "reversibility": {
+      "cs": "Popsané účinky rychle odezní. Otázka útlumu osy při opakovaném podávání je jiná: ta by se projevila postupně a k návratu do původního stavu by bylo potřeba delší doby.",
+      "en": "The described effects resolve quickly. Axis suppression with repeated dosing is a different matter: it would appear gradually and returning to baseline would take longer."
+    },
+    "note": {
+      "cs": "Frekvence pocházejí z klinických studií, kde byla snášenlivost popisována jako velmi dobrá. Účastníci ale dostávali jednorázové dávky nebo krátké infuze.\n\nTo je u téhle látky podstatné. Krátkodobá snášenlivost je doložená a je dobrá; nic z ní ale neříká nic o tom, co dělá opakované podávání s pohlavní osou.\n\nÚtlum osy by se navíc neprojevil jako nežádoucí účinek po injekci. Projevil by se postupně, jako pokles hladin hormonů, únava a pokles libida, tedy jako opak toho, kvůli čemu se látka bere.",
+      "en": "The frequencies come from clinical trials, where tolerability was described as very good. But participants received single doses or short infusions.\n\nWith this substance that matters. Short-term tolerability is documented and it is good; none of it says anything about what repeated dosing does to the reproductive axis.\n\nAxis suppression would also not appear as an adverse effect after an injection. It would appear gradually, as falling hormone levels, fatigue and lower libido, the opposite of what the substance is taken for."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Těhotenství",
+        "en": "Pregnancy"
+      },
+      {
+        "cs": "Hormonálně závislé nádorové onemocnění",
+        "en": "Hormone-dependent cancer"
+      },
+      {
+        "cs": "Nedospělý věk",
+        "en": "Minors"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Léčba potlačující pohlavní hormony",
+        "en": "Treatment suppressing sex hormones"
+      },
+      {
+        "cs": "Probíhající léčba neplodnosti mimo lékařský dohled",
+        "en": "Ongoing fertility treatment outside medical supervision"
+      },
+      {
+        "cs": "Onemocnění podvěsku mozkového",
+        "en": "Pituitary disease"
+      },
+      {
+        "cs": "Sportovní zátěž pod dopingovou kontrolou",
+        "en": "Competitive sport under anti-doping testing"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Mladiství",
+          "en": "Adolescents"
+        },
+        "concern": {
+          "cs": "Kisspeptin je spínač puberty. Zasahovat do něj v období, kdy osa právě dozrává, je zásah do vývoje s nepředvídatelnými následky, a to bez jakýchkoli dat.",
+          "en": "Kisspeptin is the switch for puberty. Interfering with it while the axis is maturing is an intervention in development with unpredictable consequences, and without any data."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Ženy plánující těhotenství nebo v léčbě neplodnosti",
+          "en": "Women planning pregnancy or in fertility treatment"
+        },
+        "concern": {
+          "cs": "Látka spouští zrání vajíček a posouvá ovulaci. V klinickém prostředí je to zamýšlený a sledovaný účinek; mimo něj znamená nepředvídatelný zásah do cyklu, který může léčbu neplodnosti zkomplikovat.",
+          "en": "The substance triggers egg maturation and shifts ovulation. In a clinical setting that is the intended and monitored effect; outside it, it means an unpredictable interference with the cycle that can complicate fertility treatment."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Muži obnovující osu po anabolikách",
+          "en": "Men restarting the axis after anabolic steroids"
+        },
+        "concern": {
+          "cs": "Pro tohle použití neexistují data a hrozí, že opakované podávání osu utlumí místo obnoví. U člověka, který se právě snaží osu nastartovat, to je nejhorší možný výsledek.",
+          "en": "For this use there are no data, and repeated dosing risks suppressing the axis rather than restoring it. For someone trying to restart the axis, that is the worst possible outcome."
+        },
+        "severity": "no_data"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství",
+          "en": "Pregnancy"
+        },
+        "concern": {
+          "cs": "Kontraindikováno. Zásah do hormonální regulace v těhotenství není namístě a data neexistují.",
+          "en": "Contraindicated. Interfering with hormonal regulation in pregnancy is not appropriate and no data exist."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Léky potlačující pohlavní hormony",
+        "description": {
+          "cs": "Působí na tutéž osu z opačné strany. U pacienta léčeného například pro nádor prostaty by podávání kisspeptinu šlo přímo proti smyslu léčby.",
+          "en": "They act on the same axis from the opposite direction. In a patient treated for prostate cancer, say, kisspeptin would work directly against the purpose of the treatment."
+        },
+        "severity": "high",
+        "evidenceBasis": "theoretical"
+      },
+      {
+        "with": "Hormonální léčba neplodnosti",
+        "description": {
+          "cs": "Kisspeptin spouští zrání vajíček. Souběžné podávání mimo dohled může narušit načasování celého postupu.",
+          "en": "Kisspeptin triggers egg maturation. Unsupervised concurrent use can disrupt the timing of the whole procedure."
+        },
+        "severity": "high",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "HCG a další látky stimulující pohlavní osu",
+        "description": {
+          "cs": "Působí na stejnou osu v různých patrech. Součet nebyl zkoumán a u obnovy osy po anabolikách jde o oblast bez jakýchkoli dat.",
+          "en": "They act on the same axis at different storeys. The combination has not been studied, and for restarting the axis after steroids this is an area without any data."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Pokles libida nebo únava, tedy opak očekávaného účinku, což může znamenat útlum osy",
+        "en": "Falling libido or fatigue, the opposite of the expected effect, which may mean axis suppression"
+      },
+      {
+        "cs": "Změny menstruačního cyklu",
+        "en": "Changes in the menstrual cycle"
+      },
+      {
+        "cs": "Bolest hlavy s poruchou vidění",
+        "en": "Headache with visual disturbance"
+      },
+      {
+        "cs": "Citlivost nebo zvětšení prsní žlázy",
+        "en": "Breast tenderness or enlargement"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Testosteron nebo estradiol a luteinizační hormon před zahájením a po několika týdnech, protože jen tak se pozná, jestli osa odpovídá, nebo se utlumila",
+        "en": "Testosterone or oestradiol and luteinising hormone before starting and after a few weeks, since only that reveals whether the axis is responding or has become suppressed"
+      },
+      {
+        "cs": "Pravidelnost menstruačního cyklu u žen",
+        "en": "Menstrual cycle regularity in women"
+      },
+      {
+        "cs": "Libido a energie sledované v čase, protože jejich pokles je první známkou útlumu osy",
+        "en": "Libido and energy tracked over time, since their decline is the first sign of axis suppression"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "hcg",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Obě látky stimulují tutéž osu, jen v jiném patře. Kisspeptin působí nahoře, v hypotalamu, HCG dole, přímo na pohlavní žlázy.\n\nZ toho plyne, že přidání kisspeptinu k HCG nic nepřidá. HCG už varlata stimuluje přímo a povel z vyššího patra na tom nic nezmění; navíc podávání HCG samo o sobě zvyšuje hladinu pohlavních hormonů, což zpětnou vazbou tlumí právě to patro, na které kisspeptin působí.\n\nStudie kombinace u lidí neexistuje.",
+        "en": "Both substances stimulate the same axis, just at different storeys. Kisspeptin acts at the top, in the hypothalamus; HCG at the bottom, directly on the gonads.\n\nIt follows that adding kisspeptin to HCG adds nothing. HCG already stimulates the testes directly and a command from a higher storey changes nothing; moreover, giving HCG itself raises sex hormone levels, which by feedback suppresses precisely the storey kisspeptin acts on.\n\nNo human study of the combination exists."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Zpětná vazba z hormonů vyvolaných HCG tlumí patro, na které kisspeptin působí",
+          "en": "Feedback from the hormones HCG induces suppresses the storey kisspeptin acts on"
+        },
+        {
+          "cs": "Při potížích nelze určit, která z látek je způsobila",
+          "en": "If problems arise, it is impossible to tell which substance caused them"
+        },
+        {
+          "cs": "Náklady navíc bez doloženého přínosu",
+          "en": "Extra cost with no documented benefit"
+        }
+      ]
+    },
+    {
+      "partnerId": "pt-141",
+      "relationship": "theoretical_synergy",
+      "rationale": {
+        "cs": "Obě látky se používají kvůli sexuální touze, ale působí jinou cestou. PT-141 na melanokortinové receptory v okruzích touhy, kisspeptin na pohlavní osu a hladinu hormonů.\n\nNa papíře si nekonkurují a studie u obou naznačují vliv na odpovědi mozku. Studie kombinace ale neexistuje a u kisspeptinu je navíc nevyřešená otázka opakovaného podávání.\n\nZa zmínku stojí, že PT-141 má schválení v jedné indikaci a doloženou účinnost, byť skromnou. Přidávat k němu látku bez schválení a bez dat o opakovaném podávání je krok, který nic neřeší.",
+        "en": "Both substances are used for sexual desire but act by different routes. PT-141 on melanocortin receptors in desire circuits, kisspeptin on the reproductive axis and hormone levels.\n\nOn paper they do not compete, and studies of both suggest effects on brain responses. But no study of the combination exists, and with kisspeptin the question of repeated dosing remains unresolved.\n\nIt is worth noting that PT-141 has approval in one indication and documented, if modest, efficacy. Adding to it a substance without approval and without repeated-dosing data solves nothing."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Součet dvou látek bez studie kombinace",
+          "en": "The sum of two substances with no combination study"
+        },
+        {
+          "cs": "Nevyřešená otázka útlumu osy při opakovaném podávání kisspeptinu",
+          "en": "The unresolved question of axis suppression with repeated kisspeptin dosing"
+        },
+        {
+          "cs": "Sečtená nevolnost a zásah do krevního tlaku od PT-141",
+          "en": "Additive nausea and blood pressure effects from PT-141"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "investigational",
+    "detail": {
+      "cs": "Zkoumaná látka s probíhajícím klinickým programem, ale bez schválení kdekoli na světě. Nejdál je vývoj u umělého oplodnění.\n\nProdej k humánnímu použití je nelegální; nabídky se označují jako chemikálie pro výzkum.",
+      "en": "An investigational substance with an ongoing clinical programme but no approval anywhere in the world. Development is furthest along in IVF.\n\nSale for human use is illegal; offerings are labelled as research chemicals."
+    },
+    "wadaProhibited": true,
+    "wadaCategory": "S2 — peptidové hormony a jejich uvolňující faktory (u mužů zakázány látky vedoucí k výdeji luteinizačního hormonu)",
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaný a k humánnímu použití se prodávat nesmí.\n\nPro sportovce je podstatné, že u mužů jsou zakázané látky vedoucí k výdeji luteinizačního hormonu, a kisspeptin je právě takovou látkou.",
+      "en": "It is registered neither in Czechia nor in the European Union and may not be sold for human use.\n\nFor athletes it matters that substances causing luteinising hormone release are prohibited in men, and kisspeptin is exactly such a substance."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 40,
+    "glyph": "reproductive"
+  },
+  "sources": [
+    {
+      "title": "Přehled publikací ke kisspeptinu na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=kisspeptin",
+      "type": "pubmed"
+    },
+    {
+      "title": "Kisspeptin as a trigger for oocyte maturation in IVF",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=kisspeptin+oocyte+maturation+IVF+trial",
+      "type": "pubmed"
+    },
+    {
+      "title": "Kisspeptin and sexual brain processing — randomised trials",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=kisspeptin+sexual+brain+processing+randomized",
+      "type": "pubmed"
+    },
+    {
+      "title": "Klinické studie s kisspeptinem",
+      "url": "https://clinicaltrials.gov/search?intr=kisspeptin",
+      "type": "clinicaltrials"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

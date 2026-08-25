@@ -1,0 +1,602 @@
+{
+  "id": "sermorelin",
+  "name": "Sermorelin",
+  "aliases": [
+    "GHRH(1-29)",
+    "Geref",
+    "sermorelin acetát"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "synthetic_peptide_analog",
+  "classNote": {
+    "cs": "Prvních 29 aminokyselin přirozeného hormonu GHRH. Není to analog s vylepšeními, ale zkrácená verze původní molekuly, protože právě tenhle úsek nese celou její účinnost.\n\nJe to nejvěrnější napodobenina přirozeného signálu ze všech látek v tomhle katalogu, které působí na osu růstového hormonu. Věrnost má ale svou cenu: krátký poločas, stejně jako u hormonu samotného.",
+    "en": "The first 29 amino acids of the natural hormone GHRH. It is not an enhanced analog but a shortened version of the original molecule, because this stretch carries all of its activity.\n\nIt is the most faithful imitation of the natural signal among all the substances in this catalogue acting on the growth hormone axis. That fidelity has a price: a short half-life, just like the hormone itself."
+  },
+  "aminoAcidCount": 29,
+  "molecularWeight": 3358,
+  "categories": [
+    "gh_axis"
+  ],
+  "primaryCategory": "gh_axis",
+  "history": {
+    "discoveredYear": 1982,
+    "discoveredBy": "Roger Guillemin a kolegové",
+    "originalPurpose": {
+      "cs": "Vznikl krátce po objevu GHRH jako jeho použitelná zkrácená forma. Byl určen pro děti, které nerostly kvůli poruše na úrovni hypotalamu, tedy tam, kde chybí povel, ne schopnost hormon vytvořit.",
+      "en": "It arose shortly after GHRH was discovered, as its usable shortened form. It was intended for children who were not growing because of a problem at the hypothalamic level, where the command is missing rather than the ability to make the hormone."
+    },
+    "milestones": [
+      {
+        "year": 1990,
+        "event": {
+          "cs": "Schválen v USA pro léčbu poruchy růstu u dětí a také jako test funkce podvěsku mozkového. Byl to tedy plnohodnotný registrovaný lék.",
+          "en": "Approved in the US for growth disorders in children and also as a test of pituitary function. It was therefore a fully registered medicine."
+        }
+      },
+      {
+        "year": 2008,
+        "event": {
+          "cs": "Výrobce přípravek stáhl z trhu. Důvod nebyl bezpečnostní ani odborný: rekombinantní růstový hormon byl v té době dostupnější, spolehlivější v účinku a obchodně úspěšnější.",
+          "en": "The manufacturer withdrew the product from the market. The reason was neither safety nor science: recombinant growth hormone was by then more available, more reliable in effect and commercially more successful."
+        }
+      },
+      {
+        "year": 2015,
+        "event": {
+          "cs": "Objevuje se v nabídce klinik zaměřených na hormonální terapii, hlavně v USA, jako individuálně připravovaný přípravek proti stárnutí.",
+          "en": "It appears in the offerings of hormone-therapy clinics, mainly in the US, as a compounded anti-ageing preparation."
+        }
+      },
+      {
+        "year": 2023,
+        "event": {
+          "cs": "Americká léková agentura zařadila sermorelin mezi látky, které se nesmí použít k individuální přípravě léku v lékárně. Tím se i tahle cesta uzavřela.",
+          "en": "The US drug agency placed sermorelin among substances that may not be used for pharmacy compounding. That closed this route too."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Registrace zanikla a nikdo o její obnovení neusiluje. Látka není nikde schváleným lékem, přestože jím kdysi byla.\n\nTenhle příběh stojí za pozornost, protože je jiný než u ostatních položek v katalogu. Sermorelin z trhu neodešel proto, že by nefungoval nebo škodil. Odešel proto, že se lépe prodával jiný přípravek.",
+      "en": "The registration lapsed and nobody is seeking to revive it. The substance is an approved medicine nowhere, although it once was one.\n\nThis story is worth noting because it differs from other entries in this catalogue. Sermorelin did not leave the market because it failed to work or caused harm. It left because a different product sold better."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeHours": 0.2,
+    "halfLifeRange": "přibližně 10 až 20 minut",
+    "halfLifeSource": "manufacturer_label",
+    "halfLifeSourceCitation": "Souhrn údajů o přípravku Geref",
+    "halfLifeNote": {
+      "cs": "Poločas kolem čtvrt hodiny je velmi krátký, protože sermorelin je prakticky přirozený GHRH a rozkládá se stejně rychle jako on.\n\nZ toho plyne celý jeho charakter. Vyvolá jeden nárůst růstového hormonu, který za pár hodin odezní, a mezi dávkami se hladina vrací k výchozímu stavu.\n\nJe to opak toho, co dělá CJC-1295 s DAC. Ten byl navržen právě proto, aby se krátkému poločasu vyhnul a vytvořil trvale zvýšené pozadí. Sermorelin trvalé pozadí nevytváří, a pokud je nárazovost výdeje růstového hormonu důležitá, je to spíš přednost než nedostatek.\n\nPraktický důsledek: podává se večer před spaním, aby se nárůst potkal s přirozeným nočním vrcholem.",
+      "en": "A half-life of about fifteen minutes is very short, because sermorelin is practically natural GHRH and breaks down as fast as it does.\n\nIts whole character follows from this. It produces a single rise in growth hormone that subsides within hours, and between doses the level returns to baseline.\n\nThis is the opposite of what CJC-1295 with DAC does. That was designed precisely to escape the short half-life and create a permanently raised background. Sermorelin creates no permanent background, and if the pulsatility of growth hormone release matters, that is a merit rather than a shortcoming.\n\nPractical consequence: it is given in the evening before bed so the rise coincides with the natural nocturnal peak."
+    },
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje. Peptid o 29 aminokyselinách se v trávicím traktu rozloží.",
+      "en": "It does not work by mouth. A 29-amino-acid peptide is broken down in the digestive tract."
+    },
+    "metabolism": {
+      "cs": "Rozkládá se stejnými enzymy jako přirozený GHRH. Právě proto je jeho působení krátké: nemá žádnou ochranu, kterou novější analogy získaly úpravami.",
+      "en": "Broken down by the same enzymes as natural GHRH. That is why its action is brief: it has none of the protection newer analogs gained through modification."
+    }
+  },
+  "evidence": {
+    "grade": "A",
+    "summary": {
+      "cs": "Sermorelin má v tomhle katalogu neobvyklé postavení. Byl to schválený lék s registrační dokumentací, klinickými studiemi a posouzením lékové agentury. Data tedy existují a jsou dobrá.\n\nCo je doloženo: u dětí s poruchou růstu způsobenou na úrovni hypotalamu podávání zvyšuje růstový hormon a podporuje růst. Doloženo je i použití jako testu, kterým se zjišťuje, jestli je podvěsek mozkový schopný hormon vyplavit.\n\nCo doloženo není: účinek u zdravých dospělých, kvůli kterému se dnes látka kupuje. Registrace se týkala dětí s onemocněním, ne dospělých, kteří chtějí zpomalit stárnutí nebo přibrat sval.\n\nA je tu ještě jedna věc, kterou stojí za to vzít v úvahu. Sermorelin dělá totéž co ostatní látky působící na dráhu GHRH: zvedne růstový hormon a s ním IGF-1. Otázka, jestli tohle zvýšení u zdravého člověka k něčemu vede, je stejná u sermorelinu, u tesamorelinu i u CJC-1295 a odpověď na ni chybí u všech tří stejně.",
+      "en": "Sermorelin holds an unusual position in this catalogue. It was an approved medicine with registration documentation, clinical trials and drug agency assessment. Data therefore exist and they are good.\n\nDocumented: in children with a growth disorder originating at the hypothalamic level, administration raises growth hormone and supports growth. Its use as a test of whether the pituitary can release the hormone is documented too.\n\nNot documented: any effect in healthy adults, the reason the substance is bought today. The registration covered children with a disease, not adults wanting to slow ageing or gain muscle.\n\nAnd one more thing is worth taking into account. Sermorelin does the same as other substances acting on the GHRH pathway: it raises growth hormone and with it IGF-1. The question of whether that rise leads to anything in a healthy person is the same for sermorelin, tesamorelin and CJC-1295, and the answer is equally missing for all three."
+    },
+    "humanTrialCount": 20,
+    "largestHumanTrialN": 110,
+    "findings": [
+      {
+        "claim": {
+          "cs": "U dětí s poruchou růstu na úrovni hypotalamu zvyšovalo podávání rychlost růstu.",
+          "en": "In children with a hypothalamic-level growth disorder, administration increased growth velocity."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "positive",
+        "citation": "Registrační studie sermorelinu u poruchy růstu."
+      },
+      {
+        "claim": {
+          "cs": "Podání spolehlivě vyvolá vzestup růstového hormonu u člověka s funkčním podvěskem mozkovým; toho se využívalo jako diagnostického testu.",
+          "en": "Administration reliably produces a growth hormone rise in a person with a functioning pituitary; this was used as a diagnostic test."
+        },
+        "species": "human",
+        "studyType": "open_label",
+        "outcome": "positive",
+        "citation": "Použití sermorelinu jako stimulačního testu funkce hypofýzy."
+      },
+      {
+        "claim": {
+          "cs": "U starších dospělých zvyšovalo podávání hladinu IGF-1; studie sledující, co z toho plyne pro zdraví nebo výkonnost, chybí.",
+          "en": "In older adults, administration raised IGF-1; studies of what that means for health or performance are lacking."
+        },
+        "species": "human",
+        "studyType": "open_label",
+        "outcome": "mixed",
+        "citation": "Menší studie sermorelinu u starších dospělých."
+      },
+      {
+        "claim": {
+          "cs": "Snášenlivost byla v registračních studiích dobrá, nejčastěji šlo o reakci v místě vpichu.",
+          "en": "Tolerability in registration trials was good, most commonly an injection site reaction."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "positive",
+        "citation": "Bezpečnostní data z registrační dokumentace."
+      }
+    ],
+    "replicationStatus": "independently_replicated"
+  },
+  "risk": {
+    "tier": "R2",
+    "reasons": [
+      {
+        "cs": "Bezpečnostní data z registrační dokumentace existují a jsou dobrá, ale týkají se dětí s onemocněním, ne zdravých dospělých.",
+        "en": "Safety data from the registration documentation exist and are good, but they concern children with a disease, not healthy adults."
+      },
+      {
+        "cs": "Mechanismus je z celé skupiny nejmírnější: krátké působení, zachovaná zpětná vazba a strop daný zásobou hormonu v podvěsku mozkovém.",
+        "en": "The mechanism is the mildest in this class: brief action, preserved feedback and a ceiling set by the pituitary's hormone store."
+      },
+      {
+        "cs": "Zvyšuje IGF-1, což s sebou nese stejné teoretické riziko jako u ostatních látek téhle skupiny, jen v menší míře.",
+        "en": "It raises IGF-1, carrying the same theoretical risk as other substances in this class, only to a lesser degree."
+      },
+      {
+        "cs": "Prodávaný prášek nepodléhá kontrole. Bezpečnostní data se vztahují k registrovanému přípravku, který se už nevyrábí.",
+        "en": "The powder sold is subject to no control. The safety data concern a registered product that is no longer manufactured."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "V registračních studiích nebyly zaznamenány závažné příhody přisouzené látce.",
+        "en": "No serious events attributed to the substance were recorded in registration trials."
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Zvýšené IGF-1 je teoretickým rizikem u člověka s nepoznaným nádorem. U sermorelinu je vzestup mírnější než u látek s delším působením, ale mechanismus je stejný.",
+        "en": "Raised IGF-1 is a theoretical risk in someone with an undetected tumour. With sermorelin the rise is milder than with longer-acting substances, but the mechanism is the same."
+      },
+      {
+        "cs": "Dlouhodobé podávání zdravému dospělému nikdo nesledoval. Registrace se týkala dětí a léčba měla jasný cíl, kterým byl růst.",
+        "en": "Nobody has monitored long-term administration in a healthy adult. The registration covered children and treatment had a clear goal: growth."
+      },
+      {
+        "cs": "U člověka, jehož podvěsek mozkový hormon nevyplavuje, sermorelin nezabere. To není riziko, ale mez, kterou je dobré znát: látka nedodává hormon, jen ho objednává.",
+        "en": "In someone whose pituitary does not release the hormone, sermorelin will not work. That is not a risk but a limit worth knowing: the substance does not supply the hormone, it only orders it."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Sermorelin je zkrácený GHRH, tedy hormon, kterým hypotalamus říká podvěsku mozkovému, aby vyplavil růstový hormon. Prvních 29 aminokyselin stačí, zbytek molekuly na účinku nic nemění.\n\nJe to nejjednodušší možný způsob, jak osu růstového hormonu ovlivnit: napodobit přesně ten signál, který v ní za normálních okolností působí.\n\nZ toho plynou dvě věci. Výdej zůstává pod kontrolou zpětné vazby, takže hladiny nemohou vystoupat libovolně vysoko. A účinek závisí na tom, jestli má podvěsek mozkový hormon k dispozici. U člověka, jehož zásoba je vyčerpaná nebo jehož žláza je poškozená, se nestane nic.\n\nTahle závislost byla důvodem, proč se sermorelin používal jako diagnostický test. Podalo se a měřilo, jestli hladina hormonu stoupne. Pokud ano, žláza funguje a problém je jinde.\n\nProti novějším látkám je sermorelin slabší a působí kratší dobu. Zároveň je ale nejblíž tomu, jak osa funguje sama od sebe, což je vlastnost, kterou lze považovat i za výhodu.",
+    "en": "Sermorelin is shortened GHRH, the hormone by which the hypothalamus tells the pituitary to release growth hormone. The first 29 amino acids suffice; the rest of the molecule changes nothing about the effect.\n\nIt is the simplest possible way to influence the growth hormone axis: to mimic exactly the signal that normally acts within it.\n\nTwo things follow. Release stays under feedback control, so levels cannot climb arbitrarily high. And the effect depends on whether the pituitary has hormone available. In someone whose store is depleted or whose gland is damaged, nothing happens.\n\nThat dependence was why sermorelin was used as a diagnostic test. It was given and hormone levels were measured. If they rose, the gland works and the problem lies elsewhere.\n\nAgainst newer substances sermorelin is weaker and acts for a shorter time. It is also closest to how the axis works on its own, a property that can be regarded as an advantage."
+  },
+  "mechanismSimple": {
+    "cs": "Nejvěrnější napodobenina signálu, kterým mozek objednává růstový hormon. Působí krátce a jen tehdy, když má podvěsek mozkový co vyplavit. Je to nejmírnější zásah do téhle osy ze všech látek v katalogu, což znamená menší riziko i menší účinek.",
+    "en": "The most faithful imitation of the signal by which the brain orders growth hormone. It acts briefly and only if the pituitary has something to release. It is the mildest intervention in this axis of any substance in the catalogue, which means less risk and less effect."
+  },
+  "claimedUses": [
+    {
+      "cs": "Porucha růstu u dětí",
+      "en": "Growth disorders in children"
+    },
+    {
+      "cs": "Test funkce podvěsku mozkového",
+      "en": "A test of pituitary function"
+    },
+    {
+      "cs": "Zpomalení stárnutí u dospělých",
+      "en": "Slowing ageing in adults"
+    },
+    {
+      "cs": "Zlepšení spánku a regenerace",
+      "en": "Improved sleep and recovery"
+    },
+    {
+      "cs": "Přírůstek svalové hmoty a úbytek tuku",
+      "en": "Muscle gain and fat loss"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Zvýšení hladiny růstového hormonu po podání",
+      "en": "Increased growth hormone after administration"
+    },
+    {
+      "cs": "Podpora růstu u dětí s poruchou na úrovni hypotalamu",
+      "en": "Support of growth in children with a hypothalamic-level disorder"
+    },
+    {
+      "cs": "Zvýšení IGF-1 při opakovaném podávání",
+      "en": "Raised IGF-1 with repeated administration"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Byl to schválený lék, takže je bezpečnější než ostatní peptidy.",
+        "en": "It was an approved drug, so it's safer than other peptides."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Bezpečnostní data z registrační dokumentace jsou skutečná a je jich víc než u většiny látek v katalogu. V tom je tvrzení oprávněné.\n\nDvě výhrady ale platí. Ta data se týkají dětí s onemocněním, ne zdravých dospělých, kteří si látku podávají roky kvůli stárnutí. A registrace zanikla, takže přípravek, ke kterému se dokumentace vztahuje, se už nevyrábí; prášek ze šedého trhu s ním sdílí jen název.\n\nCo naopak platí bez výhrad: mechanismus sermorelinu je z celé skupiny nejmírnější. Krátké působení a zachovaná zpětná vazba jsou skutečné bezpečnostní vlastnosti, ne marketingové tvrzení.",
+        "en": "The safety data from the registration documentation are real and there is more of it than for most substances in this catalogue. In that respect the claim is justified.\n\nTwo reservations apply. Those data concern children with a disease, not healthy adults injecting the substance for years for ageing. And the registration lapsed, so the product the documentation refers to is no longer made; grey-market powder shares only its name.\n\nWhat does hold without reservation: sermorelin's mechanism is the mildest in this class. Brief action and preserved feedback are genuine safety properties, not a marketing claim."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Stáhli ho z trhu, takže s ním něco bylo.",
+        "en": "It was pulled from the market, so something was wrong with it."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Stažení z trhu má u léků mnoho možných příčin a bezpečnostní problém je jen jednou z nich. U sermorelinu to byl obchodní důvod.\n\nV době, kdy z trhu odešel, byl rekombinantní růstový hormon dostupný, levnější než dřív a jeho účinek byl silnější a předvídatelnější. Pro výrobce přestalo dávat smysl udržovat na trhu slabší přípravek, který navíc funguje jen u části pacientů, protože závisí na funkci podvěsku mozkového.\n\nRozlišovat mezi „stáhli to, protože škodilo\" a „stáhli to, protože se neprodávalo\" je u léků podstatné a u sermorelinu jde jasně o druhý případ.",
+        "en": "Market withdrawal has many possible causes for a drug and a safety problem is only one of them. With sermorelin the reason was commercial.\n\nBy the time it left the market, recombinant growth hormone was available, cheaper than before, and its effect was stronger and more predictable. For the manufacturer it stopped making sense to maintain a weaker product that also works in only some patients, because it depends on pituitary function.\n\nDistinguishing between \"withdrawn because it caused harm\" and \"withdrawn because it did not sell\" matters with medicines, and with sermorelin it is clearly the latter."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Je to slabší, takže s ním nemůžu nic zkazit.",
+        "en": "It's weaker, so I can't do any harm with it."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Mírnější zásah znamená mírnější riziko a to platí. Sermorelin nedokáže vyhnat hladinu růstového hormonu do pásma, kde vznikají nevratné změny, protože zpětná vazba funguje a zásoba v podvěsku mozkovém je omezená.\n\nDvě věci ale mírnost nevyřeší. Zvýšené IGF-1 nese stejnou teoretickou obavu bez ohledu na to, jak vzniklo, jen v menším rozsahu. A obsah vialky ze šedého trhu je stejná neznámá jako u kterékoli jiné látky.\n\nA je tu ještě jedna úvaha, která se v tomhle katalogu opakuje: čím mírnější zásah, tím menší i očekávatelný přínos. Sermorelin je bezpečnější volba mezi látkami, u nichž přínos u zdravého člověka doložen není u žádné.",
+        "en": "A milder intervention means milder risk, and that holds. Sermorelin cannot drive growth hormone into the range where irreversible changes occur, because feedback works and the pituitary store is limited.\n\nBut mildness does not solve two things. Raised IGF-1 carries the same theoretical concern regardless of how it arose, only on a smaller scale. And the contents of a grey-market vial are the same unknown as with any other substance.\n\nAnd one more consideration recurs in this catalogue: the milder the intervention, the smaller the expectable benefit too. Sermorelin is the safer choice among substances for none of which a benefit in a healthy person is documented."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "approved_label",
+    "route": [
+      "subcutaneous"
+    ],
+    "unit": "mcg",
+    "startingDose": "registrační dávkování u dětí vycházelo z tělesné hmotnosti, řádově desítky mikrogramů na kilogram denně",
+    "maintenanceDose": "komunitní praxe u dospělých uvádí 200 až 500 mcg večer",
+    "maxReported": "1 000 mcg denně v anekdotických zprávách",
+    "frequency": "jednou denně, večer",
+    "timing": {
+      "cs": "Před spaním a s odstupem od jídla. Obojí má fyziologický základ: noční vrchol výdeje růstového hormonu je přirozený a cukr s inzulinem po jídle výdej tlumí.",
+      "en": "Before bed and away from meals. Both have a physiological basis: the nocturnal peak of growth hormone release is natural, and post-meal sugar and insulin blunt release."
+    },
+    "foodInteraction": {
+      "cs": "Jídlo bohaté na sacharidy před podáním tlumí očekávaný vzestup.",
+      "en": "A carbohydrate-rich meal before dosing blunts the expected rise."
+    },
+    "notes": {
+      "cs": "Registrační dávkování se vztahovalo k dětem s poruchou růstu a počítalo se z tělesné hmotnosti. Na dospělého, který si látku podává kvůli stárnutí, se nepřenáší.\n\nČísla používaná v komunitní praxi vznikla odhadem. Platí u nich stejná fyziologická úvaha jako u ostatních sekretagogů: zásoba hormonu v podvěsku mozkovém je omezená a zvyšování dávky nad určitou mez nevede k většímu vyplavení.\n\nPřepočet: vialka 5 mg naředěná 2 ml bakteriostatické vody dá 2,5 mg/ml, tedy 25 mcg na jeden dílek inzulinové stříkačky U-100. Dávka 300 mcg je pak 12 dílků.\n\nU téhle látky se vyplatí změřit IGF-1 před zahájením a po několika týdnech. Je to jediný způsob, jak zjistit, jestli podávání vůbec něco dělá, a u sermorelinu má měření navíc smysl i diagnosticky: pokud se nic nezmění, může to znamenat, že podvěsek mozkový nemá co vyplavit.",
+      "en": "The registration dosing applied to children with a growth disorder and was calculated from body weight. It does not carry over to an adult injecting the substance for ageing.\n\nThe figures used in community practice arose by estimation. The same physiological reasoning applies as with other secretagogues: the pituitary's hormone store is limited and raising the dose beyond a point produces no greater release.\n\nConversion: a 5 mg vial reconstituted with 2 ml of bacteriostatic water gives 2.5 mg/ml, i.e. 25 mcg per mark on a U-100 insulin syringe. A 300 mcg dose is then 12 marks.\n\nWith this substance it pays to measure IGF-1 before starting and after a few weeks. It is the only way to learn whether the dosing does anything at all, and with sermorelin the measurement also has diagnostic value: if nothing changes, it may mean the pituitary has nothing to release."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "komunitní praxe uvádí tři až šest měsíců",
+    "washout": "obvykle jeden až dva měsíce",
+    "notes": {
+      "cs": "V registrovaném použití u dětí se necyklovalo, protože léčba měla trvat, dokud dítě rostlo.\n\nCyklování v komunitní praxi se odůvodňuje obavou z otupení receptoru. U sermorelinu je tahle obava méně opodstatněná než u látek s trvalým působením: krátké nárazy jsou právě to, na co je osa zvyklá.\n\nSmysluplnější důvod k pauze je jiný. Bez ní se nedá poznat, jestli látka něco dělá, a u sermorelinu se to dá ověřit i měřením IGF-1.",
+      "en": "In the registered use in children there was no cycling, because treatment was to last as long as the child was growing.\n\nCycling in community practice is justified by concern over receptor blunting. With sermorelin that concern is less warranted than with continuously acting substances: brief pulses are exactly what the axis is used to.\n\nA better reason for a break is different. Without one there is no telling whether the substance does anything, and with sermorelin that can also be checked by measuring IGF-1."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      2,
+      5,
+      10
+    ],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce, chráněný před světlem.",
+      "en": "Powder in the refrigerator, protected from light."
+    },
+    "storageReconstituted": {
+      "cs": "Naředěný roztok v chladničce, chráněný před světlem. Registrovaný přípravek měl v příbalové informaci lhůtu několika týdnů; pro prášek ze šedého trhu ověřená lhůta neexistuje.",
+      "en": "The reconstituted solution refrigerated, protected from light. The registered product had a shelf life of several weeks in its leaflet; for grey-market powder no validated period exists."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Postup je obvyklý: voda po stěně vialky, převalovat mezi prsty, netřepat.\n\nSermorelin je poměrně dlouhý peptid a v roztoku je citlivější než krátké molekuly. Údaje o stabilitě z původní registrační dokumentace se na prášek neznámého původu nevztahují.\n\nZa zmínku stojí, že se sermorelin často prodává ve směsi s ipamorelinem jako hotový přípravek. Taková směs znemožňuje zjistit, která složka za případný účinek nebo potíž může, a obsah ani poměr látek nelze ověřit.",
+      "en": "The procedure is the usual one: water down the vial wall, roll between the fingers, do not shake.\n\nSermorelin is a fairly long peptide and is more delicate in solution than short molecules. Stability data from the original registration documentation do not apply to powder of unknown origin.\n\nIt is worth noting that sermorelin is often sold blended with ipamorelin as a ready preparation. Such a blend makes it impossible to tell which component is responsible for any effect or problem, and neither the contents nor the ratio can be verified."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [
+      {
+        "cs": "Zarudnutí, bolest nebo otok v místě vpichu",
+        "en": "Redness, pain or swelling at the injection site"
+      }
+    ],
+    "common": [
+      {
+        "cs": "Návaly a zčervenání krátce po podání",
+        "en": "Flushing and reddening shortly after dosing"
+      },
+      {
+        "cs": "Bolest hlavy",
+        "en": "Headache"
+      },
+      {
+        "cs": "Ospalost po večerní dávce",
+        "en": "Drowsiness after an evening dose"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Zadržování vody a otoky",
+        "en": "Water retention and swelling"
+      },
+      {
+        "cs": "Brnění prstů",
+        "en": "Tingling fingers"
+      },
+      {
+        "cs": "Zvýšení hladiny cukru v krvi",
+        "en": "Raised blood sugar"
+      },
+      {
+        "cs": "Zvláštní chuť v ústech",
+        "en": "An unusual taste in the mouth"
+      }
+    ],
+    "serious": [],
+    "frequencyDataSource": "clinical_trials",
+    "onsetTiming": {
+      "cs": "Reakce v místě vpichu a návaly nastupují bezprostředně po podání. Otoky se objevují až po týdnech pravidelného podávání, pokud vůbec.",
+      "en": "Injection site reactions and flushing begin immediately after dosing. Swelling appears only after weeks of regular use, if at all."
+    },
+    "reversibility": {
+      "cs": "Popsané účinky po vysazení rychle odezní, vzhledem ke krátkému poločasu do jednoho dne.",
+      "en": "The described effects resolve quickly after stopping, within a day given the short half-life."
+    },
+    "note": {
+      "cs": "Frekvence pocházejí z registračních studií, což je v tomhle katalogu nadprůměrný zdroj. Reakce v místě vpichu byla nejčastějším hlášeným problémem a u sermorelinu je popisována častěji než u jiných peptidů této skupiny.\n\nData se vztahují k dětem léčeným pro poruchu růstu. U dospělého, který si látku podává kvůli stárnutí, měřená data nejsou, ale povaha účinků se vzhledem ke stejnému mechanismu pravděpodobně neliší.",
+      "en": "The frequencies come from registration trials, an above-average source for this catalogue. Injection site reactions were the most commonly reported problem and are described more often with sermorelin than with other peptides in this class.\n\nThe data concern children treated for a growth disorder. For an adult injecting the substance for ageing there are no measured data, but given the identical mechanism the nature of the effects is unlikely to differ."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Aktivní nádorové onemocnění",
+        "en": "Active malignancy"
+      },
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Známá přecitlivělost na látku",
+        "en": "Known hypersensitivity to the substance"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Cukrovka nebo porucha glukózové tolerance",
+        "en": "Diabetes or impaired glucose tolerance"
+      },
+      {
+        "cs": "Nádor v anamnéze",
+        "en": "History of cancer"
+      },
+      {
+        "cs": "Onemocnění podvěsku mozkového nebo stav po jeho ozáření",
+        "en": "Pituitary disease or a state after its irradiation"
+      },
+      {
+        "cs": "Nedostatečně léčená porucha štítné žlázy",
+        "en": "Inadequately treated thyroid disorder"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Onkologická anamnéza",
+          "en": "History of cancer"
+        },
+        "concern": {
+          "cs": "Zvýšení IGF-1 je teoretickým rizikem, protože IGF-1 podporuje dělení buněk. U sermorelinu je vzestup mírný, ale mechanismus je stejný jako u ostatních látek této skupiny.",
+          "en": "Raised IGF-1 is a theoretical risk because IGF-1 promotes cell division. With sermorelin the rise is modest, but the mechanism is the same as with other substances in this class."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Mladiství",
+          "en": "Adolescents"
+        },
+        "concern": {
+          "cs": "U dětí s doloženou poruchou růstu byla látka registrovaná, ale šlo o léčbu vedenou lékařem a založenou na diagnóze. Podávání zdravému dospívajícímu je něco jiného a nemá žádné opodstatnění.",
+          "en": "In children with a documented growth disorder the substance was registered, but that was physician-led treatment based on a diagnosis. Giving it to a healthy adolescent is a different matter and has no justification."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Cukrovka",
+          "en": "Diabetes"
+        },
+        "concern": {
+          "cs": "Zvýšený růstový hormon zhoršuje citlivost na inzulin. U sermorelinu jde o mírný a krátký vzestup, ale u špatně kompenzované cukrovky může být znát.",
+          "en": "Raised growth hormone worsens insulin sensitivity. With sermorelin the rise is modest and brief, but it can matter in poorly controlled diabetes."
+        },
+        "severity": "caution"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Žádná data pro tuhle skupinu. Zásah do hormonální osy v těhotenství není namístě.",
+          "en": "No data for this group. Interfering with a hormonal axis in pregnancy is not appropriate."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Kortikosteroidy",
+        "description": {
+          "cs": "Tlumí výdej růstového hormonu a mohou účinek sermorelinu výrazně oslabit nebo zcela zrušit.",
+          "en": "They suppress growth hormone release and can markedly weaken or entirely abolish sermorelin's effect."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Léky na cukrovku",
+        "description": {
+          "cs": "Zvýšení růstového hormonu působí proti inzulinu. U léčeného diabetika může být potřeba častější kontrola glykémie.",
+          "en": "Raised growth hormone counteracts insulin. A treated diabetic may need more frequent glucose checks."
+        },
+        "severity": "low",
+        "evidenceBasis": "theoretical"
+      },
+      {
+        "with": "Hormony štítné žlázy",
+        "description": {
+          "cs": "Nedostatečná funkce štítné žlázy tlumí odpověď na sermorelin. Pokud podávání nemá očekávaný účinek, stojí za to zkontrolovat právě štítnou žlázu.",
+          "en": "Inadequate thyroid function blunts the response to sermorelin. If dosing does not have the expected effect, the thyroid is worth checking."
+        },
+        "severity": "low",
+        "evidenceBasis": "documented"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Otoky, které neustupují",
+        "en": "Swelling that does not subside"
+      },
+      {
+        "cs": "Trvalé brnění nebo slabost v rukou",
+        "en": "Persistent tingling or weakness in the hands"
+      },
+      {
+        "cs": "Výrazná žízeň a časté močení",
+        "en": "Marked thirst and frequent urination"
+      },
+      {
+        "cs": "Bolest hlavy se zhoršujícím se viděním",
+        "en": "Headache with deteriorating vision"
+      },
+      {
+        "cs": "Zhoršující se reakce v místě vpichu",
+        "en": "A worsening injection site reaction"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "IGF-1 před zahájením a po několika týdnech, protože u sermorelinu má měření i diagnostickou hodnotu",
+        "en": "IGF-1 before starting and after a few weeks, since with sermorelin the measurement also has diagnostic value"
+      },
+      {
+        "cs": "Hladina cukru nalačno",
+        "en": "Fasting blood sugar"
+      },
+      {
+        "cs": "Funkce štítné žlázy, pokud podávání nemá očekávaný účinek",
+        "en": "Thyroid function, if dosing does not have the expected effect"
+      },
+      {
+        "cs": "Otoky a stav místa vpichu",
+        "en": "Swelling and the condition of the injection site"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "ipamorelin",
+      "relationship": "community_practice",
+      "rationale": {
+        "cs": "Nejrozšířenější dvojice po CJC-1295 s ipamorelinem a fyziologicky nejlogičtější kombinace v celé skupině. Každá látka mačká jinou páku, obě působí krátce a obě zachovávají nárazovost výdeje.\n\nProti dvojici s CJC-1295 má tahle kombinace jednu přednost: nemíchá krátký náraz s trvale zvýšeným pozadím, ale dva krátké nárazy, které se potkají. To je bližší tomu, jak osa funguje sama.\n\nCo ale platí i tady: humánní studie téhle dvojice neexistuje a nikdo neměřil, jestli vyšší vrchol růstového hormonu znamená jakýkoli praktický rozdíl.\n\nHotové směsi obou látek se běžně prodávají, což je věc obchodu, ne dokladu.",
+        "en": "The most widespread pairing after CJC-1295 with ipamorelin, and physiologically the most logical combination in the whole class. Each substance presses a different lever, both act briefly and both preserve pulsatile release.\n\nAgainst the CJC-1295 pairing this combination has one merit: it does not mix a short burst with a permanently raised background but two short bursts that coincide. That is closer to how the axis works on its own.\n\nWhat holds here too: no human study of this pair exists, and nobody has measured whether a higher growth hormone peak makes any practical difference.\n\nReady-made blends of the two are commonly sold, which is a matter of commerce, not of evidence."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Vyšší IGF-1, než jakého dosáhne kterákoli látka sama",
+          "en": "Higher IGF-1 than either substance achieves alone"
+        },
+        {
+          "cs": "Výraznější zadržování vody a otoky",
+          "en": "More pronounced water retention and swelling"
+        },
+        {
+          "cs": "U hotových směsí nelze určit, která složka za případnou potíž může",
+          "en": "With ready-made blends it is impossible to tell which component is responsible for any problem"
+        }
+      ]
+    },
+    {
+      "partnerId": "cjc-1295-dac",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Obě látky jsou analogy GHRH a sedají na tentýž receptor. Nejde o dvě páky, ale o dvě ruce na jedné.\n\nNavíc CJC-1295 s DAC působí týden, zatímco sermorelin čtvrt hodiny. Přidat krátký náraz k trvale zvýšenému pozadí je změna, kterou by nikdo nepoznal.",
+        "en": "Both substances are GHRH analogs binding the same receptor. These are not two levers but two hands on one.\n\nMoreover CJC-1295 with DAC acts for a week while sermorelin acts for a quarter of an hour. Adding a short burst to a permanently raised background is a change nobody would notice."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Zdvojená stimulace téhož receptoru bez přidaného mechanismu",
+          "en": "Doubled stimulation of the same receptor with no added mechanism"
+        },
+        {
+          "cs": "Zdvojené náklady bez doloženého přínosu",
+          "en": "Doubled cost with no documented benefit"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "research_chemical",
+    "detail": {
+      "cs": "Byl registrovaným lékem v USA, ale registrace zanikla po stažení z trhu a nikdo ji neobnovil. Dnes není schváleným léčivem nikde.\n\nAmerická léková agentura navíc látku zařadila mezi ty, které se nesmí použít k individuální přípravě léku v lékárně, čímž se uzavřela i cesta přes kliniky hormonální terapie.",
+      "en": "It was a registered medicine in the US, but the registration lapsed after market withdrawal and nobody revived it. Today it is an approved medicine nowhere.\n\nThe US drug agency also placed the substance among those that may not be used for pharmacy compounding, closing the route through hormone-therapy clinics as well."
+    },
+    "wadaProhibited": true,
+    "wadaCategory": "S2 — peptidové hormony, růstové faktory a příbuzné látky (uvolňující faktory růstového hormonu)",
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii nebyl registrovaný a k humánnímu použití se prodávat nesmí.\n\nPro sportovce pod dopingovou kontrolou platí zákaz stále, tedy i mimo soutěž.",
+      "en": "It was not registered in Czechia or the European Union and may not be sold for human use.\n\nFor athletes under anti-doping testing the ban applies at all times, including out of competition."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 324,
+    "glyph": "gh_axis"
+  },
+  "sources": [
+    {
+      "title": "Přehled publikací k sermorelinu na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=sermorelin",
+      "type": "pubmed"
+    },
+    {
+      "title": "Geref (sermorelin acetate) — informace o přípravku, FDA",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+      "type": "regulatory"
+    },
+    {
+      "title": "FDA — látky vyloučené z magistraliter přípravy (kategorie 2)",
+      "url": "https://www.fda.gov/drugs/human-drug-compounding/bulk-drug-substances-nominated-use-compounding-under-section-503a-federal-food-drug-and-cosmetic-act",
+      "type": "regulatory"
+    },
+    {
+      "title": "WADA — seznam zakázaných látek",
+      "url": "https://www.wada-ama.org/en/prohibited-list",
+      "type": "regulatory"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

@@ -1,0 +1,546 @@
+{
+  "id": "peg-mgf",
+  "name": "PEG-MGF",
+  "aliases": [
+    "mechano growth factor",
+    "MGF",
+    "IGF-1Ec",
+    "pegylovaný MGF"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "growth_factor",
+  "classNote": {
+    "cs": "Peptid o 24 aminokyselinách, který v těle vzniká ve svalu po mechanické zátěži. Je to koncová část zvláštní verze IGF-1, kterou sval vytvoří, když je poškozený nebo namáhaný.\n\nPísmena PEG na začátku názvu znamenají polyetylenglykol, tedy chemický řetězec navázaný na molekulu. Sám o sobě nic nedělá; jeho úkolem je zabránit rychlému rozkladu peptidu, který by jinak v krvi vydržel jen minuty. Uvedená sekvence patří peptidové části, navázaný řetězec v ní zachycen není.",
+    "en": "A 24-amino-acid peptide produced in muscle after mechanical load. It is the terminal part of a special version of IGF-1 that muscle makes when damaged or strained.\n\nThe letters PEG at the start of the name stand for polyethylene glycol, a chemical chain attached to the molecule. It does nothing itself; its job is to prevent the rapid breakdown of a peptide that would otherwise last only minutes in the blood. The sequence given belongs to the peptide part; the attached chain is not represented in it."
+  },
+  "sequence": "YQPPSTNKNTKSQRRKGSTFEEHK",
+  "aminoAcidCount": 24,
+  "molecularWeight": 2867,
+  "categories": [
+    "muscle",
+    "gh_axis"
+  ],
+  "primaryCategory": "muscle",
+  "history": {
+    "discoveredYear": 1996,
+    "discoveredBy": "Geoffrey Goldspink a kolegové",
+    "originalPurpose": {
+      "cs": "Objeven při zkoumání otázky, jak sval pozná, že byl namáhán, a co ho vede k růstu. Ukázalo se, že po zátěži se ve svalu objevuje zvláštní verze IGF-1, která se od té jaterní liší koncem molekuly.\n\nBádání mířilo k léčbě svalových onemocnění a úbytku svalu ve stáří, ne ke kulturistice.",
+      "en": "Discovered while investigating how muscle senses it has been strained and what prompts it to grow. It turned out that after exertion a special version of IGF-1 appears in muscle, differing from the liver form at the end of the molecule.\n\nThe research aimed at treating muscle diseases and age-related muscle loss, not at bodybuilding."
+    },
+    "milestones": [
+      {
+        "year": 1996,
+        "event": {
+          "cs": "Popsána zvláštní verze IGF-1 vznikající ve svalu po zátěži. Dostala název podle toho, co ji spouští: mechanický růstový faktor.",
+          "en": "A special version of IGF-1 arising in muscle after exertion was described. It was named after what triggers it: mechano growth factor."
+        }
+      },
+      {
+        "year": 2002,
+        "event": {
+          "cs": "Pokusy na hlodavcích, při kterých se do svalu vpravil gen pro tenhle faktor, vedly k výraznému zvětšení svalu. Byl to působivý výsledek, ale šlo o genovou terapii, ne o injekci peptidu.",
+          "en": "Experiments in rodents delivering the gene for this factor into muscle produced marked muscle enlargement. It was a striking result, but it was gene therapy, not a peptide injection."
+        }
+      },
+      {
+        "year": 2007,
+        "event": {
+          "cs": "Objevuje se na šedém trhu jako peptid k injekci. Prodejní argument stojí na zvířecích pokusech s genovou terapií, které se podávání peptidu netýkaly.",
+          "en": "It appears on the grey market as an injectable peptide. The sales pitch rests on animal gene therapy experiments that had nothing to do with injecting a peptide."
+        }
+      },
+      {
+        "year": 2010,
+        "event": {
+          "cs": "Zařazen na seznam zakázaných dopingových látek spolu s ostatními růstovými faktory.",
+          "en": "Placed on the prohibited doping list along with other growth factors."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Klinický vývoj nikdy nezačal a neprobíhá. Akademický výzkum pokračuje na úrovni buněčné biologie a zvířecích modelů.\n\nNa šedém trhu se prodává ve dvou verzích: jako čistý MGF a jako PEG-MGF. Rozdíl mezi nimi je v délce působení a je to jediná věc, kterou o nich lze říct s jistotou.",
+      "en": "Clinical development never began and is not under way. Academic research continues at the level of cell biology and animal models.\n\nOn the grey market it is sold in two versions: as plain MGF and as PEG-MGF. The difference between them is duration of action, and it is the only thing that can be said about them with certainty."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeSource": "estimated",
+    "halfLifeRange": "čistý MGF řádově minuty; u pegylované verze se odhadují hodiny až dny",
+    "halfLifeSourceCitation": "Odhad z obecného chování pegylovaných peptidů; humánní studie neexistuje",
+    "halfLifeNote": {
+      "cs": "Pro žádnou z obou verzí neexistuje farmakokinetická studie u lidí.\n\nO čistém MGF se ví, že v krvi vydrží jen minuty, protože je to krátký peptid bez ochrany. Právě proto vznikla pegylovaná verze: navázaný řetězec molekulu zvětší a schová před ledvinami i před rozkladem.\n\nTady je ale úvaha, která se v nabídkách nikdy neobjeví. V těle vzniká MGF ve svalu, v místě poškození, a působí tam krátce. Krátkost jeho působení není nedostatek, který by bylo dobré napravit; je to součást signálu. Sval dostane zprávu, že byl namáhán, a ta zpráva má skončit.\n\nPegylovaná verze tenhle signál protahuje na dny. Že by to bylo lepší, se předpokládá, ale nikdy nezkoumalo.",
+      "en": "For neither version does a human pharmacokinetic study exist.\n\nPlain MGF is known to last only minutes in the blood, being a short unprotected peptide. The pegylated version was created precisely for that: the attached chain enlarges the molecule and hides it from the kidneys and from breakdown.\n\nBut here is a consideration that never appears in listings. In the body MGF arises in muscle, at the site of damage, and acts there briefly. The brevity of its action is not a flaw worth correcting; it is part of the signal. The muscle receives a message that it was strained, and that message is meant to end.\n\nThe pegylated version stretches that signal to days. That this is better is assumed but was never studied."
+    },
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje. Peptid se v trávicím traktu rozloží.",
+      "en": "It does not work by mouth. The peptide is broken down in the digestive tract."
+    },
+    "metabolism": {
+      "cs": "Peptidová část se štěpí peptidázami. Osud navázaného polyetylenglykolu je jiná otázka: velké molekuly tohohle typu se z těla odbourávají pomalu a u opakovaného podávání se mohou hromadit.",
+      "en": "The peptide part is cleaved by peptidases. The fate of the attached polyethylene glycol is a separate question: large molecules of this kind clear slowly and can accumulate with repeated administration."
+    }
+  },
+  "evidence": {
+    "grade": "E",
+    "summary": {
+      "cs": "U PEG-MGF je potřeba oddělit tři věci, protože prodejní argumenty je slévají dohromady.\n\nZa prvé, biologie: že sval po zátěži vytváří zvláštní verzi IGF-1 a že tahle molekula souvisí s růstem svalu, je doloženo, včetně měření ve svalových vzorcích u lidí po cvičení. To je solidní.\n\nZa druhé, zvířecí pokusy: vpravení genu pro MGF do svalu hlodavce vedlo k výraznému zvětšení svalu. I to je doloženo a je to působivé.\n\nZa třetí, injekce peptidu: neexistuje jediná studie. U lidí ani u zvířat. Genová terapie a injekce hotového peptidu jsou dvě různé věci, stejně jako u follistatinu.\n\nA k tomu jedna otázka, na kterou nikdo nezná odpověď: MGF se v těle váže na receptor, který dosud nebyl identifikován. Není to tedy tak, že by látka působila přes receptor pro IGF-1, ale jinak, a jak přesně, se neví.\n\nHodnocení „E\" tedy neříká, že mechanický růstový faktor neexistuje nebo nemá význam. Říká, že pro látku prodávanou pod tímhle názvem k injekčnímu podání nejsou žádná data.",
+      "en": "With PEG-MGF three things must be separated, because the sales arguments merge them.\n\nFirst, the biology: that muscle makes a special version of IGF-1 after exertion and that this molecule relates to muscle growth is documented, including measurements in human muscle samples after exercise. That is solid.\n\nSecond, animal experiments: delivering the MGF gene into rodent muscle produced marked muscle enlargement. That too is documented and impressive.\n\nThird, injecting the peptide: not a single study exists. Not in humans, not in animals. Gene therapy and injecting a finished peptide are two different things, just as with follistatin.\n\nPlus one question nobody can answer: in the body MGF binds a receptor that has never been identified. So it is not that the substance acts through the IGF-1 receptor; it acts differently, and exactly how is unknown.\n\nThe grade \"E\" therefore does not say mechano growth factor does not exist or does not matter. It says that for the substance sold under this name for injection there are no data."
+    },
+    "humanTrialCount": 2,
+    "findings": [
+      {
+        "claim": {
+          "cs": "Ve svalových vzorcích odebraných lidem po silovém cvičení stoupá množství této verze IGF-1.",
+          "en": "In muscle samples taken from people after resistance exercise, the amount of this version of IGF-1 rises."
+        },
+        "species": "human",
+        "studyType": "observational",
+        "outcome": "positive",
+        "citation": "Studie exprese MGF ve svalu po zátěži."
+      },
+      {
+        "claim": {
+          "cs": "Vpravení genu pro MGF do svalu hlodavce vedlo k výraznému zvětšení svalu.",
+          "en": "Delivering the MGF gene into rodent muscle produced marked muscle enlargement."
+        },
+        "species": "rat",
+        "studyType": "animal",
+        "outcome": "positive",
+        "citation": "Pokusy s genovým přenosem MGF u hlodavců, 2002."
+      },
+      {
+        "claim": {
+          "cs": "V buněčných kulturách MGF aktivuje satelitní buňky svalu a podporuje jejich dělení.",
+          "en": "In cell cultures MGF activates muscle satellite cells and promotes their division."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "positive",
+        "citation": "Práce k působení MGF na satelitní buňky."
+      },
+      {
+        "claim": {
+          "cs": "Receptor, přes který MGF působí, nebyl dosud identifikován; nepůsobí přes receptor pro IGF-1.",
+          "en": "The receptor through which MGF acts has not been identified; it does not act through the IGF-1 receptor."
+        },
+        "species": "in_vitro",
+        "studyType": "review",
+        "outcome": "mixed",
+        "citation": "Přehledové práce k mechanismu MGF."
+      },
+      {
+        "claim": {
+          "cs": "Pro injekční podávání MGF ani PEG-MGF u lidí nebyla publikována žádná studie.",
+          "en": "For injected MGF or PEG-MGF in humans, no study has been published."
+        },
+        "species": "human",
+        "studyType": "review",
+        "outcome": "negative",
+        "citation": "Rešerše publikované literatury k MGF."
+      }
+    ],
+    "replicationStatus": "not_replicated"
+  },
+  "risk": {
+    "tier": "R4",
+    "reasons": [
+      {
+        "cs": "Pro injekční podávání neexistují žádná bezpečnostní data, ani u lidí, ani u zvířat.",
+        "en": "For injected administration there are no safety data, in humans or animals."
+      },
+      {
+        "cs": "Látka je odvozená od IGF-1, tedy od nejsilnějšího růstového signálu v těle. Obavy spojené s podporou dělení buněk se přenášejí i sem, přestože mechanismus není totožný.",
+        "en": "The substance derives from IGF-1, the body's strongest growth signal. The concerns about promoting cell division carry over here, although the mechanism is not identical."
+      },
+      {
+        "cs": "Receptor, přes který látka působí, není znám. To znamená, že nelze předvídat, kde všude v těle působí a co tam způsobí.",
+        "en": "The receptor through which it acts is unknown. That means it is impossible to predict where in the body it acts and what it does there."
+      },
+      {
+        "cs": "Navázaný polyetylenglykol není neutrální přídavek. Opakované podávání pegylovaných látek vede u části lidí k tvorbě protilátek proti tomuhle řetězci a u velkých molekul se popisuje jeho hromadění v tkáních.",
+        "en": "The attached polyethylene glycol is not a neutral addition. Repeated administration of pegylated substances leads in some people to antibodies against that chain, and with large molecules its accumulation in tissues is described."
+      },
+      {
+        "cs": "Prodloužení působení z minut na dny mění povahu signálu, který má být krátký. Co to pro sval znamená, nikdo nezkoumal.",
+        "en": "Extending action from minutes to days changes the nature of a signal meant to be brief. What that means for muscle has not been studied."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Žádné závažné příhody u lidí nejsou zaznamenány, protože podávání u lidí nikdo nesleduje.",
+        "en": "No serious events in humans are recorded, because nobody monitors human use."
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Podpora dělení buněk je hlavní obava, stejně jako u ostatních růstových faktorů. U MGF je navíc zesílená tím, že se neví, na které buňky látka působí.",
+        "en": "Promoting cell division is the main concern, as with other growth factors. With MGF it is compounded by not knowing which cells the substance acts on."
+      },
+      {
+        "cs": "Tvorba protilátek proti navázanému polyetylenglykolu je u pegylovaných látek popsaná. Kromě toho, že může účinek zrušit, je otázkou, co takové protilátky znamenají pro člověka, který někdy v budoucnu dostane pegylovaný lék.",
+        "en": "Antibody formation against the attached polyethylene glycol is described for pegylated substances. Besides potentially abolishing the effect, there is the question of what such antibodies mean for someone who receives a pegylated medicine at some point in the future."
+      },
+      {
+        "cs": "Rychlý přírůstek svalové hmoty bez odpovídajícího přizpůsobení šlach a kloubů zvyšuje riziko jejich poranění.",
+        "en": "Rapid muscle gain without matching adaptation of tendons and joints raises the risk of injuring them."
+      },
+      {
+        "cs": "Prodávaný produkt může obsahovat jiný poměr peptidu a navázaného řetězce, než uvádí štítek, případně nepegylovaný peptid. Rozdíl v době působení je přitom řádový.",
+        "en": "The product sold may contain a different ratio of peptide to attached chain than the label states, or unpegylated peptide. Yet the difference in duration of action is an order of magnitude."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Když sval dostane zátěž, kterou nezná, musí si o tom dát vědět. Jedním ze způsobů je, že si vyrobí zvláštní verzi IGF-1, u které je konec molekuly jiný než u té, kterou tvoří játra. Té zvláštní verzi se říká mechanický růstový faktor.\n\nJejí úloha je spustit satelitní buňky, tedy zásobní buňky ležící při svalovém vlákně. Ty se začnou dělit a jejich jádra se zapojí do vlákna, čímž sval získá schopnost růst dál. Je to jeden z dějů, kterými trénink zvětšuje sval.\n\nA teď to podstatné, co odlišuje MGF od IGF-1. Nepůsobí přes receptor pro IGF-1. Váže se někam jinam, na receptor, který dosud nikdo neidentifikoval, přestože se o to pokoušel.\n\nZ toho plyne důsledek, který se v tomhle katalogu jinde neobjevuje. U ostatních látek se rizika odvozují od toho, kde působí. Tady to nejde: neví se, na které buňky se váže, a tedy ani co v nich spustí. To není nedostatek dat o bezpečnosti, je to nemožnost je vůbec odhadnout.\n\nA k tomu se přidává změna, kterou vnesla pegylace. V těle je tenhle signál krátký a místní. Pegylovaná verze z něj dělá signál dlouhý a celkový.",
+    "en": "When muscle meets a load it does not know, it must signal the fact. One way is to make a special version of IGF-1 whose end differs from the one the liver makes. That special version is called mechano growth factor.\n\nIts job is to activate satellite cells, the reserve cells lying alongside a muscle fibre. They begin dividing and their nuclei join the fibre, giving the muscle the capacity to grow further. It is one of the processes by which training enlarges muscle.\n\nAnd now what distinguishes MGF from IGF-1. It does not act through the IGF-1 receptor. It binds somewhere else, to a receptor nobody has yet identified, despite trying.\n\nA consequence follows that appears nowhere else in this catalogue. For other substances, risks are inferred from where they act. Here that is impossible: it is unknown which cells it binds and therefore what it sets off in them. That is not a shortage of safety data; it is an inability even to estimate it.\n\nAdded to this is the change pegylation introduces. In the body this signal is brief and local. The pegylated version makes it long and systemic."
+  },
+  "mechanismSimple": {
+    "cs": "Je to signál, kterým sval po zátěži přivolává zásobní buňky, aby mohl růst. V těle vzniká v místě poškození a působí krátce. Prodávaná verze má navázaný řetězec, který působení protáhne z minut na dny, což je opak toho, jak signál funguje přirozeně. Receptor, přes který působí, nikdo dosud nenašel.",
+    "en": "It is the signal by which muscle, after exertion, calls in reserve cells so it can grow. In the body it arises at the site of damage and acts briefly. The version sold has an attached chain that stretches the action from minutes to days, the opposite of how the signal works naturally. The receptor it acts through has never been found."
+  },
+  "claimedUses": [
+    {
+      "cs": "Přírůstek svalové hmoty",
+      "en": "Muscle mass gain"
+    },
+    {
+      "cs": "Zvýšení počtu svalových jader, ne jen objemu vlákna",
+      "en": "Increasing the number of muscle nuclei, not just fibre size"
+    },
+    {
+      "cs": "Rychlejší zotavení po tréninku",
+      "en": "Faster recovery after training"
+    },
+    {
+      "cs": "Hojení poraněného svalu",
+      "en": "Healing of injured muscle"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Zvýšení množství této verze IGF-1 ve svalu po zátěži",
+      "en": "Increased amount of this IGF-1 version in muscle after exertion"
+    },
+    {
+      "cs": "Aktivace satelitních buněk v buněčných kulturách",
+      "en": "Activation of satellite cells in cell cultures"
+    },
+    {
+      "cs": "Zvětšení svalu u hlodavců po vpravení genu do svalu",
+      "en": "Muscle enlargement in rodents after gene delivery into muscle"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Vpichuje se přímo do svalu, který má růst, takže působí místně.",
+        "en": "It's injected into the muscle that should grow, so it acts locally."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "U čistého MGF by tahle úvaha měla aspoň částečné opodstatnění, protože peptid v krvi rychle mizí a nějakou dobu by v místě podání zůstal.\n\nU pegylované verze ale platí opak, a je to zvláštní paradox. Řetězec, který je k molekule navázaný, byl přidán právě proto, aby látka v těle vydržela déle a rozšířila se. Kupovat verzi navrženou pro dlouhé celkové působení a pak ji vpichovat do konkrétního svalu s očekáváním místního účinku je vnitřně rozporné.\n\nA k tomu obecnější poznámka: cílený růst jedné svalové partie po místním podání není doložen u žádné látky v tomhle katalogu. U MGF navíc není znám receptor, takže se nedá říct ani to, na které buňky by v místě vpichu měla látka působit.",
+        "en": "For plain MGF this reasoning would have at least partial justification, since the peptide clears the blood quickly and would remain at the injection site for a while.\n\nWith the pegylated version the opposite holds, and it is a curious paradox. The chain attached to the molecule was added precisely so that the substance would last longer in the body and distribute. Buying a version designed for long systemic action and then injecting it into a particular muscle expecting a local effect is internally contradictory.\n\nPlus a more general note: targeted growth of one muscle group after local injection is documented for no substance in this catalogue. With MGF the receptor is also unknown, so it cannot even be said which cells at the injection site the substance would act on."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Přidává do svalu nová jádra, což je něco, co trénink sám nedokáže.",
+        "en": "It adds new nuclei to muscle, something training alone cannot do."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Druhá půlka tvrzení je prostě nepravdivá. Přidávání jader do svalového vlákna je právě to, co trénink dělá, a satelitní buňky jsou k tomu určené. MGF je jeden ze signálů, kterými trénink tenhle děj spouští.\n\nOtázka tedy nezní, jestli se dají do svalu přidat jádra, ale jestli podání peptidu zvenčí přidá víc jader, než by přidal trénink sám. Na to neexistuje žádná studie.\n\nPokusy, na které se prodejci odvolávají, přitom nespočívaly v podání peptidu. Do svalu se vpravil gen, který peptid vyráběl trvale a na místě, což je něco jiného než injekce.",
+        "en": "The second half of the claim is simply untrue. Adding nuclei to a muscle fibre is exactly what training does, and satellite cells exist for it. MGF is one of the signals by which training triggers that process.\n\nThe question is therefore not whether nuclei can be added to muscle, but whether giving the peptide from outside adds more nuclei than training alone would. There is no study on that.\n\nAnd the experiments sellers cite did not involve giving a peptide. A gene was delivered into muscle that produced the peptide continuously and on site, which is a different thing from an injection."
+      }
+    },
+    {
+      "claim": {
+        "cs": "PEG je jen obal, který se v těle rozpustí, takže na něm nezáleží.",
+        "en": "The PEG is just a coating that dissolves in the body, so it doesn't matter."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Polyetylenglykol není obal a v těle se nerozpouští v tom smyslu, jak se to obvykle myslí. Je to chemický řetězec pevně navázaný na molekulu a v těle se odbourává pomalu.\n\nU léků se pegylace používá běžně a je to zavedený postup, ale není bez následků. U části lidí vznikají po opakovaném podávání protilátky proti tomuhle řetězci, které mohou účinek zrušit. A u velkých molekul se popisuje jeho hromadění v tkáních, včetně ledvin.\n\nU registrovaných pegylovaných léků se tyhle věci sledují a jsou v dokumentaci popsané. U prášku ze šedého trhu nikdo nesleduje ani to, jestli je pegylovaný vůbec.",
+        "en": "Polyethylene glycol is not a coating and does not dissolve in the body in the sense usually meant. It is a chemical chain firmly attached to the molecule and it clears from the body slowly.\n\nPegylation is routine in medicines and is an established technique, but not without consequences. In some people, repeated administration produces antibodies against that chain which can abolish the effect. And with large molecules its accumulation in tissues, kidneys included, is described.\n\nWith registered pegylated medicines these things are monitored and documented. With grey-market powder nobody monitors even whether it is pegylated at all."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "community_practice",
+    "route": [
+      "subcutaneous",
+      "intramuscular"
+    ],
+    "unit": "mcg",
+    "startingDose": "komunitní praxe uvádí 200 mcg u pegylované verze",
+    "maintenanceDose": "200 až 400 mcg dvakrát týdně u pegylované verze; u čistého MGF se uvádí denní podávání",
+    "maxReported": "500 mcg na jedno podání",
+    "frequency": "u pegylované verze dvakrát týdně, u čistého MGF denně",
+    "timing": {
+      "cs": "Komunitní praxe volí podání po tréninku, s odůvodněním, že se tím napodobí přirozený vzestup po zátěži. Úvaha je pochopitelná, ale u pegylované verze, která působí několik dní, ztrácí smysl.",
+      "en": "Community practice favours post-training dosing, arguing it mimics the natural rise after exertion. The reasoning is understandable but loses its point with a pegylated version acting for several days."
+    },
+    "notes": {
+      "cs": "Žádné z uvedených čísel nepochází ze studie, protože studie s injekčním podáváním neexistuje.\n\nRozdíl v četnosti mezi oběma verzemi ale stojí za pozornost, protože je to jediná věc, která u téhle látky vychází z něčeho reálného. Čistý MGF působí minuty, pegylovaný dny, takže se podává řidčeji. Kdo si koupí vialku označenou jako PEG-MGF a dostane nepegylovaný peptid, podává si při dvakrát týdenním schématu prakticky nic.\n\nPřepočet: vialka 2 mg naředěná 2 ml bakteriostatické vody dá 1 mg/ml, tedy 10 mcg na jeden dílek inzulinové stříkačky U-100. Dávka 200 mcg je pak 20 dílků.\n\nA poznámka, která je u téhle látky užitečnější než dávkování: signál, který má MGF v těle nést, spouští trénink. Kdo tréninkovou zátěž nemá, nemá co posilovat, a kdo ji má, spouští si tenhle signál sám.",
+      "en": "None of the figures above comes from a study, because no study of injected administration exists.\n\nThe difference in frequency between the two versions is worth noting, though, because it is the only thing about this substance that follows from something real. Plain MGF acts for minutes, pegylated for days, hence the less frequent dosing. Someone who buys a vial labelled PEG-MGF and gets unpegylated peptide is, on a twice-weekly schedule, injecting practically nothing.\n\nConversion: a 2 mg vial reconstituted with 2 ml of bacteriostatic water gives 1 mg/ml, i.e. 10 mcg per mark on a U-100 insulin syringe. A 200 mcg dose is then 20 marks.\n\nAnd a note more useful here than dosing: the signal MGF is meant to carry in the body is triggered by training. Someone without training load has nothing to reinforce, and someone with it is triggering that signal themselves."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "komunitní praxe uvádí čtyři až šest týdnů",
+    "washout": "několik týdnů mezi kúrami",
+    "notes": {
+      "cs": "Schémata kúr pocházejí z komunitní praxe a nemají oporu v datech.\n\nU pegylované verze má pauza jeden důvod, který se obvykle neuvádí: navázaný řetězec se z těla odbourává pomalu a při opakovaném podávání se může hromadit. Pauzy tedy neřeší receptor, ale to, co zůstává v těle po peptidu.",
+      "en": "Course schemes come from community practice and have no basis in data.\n\nWith the pegylated version a break has one reason usually left unmentioned: the attached chain clears slowly and can accumulate with repeated administration. Breaks therefore address not a receptor but what remains in the body after the peptide."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      2,
+      5
+    ],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce, chráněný před světlem.",
+      "en": "Powder in the refrigerator, protected from light."
+    },
+    "storageReconstituted": {
+      "cs": "Naředěný roztok v chladničce, chráněný před světlem. Údaje o stabilitě publikované nejsou.",
+      "en": "The reconstituted solution refrigerated, protected from light. No stability data are published."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Postup je obvyklý: voda po stěně vialky, převalovat mezi prsty, netřepat.\n\nU téhle látky je ale jedna okolnost, která ji odlišuje od ostatních. Prodávají se dvě verze pod velmi podobnými názvy a liší se dobou působení řádově. Rozdíl mezi MGF a PEG-MGF nelze poznat pohledem, čichem ani chováním roztoku.\n\nTo znamená, že ani pečlivá práce nezajistí, že se podává to, co si člověk myslí. A protože se schéma podávání u obou verzí liší, může se stát, že se podává buď příliš málo, nebo se hromadí něco, co se hromadit nemělo.\n\nPegylace navíc není jednoduchý proces a její kvalita ovlivňuje, jak se molekula chová. Zda a jak byla provedena, se bez laboratoře nezjistí.",
+      "en": "The procedure is the usual one: water down the vial wall, roll between the fingers, do not shake.\n\nOne circumstance sets this substance apart, though. Two versions are sold under very similar names and their durations of action differ by an order of magnitude. The difference between MGF and PEG-MGF cannot be told by sight, smell or how the solution behaves.\n\nThat means even careful work will not ensure that what is given is what one thinks. And since the dosing schemes differ between the versions, one may end up either giving far too little or accumulating something that was not meant to accumulate.\n\nPegylation is also not a simple process and its quality affects how the molecule behaves. Whether and how it was done cannot be established without a laboratory."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [],
+    "uncommon": [],
+    "serious": [],
+    "frequencyDataSource": "none",
+    "onsetTiming": {
+      "cs": "Anekdotické zprávy zmiňují bolestivou reakci v místě vpichu a pocit napětí ve svalu. Nic z toho není ověřeno.",
+      "en": "Anecdotal reports mention a painful injection site reaction and a feeling of tightness in the muscle. None of this is verified."
+    },
+    "note": {
+      "cs": "Pro injekční MGF ani PEG-MGF u lidí neexistuje žádný zdroj frekvencí nežádoucích účinků.\n\nPrázdné sloupce neznamenají, že látka nežádoucí účinky nemá.\n\nU téhle látky je navíc situace horší než u ostatních. Jinde se dá aspoň odhadnout, na co dávat pozor, protože se ví, kde látka působí. U MGF receptor znám není, takže chybí i vodítko, které by napovědělo, čeho si všímat.\n\nA k tomu se přidává druhá neznámá: navázaný polyetylenglykol. U registrovaných pegylovaných léků se jeho osud sleduje; tady o něm nikdo neví nic, včetně toho, jestli tam vůbec je.",
+      "en": "For injected MGF or PEG-MGF in humans there is no source of adverse effect frequencies.\n\nThe empty columns do not mean the substance has no adverse effects.\n\nWith this substance the situation is worse than with others. Elsewhere one can at least estimate what to watch for, because it is known where the substance acts. With MGF the receptor is unknown, so even that guide is missing.\n\nAnd a second unknown is added: the attached polyethylene glycol. With registered pegylated medicines its fate is monitored; here nobody knows anything about it, including whether it is there at all."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Nádorové onemocnění, aktivní i v anamnéze",
+        "en": "Cancer, active or in the past"
+      },
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Nedospělý věk",
+        "en": "Minors"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Nádor v rodinné anamnéze",
+        "en": "Family history of cancer"
+      },
+      {
+        "cs": "Onemocnění ledvin",
+        "en": "Kidney disease"
+      },
+      {
+        "cs": "Onemocnění šlach a kloubů",
+        "en": "Tendon and joint disorders"
+      },
+      {
+        "cs": "Sportovní zátěž pod dopingovou kontrolou",
+        "en": "Competitive sport under anti-doping testing"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Kdokoli s nádorem v anamnéze nebo v rodině",
+          "en": "Anyone with a personal or family history of cancer"
+        },
+        "concern": {
+          "cs": "Látka je odvozená od nejsilnějšího růstového signálu v těle a podporuje dělení buněk. Že působí přes neznámý receptor, obavu nezmenšuje, ale zvětšuje: není známo, na které buňky působí.",
+          "en": "The substance derives from the body's strongest growth signal and promotes cell division. That it acts through an unknown receptor does not lessen the concern but enlarges it: which cells it acts on is unknown."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé s onemocněním ledvin",
+          "en": "People with kidney disease"
+        },
+        "concern": {
+          "cs": "Navázaný polyetylenglykol se vylučuje ledvinami a u velkých molekul se popisuje jeho hromadění v ledvinné tkáni. Při porušené funkci ledvin je to konkrétní riziko.",
+          "en": "The attached polyethylene glycol is excreted by the kidneys and, with large molecules, its accumulation in kidney tissue is described. With impaired kidney function that is a concrete risk."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Mladiství",
+          "en": "Adolescents"
+        },
+        "concern": {
+          "cs": "Podávání růstového faktoru tělu, které samo roste, je zásah bez jakéhokoli podkladu a s nepředvídatelnými následky.",
+          "en": "Giving a growth factor to a body that is already growing is an intervention with no basis whatsoever and unpredictable consequences."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Žádná data a zásah do růstových signálů v době vývoje plodu.",
+          "en": "No data, and it interferes with growth signalling during fetal development."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "IGF-1 LR3 a růstový hormon",
+        "description": {
+          "cs": "Sčítá se růstový signál z několika stran. Kombinace je v komunitní praxi běžná a je to spojení nejrizikovějších látek v tomhle katalogu.",
+          "en": "Growth signalling adds up from several directions. The combination is common in community practice and joins the riskiest substances in this catalogue."
+        },
+        "severity": "high",
+        "evidenceBasis": "theoretical"
+      },
+      {
+        "with": "Pegylované léky",
+        "description": {
+          "cs": "Protilátky vzniklé proti navázanému řetězci mohou ovlivnit účinek pegylovaných léků podaných později. Je to teoretická obava, ale u registrovaných pegylovaných léků se sleduje.",
+          "en": "Antibodies raised against the attached chain can affect the efficacy of pegylated medicines given later. It is a theoretical concern, but one monitored with registered pegylated medicines."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Jakákoli nová bulka nebo rychle rostoucí útvar",
+        "en": "Any new lump or rapidly growing mass"
+      },
+      {
+        "cs": "Bolest šlachy nebo kloubu při zátěži",
+        "en": "Tendon or joint pain under load"
+      },
+      {
+        "cs": "Vyrážka, horečka nebo otok po podání",
+        "en": "Rash, fever or swelling after dosing"
+      },
+      {
+        "cs": "Otoky nebo výrazně snížené močení",
+        "en": "Swelling or markedly reduced urination"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Objektivní síla a výkonnost, ne obvod svalu",
+        "en": "Objective strength and performance rather than muscle circumference"
+      },
+      {
+        "cs": "Ledvinné funkce při opakovaném podávání pegylované verze",
+        "en": "Kidney function with repeated dosing of the pegylated version"
+      },
+      {
+        "cs": "Stav šlach a kloubů při zvyšování zátěže",
+        "en": "The condition of tendons and joints when increasing load"
+      },
+      {
+        "cs": "Preventivní onkologické prohlídky odpovídající věku",
+        "en": "Age-appropriate cancer screening"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "igf-1-lr3",
+      "relationship": "avoid",
+      "rationale": {
+        "cs": "Obě látky pocházejí z rodiny IGF-1 a obě zesilují růstový signál, jen jinou cestou. Kombinace se v kulturistice objevuje s odůvodněním, že IGF-1 LR3 podporuje růst vlákna a MGF přidává nová jádra.\n\nÚvaha zní logicky, ale sčítá to nejzávažnější riziko z celého katalogu. U IGF-1 je souvislost mezi vysokými hladinami a výskytem nádorů u lidí doložena rozsáhlými pozorováními. U MGF není znám receptor, takže se nedá odhadnout ani to, kde se riziko přičítá.\n\nA k tomu se přidávají rizika IGF-1 LR3, která zůstávají v plné míře, včetně těžké hypoglykemie.",
+        "en": "Both substances come from the IGF-1 family and both amplify growth signalling, by different routes. The combination appears in bodybuilding with the rationale that IGF-1 LR3 supports fibre growth while MGF adds new nuclei.\n\nThe reasoning sounds logical, but it sums the gravest risk in this catalogue. For IGF-1, the association between high levels and cancer incidence in humans is documented by large observational studies. For MGF the receptor is unknown, so it cannot even be estimated where the risk adds up.\n\nAnd the risks of IGF-1 LR3 are added in full, severe hypoglycaemia included."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Sečtený růstový signál ze dvou látek téže rodiny",
+          "en": "Additive growth signalling from two substances of the same family"
+        },
+        {
+          "cs": "Riziko u nepoznaného nádoru, které nelze ani odhadnout, protože u MGF není znám receptor",
+          "en": "A risk with an undetected tumour that cannot even be estimated, because MGF's receptor is unknown"
+        },
+        {
+          "cs": "Riziko těžké hypoglykemie od IGF-1 LR3 zůstává beze změny",
+          "en": "The risk of severe hypoglycaemia from IGF-1 LR3 remains unchanged"
+        },
+        {
+          "cs": "Rychlý přírůstek hmoty bez přizpůsobení šlach a kloubů",
+          "en": "Rapid mass gain without adaptation of tendons and joints"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "not_for_human_use",
+    "detail": {
+      "cs": "Není a nikdy nebyl léčivem. Klinický vývoj neproběhl a neprobíhá. Prodává se jako reagencie pro laboratorní použití nebo s označením „pouze pro výzkumné účely\".",
+      "en": "It is not and never was a medicine. Clinical development neither happened nor is under way. It is sold as a laboratory reagent or labelled \"for research use only\"."
+    },
+    "wadaProhibited": true,
+    "wadaCategory": "S2 — peptidové hormony, růstové faktory a příbuzné látky (zakázáno stále, v soutěži i mimo ni)",
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaný a k humánnímu použití se prodávat nesmí.\n\nPro sportovce platí zákaz stále, tedy i mimo soutěž. Růstové faktory ovlivňující svalovou tkáň jsou na seznamu uvedeny výslovně.",
+      "en": "It is registered neither in Czechia nor in the European Union and may not be sold for human use.\n\nFor athletes the ban applies at all times, including out of competition. Growth factors affecting muscle tissue are named explicitly on the list."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 337,
+    "glyph": "muscle"
+  },
+  "sources": [
+    {
+      "title": "Přehled publikací k MGF na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=mechano+growth+factor+IGF-1Ec",
+      "type": "pubmed"
+    },
+    {
+      "title": "Mechano growth factor and satellite cell activation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=mechano+growth+factor+satellite+cells",
+      "type": "pubmed"
+    },
+    {
+      "title": "Pegylation and anti-PEG antibodies — clinical relevance",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=anti-PEG+antibodies+pegylated+drugs",
+      "type": "review"
+    },
+    {
+      "title": "WADA — seznam zakázaných látek",
+      "url": "https://www.wada-ama.org/en/prohibited-list",
+      "type": "regulatory"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}
