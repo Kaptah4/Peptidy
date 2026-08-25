@@ -10,8 +10,8 @@
   "isPeptide": false,
   "chemicalClass": "small_molecule",
   "classNote": {
-    "cs": "MK-677 není peptid. Je to malá syntetická molekula vyrobená klasickou chemickou syntézou — neobsahuje aminokyseliny ani peptidové vazby.\n\nV peptidových seznamech se objevuje proto, že působí na stejnou osu jako peptidy typu ipamorelin nebo GHRP a používá se k témuž. Napodobuje účinek ghrelinu, což je peptid, ale sama peptidem není. Rozdíl má praktický dopad: MK-677 je stabilní, dá se polykat a v žaludku se nerozloží, zatímco peptidy z téhle skupiny se musí píchat. Právě proto se prodává v tabletách.",
-    "en": "MK-677 is not a peptide. It is a small synthetic molecule made by ordinary chemical synthesis — it contains no amino acids and no peptide bonds.\n\nIt appears in peptide lists because it acts on the same axis as peptides such as ipamorelin or the GHRPs and is used for the same purpose. It mimics the effect of ghrelin, which is a peptide, but it is not one itself. The difference matters in practice: MK-677 is stable, can be swallowed and is not broken down in the stomach, whereas peptides in this group must be injected. That is exactly why it is sold as tablets."
+    "cs": "MK-677 není peptid. Je to malá syntetická molekula vyrobená klasickou chemickou syntézou, neobsahuje aminokyseliny ani peptidové vazby.\n\nV peptidových seznamech se objevuje proto, že působí na stejnou osu jako peptidy typu ipamorelin nebo GHRP a používá se k témuž. Napodobuje účinek ghrelinu, což je peptid, ale sama peptidem není. Rozdíl má praktický dopad: MK-677 je stabilní, dá se polykat a v žaludku se nerozloží, zatímco peptidy z téhle skupiny se musí píchat. Právě proto se prodává v tabletách.",
+    "en": "MK-677 is not a peptide. It is a small synthetic molecule made by ordinary chemical synthesis, it contains no amino acids and no peptide bonds.\n\nIt appears in peptide lists because it acts on the same axis as peptides such as ipamorelin or the GHRPs and is used for the same purpose. It mimics the effect of ghrelin, which is a peptide, but it is not one itself. The difference matters in practice: MK-677 is stable, can be swallowed and is not broken down in the stomach, whereas peptides in this group must be injected. That is exactly why it is sold as tablets."
   },
   "molecularWeight": 528.66,
   "categories": [
@@ -44,8 +44,8 @@
       {
         "year": 2010,
         "event": {
-          "cs": "Merck vývoj ukončil. Látka nikdy nedosáhla registrace v žádné indikaci — zvýšení hormonálních hladin se nepromítlo do zdravotního přínosu, který by vyvážil rizika.",
-          "en": "Merck ended development. The substance never reached approval in any indication — the rise in hormone levels did not translate into a health benefit that would outweigh the risks."
+          "cs": "Merck vývoj ukončil. Látka nikdy nedosáhla registrace v žádné indikaci, zvýšení hormonálních hladin se nepromítlo do zdravotního přínosu, který by vyvážil rizika.",
+          "en": "Merck ended development. The substance never reached approval in any indication, the rise in hormone levels did not translate into a health benefit that would outweigh the risks."
         }
       }
     ],
@@ -63,8 +63,8 @@
       "en": "A half-life of about a day allows once-daily dosing and is also why levels accumulate with daily use.\n\nUnlike the peptides in the same group, MK-677 is stable in the digestive tract, so it works as a tablet. That is the main practical difference and the main reason for its popularity and it follows from the fact that it is not a peptide."
     },
     "oralBioavailability": {
-      "cs": "Funguje v tabletě, což je u látek z této skupiny výjimka. Právě proto, že to není peptid — trávicí enzymy na ni nemají.",
-      "en": "It works as a tablet, which is an exception in this group. Precisely because it is not a peptide — digestive enzymes have no purchase on it."
+      "cs": "Funguje v tabletě, což je u látek z této skupiny výjimka. Právě proto, že to není peptid, trávicí enzymy na ni nemají.",
+      "en": "It works as a tablet, which is an exception in this group. Precisely because it is not a peptide, digestive enzymes have no purchase on it."
     }
   },
   "evidence": {
@@ -122,7 +122,7 @@
         "en": "Development was terminated after benefit failed to materialise and safety signals appeared."
       },
       {
-        "cs": "Doloženě zhoršuje citlivost na inzulin a zvyšuje hladinu cukru v krvi — to není teoretická obava, ale změřený účinek.",
+        "cs": "Doloženě zhoršuje citlivost na inzulin a zvyšuje hladinu cukru v krvi, to není teoretická obava, ale změřený účinek.",
         "en": "It demonstrably worsens insulin sensitivity and raises blood sugar: that is not a theoretical concern but a measured effect."
       },
       {
@@ -155,8 +155,8 @@
     "developmentHalted": {
       "halted": true,
       "reason": {
-        "cs": "Vývoj byl ukončen, protože zvýšení hladiny růstového hormonu a IGF-1 nevedlo k funkčnímu zlepšení, zatímco nežádoucí účinky, zhoršená glukózová tolerance, otoky a případy srdečního selhání — zůstaly. Poměr přínosu a rizika nevyšel.",
-        "en": "Development ended because raising growth hormone and IGF-1 did not produce functional improvement, while the adverse effects, worsened glucose tolerance, swelling and cases of heart failure — remained. The benefit-risk balance did not work out."
+        "cs": "Vývoj byl ukončen, protože zvýšení hladiny růstového hormonu a IGF-1 nevedlo k funkčnímu zlepšení, zatímco nežádoucí účinky (zhoršená glukózová tolerance, otoky a případy srdečního selhání) zůstaly. Poměr přínosu a rizika nevyšel.",
+        "en": "Development ended because raising growth hormone and IGF-1 did not produce functional improvement, while the adverse effects (worsened glucose tolerance, swelling and cases of heart failure) remained. The benefit-risk balance did not work out."
       },
       "phase": "fáze 3"
     },
@@ -171,13 +171,13 @@
         "en": "It increases appetite, which for some is desirable and for others is exactly the opposite of the problem they wanted to solve."
       },
       {
-        "cs": "Na rozdíl od peptidů ze stejné skupiny se užívá denně a dlouhodobě, protože je to tableta — kumulativní expozice je tak řádově vyšší.",
-        "en": "Unlike peptides in the same group it is taken daily and long-term because it is a tablet — cumulative exposure is therefore far higher."
+        "cs": "Na rozdíl od peptidů ze stejné skupiny se užívá denně a dlouhodobě, protože je to tableta, kumulativní expozice je tak řádově vyšší.",
+        "en": "Unlike peptides in the same group it is taken daily and long-term because it is a tablet, cumulative exposure is therefore far higher."
       }
     ]
   },
   "mechanism": {
-    "cs": "Napodobuje ghrelin, hormon hladu, a aktivuje jeho receptor v podvěsku mozkovém. Tím spouští výdej růstového hormonu. Zároveň ale aktivuje tentýž receptor v centrech řídících chuť k jídlu, takže spolehlivě zvyšuje hlad — to není vedlejší účinek, ale přímý důsledek mechanismu.\n\nNa rozdíl od podání růstového hormonu zvenčí zůstává výdej pod kontrolou zpětné vazby. To je bezpečnostní výhoda, ale znamená také, že dosažitelné hladiny mají strop.",
+    "cs": "Napodobuje ghrelin, hormon hladu, a aktivuje jeho receptor v podvěsku mozkovém. Tím spouští výdej růstového hormonu. Zároveň ale aktivuje tentýž receptor v centrech řídících chuť k jídlu, takže spolehlivě zvyšuje hlad, to není vedlejší účinek, ale přímý důsledek mechanismu.\n\nNa rozdíl od podání růstového hormonu zvenčí zůstává výdej pod kontrolou zpětné vazby. To je bezpečnostní výhoda, ale znamená také, že dosažitelné hladiny mají strop.",
     "en": "It mimics ghrelin, the hunger hormone, and activates its receptor in the pituitary, triggering growth hormone release. But it also activates the same receptor in appetite-control centres, so it reliably increases hunger: that is not a side effect but a direct consequence of the mechanism.\n\nUnlike giving growth hormone from outside, release stays under feedback control. That is a safety advantage, but it also means achievable levels have a ceiling."
   },
   "mechanismSimple": {
@@ -247,8 +247,8 @@
       },
       "verdict": "partially_supported",
       "explanation": {
-        "cs": "Zvýšení hladin je doloženo. Jenže přesně tenhle předpoklad, vyšší hormon znamená lepší výsledek — studie prověřily a nepotvrdily. U pacientů po zlomenině kyčle se hladiny zvedly, funkce se nezlepšila a vývoj se zastavil. Nárůst hmotnosti přitom zčásti tvoří zadržená voda, ne svalová tkáň.",
-        "en": "The rise in levels is documented. But that exact assumption, higher hormone means better outcome — was tested by trials and not confirmed. In patients after hip fracture the levels rose, function did not improve, and development stopped. Part of the weight gain is retained water, not muscle tissue."
+        "cs": "Zvýšení hladin je doloženo. Jenže přesně tenhle předpoklad, že vyšší hormon znamená lepší výsledek, studie prověřily a nepotvrdily. U pacientů po zlomenině kyčle se hladiny zvedly, funkce se nezlepšila a vývoj se zastavil. Nárůst hmotnosti přitom zčásti tvoří zadržená voda, ne svalová tkáň.",
+        "en": "The rise in levels is documented. But that exact assumption, that higher hormone means better outcome, was tested by trials and not confirmed. In patients after hip fracture the levels rose, function did not improve, and development stopped. Part of the weight gain is retained water, not muscle tissue."
       }
     },
     {
@@ -278,8 +278,8 @@
       "en": "In trials it was given in the evening to exploit the natural nocturnal peak of growth hormone release. The strong increase in appetite makes evening dosing a problem for some."
     },
     "notes": {
-      "cs": "Dávky pocházejí z klinických studií, ne z registračního dokumentu — látka registraci nikdy nezískala. Jsou zde uvedeny proto, že jde o skutečně změřená humánní data, ne o komunitní odhad. Neznamená to doporučení: právě při těchto dávkách se objevily zhoršená glukózová tolerance a otoky, a právě proto se vývoj zastavil.",
-      "en": "The doses come from clinical trials, not a registration document — the substance never gained approval. They are given here because they are genuinely measured human data, not a community estimate. That is not a recommendation: it was at these doses that worsened glucose tolerance and swelling appeared, and that is why development stopped."
+      "cs": "Dávky pocházejí z klinických studií, ne z registračního dokumentu, látka registraci nikdy nezískala. Jsou zde uvedeny proto, že jde o skutečně změřená humánní data, ne o komunitní odhad. Neznamená to doporučení: právě při těchto dávkách se objevily zhoršená glukózová tolerance a otoky, a právě proto se vývoj zastavil.",
+      "en": "The doses come from clinical trials, not a registration document, the substance never gained approval. They are given here because they are genuinely measured human data, not a community estimate. That is not a recommendation: it was at these doses that worsened glucose tolerance and swelling appeared, and that is why development stopped."
     }
   },
   "cycling": {
@@ -302,8 +302,8 @@
     },
     "lightSensitive": false,
     "notes": {
-      "cs": "Neředí se — podává se ústy jako tableta nebo roztok. To je zásadní rozdíl oproti peptidům ze stejné skupiny, které se musí píchat. Kalkulačka ředění se na tuto látku nevztahuje.",
-      "en": "Not reconstituted — taken orally as a tablet or solution. That is a fundamental difference from the peptides in the same group, which must be injected. The reconstitution calculator does not apply here."
+      "cs": "Neředí se, podává se ústy jako tableta nebo roztok. To je zásadní rozdíl oproti peptidům ze stejné skupiny, které se musí píchat. Kalkulačka ředění se na tuto látku nevztahuje.",
+      "en": "Not reconstituted, taken orally as a tablet or solution. That is a fundamental difference from the peptides in the same group, which must be injected. The reconstitution calculator does not apply here."
     }
   },
   "sideEffects": {

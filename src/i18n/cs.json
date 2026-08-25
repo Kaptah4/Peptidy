@@ -159,17 +159,17 @@
     "generic": "Pro tuto látku nejsou v této sekci publikována žádná data.",
     "milestones": "K vývoji této látky nejsou dohledatelné doložené milníky.",
     "findings": "Pro tuto látku nejsou publikované žádné konkrétní nálezy, na které by šlo odkázat.",
-    "seriousEvents": "Nejsou publikovány žádné závažné příhody. U látky, kterou nikdo systematicky nesleduje, to ale neznamená, že žádné nenastaly — chybí místo, kam by se hlásily.",
+    "seriousEvents": "Nejsou publikovány žádné závažné příhody. U látky, kterou nikdo systematicky nesleduje, to ale neznamená, že žádné nenastaly, chybí místo, kam by se hlásily.",
     "theoreticalConcerns": "K této látce nejsou v literatuře formulované teoretické obavy.",
     "claimedUses": "K této látce se neváže žádné konkrétní deklarované použití.",
-    "demonstratedEffects": "U člověka nebyl doložen žádný účinek. To není totéž jako že látka nefunguje — znamená to, že to nikdo neověřil.",
+    "demonstratedEffects": "U člověka nebyl doložen žádný účinek. To není totéž jako že látka nefunguje, znamená to, že to nikdo neověřil.",
     "dosing": "Pro tuto látku neexistuje dávkování odvozené z humánních studií ani z registračního dokumentu.",
     "reconstitutionNotApplicable": "Tato látka se neředí. Dodává se jako hotový roztok nebo se podává jinou cestou.",
     "sideEffectFrequency": "Pro tuto látku nejsou publikována žádná data o frekvenci nežádoucích účinků. Neproběhla registrační studie a nikdo uživatele systematicky nesledoval.",
     "seriousSideEffects": "Nejsou publikovány žádné závažné nežádoucí účinky. To vypovídá spíš o tom, že nikdo nesledoval, než že by žádné nebyly.",
-    "absoluteContraindications": "Nejsou stanoveny žádné absolutní kontraindikace. U neregistrované látky je nikdo neurčil — chybí, kdo by je stanovil.",
+    "absoluteContraindications": "Nejsou stanoveny žádné absolutní kontraindikace. U neregistrované látky je nikdo neurčil, chybí, kdo by je stanovil.",
     "relativeContraindications": "Nejsou stanoveny žádné relativní kontraindikace.",
-    "populations": "Pro zvláštní skupiny — těhotenství, kojení, mladiství, senioři, onkologická anamnéza — nejsou k této látce žádná data.",
+    "populations": "Pro zvláštní skupiny (těhotenství, kojení, mladiství, senioři, onkologická anamnéza) nejsou k této látce žádná data.",
     "drugInteractions": "Interakce s jinými léky nebyly u této látky zkoumány. Absence záznamu neznamená, že interakce neexistují.",
     "stopSignals": "Nejsou publikovány konkrétní příznaky, při kterých podávání ukončit.",
     "monitoring": "Není doporučeno žádné konkrétní sledování, protože o účincích této látky u člověka není co sledovat.",
@@ -217,7 +217,7 @@
     "unknownSequence_few": "Sekvence se zde neuvádí. Řetězec má {{count}} aminokyseliny.",
     "unknownSequence_many": "Sekvence se zde neuvádí. Řetězec má {{count}} aminokyseliny.",
     "unknownSequence_other": "Sekvence se zde neuvádí. Řetězec má {{count}} aminokyselin.",
-    "nonPeptideNote": "Tato látka není peptid, ale {{className}}. Aminokyselinový řetězec nemá — schéma ukazuje, jak je molekula stavěná ve skutečnosti.",
+    "nonPeptideNote": "Tato látka není peptid, ale {{className}}. Aminokyselinový řetězec nemá, schéma ukazuje, jak je molekula stavěná ve skutečnosti.",
     "property": {
       "hydrophobic": "hydrofobní",
       "polar": "polární",
@@ -377,7 +377,7 @@
     },
     "combinations": {
       "title": "Ke kombinacím",
-      "body": "Tohle není seznam doporučených kombinací. Pro naprostou většinu dvojic neexistují žádná data o společném podávání u lidí — každá kombinace je proto krok do neznáma, i když obě látky zvlášť vypadají prozkoumaně."
+      "body": "Tohle není seznam doporučených kombinací. Pro naprostou většinu dvojic neexistují žádná data o společném podávání u lidí, každá kombinace je proto krok do neznáma, i když obě látky zvlášť vypadají prozkoumaně."
     },
     "incomplete": {
       "title": "Nedokončený záznam",
@@ -386,13 +386,13 @@
   },
   "firstRun": {
     "title": "Než začnete",
-    "purpose": "Tato aplikace je vzdělávací a referenční přehled publikovaných vědeckých dat. Není to lékařská rada ani návod k užívání. Jejím smyslem je ukázat, co o těchto látkách skutečně víme — a hlavně co nevíme.",
+    "purpose": "Tato aplikace je vzdělávací a referenční přehled publikovaných vědeckých dat. Není to lékařská rada ani návod k užívání. Jejím smyslem je ukázat, co o těchto látkách skutečně víme, a hlavně co nevíme.",
     "notApproved": "Většina uvedených látek není nikde na světě schválena k humánnímu použití. Jejich užívání se bez lékařského dohledu nedoporučuje.",
     "pricing": "Uvedené ceny jsou orientační a týkají se neregulovaného trhu, kde skutečný obsah přípravku nikdo nezaručuje.",
     "accept": "Rozumím",
     "fullText": "Přečíst plné znění"
   },
   "disclaimer": {
-    "footerLink": "Vzdělávací přehled, ne lékařská rada — více na stránce O aplikaci"
+    "footerLink": "Vzdělávací přehled, ne lékařská rada, více na stránce O aplikaci"
   }
 }

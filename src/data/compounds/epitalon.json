@@ -10,8 +10,8 @@
   "isPeptide": true,
   "chemicalClass": "synthetic_peptide_analog",
   "classNote": {
-    "cs": "Syntetický tetrapeptid odvozený od epithalaminu, výtažku z epifýzy skotu. Patří mezi takzvané peptidové bioregulátory — skupinu krátkých peptidů popsaných jedním ruským pracovištěm.",
-    "en": "A synthetic tetrapeptide derived from epithalamin, an extract of bovine pineal gland. It belongs to the so-called peptide bioregulators — a group of short peptides described by a single Russian research institute."
+    "cs": "Syntetický tetrapeptid odvozený od epithalaminu, výtažku z epifýzy skotu. Patří mezi takzvané peptidové bioregulátory, skupinu krátkých peptidů popsaných jedním ruským pracovištěm.",
+    "en": "A synthetic tetrapeptide derived from epithalamin, an extract of bovine pineal gland. It belongs to the so-called peptide bioregulators, a group of short peptides described by a single Russian research institute."
   },
   "sequence": "AEDG",
   "aminoAcidCount": 4,
@@ -104,8 +104,8 @@
     "tier": "R3",
     "reasons": [
       {
-        "cs": "Neexistují humánní bezpečnostní data v moderním slova smyslu — žádná registrační studie, žádné systematické sledování nežádoucích účinků.",
-        "en": "There are no human safety data in the modern sense — no registration study, no systematic adverse event monitoring."
+        "cs": "Neexistují humánní bezpečnostní data v moderním slova smyslu: žádná registrační studie, žádné systematické sledování nežádoucích účinků.",
+        "en": "There are no human safety data in the modern sense: no registration study, no systematic adverse event monitoring."
       },
       {
         "cs": "Dlouhodobé účinky nejsou známé. Podávání se opakuje v kúrách po řadu let, aniž by kdokoli sledoval, co to dělá.",
@@ -203,7 +203,7 @@
     "frequency": "v komunitní praxi denně po dobu 10 až 20 dnů, pak pauza",
     "notes": {
       "cs": "Žádné dávkování nevychází z humánní studie. Čísla, která kolují v komunitních zdrojích, nemají dohledatelný původ v publikované literatuře: nejsou odvozena z měření u člověka ani z registračního dokumentu, protože žádný neexistuje. Proto zde nejsou uvedena konkrétní čísla: opakovat je by znamenalo dodat jim váhu, kterou nemají.",
-      "en": "No dosing derives from a human study. The figures circulating in community sources have no traceable origin in the published literature — they are derived neither from measurement in humans nor from a registration document, because none exists. Specific numbers are therefore not given here: repeating them would lend them a weight they do not have."
+      "en": "No dosing derives from a human study. The figures circulating in community sources have no traceable origin in the published literature, they are derived neither from measurement in humans nor from a registration document, because none exists. Specific numbers are therefore not given here: repeating them would lend them a weight they do not have."
     }
   },
   "cycling": {
@@ -227,8 +227,8 @@
       "en": "The powder is kept cool and dark. For a substance from an unregulated source, however, nobody guarantees what is actually in the vial or how it was stored on its way to you."
     },
     "storageReconstituted": {
-      "cs": "Po naředění v chladničce. Stabilita nebyla pro tuto látku publikována, proto zde není uveden počet dnů — obvykle uváděná čísla pocházejí z obecných doporučení pro peptidy, ne z měření.",
-      "en": "Refrigerated after reconstitution. Stability has not been published for this substance, which is why no number of days is given here — the figures usually quoted come from general peptide guidance, not measurement."
+      "cs": "Po naředění v chladničce. Stabilita nebyla pro tuto látku publikována, proto zde není uveden počet dnů, obvykle uváděná čísla pocházejí z obecných doporučení pro peptidy, ne z měření.",
+      "en": "Refrigerated after reconstitution. Stability has not been published for this substance, which is why no number of days is given here, the figures usually quoted come from general peptide guidance, not measurement."
     },
     "lightSensitive": true,
     "notes": {

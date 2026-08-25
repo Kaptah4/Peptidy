@@ -9,7 +9,7 @@
   "isPeptide": true,
   "chemicalClass": "synthetic_peptide_analog",
   "classNote": {
-    "cs": "Syntetický analog přirozeného hormonu GHRH o 44 aminokyselinách. Na začátek řetězce je navázána mastná kyselina, která ho chrání před rychlým rozpadem — proto se zde neuvádí jednopísmenná sekvence.",
+    "cs": "Syntetický analog přirozeného hormonu GHRH o 44 aminokyselinách. Na začátek řetězce je navázána mastná kyselina, která ho chrání před rychlým rozpadem, proto se zde neuvádí jednopísmenná sekvence.",
     "en": "A synthetic analog of the natural hormone GHRH, 44 amino acids long. A fatty acid is attached to the start of the chain to protect it from rapid breakdown, which is why no single-letter sequence is given here."
   },
   "aminoAcidCount": 44,
@@ -37,14 +37,14 @@
       {
         "year": 2019,
         "event": {
-          "cs": "Studie u ztukovatění jater u pacientů s HIV ukázala snížení obsahu tuku v játrech — zájem se tím rozšířil i mimo původní indikaci.",
+          "cs": "Studie u ztukovatění jater u pacientů s HIV ukázala snížení obsahu tuku v játrech, zájem se tím rozšířil i mimo původní indikaci.",
           "en": "A study in fatty liver disease in HIV patients showed reduced liver fat content, widening interest beyond the original indication."
         }
       }
     ],
     "currentDevelopmentStatus": {
       "cs": "Schválený lék v úzké indikaci. Výzkum pokračuje u ztukovatění jater. Mimo schválené použití se prodává na šedém trhu jako prostředek na hubnutí a proti stárnutí, což je použití, které nikdo neověřil.",
-      "en": "An approved drug in a narrow indication. Research continues in fatty liver disease. Outside approved use it is sold on the grey market as a weight-loss and anti-ageing agent — a use nobody has validated."
+      "en": "An approved drug in a narrow indication. Research continues in fatty liver disease. Outside approved use it is sold on the grey market as a weight-loss and anti-ageing agent, a use nobody has validated."
     }
   },
   "pharmacokinetics": {
@@ -53,8 +53,8 @@
     "halfLifeSource": "manufacturer_label",
     "halfLifeSourceCitation": "Souhrn údajů o přípravku Egrifta (FDA)",
     "halfLifeNote": {
-      "cs": "Poločas je velmi krátký, v řádu desítek minut. To ale neznamená krátké působení: tesamorelin nepůsobí sám, jen spouští výdej vlastního růstového hormonu z podvěsku mozkového. Odezní tedy rychle, ale následek, vyplavená dávka růstového hormonu — trvá déle.\n\nProto se podává jednou denně večer: napodobuje se tím přirozený noční vrchol výdeje růstového hormonu.",
-      "en": "The half-life is very short, on the order of tens of minutes. That does not mean short action: tesamorelin does not act by itself, it only triggers release of the body's own growth hormone from the pituitary. It clears quickly, but the consequence, the released growth hormone — lasts longer.\n\nThis is why it is given once daily in the evening: it mimics the natural nocturnal peak of growth hormone release."
+      "cs": "Poločas je velmi krátký, v řádu desítek minut. To ale neznamená krátké působení: tesamorelin nepůsobí sám, jen spouští výdej vlastního růstového hormonu z podvěsku mozkového. Odezní tedy rychle, ale následek, vyplavená dávka růstového hormonu, trvá déle.\n\nProto se podává jednou denně večer: napodobuje se tím přirozený noční vrchol výdeje růstového hormonu.",
+      "en": "The half-life is very short, on the order of tens of minutes. That does not mean short action: tesamorelin does not act by itself, it only triggers release of the body's own growth hormone from the pituitary. It clears quickly, but the consequence, the released growth hormone, lasts longer.\n\nThis is why it is given once daily in the evening: it mimics the natural nocturnal peak of growth hormone release."
     },
     "metabolism": {
       "cs": "Rozkládá se štěpením peptidové kostry jako běžná bílkovina.",
@@ -146,14 +146,14 @@
         "en": "Raised IGF-1 is a theoretical risk in someone with an undetected tumour, because IGF-1 promotes cell division."
       },
       {
-        "cs": "Stimulace vlastního výdeje růstového hormonu má strop — na rozdíl od podání hormonu zvenčí. To je bezpečnostní výhoda, ale zároveň důvod, proč očekávání založená na podávání růstového hormonu neplatí.",
-        "en": "Stimulating the body's own growth hormone release has a ceiling — unlike giving the hormone from outside. That is a safety advantage, but also why expectations based on growth hormone administration do not carry over."
+        "cs": "Stimulace vlastního výdeje růstového hormonu má strop, na rozdíl od podání hormonu zvenčí. To je bezpečnostní výhoda, ale zároveň důvod, proč očekávání založená na podávání růstového hormonu neplatí.",
+        "en": "Stimulating the body's own growth hormone release has a ceiling, unlike giving the hormone from outside. That is a safety advantage, but also why expectations based on growth hormone administration do not carry over."
       }
     ]
   },
   "mechanism": {
     "cs": "Napodobuje hormon GHRH, kterým hypotalamus říká podvěsku mozkovému, aby vyplavil růstový hormon. Tesamorelin tedy sám žádný hormon nedodává, jen stiskne spínač, který v těle už je.\n\nTo má důsledek, který se často přehlíží: výdej zůstává pod kontrolou zpětné vazby. Když hladina růstového hormonu stoupne, tělo si samo přibrzdí. Proto se s tesamorelinem nedá dosáhnout takových hladin jako s podáním růstového hormonu zvenčí, a proto je také bezpečnější.",
-    "en": "It mimics GHRH, the hormone by which the hypothalamus tells the pituitary to release growth hormone. Tesamorelin therefore supplies no hormone itself — it only presses a switch the body already has.\n\nThis has an often-overlooked consequence: release stays under feedback control. When growth hormone rises, the body throttles itself. So tesamorelin cannot reach the levels achievable by giving growth hormone from outside, and that is also why it is safer."
+    "en": "It mimics GHRH, the hormone by which the hypothalamus tells the pituitary to release growth hormone. Tesamorelin therefore supplies no hormone itself, it only presses a switch the body already has.\n\nThis has an often-overlooked consequence: release stays under feedback control. When growth hormone rises, the body throttles itself. So tesamorelin cannot reach the levels achievable by giving growth hormone from outside, and that is also why it is safer."
   },
   "mechanismSimple": {
     "cs": "Řekne podvěsku mozkovému, aby vyplavil vlastní růstový hormon. Nedodává hormon zvenčí, jen zapne přepínač, který v těle už je, takže tělo si může říct dost, když je toho moc.",
@@ -195,12 +195,12 @@
     {
       "claim": {
         "cs": "Funguje na hubnutí i u zdravých lidí: je to přece schválený lék na břišní tuk.",
-        "en": "It works for weight loss in healthy people too — after all it's an approved drug for belly fat."
+        "en": "It works for weight loss in healthy people too, after all it's an approved drug for belly fat."
       },
       "verdict": "unsupported",
       "explanation": {
         "cs": "Schválení se vztahuje k pacientům s HIV a lipodystrofií, tedy k hromadění tuku s konkrétní příčinou danou léčbou. U zdravého člověka s běžnou nadváhou žádná studie neproběhla. Přenášet výsledek z jedné populace na druhou je krok, který registrační dokument výslovně nedělá.",
-        "en": "Approval covers HIV patients with lipodystrophy — fat accumulation with a specific cause tied to their treatment. No trial has been run in a healthy person with ordinary excess weight. Carrying a result from one population to another is a step the registration document explicitly does not take."
+        "en": "Approval covers HIV patients with lipodystrophy, fat accumulation with a specific cause tied to their treatment. No trial has been run in a healthy person with ordinary excess weight. Carrying a result from one population to another is a step the registration document explicitly does not take."
       }
     },
     {
@@ -210,8 +210,8 @@
       },
       "verdict": "partially_supported",
       "explanation": {
-        "cs": "Bezpečnější pravděpodobně ano — výdej zůstává pod kontrolou zpětné vazby, takže hladiny nemohou vystoupat libovolně vysoko. Stejný účinek ale ne, a to ze stejného důvodu. Nižší dosažitelné hladiny znamenají i menší účinek, ne jen menší riziko.",
-        "en": "Safer probably yes — release stays under feedback control, so levels cannot climb arbitrarily high. The same effect, no, and for the same reason. Lower achievable levels mean a smaller effect, not just lower risk."
+        "cs": "Bezpečnější pravděpodobně ano, výdej zůstává pod kontrolou zpětné vazby, takže hladiny nemohou vystoupat libovolně vysoko. Stejný účinek ale ne, a to ze stejného důvodu. Nižší dosažitelné hladiny znamenají i menší účinek, ne jen menší riziko.",
+        "en": "Safer probably yes, release stays under feedback control, so levels cannot climb arbitrarily high. The same effect, no, and for the same reason. Lower achievable levels mean a smaller effect, not just lower risk."
       }
     }
   ],
@@ -230,8 +230,8 @@
       "en": "Given in the evening to mimic the natural nocturnal peak of growth hormone release."
     },
     "notes": {
-      "cs": "Uvedená dávka pochází z registračního dokumentu pro léčbu lipodystrofie u pacientů s HIV a předpokládá lékařský dohled s pravidelnou kontrolou hladiny cukru a IGF-1. Pro použití mimo tuto indikaci, hubnutí nebo omlazování u zdravého člověka — žádné ověřené dávkování neexistuje.\n\nKomunitní praxe přebírá registrační dávku 2 mg denně, případně ji dělí na 1 mg, a podává ji večer před spaním. Podklad pro to je jediný: že takové číslo stojí v dokumentu určeném pro někoho jiného.\n\nJak se to počítá u prášku z neregulovaného trhu: vialka 10 mg naředěná 2 ml bakteriostatické vody dá 5 mg/ml, tedy 0,05 mg na jeden dílek inzulinové stříkačky U-100. Dávka 2 mg je pak 40 dílků, dávka 1 mg 20 dílků.",
-      "en": "The dose given comes from the registration document for HIV lipodystrophy and assumes medical supervision with regular monitoring of blood sugar and IGF-1. For use outside that indication, weight loss or rejuvenation in a healthy person — no validated dosing exists.\n\nCommunity practice adopts the registration dose of 2 mg daily, or splits it to 1 mg, given in the evening before bed. The basis for this is a single one: that such a number appears in a document intended for somebody else.\n\nHow it is calculated with powder from the unregulated market: a 10 mg vial reconstituted with 2 ml of bacteriostatic water gives 5 mg/ml, i.e. 0.05 mg per mark on a U-100 insulin syringe. A 2 mg dose is then 40 marks, a 1 mg dose 20 marks."
+      "cs": "Uvedená dávka pochází z registračního dokumentu pro léčbu lipodystrofie u pacientů s HIV a předpokládá lékařský dohled s pravidelnou kontrolou hladiny cukru a IGF-1. Pro použití mimo tuto indikaci (hubnutí nebo omlazování u zdravého člověka) žádné ověřené dávkování neexistuje.\n\nKomunitní praxe přebírá registrační dávku 2 mg denně, případně ji dělí na 1 mg, a podává ji večer před spaním. Podklad pro to je jediný: že takové číslo stojí v dokumentu určeném pro někoho jiného.\n\nJak se to počítá u prášku z neregulovaného trhu: vialka 10 mg naředěná 2 ml bakteriostatické vody dá 5 mg/ml, tedy 0,05 mg na jeden dílek inzulinové stříkačky U-100. Dávka 2 mg je pak 40 dílků, dávka 1 mg 20 dílků.",
+      "en": "The dose given comes from the registration document for HIV lipodystrophy and assumes medical supervision with regular monitoring of blood sugar and IGF-1. For use outside that indication (weight loss or rejuvenation in a healthy person) no validated dosing exists.\n\nCommunity practice adopts the registration dose of 2 mg daily, or splits it to 1 mg, given in the evening before bed. The basis for this is a single one: that such a number appears in a document intended for somebody else.\n\nHow it is calculated with powder from the unregulated market: a 10 mg vial reconstituted with 2 ml of bacteriostatic water gives 5 mg/ml, i.e. 0.05 mg per mark on a U-100 insulin syringe. A 2 mg dose is then 40 marks, a 1 mg dose 20 marks."
     }
   },
   "cycling": {
@@ -330,8 +330,8 @@
       "en": "Swelling and joint pain resolve after stopping. Worsened glucose tolerance may not fully reverse and requires monitoring."
     },
     "note": {
-      "cs": "Frekvence pocházejí z registračních studií u pacientů s HIV a lipodystrofií. Na zdravého člověka užívajícího látku mimo tuto indikaci se nevztahují — tam žádná měřená data nejsou.",
-      "en": "The frequencies come from registration trials in HIV patients with lipodystrophy. They do not apply to a healthy person using the substance outside that indication — no measured data exist there."
+      "cs": "Frekvence pocházejí z registračních studií u pacientů s HIV a lipodystrofií. Na zdravého člověka užívajícího látku mimo tuto indikaci se nevztahují, tam žádná měřená data nejsou.",
+      "en": "The frequencies come from registration trials in HIV patients with lipodystrophy. They do not apply to a healthy person using the substance outside that indication, no measured data exist there."
     }
   },
   "contraindications": {
@@ -464,8 +464,8 @@
       "partnerId": "mk-677",
       "relationship": "redundant",
       "rationale": {
-        "cs": "Obě látky vedou ke zvýšení výdeje růstového hormonu, jen jinou cestou — tesamorelin přes receptor pro GHRH, MK-677 přes receptor pro ghrelin. Komunitní praxe je proto ráda kombinuje s odůvodněním, že se doplňují.\n\nVýsledkem je ale hlavně součet stejných nežádoucích účinků: otoky, bolesti kloubů a zhoršená citlivost na inzulin přicházejí od obou. Humánní studie kombinace neexistuje a přínos, který by ospravedlnil zdvojení rizika, doložený není.",
-        "en": "Both substances raise growth hormone release, just by different routes — tesamorelin through the GHRH receptor, MK-677 through the ghrelin receptor. Community practice therefore likes to combine them, arguing they complement each other.\n\nWhat mainly results is a sum of the same adverse effects: swelling, joint pain and worsened insulin sensitivity come from both. No human study of the combination exists and no benefit justifying the doubled risk is documented."
+        "cs": "Obě látky vedou ke zvýšení výdeje růstového hormonu, jen jinou cestou: tesamorelin přes receptor pro GHRH, MK-677 přes receptor pro ghrelin. Komunitní praxe je proto ráda kombinuje s odůvodněním, že se doplňují.\n\nVýsledkem je ale hlavně součet stejných nežádoucích účinků: otoky, bolesti kloubů a zhoršená citlivost na inzulin přicházejí od obou. Humánní studie kombinace neexistuje a přínos, který by ospravedlnil zdvojení rizika, doložený není.",
+        "en": "Both substances raise growth hormone release, just by different routes: tesamorelin through the GHRH receptor, MK-677 through the ghrelin receptor. Community practice therefore likes to combine them, arguing they complement each other.\n\nWhat mainly results is a sum of the same adverse effects: swelling, joint pain and worsened insulin sensitivity come from both. No human study of the combination exists and no benefit justifying the doubled risk is documented."
       },
       "humanDataExists": false,
       "addedRisks": [

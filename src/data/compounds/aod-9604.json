@@ -9,8 +9,8 @@
   "isPeptide": true,
   "chemicalClass": "synthetic_peptide_analog",
   "classNote": {
-    "cs": "Krátký úsek růstového hormonu — jeho posledních patnáct aminokyselin, doplněných o jednu navíc na začátku. Z celé molekuly o 191 aminokyselinách tedy zbyla necelá desetina.\n\nMyšlenka byla oddělit dvě věci, které růstový hormon dělá zároveň: rozklad tuku a růst tkání. Fragment měl zůstat u prvního a zbavit se druhého, tedy hubnout bez zvyšování IGF-1, bez zhoršení cukru a bez růstu čehokoli.\n\nZ chemického hlediska to vyšlo. Z klinického ne.",
-    "en": "A short stretch of growth hormone, its last fifteen amino acids, plus one added at the start. Of a 191-amino-acid molecule, barely a tenth remains.\n\nThe idea was to separate two things growth hormone does at once: fat breakdown and tissue growth. The fragment was to keep the first and shed the second — losing fat without raising IGF-1, without worsening blood sugar and without growing anything.\n\nChemically it worked. Clinically it did not."
+    "cs": "Krátký úsek růstového hormonu, jeho posledních patnáct aminokyselin, doplněných o jednu navíc na začátku. Z celé molekuly o 191 aminokyselinách tedy zbyla necelá desetina.\n\nMyšlenka byla oddělit dvě věci, které růstový hormon dělá zároveň: rozklad tuku a růst tkání. Fragment měl zůstat u prvního a zbavit se druhého, tedy hubnout bez zvyšování IGF-1, bez zhoršení cukru a bez růstu čehokoli.\n\nZ chemického hlediska to vyšlo. Z klinického ne.",
+    "en": "A short stretch of growth hormone, its last fifteen amino acids, plus one added at the start. Of a 191-amino-acid molecule, barely a tenth remains.\n\nThe idea was to separate two things growth hormone does at once: fat breakdown and tissue growth. The fragment was to keep the first and shed the second, losing fat without raising IGF-1, without worsening blood sugar and without growing anything.\n\nChemically it worked. Clinically it did not."
   },
   "sequence": "YLRIVQCRSVEGSCGF",
   "aminoAcidCount": 16,
@@ -57,8 +57,8 @@
       }
     ],
     "currentDevelopmentStatus": {
-      "cs": "Vývoj jako lék na obezitu skončil neúspěchem ve fázi 2. Pozdější pokus použít látku u onemocnění kloubů také nepokračoval.\n\nNa šedém trhu se prodává dodnes, obvykle jako spalovač tuku a jako bezpečnější alternativa růstového hormonu. Argument bezpečnosti přitom sedí — tahle látka opravdu nemá rizika růstového hormonu. Chybí jí ale i účinek.",
-      "en": "Development as an obesity drug ended in phase 2 failure. A later attempt to use it in joint disease did not continue either.\n\nIt is still sold on the grey market, usually as a fat burner and a safer alternative to growth hormone. The safety argument actually holds — this substance really does lack growth hormone's risks. It also lacks the effect."
+      "cs": "Vývoj jako lék na obezitu skončil neúspěchem ve fázi 2. Pozdější pokus použít látku u onemocnění kloubů také nepokračoval.\n\nNa šedém trhu se prodává dodnes, obvykle jako spalovač tuku a jako bezpečnější alternativa růstového hormonu. Argument bezpečnosti přitom sedí, tahle látka opravdu nemá rizika růstového hormonu. Chybí jí ale i účinek.",
+      "en": "Development as an obesity drug ended in phase 2 failure. A later attempt to use it in joint disease did not continue either.\n\nIt is still sold on the grey market, usually as a fat burner and a safer alternative to growth hormone. The safety argument actually holds, this substance really does lack growth hormone's risks. It also lacks the effect."
     }
   },
   "pharmacokinetics": {
@@ -137,8 +137,8 @@
     "tier": "R2",
     "reasons": [
       {
-        "cs": "Humánní bezpečnostní data existují a jsou na poměry tohohle katalogu velmi dobrá — přes pět set účastníků ve studii trvající tři měsíce.",
-        "en": "Human safety data exist and are, by this catalogue's standards, very good — over five hundred participants in a three-month trial."
+        "cs": "Humánní bezpečnostní data existují a jsou na poměry tohohle katalogu velmi dobrá, přes pět set účastníků ve studii trvající tři měsíce.",
+        "en": "Human safety data exist and are, by this catalogue's standards, very good, over five hundred participants in a three-month trial."
       },
       {
         "cs": "Snášenlivost byla dobrá a látka nezpůsobuje to, čím jsou nebezpečné příbuzné látky: nezvyšuje IGF-1 ani hladinu cukru.",
@@ -176,12 +176,12 @@
     ]
   },
   "mechanism": {
-    "cs": "Růstový hormon dělá v tukové tkáni dvě věci najednou: podporuje uvolňování tuku ze zásob a zároveň přes IGF-1 spouští růst tkání a zhoršuje citlivost na inzulin. Pro léčbu obezity by se hodilo jen to první.\n\nUkázalo se, že za rozklad tuku odpovídá koncová část molekuly, zatímco růstové účinky vycházejí odjinud. AOD-9604 je právě ta koncová část — fragment, který má tuk mobilizovat, ale růst spustit nedokáže, protože mu chybí to, co se váže na receptor pro růstový hormon.\n\nA tohle oddělení skutečně funguje. Klinické studie potvrdily, že fragment nezvyšuje IGF-1 ani hladinu cukru. To je elegantní a doložené.\n\nProblém je krok, který následuje. Že látka v laboratoři a u myší uvolňuje tuk z tukových buněk, doloženo bylo. Že se to u člověka projeví na váze, se nepotvrdilo, a to ve studii dost velké na to, aby odpověď byla spolehlivá.\n\nJe to jeden z nejnázornějších případů rozdílu mezi mechanismem a výsledkem, jaké tenhle katalog nabízí.",
+    "cs": "Růstový hormon dělá v tukové tkáni dvě věci najednou: podporuje uvolňování tuku ze zásob a zároveň přes IGF-1 spouští růst tkání a zhoršuje citlivost na inzulin. Pro léčbu obezity by se hodilo jen to první.\n\nUkázalo se, že za rozklad tuku odpovídá koncová část molekuly, zatímco růstové účinky vycházejí odjinud. AOD-9604 je právě ta koncová část, fragment, který má tuk mobilizovat, ale růst spustit nedokáže, protože mu chybí to, co se váže na receptor pro růstový hormon.\n\nA tohle oddělení skutečně funguje. Klinické studie potvrdily, že fragment nezvyšuje IGF-1 ani hladinu cukru. To je elegantní a doložené.\n\nProblém je krok, který následuje. Že látka v laboratoři a u myší uvolňuje tuk z tukových buněk, doloženo bylo. Že se to u člověka projeví na váze, se nepotvrdilo, a to ve studii dost velké na to, aby odpověď byla spolehlivá.\n\nJe to jeden z nejnázornějších případů rozdílu mezi mechanismem a výsledkem, jaké tenhle katalog nabízí.",
     "en": "In fat tissue growth hormone does two things at once: it promotes release of fat from stores and, through IGF-1, triggers tissue growth and worsens insulin sensitivity. For treating obesity only the first is wanted.\n\nIt turned out that fat breakdown is handled by the molecule's terminal part while the growth effects come from elsewhere. AOD-9604 is that terminal part, a fragment meant to mobilise fat but unable to trigger growth, because it lacks what binds the growth hormone receptor.\n\nAnd that separation genuinely works. Clinical trials confirmed the fragment raises neither IGF-1 nor blood sugar. That is elegant and documented.\n\nThe problem is the next step. That the substance releases fat from fat cells in the laboratory and in mice was documented. That this shows on the scales in a human was not confirmed: in a trial large enough for the answer to be reliable.\n\nIt is one of the clearest illustrations of the gap between mechanism and outcome that this catalogue offers."
   },
   "mechanismSimple": {
-    "cs": "Je to konec molekuly růstového hormonu — ta část, která uvolňuje tuk ze zásob, bez části, která spouští růst. Oddělit obojí se povedlo a látka je opravdu bezpečnější než růstový hormon. Ve studii u pěti set lidí ale nezhubli víc než ti, kdo dostávali placebo.",
-    "en": "It is the tail end of the growth hormone molecule — the part that releases fat from stores, without the part that triggers growth. The separation succeeded and the substance really is safer than growth hormone. But in a trial of five hundred people, those taking it lost no more weight than those on placebo."
+    "cs": "Je to konec molekuly růstového hormonu, ta část, která uvolňuje tuk ze zásob, bez části, která spouští růst. Oddělit obojí se povedlo a látka je opravdu bezpečnější než růstový hormon. Ve studii u pěti set lidí ale nezhubli víc než ti, kdo dostávali placebo.",
+    "en": "It is the tail end of the growth hormone molecule, the part that releases fat from stores, without the part that triggers growth. The separation succeeded and the substance really is safer than growth hormone. But in a trial of five hundred people, those taking it lost no more weight than those on placebo."
   },
   "claimedUses": [
     {
@@ -227,8 +227,8 @@
       },
       "verdict": "partially_supported",
       "explanation": {
-        "cs": "První polovina tvrzení je pravdivá a doložená. AOD-9604 skutečně nezvyšuje IGF-1 ani hladinu cukru, nezpůsobuje otoky ani změny kostry a v klinických studiích byl dobře snášen. Jako bezpečnější je označit lze.\n\nDruhá polovina, „na hubnutí\" — doložena není. Ve studii u více než pěti set lidí s obezitou nebyl rozdíl proti placebu.\n\nSpojení obou částí dává větu, která zní rozumně a přitom neplatí. Bezpečnější varianta něčeho má smysl jen tehdy, když dělá aspoň část toho, co původní látka. Tady je bezpečnost dána právě tím, že látka nedělá skoro nic.",
-        "en": "The first half of the claim is true and documented. AOD-9604 genuinely does not raise IGF-1 or blood sugar, causes no swelling or skeletal changes, and was well tolerated in clinical trials. Safer it can be called.\n\nThe second half, \"for weight loss\" — is not documented. In a trial of over five hundred people with obesity there was no difference from placebo.\n\nJoining the halves gives a sentence that sounds reasonable and is not true. A safer version of something makes sense only if it does at least part of what the original does. Here the safety comes precisely from the substance doing almost nothing."
+        "cs": "První polovina tvrzení je pravdivá a doložená. AOD-9604 skutečně nezvyšuje IGF-1 ani hladinu cukru, nezpůsobuje otoky ani změny kostry a v klinických studiích byl dobře snášen. Jako bezpečnější je označit lze.\n\nDruhá polovina, „na hubnutí\", doložena není. Ve studii u více než pěti set lidí s obezitou nebyl rozdíl proti placebu.\n\nSpojení obou částí dává větu, která zní rozumně a přitom neplatí. Bezpečnější varianta něčeho má smysl jen tehdy, když dělá aspoň část toho, co původní látka. Tady je bezpečnost dána právě tím, že látka nedělá skoro nic.",
+        "en": "The first half of the claim is true and documented. AOD-9604 genuinely does not raise IGF-1 or blood sugar, causes no swelling or skeletal changes, and was well tolerated in clinical trials. Safer it can be called.\n\nThe second half, \"for weight loss\", is not documented. In a trial of over five hundred people with obesity there was no difference from placebo.\n\nJoining the halves gives a sentence that sounds reasonable and is not true. A safer version of something makes sense only if it does at least part of what the original does. Here the safety comes precisely from the substance doing almost nothing."
       }
     },
     {
@@ -250,7 +250,7 @@
       "verdict": "unsupported",
       "explanation": {
         "cs": "Právě tuhle otázku byla studie navržena zodpovědět, a to způsobem, který jednotlivá zkušenost nedokáže.\n\nKdyž člověk začne látku brát, obvykle zároveň něco změní: víc se hlídá, víc se váží, upraví jídelníček nebo přidá pohyb. Placebová skupina ve studii hubla také, jen stejně jako ta léčená.\n\nA to je jádro věci. Otázkou nikdy nebylo, jestli lidé beroucí AOD-9604 zhubnou. Otázkou bylo, jestli zhubnou víc než lidé, kteří dělají totéž bez něj. Odpověď zní ne.\n\nTohle je zároveň nejlepší vysvětlení, proč se látka po neúspěšné studii prodává dál: subjektivní zkušenost s ní může být upřímně dobrá.",
-        "en": "This is exactly the question the trial was designed to answer, in a way individual experience cannot.\n\nWhen someone starts taking a substance they usually change something else too: they watch themselves more, weigh themselves more, adjust their diet or add exercise. The placebo group in the trial lost weight as well — just as much as the treated one.\n\nAnd that is the crux. The question was never whether people taking AOD-9604 lose weight. It was whether they lose more than people doing the same without it. The answer is no.\n\nThis is also the best explanation of why the substance is still sold after a failed trial: the subjective experience of it can be genuinely good."
+        "en": "This is exactly the question the trial was designed to answer, in a way individual experience cannot.\n\nWhen someone starts taking a substance they usually change something else too: they watch themselves more, weigh themselves more, adjust their diet or add exercise. The placebo group in the trial lost weight as well, just as much as the treated one.\n\nAnd that is the crux. The question was never whether people taking AOD-9604 lose weight. It was whether they lose more than people doing the same without it. The answer is no.\n\nThis is also the best explanation of why the substance is still sold after a failed trial: the subjective experience of it can be genuinely good."
       }
     }
   ],
@@ -267,12 +267,12 @@
     "maxReported": "1 mg denně",
     "frequency": "jednou denně",
     "timing": {
-      "cs": "Komunitní praxe volí podání ráno nalačno, s odůvodněním, že se tak nejlépe podpoří spalování tuku. Doložený význam to nemá — ve studiích se na načasování nevázalo.",
-      "en": "Community practice favours morning dosing on an empty stomach, arguing it best supports fat burning. It has no documented significance — the trials attached no importance to timing."
+      "cs": "Komunitní praxe volí podání ráno nalačno, s odůvodněním, že se tak nejlépe podpoří spalování tuku. Doložený význam to nemá, ve studiích se na načasování nevázalo.",
+      "en": "Community practice favours morning dosing on an empty stomach, arguing it best supports fat burning. It has no documented significance, the trials attached no importance to timing."
     },
     "notes": {
-      "cs": "Na rozdíl od většiny látek v katalogu tady existují dávky prověřené v klinických studiích. Ty studie ale skončily závěrem, že látka nefunguje, takže prověřené dávkování nemá k čemu sloužit.\n\nTo je situace, se kterou se v tomhle katalogu jinde nesetkáte. U ostatních látek chybí data, tady chybí účinek.\n\nPřepočet: vialka 5 mg naředěná 2 ml bakteriostatické vody dá 2,5 mg/ml, tedy 25 mcg na jeden dílek inzulinové stříkačky U-100. Dávka 300 mcg je pak 12 dílků.\n\nA poznámka, která je u téhle látky užitečnější než jakékoli číslo: pokud je cílem úbytek tuku, existují postupy s doloženou účinností — od změny jídelníčku a pohybu až po registrované léky, u kterých je úbytek změřený v desítkách procent tělesné hmotnosti. AOD-9604 mezi ně nepatří, a to není názor, ale výsledek studie.",
-      "en": "Unlike most substances in this catalogue, doses validated in clinical trials exist here. But those trials concluded the substance does not work, so the validated dosing has nothing to serve.\n\nThis situation is not found elsewhere in this catalogue. For other substances the data are missing; here the effect is.\n\nConversion: a 5 mg vial reconstituted with 2 ml of bacteriostatic water gives 2.5 mg/ml, i.e. 25 mcg per mark on a U-100 insulin syringe. A 300 mcg dose is then 12 marks.\n\nAnd a note more useful here than any number: if the goal is fat loss, approaches with documented efficacy exist — from diet and exercise to registered drugs whose weight loss is measured in tens of percent of body weight. AOD-9604 is not among them, and that is not an opinion but a trial result."
+      "cs": "Na rozdíl od většiny látek v katalogu tady existují dávky prověřené v klinických studiích. Ty studie ale skončily závěrem, že látka nefunguje, takže prověřené dávkování nemá k čemu sloužit.\n\nTo je situace, se kterou se v tomhle katalogu jinde nesetkáte. U ostatních látek chybí data, tady chybí účinek.\n\nPřepočet: vialka 5 mg naředěná 2 ml bakteriostatické vody dá 2,5 mg/ml, tedy 25 mcg na jeden dílek inzulinové stříkačky U-100. Dávka 300 mcg je pak 12 dílků.\n\nA poznámka, která je u téhle látky užitečnější než jakékoli číslo: pokud je cílem úbytek tuku, existují postupy s doloženou účinností, od změny jídelníčku a pohybu až po registrované léky, u kterých je úbytek změřený v desítkách procent tělesné hmotnosti. AOD-9604 mezi ně nepatří, a to není názor, ale výsledek studie.",
+      "en": "Unlike most substances in this catalogue, doses validated in clinical trials exist here. But those trials concluded the substance does not work, so the validated dosing has nothing to serve.\n\nThis situation is not found elsewhere in this catalogue. For other substances the data are missing; here the effect is.\n\nConversion: a 5 mg vial reconstituted with 2 ml of bacteriostatic water gives 2.5 mg/ml, i.e. 25 mcg per mark on a U-100 insulin syringe. A 300 mcg dose is then 12 marks.\n\nAnd a note more useful here than any number: if the goal is fat loss, approaches with documented efficacy exist, from diet and exercise to registered drugs whose weight loss is measured in tens of percent of body weight. AOD-9604 is not among them, and that is not an opinion but a trial result."
     }
   },
   "cycling": {
@@ -280,7 +280,7 @@
     "washout": "několik týdnů mezi kúrami",
     "notes": {
       "cs": "Schémata kúr pocházejí z komunitní praxe. Zajímavé je, že délka dvanácti týdnů se přebírá z klinické studie, tedy z té, která žádný přínos nezjistila.\n\nJe to drobnost, ale ilustruje, jak selektivně se s daty zachází: metodika studie se převezme, výsledek se pomine.",
-      "en": "Course schemes come from community practice. Notably, the twelve-week length is taken from the clinical trial — the one that found no benefit.\n\nA small thing, but it illustrates how selectively the data are treated: the trial's method is adopted, its result ignored."
+      "en": "Course schemes come from community practice. Notably, the twelve-week length is taken from the clinical trial, the one that found no benefit.\n\nA small thing, but it illustrates how selectively the data are treated: the trial's method is adopted, its result ignored."
     }
   },
   "reconstitution": {
@@ -302,7 +302,7 @@
     "lightSensitive": true,
     "notes": {
       "cs": "Postup je obvyklý: voda po stěně vialky, převalovat mezi prsty, netřepat.\n\nU téhle látky stojí za zmínku jedna okolnost související s obsahem vialky. AOD-9604 se často prodává pod označením HGH fragment 176-191 a obě jména se používají zaměnitelně, přestože se molekuly liší jednou aminokyselinou navíc na začátku. V praxi to rozdíl nedělá: u látky bez doloženého účinku je to spor o detail.\n\nPodstatnější je, že v nabídkách se pod tímhle názvem objevuje prakticky cokoli, protože nikdo účinek neočekává natolik zřetelně, aby jeho absence padla do oka.",
-      "en": "The procedure is the usual one: water down the vial wall, roll between the fingers, do not shake.\n\nOne circumstance about the vial's contents is worth mentioning here. AOD-9604 is often sold as HGH fragment 176-191 and the two names are used interchangeably, although the molecules differ by one extra amino acid at the start. In practice that makes no difference — for a substance without a documented effect it is a dispute about a detail.\n\nMore important is that practically anything can appear under this name in listings, because nobody expects an effect distinct enough for its absence to be noticed."
+      "en": "The procedure is the usual one: water down the vial wall, roll between the fingers, do not shake.\n\nOne circumstance about the vial's contents is worth mentioning here. AOD-9604 is often sold as HGH fragment 176-191 and the two names are used interchangeably, although the molecules differ by one extra amino acid at the start. In practice that makes no difference, for a substance without a documented effect it is a dispute about a detail.\n\nMore important is that practically anything can appear under this name in listings, because nobody expects an effect distinct enough for its absence to be noticed."
     }
   },
   "sideEffects": {
@@ -338,8 +338,8 @@
       "en": "The described effects resolve after stopping."
     },
     "note": {
-      "cs": "Frekvence pocházejí z klinických studií na stovkách účastníků — v tomhle katalogu je to nadprůměrný zdroj.\n\nBezpečnostní profil je příznivý a je to nejsilnější stránka téhle látky. Nezpůsobuje otoky, nezvyšuje cukr ani IGF-1 a snášenlivost byla dobrá.\n\nPři čtení tohohle seznamu je ale namístě si uvědomit, s čím souvisí: příznivý bezpečnostní profil u látky, která ve studii nefungovala, není zásluha. Je to očekávatelné.",
-      "en": "The frequencies come from clinical trials in hundreds of participants — an above-average source for this catalogue.\n\nThe safety profile is favourable and is this substance's strongest feature. It causes no swelling, raises neither blood sugar nor IGF-1, and tolerability was good.\n\nBut reading this list, it is worth noting what it relates to: a favourable safety profile in a substance that did not work in a trial is not an achievement. It is what one would expect."
+      "cs": "Frekvence pocházejí z klinických studií na stovkách účastníků, v tomhle katalogu je to nadprůměrný zdroj.\n\nBezpečnostní profil je příznivý a je to nejsilnější stránka téhle látky. Nezpůsobuje otoky, nezvyšuje cukr ani IGF-1 a snášenlivost byla dobrá.\n\nPři čtení tohohle seznamu je ale namístě si uvědomit, s čím souvisí: příznivý bezpečnostní profil u látky, která ve studii nefungovala, není zásluha. Je to očekávatelné.",
+      "en": "The frequencies come from clinical trials in hundreds of participants, an above-average source for this catalogue.\n\nThe safety profile is favourable and is this substance's strongest feature. It causes no swelling, raises neither blood sugar nor IGF-1, and tolerability was good.\n\nBut reading this list, it is worth noting what it relates to: a favourable safety profile in a substance that did not work in a trial is not an achievement. It is what one would expect."
     }
   },
   "contraindications": {

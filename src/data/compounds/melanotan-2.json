@@ -10,8 +10,8 @@
   "isPeptide": true,
   "chemicalClass": "synthetic_peptide_analog",
   "classNote": {
-    "cs": "Cyklický syntetický analog hormonu alfa-MSH o sedmi aminokyselinách. Obsahuje nestandardní stavební kameny (norleucin a zrcadlovou formu fenylalaninu), proto se zde neuvádí jednopísmenná sekvence — běžnými kódy ji zapsat nelze.",
-    "en": "A cyclic synthetic analog of the hormone alpha-MSH, seven amino acids long. It contains non-standard building blocks (norleucine and the mirror form of phenylalanine), which is why no single-letter sequence is given here — standard codes cannot express it."
+    "cs": "Cyklický syntetický analog hormonu alfa-MSH o sedmi aminokyselinách. Obsahuje nestandardní stavební kameny (norleucin a zrcadlovou formu fenylalaninu), proto se zde neuvádí jednopísmenná sekvence, běžnými kódy ji zapsat nelze.",
+    "en": "A cyclic synthetic analog of the hormone alpha-MSH, seven amino acids long. It contains non-standard building blocks (norleucine and the mirror form of phenylalanine), which is why no single-letter sequence is given here, standard codes cannot express it."
   },
   "aminoAcidCount": 7,
   "molecularWeight": 1024.2,
@@ -24,8 +24,8 @@
     "discoveredYear": 1987,
     "discoveredBy": "University of Arizona, skupina Victora Hadleyho a Maca Hrubyho",
     "originalPurpose": {
-      "cs": "Vyvinut jako prostředek k vyvolání ochranného opálení bez slunce. Původní myšlenkou byla prevence rakoviny kůže u lidí se světlou pletí — pigment měl vzniknout bez ultrafialového záření, které kůži poškozuje.",
-      "en": "Developed to induce protective tanning without sun. The original idea was skin cancer prevention in fair-skinned people — pigment was to form without the ultraviolet radiation that damages skin."
+      "cs": "Vyvinut jako prostředek k vyvolání ochranného opálení bez slunce. Původní myšlenkou byla prevence rakoviny kůže u lidí se světlou pletí, pigment měl vzniknout bez ultrafialového záření, které kůži poškozuje.",
+      "en": "Developed to induce protective tanning without sun. The original idea was skin cancer prevention in fair-skinned people, pigment was to form without the ultraviolet radiation that damages skin."
     },
     "milestones": [
       {
@@ -38,8 +38,8 @@
       {
         "year": 1998,
         "event": {
-          "cs": "Při zkoušení se ukázal nečekaný vedlejší účinek — erekce. Ten vedl k oddělení příbuzné látky bremelanotidu, která se dál vyvíjela na poruchy sexuální touhy a nakonec byla schválena.",
-          "en": "During testing an unexpected side effect emerged — erections. This led to the spin-off of the related substance bremelanotide, which was developed for sexual desire disorders and eventually approved."
+          "cs": "Při zkoušení se ukázal nečekaný vedlejší účinek, erekce. Ten vedl k oddělení příbuzné látky bremelanotidu, která se dál vyvíjela na poruchy sexuální touhy a nakonec byla schválena.",
+          "en": "During testing an unexpected side effect emerged, erections. This led to the spin-off of the related substance bremelanotide, which was developed for sexual desire disorders and eventually approved."
         }
       },
       {
@@ -65,8 +65,8 @@
   "evidence": {
     "grade": "C",
     "summary": {
-      "cs": "Že látka vyvolá ztmavnutí kůže a u části mužů erekci, je doloženo malými humánními studiemi z osmdesátých a devadesátých let. V tom smyslu melanotan 2 prokazatelně funguje — na rozdíl od většiny látek v tomto katalogu.\n\nProblém není účinnost, ale bezpečnost. Studie byly malé, krátké a hodnotily bezprostřední účinek, ne dlouhodobé následky. Právě dlouhodobé podávání je přitom způsob, jakým se látka používá dnes. Co o rizicích víme, pochází z hlášených případů poškození, ne ze systematického sledování.",
-      "en": "That the substance induces skin darkening and, in some men, erections is documented by small human studies from the 1980s and 1990s. In that sense melanotan 2 demonstrably works — unlike most substances in this catalogue.\n\nThe problem is not efficacy but safety. The studies were small, short and assessed the immediate effect, not long-term consequences. Yet long-term use is exactly how the substance is used today. What we know about the risks comes from reported cases of harm, not from systematic monitoring."
+      "cs": "Že látka vyvolá ztmavnutí kůže a u části mužů erekci, je doloženo malými humánními studiemi z osmdesátých a devadesátých let. V tom smyslu melanotan 2 prokazatelně funguje, na rozdíl od většiny látek v tomto katalogu.\n\nProblém není účinnost, ale bezpečnost. Studie byly malé, krátké a hodnotily bezprostřední účinek, ne dlouhodobé následky. Právě dlouhodobé podávání je přitom způsob, jakým se látka používá dnes. Co o rizicích víme, pochází z hlášených případů poškození, ne ze systematického sledování.",
+      "en": "That the substance induces skin darkening and, in some men, erections is documented by small human studies from the 1980s and 1990s. In that sense melanotan 2 demonstrably works, unlike most substances in this catalogue.\n\nThe problem is not efficacy but safety. The studies were small, short and assessed the immediate effect, not long-term consequences. Yet long-term use is exactly how the substance is used today. What we know about the risks comes from reported cases of harm, not from systematic monitoring."
     },
     "humanTrialCount": 4,
     "largestHumanTrialN": 40,
@@ -109,7 +109,7 @@
       {
         "claim": {
           "cs": "Popsán případ dlouhotrvající bolestivé erekce po předávkování, tedy stav vyžadující akutní urologické ošetření.",
-          "en": "A case of prolonged painful erection after overdose was described — a condition requiring emergency urological care."
+          "en": "A case of prolonged painful erection after overdose was described, a condition requiring emergency urological care."
         },
         "species": "human",
         "studyType": "case_report",
@@ -192,7 +192,7 @@
     "developmentHalted": {
       "halted": true,
       "reason": {
-        "cs": "Vývoj samotného melanotanu 2 jako léku byl opuštěn. Dál pokračoval jen příbuzný bremelanotid v jiné indikaci — ten registraci získal.",
+        "cs": "Vývoj samotného melanotanu 2 jako léku byl opuštěn. Dál pokračoval jen příbuzný bremelanotid v jiné indikaci, ten registraci získal.",
         "en": "Development of melanotan 2 itself as a medicine was abandoned. Only the related bremelanotide continued in a different indication and that one gained approval."
       }
     },
@@ -204,13 +204,13 @@
       },
       {
         "cs": "Ztmavnutí kůže vyvolává dojem ochrany před sluncem a může vést k delšímu pobytu na slunci bez krému, tedy k vyšší dávce ultrafialového záření, ne nižší.",
-        "en": "Skin darkening creates an impression of sun protection and may lead to longer sun exposure without sunscreen — a higher ultraviolet dose, not a lower one."
+        "en": "Skin darkening creates an impression of sun protection and may lead to longer sun exposure without sunscreen, a higher ultraviolet dose, not a lower one."
       }
     ]
   },
   "mechanism": {
-    "cs": "Napodobuje hormon alfa-MSH a aktivuje melanokortinové receptory. Přes receptor MC1R v pigmentových buňkách kůže spouští tvorbu eumelaninu, tedy tmavého pigmentu, bez ultrafialového podnětu. Není však vybíravý a aktivuje i další receptory téže rodiny — přes MC4R v mozku ovlivňuje chuť k jídlu a sexuální vzrušení. Právě tato nevybíravost stojí za tím, že se vedle opálení objevuje nevolnost, erekce a návaly.",
-    "en": "It mimics the hormone alpha-MSH and activates melanocortin receptors. Through MC1R in skin pigment cells it triggers production of eumelanin, the dark pigment, without an ultraviolet stimulus. It is not selective, however, and also activates other receptors in the same family — through MC4R in the brain it affects appetite and sexual arousal. This lack of selectivity is why nausea, erections and flushing appear alongside the tan."
+    "cs": "Napodobuje hormon alfa-MSH a aktivuje melanokortinové receptory. Přes receptor MC1R v pigmentových buňkách kůže spouští tvorbu eumelaninu, tedy tmavého pigmentu, bez ultrafialového podnětu. Není však vybíravý a aktivuje i další receptory téže rodiny, přes MC4R v mozku ovlivňuje chuť k jídlu a sexuální vzrušení. Právě tato nevybíravost stojí za tím, že se vedle opálení objevuje nevolnost, erekce a návaly.",
+    "en": "It mimics the hormone alpha-MSH and activates melanocortin receptors. Through MC1R in skin pigment cells it triggers production of eumelanin, the dark pigment, without an ultraviolet stimulus. It is not selective, however, and also activates other receptors in the same family, through MC4R in the brain it affects appetite and sexual arousal. This lack of selectivity is why nausea, erections and flushing appear alongside the tan."
   },
   "mechanismSimple": {
     "cs": "Napodobuje hormon, kterým tělo spouští tvorbu pigmentu po slunci. Kůže proto ztmavne, aniž by na ni svítilo slunce. Stejný typ přepínače má ale mozek pro chuť k jídlu a sexuální vzrušení, a látka je nerozlišuje.",
@@ -260,8 +260,8 @@
       },
       "verdict": "partially_supported",
       "explanation": {
-        "cs": "Pigment skutečně vzniká a určitou ochranu poskytuje, ale je to ochrana slabá — řádově srovnatelná s nízkým ochranným faktorem. Spolehnout se na ni a vysadit krém znamená vystavit se vyšší dávce záření, ne nižší.",
-        "en": "Pigment does form and provides some protection, but it is weak — roughly comparable to a low sun protection factor. Relying on it and dropping sunscreen means a higher radiation dose, not a lower one."
+        "cs": "Pigment skutečně vzniká a určitou ochranu poskytuje, ale je to ochrana slabá, řádově srovnatelná s nízkým ochranným faktorem. Spolehnout se na ni a vysadit krém znamená vystavit se vyšší dávce záření, ne nižší.",
+        "en": "Pigment does form and provides some protection, but it is weak, roughly comparable to a low sun protection factor. Relying on it and dropping sunscreen means a higher radiation dose, not a lower one."
       }
     },
     {
@@ -296,8 +296,8 @@
     ],
     "unit": "mcg",
     "notes": {
-      "cs": "Žádné dávkovací schéma pro dlouhodobé opalování nepochází z klinické studie. Rané humánní studie používaly jednorázové nebo krátkodobé podání pod lékařským dohledem, ne opakované podávání po týdny. Konkrétní čísla, která kolují v komunitních zdrojích, zde proto nejsou uvedena — nemají oporu v publikovaných datech a hlášené případy vážného poškození vznikly právě při takovém způsobu užívání.",
-      "en": "No dosing scheme for long-term tanning comes from a clinical trial. The early human studies used single or short-term administration under medical supervision, not repeated dosing over weeks. The specific numbers circulating in community sources are therefore not given here — they have no basis in published data, and the reported cases of serious harm arose from exactly that pattern of use."
+      "cs": "Žádné dávkovací schéma pro dlouhodobé opalování nepochází z klinické studie. Rané humánní studie používaly jednorázové nebo krátkodobé podání pod lékařským dohledem, ne opakované podávání po týdny. Konkrétní čísla, která kolují v komunitních zdrojích, zde proto nejsou uvedena, nemají oporu v publikovaných datech a hlášené případy vážného poškození vznikly právě při takovém způsobu užívání.",
+      "en": "No dosing scheme for long-term tanning comes from a clinical trial. The early human studies used single or short-term administration under medical supervision, not repeated dosing over weeks. The specific numbers circulating in community sources are therefore not given here, they have no basis in published data, and the reported cases of serious harm arose from exactly that pattern of use."
     }
   },
   "cycling": {
@@ -388,8 +388,8 @@
       "en": "Skin darkening gradually fades after discontinuation. Changes to moles, however, may not be reversible and warrant dermatological review."
     },
     "note": {
-      "cs": "Uvedené účinky nejsou setříděné podle měřené frekvence, protože žádná studie frekvence nesledovala. Rozdělení vychází z toho, jak často se objevují v hlášených případech a v popisech uživatelů, což je slabší podklad než klinická studie. Závažné příhody v posledním oddílu pocházejí z jednotlivých publikovaných případů — o tom, jak často nastávají, nevíme nic.",
-      "en": "The effects listed are not sorted by measured frequency, because no study tracked frequency. The grouping reflects how often they appear in reported cases and user accounts, which is weaker ground than a clinical trial. The serious events in the last group come from individual published case reports — we know nothing about how often they occur."
+      "cs": "Uvedené účinky nejsou setříděné podle měřené frekvence, protože žádná studie frekvence nesledovala. Rozdělení vychází z toho, jak často se objevují v hlášených případech a v popisech uživatelů, což je slabší podklad než klinická studie. Závažné příhody v posledním oddílu pocházejí z jednotlivých publikovaných případů, o tom, jak často nastávají, nevíme nic.",
+      "en": "The effects listed are not sorted by measured frequency, because no study tracked frequency. The grouping reflects how often they appear in reported cases and user accounts, which is weaker ground than a clinical trial. The serious events in the last group come from individual published case reports, we know nothing about how often they occur."
     }
   },
   "contraindications": {

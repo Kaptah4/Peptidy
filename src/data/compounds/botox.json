@@ -10,8 +10,8 @@
   "isPeptide": false,
   "chemicalClass": "protein_toxin",
   "classNote": {
-    "cs": "Botulotoxin není peptid. Je to bakteriální bílkovina o hmotnosti kolem 150 kilodaltonů, tedy zhruba stokrát větší molekula než typický peptid z tohoto katalogu. Vyrábí ji bakterie Clostridium botulinum a je to jeden z nejúčinnějších známých jedů — v přípravku se dávkuje v miliardtinách gramu.\n\nV peptidových ceníkách se objevuje proto, že jde o injekčně podávaný přípravek prodávaný stejným zákazníkům stejnými kanály. Chemicky ani způsobem účinku nemá s peptidy nic společného. Rozdíl je zásadní: u peptidu znamená chyba v dávce obvykle silnější nebo slabší účinek, u botulotoxinu může znamenat ochrnutí dýchacích svalů.",
-    "en": "Botulinum toxin is not a peptide. It is a bacterial protein of about 150 kilodaltons — a molecule roughly a hundred times larger than a typical peptide in this catalogue. It is produced by the bacterium Clostridium botulinum and is one of the most potent known poisons; in the product it is dosed in billionths of a gram.\n\nIt appears in peptide price lists because it is an injectable product sold to the same customers through the same channels. Chemically and mechanistically it has nothing in common with peptides. The difference is fundamental: with a peptide, a dosing error usually means a stronger or weaker effect; with botulinum toxin it can mean paralysis of the breathing muscles."
+    "cs": "Botulotoxin není peptid. Je to bakteriální bílkovina o hmotnosti kolem 150 kilodaltonů, tedy zhruba stokrát větší molekula než typický peptid z tohoto katalogu. Vyrábí ji bakterie Clostridium botulinum a je to jeden z nejúčinnějších známých jedů, v přípravku se dávkuje v miliardtinách gramu.\n\nV peptidových ceníkách se objevuje proto, že jde o injekčně podávaný přípravek prodávaný stejným zákazníkům stejnými kanály. Chemicky ani způsobem účinku nemá s peptidy nic společného. Rozdíl je zásadní: u peptidu znamená chyba v dávce obvykle silnější nebo slabší účinek, u botulotoxinu může znamenat ochrnutí dýchacích svalů.",
+    "en": "Botulinum toxin is not a peptide. It is a bacterial protein of about 150 kilodaltons, a molecule roughly a hundred times larger than a typical peptide in this catalogue. It is produced by the bacterium Clostridium botulinum and is one of the most potent known poisons; in the product it is dosed in billionths of a gram.\n\nIt appears in peptide price lists because it is an injectable product sold to the same customers through the same channels. Chemically and mechanistically it has nothing in common with peptides. The difference is fundamental: with a peptide, a dosing error usually means a stronger or weaker effect; with botulinum toxin it can mean paralysis of the breathing muscles."
   },
   "molecularWeight": 150000,
   "categories": [
@@ -22,8 +22,8 @@
     "discoveredYear": 1820,
     "discoveredBy": "Justinus Kerner",
     "originalPurpose": {
-      "cs": "Popsán nejprve jako příčina otrav z uzenin — odtud latinské botulus, tedy klobása. Kerner jako první vyslovil myšlenku, že by se jed, který ochromuje svaly, dal léčebně využít. Trvalo přes sto padesát let, než se to podařilo.",
-      "en": "First described as the cause of sausage poisoning — hence the Latin botulus, sausage. Kerner was the first to suggest that a poison paralysing muscles might be used therapeutically. It took more than a hundred and fifty years to achieve."
+      "cs": "Popsán nejprve jako příčina otrav z uzenin, odtud latinské botulus, tedy klobása. Kerner jako první vyslovil myšlenku, že by se jed, který ochromuje svaly, dal léčebně využít. Trvalo přes sto padesát let, než se to podařilo.",
+      "en": "First described as the cause of sausage poisoning, hence the Latin botulus, sausage. Kerner was the first to suggest that a poison paralysing muscles might be used therapeutically. It took more than a hundred and fifty years to achieve."
     },
     "milestones": [
       {
@@ -72,8 +72,8 @@
   "pharmacokinetics": {
     "halfLifeSource": "manufacturer_label",
     "halfLifeNote": {
-      "cs": "Poločas v krvi je u botulotoxinu bezvýznamný údaj a záměrně zde není uveden jako číslo. Přípravek se neváže na oběh — po vpravení do svalu se naváže na nervová zakončení v jeho okolí a tam zůstává. Délka účinku, obvykle tři až čtyři měsíce, není dána vylučováním látky, ale tím, jak dlouho trvá, než nerv vytvoří nová zakončení a spojení se svalem obnoví.\n\nJde o zásadní rozdíl oproti peptidům v tomto katalogu: u nich poločas říká, jak často se dávka opakuje. Zde o intervalu rozhoduje regenerace nervu.",
-      "en": "Blood half-life is a meaningless figure for botulinum toxin and is deliberately not given here as a number. The product does not act through the circulation — once injected into a muscle it binds to nerve endings nearby and stays there. The duration of effect, usually three to four months, is not determined by elimination of the substance but by how long it takes the nerve to grow new endings and restore the connection to the muscle.\n\nThis is a fundamental difference from the peptides in this catalogue: for them, half-life tells you how often to repeat a dose. Here the interval is set by nerve regeneration."
+      "cs": "Poločas v krvi je u botulotoxinu bezvýznamný údaj a záměrně zde není uveden jako číslo. Přípravek se neváže na oběh, po vpravení do svalu se naváže na nervová zakončení v jeho okolí a tam zůstává. Délka účinku, obvykle tři až čtyři měsíce, není dána vylučováním látky, ale tím, jak dlouho trvá, než nerv vytvoří nová zakončení a spojení se svalem obnoví.\n\nJde o zásadní rozdíl oproti peptidům v tomto katalogu: u nich poločas říká, jak často se dávka opakuje. Zde o intervalu rozhoduje regenerace nervu.",
+      "en": "Blood half-life is a meaningless figure for botulinum toxin and is deliberately not given here as a number. The product does not act through the circulation, once injected into a muscle it binds to nerve endings nearby and stays there. The duration of effect, usually three to four months, is not determined by elimination of the substance but by how long it takes the nerve to grow new endings and restore the connection to the muscle.\n\nThis is a fundamental difference from the peptides in this catalogue: for them, half-life tells you how often to repeat a dose. Here the interval is set by nerve regeneration."
     }
   },
   "evidence": {
@@ -142,8 +142,8 @@
         "en": "There are documented cases of botulism poisoning after injections with counterfeit product or administration by unqualified individuals, including hospitalisations and antitoxin treatment."
       },
       {
-        "cs": "Toxin se může z místa vpichu rozšířit do okolí a ochromit svaly, které ochromit neměl — včetně svalů zajišťujících polykání a dýchání.",
-        "en": "The toxin can spread from the injection site and paralyse muscles it was not meant to — including those responsible for swallowing and breathing."
+        "cs": "Toxin se může z místa vpichu rozšířit do okolí a ochromit svaly, které ochromit neměl, včetně svalů zajišťujících polykání a dýchání.",
+        "en": "The toxin can spread from the injection site and paralyse muscles it was not meant to, including those responsible for swallowing and breathing."
       },
       {
         "cs": "Bezpečné podání závisí na znalosti anatomie obličeje. Bez ní nejde odhadnout, kam se účinek rozšíří.",
@@ -184,13 +184,13 @@
       },
       {
         "cs": "Dlouhodobé vyřazení mimických svalů vede k jejich úbytku, což je změna, která se plně nevrátí.",
-        "en": "Long-term deactivation of facial muscles leads to their atrophy — a change that does not fully reverse."
+        "en": "Long-term deactivation of facial muscles leads to their atrophy, a change that does not fully reverse."
       }
     ]
   },
   "mechanism": {
-    "cs": "Toxin se naváže na zakončení nervu v místě, kde se nerv stýká se svalem, a proniká dovnitř. Uvnitř rozštěpí bílkovinu, bez které nemůže nervová buňka vylít acetylcholin — přenašeč, jímž nerv svalu velí ke stahu. Povel se tak nemá čím přenést a sval zůstává uvolněný.\n\nÚčinek pomine až tehdy, když nerv vytvoří nová zakončení, obvykle za tři až čtyři měsíce. Poškozený nerv se tedy opraví; toxin se nevyplaví.",
-    "en": "The toxin binds to nerve endings where the nerve meets the muscle and enters them. Inside, it cleaves a protein without which the nerve cell cannot release acetylcholine — the messenger by which the nerve commands the muscle to contract. The command has no way to cross, and the muscle stays relaxed.\n\nThe effect wears off only when the nerve grows new endings, usually in three to four months. So the nerve repairs itself; the toxin is not washed out."
+    "cs": "Toxin se naváže na zakončení nervu v místě, kde se nerv stýká se svalem, a proniká dovnitř. Uvnitř rozštěpí bílkovinu, bez které nemůže nervová buňka vylít acetylcholin, přenašeč, jímž nerv svalu velí ke stahu. Povel se tak nemá čím přenést a sval zůstává uvolněný.\n\nÚčinek pomine až tehdy, když nerv vytvoří nová zakončení, obvykle za tři až čtyři měsíce. Poškozený nerv se tedy opraví; toxin se nevyplaví.",
+    "en": "The toxin binds to nerve endings where the nerve meets the muscle and enters them. Inside, it cleaves a protein without which the nerve cell cannot release acetylcholine, the messenger by which the nerve commands the muscle to contract. The command has no way to cross, and the muscle stays relaxed.\n\nThe effect wears off only when the nerve grows new endings, usually in three to four months. So the nerve repairs itself; the toxin is not washed out."
   },
   "mechanismSimple": {
     "cs": "Přeruší spojení mezi nervem a svalem. Nerv sice dál posílá povel ke stahu, ale ten se ke svalu nedostane, takže sval zůstane uvolněný. Vrásky, které tento sval vytvářel, se vyhladí. Účinek pomine, až nerv vypěstuje nové spojení.",
@@ -276,8 +276,8 @@
   "dosing": {
     "displayDosing": false,
     "suppressionReason": {
-      "cs": "Dávkování botulotoxinu zde záměrně neuvádíme.\n\nNejde o zdrženlivost ani o právní opatrnost. Podání je zdravotnický výkon, jehož bezpečnost stojí na znalosti anatomie obličeje, na tom, který sval se ošetřuje, kde přesně leží u konkrétního člověka, kolik jednotek do něj patří a do jaké hloubky. Tabulka čísel by tyto znalosti nenahradila, jen by vzbudila dojem, že to jde i bez nich.\n\nNavíc přípravky z neregulovaných zdrojů mají doloženou souvislost s případy otravy botulismem, hospitalizacemi a podáním antitoxinu. Šlo právě o situace, kdy někdo podával přípravek bez potřebného výcviku nebo si ho aplikoval sám. Jakékoli dávkovací schéma na této stránce by tuto praxi podpořilo.\n\nVšechno ostatní — mechanismus, historie, schválená použití, důkazy i rizika, najdete v ostatních sekcích v plném rozsahu.",
-      "en": "Dosing for botulinum toxin is deliberately not given here.\n\nThis is not reticence or legal caution. Administration is a medical procedure whose safety rests on knowledge of facial anatomy, which muscle is being treated, exactly where it lies in a particular person, how many units belong in it and at what depth. A table of numbers would not substitute for that knowledge; it would only create the impression that it can be done without it.\n\nMoreover, products from unregulated sources are documented in cases of botulism poisoning, hospitalisation and antitoxin treatment. These were precisely situations where someone administered the product without the necessary training or injected themselves. Any dosing scheme on this page would support that practice.\n\nEverything else, mechanism, history, approved uses, evidence and risks — is given in full in the other sections."
+      "cs": "Dávkování botulotoxinu zde záměrně neuvádíme.\n\nNejde o zdrženlivost ani o právní opatrnost. Podání je zdravotnický výkon, jehož bezpečnost stojí na znalosti anatomie obličeje, na tom, který sval se ošetřuje, kde přesně leží u konkrétního člověka, kolik jednotek do něj patří a do jaké hloubky. Tabulka čísel by tyto znalosti nenahradila, jen by vzbudila dojem, že to jde i bez nich.\n\nNavíc přípravky z neregulovaných zdrojů mají doloženou souvislost s případy otravy botulismem, hospitalizacemi a podáním antitoxinu. Šlo právě o situace, kdy někdo podával přípravek bez potřebného výcviku nebo si ho aplikoval sám. Jakékoli dávkovací schéma na této stránce by tuto praxi podpořilo.\n\nVšechno ostatní (mechanismus, historie, schválená použití, důkazy i rizika) najdete v ostatních sekcích v plném rozsahu.",
+      "en": "Dosing for botulinum toxin is deliberately not given here.\n\nThis is not reticence or legal caution. Administration is a medical procedure whose safety rests on knowledge of facial anatomy, which muscle is being treated, exactly where it lies in a particular person, how many units belong in it and at what depth. A table of numbers would not substitute for that knowledge; it would only create the impression that it can be done without it.\n\nMoreover, products from unregulated sources are documented in cases of botulism poisoning, hospitalisation and antitoxin treatment. These were precisely situations where someone administered the product without the necessary training or injected themselves. Any dosing scheme on this page would support that practice.\n\nEverything else (mechanism, history, approved uses, evidence and risks) is given in full in the other sections."
     },
     "dataAvailable": true,
     "dataOrigin": "approved_label",
@@ -286,8 +286,8 @@
     ],
     "unit": "units",
     "notes": {
-      "cs": "Dávkuje se v jednotkách biologické účinnosti, ne v miligramech. Jednotky navíc nejsou mezi přípravky různých výrobců zaměnitelné — stejné číslo znamená u jiné značky jinou sílu. Toto je jeden z důvodů, proč je podání vyhrazeno vyškolenému zdravotníkovi.",
-      "en": "It is dosed in units of biological activity, not milligrams. Units are also not interchangeable between manufacturers — the same number means a different strength for another brand. This is one reason administration is reserved for trained healthcare professionals."
+      "cs": "Dávkuje se v jednotkách biologické účinnosti, ne v miligramech. Jednotky navíc nejsou mezi přípravky různých výrobců zaměnitelné, stejné číslo znamená u jiné značky jinou sílu. Toto je jeden z důvodů, proč je podání vyhrazeno vyškolenému zdravotníkovi.",
+      "en": "It is dosed in units of biological activity, not milligrams. Units are also not interchangeable between manufacturers, the same number means a different strength for another brand. This is one reason administration is reserved for trained healthcare professionals."
     }
   },
   "cycling": {
@@ -391,11 +391,11 @@
     },
     "reversibility": {
       "cs": "Nežádoucí účinky odezní, až se obnoví nervová zakončení, tedy obvykle za týdny až měsíce. Neexistuje způsob, jak účinek zrušit dřív: to je zásadní rozdíl oproti látkám, které stačí vysadit.",
-      "en": "Adverse effects resolve once nerve endings regenerate, usually over weeks to months. There is no way to reverse the effect sooner — a fundamental difference from substances you can simply stop taking."
+      "en": "Adverse effects resolve once nerve endings regenerate, usually over weeks to months. There is no way to reverse the effect sooner, a fundamental difference from substances you can simply stop taking."
     },
     "note": {
-      "cs": "Frekvence pocházejí z registračních studií registrovaných přípravků podávaných zdravotníky. Na přípravek z neregulovaného zdroje nebo na podání bez výcviku se nevztahují — tam vzniklá poškození popsaná zdravotnickými úřady žádnou známou četnost nemají, protože se nikde systematicky nesbírají.",
-      "en": "The frequencies come from registration trials of registered products administered by healthcare professionals. They do not apply to product from an unregulated source or to administration without training — the harms documented there by health authorities have no known frequency, because nobody collects them systematically."
+      "cs": "Frekvence pocházejí z registračních studií registrovaných přípravků podávaných zdravotníky. Na přípravek z neregulovaného zdroje nebo na podání bez výcviku se nevztahují, tam vzniklá poškození popsaná zdravotnickými úřady žádnou známou četnost nemají, protože se nikde systematicky nesbírají.",
+      "en": "The frequencies come from registration trials of registered products administered by healthcare professionals. They do not apply to product from an unregulated source or to administration without training, the harms documented there by health authorities have no known frequency, because nobody collects them systematically."
     }
   },
   "contraindications": {

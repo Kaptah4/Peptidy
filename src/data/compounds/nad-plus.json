@@ -9,8 +9,8 @@
   "isPeptide": false,
   "chemicalClass": "nucleotide",
   "classNote": {
-    "cs": "NAD+ není peptid. Je to dinukleotid — molekula složená ze dvou nukleotidů spojených fosfátovým můstkem, tedy chemicky příbuzná stavebním kamenům DNA a RNA, ne bílkovinám. Neobsahuje jedinou aminokyselinu.\n\nV peptidových ceníkách se objevuje proto, že se prodává ve stejné podobě jako peptidy: jako prášek v lahvičce k naředění a injekčnímu podání, přes stejné distribuční kanály a stejné zákazníky. Společný je způsob prodeje, ne chemie. Rozdíl má praktický dopad: NAD+ se chová jinak při skladování, jinak se odbourává a nevztahuje se na něj nic z toho, co platí o stabilitě peptidů.",
-    "en": "NAD+ is not a peptide. It is a dinucleotide — a molecule of two nucleotides joined by a phosphate bridge, chemically related to the building blocks of DNA and RNA, not to proteins. It contains no amino acids at all.\n\nIt appears in peptide price lists because it is sold in the same form as peptides: powder in a vial for reconstitution and injection, through the same channels to the same customers. What they share is the sales route, not the chemistry. The difference matters in practice: NAD+ behaves differently in storage, is broken down differently, and nothing that applies to peptide stability applies to it."
+    "cs": "NAD+ není peptid. Je to dinukleotid, molekula složená ze dvou nukleotidů spojených fosfátovým můstkem, tedy chemicky příbuzná stavebním kamenům DNA a RNA, ne bílkovinám. Neobsahuje jedinou aminokyselinu.\n\nV peptidových ceníkách se objevuje proto, že se prodává ve stejné podobě jako peptidy: jako prášek v lahvičce k naředění a injekčnímu podání, přes stejné distribuční kanály a stejné zákazníky. Společný je způsob prodeje, ne chemie. Rozdíl má praktický dopad: NAD+ se chová jinak při skladování, jinak se odbourává a nevztahuje se na něj nic z toho, co platí o stabilitě peptidů.",
+    "en": "NAD+ is not a peptide. It is a dinucleotide, a molecule of two nucleotides joined by a phosphate bridge, chemically related to the building blocks of DNA and RNA, not to proteins. It contains no amino acids at all.\n\nIt appears in peptide price lists because it is sold in the same form as peptides: powder in a vial for reconstitution and injection, through the same channels to the same customers. What they share is the sales route, not the chemistry. The difference matters in practice: NAD+ behaves differently in storage, is broken down differently, and nothing that applies to peptide stability applies to it."
   },
   "molecularWeight": 663.43,
   "categories": [
@@ -22,7 +22,7 @@
     "discoveredYear": 1906,
     "discoveredBy": "Arthur Harden a William Young",
     "originalPurpose": {
-      "cs": "Objeven při výzkumu kvašení jako látka nutná k tomu, aby kvasinkový výtažek zpracoval cukr. Nešlo o doplněk ani lék — byla to základní součást buněčného metabolismu, kterou má každá živá buňka.",
+      "cs": "Objeven při výzkumu kvašení jako látka nutná k tomu, aby kvasinkový výtažek zpracoval cukr. Nešlo o doplněk ani lék, byla to základní součást buněčného metabolismu, kterou má každá živá buňka.",
       "en": "Discovered during fermentation research as a substance required for a yeast extract to process sugar. It was neither a supplement nor a drug: it is a basic component of cellular metabolism present in every living cell."
     },
     "milestones": [
@@ -51,8 +51,8 @@
       {
         "year": 2024,
         "event": {
-          "cs": "Nitrožilní NAD+ se rozšířilo do tisíců wellness a infuzních klinik po celém světě — výrazně dřív, než k němu vznikla použitelná humánní data.",
-          "en": "Intravenous NAD+ spread to thousands of wellness and infusion clinics worldwide — well before usable human data existed for it."
+          "cs": "Nitrožilní NAD+ se rozšířilo do tisíců wellness a infuzních klinik po celém světě, výrazně dřív, než k němu vznikla použitelná humánní data.",
+          "en": "Intravenous NAD+ spread to thousands of wellness and infusion clinics worldwide, well before usable human data existed for it."
         }
       }
     ],
@@ -68,8 +68,8 @@
       "en": "Talking about a half-life for NAD+ is misleading. It is not a drug that is given and then disappears: it is a normal part of metabolism that the body continuously makes and consumes, with turnover on the order of minutes. Administered NAD+ is also largely broken down into smaller units before reaching cells, which then reassemble them inside.\n\nA pilot study showed that during a six-hour infusion the blood level did not change until after two hours. That alone says the relationship between the dose given and what happens inside cells is not straightforward."
     },
     "oralBioavailability": {
-      "cs": "Podaný ústy se z velké části rozloží v trávicím traktu. To je hlavní argument zastánců nitrožilního podání — obchází trávení. Že se látka dostane do krve, ale ještě neznamená, že se dostane tam, kde má působit.",
-      "en": "Taken orally it is largely broken down in the digestive tract. That is the main argument of proponents of intravenous use — it bypasses digestion. But getting the substance into the blood does not yet mean getting it where it is supposed to act."
+      "cs": "Podaný ústy se z velké části rozloží v trávicím traktu. To je hlavní argument zastánců nitrožilního podání, obchází trávení. Že se látka dostane do krve, ale ještě neznamená, že se dostane tam, kde má působit.",
+      "en": "Taken orally it is largely broken down in the digestive tract. That is the main argument of proponents of intravenous use, it bypasses digestion. But getting the substance into the blood does not yet mean getting it where it is supposed to act."
     },
     "metabolism": {
       "cs": "Rozkládá se na nikotinamid a další stavební jednotky, které buňky vstřebávají a znovu z nich NAD+ skládají. Cesta dovnitř buňky tedy zřejmě nevede přes celou molekulu.",
@@ -79,8 +79,8 @@
   "evidence": {
     "grade": "C",
     "summary": {
-      "cs": "Že NAD+ je pro buněčný metabolismus nezbytný, je základní biochemie mimo jakoukoli pochybnost. To ale není totéž jako doklad, že jeho podání do žíly něčemu pomůže.\n\nHumánní data k nitrožilnímu podání jsou tenká: pilotní studie sledující metabolismus během infuze a menší práce o snášenlivosti. Jde o studie zaměřené na to, co se v těle děje a zda je podání snesitelné, ne na to, jestli přináší nějaký užitek. Účinky, kvůli kterým se infuze prodávají, více energie, zpomalení stárnutí, lepší soustředění — v kontrolovaných humánních studiích doloženy nejsou.\n\nJde o názorný příklad rozdílu mezi tím, že látka je v těle důležitá, a tím, že její dodání zvenčí něco změní.",
-      "en": "That NAD+ is essential to cellular metabolism is basic biochemistry beyond any doubt. That is not the same as evidence that putting it into a vein helps with anything.\n\nHuman data for intravenous use are thin: pilot studies tracking metabolism during infusion and smaller work on tolerability. These are studies of what happens in the body and whether administration is tolerable, not of whether it brings any benefit. The effects the infusions are sold for, more energy, slower ageing, better focus — are not documented in controlled human trials.\n\nIt is a clear illustration of the difference between a substance being important in the body and supplying it from outside changing anything."
+      "cs": "Že NAD+ je pro buněčný metabolismus nezbytný, je základní biochemie mimo jakoukoli pochybnost. To ale není totéž jako doklad, že jeho podání do žíly něčemu pomůže.\n\nHumánní data k nitrožilnímu podání jsou tenká: pilotní studie sledující metabolismus během infuze a menší práce o snášenlivosti. Jde o studie zaměřené na to, co se v těle děje a zda je podání snesitelné, ne na to, jestli přináší nějaký užitek. Účinky, kvůli kterým se infuze prodávají (více energie, zpomalení stárnutí, lepší soustředění), v kontrolovaných humánních studiích doloženy nejsou.\n\nJde o názorný příklad rozdílu mezi tím, že látka je v těle důležitá, a tím, že její dodání zvenčí něco změní.",
+      "en": "That NAD+ is essential to cellular metabolism is basic biochemistry beyond any doubt. That is not the same as evidence that putting it into a vein helps with anything.\n\nHuman data for intravenous use are thin: pilot studies tracking metabolism during infusion and smaller work on tolerability. These are studies of what happens in the body and whether administration is tolerable, not of whether it brings any benefit. The effects the infusions are sold for (more energy, slower ageing, better focus) are not documented in controlled human trials.\n\nIt is a clear illustration of the difference between a substance being important in the body and supplying it from outside changing anything."
     },
     "humanTrialCount": 3,
     "largestHumanTrialN": 30,
@@ -137,8 +137,8 @@
         "en": "Nobody has monitored safety with repeated long-term administration."
       },
       {
-        "cs": "Samotná látka je tělu vlastní a v obvyklých dávkách nemá popsanou závažnou toxicitu — proto R2, ne vyšší.",
-        "en": "The substance itself is endogenous and has no documented serious toxicity at usual doses — hence R2, not higher."
+        "cs": "Samotná látka je tělu vlastní a v obvyklých dávkách nemá popsanou závažnou toxicitu, proto R2, ne vyšší.",
+        "en": "The substance itself is endogenous and has no documented serious toxicity at usual doses, hence R2, not higher."
       }
     ],
     "knownSeriousEvents": [
@@ -164,8 +164,8 @@
     ]
   },
   "mechanism": {
-    "cs": "NAD+ je přenašeč elektronů, bez kterého se v buňce neobejde získávání energie ze živin. Zároveň slouží jako palivo pro enzymy sirtuiny a PARP, které se podílejí na opravách DNA a na regulaci genů — odtud pochází spojení s tématem stárnutí.\n\nSlabým místem není tato biochemie, ale krok mezi ní a infuzí. Podaná molekula se z velké části rozloží dřív, než se dostane do buňky, a co se uvnitř buňky po infuzi skutečně děje, publikované humánní práce neukazují.",
-    "en": "NAD+ is an electron carrier without which cells cannot extract energy from nutrients. It also fuels the sirtuin and PARP enzymes involved in DNA repair and gene regulation — hence the connection to ageing.\n\nThe weak point is not this biochemistry but the step between it and an infusion. The administered molecule is largely broken down before reaching the cell, and what actually happens inside cells after an infusion is not shown by the published human work."
+    "cs": "NAD+ je přenašeč elektronů, bez kterého se v buňce neobejde získávání energie ze živin. Zároveň slouží jako palivo pro enzymy sirtuiny a PARP, které se podílejí na opravách DNA a na regulaci genů, odtud pochází spojení s tématem stárnutí.\n\nSlabým místem není tato biochemie, ale krok mezi ní a infuzí. Podaná molekula se z velké části rozloží dřív, než se dostane do buňky, a co se uvnitř buňky po infuzi skutečně děje, publikované humánní práce neukazují.",
+    "en": "NAD+ is an electron carrier without which cells cannot extract energy from nutrients. It also fuels the sirtuin and PARP enzymes involved in DNA repair and gene regulation, hence the connection to ageing.\n\nThe weak point is not this biochemistry but the step between it and an infusion. The administered molecule is largely broken down before reaching the cell, and what actually happens inside cells after an infusion is not shown by the published human work."
   },
   "mechanismSimple": {
     "cs": "Je to pomocná molekula, kterou buňky potřebují, aby z jídla získaly energii. S věkem jí v tkáních ubývá a odtud vzešel nápad ji doplňovat. Háček je v tom, že co se nakape do žíly, se z velké části rozloží dřív, než se to dostane dovnitř buněk.",
@@ -212,7 +212,7 @@
       "verdict": "partially_supported",
       "explanation": {
         "cs": "Do krve se skutečně dostane celá dávka, to je definice nitrožilního podání. Jenže vstřebatelnost do krve není totéž co dostupnost uvnitř buňky, kde NAD+ působí. Podaná molekula se z velké části rozloží na menší jednotky, které se teprve v buňce znovu skládají, což je stejná cesta, jakou fungují prekurzory podávané ústy.",
-        "en": "The whole dose does reach the blood; that is the definition of intravenous administration. But bioavailability to blood is not the same as availability inside the cell, where NAD+ acts. The administered molecule is largely broken into smaller units that are only reassembled inside the cell — the same route by which oral precursors work."
+        "en": "The whole dose does reach the blood; that is the definition of intravenous administration. But bioavailability to blood is not the same as availability inside the cell, where NAD+ acts. The administered molecule is largely broken into smaller units that are only reassembled inside the cell, the same route by which oral precursors work."
       }
     },
     {
@@ -248,8 +248,8 @@
     ],
     "unit": "mg",
     "notes": {
-      "cs": "Dávkování na infuzních klinikách nevychází z klinických studií, žádná studie neurčila dávku, při které by byl doložen užitek. Pilotní práce používaly řádově stovky miligramů podávané pomalu po dobu hodin, a to se záměrem sledovat metabolismus, ne léčit.\n\nRozhodující je rychlost, ne jen množství. Nepříjemné pocity při infuzi rostou přímo s tím, jak rychle látka kape. Nitrožilní podání je navíc zdravotnický výkon, který patří do rukou zdravotníka — riziko se netýká jen látky, ale i sterility a zavedení kanyly.",
-      "en": "Dosing at infusion clinics does not derive from clinical trials, no study has established a dose at which benefit is documented. Pilot work used on the order of hundreds of milligrams given slowly over hours, and with the aim of tracking metabolism, not treating.\n\nRate matters, not just amount. Discomfort during infusion rises directly with how fast the substance runs in. Intravenous administration is also a medical procedure belonging in the hands of a healthcare professional — the risk concerns not only the substance but sterility and cannulation."
+      "cs": "Dávkování na infuzních klinikách nevychází z klinických studií, žádná studie neurčila dávku, při které by byl doložen užitek. Pilotní práce používaly řádově stovky miligramů podávané pomalu po dobu hodin, a to se záměrem sledovat metabolismus, ne léčit.\n\nRozhodující je rychlost, ne jen množství. Nepříjemné pocity při infuzi rostou přímo s tím, jak rychle látka kape. Nitrožilní podání je navíc zdravotnický výkon, který patří do rukou zdravotníka, riziko se netýká jen látky, ale i sterility a zavedení kanyly.",
+      "en": "Dosing at infusion clinics does not derive from clinical trials, no study has established a dose at which benefit is documented. Pilot work used on the order of hundreds of milligrams given slowly over hours, and with the aim of tracking metabolism, not treating.\n\nRate matters, not just amount. Discomfort during infusion rises directly with how fast the substance runs in. Intravenous administration is also a medical procedure belonging in the hands of a healthcare professional, the risk concerns not only the substance but sterility and cannulation."
     }
   },
   "cycling": {
@@ -276,8 +276,8 @@
     },
     "lightSensitive": true,
     "notes": {
-      "cs": "Pro nitrožilní podání se nesmí použít bakteriostatická voda s benzylalkoholem ve velkém objemu — pro infuze se používá sterilní fyziologický roztok. Toto je jeden z bodů, kde se postup pro NAD+ liší od postupu pro peptidy, a záměna má reálné důsledky.",
-      "en": "For intravenous use, bacteriostatic water with benzyl alcohol must not be used in large volume — infusions use sterile saline. This is one of the points where the procedure for NAD+ differs from that for peptides, and confusing them has real consequences."
+      "cs": "Pro nitrožilní podání se nesmí použít bakteriostatická voda s benzylalkoholem ve velkém objemu, pro infuze se používá sterilní fyziologický roztok. Toto je jeden z bodů, kde se postup pro NAD+ liší od postupu pro peptidy, a záměna má reálné důsledky.",
+      "en": "For intravenous use, bacteriostatic water with benzyl alcohol must not be used in large volume, infusions use sterile saline. This is one of the points where the procedure for NAD+ differs from that for peptides, and confusing them has real consequences."
     }
   },
   "sideEffects": {

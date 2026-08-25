@@ -151,17 +151,17 @@
     "generic": "No data have been published for this substance in this section.",
     "milestones": "No documented milestones can be traced for this substance.",
     "findings": "No specific findings have been published for this substance to point to.",
-    "seriousEvents": "No serious events have been published. For a substance nobody monitors systematically, that does not mean none occurred — there is nowhere to report them.",
+    "seriousEvents": "No serious events have been published. For a substance nobody monitors systematically, that does not mean none occurred, there is nowhere to report them.",
     "theoreticalConcerns": "No theoretical concerns have been raised in the literature.",
     "claimedUses": "No specific claimed use attaches to this substance.",
-    "demonstratedEffects": "No effect has been demonstrated in humans. That is not the same as the substance not working — it means nobody has checked.",
+    "demonstratedEffects": "No effect has been demonstrated in humans. That is not the same as the substance not working, it means nobody has checked.",
     "dosing": "There is no dosing derived from human trials or a registration document for this substance.",
     "reconstitutionNotApplicable": "This substance is not reconstituted. It comes as a ready-made solution or is given by another route.",
     "sideEffectFrequency": "No data on the frequency of adverse effects have been published. There was no registration trial and nobody monitored users systematically.",
     "seriousSideEffects": "No serious adverse effects have been published. That says more about nobody looking than about there being none.",
-    "absoluteContraindications": "No absolute contraindications have been established. For an unregistered substance, nobody set them — there is no one to.",
+    "absoluteContraindications": "No absolute contraindications have been established. For an unregistered substance, nobody set them, there is no one to.",
     "relativeContraindications": "No relative contraindications have been established.",
-    "populations": "For special populations — pregnancy, breastfeeding, adolescents, older adults, cancer history — there are no data on this substance.",
+    "populations": "For special populations (pregnancy, breastfeeding, adolescents, older adults, cancer history) there are no data on this substance.",
     "drugInteractions": "Interactions with other medicines have not been studied for this substance. The absence of a record does not mean interactions do not exist.",
     "stopSignals": "No specific warning signs for stopping have been published.",
     "monitoring": "No specific monitoring is suggested, because there is nothing established about this substance's effects in humans to monitor.",
@@ -202,7 +202,7 @@
     "length_other": "{{count}} amino acids",
     "unknownSequence_one": "The sequence is not shown here. The chain is {{count}} amino acid long.",
     "unknownSequence_other": "The sequence is not shown here. The chain is {{count}} amino acids long.",
-    "nonPeptideNote": "This substance is not a peptide but {{className}}. It has no amino acid chain — the diagram shows how the molecule is actually built.",
+    "nonPeptideNote": "This substance is not a peptide but {{className}}. It has no amino acid chain, the diagram shows how the molecule is actually built.",
     "property": {
       "hydrophobic": "hydrophobic",
       "polar": "polar",
@@ -362,7 +362,7 @@
     },
     "combinations": {
       "title": "About combinations",
-      "body": "This is not a list of recommended combinations. For the vast majority of pairs there are no data at all on giving them together in humans — so every combination is a step into the unknown, even when both substances look well studied on their own."
+      "body": "This is not a list of recommended combinations. For the vast majority of pairs there are no data at all on giving them together in humans, so every combination is a step into the unknown, even when both substances look well studied on their own."
     },
     "incomplete": {
       "title": "Incomplete record",
@@ -371,13 +371,13 @@
   },
   "firstRun": {
     "title": "Before you start",
-    "purpose": "This app is an educational and reference overview of published scientific data. It is not medical advice and not a how-to guide. Its purpose is to show what we actually know about these substances — and above all what we don't.",
+    "purpose": "This app is an educational and reference overview of published scientific data. It is not medical advice and not a how-to guide. Its purpose is to show what we actually know about these substances, and above all what we don't.",
     "notApproved": "Most of the substances listed are not approved for human use anywhere in the world. Using them without medical supervision is not recommended.",
     "pricing": "The prices shown are indicative and refer to an unregulated market where nobody guarantees what a product actually contains.",
     "accept": "I understand",
     "fullText": "Read the full text"
   },
   "disclaimer": {
-    "footerLink": "Educational reference, not medical advice — see the About page"
+    "footerLink": "Educational reference, not medical advice, see the About page"
   }
 }
