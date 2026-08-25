@@ -2,6 +2,7 @@ import type {
   Category,
   Compound,
   EvidenceGrade,
+  MarketPresence,
   RegulatoryStatus,
   RiskTier,
   Route,
@@ -14,7 +15,7 @@ import type {
 
 export type HalfLifeBand = "all" | "short" | "medium" | "long" | "unknown";
 export type PeptideFilter = "all" | "peptide" | "nonPeptide";
-export type SortKey = "name" | "evidence" | "risk";
+export type SortKey = "name" | "evidence" | "risk" | "presence";
 
 export type CatalogFilters = {
   query: string;
@@ -24,6 +25,7 @@ export type CatalogFilters = {
   peptide: PeptideFilter;
   routes: Route[];
   regulatory: RegulatoryStatus[];
+  presence: MarketPresence[];
   halfLife: HalfLifeBand;
   hideR4: boolean;
   sort: SortKey;
@@ -37,6 +39,7 @@ export const EMPTY_FILTERS: CatalogFilters = {
   peptide: "all",
   routes: [],
   regulatory: [],
+  presence: [],
   halfLife: "all",
   hideR4: false,
   sort: "name",
@@ -71,6 +74,11 @@ function matchesHalfLife(compound: Compound, band: HalfLifeBand): boolean {
 }
 
 const GRADE_ORDER: Record<EvidenceGrade, number> = { A: 0, B: 1, C: 2, D: 3, E: 4 };
+const PRESENCE_ORDER: Record<MarketPresence, number> = {
+  widespread: 0,
+  occasional: 1,
+  rare: 2,
+};
 const TIER_ORDER: Record<RiskTier, number> = { R1: 0, R2: 1, R3: 2, R4: 3 };
 
 export function filterCompounds(
@@ -113,6 +121,10 @@ export function filterCompounds(
       return false;
     }
 
+    if (filters.presence.length > 0 && !filters.presence.includes(compound.marketPresence)) {
+      return false;
+    }
+
     if (!matchesHalfLife(compound, filters.halfLife)) return false;
 
     return true;
@@ -132,6 +144,13 @@ export function filterCompounds(
       (a, b) => TIER_ORDER[a.risk.tier] - TIER_ORDER[b.risk.tier] || byName(a, b),
     );
   }
+  if (filters.sort === "presence") {
+    // Nejrozšířenější nahoře. Není to obliba, jen odhad, co člověk potká nejčastěji.
+    return result.sort(
+      (a, b) =>
+        PRESENCE_ORDER[a.marketPresence] - PRESENCE_ORDER[b.marketPresence] || byName(a, b),
+    );
+  }
   return result.sort(byName);
 }
 
@@ -143,6 +162,7 @@ export function activeFilterCount(filters: CatalogFilters): number {
     filters.tiers.length +
     filters.routes.length +
     filters.regulatory.length +
+    filters.presence.length +
     (filters.peptide === "all" ? 0 : 1) +
     (filters.halfLife === "all" ? 0 : 1) +
     (filters.hideR4 ? 1 : 0)

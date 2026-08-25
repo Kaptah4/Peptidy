@@ -48,7 +48,8 @@
     "sortBy": {
       "name": "By name",
       "evidence": "By strength of evidence",
-      "risk": "By risk"
+      "risk": "By risk",
+      "presence": "by market presence"
     },
     "type": "Type",
     "hideR4": "Hide R4",
@@ -62,7 +63,9 @@
       "unknown": "unknown"
     },
     "regulatory": "Regulatory status",
-    "reset": "Clear all filters"
+    "reset": "Clear all filters",
+    "presence": "Presence on the market",
+    "presenceNote": "An editorial estimate of how often a substance appears in listings and in community practice. These are not measured sales data, because nobody publishes those, and it says nothing about quality or effect."
   },
   "detail": {
     "notFound": "No such compound in the catalog."
@@ -573,5 +576,10 @@
     "pickedHint": "Now tap the row it belongs to.",
     "export": "Save as image",
     "link": "Tier list"
+  },
+  "marketPresence": {
+    "widespread": "widely sold",
+    "occasional": "sometimes offered",
+    "rare": "marginal"
   }
 }

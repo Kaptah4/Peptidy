@@ -82,3 +82,35 @@ describe("počítadlo zapnutých filtrů", () => {
     ).toBe(5);
   });
 });
+
+describe("rozšířenost na trhu", () => {
+  it("filtr nechá jen látky se zvolenou rozšířeností", () => {
+    const widespread = filterCompounds(COMPOUNDS, { ...EMPTY_FILTERS, presence: ["widespread"] });
+
+    expect(widespread.length).toBeGreaterThan(0);
+    expect(widespread.every((c) => c.marketPresence === "widespread")).toBe(true);
+    expect(ids(widespread)).toContain("bpc-157");
+    expect(ids(widespread)).not.toContain("shlp-6");
+  });
+
+  it("dvě hodnoty se sčítají, nefiltrují se průnikem", () => {
+    const two = filterCompounds(COMPOUNDS, {
+      ...EMPTY_FILTERS,
+      presence: ["widespread", "rare"],
+    });
+    const widespread = filterCompounds(COMPOUNDS, { ...EMPTY_FILTERS, presence: ["widespread"] });
+
+    expect(two.length).toBeGreaterThan(widespread.length);
+  });
+
+  it("řazení podle rozšířenosti dá nahoru běžně prodávané", () => {
+    const sorted = filterCompounds(COMPOUNDS, { ...EMPTY_FILTERS, sort: "presence" });
+
+    expect(sorted[0]!.marketPresence).toBe("widespread");
+    expect(sorted[sorted.length - 1]!.marketPresence).toBe("rare");
+  });
+
+  it("zapnutý filtr rozšířenosti se počítá mezi aktivní", () => {
+    expect(activeFilterCount({ ...EMPTY_FILTERS, presence: ["rare"] })).toBe(1);
+  });
+});

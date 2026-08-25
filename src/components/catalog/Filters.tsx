@@ -2,6 +2,7 @@ import { useTranslation } from "react-i18next";
 import {
   CATEGORIES,
   EVIDENCE_GRADES,
+  MARKET_PRESENCE,
   REGULATORY_STATUSES,
   RISK_TIERS,
   ROUTES,
@@ -66,7 +67,7 @@ export function Filters({
 
   const halfLifeBands: HalfLifeBand[] = ["short", "medium", "long", "unknown"];
   const peptideOptions: PeptideFilter[] = ["peptide", "nonPeptide"];
-  const sortOptions: SortKey[] = ["name", "evidence", "risk"];
+  const sortOptions: SortKey[] = ["name", "evidence", "risk", "presence"];
 
   return (
     <div className="rounded-xl border border-line bg-surface px-3.5 py-3">
@@ -91,6 +92,25 @@ export function Filters({
         <Chip active={filters.hideR4} onClick={() => set({ hideR4: !filters.hideR4 })}>
           {t("filters.hideR4")}
         </Chip>
+      </Group>
+
+      {/*
+        * Rozšířenost není měřená obliba, ale redakční odhad. Vysvětlení je
+        * hned pod skupinou, aby se z odhadu nestalo tvrdé číslo.
+        */}
+      <Group label={t("filters.presence")}>
+        {MARKET_PRESENCE.map((option) => (
+          <Chip
+            key={option}
+            active={filters.presence.includes(option)}
+            onClick={() => set({ presence: toggle(filters.presence, option) })}
+          >
+            {t(`marketPresence.${option}`)}
+          </Chip>
+        ))}
+        <p className="mt-2 w-full text-xs leading-relaxed text-ink-dim">
+          {t("filters.presenceNote")}
+        </p>
       </Group>
 
       <Group label={t("evidence.axis")}>

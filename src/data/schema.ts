@@ -168,6 +168,16 @@ export const SOURCE_TYPES = [
 ] as const;
 export type SourceType = (typeof SOURCE_TYPES)[number];
 
+/**
+ * Jak často se látka na trhu vyskytuje.
+ *
+ * Není to měřená obliba, protože žádná použitelná data o prodejích
+ * neexistují. Je to redakční odhad podle toho, jak běžně se látka objevuje
+ * v nabídkách a v komunitní praxi, a v aplikaci se tak i popisuje.
+ */
+export const MARKET_PRESENCE = ["widespread", "occasional", "rare"] as const;
+export type MarketPresence = (typeof MARKET_PRESENCE)[number];
+
 /** Dvanáct kategorií katalogu. Určuje ikonu i filtr. */
 export const CATEGORIES = [
   "metabolic",
@@ -275,6 +285,8 @@ export type Compound = {
 
   categories: Category[];
   primaryCategory: Category;
+  /** Redakční odhad rozšířenosti na trhu, ne měřená obliba. */
+  marketPresence: MarketPresence;
 
   history: {
     discoveredYear?: number;

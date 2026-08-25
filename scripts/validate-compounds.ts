@@ -13,6 +13,7 @@ import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import {
   CATEGORIES,
+  MARKET_PRESENCE,
   CHEMICAL_CLASSES,
   DOSE_UNITS,
   DOSING_ORIGINS,
@@ -148,6 +149,9 @@ function validateCompound(raw: unknown, knownIds: Set<string>) {
   if (Array.isArray(c.categories) && !c.categories.includes(c.primaryCategory)) {
     fail("primaryCategory", "není obsažena v categories");
   }
+
+  // Rozšířenost je redakční odhad, ale hodnota musí být ze seznamu.
+  checkEnum(c.marketPresence, MARKET_PRESENCE, "marketPresence");
 
   // Sekvence dává smysl jen u peptidů — u nepeptidů se kreslí schéma třídy.
   if (c.sequence !== undefined) {

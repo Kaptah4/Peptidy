@@ -50,7 +50,8 @@
     "sortBy": {
       "name": "Podle názvu",
       "evidence": "Podle síly důkazů",
-      "risk": "Podle rizika"
+      "risk": "Podle rizika",
+      "presence": "podle rozšířenosti"
     },
     "type": "Typ látky",
     "hideR4": "Skrýt R4",
@@ -64,7 +65,9 @@
       "unknown": "neznámý"
     },
     "regulatory": "Regulační status",
-    "reset": "Zrušit všechny filtry"
+    "reset": "Zrušit všechny filtry",
+    "presence": "Rozšířenost na trhu",
+    "presenceNote": "Redakční odhad podle toho, jak často se látka objevuje v nabídkách a v komunitní praxi. Nejsou to měřená data o prodejích, protože ta nikdo nezveřejňuje, a o kvalitě ani účinku to nevypovídá nic."
   },
   "detail": {
     "notFound": "Taková látka v katalogu není."
@@ -591,5 +594,10 @@
     "pickedHint": "Teď klepněte na pruh, do kterého látka patří.",
     "export": "Uložit jako obrázek",
     "link": "Tier list"
+  },
+  "marketPresence": {
+    "widespread": "běžně k sehnání",
+    "occasional": "občas v nabídce",
+    "rare": "okrajové"
   }
 }
