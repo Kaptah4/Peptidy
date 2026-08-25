@@ -563,5 +563,24 @@
     "noRecordDetail": "The catalogue says nothing about giving this pair together. That is the most common case, and it means the combination is unknown, not that it is fine.",
     "recordedIn": "The relationship is recorded under",
     "disclaimer": "An absent record is not a recommendation. For most pairs in this catalogue there are no human data on combined use, so every combination is a step into the unknown, even when both substances look well studied on their own."
+  },
+  "tierList": {
+    "title": "Tier list",
+    "intro": "Four views of the same substances. Two are computed from data and cannot be changed; two you arrange yourself.",
+    "axis": {
+      "evidence": "Strength of evidence",
+      "risk": "Risk",
+      "subjective": "Subjective effect",
+      "value": "Value for money"
+    },
+    "derivedNote": "This axis is computed from data and cannot be rearranged. For evidence, S corresponds to grade A and D to grade E; for risk, S corresponds to R1 and F to R4.",
+    "subjectiveNote": "This axis is entirely yours. No data exist on subjective effect or value for money, so the app will not presume to fill it in.",
+    "category": "Category",
+    "allCategories": "all categories",
+    "pool": "Unassigned",
+    "poolHint": "Tap a substance and then the row it belongs to.",
+    "pickedHint": "Now tap the row it belongs to.",
+    "export": "Save as image",
+    "link": "Tier list"
   }
 }

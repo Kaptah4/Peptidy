@@ -6,6 +6,7 @@ import { CatalogScreen } from "./screens/CatalogScreen";
 import { CompoundDetail } from "./screens/CompoundDetail";
 import { Placeholder } from "./screens/Placeholder";
 import { EducationChapterScreen, EducationScreen } from "./screens/EducationScreen";
+import { TierListScreen } from "./screens/TierListScreen";
 import { ToolsScreen } from "./screens/ToolsScreen";
 
 export default function App() {
@@ -18,6 +19,7 @@ export default function App() {
         <Route element={<AppShell />}>
           <Route index element={<CatalogScreen />} />
           <Route path="latka/:id" element={<CompoundDetail />} />
+          <Route path="tier-list" element={<TierListScreen />} />
           <Route path="vzdelavani" element={<EducationScreen />} />
           <Route path="vzdelavani/:slug" element={<EducationChapterScreen />} />
           <Route path="nastroje/*" element={<ToolsScreen />} />

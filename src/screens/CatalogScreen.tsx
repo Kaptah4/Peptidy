@@ -1,5 +1,6 @@
 import { useMemo, useState } from "react";
 import { useTranslation } from "react-i18next";
+import { Link } from "react-router";
 import { COMPOUNDS } from "@/data/compounds";
 import { CompoundCard } from "@/components/catalog/CompoundCard";
 import { Filters } from "@/components/catalog/Filters";
@@ -21,7 +22,16 @@ export function CatalogScreen() {
   return (
     <div>
       <h1 className="mb-1 text-2xl text-ink">{t("screens.catalog.title")}</h1>
-      <p className="mb-5 text-sm text-ink-muted">{t("catalog.subtitle")}</p>
+      <p className="mb-3 text-sm text-ink-muted">{t("catalog.subtitle")}</p>
+
+      {/* Tier list pracuje nad touž množinou látek, proto vede z katalogu
+          a nemá vlastní záložku v dolní navigaci. */}
+      <Link
+        to="/tier-list"
+        className="mb-5 inline-block text-sm text-accent underline underline-offset-2"
+      >
+        {t("tierList.link")}
+      </Link>
 
       <div className="mb-3 flex gap-2">
         <label className="relative flex-1">

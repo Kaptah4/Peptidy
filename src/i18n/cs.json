@@ -581,5 +581,24 @@
     "noRecordDetail": "O společném podávání téhle dvojice katalog neuvádí nic. Je to nejčastější případ a znamená to, že se o kombinaci neví, ne že je v pořádku.",
     "recordedIn": "Vztah je zapsaný u látky",
     "disclaimer": "Absence záznamu není doporučení. U většiny dvojic v tomhle katalogu neexistují humánní data o společném podávání, takže každá kombinace je krok do neznáma, i když obě látky zvlášť vypadají prozkoumaně."
+  },
+  "tierList": {
+    "title": "Tier list",
+    "intro": "Čtyři pohledy na tytéž látky. Dva se počítají z dat a nejdou měnit, dva si řadíte sami.",
+    "axis": {
+      "evidence": "Síla důkazů",
+      "risk": "Riziko",
+      "subjective": "Subjektivní účinek",
+      "value": "Poměr cena a výkon"
+    },
+    "derivedNote": "Tahle osa se počítá z dat a přetahovat se nedá. U síly důkazů odpovídá S stupni A a D stupni E, u rizika odpovídá S tieru R1 a F tieru R4.",
+    "subjectiveNote": "Tahle osa je čistě vaše. Data k subjektivnímu účinku ani k poměru cena a výkon neexistují, takže si ji aplikace nedovolí předvyplnit.",
+    "category": "Kategorie",
+    "allCategories": "všechny kategorie",
+    "pool": "Nezařazené",
+    "poolHint": "Klepněte na látku a potom na pruh, do kterého patří.",
+    "pickedHint": "Teď klepněte na pruh, do kterého látka patří.",
+    "export": "Uložit jako obrázek",
+    "link": "Tier list"
   }
 }
