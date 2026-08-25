@@ -403,7 +403,39 @@
   },
   "pricing": {
     "displayPricing": true,
-    "bands": []
+    "bands": [
+      {
+        "region": "cn_wholesale",
+        "unit": "ml",
+        "minPerUnitUsd": 0.1,
+        "medianPerUnitUsd": 0.1833,
+        "maxPerUnitUsd": 0.2667,
+        "sampleSize": 2,
+        "capturedOn": "2026-07-06"
+      }
+    ],
+    "rawEntries": [
+      {
+        "supplierId": "A",
+        "region": "cn_wholesale",
+        "vialSize": 3,
+        "vialUnit": "ml",
+        "boxSize": 10,
+        "pricePerBoxUsd": 8,
+        "dataQuality": "confirmed",
+        "capturedOn": "2026-07-06"
+      },
+      {
+        "supplierId": "A",
+        "region": "cn_wholesale",
+        "vialSize": 10,
+        "vialUnit": "ml",
+        "boxSize": 10,
+        "pricePerBoxUsd": 10,
+        "dataQuality": "confirmed",
+        "capturedOn": "2026-07-06"
+      }
+    ]
   },
   "visual": {
     "accentHue": 76,

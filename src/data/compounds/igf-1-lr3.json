@@ -565,7 +565,40 @@
   },
   "pricing": {
     "displayPricing": true,
-    "bands": []
+    "bands": [
+      {
+        "region": "cn_wholesale",
+        "unit": "mg",
+        "minPerUnitUsd": 11,
+        "medianPerUnitUsd": 11,
+        "maxPerUnitUsd": 11,
+        "sampleSize": 1,
+        "capturedOn": "2026-07-06"
+      }
+    ],
+    "rawEntries": [
+      {
+        "supplierId": "A",
+        "region": "cn_wholesale",
+        "vialSize": 0.1,
+        "vialUnit": "mg",
+        "boxSize": 10,
+        "pricePerBoxUsd": 95,
+        "dataQuality": "outlier",
+        "dataQualityNote": "Cena za 0,1 mg se blíží ceně za 1 mg, velikost vialky je nejspíš uvedena chybně.",
+        "capturedOn": "2026-07-06"
+      },
+      {
+        "supplierId": "A",
+        "region": "cn_wholesale",
+        "vialSize": 1,
+        "vialUnit": "mg",
+        "boxSize": 10,
+        "pricePerBoxUsd": 110,
+        "dataQuality": "confirmed",
+        "capturedOn": "2026-07-06"
+      }
+    ]
   },
   "visual": {
     "accentHue": 356,

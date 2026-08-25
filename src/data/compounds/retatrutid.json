@@ -672,7 +672,109 @@
   },
   "pricing": {
     "displayPricing": true,
-    "bands": []
+    "bands": [
+      {
+        "region": "cn_wholesale",
+        "unit": "mg",
+        "minPerUnitUsd": 0.325,
+        "medianPerUnitUsd": 0.5,
+        "maxPerUnitUsd": 2.4,
+        "sampleSize": 9,
+        "capturedOn": "2026-07-06"
+      }
+    ],
+    "rawEntries": [
+      {
+        "supplierId": "A",
+        "region": "cn_wholesale",
+        "vialSize": 2,
+        "vialUnit": "mg",
+        "boxSize": 10,
+        "pricePerBoxUsd": 48,
+        "dataQuality": "confirmed",
+        "capturedOn": "2026-07-06"
+      },
+      {
+        "supplierId": "A",
+        "region": "cn_wholesale",
+        "vialSize": 5,
+        "vialUnit": "mg",
+        "boxSize": 10,
+        "pricePerBoxUsd": 48,
+        "dataQuality": "confirmed",
+        "capturedOn": "2026-07-06"
+      },
+      {
+        "supplierId": "A",
+        "region": "cn_wholesale",
+        "vialSize": 10,
+        "vialUnit": "mg",
+        "boxSize": 10,
+        "pricePerBoxUsd": 69,
+        "dataQuality": "confirmed",
+        "capturedOn": "2026-07-06"
+      },
+      {
+        "supplierId": "A",
+        "region": "cn_wholesale",
+        "vialSize": 15,
+        "vialUnit": "mg",
+        "boxSize": 10,
+        "pricePerBoxUsd": 75,
+        "dataQuality": "confirmed",
+        "capturedOn": "2026-07-06"
+      },
+      {
+        "supplierId": "A",
+        "region": "cn_wholesale",
+        "vialSize": 20,
+        "vialUnit": "mg",
+        "boxSize": 10,
+        "pricePerBoxUsd": 110,
+        "dataQuality": "confirmed",
+        "capturedOn": "2026-07-06"
+      },
+      {
+        "supplierId": "A",
+        "region": "cn_wholesale",
+        "vialSize": 30,
+        "vialUnit": "mg",
+        "boxSize": 10,
+        "pricePerBoxUsd": 125,
+        "dataQuality": "confirmed",
+        "capturedOn": "2026-07-06"
+      },
+      {
+        "supplierId": "A",
+        "region": "cn_wholesale",
+        "vialSize": 40,
+        "vialUnit": "mg",
+        "boxSize": 10,
+        "pricePerBoxUsd": 155,
+        "dataQuality": "confirmed",
+        "capturedOn": "2026-07-06"
+      },
+      {
+        "supplierId": "A",
+        "region": "cn_wholesale",
+        "vialSize": 50,
+        "vialUnit": "mg",
+        "boxSize": 10,
+        "pricePerBoxUsd": 180,
+        "dataQuality": "confirmed",
+        "capturedOn": "2026-07-06"
+      },
+      {
+        "supplierId": "A",
+        "region": "cn_wholesale",
+        "vialSize": 60,
+        "vialUnit": "mg",
+        "boxSize": 10,
+        "pricePerBoxUsd": 195,
+        "dataQuality": "confirmed",
+        "capturedOn": "2026-07-06"
+      }
+    ]
   },
   "visual": {
     "accentHue": 192,

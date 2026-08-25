@@ -9,6 +9,7 @@
     "lint": "oxlint",
     "preview": "vite preview",
     "build:icons": "node scripts/build-icons.mjs",
+    "build:pricing": "tsx scripts/build-pricing.ts",
     "test": "vitest run",
     "test:watch": "vitest",
     "validate": "tsx scripts/validate-compounds.ts"

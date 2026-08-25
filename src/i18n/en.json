@@ -11,11 +11,21 @@
     "about": "About"
   },
   "screens": {
-    "catalog": { "title": "Compound catalog" },
-    "education": { "title": "Educational module" },
-    "tools": { "title": "Tools" },
-    "tracking": { "title": "Records" },
-    "about": { "title": "About" }
+    "catalog": {
+      "title": "Compound catalog"
+    },
+    "education": {
+      "title": "Educational module"
+    },
+    "tools": {
+      "title": "Tools"
+    },
+    "tracking": {
+      "title": "Records"
+    },
+    "about": {
+      "title": "About"
+    }
   },
   "common": {
     "language": "Language",
@@ -167,29 +177,58 @@
     "monitoring": "No specific monitoring is suggested, because there is nothing established about this substance's effects in humans to monitor.",
     "combinations": "No combinations worth noting have been described for this substance.",
     "myths": "No widespread claims about this substance need correcting.",
-    "pricing": "Price bands for this substance have not been calculated yet.",
-    "sources": "No sources are listed for this record yet."
+    "pricing": "There is no source price data for this substance from which a band could be calculated.",
+    "sources": "No sources are listed for this record yet.",
+    "pricingDomestic": "There is no source from which a band for domestic resale prices could be calculated. Estimating one from wholesale prices would mean inventing a figure nobody measured.",
+    "pricingExcluded": "The only available price figures were suspicious enough that no band can be calculated from them. They remain in the underlying data, but showing them as a price would mean asserting something that does not hold."
   },
   "evidence": {
     "axis": "Strength of evidence",
     "singleGroupNote": "All published literature on this substance comes from a single institute. Without independent confirmation there is no way to tell a real finding from an error or bias of one team.",
     "noHumanData": "None of the findings listed comes from an experiment in humans. Carrying a result from cell culture or an animal over to humans is a step that routinely fails.",
     "grade": {
-      "A": { "short": "A — strongest evidence", "label": "Multiple independent human trials or an approved drug" },
-      "B": { "short": "B — good evidence", "label": "Human trials, but small, short or in a different population" },
-      "C": { "short": "C — limited evidence", "label": "Human pilot or observational data only" },
-      "D": { "short": "D — animals only", "label": "Animal models only" },
-      "E": { "short": "E — weakest evidence", "label": "Laboratory work, theory or observation only" }
+      "A": {
+        "short": "A — strongest evidence",
+        "label": "Multiple independent human trials or an approved drug"
+      },
+      "B": {
+        "short": "B — good evidence",
+        "label": "Human trials, but small, short or in a different population"
+      },
+      "C": {
+        "short": "C — limited evidence",
+        "label": "Human pilot or observational data only"
+      },
+      "D": {
+        "short": "D — animals only",
+        "label": "Animal models only"
+      },
+      "E": {
+        "short": "E — weakest evidence",
+        "label": "Laboratory work, theory or observation only"
+      }
     }
   },
   "risk": {
     "axis": "Risk",
     "requiresMedical": "Administering this substance is a medical procedure. The risk lies not only in the substance but in how and by whom it is given.",
     "tier": {
-      "R1": { "short": "R1 — lowest risk", "label": "Approved drug with a characterised safety profile" },
-      "R2": { "short": "R2 — known risk", "label": "Human safety data exist, but outside approved use" },
-      "R3": { "short": "R3 — unknown risk", "label": "No human safety data, long-term effects unknown" },
-      "R4": { "short": "R4 — highest risk", "label": "Documented serious toxicity or halted development" }
+      "R1": {
+        "short": "R1 — lowest risk",
+        "label": "Approved drug with a characterised safety profile"
+      },
+      "R2": {
+        "short": "R2 — known risk",
+        "label": "Human safety data exist, but outside approved use"
+      },
+      "R3": {
+        "short": "R3 — unknown risk",
+        "label": "No human safety data, long-term effects unknown"
+      },
+      "R4": {
+        "short": "R4 — highest risk",
+        "label": "Documented serious toxicity or halted development"
+      }
     }
   },
   "tag": {
@@ -350,7 +389,35 @@
     "ancillary": "Ancillary substances"
   },
   "pricing": {
-    "pending": "Price bands will be added."
+    "intro": "Prices are indicative and concern an unregulated market where nobody vouches for what is in the vial. A band per unit of content is given rather than a price per vial, because otherwise substances cannot be compared.",
+    "region": {
+      "cn_wholesale": "Chinese wholesale",
+      "us_domestic": "Domestic resale, US",
+      "eu_domestic": "Domestic resale, Europe"
+    },
+    "range": "{{min}} to {{max}} USD per {{unit}}",
+    "median": "median {{value}} USD per {{unit}}",
+    "sample_one": "{{count}} vial size",
+    "sample_other": "{{count}} vial sizes",
+    "captured": "captured {{date}}",
+    "unit": {
+      "mg": "mg",
+      "mg1000": "gram",
+      "IU": "IU",
+      "IU1000": "1000 IU",
+      "unit": "unit",
+      "ml": "ml"
+    },
+    "age": {
+      "aging": "This figure may no longer be current.",
+      "historical": "Historical figure from {{date}}. Useful for comparing ratios between substances, not for estimating today's price."
+    },
+    "spreadNote": "The range tends to be wide because a smaller vial costs more per unit of content than a larger one. The median is closer to what people actually buy.",
+    "singleSize": "Only one vial size is available, so the band is really a single figure.",
+    "excluded_one": "{{count}} item was excluded from the calculation as suspicious, but remains in the underlying data.",
+    "excluded_other": "{{count}} items were excluded from the calculation as suspicious, but remain in the underlying data.",
+    "domesticTitle": "Domestic resale",
+    "domesticNote": "Domestic resale prices tend to be several times wholesale ones, even though the goods often come from the same manufacture. Price therefore says nothing about quality or purity."
   },
   "notice": {
     "dosing": {

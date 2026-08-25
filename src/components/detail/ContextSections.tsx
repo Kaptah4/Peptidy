@@ -9,6 +9,7 @@ import {
   SubHeading,
 } from "@/components/sections/CompoundSection";
 import { EmptySection } from "@/components/sections/EmptySection";
+import { PricingBands } from "@/components/detail/PricingBands";
 
 /** Sekce 15 až 17: regulační status, orientační ceny, zdroje. */
 export function ContextSections({ compound }: { compound: Compound }) {
@@ -65,9 +66,15 @@ export function ContextSections({ compound }: { compound: Compound }) {
        */}
       <CompoundSection index={16} title={t("section.pricing")}>
         {!pricing.displayPricing || pricing.bands.length === 0 ? (
-          <EmptySection reason={t("empty.pricing")} />
+          <EmptySection
+            reason={
+              (pricing.rawEntries?.length ?? 0) > 0
+                ? t("empty.pricingExcluded")
+                : t("empty.pricing")
+            }
+          />
         ) : (
-          <p className="text-sm text-ink-muted">{t("pricing.pending")}</p>
+          <PricingBands pricing={pricing} />
         )}
       </CompoundSection>
 

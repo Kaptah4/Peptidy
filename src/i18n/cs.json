@@ -11,11 +11,21 @@
     "about": "O aplikaci"
   },
   "screens": {
-    "catalog": { "title": "Katalog látek" },
-    "education": { "title": "Vzdělávací modul" },
-    "tools": { "title": "Nástroje" },
-    "tracking": { "title": "Záznamy" },
-    "about": { "title": "O aplikaci" }
+    "catalog": {
+      "title": "Katalog látek"
+    },
+    "education": {
+      "title": "Vzdělávací modul"
+    },
+    "tools": {
+      "title": "Nástroje"
+    },
+    "tracking": {
+      "title": "Záznamy"
+    },
+    "about": {
+      "title": "O aplikaci"
+    }
   },
   "common": {
     "language": "Jazyk",
@@ -175,8 +185,10 @@
     "monitoring": "Není doporučeno žádné konkrétní sledování, protože o účincích této látky u člověka není co sledovat.",
     "combinations": "K této látce nejsou popsané žádné kombinace, které by stály za zmínku.",
     "myths": "K této látce se neváží rozšířená tvrzení, která by bylo potřeba uvést na pravou míru.",
-    "pricing": "Cenová pásma pro tuto látku zatím nejsou vypočtená.",
-    "sources": "K tomuto záznamu zatím nejsou uvedené zdroje."
+    "pricing": "Pro tuhle látku nemáme zdrojová cenová data, ze kterých by šlo pásmo spočítat.",
+    "sources": "K tomuto záznamu zatím nejsou uvedené zdroje.",
+    "pricingDomestic": "Pro domácí přeprodejní ceny nemáme zdroj, ze kterého by šlo pásmo spočítat. Dopočítat je odhadem z velkoobchodních cen by znamenalo vymyslet číslo, které nikdo neměřil.",
+    "pricingExcluded": "Jediné dostupné údaje o ceně byly natolik podezřelé, že se z nich pásmo počítat nedá. Zůstávají v podkladech, ale zobrazit je jako cenu by znamenalo tvrdit něco, co neplatí."
   },
   "evidence": {
     "axis": "Síla důkazů",
@@ -187,20 +199,44 @@
         "short": "A — nejsilnější důkazy",
         "label": "Více nezávislých humánních studií nebo schválený lék"
       },
-      "B": { "short": "B — dobré důkazy", "label": "Humánní studie, ale malé, krátké nebo v jiné populaci" },
-      "C": { "short": "C — omezené důkazy", "label": "Pouze humánní pilotní nebo pozorovací data" },
-      "D": { "short": "D — jen zvířata", "label": "Pouze zvířecí modely" },
-      "E": { "short": "E — nejslabší důkazy", "label": "Pouze laboratorní pokusy, teorie nebo pozorování" }
+      "B": {
+        "short": "B — dobré důkazy",
+        "label": "Humánní studie, ale malé, krátké nebo v jiné populaci"
+      },
+      "C": {
+        "short": "C — omezené důkazy",
+        "label": "Pouze humánní pilotní nebo pozorovací data"
+      },
+      "D": {
+        "short": "D — jen zvířata",
+        "label": "Pouze zvířecí modely"
+      },
+      "E": {
+        "short": "E — nejslabší důkazy",
+        "label": "Pouze laboratorní pokusy, teorie nebo pozorování"
+      }
     }
   },
   "risk": {
     "axis": "Riziko",
     "requiresMedical": "Podání této látky je zdravotnický výkon. Riziko nespočívá jen v látce samotné, ale i v tom, jak a kým je podána.",
     "tier": {
-      "R1": { "short": "R1 — nejnižší riziko", "label": "Schválený lék s popsaným bezpečnostním profilem" },
-      "R2": { "short": "R2 — známé riziko", "label": "Humánní bezpečnostní data existují, ale mimo schválené použití" },
-      "R3": { "short": "R3 — neznámé riziko", "label": "Žádná humánní bezpečnostní data, dlouhodobé účinky neznámé" },
-      "R4": { "short": "R4 — nejvyšší riziko", "label": "Doložená závažná toxicita nebo přerušený vývoj" }
+      "R1": {
+        "short": "R1 — nejnižší riziko",
+        "label": "Schválený lék s popsaným bezpečnostním profilem"
+      },
+      "R2": {
+        "short": "R2 — známé riziko",
+        "label": "Humánní bezpečnostní data existují, ale mimo schválené použití"
+      },
+      "R3": {
+        "short": "R3 — neznámé riziko",
+        "label": "Žádná humánní bezpečnostní data, dlouhodobé účinky neznámé"
+      },
+      "R4": {
+        "short": "R4 — nejvyšší riziko",
+        "label": "Doložená závažná toxicita nebo přerušený vývoj"
+      }
     }
   },
   "tag": {
@@ -365,7 +401,39 @@
     "ancillary": "Pomocné látky"
   },
   "pricing": {
-    "pending": "Cenová pásma se doplní."
+    "intro": "Ceny jsou orientační a týkají se neregulovaného trhu, kde za obsah vialky nikdo neručí. Uvádí se pásmo za jednotku obsahu, ne cena za vialku, protože jinak se látky nedají porovnat.",
+    "region": {
+      "cn_wholesale": "Velkoobchod Čína",
+      "us_domestic": "Domácí přeprodej, USA",
+      "eu_domestic": "Domácí přeprodej, Evropa"
+    },
+    "range": "{{min}} až {{max}} USD za {{unit}}",
+    "median": "medián {{value}} USD za {{unit}}",
+    "sample_one": "{{count}} velikost vialky",
+    "sample_few": "{{count}} velikosti vialek",
+    "sample_many": "{{count}} velikosti vialek",
+    "sample_other": "{{count}} velikostí vialek",
+    "captured": "pořízeno {{date}}",
+    "unit": {
+      "mg": "mg",
+      "mg1000": "gram",
+      "IU": "IU",
+      "IU1000": "1000 IU",
+      "unit": "jednotku",
+      "ml": "ml"
+    },
+    "age": {
+      "aging": "Údaj nemusí být aktuální.",
+      "historical": "Historický údaj z {{date}}. Slouží k porovnání poměrů mezi látkami, ne k odhadu dnešní ceny."
+    },
+    "spreadNote": "Rozpětí bývá široké proto, že menší vialka vychází na jednotku obsahu dráž než větší. Blíž tomu, co se skutečně kupuje, je medián.",
+    "singleSize": "K dispozici je jediná velikost vialky, takže pásmo je vlastně jedno číslo.",
+    "excluded_one": "{{count}} položka byla z výpočtu vyřazena kvůli podezřelému údaji, v podkladech ale zůstává.",
+    "excluded_few": "{{count}} položky byly z výpočtu vyřazeny kvůli podezřelým údajům, v podkladech ale zůstávají.",
+    "excluded_many": "{{count}} položky byly z výpočtu vyřazeny kvůli podezřelým údajům, v podkladech ale zůstávají.",
+    "excluded_other": "{{count}} položek bylo z výpočtu vyřazeno kvůli podezřelým údajům, v podkladech ale zůstávají.",
+    "domesticTitle": "Domácí přeprodej",
+    "domesticNote": "Domácí přeprodejní ceny bývají několikanásobkem velkoobchodních, přestože zboží často pochází ze stejné výroby. Cena tedy nevypovídá o kvalitě ani o čistotě."
   },
   "notice": {
     "dosing": {

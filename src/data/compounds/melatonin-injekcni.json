@@ -481,7 +481,20 @@
   },
   "pricing": {
     "displayPricing": true,
-    "bands": []
+    "bands": [],
+    "rawEntries": [
+      {
+        "supplierId": "A",
+        "region": "cn_wholesale",
+        "vialSize": 10,
+        "vialUnit": "mg",
+        "boxSize": 10,
+        "pricePerBoxUsd": 133,
+        "dataQuality": "outlier",
+        "dataQualityNote": "Cena je řádově nad tím, co stojí melatonin v lékárně, a nemá s čím být porovnána.",
+        "capturedOn": "2026-07-06"
+      }
+    ]
   },
   "visual": {
     "accentHue": 181,
