@@ -12,7 +12,7 @@ import { LanguageToggle } from "./LanguageToggle";
  */
 export function AppShell() {
   const location = useLocation();
-  useAppHeight();
+  const { keyboardOpen } = useAppHeight();
   const mainRef = useRef<HTMLElement>(null);
   const { t } = useTranslation();
 
@@ -57,7 +57,8 @@ export function AppShell() {
         </div>
       </main>
 
-      <BottomNav />
+      {/* Nad vysunutou klávesnicí navigace jen ubírá místo, tak zmizí. */}
+      {!keyboardOpen && <BottomNav />}
     </div>
   );
 }

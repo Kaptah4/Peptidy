@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 
 /**
  * Výška aplikace podle skutečně viditelné plochy.
@@ -12,14 +12,25 @@ import { useEffect } from "react";
  * Řešení má dvě části. Výška se bere z visualViewport, takže se aplikace při
  * otevřené klávesnici zmenší místo aby se schovala pod ní, a okno se vrací
  * na nulu vždy, když se odroluje, protože scrollovat má obsah, ne okno.
+ *
+ * Vrací zároveň informaci, jestli je klávesnice vysunutá. Pozná se to podle
+ * toho, že viditelná plocha je výrazně nižší než okno. Dolní navigace se pak
+ * schová: nad klávesnicí není k ničemu a ubírá místo formuláři.
  */
-export function useAppHeight() {
+
+/** O kolik pixelů musí plocha ubýt, aby to byla klávesnice a ne lišta prohlížeče. */
+const KEYBOARD_THRESHOLD = 150;
+
+export function useAppHeight(): { keyboardOpen: boolean } {
+  const [keyboardOpen, setKeyboardOpen] = useState(false);
+
   useEffect(() => {
     const viewport = window.visualViewport;
 
     const apply = () => {
       const height = viewport?.height ?? window.innerHeight;
       document.documentElement.style.setProperty("--app-height", `${height}px`);
+      setKeyboardOpen(window.innerHeight - height > KEYBOARD_THRESHOLD);
     };
 
     // Okno samo scrollovat nemá. Když ho tam pošle klávesnice, vrátí se zpátky.
@@ -43,4 +54,6 @@ export function useAppHeight() {
       window.removeEventListener("scroll", resetWindowScroll);
     };
   }, []);
+
+  return { keyboardOpen };
 }
