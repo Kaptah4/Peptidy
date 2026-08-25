@@ -680,5 +680,74 @@
       "noStorage": "The browser did not allow persistent storage, most likely because of private mode. Records will last only until the app is closed.",
       "privacy": "None of this is sent anywhere. The app has no sign-in and no synchronisation, and a backup exists only when you download one yourself."
     }
+  },
+  "about": {
+    "purpose": {
+      "title": "Why this app exists",
+      "body": "It is an educational and reference overview of published scientific data on peptides and related injectable substances. It exists because most of these substances are written about online either as a miracle or not at all, and in between there is no place to read honestly what has actually been measured.\n\nThe priority is scientific accuracy, then clarity. Where data are missing, the app says so rather than filling the gap with a guess. An empty section is therefore a full message, not an unfinished one.\n\nOn taking these substances the app says only this: without medical supervision it is not advisable."
+    },
+    "isNot": {
+      "title": "What this app is not",
+      "items": [
+        "It is not medical advice. It knows neither your history nor the medicines you take.",
+        "It is not a how-to guide. Doses are given so there is something to work from when reading studies, not as a recommendation.",
+        "It is not a shopping guide. It names no suppliers, no purchase links and no contacts.",
+        "It is not an endorsement. Even for substances with good data, the app does not say anyone should take them.",
+        "It is not a pharmacy or a laboratory. It knows nothing about what is in your vial."
+      ]
+    },
+    "sources": {
+      "title": "How we handle sources",
+      "body": "The content draws on published work, on regulatory documents from medicines agencies and on public clinical trial databases. Every substance lists its sources and the date it was last verified.\n\nEach substance carries two separate marks: strength of evidence and level of risk. They are never merged into a single number, because a substance can have excellent data and high risk at the same time.\n\nWhere sources conflict, the app describes the conflict instead of picking a winner. Where the whole literature comes from one laboratory, the entry says so. And when a paper has been retracted, that is written down too.",
+      "methodologyLink": "The full grading methodology"
+    },
+    "privacy": {
+      "title": "Privacy",
+      "body": "Courses, vials, injection records, the adverse effect log and biomarkers stay on this device. The app has no sign-in, no synchronisation and does not send this data anywhere. A backup exists only when you download one yourself.\n\nAnonymous page traffic is measured, without cookies and without personal data. It cannot reveal who looked at what."
+    },
+    "disclaimer": {
+      "title": "Full disclaimer",
+      "body": "This app is an educational and reference overview of published scientific data. It is not medical advice, it is not a how-to guide and it does not replace professional care.\n\nMost substances in this catalogue are not approved for human use anywhere in the world. They are sold as so-called research chemicals, a label meaning nobody vouches for content or purity. Taking them without medical supervision is not advisable.\n\nThe doses given come from studies or from community practice and are here so there is something to work from when reading the literature. They are not a recommendation.\n\nPrices are indicative, concern an unregulated market and say nothing about quality. They are never updated and are relabelled as historical over time.\n\nIf you develop problems that might be related to taking any substance, see a doctor. The app is not for that and never will be."
+    },
+    "database": {
+      "title": "Database status",
+      "total": "Substances in the catalogue",
+      "complete": "Completed entries",
+      "lastVerified": "Content last verified",
+      "prices": "Prices captured",
+      "noPrices": "no bands",
+      "build": "App build",
+      "note": "The figures are computed from the data on every page load, not written by hand."
+    },
+    "changelog": {
+      "title": "What has changed",
+      "entries": [
+        {
+          "version": "2026-08-26",
+          "body": "Records: courses with a day counter and break, vials with a use-by date, injection site rotation, an adverse effect log tied to stop signals, biomarkers with a chart, and backup to a file. The About page."
+        },
+        {
+          "version": "2026-08-25",
+          "body": "Educational module with twelve chapters and a dose conversion calculator. Stack view in the combinations section. Tier list. Filter by market presence. Catalogue completed at 92 substances."
+        },
+        {
+          "version": "2026-08-24",
+          "body": "Price bands from a wholesale list with data ageing, a reconstitution calculator with a syringe diagram, and a levels-over-time chart."
+        },
+        {
+          "version": "2026-08-20",
+          "body": "First version: catalogue, entry with seventeen sections, two classification axes and the visual system."
+        }
+      ]
+    },
+    "support": {
+      "title": "Supporting the project",
+      "body": "The app sells nothing and carries no advertising.",
+      "placeholder": "Space for payment details, not filled in yet."
+    },
+    "contact": {
+      "title": "Contact and feedback",
+      "body": "Found an error in the data, an inaccuracy in the text, or a substance missing from the catalogue? Feedback is welcome, especially with a source attached.\n\nA contact address will be added here."
+    }
   }
 }

@@ -698,5 +698,74 @@
       "noStorage": "Prohlížeč nepovolil trvalé úložiště, nejspíš kvůli anonymnímu režimu. Záznamy zůstanou jen do zavření aplikace.",
       "privacy": "Nic z tohohle se nikam neodesílá. Aplikace nemá přihlašování ani synchronizaci a záloha vzniká jen tehdy, když si ji sami stáhnete."
     }
+  },
+  "about": {
+    "purpose": {
+      "title": "Proč aplikace vznikla",
+      "body": "Je to vzdělávací a referenční přehled publikovaných vědeckých dat o peptidech a příbuzných injekčních látkách. Vznikla proto, že o většině těchhle látek se na internetu píše buď jako o zázraku, nebo vůbec, a mezi tím chybí místo, kde se dá poctivě dočíst, co se u konkrétní látky doopravdy změřilo.\n\nPriorita je vědecká přesnost, potom srozumitelnost. Když data chybějí, aplikace to napíše místo aby mezeru zaplnila dohadem. Prázdná sekce je proto plnohodnotné sdělení, ne nedodělek.\n\nK užívání se aplikace nevyjadřuje jinak než tak, že bez lékařského dohledu se nedoporučuje."
+    },
+    "isNot": {
+      "title": "Co aplikace není",
+      "items": [
+        "Není lékařská rada. Nezná vaši anamnézu ani léky, které berete.",
+        "Není návod k užívání. Dávkování je uvedené proto, aby bylo z čeho vycházet při čtení studií, ne jako doporučení.",
+        "Není nákupní průvodce. Neuvádí dodavatele, odkazy na nákup ani kontakty.",
+        "Není doporučení. Ani u látek s dobrými daty aplikace neříká, že je má někdo brát.",
+        "Není lékárna ani laboratoř. O tom, co je ve vaší vialce, neví nic."
+      ]
+    },
+    "sources": {
+      "title": "Jak pracujeme se zdroji",
+      "body": "Obsah vychází z publikovaných prací, z registračních dokumentů lékových agentur a z veřejných databází klinických studií. U každé látky je uvedený seznam zdrojů a datum posledního ověření.\n\nKaždá látka nese dvě oddělené známky: sílu důkazů a míru rizika. Nikdy se neslučují do jednoho čísla, protože látka může mít výborná data a vysoké riziko zároveň.\n\nKde si zdroje odporují, aplikace rozpor popíše místo aby si vybrala vítěze. Kde pochází celá literatura z jednoho pracoviště, je to u látky napsané. A když byla práce stažena, je to napsané taky.",
+      "methodologyLink": "Podrobná metodika hodnocení"
+    },
+    "privacy": {
+      "title": "Soukromí",
+      "body": "Kúry, vialky, záznamy o vpiších, log nežádoucích účinků i biomarkery zůstávají v tomhle zařízení. Aplikace nemá přihlašování, nemá synchronizaci a tahle data nikam neodesílá. Záloha vzniká jen tehdy, když si ji sami stáhnete.\n\nMěří se anonymní návštěvnost stránek, bez cookies a bez osobních údajů. Z ní se nedá zjistit, kdo si co prohlížel."
+    },
+    "disclaimer": {
+      "title": "Plné znění upozornění",
+      "body": "Tahle aplikace je vzdělávací a referenční přehled publikovaných vědeckých dat. Není to lékařská rada, není to návod k užívání a nenahrazuje odbornou péči.\n\nVětšina látek uvedených v katalogu není nikde na světě schválena k humánnímu použití. Prodávají se jako takzvané výzkumné chemikálie, tedy s označením, které znamená, že za obsah ani čistotu nikdo neručí. Jejich užívání se bez lékařského dohledu nedoporučuje.\n\nUvedené dávky pocházejí ze studií nebo z komunitní praxe a jsou zde proto, aby bylo z čeho vycházet při čtení literatury. Nejsou doporučením.\n\nCeny jsou orientační, týkají se neregulovaného trhu a nevypovídají nic o kvalitě. Nikdy se neaktualizují a časem se přeznačí jako historické.\n\nPokud se u vás objeví potíže, které by mohly souviset s užíváním jakékoli látky, obraťte se na lékaře. Aplikace na to není a nikdy nebude."
+    },
+    "database": {
+      "title": "Stav databáze",
+      "total": "Látek v katalogu",
+      "complete": "Dokončených záznamů",
+      "lastVerified": "Poslední ověření obsahu",
+      "prices": "Ceny pořízeny",
+      "noPrices": "žádná pásma",
+      "build": "Sestavení aplikace",
+      "note": "Čísla se počítají z dat při každém načtení stránky, nejsou psaná ručně."
+    },
+    "changelog": {
+      "title": "Co se změnilo",
+      "entries": [
+        {
+          "version": "2026-08-26",
+          "body": "Záznamy: kúry s ukazatelem dne a pauzy, vialky s datem spotřeby, rotace míst vpichu, log nežádoucích účinků navázaný na varovné signály, biomarkery s grafem a záloha do souboru. Stránka O aplikaci."
+        },
+        {
+          "version": "2026-08-25",
+          "body": "Vzdělávací modul s dvanácti kapitolami a kalkulačkou převodu dávek ze zvířat. Sestava látek v sekci kombinací. Tier list. Filtr podle rozšířenosti na trhu. Katalog dokončen na 92 látek."
+        },
+        {
+          "version": "2026-08-24",
+          "body": "Cenová pásma z velkoobchodního ceníku se stárnutím údajů, kalkulačka ředění se schématem stříkačky a graf hladiny v čase."
+        },
+        {
+          "version": "2026-08-20",
+          "body": "První verze: katalog, detail se sedmnácti sekcemi, dvě klasifikační osy a vizuální systém."
+        }
+      ]
+    },
+    "support": {
+      "title": "Podpora projektu",
+      "body": "Aplikace nic neprodává a nemá reklamu.",
+      "placeholder": "Místo pro platební údaje, zatím nevyplněné."
+    },
+    "contact": {
+      "title": "Kontakt a zpětná vazba",
+      "body": "Našli jste chybu v datech, nepřesnost v textu nebo látku, která v katalogu chybí? Zpětná vazba je vítaná, zvlášť když je s ní odkaz na zdroj.\n\nKontaktní adresa se sem doplní."
+    }
   }
 }

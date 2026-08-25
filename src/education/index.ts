@@ -33,6 +33,7 @@ export function getChapter(slug: string): Chapter | undefined {
 /** Kapitoly, na které se odkazuje z jiných částí aplikace. */
 export const CHAPTER_LINKS = {
   whatIsPeptide: whatIsPeptide.slug,
+  methodology: gradingMethod.slug,
   animalDoses: animalDoses.slug,
   glossary: glossary.slug,
   quality: quality.slug,

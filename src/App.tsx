@@ -4,7 +4,7 @@ import { AppShell } from "./components/AppShell";
 import { FirstRunModal } from "./components/disclaimers/FirstRunModal";
 import { CatalogScreen } from "./screens/CatalogScreen";
 import { CompoundDetail } from "./screens/CompoundDetail";
-import { Placeholder } from "./screens/Placeholder";
+import { AboutScreen } from "./screens/AboutScreen";
 import { EducationChapterScreen, EducationScreen } from "./screens/EducationScreen";
 import { ToolsScreen } from "./screens/ToolsScreen";
 import { TrackingScreen } from "./screens/TrackingScreen";
@@ -23,10 +23,7 @@ export default function App() {
           <Route path="vzdelavani/:slug" element={<EducationChapterScreen />} />
           <Route path="nastroje/*" element={<ToolsScreen />} />
           <Route path="zaznamy/*" element={<TrackingScreen />} />
-          <Route
-            path="o-aplikaci"
-            element={<Placeholder titleKey="screens.about.title" phase="Fáze 13" />}
-          />
+          <Route path="o-aplikaci" element={<AboutScreen />} />
           <Route path="*" element={<CatalogScreen />} />
         </Route>
       </Routes>
