@@ -10,8 +10,8 @@
   "isPeptide": true,
   "chemicalClass": "synthetic_peptide_analog",
   "classNote": {
-    "cs": "Pod názvem TB-500 se neprodává thymosin beta-4, ale jeho krátký úsek — sedm aminokyselin z celkových 43. Je to ta část molekuly, která váže aktin, a předpokládá se, že nese většinu účinku. Neplatí ale, že fragment a celá bílkovina jsou totéž: klinické studie probíhaly s celou molekulou, komunita si píchá fragment.",
-    "en": "What is sold as TB-500 is not thymosin beta-4 but a short stretch of it — seven amino acids out of 43. It is the part of the molecule that binds actin, and it is assumed to carry most of the effect. But fragment and whole protein are not the same thing: clinical trials used the whole molecule, the community injects the fragment."
+    "cs": "Pod názvem TB-500 se neprodává thymosin beta-4, ale jeho krátký úsek, sedm aminokyselin z celkových 43. Je to ta část molekuly, která váže aktin, a předpokládá se, že nese většinu účinku. Neplatí ale, že fragment a celá bílkovina jsou totéž: klinické studie probíhaly s celou molekulou, komunita si píchá fragment.",
+    "en": "What is sold as TB-500 is not thymosin beta-4 but a short stretch of it, seven amino acids out of 43. It is the part of the molecule that binds actin, and it is assumed to carry most of the effect. But fragment and whole protein are not the same thing: clinical trials used the whole molecule, the community injects the fragment."
   },
   "sequence": "LKKTETQ",
   "aminoAcidCount": 7,
@@ -60,14 +60,14 @@
     ],
     "currentDevelopmentStatus": {
       "cs": "Vývoj léku na bázi celé molekuly pokračuje v úzkých indikacích, hlavně v očním lékařství, a zatím nedospěl ke schválení. Injekční podávání fragmentu na hojení šlach a svalů, kvůli kterému se TB-500 kupuje, není předmětem žádného klinického programu.\n\nLátka je dobře zavedená ve světě dostihových koní, a právě odtud pochází velká část toho, co se o ní tvrdí.",
-      "en": "Development of a drug based on the whole molecule continues in narrow indications, mainly in ophthalmology, and has not reached approval. Injecting the fragment for tendon and muscle healing, the reason TB-500 is bought — is not part of any clinical programme.\n\nThe substance is well established in the world of racehorses and much of what is claimed about it comes from there."
+      "en": "Development of a drug based on the whole molecule continues in narrow indications, mainly in ophthalmology, and has not reached approval. Injecting the fragment for tendon and muscle healing (the reason TB-500 is bought) is not part of any clinical programme.\n\nThe substance is well established in the world of racehorses and much of what is claimed about it comes from there."
     }
   },
   "pharmacokinetics": {
     "halfLifeSource": "unknown",
     "halfLifeNote": {
-      "cs": "Pro fragment, který se prodává jako TB-500, není publikovaná žádná farmakokinetická studie u lidí. Neví se tedy, jak rychle mizí z krve, kolik se ho dostane do šlachy nebo svalu, ani jak dlouho tam vydrží.\n\nČísla, která na fórech kolují, nejčastěji „poločas kolem dvou hodin\" — pocházejí z měření celé molekuly thymosinu beta-4 po nitrožilním podání v klinické studii. Fragment o sedmi aminokyselinách má jinou velikost, jinou vazbu na bílkoviny krve a jinou cestu rozkladu. Přenášet to číslo je odhad, ne údaj.\n\nProto se u této látky nezobrazuje graf hladiny v čase. Nešlo by o model, ale o kresbu podle vymyšleného vstupu.",
-      "en": "No pharmacokinetic study in humans is published for the fragment sold as TB-500. It is therefore unknown how fast it disappears from the blood, how much reaches a tendon or muscle, or how long it stays there.\n\nThe numbers circulating on forums, most often \"half-life around two hours\" — come from measurements of the whole thymosin beta-4 molecule after intravenous administration in a clinical trial. A seven-amino-acid fragment has a different size, different binding to blood proteins and a different breakdown route. Carrying that number over is a guess, not a datum.\n\nThis is why no concentration-over-time chart is shown for this substance. It would not be a model but a drawing based on an invented input."
+      "cs": "Pro fragment, který se prodává jako TB-500, není publikovaná žádná farmakokinetická studie u lidí. Neví se tedy, jak rychle mizí z krve, kolik se ho dostane do šlachy nebo svalu, ani jak dlouho tam vydrží.\n\nČísla, která na fórech kolují, nejčastěji „poločas kolem dvou hodin\", pocházejí z měření celé molekuly thymosinu beta-4 po nitrožilním podání v klinické studii. Fragment o sedmi aminokyselinách má jinou velikost, jinou vazbu na bílkoviny krve a jinou cestu rozkladu. Přenášet to číslo je odhad, ne údaj.\n\nProto se u této látky nezobrazuje graf hladiny v čase. Nešlo by o model, ale o kresbu podle vymyšleného vstupu.",
+      "en": "No pharmacokinetic study in humans is published for the fragment sold as TB-500. It is therefore unknown how fast it disappears from the blood, how much reaches a tendon or muscle, or how long it stays there.\n\nThe numbers circulating on forums, most often \"half-life around two hours\", come from measurements of the whole thymosin beta-4 molecule after intravenous administration in a clinical trial. A seven-amino-acid fragment has a different size, different binding to blood proteins and a different breakdown route. Carrying that number over is a guess, not a datum.\n\nThis is why no concentration-over-time chart is shown for this substance. It would not be a model but a drawing based on an invented input."
     },
     "oralBioavailability": {
       "cs": "Ústy nefunguje, jde o peptid rozložitelný trávicími enzymy. Přípravky nabízené k polykání nemají doloženo, že by se do krve dostalo cokoli měřitelného.",
@@ -81,8 +81,8 @@
   "evidence": {
     "grade": "C",
     "summary": {
-      "cs": "Tady je potřeba oddělit tři různé věci, které se běžně slévají do jedné.\n\nZa prvé: základní výzkum thymosinu beta-4 je rozsáhlý a solidní. Že se protein uvolňuje při poranění, váže aktin a řídí přesun buněk do rány, je dobře doloženo.\n\nZa druhé: zvířecí studie hojení, rány, srdce po infarktu, rohovka, šlacha — vycházejí povětšinou příznivě. Je jich hodně a jsou to skutečné experimenty.\n\nZa třetí: humánní klinické studie proběhly, ale s celou molekulou a v lokálních formách, hlavně jako oční kapky a kožní gel. Jejich výsledky byly nejednotné a k schválení nevedly.\n\nCo neexistuje: jediná kontrolovaná studie u lidí, která by testovala to, kvůli čemu se TB-500 kupuje, injekční podání fragmentu na natrženou šlachu, sval nebo kloub. Přesvědčení, že to funguje, stojí na zvířecích datech, na zkušenostech z dostihových stájí a na osobních zprávách. To není nic, ale je to něco jiného než důkaz.",
-      "en": "Three different things need separating here, as they are routinely merged into one.\n\nFirst: the basic research on thymosin beta-4 is extensive and solid. That the protein is released on injury, binds actin and directs cell movement into a wound is well documented.\n\nSecond: animal healing studies, wounds, heart after infarction, cornea, tendon — mostly come out favourable. There are many of them and they are real experiments.\n\nThird: human clinical trials were run, but with the whole molecule and in topical forms, mainly eye drops and skin gel. Their results were inconsistent and did not lead to approval.\n\nWhat does not exist: a single controlled human trial testing what TB-500 is actually bought for, injecting the fragment for a torn tendon, muscle or joint. The belief that it works rests on animal data, on experience from racing stables and on personal reports. That is not nothing, but it is something other than evidence."
+      "cs": "Tady je potřeba oddělit tři různé věci, které se běžně slévají do jedné.\n\nZa prvé: základní výzkum thymosinu beta-4 je rozsáhlý a solidní. Že se protein uvolňuje při poranění, váže aktin a řídí přesun buněk do rány, je dobře doloženo.\n\nZa druhé: zvířecí studie hojení (rány, srdce po infarktu, rohovka, šlacha) vycházejí povětšinou příznivě. Je jich hodně a jsou to skutečné experimenty.\n\nZa třetí: humánní klinické studie proběhly, ale s celou molekulou a v lokálních formách, hlavně jako oční kapky a kožní gel. Jejich výsledky byly nejednotné a k schválení nevedly.\n\nCo neexistuje: jediná kontrolovaná studie u lidí, která by testovala to, kvůli čemu se TB-500 kupuje, injekční podání fragmentu na natrženou šlachu, sval nebo kloub. Přesvědčení, že to funguje, stojí na zvířecích datech, na zkušenostech z dostihových stájí a na osobních zprávách. To není nic, ale je to něco jiného než důkaz.",
+      "en": "Three different things need separating here, as they are routinely merged into one.\n\nFirst: the basic research on thymosin beta-4 is extensive and solid. That the protein is released on injury, binds actin and directs cell movement into a wound is well documented.\n\nSecond: animal healing studies (wounds, heart after infarction, cornea, tendon) mostly come out favourable. There are many of them and they are real experiments.\n\nThird: human clinical trials were run, but with the whole molecule and in topical forms, mainly eye drops and skin gel. Their results were inconsistent and did not lead to approval.\n\nWhat does not exist: a single controlled human trial testing what TB-500 is actually bought for, injecting the fragment for a torn tendon, muscle or joint. The belief that it works rests on animal data, on experience from racing stables and on personal reports. That is not nothing, but it is something other than evidence."
     },
     "humanTrialCount": 4,
     "largestHumanTrialN": 700,
@@ -146,7 +146,7 @@
     "reasons": [
       {
         "cs": "Pro injekční podávání fragmentu, tedy pro to, jak se látka doopravdy používá, neexistují žádná humánní bezpečnostní data.",
-        "en": "For injecting the fragment — how the substance is actually used: there are no human safety data at all."
+        "en": "For injecting the fragment, how the substance is actually used, there are no human safety data at all."
       },
       {
         "cs": "Bezpečnost celé molekuly byla u lidí sledována jen krátkodobě a hlavně v lokálních formách. Ani ta se na fragment automaticky nepřenáší.",
@@ -184,12 +184,12 @@
     ]
   },
   "mechanism": {
-    "cs": "Thymosin beta-4 je v těle přítomný neustále a ve velkém množství. Jeho hlavní úloha je vázat aktin, bílkovinu, ze které si buňka staví vnitřní kostru, když se potřebuje pohnout.\n\nKdyž vznikne rána, hladina thymosinu beta-4 v okolí prudce stoupne. Buňky, které mají do rány přijít — buňky výstelky cév, kožní buňky, kmenové buňky, se díky němu snáz přeskupí a začnou migrovat. Zároveň se rozbíhá tvorba nových cév a tlumí se zánětlivá reakce.\n\nTB-500 je úsek této molekuly, který na aktin sedá. Myšlenka je, že když se v místě poranění zvýší jeho koncentrace uměle, hojení se rozjede rychleji a s menším jizvením.\n\nSlabé místo té úvahy je v tom, že u zdravého člověka není thymosinu beta-4 nedostatek. Přidávat víc něčeho, čeho tělo v ráně samo vyplaví dost, může, ale nemusí něco změnit a přesně to u člověka nikdo neotestoval.",
-    "en": "Thymosin beta-4 is present in the body constantly and in large amounts. Its main job is binding actin, the protein a cell builds its internal skeleton from when it needs to move.\n\nWhen a wound occurs, thymosin beta-4 levels around it rise sharply. The cells that should enter the wound — blood vessel lining cells, skin cells, stem cells, rearrange themselves more easily and start migrating. At the same time new vessel formation begins and the inflammatory response is dampened.\n\nTB-500 is the stretch of this molecule that binds actin. The idea is that raising its concentration artificially at an injury site makes healing start faster and scar less.\n\nThe weak point of that reasoning is that a healthy person is not short of thymosin beta-4. Adding more of something the body already releases plentifully into a wound may or may not change anything, and that is exactly what nobody has tested in a human."
+    "cs": "Thymosin beta-4 je v těle přítomný neustále a ve velkém množství. Jeho hlavní úloha je vázat aktin, bílkovinu, ze které si buňka staví vnitřní kostru, když se potřebuje pohnout.\n\nKdyž vznikne rána, hladina thymosinu beta-4 v okolí prudce stoupne. Buňky, které mají do rány přijít (buňky výstelky cév, kožní buňky, kmenové buňky), se díky němu snáz přeskupí a začnou migrovat. Zároveň se rozbíhá tvorba nových cév a tlumí se zánětlivá reakce.\n\nTB-500 je úsek této molekuly, který na aktin sedá. Myšlenka je, že když se v místě poranění zvýší jeho koncentrace uměle, hojení se rozjede rychleji a s menším jizvením.\n\nSlabé místo té úvahy je v tom, že u zdravého člověka není thymosinu beta-4 nedostatek. Přidávat víc něčeho, čeho tělo v ráně samo vyplaví dost, může, ale nemusí něco změnit a přesně to u člověka nikdo neotestoval.",
+    "en": "Thymosin beta-4 is present in the body constantly and in large amounts. Its main job is binding actin, the protein a cell builds its internal skeleton from when it needs to move.\n\nWhen a wound occurs, thymosin beta-4 levels around it rise sharply. The cells that should enter the wound (blood vessel lining cells, skin cells, stem cells) rearrange themselves more easily and start migrating. At the same time new vessel formation begins and the inflammatory response is dampened.\n\nTB-500 is the stretch of this molecule that binds actin. The idea is that raising its concentration artificially at an injury site makes healing start faster and scar less.\n\nThe weak point of that reasoning is that a healthy person is not short of thymosin beta-4. Adding more of something the body already releases plentifully into a wound may or may not change anything, and that is exactly what nobody has tested in a human."
   },
   "mechanismSimple": {
     "cs": "Napodobuje signál, kterým tělo svolává buňky do rány. Sám nic nestaví, jen zrychluje přesun těch, kdo stavět mají. Že to u zvířat urychlí hojení, doloženo je; že to udělá totéž s natrženou šlachou u člověka, ne.",
-    "en": "It mimics the signal by which the body calls cells into a wound. It builds nothing itself — it only speeds the arrival of those that do. That this accelerates healing in animals is documented; that it does the same for a torn human tendon is not."
+    "en": "It mimics the signal by which the body calls cells into a wound. It builds nothing itself, it only speeds the arrival of those that do. That this accelerates healing in animals is documented; that it does the same for a torn human tendon is not."
   },
   "claimedUses": [
     {
@@ -231,11 +231,11 @@
     {
       "claim": {
         "cs": "Je to prověřená látka, používá se přece roky u dostihových koní.",
-        "en": "It's a proven substance — it has been used in racehorses for years."
+        "en": "It's a proven substance, it has been used in racehorses for years."
       },
       "verdict": "unsupported",
       "explanation": {
-        "cs": "Rozšířené používání není důkaz účinnosti. Ve světě dostihů se látka podává bez kontrolovaných studií, výsledky se neměří proti placebu a případné škody se nikde nesbírají. Kůň navíc není člověk a dávky se přepočítávají odhadem.\n\nAntidopingové organizace TB-500 v koňském sportu zakázaly — to o jeho účinnosti nevypovídá nic, jen o tom, že se považuje za nedovolenou výhodu.",
+        "cs": "Rozšířené používání není důkaz účinnosti. Ve světě dostihů se látka podává bez kontrolovaných studií, výsledky se neměří proti placebu a případné škody se nikde nesbírají. Kůň navíc není člověk a dávky se přepočítávají odhadem.\n\nAntidopingové organizace TB-500 v koňském sportu zakázaly, to o jeho účinnosti nevypovídá nic, jen o tom, že se považuje za nedovolenou výhodu.",
         "en": "Widespread use is not evidence of efficacy. In racing the substance is given without controlled trials, outcomes are not measured against placebo, and any harms are collected nowhere. A horse is also not a human, and doses are converted by guesswork.\n\nAnti-doping bodies have banned TB-500 in equine sport, which says nothing about efficacy, only that it is considered an unfair advantage."
       }
     },
@@ -246,8 +246,8 @@
       },
       "verdict": "contradicted",
       "explanation": {
-        "cs": "Nejsou. Thymosin beta-4 má 43 aminokyselin, TB-500 jich má sedm. Fragment obsahuje aktivní místo pro vazbu aktinu, ale ostatní části celé molekuly mají vlastní funkce, které fragment nemá.\n\nRozdíl je podstatný právě proto, že se na TB-500 přenáší celá literatura k thymosinu beta-4 — včetně klinických studií, které s fragmentem neměly nic společného. Kdykoli někdo obhajuje TB-500 odkazem na studii, stojí za to se podívat, s čím ta studie doopravdy pracovala.",
-        "en": "They are not. Thymosin beta-4 has 43 amino acids, TB-500 has seven. The fragment contains the active actin-binding site, but the other parts of the whole molecule have functions of their own that the fragment lacks.\n\nThe difference matters precisely because the entire thymosin beta-4 literature gets attributed to TB-500 — including clinical trials that had nothing to do with the fragment. Whenever someone defends TB-500 by citing a study, it is worth checking what that study actually used."
+        "cs": "Nejsou. Thymosin beta-4 má 43 aminokyselin, TB-500 jich má sedm. Fragment obsahuje aktivní místo pro vazbu aktinu, ale ostatní části celé molekuly mají vlastní funkce, které fragment nemá.\n\nRozdíl je podstatný právě proto, že se na TB-500 přenáší celá literatura k thymosinu beta-4, včetně klinických studií, které s fragmentem neměly nic společného. Kdykoli někdo obhajuje TB-500 odkazem na studii, stojí za to se podívat, s čím ta studie doopravdy pracovala.",
+        "en": "They are not. Thymosin beta-4 has 43 amino acids, TB-500 has seven. The fragment contains the active actin-binding site, but the other parts of the whole molecule have functions of their own that the fragment lacks.\n\nThe difference matters precisely because the entire thymosin beta-4 literature gets attributed to TB-500, including clinical trials that had nothing to do with the fragment. Whenever someone defends TB-500 by citing a study, it is worth checking what that study actually used."
       }
     },
     {
@@ -276,7 +276,7 @@
     "maxReported": "10 mg týdně v anekdotických zprávách",
     "frequency": "dvakrát týdně v zaváděcí fázi, poté řidčeji",
     "timing": {
-      "cs": "Denní doba nehraje doloženou roli. Podává se podkožně, u poranění svalu se v komunitní praxi volí nitrosvalové podání blíž k místu potíží — přenos účinku do konkrétního místa ale doložen není.",
+      "cs": "Denní doba nehraje doloženou roli. Podává se podkožně, u poranění svalu se v komunitní praxi volí nitrosvalové podání blíž k místu potíží, přenos účinku do konkrétního místa ale doložen není.",
       "en": "The time of day plays no documented role. It is given subcutaneously; for muscle injuries community practice picks intramuscular injection nearer the problem, though targeting the effect to a specific site is not documented."
     },
     "notes": {
@@ -361,8 +361,8 @@
           "en": "History of cancer"
         },
         "concern": {
-          "cs": "Podpora tvorby nových cév a přesunu buněk je hlavní mechanismus účinku a zároveň to, co potřebuje nádorová tkáň k růstu a šíření. Přímý doklad, že by látka nádor podpořila, u lidí není — stejně jako doklad, že by nepodpořila.",
-          "en": "Promoting new vessel growth and cell migration is the main mechanism of action and also what tumour tissue needs to grow and spread. There is no direct human evidence that the substance promotes a tumour — nor any that it does not."
+          "cs": "Podpora tvorby nových cév a přesunu buněk je hlavní mechanismus účinku a zároveň to, co potřebuje nádorová tkáň k růstu a šíření. Přímý doklad, že by látka nádor podpořila, u lidí není, stejně jako doklad, že by nepodpořila.",
+          "en": "Promoting new vessel growth and cell migration is the main mechanism of action and also what tumour tissue needs to grow and spread. There is no direct human evidence that the substance promotes a tumour, nor any that it does not."
         },
         "severity": "avoid"
       },
@@ -373,7 +373,7 @@
         },
         "concern": {
           "cs": "Žádná data. Látka zasahuje do růstu cév a přesunu buněk, tedy do dějů, na kterých vývoj plodu stojí.",
-          "en": "No data. The substance interferes with vessel growth and cell migration — processes on which fetal development depends."
+          "en": "No data. The substance interferes with vessel growth and cell migration, processes on which fetal development depends."
         },
         "severity": "no_data"
       },
@@ -438,8 +438,8 @@
       "partnerId": "bpc-157",
       "relationship": "community_practice",
       "rationale": {
-        "cs": "Nejrozšířenější dvojice v celé oblasti regeneračních peptidů. Odůvodnění zní, že každá látka působí jinou cestou — BPC-157 lokálně na cévní a šlachové buňky, TB-500 systémově na přesun buněk, a proto se doplňují.\n\nMechanismy si opravdu neodporují a částečně se překrývají v podpoře tvorby cév. Tím ale doložitelná část končí. Neexistuje jediná humánní studie kombinace, žádné srovnání kombinace proti samotné látce, a to ani u zvířat.\n\nProdávané hotové směsi obou látek nejsou dokladem, že kombinace funguje. Jsou dokladem, že se dobře prodává.",
-        "en": "The most widespread pairing in the whole regenerative peptide space. The rationale is that each substance acts by a different route — BPC-157 locally on vascular and tendon cells, TB-500 systemically on cell migration and that they therefore complement each other.\n\nThe mechanisms genuinely do not contradict each other and partly overlap in promoting vessel formation. That is where the documentable part ends. There is not a single human study of the combination, no comparison of the combination against either substance alone, not even in animals.\n\nReady-made blends of the two on sale are not evidence that the combination works. They are evidence that it sells well."
+        "cs": "Nejrozšířenější dvojice v celé oblasti regeneračních peptidů. Odůvodnění zní, že každá látka působí jinou cestou: BPC-157 lokálně na cévní a šlachové buňky, TB-500 systémově na přesun buněk, a proto se doplňují.\n\nMechanismy si opravdu neodporují a částečně se překrývají v podpoře tvorby cév. Tím ale doložitelná část končí. Neexistuje jediná humánní studie kombinace, žádné srovnání kombinace proti samotné látce, a to ani u zvířat.\n\nProdávané hotové směsi obou látek nejsou dokladem, že kombinace funguje. Jsou dokladem, že se dobře prodává.",
+        "en": "The most widespread pairing in the whole regenerative peptide space. The rationale is that each substance acts by a different route: BPC-157 locally on vascular and tendon cells, TB-500 systemically on cell migration and that they therefore complement each other.\n\nThe mechanisms genuinely do not contradict each other and partly overlap in promoting vessel formation. That is where the documentable part ends. There is not a single human study of the combination, no comparison of the combination against either substance alone, not even in animals.\n\nReady-made blends of the two on sale are not evidence that the combination works. They are evidence that it sells well."
       },
       "humanDataExists": false,
       "addedRisks": [
@@ -488,7 +488,7 @@
     "controlledSubstanceConcern": false,
     "czEuStatus": {
       "cs": "V České republice ani v Evropské unii není registrovaný přípravek s touto látkou. Nabídky jsou vedeny jako chemikálie pro výzkum, což je s ohledem na to, k čemu se kupují, formální označení.\n\nPro sportovce pod dopingovou kontrolou platí zákaz stále, tedy i mimo soutěžní období. Látka je v moči detekovatelná.",
-      "en": "No product containing this substance is registered in Czechia or the European Union. Offerings are listed as research chemicals, which, given what they are bought for, is a formality.\n\nFor athletes under anti-doping testing the ban applies at all times — including out of competition. The substance is detectable in urine."
+      "en": "No product containing this substance is registered in Czechia or the European Union. Offerings are listed as research chemicals, which, given what they are bought for, is a formality.\n\nFor athletes under anti-doping testing the ban applies at all times, including out of competition. The substance is detectable in urine."
     }
   },
   "pricing": {

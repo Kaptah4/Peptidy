@@ -11,7 +11,7 @@
   "chemicalClass": "synthetic_peptide_analog",
   "classNote": {
     "cs": "Syntetický tetrapeptid navržený tak, aby se sám dostal dovnitř mitochondrií, což u peptidů není samozřejmost. Střídání kladně nabitých a aromatických aminokyselin mu umožňuje projít buněčnou i mitochondriální membránou bez přenašeče.\n\nObsahuje nepřirozené aminokyseliny, proto se zde neuvádí jednopísmenná sekvence.",
-    "en": "A synthetic tetrapeptide designed to reach the inside of mitochondria on its own — not a given for peptides. Alternating positively charged and aromatic amino acids let it cross both the cell and mitochondrial membranes without a transporter.\n\nIt contains non-natural amino acids, so no single-letter sequence is given here."
+    "en": "A synthetic tetrapeptide designed to reach the inside of mitochondria on its own, not a given for peptides. Alternating positively charged and aromatic amino acids let it cross both the cell and mitochondrial membranes without a transporter.\n\nIt contains non-natural amino acids, so no single-letter sequence is given here."
   },
   "aminoAcidCount": 4,
   "molecularWeight": 639.8,
@@ -30,8 +30,8 @@
       {
         "year": 2004,
         "event": {
-          "cs": "Popsáno, že se peptid vybíraně hromadí ve vnitřní mitochondriální membráně, kde se váže na kardiolipin — tuk, na kterém stojí uspořádání dýchacího řetězce.",
-          "en": "It was described that the peptide selectively accumulates in the inner mitochondrial membrane, binding cardiolipin — the lipid on which the arrangement of the respiratory chain depends."
+          "cs": "Popsáno, že se peptid vybíraně hromadí ve vnitřní mitochondriální membráně, kde se váže na kardiolipin, tuk, na kterém stojí uspořádání dýchacího řetězce.",
+          "en": "It was described that the peptide selectively accumulates in the inner mitochondrial membrane, binding cardiolipin, the lipid on which the arrangement of the respiratory chain depends."
         }
       },
       {
@@ -44,8 +44,8 @@
       {
         "year": 2020,
         "event": {
-          "cs": "Studie fáze 3 u primární mitochondriální myopatie nedosáhla stanoveného cíle. Byl to nejtvrdší test celé myšlenky — nemocní s prokázanou poruchou mitochondrií a nevyšel.",
-          "en": "A phase 3 trial in primary mitochondrial myopathy missed its endpoint. It was the hardest test of the whole idea — patients with a proven mitochondrial defect and it failed."
+          "cs": "Studie fáze 3 u primární mitochondriální myopatie nedosáhla stanoveného cíle. Byl to nejtvrdší test celé myšlenky, nemocní s prokázanou poruchou mitochondrií, a nevyšel.",
+          "en": "A phase 3 trial in primary mitochondrial myopathy missed its endpoint. It was the hardest test of the whole idea, patients with a proven mitochondrial defect, and it failed."
         }
       },
       {
@@ -89,8 +89,8 @@
   "evidence": {
     "grade": "B",
     "summary": {
-      "cs": "SS-31 je v tomhle katalogu zvláštní tím, že u něj selhalo něco jiného než obvykle.\n\nU většiny látek chybí data. Tady data jsou, a to velmi dobrá: humánní randomizované studie fáze 2 a 3, stovky pacientů, řádné metodiky, financování a odborný dohled. Mechanismus je popsaný lépe než u kterékoli jiné mitochondriální látky — ví se, na co se peptid váže, kde se hromadí a co to dělá s funkcí mitochondrií.\n\nProblém je, jak ty studie dopadly. U primární mitochondriální myopatie, tedy u nemocných s prokázanou poruchou mitochondrií, studie fáze 3 nedosáhla cíle. U suché makulární degenerace také ne. U srdečního selhání také ne. U akutního infarktu také ne.\n\nZbylo použití u velmi vzácného dědičného onemocnění, kde se přínos jeví pravděpodobnějším a kde se soudí i podle jiných měřítek, protože alternativa neexistuje.\n\nCo z toho plyne pro tenhle katalog, je obecnější než sama látka: dobře popsaný mechanismus není důkaz účinku. SS-31 měl nejlepší výchozí pozici, jakou látka může mít, a stejně to nestačilo.",
-      "en": "SS-31 is unusual in this catalogue because what failed here was something other than usual.\n\nFor most substances the data are missing. Here the data exist, and they are very good: human randomised phase 2 and 3 trials, hundreds of patients, sound methodology, funding and expert oversight. The mechanism is better described than for any other mitochondrial substance: it is known what the peptide binds, where it accumulates and what that does to mitochondrial function.\n\nThe problem is how those trials turned out. In primary mitochondrial myopathy, patients with a proven mitochondrial defect — the phase 3 trial missed its endpoint. In dry macular degeneration, likewise. In heart failure, likewise. In acute infarction, likewise.\n\nWhat remains is use in a very rare inherited disease where benefit seems more likely and where judgement uses other yardsticks, because no alternative exists.\n\nWhat follows for this catalogue is more general than the substance itself: a well-described mechanism is not proof of effect. SS-31 had the best starting position a substance can have, and even that was not enough."
+      "cs": "SS-31 je v tomhle katalogu zvláštní tím, že u něj selhalo něco jiného než obvykle.\n\nU většiny látek chybí data. Tady data jsou, a to velmi dobrá: humánní randomizované studie fáze 2 a 3, stovky pacientů, řádné metodiky, financování a odborný dohled. Mechanismus je popsaný lépe než u kterékoli jiné mitochondriální látky: ví se, na co se peptid váže, kde se hromadí a co to dělá s funkcí mitochondrií.\n\nProblém je, jak ty studie dopadly. U primární mitochondriální myopatie, tedy u nemocných s prokázanou poruchou mitochondrií, studie fáze 3 nedosáhla cíle. U suché makulární degenerace také ne. U srdečního selhání také ne. U akutního infarktu také ne.\n\nZbylo použití u velmi vzácného dědičného onemocnění, kde se přínos jeví pravděpodobnějším a kde se soudí i podle jiných měřítek, protože alternativa neexistuje.\n\nCo z toho plyne pro tenhle katalog, je obecnější než sama látka: dobře popsaný mechanismus není důkaz účinku. SS-31 měl nejlepší výchozí pozici, jakou látka může mít, a stejně to nestačilo.",
+      "en": "SS-31 is unusual in this catalogue because what failed here was something other than usual.\n\nFor most substances the data are missing. Here the data exist, and they are very good: human randomised phase 2 and 3 trials, hundreds of patients, sound methodology, funding and expert oversight. The mechanism is better described than for any other mitochondrial substance: it is known what the peptide binds, where it accumulates and what that does to mitochondrial function.\n\nThe problem is how those trials turned out. In primary mitochondrial myopathy, patients with a proven mitochondrial defect, the phase 3 trial missed its endpoint. In dry macular degeneration, likewise. In heart failure, likewise. In acute infarction, likewise.\n\nWhat remains is use in a very rare inherited disease where benefit seems more likely and where judgement uses other yardsticks, because no alternative exists.\n\nWhat follows for this catalogue is more general than the substance itself: a well-described mechanism is not proof of effect. SS-31 had the best starting position a substance can have, and even that was not enough."
     },
     "humanTrialCount": 12,
     "largestHumanTrialN": 297,
@@ -164,8 +164,8 @@
     "tier": "R2",
     "reasons": [
       {
-        "cs": "Humánní bezpečnostní data existují ve výjimečné kvalitě na poměry tohoto katalogu — stovky pacientů v randomizovaných studiích, u části s podáváním po dobu let.",
-        "en": "Human safety data exist at an exceptional quality by this catalogue's standards — hundreds of patients in randomised trials, some dosed for years."
+        "cs": "Humánní bezpečnostní data existují ve výjimečné kvalitě na poměry tohoto katalogu, stovky pacientů v randomizovaných studiích, u části s podáváním po dobu let.",
+        "en": "Human safety data exist at an exceptional quality by this catalogue's standards, hundreds of patients in randomised trials, some dosed for years."
       },
       {
         "cs": "Snášenlivost byla ve studiích dobrá a nejčastějším problémem byla reakce v místě vpichu.",
@@ -189,8 +189,8 @@
     "requiresMedicalAdministration": false,
     "theoreticalConcerns": [
       {
-        "cs": "Volné radikály z mitochondrií nejsou jen odpad — slouží i jako signál, kterým buňka hlásí zátěž a spouští přizpůsobení. Právě takový signál stojí za přínosem cvičení. Trvale ho tlumit u zdravého člověka nemusí být výhra.",
-        "en": "Mitochondrial free radicals are not just waste — they also serve as a signal by which a cell reports strain and triggers adaptation. That signal is behind the benefit of exercise. Permanently suppressing it in a healthy person may not be a gain."
+        "cs": "Volné radikály z mitochondrií nejsou jen odpad, slouží i jako signál, kterým buňka hlásí zátěž a spouští přizpůsobení. Právě takový signál stojí za přínosem cvičení. Trvale ho tlumit u zdravého člověka nemusí být výhra.",
+        "en": "Mitochondrial free radicals are not just waste, they also serve as a signal by which a cell reports strain and triggers adaptation. That signal is behind the benefit of exercise. Permanently suppressing it in a healthy person may not be a gain."
       },
       {
         "cs": "Sled neúspěšných studií naznačuje, že stabilizace mitochondriální membrány sama o sobě k funkčnímu zlepšení nestačí. U zdravého člověka je tedy tím méně důvodu čekat přínos.",
@@ -204,7 +204,7 @@
   },
   "mechanism": {
     "cs": "Vnitřní membrána mitochondrie je poskládaná do záhybů a na těch záhybech sedí dýchací řetězec, soustava, která z živin a kyslíku vyrábí energii. Aby fungoval účinně, musí být jeho části poskládané ve správném pořadí a vzdálenosti.\n\nTo uspořádání drží pohromadě tuk jménem kardiolipin. Když se kardiolipin poškodí (stárnutím, nemocí, nedostatkem kyslíku), membrána se rozvolní, dýchací řetězec ztrácí účinnost a začne unikat víc volných radikálů. Ty poškozují další kardiolipin a vzniká bludný kruh.\n\nSS-31 se váže právě na kardiolipin a uspořádání membrány stabilizuje. Nedodává energii ani nepřidává mitochondrie, pomáhá těm stávajícím pracovat tak, jak mají.\n\nJe to jeden z nejlépe popsaných mechanismů v celém tomhle katalogu: ví se, na co se peptid váže, kde se hromadí a co to v laboratoři udělá.\n\nA právě proto je poučné, jak dopadly klinické studie. Mezi „stabilizuje membránu a zlepší účinnost dýchacího řetězce\" a „pacient ujde delší vzdálenost\" leží mezera, kterou se opakovaně nepodařilo překlenout.",
-    "en": "The inner mitochondrial membrane is folded, and on those folds sits the respiratory chain, the system that makes energy from nutrients and oxygen. For it to work efficiently, its parts must be arranged in the right order and at the right spacing.\n\nThat arrangement is held together by a lipid called cardiolipin. When cardiolipin is damaged, by ageing, disease, oxygen shortage, the membrane loosens, the respiratory chain loses efficiency and more free radicals leak out. Those damage further cardiolipin, and a vicious circle begins.\n\nSS-31 binds precisely to cardiolipin and stabilises the membrane's arrangement. It supplies no energy and adds no mitochondria — it helps the existing ones work as they should.\n\nIt is one of the best-described mechanisms in this entire catalogue: it is known what the peptide binds, where it accumulates and what that does in the laboratory.\n\nWhich is exactly why the outcome of the clinical trials is instructive. Between \"it stabilises the membrane and improves respiratory chain efficiency\" and \"the patient walks further\" lies a gap that repeatedly could not be bridged."
+    "en": "The inner mitochondrial membrane is folded, and on those folds sits the respiratory chain, the system that makes energy from nutrients and oxygen. For it to work efficiently, its parts must be arranged in the right order and at the right spacing.\n\nThat arrangement is held together by a lipid called cardiolipin. When cardiolipin is damaged, by ageing, disease, oxygen shortage, the membrane loosens, the respiratory chain loses efficiency and more free radicals leak out. Those damage further cardiolipin, and a vicious circle begins.\n\nSS-31 binds precisely to cardiolipin and stabilises the membrane's arrangement. It supplies no energy and adds no mitochondria, it helps the existing ones work as they should.\n\nIt is one of the best-described mechanisms in this entire catalogue: it is known what the peptide binds, where it accumulates and what that does in the laboratory.\n\nWhich is exactly why the outcome of the clinical trials is instructive. Between \"it stabilises the membrane and improves respiratory chain efficiency\" and \"the patient walks further\" lies a gap that repeatedly could not be bridged."
   },
   "mechanismSimple": {
     "cs": "Usadí se ve vnitřní membráně mitochondrie a udrží pohromadě uspořádání, na kterém stojí výroba energie. Nedodává energii, pomáhá stávajícím mitochondriím pracovat lépe. Mechanismus je popsaný výborně a přesto rozsáhlé studie u nemocných opakovaně nepotvrdily, že se to projeví na výkonnosti.",
@@ -302,15 +302,15 @@
       "en": "The time of day has no documented significance. In trials it was given once daily with no link to meals."
     },
     "notes": {
-      "cs": "Na rozdíl od většiny látek v katalogu tady existuje dávka ověřená ve studiích: 40 mg podkožně denně. Prošla farmakokinetickými pracemi i klinickými studiemi u stovek pacientů.\n\nStojí ale za pozornost, co se s tím číslem stalo na šedém trhu. Komunitní praxe pracuje s dávkami 5 až 10 mg, tedy zlomkem studijní dávky — jednoduše proto, že látka je drahá. To znamená, že se používá dávkování, které nikdo nezkoušel, u indikace, která nikdy nebyla předmětem studie.\n\nPřepočet: vialka 50 mg naředěná 2 ml bakteriostatické vody dá 25 mg/ml, tedy 0,25 mg na jeden dílek inzulinové stříkačky U-100. Dávka 10 mg je pak 40 dílků, studijní dávka 40 mg by byla 160 dílků, tedy víc než jedna plná stříkačka.\n\nTa poslední věta je vlastně nejužitečnější informace v téhle sekci: dávka, která se ve studiích používala, je pro domácí podávání nepraktická a drahá, a to je skutečný důvod, proč se používá jiná.",
-      "en": "Unlike most substances in this catalogue, here a dose validated in trials exists: 40 mg subcutaneously daily. It went through pharmacokinetic work and clinical trials in hundreds of patients.\n\nBut it is worth noting what happened to that figure on the grey market. Community practice uses 5 to 10 mg, a fraction of the trial dose — simply because the substance is expensive. That means using a dose nobody tested, for an indication that was never the subject of a study.\n\nConversion: a 50 mg vial reconstituted with 2 ml of bacteriostatic water gives 25 mg/ml, i.e. 0.25 mg per mark on a U-100 insulin syringe. A 10 mg dose is then 40 marks; the trial dose of 40 mg would be 160 marks, more than one full syringe.\n\nThat last sentence is really the most useful information in this section: the dose used in trials is impractical and expensive for home use, and that is the real reason a different one is used."
+      "cs": "Na rozdíl od většiny látek v katalogu tady existuje dávka ověřená ve studiích: 40 mg podkožně denně. Prošla farmakokinetickými pracemi i klinickými studiemi u stovek pacientů.\n\nStojí ale za pozornost, co se s tím číslem stalo na šedém trhu. Komunitní praxe pracuje s dávkami 5 až 10 mg, tedy zlomkem studijní dávky, jednoduše proto, že látka je drahá. To znamená, že se používá dávkování, které nikdo nezkoušel, u indikace, která nikdy nebyla předmětem studie.\n\nPřepočet: vialka 50 mg naředěná 2 ml bakteriostatické vody dá 25 mg/ml, tedy 0,25 mg na jeden dílek inzulinové stříkačky U-100. Dávka 10 mg je pak 40 dílků, studijní dávka 40 mg by byla 160 dílků, tedy víc než jedna plná stříkačka.\n\nTa poslední věta je vlastně nejužitečnější informace v téhle sekci: dávka, která se ve studiích používala, je pro domácí podávání nepraktická a drahá, a to je skutečný důvod, proč se používá jiná.",
+      "en": "Unlike most substances in this catalogue, here a dose validated in trials exists: 40 mg subcutaneously daily. It went through pharmacokinetic work and clinical trials in hundreds of patients.\n\nBut it is worth noting what happened to that figure on the grey market. Community practice uses 5 to 10 mg, a fraction of the trial dose, simply because the substance is expensive. That means using a dose nobody tested, for an indication that was never the subject of a study.\n\nConversion: a 50 mg vial reconstituted with 2 ml of bacteriostatic water gives 25 mg/ml, i.e. 0.25 mg per mark on a U-100 insulin syringe. A 10 mg dose is then 40 marks; the trial dose of 40 mg would be 160 marks, more than one full syringe.\n\nThat last sentence is really the most useful information in this section: the dose used in trials is impractical and expensive for home use, and that is the real reason a different one is used."
     }
   },
   "cycling": {
     "typicalDuration": "ve studiích souvislé podávání po dobu 24 týdnů a déle; v prodloužených fázích roky",
     "notes": {
-      "cs": "Ve studiích se necyklovalo — u mitochondriálního onemocnění se podávalo souvisle, protože porucha trvá.\n\nSchémata s pauzami pocházejí z komunitní praxe. U látky, jejíž mechanismus spočívá ve stabilizaci membrány, by pauza znamenala návrat k výchozímu stavu; důvod pro ni tedy není mechanistický, ale finanční.",
-      "en": "The trials did not cycle — in a mitochondrial disease it was given continuously, because the defect persists.\n\nSchemes with breaks come from community practice. For a substance whose mechanism is membrane stabilisation, a break would mean returning to baseline; the reason for one is therefore not mechanistic but financial."
+      "cs": "Ve studiích se necyklovalo, u mitochondriálního onemocnění se podávalo souvisle, protože porucha trvá.\n\nSchémata s pauzami pocházejí z komunitní praxe. U látky, jejíž mechanismus spočívá ve stabilizaci membrány, by pauza znamenala návrat k výchozímu stavu; důvod pro ni tedy není mechanistický, ale finanční.",
+      "en": "The trials did not cycle, in a mitochondrial disease it was given continuously, because the defect persists.\n\nSchemes with breaks come from community practice. For a substance whose mechanism is membrane stabilisation, a break would mean returning to baseline; the reason for one is therefore not mechanistic but financial."
     }
   },
   "reconstitution": {
@@ -380,8 +380,8 @@
       "en": "The described effects resolve after stopping."
     },
     "note": {
-      "cs": "Frekvence pocházejí z randomizovaných klinických studií na stovkách pacientů — v tomhle katalogu je to zdroj výjimečné kvality, srovnatelný jen s registrovanými léky.\n\nReakce v místě vpichu byla ve studiích tak častá, že se stala praktickým omezením léčby. U denního podkožního podávání po měsíce je to očekávatelné a je to důvod střídat místa vpichu.\n\nData se vztahují k dávce 40 mg denně u nemocných. U nižších dávek používaných v komunitní praxi lze čekat méně potíží a také méně čehokoli jiného.",
-      "en": "The frequencies come from randomised clinical trials in hundreds of patients — in this catalogue a source of exceptional quality, matched only by registered medicines.\n\nInjection site reactions were so common in trials that they became a practical limitation of treatment. With daily subcutaneous dosing over months that is expected, and it is a reason to rotate injection sites.\n\nThe data relate to 40 mg daily in patients. At the lower doses used in community practice, fewer problems can be expected and less of anything else too."
+      "cs": "Frekvence pocházejí z randomizovaných klinických studií na stovkách pacientů, v tomhle katalogu je to zdroj výjimečné kvality, srovnatelný jen s registrovanými léky.\n\nReakce v místě vpichu byla ve studiích tak častá, že se stala praktickým omezením léčby. U denního podkožního podávání po měsíce je to očekávatelné a je to důvod střídat místa vpichu.\n\nData se vztahují k dávce 40 mg denně u nemocných. U nižších dávek používaných v komunitní praxi lze čekat méně potíží a také méně čehokoli jiného.",
+      "en": "The frequencies come from randomised clinical trials in hundreds of patients, in this catalogue a source of exceptional quality, matched only by registered medicines.\n\nInjection site reactions were so common in trials that they became a practical limitation of treatment. With daily subcutaneous dosing over months that is expected, and it is a reason to rotate injection sites.\n\nThe data relate to 40 mg daily in patients. At the lower doses used in community practice, fewer problems can be expected and less of anything else too."
     }
   },
   "contraindications": {
@@ -448,8 +448,8 @@
       {
         "with": "Antioxidační doplňky ve vysokých dávkách",
         "description": {
-          "cs": "Působí ve stejném směru — tlumí oxidační signál v buňce. Jestli se to sčítá a co to znamená, nikdo neměřil.",
-          "en": "They act in the same direction — dampening the oxidative signal in the cell. Whether this adds up, and what it means, nobody has measured."
+          "cs": "Působí ve stejném směru, tlumí oxidační signál v buňce. Jestli se to sčítá a co to znamená, nikdo neměřil.",
+          "en": "They act in the same direction, dampening the oxidative signal in the cell. Whether this adds up, and what it means, nobody has measured."
         },
         "severity": "low",
         "evidenceBasis": "theoretical"
@@ -528,8 +528,8 @@
     "wadaCategory": "S0: neschválené látky",
     "controlledSubstanceConcern": false,
     "czEuStatus": {
-      "cs": "V České republice ani v Evropské unii není registrovaný a nesmí se prodávat k humánnímu použití.\n\nPro sportovce platí, že kategorie zakázaných látek zahrnuje i jakoukoli farmakologicky účinnou látku bez schválení kteroukoli lékovou agenturou — SS-31 do ní spadá.",
-      "en": "It is registered neither in Czechia nor in the European Union and may not be sold for human use.\n\nFor athletes, the prohibited categories include any pharmacologically active substance without approval from any drug agency — SS-31 falls within them."
+      "cs": "V České republice ani v Evropské unii není registrovaný a nesmí se prodávat k humánnímu použití.\n\nPro sportovce platí, že kategorie zakázaných látek zahrnuje i jakoukoli farmakologicky účinnou látku bez schválení kteroukoli lékovou agenturou, SS-31 do ní spadá.",
+      "en": "It is registered neither in Czechia nor in the European Union and may not be sold for human use.\n\nFor athletes, the prohibited categories include any pharmacologically active substance without approval from any drug agency, and SS-31 falls within them."
     }
   },
   "pricing": {

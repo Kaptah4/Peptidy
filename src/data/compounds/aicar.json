@@ -10,8 +10,8 @@
   "isPeptide": false,
   "chemicalClass": "nucleoside_analog",
   "classNote": {
-    "cs": "Není to peptid. AICAR je analog nukleosidu — molekula příbuzná stavebním kamenům DNA a RNA, konkrétně meziproduktu, který v těle vzniká při výrobě purinových bází.\n\nV peptidových nabídkách se objevuje proto, že se prodává na stejných místech a používá se ke stejnému účelu jako mitochondriální peptidy: ke zvýšení vytrvalosti. Chemicky s nimi ale nemá společného nic a jeho zařazení mezi peptidy je čistě obchodní.\n\nRozdíl je praktický: metabolizuje se jinak, vylučuje se jinak a jeho rizika plynou z jiných dějů než u peptidů.",
-    "en": "It is not a peptide. AICAR is a nucleoside analog — a molecule related to the building blocks of DNA and RNA, specifically to an intermediate formed in the body during purine base synthesis.\n\nIt appears in peptide listings because it is sold in the same places and used for the same purpose as mitochondrial peptides: to increase endurance. Chemically it has nothing in common with them, and its placement among peptides is purely commercial.\n\nThe difference is practical: it is metabolised differently, excreted differently, and its risks arise from different processes than a peptide's."
+    "cs": "Není to peptid. AICAR je analog nukleosidu, molekula příbuzná stavebním kamenům DNA a RNA, konkrétně meziproduktu, který v těle vzniká při výrobě purinových bází.\n\nV peptidových nabídkách se objevuje proto, že se prodává na stejných místech a používá se ke stejnému účelu jako mitochondriální peptidy: ke zvýšení vytrvalosti. Chemicky s nimi ale nemá společného nic a jeho zařazení mezi peptidy je čistě obchodní.\n\nRozdíl je praktický: metabolizuje se jinak, vylučuje se jinak a jeho rizika plynou z jiných dějů než u peptidů.",
+    "en": "It is not a peptide. AICAR is a nucleoside analog, a molecule related to the building blocks of DNA and RNA, specifically to an intermediate formed in the body during purine base synthesis.\n\nIt appears in peptide listings because it is sold in the same places and used for the same purpose as mitochondrial peptides: to increase endurance. Chemically it has nothing in common with them, and its placement among peptides is purely commercial.\n\nThe difference is practical: it is metabolised differently, excreted differently, and its risks arise from different processes than a peptide's."
   },
   "molecularWeight": 258.2,
   "categories": [
@@ -67,15 +67,15 @@
     "halfLifeSource": "human_pk_study",
     "halfLifeSourceCitation": "Farmakokinetická data z klinických studií acadesinu",
     "halfLifeNote": {
-      "cs": "Poločas kolem hodiny je krátký, ale hlavní problém téhle látky leží jinde.\n\nAICAR se ústy prakticky nevstřebává, do krve se dostane jen pár procent podaného množství. V klinických studiích se proto podával nitrožilní infuzí po celou dobu operace, v dávkách přepočtených na hmotnost a čas.\n\nTo je zásadní pro posouzení toho, co se prodává. Aby se ústy dosáhlo hladin, jaké byly v myších pokusech, musely by se polykat gramy denně, a i tak by nebylo jisté, kolik se vstřebá. Ceny na šedém trhu tomu odpovídají — účinné dávkování ústy je prakticky nedostupné.\n\nA ještě jedna vlastnost, která se často přehlíží: samotný AICAR není účinnou látkou. Musí se v buňce přeměnit na ZMP, což je ta molekula, která napodobuje signál nedostatku energie. Kolik se ho z podaného množství přemění, u člověka nikdo neměřil.",
-      "en": "A half-life of about an hour is short, but this substance's main problem lies elsewhere.\n\nAICAR is barely absorbed by mouth, only a few percent of the amount given reaches the blood. In clinical trials it was therefore given by intravenous infusion throughout surgery, at doses scaled to weight and time.\n\nThat matters for judging what is being sold. To reach by mouth the levels seen in the mouse experiments, grams a day would have to be swallowed, and even then how much is absorbed would be uncertain. Grey-market prices reflect this — effective oral dosing is practically unattainable.\n\nAnd one more often-overlooked property: AICAR itself is not the active substance. It must be converted inside the cell into ZMP, the molecule that mimics the energy-shortage signal. How much of a given amount converts has never been measured in humans."
+      "cs": "Poločas kolem hodiny je krátký, ale hlavní problém téhle látky leží jinde.\n\nAICAR se ústy prakticky nevstřebává, do krve se dostane jen pár procent podaného množství. V klinických studiích se proto podával nitrožilní infuzí po celou dobu operace, v dávkách přepočtených na hmotnost a čas.\n\nTo je zásadní pro posouzení toho, co se prodává. Aby se ústy dosáhlo hladin, jaké byly v myších pokusech, musely by se polykat gramy denně, a i tak by nebylo jisté, kolik se vstřebá. Ceny na šedém trhu tomu odpovídají, účinné dávkování ústy je prakticky nedostupné.\n\nA ještě jedna vlastnost, která se často přehlíží: samotný AICAR není účinnou látkou. Musí se v buňce přeměnit na ZMP, což je ta molekula, která napodobuje signál nedostatku energie. Kolik se ho z podaného množství přemění, u člověka nikdo neměřil.",
+      "en": "A half-life of about an hour is short, but this substance's main problem lies elsewhere.\n\nAICAR is barely absorbed by mouth, only a few percent of the amount given reaches the blood. In clinical trials it was therefore given by intravenous infusion throughout surgery, at doses scaled to weight and time.\n\nThat matters for judging what is being sold. To reach by mouth the levels seen in the mouse experiments, grams a day would have to be swallowed, and even then how much is absorbed would be uncertain. Grey-market prices reflect this, effective oral dosing is practically unattainable.\n\nAnd one more often-overlooked property: AICAR itself is not the active substance. It must be converted inside the cell into ZMP, the molecule that mimics the energy-shortage signal. How much of a given amount converts has never been measured in humans."
     },
     "oralBioavailability": {
       "cs": "Velmi nízká, řádově jednotky procent. To je nejzávažnější praktická překážka celé látky: aby se ústy dosáhlo hladin z myších pokusů, bylo by potřeba polykat gramy denně.\n\nVe všech klinických studiích se podával nitrožilně, právě proto.",
       "en": "Very low, on the order of a few percent. That is the substance's most serious practical obstacle: reaching by mouth the levels of the mouse experiments would require swallowing grams a day.\n\nIn all clinical trials it was given intravenously, for exactly that reason."
     },
     "metabolism": {
-      "cs": "V buňce se mění na ZMP, které napodobuje AMP a spouští energetický spínač AMPK. Odbourává se dál cestou purinového metabolismu na inosin, hypoxantin a nakonec na kyselinu močovou — z čehož plyne jeho hlavní doložený nežádoucí účinek.",
+      "cs": "V buňce se mění na ZMP, které napodobuje AMP a spouští energetický spínač AMPK. Odbourává se dál cestou purinového metabolismu na inosin, hypoxantin a nakonec na kyselinu močovou, z čehož plyne jeho hlavní doložený nežádoucí účinek.",
       "en": "Inside the cell it is converted to ZMP, which mimics AMP and triggers the AMPK energy switch. It is further broken down along the purine pathway to inosine, hypoxanthine and finally uric acid, which is where its main documented adverse effect comes from."
     }
   },
@@ -123,7 +123,7 @@
       {
         "claim": {
           "cs": "V buňkách aktivuje AICAR energetický spínač AMPK, tedy tutéž dráhu, kterou aktivuje cvičení, hladovění a metformin.",
-          "en": "In cells AICAR activates the AMPK energy switch — the same pathway activated by exercise, fasting and metformin."
+          "en": "In cells AICAR activates the AMPK energy switch, the same pathway activated by exercise, fasting and metformin."
         },
         "species": "in_vitro",
         "studyType": "in_vitro",
@@ -147,8 +147,8 @@
     "tier": "R3",
     "reasons": [
       {
-        "cs": "Humánní bezpečnostní data existují a jsou rozsáhlá — z klinických studií na tisících pacientů. Vztahují se ale k nitrožilnímu podání během operace, ne k dlouhodobému užívání zdravým člověkem.",
-        "en": "Human safety data exist and are extensive — from clinical trials in thousands of patients. But they concern intravenous administration during surgery, not long-term use by a healthy person."
+        "cs": "Humánní bezpečnostní data existují a jsou rozsáhlá, z klinických studií na tisících pacientů. Vztahují se ale k nitrožilnímu podání během operace, ne k dlouhodobému užívání zdravým člověkem.",
+        "en": "Human safety data exist and are extensive, from clinical trials in thousands of patients. But they concern intravenous administration during surgery, not long-term use by a healthy person."
       },
       {
         "cs": "Zvýšení kyseliny močové je doložený účinek. U člověka se sklonem ke dně nebo s ledvinovými kameny to není okrajová poznámka.",
@@ -184,18 +184,18 @@
         "en": "The effect on purine metabolism touches the production of DNA building blocks. Nobody has examined what that means with long-term use."
       },
       {
-        "cs": "AMPK má v biologii nádorů dvojznačnou roli — v některých souvislostech růstu brání, v jiných pomáhá buňce přežít nedostatek. Co znamená jeho trvalá aktivace u zdravého člověka, není známo.",
-        "en": "AMPK has an ambiguous role in cancer biology — in some contexts it hinders growth, in others it helps a cell survive shortage. What its continuous activation means in a healthy person is unknown."
+        "cs": "AMPK má v biologii nádorů dvojznačnou roli: v některých souvislostech růstu brání, v jiných pomáhá buňce přežít nedostatek. Co znamená jeho trvalá aktivace u zdravého člověka, není známo.",
+        "en": "AMPK has an ambiguous role in cancer biology: in some contexts it hinders growth, in others it helps a cell survive shortage. What its continuous activation means in a healthy person is unknown."
       }
     ]
   },
   "mechanism": {
-    "cs": "Buňka pozná, že jí dochází energie, podle poměru mezi ATP a AMP. Když AMP přibývá, aktivuje se AMPK, hlavní energetický spínač, který přepne buňku z režimu stavění do režimu spalování: začne se využívat tuk, zvyšuje se příjem glukózy a spouští se tvorba nových mitochondrií.\n\nAICAR se v buňce mění na ZMP, molekulu, která AMP natolik připomíná, že AMPK zapne. Buňka tedy dostane zprávu, že energie dochází, i když nedochází.\n\nOdtud pochází přezdívka cvičení v tabletě. Cvičení aktivuje AMPK, protože sval energii skutečně spotřebovává; AICAR tentýž spínač zapne bez pohybu.\n\nSlabé místo té úvahy je stejné jako u ostatních látek napodobujících cvičení. Zátěž nedělá jednu věc — mění srdce a cévy, kosti, nervovou soustavu, spánek i to, jak tělo zachází s cukrem. AMPK je jeden z mnoha dílků a napodobit ho neznamená získat zbytek.\n\nA je tu ještě jedna nepříjemná okolnost: ta samá dráha, kterou AICAR zapíná, se z těla odbourává na kyselinu močovou. Nejde tedy jen o energetický signál, ale i o zásah do metabolismu purinů, se všemi následky, které z toho plynou.",
-    "en": "A cell senses that it is running out of energy from the ratio between ATP and AMP. As AMP builds up, AMPK activates, the master energy switch that shifts the cell from building mode to burning mode: fat is mobilised, glucose uptake rises and new mitochondria begin forming.\n\nAICAR is converted inside the cell into ZMP, a molecule resembling AMP closely enough to switch AMPK on. The cell thus receives a message that energy is running out when it is not.\n\nHence the nickname exercise in a pill. Exercise activates AMPK because muscle genuinely consumes energy; AICAR flips the same switch without movement.\n\nThe weak point of that reasoning is the same as for other exercise mimetics. Exertion does not do one thing — it changes the heart and vessels, bone, the nervous system, sleep and how the body handles sugar. AMPK is one piece among many, and mimicking it does not deliver the rest.\n\nAnd one further awkward circumstance: the very pathway AICAR switches on is cleared from the body as uric acid. So this is not only an energy signal but an intervention in purine metabolism, with all the consequences that follow."
+    "cs": "Buňka pozná, že jí dochází energie, podle poměru mezi ATP a AMP. Když AMP přibývá, aktivuje se AMPK, hlavní energetický spínač, který přepne buňku z režimu stavění do režimu spalování: začne se využívat tuk, zvyšuje se příjem glukózy a spouští se tvorba nových mitochondrií.\n\nAICAR se v buňce mění na ZMP, molekulu, která AMP natolik připomíná, že AMPK zapne. Buňka tedy dostane zprávu, že energie dochází, i když nedochází.\n\nOdtud pochází přezdívka cvičení v tabletě. Cvičení aktivuje AMPK, protože sval energii skutečně spotřebovává; AICAR tentýž spínač zapne bez pohybu.\n\nSlabé místo té úvahy je stejné jako u ostatních látek napodobujících cvičení. Zátěž nedělá jednu věc, mění srdce a cévy, kosti, nervovou soustavu, spánek i to, jak tělo zachází s cukrem. AMPK je jeden z mnoha dílků a napodobit ho neznamená získat zbytek.\n\nA je tu ještě jedna nepříjemná okolnost: ta samá dráha, kterou AICAR zapíná, se z těla odbourává na kyselinu močovou. Nejde tedy jen o energetický signál, ale i o zásah do metabolismu purinů, se všemi následky, které z toho plynou.",
+    "en": "A cell senses that it is running out of energy from the ratio between ATP and AMP. As AMP builds up, AMPK activates, the master energy switch that shifts the cell from building mode to burning mode: fat is mobilised, glucose uptake rises and new mitochondria begin forming.\n\nAICAR is converted inside the cell into ZMP, a molecule resembling AMP closely enough to switch AMPK on. The cell thus receives a message that energy is running out when it is not.\n\nHence the nickname exercise in a pill. Exercise activates AMPK because muscle genuinely consumes energy; AICAR flips the same switch without movement.\n\nThe weak point of that reasoning is the same as for other exercise mimetics. Exertion does not do one thing, it changes the heart and vessels, bone, the nervous system, sleep and how the body handles sugar. AMPK is one piece among many, and mimicking it does not deliver the rest.\n\nAnd one further awkward circumstance: the very pathway AICAR switches on is cleared from the body as uric acid. So this is not only an energy signal but an intervention in purine metabolism, with all the consequences that follow."
   },
   "mechanismSimple": {
-    "cs": "Napodobí v buňce signál, že dochází energie, takže se zapne stejný spínač jako při cvičení — tělo začne spalovat tuk a tvořit mitochondrie. U myší to zvýšilo vytrvalost bez tréninku. U lidí to nikdo neměřil a nejrozsáhlejší studie, která s látkou proběhla, cíle nedosáhla.",
-    "en": "It mimics the cell's signal that energy is running out, flipping the same switch as exercise — the body starts burning fat and building mitochondria. In mice it increased endurance without training. In humans nobody has measured it, and the largest trial ever run with the substance missed its endpoint."
+    "cs": "Napodobí v buňce signál, že dochází energie, takže se zapne stejný spínač jako při cvičení, tělo začne spalovat tuk a tvořit mitochondrie. U myší to zvýšilo vytrvalost bez tréninku. U lidí to nikdo neměřil a nejrozsáhlejší studie, která s látkou proběhla, cíle nedosáhla.",
+    "en": "It mimics the cell's signal that energy is running out, flipping the same switch as exercise, so the body starts burning fat and building mitochondria. In mice it increased endurance without training. In humans nobody has measured it, and the largest trial ever run with the substance missed its endpoint."
   },
   "claimedUses": [
     {
@@ -240,8 +240,8 @@
   "mythsAndClaims": [
     {
       "claim": {
-        "cs": "Je to cvičení v tabletě — myši uběhly o 44 % víc bez tréninku.",
-        "en": "It's exercise in a pill — mice ran 44 % further without training."
+        "cs": "Je to cvičení v tabletě, myši uběhly o 44 % víc bez tréninku.",
+        "en": "It's exercise in a pill, mice ran 44 % further without training."
       },
       "verdict": "unsupported",
       "explanation": {
@@ -256,8 +256,8 @@
       },
       "verdict": "unsupported",
       "explanation": {
-        "cs": "Tenhle argument se objevuje u řady látek v tomhle katalogu a stojí za to ho jednou pořádně rozebrat.\n\nAntidopingové seznamy nevznikají na základě prokázané účinnosti. Zařazuje se to, co má věrohodný mechanismus zlepšení výkonu, co je detekovatelné a co se používá, často preventivně, dřív než jsou nějaká data.\n\nAICAR je toho učebnicový příklad: na seznam se dostal rok po zveřejnění myší studie, tedy v době, kdy u lidí nebylo změřeno vůbec nic. Zákaz tam byl dřív než jakýkoli doklad účinku.\n\nZ hlediska sportovce to nic nemění — zákaz platí a látka je v moči detekovatelná. Ale jako argument pro účinnost to neobstojí.",
-        "en": "This argument appears with several substances in this catalogue and deserves taking apart properly once.\n\nAnti-doping lists are not built on demonstrated efficacy. What gets listed is what has a plausible performance-enhancing mechanism, is detectable and is being used, often pre-emptively, before any data exist.\n\nAICAR is a textbook case: it was listed a year after the mouse study was published, at a time when nothing at all had been measured in humans. The ban preceded any evidence of effect.\n\nFor an athlete that changes nothing — the ban applies and the substance is detectable in urine. But as an argument for efficacy it does not hold."
+        "cs": "Tenhle argument se objevuje u řady látek v tomhle katalogu a stojí za to ho jednou pořádně rozebrat.\n\nAntidopingové seznamy nevznikají na základě prokázané účinnosti. Zařazuje se to, co má věrohodný mechanismus zlepšení výkonu, co je detekovatelné a co se používá, často preventivně, dřív než jsou nějaká data.\n\nAICAR je toho učebnicový příklad: na seznam se dostal rok po zveřejnění myší studie, tedy v době, kdy u lidí nebylo změřeno vůbec nic. Zákaz tam byl dřív než jakýkoli doklad účinku.\n\nZ hlediska sportovce to nic nemění, zákaz platí a látka je v moči detekovatelná. Ale jako argument pro účinnost to neobstojí.",
+        "en": "This argument appears with several substances in this catalogue and deserves taking apart properly once.\n\nAnti-doping lists are not built on demonstrated efficacy. What gets listed is what has a plausible performance-enhancing mechanism, is detectable and is being used, often pre-emptively, before any data exist.\n\nAICAR is a textbook case: it was listed a year after the mouse study was published, at a time when nothing at all had been measured in humans. The ban preceded any evidence of effect.\n\nFor an athlete that changes nothing, the ban applies and the substance is detectable in urine. But as an argument for efficacy it does not hold."
       }
     },
     {
@@ -321,8 +321,8 @@
     },
     "lightSensitive": true,
     "notes": {
-      "cs": "AICAR není peptid, takže obvyklá opatrnost s třepáním a pěněním tu není potřeba, malá molekula se mechanickým namáháním nepoškodí.\n\nPraktický rozdíl je jinde: v množství. Zatímco peptidy se podávají v mikrogramech a vialka vydrží týdny, u AICAR jde o desítky až stovky miligramů denně. Vialky proto bývají velké a spotřebují se rychle.\n\nPři přípravě roztoku se u větších množství naráží na rozpustnost. Prášek, který se nechce rozpustit, není nutně vadný — u této látky to může znamenat jen, že je vody málo.\n\nA jedna poznámka k formě: prodává se i jako prášek k polykání. Vzhledem k velmi nízkému vstřebávání je tahle cesta hlavně dražší způsob, jak nic nezískat.",
-      "en": "AICAR is not a peptide, so the usual caution about shaking and foaming is unnecessary, a small molecule is not damaged by mechanical stress.\n\nThe practical difference lies elsewhere: in quantity. Where peptides are dosed in micrograms and a vial lasts weeks, AICAR means tens to hundreds of milligrams daily. Vials are therefore large and used up fast.\n\nWith larger amounts, solubility becomes an issue when preparing a solution. Powder that will not dissolve is not necessarily faulty — with this substance it may simply mean there is not enough water.\n\nAnd a note on form: it is also sold as a powder to swallow. Given the very low absorption, that route is mainly a more expensive way to get nothing."
+      "cs": "AICAR není peptid, takže obvyklá opatrnost s třepáním a pěněním tu není potřeba, malá molekula se mechanickým namáháním nepoškodí.\n\nPraktický rozdíl je jinde: v množství. Zatímco peptidy se podávají v mikrogramech a vialka vydrží týdny, u AICAR jde o desítky až stovky miligramů denně. Vialky proto bývají velké a spotřebují se rychle.\n\nPři přípravě roztoku se u větších množství naráží na rozpustnost. Prášek, který se nechce rozpustit, není nutně vadný, u této látky to může znamenat jen, že je vody málo.\n\nA jedna poznámka k formě: prodává se i jako prášek k polykání. Vzhledem k velmi nízkému vstřebávání je tahle cesta hlavně dražší způsob, jak nic nezískat.",
+      "en": "AICAR is not a peptide, so the usual caution about shaking and foaming is unnecessary, a small molecule is not damaged by mechanical stress.\n\nThe practical difference lies elsewhere: in quantity. Where peptides are dosed in micrograms and a vial lasts weeks, AICAR means tens to hundreds of milligrams daily. Vials are therefore large and used up fast.\n\nWith larger amounts, solubility becomes an issue when preparing a solution. Powder that will not dissolve is not necessarily faulty, with this substance it may simply mean there is not enough water.\n\nAnd a note on form: it is also sold as a powder to swallow. Given the very low absorption, that route is mainly a more expensive way to get nothing."
     }
   },
   "sideEffects": {
@@ -367,8 +367,8 @@
       "en": "Uric acid normalises after stopping. The consequences of a gout attack or kidney stones may not be reversible."
     },
     "note": {
-      "cs": "Frekvence pocházejí z klinických studií na tisících pacientů, v tomhle katalogu je to výjimečně dobrý zdroj.\n\nTa data se ale týkají nitrožilního podávání během operace, tedy krátkodobé expozice u nemocných pod dohledem. Na dlouhodobé užívání zdravým člověkem se nevztahují.\n\nZvýšení kyseliny močové je přitom účinek, který se u dlouhodobého podávání může projevit jinak než u jednorázové infuze. U člověka se sklonem ke dně nebo s ledvinovými kameny je to konkrétní a předvídatelné riziko — na rozdíl od většiny obav v tomhle katalogu.",
-      "en": "The frequencies come from clinical trials in thousands of patients, an exceptionally good source for this catalogue.\n\nBut those data concern intravenous administration during surgery, i.e. short-term exposure in monitored patients. They do not apply to long-term use by a healthy person.\n\nThe rise in uric acid, meanwhile, may manifest differently with long-term use than with a single infusion. In someone prone to gout or kidney stones it is a concrete and predictable risk — unlike most concerns in this catalogue."
+      "cs": "Frekvence pocházejí z klinických studií na tisících pacientů, v tomhle katalogu je to výjimečně dobrý zdroj.\n\nTa data se ale týkají nitrožilního podávání během operace, tedy krátkodobé expozice u nemocných pod dohledem. Na dlouhodobé užívání zdravým člověkem se nevztahují.\n\nZvýšení kyseliny močové je přitom účinek, který se u dlouhodobého podávání může projevit jinak než u jednorázové infuze. U člověka se sklonem ke dně nebo s ledvinovými kameny je to konkrétní a předvídatelné riziko, na rozdíl od většiny obav v tomhle katalogu.",
+      "en": "The frequencies come from clinical trials in thousands of patients, an exceptionally good source for this catalogue.\n\nBut those data concern intravenous administration during surgery, i.e. short-term exposure in monitored patients. They do not apply to long-term use by a healthy person.\n\nThe rise in uric acid, meanwhile, may manifest differently with long-term use than with a single infusion. In someone prone to gout or kidney stones it is a concrete and predictable risk, unlike most concerns in this catalogue."
     }
   },
   "contraindications": {
@@ -434,7 +434,7 @@
         },
         "concern": {
           "cs": "Žádná data. Zásah do purinového metabolismu, tedy do výroby stavebních kamenů DNA, je v době vývoje plodu obzvlášť citlivá oblast.",
-          "en": "No data. Interfering with purine metabolism, the production of DNA building blocks — is a particularly sensitive area during fetal development."
+          "en": "No data. Interfering with purine metabolism (the production of DNA building blocks) is a particularly sensitive area during fetal development."
         },
         "severity": "avoid"
       }
@@ -537,7 +537,7 @@
     "controlledSubstanceConcern": false,
     "czEuStatus": {
       "cs": "V České republice ani v Evropské unii není registrovaný a k humánnímu použití se prodávat nesmí.\n\nPro sportovce platí zákaz stále, tedy i mimo soutěž, a látka je v moči detekovatelná. Zajímavé je, že na seznam se dostala rok po zveřejnění myší studie, tedy dřív, než u lidí kdokoli cokoli změřil.",
-      "en": "It is registered neither in Czechia nor in the European Union and may not be sold for human use.\n\nFor athletes the ban applies at all times, including out of competition, and the substance is detectable in urine. Notably, it was listed a year after the mouse study was published — before anyone had measured anything in humans."
+      "en": "It is registered neither in Czechia nor in the European Union and may not be sold for human use.\n\nFor athletes the ban applies at all times, including out of competition, and the substance is detectable in urine. Notably, it was listed a year after the mouse study was published, before anyone had measured anything in humans."
     }
   },
   "pricing": {
