@@ -23,8 +23,8 @@ export function AppShell() {
 
   return (
     <div
-      className="flex flex-col bg-bg"
-      style={{ height: "var(--app-height, 100dvh)" }}
+      className="fixed inset-x-0 top-0 flex flex-col bg-bg"
+      style={{ bottom: "var(--keyboard-inset, 0px)" }}
     >
       <header
         className="shrink-0 border-b border-line bg-surface/95 backdrop-blur"
