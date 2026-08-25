@@ -1,0 +1,507 @@
+{
+  "id": "pinealon",
+  "name": "Pinealon",
+  "aliases": [
+    "Glu-Asp-Arg",
+    "EDR",
+    "mozkový bioregulátor"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "synthetic_peptide_analog",
+  "classNote": {
+    "cs": "Tripeptid ze tří aminokyselin, další člen ruské rodiny peptidových bioregulátorů. Podle autorů má zastupovat mozek, respektive nervové buňky.\n\nNázev je matoucí a stojí za to ho hned rozplést: přestože zní podobně jako šišinka a epitalon, pinealon není epitalon. Epitalon má zastupovat šišinku a působit na telomery, pinealon má působit na nervové buňky. Nabídky ty dvě látky občas směšují.",
+    "en": "A tripeptide of three amino acids, another member of the Russian peptide bioregulator family. According to its authors it stands for the brain, or rather for nerve cells.\n\nThe name is confusing and worth untangling straight away: although it sounds like the pineal gland and like epitalon, pinealon is not epitalon. Epitalon is meant to stand for the pineal gland and act on telomeres, pinealon is meant to act on nerve cells. Listings sometimes conflate the two."
+  },
+  "sequence": "EDR",
+  "aminoAcidCount": 3,
+  "molecularWeight": 418,
+  "categories": [
+    "nootropic",
+    "longevity"
+  ],
+  "primaryCategory": "nootropic",
+  "history": {
+    "discoveredYear": 2000,
+    "discoveredBy": "Petrohradský ústav bioregulace a gerontologie",
+    "originalPurpose": {
+      "cs": "Vznikl jako nervová obdoba ostatních bioregulátorů: pro každý orgán jeden krátký peptid, pro mozek tenhle.\n\nZáměrem bylo podpořit odolnost nervových buněk vůči nedostatku kyslíku a zpomalit úbytek poznávacích schopností ve stáří. V ruských pracích se objevuje v souvislosti se stavy po cévní mozkové příhodě a s poruchami paměti.",
+      "en": "It arose as the nervous counterpart of the other bioregulators: one short peptide per organ, this one for the brain.\n\nThe intent was to support nerve cells' resistance to a lack of oxygen and to slow cognitive decline in old age. In Russian papers it appears in connection with states after a stroke and with memory disorders."
+    },
+    "milestones": [
+      {
+        "year": 2000,
+        "event": {
+          "cs": "Syntéza tripeptidu jako nervové obdoby ostatních bioregulátorů.",
+          "en": "The tripeptide is synthesised as the nervous counterpart of the other bioregulators."
+        }
+      },
+      {
+        "year": 2008,
+        "event": {
+          "cs": "Publikovány práce na hlodavcích popisující ochranu nervových buněk při nedostatku kyslíku.",
+          "en": "Rodent papers describing protection of nerve cells during oxygen deprivation are published."
+        }
+      },
+      {
+        "year": 2015,
+        "event": {
+          "cs": "Objevuje se na západním šedém trhu jako nootropikum, obvykle vedle ostatních peptidů téhle rodiny.",
+          "en": "It appears on the Western grey market as a nootropic, usually alongside the other peptides of this family."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Není registrovaný nikde a v klinickém vývoji se nenachází. Prodává se jako prášek ve vialkách nebo v kapslích.",
+      "en": "It is registered nowhere and is not in clinical development. It is sold as powder in vials or in capsules."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeSource": "unknown",
+    "halfLifeNote": {
+      "cs": "Poločas změřen nebyl. U tripeptidu se dá čekat rozklad během minut.\n\nU látky, která má působit v mozku, je tu ale ještě jedna překážka navíc: hematoencefalická bariéra. Mozek je oddělen od krevního oběhu vrstvou buněk, která pouští dovnitř jen vybrané látky. Že se tam krátký peptid dostane, publikované práce nedokládají a autoři to řeší odkazem na malou velikost molekuly.\n\nMalá velikost je nutná podmínka, ne postačující. Bariérou procházejí látky rozpustné v tucích nebo ty, pro které existuje přenašeč. Ani jedno u tohohle tripeptidu doloženo nebylo.",
+      "en": "No half-life has been measured. For a tripeptide, degradation within minutes can be expected.\n\nFor a substance meant to act in the brain there is one further obstacle: the blood-brain barrier. The brain is separated from the circulation by a layer of cells that admits only selected substances. The published work does not document that a short peptide gets in, and the authors address it by pointing to the molecule's small size.\n\nSmall size is a necessary condition, not a sufficient one. What crosses the barrier is either fat-soluble or has a transporter. Neither has been documented for this tripeptide."
+    },
+    "oralBioavailability": {
+      "cs": "Prodává se i v kapslích. Tripeptidy se ve střevě částečně vstřebávají přenašečem pro krátké peptidy, ale obvykle se rozloží už v buňkách střevní stěny.",
+      "en": "It is also sold in capsules. Tripeptides are partly absorbed in the gut by the short peptide transporter, but they are usually broken down already in the cells of the gut wall."
+    },
+    "metabolism": {
+      "cs": "Rozkládá se peptidázami na tři běžné aminokyseliny.",
+      "en": "Broken down by peptidases into three ordinary amino acids."
+    }
+  },
+  "evidence": {
+    "grade": "D",
+    "summary": {
+      "cs": "Humánní studie neexistuje. Ruské práce o použití u pacientů po cévní mozkové příhodě se týkají spíš příbuzných přípravků než tohohle tripeptidu samotného.\n\nCo existuje, jsou pokusy na hlodavcích a v buněčné kultuře, z jedné skupiny. Popisují, že nervové buňky vystavené nedostatku kyslíku přežívají v přítomnosti peptidu lépe.\n\nTakový nález je v neurovědě běžný a sám o sobě málo vypovídá. Buněk, které v misce přežijí lépe po přidání nějaké látky, je mnoho; převést to na člověka se podařilo u zlomku z nich. Historie léků na cévní mozkovou příhodu je z velké části historií látek, které v buněčné kultuře fungovaly a u lidí ne.\n\nHodnocení D tady znamená: preklinická data jsou, humánní žádná, a mezi tím leží bariéra, o které se neví, jestli ji látka vůbec překoná.",
+      "en": "No human study exists. Russian work on use in patients after a stroke concerns related products rather than this tripeptide itself.\n\nWhat exists are rodent and cell culture experiments, from one group. They describe nerve cells exposed to oxygen deprivation surviving better in the peptide's presence.\n\nSuch a finding is common in neuroscience and says little by itself. Many substances make cells in a dish survive better; only a fraction of them ever translated to humans. The history of stroke drugs is largely a history of substances that worked in cell culture and not in people.\n\nA grade of D here means: preclinical data exist, human data none, and between them lies a barrier that the substance may not even cross."
+    },
+    "humanTrialCount": 0,
+    "findings": [
+      {
+        "claim": {
+          "cs": "V buněčné kultuře přežívaly nervové buňky vystavené nedostatku kyslíku v přítomnosti peptidu ve větší míře než bez něj.",
+          "en": "In cell culture, nerve cells exposed to oxygen deprivation survived in greater numbers in the peptide's presence than without it."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "positive",
+        "citation": "Buněčné práce Petrohradského ústavu k ochraně neuronů, 2008 a později."
+      },
+      {
+        "claim": {
+          "cs": "U hlodavců bylo po podávání popsáno lepší zvládání úloh na paměť a učení.",
+          "en": "In rodents, better performance in memory and learning tasks was described after administration."
+        },
+        "species": "rat",
+        "studyType": "animal",
+        "outcome": "positive",
+        "citation": "Zvířecí práce téže skupiny k poznávacím funkcím."
+      },
+      {
+        "claim": {
+          "cs": "Průchod krátkého peptidu hematoencefalickou bariérou po podání do těla doložen nebyl.",
+          "en": "Passage of the short peptide across the blood-brain barrier after systemic administration has not been documented."
+        },
+        "species": "other",
+        "studyType": "review",
+        "outcome": "mixed",
+        "citation": "Přehled literatury k prostupu krátkých peptidů do mozku."
+      }
+    ],
+    "replicationStatus": "single_group_only"
+  },
+  "risk": {
+    "tier": "R3",
+    "reasons": [
+      {
+        "cs": "Žádná humánní data. Neexistuje informace o bezpečné dávce ani o snášenlivosti při opakovaném podávání.",
+        "en": "No human data. There is no information on a safe dose or on tolerability with repeated use."
+      },
+      {
+        "cs": "Nabízí se lidem s poruchami paměti a po cévní mozkové příhodě, tedy skupinám, u kterých odložená odborná péče má vážné následky.",
+        "en": "It is offered to people with memory problems and after a stroke, groups for whom delayed medical care has serious consequences."
+      },
+      {
+        "cs": "Deklarované působení na nervové buňky nebylo u člověka nikdy sledováno, takže není známo, co by dlouhodobé podávání znamenalo.",
+        "en": "The declared action on nerve cells has never been monitored in a human, so what long-term use would mean is unknown."
+      },
+      {
+        "cs": "Prodává se jako prášek z neregulovaného zdroje bez ověřené totožnosti, čistoty a sterility.",
+        "en": "It is sold as powder from an unregulated source with no verified identity, purity or sterility."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Nejsou hlášeny, protože nikdo nic nesbírá",
+        "en": "None reported, because nobody is collecting anything"
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Poruchy paměti mohou být první projev onemocnění, které se dá léčit, i takového, které se léčit nedá, ale u kterého je včasné rozpoznání pro rodinu podstatné. Nahradit vyšetření doplňkem znamená ztratit čas.",
+        "en": "Memory problems can be the first sign of a treatable illness, or of one that is not treatable but where early recognition matters for the family. Replacing investigation with a supplement means losing time."
+      },
+      {
+        "cs": "U člověka po cévní mozkové příhodě je rozhodující léčba prevence další příhody, tedy tlak, cholesterol, srdeční rytmus a případně léky proti srážení krve. Doplněk tuhle část neřeší a může vytvořit dojem, že se něco děje.",
+        "en": "In someone after a stroke, the decisive treatment is preventing another one: blood pressure, cholesterol, heart rhythm and, where relevant, anticoagulation. A supplement does not address any of that and can create the impression that something is being done."
+      },
+      {
+        "cs": "Pokud látka na nervové buňky opravdu působí, jde o zásah do orgánu, u kterého se následky projeví pozdě a špatně se napravují. Sledování žádné neexistuje.",
+        "en": "If the substance really acts on nerve cells, it is an intervention in an organ where consequences appear late and are hard to reverse. No monitoring exists."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Podle autorů tripeptid pronikne do nervové buňky a v jádru ovlivní čtení genů, mimo jiné těch, které se podílejí na obraně proti oxidačnímu poškození. Tím má buňka lépe snášet nedostatek kyslíku a zátěž.\n\nCo je z toho doloženo: v buněčné kultuře nervové buňky vystavené nedostatku kyslíku v přítomnosti peptidu přežívají lépe. To je poctivé pozorování.\n\nCo doloženo není, jsou dva klíčové kroky. První: dostane se peptid po vpichu do těla vůbec do mozku? Hematoencefalická bariéra pouští dovnitř málokoho a u tohohle tripeptidu to nikdo neukázal. Druhý: platí děj z misky i v mozku živého člověka?\n\nMezi buněčnou kulturou a mozkem je právě u nervových buněk propast, kterou zdolalo velmi málo látek. Historie léků, které měly chránit mozek při cévní mozkové příhodě, je toho dobrým dokladem: v laboratoři fungovaly desítky z nich, u lidí prakticky žádná.",
+    "en": "According to its authors, the tripeptide penetrates the nerve cell and in the nucleus influences the reading of genes, among them those involved in defence against oxidative damage. The cell is thereby meant to tolerate oxygen deprivation and stress better.\n\nWhat is documented: in cell culture, nerve cells exposed to oxygen deprivation survive better in the peptide's presence. That is an honest observation.\n\nWhat is not documented are two key steps. First: does the peptide reach the brain at all after being injected into the body? The blood-brain barrier admits few, and nobody has shown it for this tripeptide. Second: does what happens in a dish also happen in a living human brain?\n\nBetween cell culture and the brain lies a gulf, in nerve cells especially, that very few substances have crossed. The history of drugs meant to protect the brain during a stroke illustrates it well: dozens worked in the laboratory, practically none in people."
+  },
+  "mechanismSimple": {
+    "cs": "Tři aminokyseliny, které mají chránit nervové buňky. V misce s buňkami to funguje, ale nikdo neukázal, že se látka po vpichu vůbec dostane do mozku.",
+    "en": "Three amino acids meant to protect nerve cells. In a dish of cells it works, but nobody has shown the substance even reaches the brain after injection."
+  },
+  "claimedUses": [
+    {
+      "cs": "Zlepšení paměti a soustředění",
+      "en": "Improving memory and concentration"
+    },
+    {
+      "cs": "Ochrana mozku ve stáří",
+      "en": "Protecting the brain in old age"
+    },
+    {
+      "cs": "Zotavení po cévní mozkové příhodě",
+      "en": "Recovery after a stroke"
+    },
+    {
+      "cs": "Odolnost vůči stresu",
+      "en": "Resistance to stress"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Lepší přežívání nervových buněk v kultuře při nedostatku kyslíku",
+      "en": "Better survival of nerve cells in culture during oxygen deprivation"
+    },
+    {
+      "cs": "Lepší výsledky v úlohách na paměť u hlodavců, popsané jednou skupinou",
+      "en": "Better memory task performance in rodents, described by one group"
+    },
+    {
+      "cs": "U lidí nic",
+      "en": "Nothing in humans"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Chrání mozek před stárnutím, je to doloženo na neuronech.",
+        "en": "It protects the brain from ageing, this is documented in neurons."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Doloženo je něco jiného: že buňky v misce přežijí zátěž lépe, když se do ní přidá tahle látka. To je rozdíl, který u nervových buněk rozhoduje.\n\nBuněčná kultura nemá hematoencefalickou bariéru, protože se látka přidává rovnou k buňkám. U člověka se peptid musí nejdřív dostat z místa vpichu do krve, pak přes bariéru a pak k neuronu, a to všechno dřív, než se rozloží. Ani jeden z těch kroků doložen není.\n\nHistorie ochrany mozku je v tomhle poučná: desítky látek, které v misce fungovaly, u lidí neuspěly. Nejde o zlomyslnost, ale o to, že mozek je jinak chráněný a jinak složitý než buňky v kultuře.",
+        "en": "Something else is documented: that cells in a dish survive stress better when this substance is added. With nerve cells that difference decides everything.\n\nA cell culture has no blood-brain barrier, because the substance is added straight to the cells. In a person the peptide must first get from the injection site into the blood, then across the barrier, then to a neuron, and all of that before it degrades. None of those steps is documented.\n\nThe history of brain protection is instructive here: dozens of substances that worked in a dish failed in people. This is not malice but the fact that the brain is protected differently and is more complex than cells in culture."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Je to totéž co epitalon, jen na mozek.",
+        "en": "It is the same as epitalon, just for the brain."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Jsou to dvě různé látky s různou sekvencí a s různým deklarovaným cílem. Pinealon je tripeptid, epitalon tetrapeptid. Podobnost názvů je zdrojem záměn, které se objevují i v nabídkách prodejců.\n\nSpolečné mají původ, tedy tutéž skupinu a tutéž teorii, a společnou mají i hlavní slabinu: veškerá data pocházejí z jednoho pracoviště.\n\nZáměna má praktický dopad. Kdo si koupí jedno místo druhého, dostane jinou molekulu, než chtěl, a nemá jak to poznat.",
+        "en": "They are two different substances with different sequences and different declared targets. Pinealon is a tripeptide, epitalon a tetrapeptide. The similarity of the names causes confusions that appear in sellers' listings too.\n\nWhat they share is their origin, the same group and the same theory, and they share the main weakness too: all data come from one institute.\n\nThe confusion has a practical consequence. Someone buying one instead of the other gets a different molecule from the one they wanted, with no way to tell."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Pomůže po mrtvici, používá se na to v Rusku.",
+        "en": "It helps after a stroke, it is used for that in Russia."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "V ruské praxi se u stavů po cévní mozkové příhodě používají peptidové přípravky, ale jde spíš o jiné látky téhle rodiny než o tenhle tripeptid. Studie s pinealonem u lidí po mrtvici publikovaná není.\n\nA především: co po cévní mozkové příhodě rozhoduje, je prevence další příhody a rehabilitace. Krevní tlak, srdeční rytmus, cholesterol, léky proti srážení krve a cvičení s fyzioterapeutem mají doložený vliv na to, jak člověk dopadne.\n\nSkutečné riziko tady tedy není v peptidu, ale v tom, že se pozornost přesune k němu a od věcí, které fungují.",
+        "en": "In Russian practice, peptide products are used after a stroke, but these are other substances in this family rather than this tripeptide. No study of pinealon in people after a stroke is published.\n\nAnd above all: what matters after a stroke is preventing another one and rehabilitation. Blood pressure, heart rhythm, cholesterol, anticoagulation and work with a physiotherapist have a documented effect on how a person ends up.\n\nThe real risk here is therefore not the peptide but that attention shifts to it and away from the things that work."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "community_practice",
+    "route": [
+      "subcutaneous",
+      "intramuscular",
+      "oral"
+    ],
+    "unit": "mcg",
+    "startingDose": "v komunitní praxi 100 mcg denně",
+    "maintenanceDose": "v komunitní praxi 100 až 200 mcg denně po dobu deseti dnů",
+    "maxReported": "200 mcg denně, bez podkladu",
+    "frequency": "denně po dobu kúry, kúry se opakují jednou až dvakrát ročně",
+    "timing": {
+      "cs": "V komunitní praxi ráno. Zdůvodnění pro konkrétní denní dobu neexistuje.",
+      "en": "In community practice in the morning. No rationale for a particular time of day exists."
+    },
+    "notes": {
+      "cs": "Tahle čísla nejsou dávkování. Jsou převzatá z rozvrhů pro ostatní peptidy téhle rodiny, protože pro pinealon samotný neexistuje humánní studie, ze které by šlo dávku odvodit.\n\nStojí za to všimnout si, že dávka je stejná jako u vilonu, livagenu i epitalonu, přestože jde o různé molekuly s různými deklarovanými cíli. To samo napovídá, odkud číslo pochází: ne z měření, ale ze zvyklosti.\n\nPříklad převodu: vialka 10 mg naředěná 2 ml bakteriostatické vody dá 5 mg/ml, tedy 5 000 mcg/ml. Jeden dílek inzulinové stříkačky U-100 je pak 50 mcg a dávka 100 mcg odpovídá dvěma dílkům.",
+      "en": "These figures are not dosing. They are carried over from schedules for other peptides in this family, because for pinealon itself there is no human study from which a dose could be derived.\n\nIt is worth noticing that the dose is the same as for vilon, livagen and epitalon, even though these are different molecules with different declared targets. That alone suggests where the number comes from: not from measurement but from custom.\n\nA worked conversion: a 10 mg vial reconstituted with 2 ml of bacteriostatic water gives 5 mg/ml, i.e. 5,000 mcg/ml. One mark on a U-100 insulin syringe is then 50 mcg, and a 100 mcg dose is two marks."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "v komunitní praxi kúry deseti dnů, jednou až dvakrát ročně",
+    "notes": {
+      "cs": "Rozvrh je převzatý od ostatních bioregulátorů a odůvodňuje se tím, že orgán potřebuje jen pobídku.\n\nU látky, která má zlepšovat paměť a soustředění, má tenhle rozvrh jeden nepříjemný důsledek: subjektivní pocit z myšlení kolísá ze dne na den podle spánku, nálady a zátěže. Při desetidenní kúře dvakrát ročně nelze účinek od tohohle kolísání odlišit.",
+      "en": "The schedule is taken over from the other bioregulators and justified by saying the organ needs only a prompt.\n\nFor a substance meant to improve memory and concentration, that schedule has one awkward consequence: the subjective sense of one's thinking fluctuates day to day with sleep, mood and workload. With a ten-day course twice a year, an effect cannot be told from that fluctuation."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      10,
+      20
+    ],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce, chráněný před světlem.",
+      "en": "Powder refrigerated and protected from light."
+    },
+    "storageReconstituted": {
+      "cs": "Po naředění v chladničce. Publikovaná data o stabilitě neexistují.",
+      "en": "Refrigerated after reconstitution. No published stability data exist."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Postup je stejný jako u ostatních peptidů: voda po stěně vialky, převalovat, netřepat.\n\nDávky v desítkách až stovkách mikrogramů se při běžném ředění odměřují v jednotkách dílků, takže větší objem ředění je praktická nutnost.",
+      "en": "The procedure is the same as for other peptides: water down the vial wall, roll, do not shake.\n\nDoses of tens to hundreds of micrograms are measured in single syringe marks at ordinary dilutions, so a larger reconstitution volume is a practical necessity."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [
+      {
+        "cs": "Reakce v místě vpichu",
+        "en": "Injection site reactions"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Bolest hlavy",
+        "en": "Headache"
+      },
+      {
+        "cs": "Přechodné potíže se spánkem",
+        "en": "Transient sleep disturbance"
+      }
+    ],
+    "serious": [
+      {
+        "cs": "Nejsou hlášeny, protože nikdo nic nesbírá",
+        "en": "None reported, because nobody is collecting anything"
+      }
+    ],
+    "frequencyDataSource": "anecdotal",
+    "onsetTiming": {
+      "cs": "Neznámé. Žádné systematické pozorování u lidí neexistuje.",
+      "en": "Unknown. No systematic human observation exists."
+    },
+    "reversibility": {
+      "cs": "Neznámá.",
+      "en": "Unknown."
+    },
+    "note": {
+      "cs": "Prázdný seznam neznamená bezpečnou látku, ale nesledovanou látku.",
+      "en": "An empty list does not mean a safe substance but an unmonitored one."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Dětský a dospívající věk",
+        "en": "Childhood and adolescence"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Nevyšetřené poruchy paměti nebo neurologické příznaky",
+        "en": "Uninvestigated memory problems or neurological symptoms"
+      },
+      {
+        "cs": "Stav po cévní mozkové příhodě, kde rozhoduje prevence další příhody",
+        "en": "After a stroke, where preventing another one is what matters"
+      },
+      {
+        "cs": "Epilepsie",
+        "en": "Epilepsy"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Lidé s poruchami paměti",
+          "en": "People with memory problems"
+        },
+        "concern": {
+          "cs": "Tohle je skupina, která látku kupuje nejčastěji, a zároveň ta, u které je odložené vyšetření nejdražší. Část příčin zhoršené paměti je léčitelná, například poruchy štítné žlázy, nedostatek vitaminu B12, deprese nebo nežádoucí účinek léků, a všechny se hledají vyšetřením, ne doplňkem.",
+          "en": "This is the group that buys the substance most often and the group for whom a delayed investigation costs most. Some causes of worsening memory are treatable, thyroid disorders, vitamin B12 deficiency, depression or a drug side effect for instance, and all are found by investigation, not by a supplement."
+        },
+        "severity": "caution"
+      },
+      {
+        "population": {
+          "cs": "Lidé po cévní mozkové příhodě",
+          "en": "People after a stroke"
+        },
+        "concern": {
+          "cs": "Co po příhodě rozhoduje, je prevence další a rehabilitace. Doplněk nic z toho nenahrazuje a může vytvořit dojem, že se o věc někdo stará.",
+          "en": "What matters after a stroke is preventing another one and rehabilitation. A supplement replaces none of that and can create the impression that the matter is being handled."
+        },
+        "severity": "caution"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Data nejsou žádná.",
+          "en": "There are no data at all."
+        },
+        "severity": "no_data"
+      },
+      {
+        "population": {
+          "cs": "Děti a mladiství",
+          "en": "Children and adolescents"
+        },
+        "concern": {
+          "cs": "Data nejsou. Zásah do vyvíjejícího se mozku nebyl zkoumán.",
+          "en": "There are no data. Interfering with a developing brain has not been studied."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Léky ovlivňující nervový systém",
+        "description": {
+          "cs": "Souběh znemožňuje posoudit, co za případnou změnu stavu odpovídá. U léků na paměť, na depresi nebo na epilepsii je to podstatné, protože jejich dávka se upravuje podle stavu.",
+          "en": "Running them together makes it impossible to judge what is responsible for any change. With medicines for memory, depression or epilepsy this matters, because their dose is adjusted according to how the person is."
+        },
+        "severity": "low",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Nové neurologické příznaky: porucha řeči, slabost končetiny, pokles koutku",
+        "en": "New neurological symptoms: speech difficulty, limb weakness, a drooping mouth corner"
+      },
+      {
+        "cs": "Prudké zhoršení paměti nebo zmatenost",
+        "en": "Sudden worsening of memory or confusion"
+      },
+      {
+        "cs": "Horečka nebo zarudnutí v místě vpichu",
+        "en": "Fever or redness at the injection site"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Odborné vyšetření příčin zhoršené paměti, které užívání nenahrazuje",
+        "en": "Proper investigation of the causes of worsening memory, which taking it does not replace"
+      },
+      {
+        "cs": "Krevní tlak a další rizikové faktory u člověka po cévní mozkové příhodě",
+        "en": "Blood pressure and other risk factors in someone after a stroke"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "epitalon",
+      "relationship": "community_practice",
+      "rationale": {
+        "cs": "Obě látky pocházejí z téhož programu a v komunitní praxi se podávají v jedné kúře. Podobnost názvů k tomu ještě svádí.\n\nStudie kombinace neexistuje a obě sdílejí tutéž slabinu: data od jedné skupiny. U pinealonu k tomu přistupuje nedoložený průchod do mozku.",
+        "en": "Both come from the same programme and in community practice are given in one course. The similarity of the names invites it further.\n\nNo study of the combination exists and both share the same weakness: data from one group. For pinealon there is additionally the undocumented passage into the brain."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Dvě látky bez humánních dat naráz",
+          "en": "Two substances without human data at once"
+        },
+        {
+          "cs": "Podobnost názvů zvyšuje riziko záměny při objednávce i při podání",
+          "en": "The similarity of the names raises the risk of confusion when ordering and when dosing"
+        }
+      ]
+    },
+    {
+      "partnerId": "semax",
+      "relationship": "community_practice",
+      "rationale": {
+        "cs": "Kombinace se objevuje v nootropických protokolech: obojí jsou krátké peptidy z ruského prostředí s deklarovaným působením na mozek.\n\nRozdíl mezi nimi je ale podstatný. Semax je v Rusku registrovaný lék s nosní formou a s publikovanými pracemi u lidí; pinealon nemá ani jedno.\n\nSpojovat je znamená přidávat k látce s určitými daty látku bez nich, což hlavně znemožní poznat, co působí.",
+        "en": "The combination appears in nootropic protocols: both are short peptides from the Russian sphere with a declared action on the brain.\n\nThe difference between them is substantial, though. Semax is a registered medicine in Russia with a nasal form and published human work; pinealon has neither.\n\nJoining them means adding a substance without data to one that has some, which mainly makes it impossible to tell what is acting."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Nelze rozlišit, která látka za případný účinek odpovídá",
+          "en": "It cannot be told which substance is responsible for any effect"
+        },
+        {
+          "cs": "Dvě látky působící na nervový systém bez jakéhokoli sledování",
+          "en": "Two substances acting on the nervous system with no monitoring whatsoever"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "research_chemical",
+    "detail": {
+      "cs": "Není registrovaný nikde na světě, ani v Rusku. Prodává se jako chemikálie pro výzkumné účely nebo jako doplněk stravy.",
+      "en": "It is registered nowhere in the world, not even in Russia. It is sold as a research chemical or as a food supplement."
+    },
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaný a prodej k humánnímu použití je nelegální.\n\nNa rozdíl od semaxu nebo thymogenu nemá tahle látka registraci ani v Rusku, takže odkaz na ruskou lékařskou tradici je u ní zavádějící.",
+      "en": "It is not registered in Czechia or the European Union and selling it for human use is illegal.\n\nUnlike semax or thymogen, this substance has no registration even in Russia, so appeals to Russian medical tradition are misleading here."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 250,
+    "glyph": "nootropic"
+  },
+  "sources": [
+    {
+      "title": "Short peptides and neuronal survival under hypoxia",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=pinealon+peptide+neuroprotection",
+      "type": "pubmed"
+    },
+    {
+      "title": "Peptide bioregulators — overview from the St Petersburg group",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Khavinson+peptide+bioregulators",
+      "type": "review"
+    },
+    {
+      "title": "Přehled publikací k pinealonu na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=pinealon",
+      "type": "pubmed"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

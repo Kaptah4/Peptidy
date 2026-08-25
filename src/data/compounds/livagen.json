@@ -1,0 +1,500 @@
+{
+  "id": "livagen",
+  "name": "Livagen",
+  "aliases": [
+    "Lys-Glu-Asp-Ala",
+    "KEDA",
+    "jaterní bioregulátor"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "synthetic_peptide_analog",
+  "classNote": {
+    "cs": "Tetrapeptid ze čtyř aminokyselin, další z rodiny ruských peptidových bioregulátorů. Je to obměna vilonu, ke kterému byly přidány dvě aminokyseliny navíc.\n\nPodle autorů má zastupovat játra: jeden orgán, jeden krátký peptid. Zda tahle logika platí, nikdo mimo původní pracoviště neověřoval.",
+    "en": "A tetrapeptide of four amino acids, another of the Russian peptide bioregulator family. It is a variation on vilon with two extra amino acids added.\n\nAccording to its authors it stands for the liver: one organ, one short peptide. Whether that logic holds has been verified by nobody outside the original institute."
+  },
+  "sequence": "KEDA",
+  "aminoAcidCount": 4,
+  "molecularWeight": 461,
+  "categories": [
+    "longevity",
+    "ancillary"
+  ],
+  "primaryCategory": "longevity",
+  "history": {
+    "discoveredYear": 1999,
+    "discoveredBy": "Petrohradský ústav bioregulace a gerontologie",
+    "originalPurpose": {
+      "cs": "Vznikl jako pokračování programu, ve kterém dostal každý orgán svůj krátký peptid. Livagen měl podpořit činnost jater a obnovu jaterní tkáně.\n\nStejně jako u ostatních látek téhle rodiny se odůvodnění opíralo o představu, že buňky si mezi orgány předávají krátké peptidové vzkazy a že dodáním správného vzkazu lze orgán pobídnout k práci.",
+      "en": "It arose as a continuation of the programme in which each organ got its own short peptide. Livagen was meant to support liver function and the renewal of liver tissue.\n\nAs with the rest of this family, the rationale rested on the idea that cells exchange short peptide messages between organs and that supplying the right message can prompt an organ to work."
+    },
+    "milestones": [
+      {
+        "year": 1999,
+        "event": {
+          "cs": "Syntéza tetrapeptidu jako jaterní obdoby vilonu.",
+          "en": "The tetrapeptide is synthesised as a liver counterpart to vilon."
+        }
+      },
+      {
+        "year": 2003,
+        "event": {
+          "cs": "Publikovány buněčné práce popisující vliv na strukturu chromatinu, tedy na to, jak je DNA sbalená v jádru. Jde o klíčovou práci celé teorie a pochází z původní skupiny.",
+          "en": "Cell papers describing an effect on chromatin structure, i.e. how DNA is packed in the nucleus, are published. This is the key work of the whole theory and comes from the original group."
+        }
+      },
+      {
+        "year": 2010,
+        "event": {
+          "cs": "Objevuje se na západním šedém trhu jako součást takzvaných bioregulátorových protokolů, obvykle vedle epitalonu a vilonu.",
+          "en": "It appears on the Western grey market as part of so-called bioregulator protocols, usually alongside epitalon and vilon."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Není registrovaný nikde, ani v Rusku, a v klinickém vývoji se nenachází. Prodává se jako prášek ve vialkách.\n\nOd thymogenu se liší právě tímhle: thymogen má ruskou registraci a příbalovou informaci, livagen nemá ani to.",
+      "en": "It is registered nowhere, not even in Russia, and is not in clinical development. It is sold as powder in vials.\n\nIt differs from thymogen in exactly this: thymogen has Russian registration and labelling, livagen has neither."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeSource": "unknown",
+    "halfLifeNote": {
+      "cs": "Poločas změřen nebyl, ani u lidí, ani u zvířat. U tetrapeptidu se dá čekat rozklad během minut.\n\nU téhle látky je to důležitější než jinde, protože její deklarované působení se odehrává v buněčném jádru. Aby se tam peptid dostal, musel by projít stěnou buňky a obalem jádra a nerozložit se cestou. Publikované práce žádný z těch kroků nepopisují.",
+      "en": "No half-life has been measured, in humans or animals. For a tetrapeptide, degradation within minutes can be expected.\n\nThat matters more here than elsewhere, because its declared action takes place in the cell nucleus. To get there, the peptide would have to cross the cell wall and the nuclear envelope without degrading on the way. The published work describes none of those steps."
+    },
+    "oralBioavailability": {
+      "cs": "Prodává se i v kapslích. U tetrapeptidu je vstřebání v nezměněné podobě méně pravděpodobné než u dipeptidu, protože střevní přenašeč pro krátké peptidy zvládá hlavně dvojice a trojice aminokyselin.",
+      "en": "It is also sold in capsules. For a tetrapeptide, absorption in unchanged form is less likely than for a dipeptide, because the gut transporter for short peptides handles mainly pairs and triplets of amino acids."
+    },
+    "metabolism": {
+      "cs": "Rozkládá se peptidázami na čtyři běžné aminokyseliny.",
+      "en": "Broken down by peptidases into four ordinary amino acids."
+    }
+  },
+  "evidence": {
+    "grade": "D",
+    "summary": {
+      "cs": "Humánní studie neexistuje. Ani jedna, a to ani z původního ruského pracoviště, které u jiných látek této rodiny klinické práce publikovalo.\n\nCo existuje, jsou buněčné pokusy a práce na zvířatech, opět z jedné skupiny. Popisují vliv na strukturu chromatinu, tedy na to, jak těsně je DNA v jádru sbalená, a z toho vyvozují vliv na čtení genů.\n\nTahle práce je zajímavá a je to nejsilnější tvrzení, které celá teorie peptidových bioregulátorů má. Zároveň to je tvrzení, které nikdo mimo původní skupinu za dvacet let nezopakoval, a přitom by šlo o nález, který by měl vzbudit velkou pozornost, kdyby platil.\n\nHodnocení D tady znamená: preklinická data existují, humánní žádná, a i ta preklinická stojí na jednom pracovišti.",
+      "en": "No human study exists. Not one, not even from the original Russian institute, which has published clinical work on other substances in this family.\n\nWhat exists are cell experiments and animal work, again from one group. They describe an effect on chromatin structure, i.e. how tightly DNA is packed in the nucleus, and from that infer an effect on how genes are read.\n\nThat work is interesting and is the strongest claim the whole peptide bioregulator theory has. It is equally a claim nobody outside the original group has reproduced in twenty years, even though it would be a finding that ought to attract great attention if it held.\n\nA grade of D here means: preclinical data exist, human data none, and even the preclinical data rest on one institute."
+    },
+    "humanTrialCount": 0,
+    "findings": [
+      {
+        "claim": {
+          "cs": "V buněčné kultuře byl popsán vliv tetrapeptidu na rozvolnění chromatinu, tedy na sbalení DNA v jádru, a z toho vyvozen vliv na čtení genů.",
+          "en": "In cell culture, an effect of the tetrapeptide on chromatin decondensation, i.e. on how DNA is packed in the nucleus, was described, and from that an effect on gene reading was inferred."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "positive",
+        "citation": "Práce Petrohradského ústavu k vlivu krátkých peptidů na chromatin, 2003 a později."
+      },
+      {
+        "claim": {
+          "cs": "U hlodavců bylo popsáno zlepšení ukazatelů jaterní funkce po poškození jater.",
+          "en": "In rodents, improvement in liver function measures after liver damage was described."
+        },
+        "species": "rat",
+        "studyType": "animal",
+        "outcome": "positive",
+        "citation": "Zvířecí práce k jaterním bioregulátorům, tatáž skupina."
+      },
+      {
+        "claim": {
+          "cs": "Nezávislé zopakování nálezu o vazbě krátkých peptidů na DNA jinou laboratoří publikováno nebylo.",
+          "en": "No independent reproduction of the finding on short peptides binding DNA by another laboratory has been published."
+        },
+        "species": "other",
+        "studyType": "review",
+        "outcome": "mixed",
+        "citation": "Přehled literatury k peptidovým bioregulátorům."
+      }
+    ],
+    "replicationStatus": "single_group_only"
+  },
+  "risk": {
+    "tier": "R3",
+    "reasons": [
+      {
+        "cs": "Žádná humánní data. Neexistuje tedy ani informace o bezpečné dávce, ani o snášenlivosti při opakovaném podávání.",
+        "en": "No human data. There is therefore no information on a safe dose or on tolerability with repeated use."
+      },
+      {
+        "cs": "Deklarovaný mechanismus je zásah do čtení genů. Pokud látka opravdu dělá, co se jí připisuje, jde o velmi hluboký zásah, jehož důsledky nikdo nesledoval.",
+        "en": "The declared mechanism is intervention in how genes are read. If the substance really does what is attributed to it, that is a very deep intervention whose consequences nobody has monitored."
+      },
+      {
+        "cs": "Prodává se jako prášek z neregulovaného zdroje bez ověřené totožnosti, čistoty a sterility.",
+        "en": "It is sold as powder from an unregulated source with no verified identity, purity or sterility."
+      },
+      {
+        "cs": "Nabízí se lidem s jaterním onemocněním, tedy skupině, u které odložená odborná péče může mít vážné následky.",
+        "en": "It is offered to people with liver disease, a group for whom delayed medical care can have serious consequences."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Nejsou hlášeny, protože nikdo nic nesbírá",
+        "en": "None reported, because nobody is collecting anything"
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Tvrzení o vlivu na chromatin je pro riziko dvojsečné. Buď neplatí, a pak látka nedělá to, co se slibuje, nebo platí, a pak je to zásah do základní úrovně řízení buňky bez jakéhokoli dohledu.",
+        "en": "The chromatin claim cuts both ways for risk. Either it does not hold, in which case the substance does not do what is promised, or it does, in which case it is an intervention at the most basic level of cell control with no oversight whatsoever."
+      },
+      {
+        "cs": "Podpora obnovy jaterní tkáně zní dobře, ale játra jsou orgán, ve kterém se dělení buněk podílí i na vzniku nádoru. Vliv na dělení buněk u nemocných jater nikdo nesledoval.",
+        "en": "Supporting the renewal of liver tissue sounds good, but the liver is an organ where cell division also contributes to tumour formation. Nobody has monitored the effect on cell division in a diseased liver."
+      },
+      {
+        "cs": "Největší praktické riziko je odložená diagnóza. Jaterní onemocnění se pozná z krevních testů a ze zobrazení, ne z pocitu, a užívání peptidu tuhle cestu neposouvá.",
+        "en": "The biggest practical risk is delayed diagnosis. Liver disease is identified by blood tests and imaging, not by how a person feels, and taking a peptide does not advance that."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Podle autorů se tetrapeptid dostane do buňky a v jádru se naváže na určitou sekvenci DNA. Tím rozvolní její sbalení a zpřístupní geny, které byly zabalené a nečetly se.\n\nTeoreticky by to bylo velmi zajímavé. Sbalení DNA je skutečně jeden ze způsobů, jak buňka řídí, které geny jsou v provozu, a stárnutí je s jeho změnami spojené.\n\nCo této představě chybí, je doklad každého jednotlivého kroku. Nikdo neukázal, že se peptid dostane přes buněčnou stěnu; nikdo neukázal, že projde do jádra; a vazba na DNA byla popsána jen pracemi z jedné skupiny.\n\nJe fér dodat, že nikdo tenhle mechanismus ani nevyvrátil. Prostě ho nikdo nezkoumal, což je u tvrzení takového dosahu samo o sobě zvláštní.",
+    "en": "According to its authors, the tetrapeptide enters the cell and in the nucleus binds a particular DNA sequence. That loosens its packing and makes accessible genes that were packed away and not being read.\n\nIn theory that would be very interesting. DNA packing genuinely is one of the ways a cell controls which genes are in operation, and ageing is associated with changes in it.\n\nWhat this picture lacks is evidence for each individual step. Nobody has shown the peptide crosses the cell wall; nobody has shown it enters the nucleus; and the DNA binding has been described only in papers from one group.\n\nIt is fair to add that nobody has refuted the mechanism either. Simply nobody has studied it, which for a claim of that reach is itself odd."
+  },
+  "mechanismSimple": {
+    "cs": "Čtyři aminokyseliny, které mají podle autorů rozvolnit sbalení DNA a zpřístupnit geny. Zní to velkolepě, ale žádný krok téhle cesty nikdo mimo původní ruskou skupinu nedoložil.",
+    "en": "Four amino acids that, according to its authors, loosen DNA packing and make genes accessible. It sounds grand, but no step of that path has been documented by anyone outside the original Russian group."
+  },
+  "claimedUses": [
+    {
+      "cs": "Podpora činnosti jater",
+      "en": "Supporting liver function"
+    },
+    {
+      "cs": "Obnova jaterní tkáně",
+      "en": "Renewal of liver tissue"
+    },
+    {
+      "cs": "Zpomalení stárnutí",
+      "en": "Slowing ageing"
+    },
+    {
+      "cs": "Detoxikace",
+      "en": "Detoxification"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Vliv na sbalení DNA v buněčné kultuře, popsaný jednou skupinou",
+      "en": "An effect on DNA packing in cell culture, described by one group"
+    },
+    {
+      "cs": "Zlepšení jaterních ukazatelů u hlodavců, popsané toutéž skupinou",
+      "en": "Improvement in liver measures in rodents, described by the same group"
+    },
+    {
+      "cs": "U lidí nic",
+      "en": "Nothing in humans"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Zapíná geny, které se s věkem vypnuly.",
+        "en": "It switches on genes that have switched off with age."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Tohle je nejsilnější tvrzení celé rodiny bioregulátorů a zároveň to nejméně ověřené.\n\nPochází z buněčných prací jedné skupiny, které popsaly rozvolnění chromatinu po přidání krátkého peptidu do kultury. I kdyby ten nález platil beze zbytku, chybí mezi ním a člověkem několik kroků: dostat peptid do buňky, dostat ho do jádra a ukázat, že se tam vůbec dostane dřív, než se rozloží.\n\nA je tu ještě jedna věc, kterou stojí za to říct. Kdyby čtyři aminokyseliny opravdu uměly cíleně měnit čtení genů, byl by to jeden z největších objevů molekulární biologie a nezůstal by dvacet let nezopakovaný.",
+        "en": "This is the strongest claim of the whole bioregulator family and equally the least verified.\n\nIt comes from cell work by one group describing chromatin decondensation after adding a short peptide to a culture. Even if that finding held entirely, several steps are missing between it and a human: getting the peptide into a cell, getting it into the nucleus, and showing it arrives there before degrading at all.\n\nAnd there is one more thing worth saying. If four amino acids really could deliberately change how genes are read, it would be one of the great discoveries of molecular biology and would not have gone twenty years unreproduced."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Pomůže játrům při ztukovatění nebo po nadměrném pití.",
+        "en": "It will help the liver in fatty liver disease or after heavy drinking."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "U lidí to nikdo nezkoumal. Existují zvířecí práce popisující zlepšení jaterních ukazatelů po poškození jater, ale pocházejí z téhož pracoviště a nikdo je nezopakoval.\n\nPodstatnější je ale něco jiného. U ztukovatění jater existuje léčba s doloženým účinkem: snížení hmotnosti, úprava stravy, vysazení alkoholu a u části pacientů léky, které prošly studiemi fáze 3. Ty jsou dostupné a fungují.\n\nRiziko tady tedy není v tom, co peptid udělá, ale v tom, co se místo něj nedělá.",
+        "en": "Nobody has studied this in humans. Animal work describing improvement in liver measures after liver damage exists, but it comes from the same institute and nobody has reproduced it.\n\nSomething else matters more, though. For fatty liver disease there is treatment with documented effect: weight loss, dietary change, stopping alcohol and, in some patients, medicines that went through phase 3 trials. Those are available and they work.\n\nThe risk here is therefore not in what the peptide does, but in what is not being done instead."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Je to jen čtyři aminokyseliny, nemůže to uškodit.",
+        "en": "It is only four amino acids, it cannot do harm."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Argument o neškodnosti a argument o účinku si odporují: buď se peptid rozloží jako z jídla a nemá jak působit, nebo působí a pak není neškodný.\n\nA neškodnost se navíc týká molekuly, ne obsahu vialky. Prášek z neregulovaného zdroje může obsahovat cokoli a jeho sterilita není ověřená, což platí bez ohledu na to, kolik aminokyselin má být uvnitř.",
+        "en": "The harmlessness argument and the efficacy argument contradict each other: either the peptide is broken down as it would be from food and has no way to act, or it acts and then it is not harmless.\n\nBesides, harmlessness concerns the molecule, not the contents of the vial. Powder from an unregulated source may contain anything and its sterility is unverified, which holds regardless of how many amino acids are supposed to be inside."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "community_practice",
+    "route": [
+      "subcutaneous",
+      "intramuscular",
+      "oral"
+    ],
+    "unit": "mcg",
+    "startingDose": "v komunitní praxi 100 mcg denně",
+    "maintenanceDose": "v komunitní praxi 100 až 200 mcg denně po dobu deseti dnů",
+    "maxReported": "200 mcg denně, bez podkladu",
+    "frequency": "denně po dobu kúry, kúry se opakují jednou až dvakrát ročně",
+    "timing": {
+      "cs": "V komunitní praxi ráno. Zdůvodnění pro konkrétní denní dobu neexistuje.",
+      "en": "In community practice in the morning. No rationale for a particular time of day exists."
+    },
+    "notes": {
+      "cs": "Tahle čísla nejsou dávkování. Jsou převzatá z rozvrhů pro ostatní peptidy téhle rodiny, protože pro livagen samotný neexistuje ani ruská příbalová informace, ani humánní studie, ze které by šlo dávku odvodit.\n\nJinými slovy: dávka se odhaduje podle jiné látky, u které se také jen odhadovala.\n\nPříklad převodu: vialka 10 mg naředěná 2 ml bakteriostatické vody dá 5 mg/ml, tedy 5 000 mcg/ml. Jeden dílek inzulinové stříkačky U-100 je pak 50 mcg a dávka 100 mcg odpovídá dvěma dílkům. Dva dílky se odměřují nepřesně, takže větší objem ředění je rozumnější volba.",
+      "en": "These figures are not dosing. They are carried over from schedules for other peptides in this family, because for livagen itself there is neither Russian labelling nor a human study from which a dose could be derived.\n\nIn other words: the dose is estimated from another substance where it was also only estimated.\n\nA worked conversion: a 10 mg vial reconstituted with 2 ml of bacteriostatic water gives 5 mg/ml, i.e. 5,000 mcg/ml. One mark on a U-100 insulin syringe is then 50 mcg, and a 100 mcg dose is two marks. Two marks is imprecise to measure, so a larger reconstitution volume is the more sensible choice."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "v komunitní praxi kúry deseti dnů, jednou až dvakrát ročně",
+    "notes": {
+      "cs": "Rozvrh je převzatý od ostatních bioregulátorů. Odůvodnění zní, že orgán potřebuje jen pobídku.\n\nPraktický důsledek stojí za povšimnutí: při deseti dnech jednou za půl roku je téměř nemožné odlišit účinek látky od přirozeného kolísání jaterních hodnot, které se mění podle stravy, alkoholu, hmotnosti i běžné infekce.",
+      "en": "The schedule is taken over from the other bioregulators. The rationale is that the organ needs only a prompt.\n\nThe practical consequence is worth noting: with ten days once every six months it is nearly impossible to tell the substance's effect from the natural fluctuation of liver values, which change with diet, alcohol, weight and an ordinary infection."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      10,
+      20
+    ],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce, chráněný před světlem. Krátké peptidy jsou v suché podobě poměrně odolné.",
+      "en": "Powder refrigerated and protected from light. Short peptides are relatively robust in dry form."
+    },
+    "storageReconstituted": {
+      "cs": "Po naředění v chladničce. Publikovaná data o stabilitě neexistují.",
+      "en": "Refrigerated after reconstitution. No published stability data exist."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Postup je stejný jako u ostatních peptidů: voda po stěně vialky, převalovat, netřepat.\n\nStejně jako u vilonu platí, že dávky v desítkách až stovkách mikrogramů se při běžném ředění odměřují v jednotkách dílků. Naředit větším objemem je tedy praktická nutnost, ne opatrnost navíc.",
+      "en": "The procedure is the same as for other peptides: water down the vial wall, roll, do not shake.\n\nAs with vilon, doses of tens to hundreds of micrograms are measured in single syringe marks at ordinary dilutions. Reconstituting with a larger volume is therefore a practical necessity, not extra caution."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [
+      {
+        "cs": "Reakce v místě vpichu",
+        "en": "Injection site reactions"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Přechodná únava",
+        "en": "Transient fatigue"
+      },
+      {
+        "cs": "Bolest hlavy",
+        "en": "Headache"
+      }
+    ],
+    "serious": [
+      {
+        "cs": "Nejsou hlášeny, protože nikdo nic nesbírá",
+        "en": "None reported, because nobody is collecting anything"
+      }
+    ],
+    "frequencyDataSource": "anecdotal",
+    "onsetTiming": {
+      "cs": "Neznámé. Žádné systematické pozorování u lidí neexistuje.",
+      "en": "Unknown. No systematic human observation exists."
+    },
+    "reversibility": {
+      "cs": "Neznámá.",
+      "en": "Unknown."
+    },
+    "note": {
+      "cs": "Prázdný seznam neznamená bezpečnou látku, ale nesledovanou látku. U livagenu chybí i to málo, co je u jiných členů této rodiny k dispozici, tedy humánní práce z původního pracoviště.",
+      "en": "An empty list does not mean a safe substance but an unmonitored one. For livagen, even the little available for other members of this family is missing, namely human work from the original institute."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Probíhající nádorové onemocnění jater",
+        "en": "Active liver cancer"
+      },
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Jakékoli jaterní onemocnění, u kterého by užívání odložilo vyšetření",
+        "en": "Any liver disease where taking it would delay investigation"
+      },
+      {
+        "cs": "Autoimunitní onemocnění",
+        "en": "Autoimmune disease"
+      },
+      {
+        "cs": "Užívání léků zatěžujících játra",
+        "en": "Use of medicines that burden the liver"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Lidé s jaterním onemocněním",
+          "en": "People with liver disease"
+        },
+        "concern": {
+          "cs": "Právě tahle skupina si látku kupuje nejčastěji a právě u ní je největší riziko. Ne z toho, co peptid udělá, ale z toho, že jaterní onemocnění vyžaduje vyšetření a sledování, které užívání doplňku nenahradí.",
+          "en": "This is the group that buys the substance most often and the group at greatest risk. Not from what the peptide does, but because liver disease requires investigation and monitoring that taking a supplement does not replace."
+        },
+        "severity": "caution"
+      },
+      {
+        "population": {
+          "cs": "Lidé s nádorovým onemocněním",
+          "en": "People with cancer"
+        },
+        "concern": {
+          "cs": "Deklarovaný mechanismus se týká čtení genů a dělení buněk. U nádorového onemocnění je to obava, kterou u látky bez humánních dat nelze ani odhadnout.",
+          "en": "The declared mechanism concerns gene reading and cell division. In cancer that is a concern which, for a substance without human data, cannot even be estimated."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Data nejsou žádná.",
+          "en": "There are no data at all."
+        },
+        "severity": "no_data"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Léky zatěžující játra",
+        "description": {
+          "cs": "Souběh znemožňuje posoudit, co za případnou změnu jaterních testů odpovídá.",
+          "en": "Running them together makes it impossible to judge what is responsible for any change in liver tests."
+        },
+        "severity": "low",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Zežloutnutí očního bělma nebo kůže",
+        "en": "Yellowing of the whites of the eyes or the skin"
+      },
+      {
+        "cs": "Tmavá moč nebo světlá stolice",
+        "en": "Dark urine or pale stools"
+      },
+      {
+        "cs": "Bolest pod pravým žeberním obloukem",
+        "en": "Pain under the right rib cage"
+      },
+      {
+        "cs": "Horečka nebo zarudnutí v místě vpichu",
+        "en": "Fever or redness at the injection site"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Jaterní testy, pokud si člověk od látky slibuje vliv na játra",
+        "en": "Liver tests, if the person expects an effect on the liver"
+      },
+      {
+        "cs": "Odborné vyšetření jaterního onemocnění, které užívání nenahrazuje",
+        "en": "Proper investigation of liver disease, which taking it does not replace"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "epitalon",
+      "relationship": "community_practice",
+      "rationale": {
+        "cs": "Obě látky pocházejí z téhož programu a v komunitní praxi se podávají v jedné kúře, každá s jiným cílovým orgánem.\n\nJe to soudržné v rámci té teorie a nedoložené mimo ni. U livagenu je situace o stupeň horší než u epitalonu: chybí i humánní práce z původního pracoviště.",
+        "en": "Both come from the same programme and in community practice are given in one course, each with a different target organ.\n\nThat is coherent within the theory and undocumented outside it. For livagen the situation is a notch worse than for epitalon: even human work from the original institute is missing."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Dvě látky bez humánních dat naráz",
+          "en": "Two substances without human data at once"
+        },
+        {
+          "cs": "Vyšší počet vpichů a s ním riziko podráždění a infekce",
+          "en": "More injections and with them a risk of irritation and infection"
+        }
+      ]
+    },
+    {
+      "partnerId": "nad-plus",
+      "relationship": "community_practice",
+      "rationale": {
+        "cs": "Kombinace se objevuje v nabídkách proti stárnutí: obě látky se popisují jako zásah na buněčné úrovni.\n\nOd sebe se ale liší podstatně. U NAD+ existuje rozsáhlá literatura o roli téhle molekuly v buněčném metabolismu, i když otázky kolem doplňování zůstávají otevřené. U livagenu nejsou humánní data žádná.\n\nSpojení dvou látek s tak nesouměřitelnou úrovní dokladů znamená hlavně to, že případný účinek nebo nežádoucí reakce nepůjde přiřadit.",
+        "en": "The combination appears in anti-ageing offerings: both are described as interventions at the cellular level.\n\nThey differ substantially, though. For NAD+ there is extensive literature on the molecule's role in cell metabolism, even if questions about supplementation remain open. For livagen there are no human data at all.\n\nJoining two substances with such incommensurate levels of evidence mainly means that any effect or adverse reaction cannot be attributed."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Nelze určit, která látka za případný účinek nebo reakci odpovídá",
+          "en": "It cannot be determined which substance is responsible for any effect or reaction"
+        },
+        {
+          "cs": "Vyšší počet vpichů a vyšší náklady bez doloženého přínosu",
+          "en": "More injections and higher cost with no documented benefit"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "research_chemical",
+    "detail": {
+      "cs": "Není registrovaný nikde na světě, ani v Rusku. Prodává se jako chemikálie pro výzkumné účely nebo jako doplněk stravy.",
+      "en": "It is registered nowhere in the world, not even in Russia. It is sold as a research chemical or as a food supplement."
+    },
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaný a prodej k humánnímu použití je nelegální.\n\nStojí za zmínku, že na rozdíl od thymogenu nemá tahle látka registraci ani v Rusku. Nabídky, které ji představují jako součást ruské lékařské tradice, tedy zamlčují, že o lék nejde ani tam.",
+      "en": "It is not registered in Czechia or the European Union and selling it for human use is illegal.\n\nIt is worth noting that unlike thymogen, this substance has no registration even in Russia. Listings presenting it as part of a Russian medical tradition thus omit that it is not a medicine there either."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 224,
+    "glyph": "longevity"
+  },
+  "sources": [
+    {
+      "title": "Short peptides and chromatin structure — work from the St Petersburg group",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Khavinson+peptide+chromatin+DNA",
+      "type": "pubmed"
+    },
+    {
+      "title": "Peptide bioregulators — overview",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Khavinson+peptide+bioregulators",
+      "type": "review"
+    },
+    {
+      "title": "Přehled publikací k livagenu na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=livagen+peptide",
+      "type": "pubmed"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

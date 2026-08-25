@@ -1,0 +1,575 @@
+{
+  "id": "thymogen",
+  "name": "Thymogen",
+  "aliases": [
+    "Timogen",
+    "Glu-Trp",
+    "EW",
+    "glutamyl-tryptofan"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "synthetic_peptide_analog",
+  "classNote": {
+    "cs": "Dipeptid složený z kyseliny glutamové a tryptofanu. Stejně jako vilon vznikl jako zjednodušená náhrada výtažku z brzlíku.\n\nOd ostatních peptidů této rodiny se liší v jedné podstatné věci: v Rusku je to registrovaný léčivý přípravek s příbalovou informací a se schválenými indikacemi, prodávaný jako nosní kapky, sprej, mast i injekce. To z něj v rámci téhle skupiny dělá výjimku.\n\nRuská registrace ale není evropská registrace a ten rozdíl je pro čtenáře podstatný.",
+    "en": "A dipeptide of glutamic acid and tryptophan. Like vilon, it arose as a simplified substitute for a thymus extract.\n\nIt differs from the other peptides of this family in one essential respect: in Russia it is a registered medicine with package information and approved indications, sold as nasal drops, spray, ointment and injection. Within this group that makes it the exception.\n\nA Russian registration is not a European one, though, and that difference matters for the reader."
+  },
+  "sequence": "EW",
+  "aminoAcidCount": 2,
+  "molecularWeight": 333,
+  "categories": [
+    "immune"
+  ],
+  "primaryCategory": "immune",
+  "history": {
+    "discoveredYear": 1982,
+    "discoveredBy": "Vladimir Chavinson a spolupracovníci, Leningrad",
+    "originalPurpose": {
+      "cs": "Vznikl jako lék na oslabenou imunitu, tedy pro pacienty s opakovanými infekcemi, po operacích a po ozařování. Šlo o pokus nahradit thymalin, výtažek z brzlíku, jedinou definovanou molekulou.\n\nZ pohledu tehdejší sovětské medicíny to bylo logické: výtažek ze zvířecí tkáně má proměnlivé složení, dipeptid se dá vyrobit v čistotě a v ověřitelném množství.",
+      "en": "It was created as a medicine for weakened immunity, for patients with recurrent infections, after surgery and after radiation. It was an attempt to replace thymalin, a thymus extract, with a single defined molecule.\n\nFrom the point of view of Soviet medicine at the time that was logical: an extract of animal tissue has variable composition, while a dipeptide can be made pure and in a verifiable quantity."
+    },
+    "milestones": [
+      {
+        "year": 1982,
+        "event": {
+          "cs": "Syntéza dipeptidu a první práce popisující jeho vliv na imunitní buňky.",
+          "en": "The dipeptide is synthesised and the first papers describing its effect on immune cells appear."
+        }
+      },
+      {
+        "year": 1990,
+        "event": {
+          "cs": "Registrace v Sovětském svazu jako imunomodulační lék. Následně se v Rusku prodává v několika lékových formách, včetně nosních kapek pro děti.",
+          "en": "Registration in the Soviet Union as an immunomodulatory medicine. It is subsequently sold in Russia in several dosage forms, including nasal drops for children."
+        }
+      },
+      {
+        "year": 2005,
+        "event": {
+          "cs": "Publikovány přehledy popisující použití u opakovaných infekcí dýchacích cest. Zdroje jsou opět převážně ruské.",
+          "en": "Reviews describing use in recurrent respiratory infections are published. The sources are again predominantly Russian."
+        }
+      },
+      {
+        "year": 2018,
+        "event": {
+          "cs": "Látka se objevuje na západním šedém trhu jako součást nabídky peptidových bioregulátorů, obvykle bez zmínky o tom, že jde o ruský registrovaný lék s vlastními indikacemi.",
+          "en": "The substance appears on the Western grey market as part of the peptide bioregulator offering, usually with no mention that it is a registered Russian medicine with its own indications."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "V Rusku a v několika dalších postsovětských zemích registrovaný lék, který se běžně předepisuje. Mimo tenhle prostor se o registraci nikdo nepokusil a klinický vývoj neprobíhá.\n\nV Evropské unii ani ve Spojených státech tedy nejde o lék, ale o látku prodávanou na šedém trhu.",
+      "en": "In Russia and several other post-Soviet countries it is a registered medicine and is routinely prescribed. Outside that space nobody has sought registration and no clinical development is under way.\n\nIn the European Union and the United States it is therefore not a medicine but a substance sold on the grey market."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeSource": "unknown",
+    "halfLifeNote": {
+      "cs": "Poločas publikován nebyl. U dipeptidu se dá čekat rozklad během minut, protože krátké peptidy jsou pro peptidázy snadný cíl.\n\nRuská příbalová informace se k poločasu nevyjadřuje a odůvodňuje to tím, že látka působí ve stopových množstvích a spouští děje, které pokračují i po jejím vymizení. To je běžné vysvětlení u imunomodulačních látek a samo o sobě není nesmyslné; změřené to ale není.\n\nNosní forma, ve které se přípravek v Rusku hodně používá, otázku poločasu v krvi obchází ještě víc: působení se předpokládá na sliznici, ne v oběhu.",
+      "en": "No half-life has been published. For a dipeptide, degradation within minutes can be expected, because short peptides are an easy target for peptidases.\n\nThe Russian package information does not address the half-life and justifies this by saying the substance acts in trace amounts and triggers processes that continue after it is gone. That is a common explanation for immunomodulatory substances and is not absurd in itself; it has simply not been measured.\n\nThe nasal form, widely used in Russia, sidesteps the blood half-life question even further: the action is presumed to be on the mucosa, not in the circulation."
+    },
+    "oralBioavailability": {
+      "cs": "Ústy se běžně nepodává; ruské formy jsou nosní, injekční a zevní. Dipeptidy se sice ve střevě vstřebávají zvláštním přenašečem, ale rozloží se obvykle už v buňkách střevní stěny.",
+      "en": "It is not commonly given by mouth; the Russian forms are nasal, injectable and topical. Dipeptides are indeed absorbed in the gut by a special transporter, but they are usually broken down already in the cells of the gut wall."
+    },
+    "metabolism": {
+      "cs": "Rozkládá se peptidázami na kyselinu glutamovou a tryptofan, tedy na dvě běžné aminokyseliny.",
+      "en": "Broken down by peptidases into glutamic acid and tryptophan, two ordinary amino acids."
+    }
+  },
+  "evidence": {
+    "grade": "C",
+    "summary": {
+      "cs": "Ze všech peptidů Chavinsonovy rodiny má tenhle nejvíc materiálu za sebou: prošel sovětským registračním řízením a používá se v běžné praxi přes třicet let. To není nic.\n\nDvě výhrady ale platí a jsou zásadní.\n\nZa prvé, registrace v Sovětském svazu na začátku devadesátých let znamenala jiné požadavky na doklady, než jaké platí dnes v Evropské unii. Nešlo o studie s velkými počty účastníků a se zaslepením, jaké by dnes byly potřeba.\n\nZa druhé, publikované práce pocházejí téměř výhradně z ruského prostředí a v mezinárodních databázích jsou zastoupené hlavně abstrakty. Nezávislé západní ověření neproběhlo.\n\nCo se přesto dá říct: dlouhé používání v praxi u velkého počtu lidí je určitá informace o snášenlivosti, i když ne o účinku. Ty dvě věci se u této látky rozcházejí a je poctivé je nespojovat.",
+      "en": "Of all the peptides in the Khavinson family, this one has the most behind it: it went through Soviet registration and has been in routine use for over thirty years. That is not nothing.\n\nTwo caveats hold, though, and they are fundamental.\n\nFirst, registration in the Soviet Union in the early 1990s meant different evidentiary requirements from those applying in the European Union today. It did not involve large blinded trials of the kind that would be needed now.\n\nSecond, the published work comes almost exclusively from the Russian sphere, and in international databases it is represented mainly by abstracts. No independent Western verification has been done.\n\nWhat can still be said: long use in practice by a large number of people is some information about tolerability, if not about efficacy. For this substance those two diverge, and it is fair not to conflate them."
+    },
+    "humanTrialCount": 8,
+    "largestHumanTrialN": 200,
+    "findings": [
+      {
+        "claim": {
+          "cs": "U dětí a dospělých s opakovanými infekcemi dýchacích cest bylo popsáno snížení počtu epizod při podávání nosní formy.",
+          "en": "In children and adults with recurrent respiratory infections, a reduction in the number of episodes was described with the nasal form."
+        },
+        "species": "human",
+        "studyType": "open_label",
+        "outcome": "positive",
+        "citation": "Ruské klinické práce k přípravku Timogen, 1995 až 2010."
+      },
+      {
+        "claim": {
+          "cs": "U pacientů po operacích a po ozařování bylo popsáno zlepšení ukazatelů buněčné imunity.",
+          "en": "In patients after surgery and after radiation, improvement in measures of cellular immunity was described."
+        },
+        "species": "human",
+        "studyType": "open_label",
+        "outcome": "positive",
+        "citation": "Ruské klinické práce k imunomodulačnímu použití, 1990 až 2005."
+      },
+      {
+        "claim": {
+          "cs": "V buněčných pokusech dipeptid ovlivňuje dozrávání a činnost T lymfocytů.",
+          "en": "In cell experiments the dipeptide affects the maturation and activity of T lymphocytes."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "positive",
+        "citation": "Buněčné studie k působení glutamyl-tryptofanu na lymfocyty."
+      },
+      {
+        "claim": {
+          "cs": "Studie s dvojitým zaslepením a s dostatečným počtem účastníků, která by účinek potvrdila podle dnešních měřítek, publikována nebyla.",
+          "en": "No double-blind trial with an adequate number of participants confirming the effect by today's standards has been published."
+        },
+        "species": "other",
+        "studyType": "review",
+        "outcome": "mixed",
+        "citation": "Přehled dostupné literatury k dipeptidovým imunomodulátorům."
+      }
+    ],
+    "replicationStatus": "single_group_only"
+  },
+  "risk": {
+    "tier": "R2",
+    "reasons": [
+      {
+        "cs": "Na rozdíl od většiny látek v této databázi jde o registrovaný lék, byť jen v Rusku. Existuje tedy příbalová informace, schválené indikace a dlouhá praxe u velkého počtu lidí, včetně dětí.",
+        "en": "Unlike most substances in this database it is a registered medicine, albeit only in Russia. There is therefore package information, approved indications and long practice in a large number of people, including children."
+      },
+      {
+        "cs": "Nežádoucí účinky uváděné v ruské praxi jsou mírné a týkají se hlavně místního podráždění.",
+        "en": "The adverse effects reported in Russian practice are mild and mainly concern local irritation."
+      },
+      {
+        "cs": "Zbývající riziko plyne z toho, že látka má působit na imunitu, což u autoimunitního onemocnění nebo po transplantaci nikdo neposuzoval.",
+        "en": "The remaining risk stems from the substance being meant to act on immunity, which nobody has assessed in autoimmune disease or after a transplant."
+      },
+      {
+        "cs": "Co se prodává na Západě, není ruský registrovaný přípravek, ale prášek z neregulovaného zdroje. Registrace se vztahuje na konkrétní výrobní linku, ne na název látky.",
+        "en": "What is sold in the West is not the registered Russian product but powder from an unregulated source. Registration covers a specific production line, not the name of a substance."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "V ruské praxi nejsou hlášeny závažné příhody",
+        "en": "No serious events are reported in Russian practice"
+      },
+      {
+        "cs": "Alergická reakce na přípravek, vzácně",
+        "en": "Allergic reaction to the product, rarely"
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Podpora imunitních funkcí je u autoimunitního onemocnění směr, kterým se léčba nevydává. Data u téhle skupiny lidí nejsou.",
+        "en": "Supporting immune function is not the direction treatment takes in autoimmune disease. There are no data in that group."
+      },
+      {
+        "cs": "Nosní forma se v Rusku podává i malým dětem. Přenášet tuhle praxi na prášek z šedého trhu je něco jiného: v ruském přípravku je ověřené množství účinné látky, ve vialce od dodavatele není ověřeno nic.",
+        "en": "The nasal form is given even to small children in Russia. Transferring that practice to grey-market powder is another matter: the Russian product contains a verified amount of active substance, a supplier's vial verifies nothing."
+      },
+      {
+        "cs": "Dlouhodobé opakované podávání imunomodulační látky nebylo sledováno způsobem, který by zachytil pozdní následky.",
+        "en": "Long-term repeated use of an immunomodulatory substance has not been monitored in a way that would detect late consequences."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Podle publikovaných prací dipeptid ovlivňuje dozrávání T lymfocytů, tedy buněk, které se za normálních okolností učí své úloze právě v brzlíku.\n\nÚvaha za tím je jednoduchá. Brzlík s věkem zakrňuje a spolu s ním slábne ta část imunity, kterou řídí. Kdyby existoval krátký signál, kterým brzlík lymfocytům říká, co mají dělat, dal by se dodat i zvenčí.\n\nCo je na tomhle vysvětlení doložené: v buněčné kultuře dipeptid činnost lymfocytů ovlivňuje. Co doložené není: že totéž nastane po podání člověku a že za pozorovaným zlepšením u pacientů stojí právě tenhle děj.\n\nU nosní formy se předpokládá ještě jiná cesta: působení na místní imunitní tkáň sliznice, tedy tam, kde infekce vstupuje. To by vysvětlovalo, proč se v ruské praxi používá hlavně u opakovaných infekcí dýchacích cest.",
+    "en": "According to the published work, the dipeptide influences the maturation of T lymphocytes, the cells that normally learn their role in the thymus.\n\nThe reasoning is simple. The thymus shrinks with age and with it weakens the part of immunity it governs. If a short signal existed by which the thymus tells lymphocytes what to do, it could be supplied from outside.\n\nWhat is documented in this account: in cell culture the dipeptide does affect lymphocyte activity. What is not: that the same happens after administration to a person, and that this process is what lies behind the improvement observed in patients.\n\nFor the nasal form another route is presumed: action on the local immune tissue of the mucosa, i.e. where infection enters. That would explain why Russian practice uses it mainly for recurrent respiratory infections."
+  },
+  "mechanismSimple": {
+    "cs": "Dvě aminokyseliny, které mají zastoupit signál brzlíku a pobídnout imunitní buňky. V Rusku je to registrovaný lék, jinde ne, a nezávislé západní ověření chybí.",
+    "en": "Two amino acids meant to stand in for a thymus signal and prompt immune cells. In Russia it is a registered medicine, elsewhere not, and independent Western verification is missing."
+  },
+  "claimedUses": [
+    {
+      "cs": "Opakované infekce dýchacích cest",
+      "en": "Recurrent respiratory infections"
+    },
+    {
+      "cs": "Podpora imunity po operaci nebo po ozařování",
+      "en": "Supporting immunity after surgery or radiation"
+    },
+    {
+      "cs": "Hojení ran a popálenin, ve formě masti",
+      "en": "Healing of wounds and burns, in ointment form"
+    },
+    {
+      "cs": "Prevence nachlazení",
+      "en": "Prevention of colds"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Změny ukazatelů buněčné imunity, popsané v ruských pracích",
+      "en": "Changes in measures of cellular immunity, described in Russian papers"
+    },
+    {
+      "cs": "Vliv na dozrávání T lymfocytů v buněčné kultuře",
+      "en": "An effect on T lymphocyte maturation in cell culture"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Je to schválený lék, takže je ověřený.",
+        "en": "It is an approved medicine, so it is verified."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Schválený opravdu je, a to je proti ostatním látkám téhle rodiny podstatný rozdíl. Zároveň je dobré vědět, co ta registrace znamená a co ne.\n\nProběhla v Sovětském svazu na začátku devadesátých let, tedy v systému s jinými požadavky na doklady. Studie, které by dnes byly potřeba k registraci v Evropské unii, tedy zaslepené a s dostatečným počtem účastníků, publikované nejsou.\n\nA druhá věc, praktičtější: schválení se vztahuje na konkrétní ruský přípravek s ověřeným obsahem, ne na prášek prodávaný pod stejným jménem jinde. To jsou dvě různé věci, i když mají stejný název na štítku.",
+        "en": "It genuinely is approved, and against the other substances in this family that is a real difference. It is also worth knowing what that registration means and what it does not.\n\nIt happened in the Soviet Union in the early 1990s, in a system with different evidentiary requirements. Trials that would be needed today for registration in the European Union, blinded and adequately sized, are not published.\n\nAnd a second, more practical point: the approval covers a specific Russian product with verified contents, not powder sold under the same name elsewhere. Those are two different things, even with the same name on the label."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Posiluje imunitu, takže se s ním člověk nenachladí.",
+        "en": "It boosts immunity, so you will not catch a cold."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Ruské práce popisují u lidí s opakovanými infekcemi méně epizod. To je zajímavé, ale nejde o studie zaslepené, takže se očekávání účastníků od účinku látky nedá oddělit.\n\nU nachlazení je tenhle rozdíl obzvlášť podstatný. Infekce dýchacích cest kolísají podle ročního období, podle toho, s kým člověk tráví čas, a samy od sebe ubývají poté, co byly zvlášť časté. Bez zaslepené kontroly se každý takový pokles dá připsat čemukoli.\n\nVýrok „posiluje imunitu\" navíc není měřitelné tvrzení. Imunita není jedna veličina, kterou lze zvýšit; je to soustava, ve které víc nemusí znamenat líp.",
+        "en": "The Russian work describes fewer episodes in people with recurrent infections. That is interesting, but the studies are not blinded, so participants' expectations cannot be separated from the substance's effect.\n\nWith colds that difference matters especially. Respiratory infections fluctuate with the season, with whom one spends time, and they subside on their own after a spell of being unusually frequent. Without a blinded control, any such decline can be attributed to anything.\n\nBesides, \"boosts immunity\" is not a measurable claim. Immunity is not a single quantity to be raised; it is a system in which more does not necessarily mean better."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Používá se u dětí, takže je to bezpečné i pro mě.",
+        "en": "It is used in children, so it is safe for me too."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "V Rusku se nosní forma dětem skutečně podává a v tamní praxi se nehlásí závažné příhody. Dlouholeté používání u velkého počtu lidí je určitá informace o snášenlivosti.\n\nTa informace se ale vztahuje k ruskému registrovanému přípravku, nikoli k prášku z internetu. Rozdíl mezi tím dvojím je stejný jako u ostatních látek: v jednom případě někdo ručí za obsah a sterilitu, ve druhém ne.\n\nA jedna skupina lidí je z toho vyňatá bez ohledu na formu: kdo má autoimunitní onemocnění nebo je po transplantaci, u toho se podpora imunity neposuzovala vůbec.",
+        "en": "In Russia the nasal form genuinely is given to children and no serious events are reported in local practice. Long use in a large number of people is some information about tolerability.\n\nBut that information concerns the registered Russian product, not powder from the internet. The difference between the two is the same as with other substances: in one case somebody vouches for the contents and sterility, in the other nobody does.\n\nAnd one group is excluded regardless of the form: for anyone with an autoimmune disease or after a transplant, supporting immunity has not been assessed at all."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "approved_label",
+    "route": [
+      "intranasal",
+      "intramuscular",
+      "topical"
+    ],
+    "unit": "mcg",
+    "startingDose": "podle ruské příbalové informace 100 mcg do svalu denně u dospělých; nosní forma v nižších dávkách podle věku",
+    "maintenanceDose": "100 mcg denně po dobu tří až deseti dnů",
+    "maxReported": "100 mcg denně; vyšší dávky se neuvádějí",
+    "titrationSchedule": "netitruje se, podává se v krátkých kúrách",
+    "frequency": "denně po dobu kúry",
+    "timing": {
+      "cs": "Podle ruské příbalové informace jednou denně, u nosní formy ráno. Kúra trvá tři až deset dnů podle indikace.",
+      "en": "According to the Russian package information once daily, with the nasal form in the morning. A course lasts three to ten days depending on the indication."
+    },
+    "notes": {
+      "cs": "Tohle je schválené dávkování, ale schválené v Rusku a pro tamní přípravek. V České republice ani v Evropské unii registrovaný přípravek s touto látkou neexistuje, takže se na ně nedá odkázat jako na místní příbalovou informaci.\n\nDvě věci stojí za pozornost. Za prvé, dávky jsou velmi nízké, řádově sto mikrogramů. Za druhé, kúry jsou krátké: tři až deset dnů, ne měsíce. Dlouhodobé denní užívání, které se v západních nabídkách objevuje, ruské příbalové informaci neodpovídá a nemá oporu ani v tamní praxi.\n\nPříklad převodu pro injekční formu: vialka 10 mg naředěná 2 ml bakteriostatické vody dá 5 mg/ml, tedy 5 000 mcg/ml. Jeden dílek inzulinové stříkačky U-100 je pak 50 mcg a dávka 100 mcg odpovídá dvěma dílkům. Dva dílky se odměřují nepřesně, takže větší objem ředění je tu rozumnější.",
+      "en": "This is approved dosing, but approved in Russia and for the Russian product. No registered product with this substance exists in Czechia or the European Union, so there is no local package information to refer to.\n\nTwo things deserve attention. First, the doses are very low, on the order of a hundred micrograms. Second, the courses are short: three to ten days, not months. The long-term daily use that appears in Western listings does not match the Russian labelling and has no support in Russian practice either.\n\nA worked conversion for the injectable form: a 10 mg vial reconstituted with 2 ml of bacteriostatic water gives 5 mg/ml, i.e. 5,000 mcg/ml. One mark on a U-100 insulin syringe is then 50 mcg, and a 100 mcg dose is two marks. Two marks is imprecise to measure, so a larger reconstitution volume is more sensible here."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "kúry tří až deseti dnů podle indikace",
+    "notes": {
+      "cs": "Ruská příbalová informace počítá s krátkými kúrami, které se podle potřeby opakují. Trvalé užívání není součástí schváleného použití.\n\nTo je zajímavý rozdíl proti tomu, jak se látka nabízí na Západě, kde se popisuje jako doplněk k dlouhodobému užívání. Ta představa nevychází z ruského dávkování, ale z marketingu peptidových bioregulátorů obecně.",
+      "en": "The Russian labelling envisages short courses repeated as needed. Continuous use is not part of the approved use.\n\nThat is an interesting contrast with how the substance is offered in the West, where it is described as a supplement for long-term use. That idea comes not from the Russian dosing but from the marketing of peptide bioregulators generally."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      10
+    ],
+    "diluent": "bakteriostatická voda; ruský injekční přípravek se ředí rozpouštědlem dodaným v balení",
+    "storageLyophilized": {
+      "cs": "Prášek podle ruské příbalové informace při pokojové teplotě do uvedeného data. Prášek z šedého trhu je namístě skladovat v chladu, protože o něm žádný výrobce nic negarantuje.",
+      "en": "According to the Russian labelling the powder keeps at room temperature until the stated date. Grey-market powder is better kept cold, because no manufacturer guarantees anything about it."
+    },
+    "storageReconstituted": {
+      "cs": "Ruský přípravek se po naředění podává ihned. Pro doma naředěnou vialku publikovaná data o stabilitě neexistují.",
+      "en": "The Russian product is given immediately after reconstitution. For a vial reconstituted at home, no published stability data exist."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "U ruského přípravku se míchají dva díly jednoho léku podle návodu a roztok se použije hned. To je jiná situace než u peptidů z šedého trhu, kde se vialka naředí a používá se týdny.\n\nPokud někdo ředí prášek z neregulovaného zdroje, platí obvyklý postup: voda po stěně vialky, převalovat, netřepat. A platí i obvyklá výhrada: nikdo neručí za to, kolik účinné látky je uvnitř.",
+      "en": "With the Russian product, two parts of one medicine are mixed per instructions and the solution is used at once. That is a different situation from grey-market peptides, where a vial is reconstituted and used for weeks.\n\nIf someone reconstitutes powder from an unregulated source, the usual procedure applies: water down the vial wall, roll, do not shake. And the usual caveat applies too: nobody vouches for how much active substance is inside."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [
+      {
+        "cs": "Podráždění nosní sliznice u nosní formy",
+        "en": "Nasal mucosal irritation with the nasal form"
+      },
+      {
+        "cs": "Reakce v místě vpichu u injekční formy",
+        "en": "Injection site reactions with the injectable form"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Bolest hlavy",
+        "en": "Headache"
+      },
+      {
+        "cs": "Přechodná únava",
+        "en": "Transient fatigue"
+      }
+    ],
+    "serious": [
+      {
+        "cs": "Alergická reakce na přípravek",
+        "en": "Allergic reaction to the product"
+      }
+    ],
+    "frequencyDataSource": "postmarketing",
+    "onsetTiming": {
+      "cs": "Místní podráždění se objevuje bezprostředně po podání a odeznívá během hodin.",
+      "en": "Local irritation appears immediately after administration and resolves within hours."
+    },
+    "reversibility": {
+      "cs": "Popisované účinky jsou mírné a odeznívají po vysazení. O dlouhodobém podávání data nejsou, protože se schválené použití omezuje na krátké kúry.",
+      "en": "The described effects are mild and resolve after stopping. There are no data on long-term use, because the approved use is limited to short courses."
+    },
+    "note": {
+      "cs": "Údaje pocházejí z ruské praxe a z tamní příbalové informace. Je to víc, než co je k dispozici u ostatních látek téhle rodiny, a zároveň méně, než co by se čekalo u léku registrovaného dnes v Evropské unii.",
+      "en": "The data come from Russian practice and the Russian labelling. That is more than is available for the other substances in this family and, at the same time, less than would be expected of a medicine registered in the European Union today."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Přecitlivělost na účinnou látku",
+        "en": "Hypersensitivity to the active substance"
+      },
+      {
+        "cs": "Autoimunitní onemocnění v aktivní fázi",
+        "en": "Autoimmune disease in an active phase"
+      },
+      {
+        "cs": "Stav po transplantaci orgánu",
+        "en": "After an organ transplant"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Probíhající nádorové onemocnění",
+        "en": "Active cancer"
+      },
+      {
+        "cs": "Léčba tlumící imunitu",
+        "en": "Immune-suppressing treatment"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Lidé s autoimunitním onemocněním",
+          "en": "People with an autoimmune disease"
+        },
+        "concern": {
+          "cs": "Podpora imunitních funkcí je u onemocnění, kde imunita napadá vlastní tkáň, směr, kterým se léčba nevydává. Data u téhle skupiny chybí.",
+          "en": "Supporting immune function is not the direction treatment takes in a disease where immunity attacks the body's own tissue. Data in this group are missing."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé po transplantaci",
+          "en": "People after a transplant"
+        },
+        "concern": {
+          "cs": "Léčba po transplantaci spočívá v tlumení imunity a cokoli, co ji má podporovat, jde proti ní.",
+          "en": "Treatment after a transplant consists in suppressing immunity, and anything meant to support it works against that."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Děti",
+          "en": "Children"
+        },
+        "concern": {
+          "cs": "Ruská příbalová informace použití u dětí připouští a upravuje dávku podle věku. Přenášet to na prášek z šedého trhu ale nejde: v tom případě chybí ověřené množství účinné látky i dávkování podle věku.",
+          "en": "The Russian labelling allows use in children and adjusts the dose by age. That cannot be transferred to grey-market powder: there, both the verified amount of active substance and age-based dosing are missing."
+        },
+        "severity": "caution"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Data chybí a ruská příbalová informace podávání v těhotenství nedoporučuje.",
+          "en": "Data are missing and the Russian labelling does not recommend use in pregnancy."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Léky tlumící imunitu",
+        "description": {
+          "cs": "Pokud látka na imunitu působí, jde proti účelu takové léčby.",
+          "en": "If the substance acts on immunity, it works against the purpose of such treatment."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "theoretical"
+      },
+      {
+        "with": "Jiné imunomodulační přípravky",
+        "description": {
+          "cs": "Souběžné podávání několika látek se stejným záměrem znemožňuje posoudit, co působí, a u imunity není víc automaticky lépe.",
+          "en": "Giving several substances with the same intent at once makes it impossible to judge what is acting, and with immunity more is not automatically better."
+        },
+        "severity": "low",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Vyrážka, otok obličeje nebo dušnost, možná alergická reakce",
+        "en": "Rash, facial swelling or breathlessness, possible allergic reaction"
+      },
+      {
+        "cs": "Vzplanutí autoimunitního onemocnění",
+        "en": "A flare of autoimmune disease"
+      },
+      {
+        "cs": "Horečka nebo zarudnutí v místě vpichu",
+        "en": "Fever or redness at the injection site"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Průběh infekcí, kvůli kterým se látka užívá, aby bylo možné posoudit, jestli se něco změnilo",
+        "en": "The course of the infections the substance is taken for, so it is possible to judge whether anything changed"
+      },
+      {
+        "cs": "Krevní obraz při opakovaných kúrách",
+        "en": "A blood count with repeated courses"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "vilon",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Oba dipeptidy pocházejí z téhož programu a míří na tutéž oblast: podporu imunitních funkcí přes signál odvozený od brzlíku.\n\nPodávat oba naráz znamená dodat dvakrát totéž. V rámci té teorie to smysl nedává a mimo ni také ne, protože ani u jednoho nemáme nezávisle ověřená data.",
+        "en": "Both dipeptides come from the same programme and aim at the same area: supporting immune function through a thymus-derived signal.\n\nGiving both at once means delivering the same thing twice. Within the theory that makes no sense, and outside it neither, since for neither substance do we have independently verified data."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Dvojnásobné působení na imunitu bez jakéhokoli sledování",
+          "en": "Double action on immunity with no monitoring whatsoever"
+        },
+        {
+          "cs": "Nelze rozlišit, co působí a co případnou reakci vyvolalo",
+          "en": "It becomes impossible to tell what is acting or what caused any reaction"
+        }
+      ]
+    },
+    {
+      "partnerId": "thymosin-alpha-1",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Obě látky vycházejí z brzlíku a míří na tutéž část imunitního systému. Rozdíl je v tom, co za nimi stojí: thymosin alfa 1 je registrovaný v řadě zemí a má nezávisle publikované studie, thymogen má ruskou registraci a ruská data.\n\nKombinace nepřidává nový mechanismus, jen znemožňuje poznat, která z látek co dělá.",
+        "en": "Both derive from the thymus and aim at the same part of the immune system. The difference is what stands behind them: thymosin alpha 1 is registered in several countries and has independently published studies, thymogen has Russian registration and Russian data.\n\nThe combination adds no new mechanism, it only makes it impossible to tell which substance does what."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Zdvojené působení na imunitu bez přírůstku doloženého účinku",
+          "en": "Doubled action on immunity with no gain in documented effect"
+        },
+        {
+          "cs": "Při nežádoucí reakci nelze určit původ",
+          "en": "If an adverse reaction occurs, its origin cannot be determined"
+        }
+      ]
+    },
+    {
+      "partnerId": "epitalon",
+      "relationship": "community_practice",
+      "rationale": {
+        "cs": "Kombinace se objevuje v takzvaných bioregulátorových protokolech, kde každá látka zastupuje jiný orgán. Je to soudržné v rámci té teorie.\n\nMimo ni platí, že studie kombinace neexistuje a že obě látky sdílejí tutéž slabinu: data od jedné skupiny. U thymogenu k tomu přistupuje ruská registrace, která se ale týká přípravku, ne kombinace.",
+        "en": "The combination appears in so-called bioregulator protocols, where each substance stands for a different organ. That is coherent within the theory.\n\nOutside it, no study of the combination exists and both share the same weakness: data from one group. For thymogen there is additionally a Russian registration, but that covers the product, not the combination."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Dvě látky bez nezávisle ověřených dat naráz",
+          "en": "Two substances without independently verified data at once"
+        },
+        {
+          "cs": "Vyšší počet vpichů a s ním riziko podráždění a infekce",
+          "en": "More injections and with them a risk of irritation and infection"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "approved_drug",
+    "detail": {
+      "cs": "V Rusku a v několika dalších postsovětských zemích registrovaný léčivý přípravek. V Evropské unii ani ve Spojených státech registrovaný není.",
+      "en": "A registered medicinal product in Russia and several other post-Soviet countries. It is not registered in the European Union or the United States."
+    },
+    "approvedIndications": [
+      {
+        "cs": "Oslabená buněčná imunita u dospělých a dětí, včetně stavů po operaci a po ozařování (Rusko)",
+        "en": "Weakened cellular immunity in adults and children, including after surgery and radiation (Russia)"
+      },
+      {
+        "cs": "Opakované infekce dýchacích cest, nosní forma (Rusko)",
+        "en": "Recurrent respiratory infections, nasal form (Russia)"
+      },
+      {
+        "cs": "Podpora hojení ran a popálenin, zevní forma (Rusko)",
+        "en": "Support of wound and burn healing, topical form (Russia)"
+      }
+    ],
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii registrovaný není a k dostání v lékárně tedy není. Prodej k humánnímu použití je nelegální.\n\nRuská registrace se na Evropu nevztahuje. Registrace je vždy věcí konkrétního úřadu, konkrétního výrobce a konkrétní výrobní linky, ne názvu látky. Co se prodává na západním šedém trhu, není ruský lék, ale prášek bez kontroly jakosti.",
+      "en": "It is not registered in Czechia or the European Union and is therefore not available in a pharmacy. Selling it for human use is illegal.\n\nThe Russian registration does not extend to Europe. Registration is always a matter of a specific authority, a specific manufacturer and a specific production line, not the name of a substance. What is sold on the Western grey market is not the Russian medicine but powder with no quality control."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 65,
+    "glyph": "immune"
+  },
+  "sources": [
+    {
+      "title": "Glutamyl-tryptophan (thymogen) and immune function",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=glutamyl-tryptophan+thymogen+immune",
+      "type": "pubmed"
+    },
+    {
+      "title": "Peptide bioregulators — review from the St Petersburg group",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Khavinson+peptide+bioregulators",
+      "type": "review"
+    },
+    {
+      "title": "Přehled publikací k thymogenu na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=thymogen+peptide",
+      "type": "pubmed"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

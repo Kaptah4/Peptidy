@@ -1,0 +1,506 @@
+{
+  "id": "cortagen",
+  "name": "Cortagen",
+  "aliases": [
+    "Ala-Glu-Asp-Pro",
+    "AEDP",
+    "kortagen"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "synthetic_peptide_analog",
+  "classNote": {
+    "cs": "Tetrapeptid ze čtyř aminokyselin, poslední z hlavních ruských peptidových bioregulátorů v této databázi. Podle autorů má zastupovat mozkovou kůru a periferní nervy.\n\nJe to syntetická obdoba staršího přípravku cortexinu, což je výtažek z mozkové kůry telat. Stejný postup jako u dvojice thymalin a vilon: nejdřív výtažek z orgánu, pak krátký peptid, který ho má nahradit.",
+    "en": "A tetrapeptide of four amino acids, the last of the main Russian peptide bioregulators in this database. According to its authors it stands for the cerebral cortex and the peripheral nerves.\n\nIt is a synthetic counterpart of the older product cortexin, an extract of calf cerebral cortex. The same pattern as with thymalin and vilon: first an organ extract, then a short peptide meant to replace it."
+  },
+  "sequence": "AEDP",
+  "aminoAcidCount": 4,
+  "molecularWeight": 430,
+  "categories": [
+    "nootropic"
+  ],
+  "primaryCategory": "nootropic",
+  "history": {
+    "discoveredYear": 1998,
+    "discoveredBy": "Petrohradský ústav bioregulace a gerontologie",
+    "originalPurpose": {
+      "cs": "Vznikl jako zjednodušená náhrada cortexinu, tedy výtažku z mozkové kůry telat, který se v Rusku používá u poruch nervového systému.\n\nVýtažek má proměnlivé složení a nese s sebou otázky, které se u přípravků ze zvířecí nervové tkáně vždycky objeví. Definovaný tetrapeptid tyhle potíže obchází, ovšem za předpokladu, že v tom výtažku byla účinná právě tahle sekvence.",
+      "en": "It arose as a simplified substitute for cortexin, an extract of calf cerebral cortex used in Russia for nervous system disorders.\n\nAn extract has variable composition and brings with it the questions that always arise with products made from animal nervous tissue. A defined tetrapeptide sidesteps those problems, provided that this sequence is what was active in the extract."
+    },
+    "milestones": [
+      {
+        "year": 1998,
+        "event": {
+          "cs": "Syntéza tetrapeptidu jako obdoby výtažku z mozkové kůry.",
+          "en": "The tetrapeptide is synthesised as a counterpart to the cortical extract."
+        }
+      },
+      {
+        "year": 2005,
+        "event": {
+          "cs": "Publikovány zvířecí práce popisující vliv na obnovu poškozeného nervu a na poznávací funkce.",
+          "en": "Animal papers describing effects on the repair of a damaged nerve and on cognitive function are published."
+        }
+      },
+      {
+        "year": 2015,
+        "event": {
+          "cs": "Objevuje se na západním šedém trhu jako nootropikum, obvykle jako součást bioregulátorových protokolů.",
+          "en": "It appears on the Western grey market as a nootropic, usually as part of bioregulator protocols."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Není registrovaný nikde a v klinickém vývoji se nenachází. V Rusku se běžně používá cortexin, tedy ten výtažek, nikoli tenhle tetrapeptid.\n\nProdává se jako prášek ve vialkách nebo v kapslích.",
+      "en": "It is registered nowhere and is not in clinical development. What is routinely used in Russia is cortexin, the extract, not this tetrapeptide.\n\nIt is sold as powder in vials or in capsules."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeSource": "unknown",
+    "halfLifeNote": {
+      "cs": "Poločas změřen nebyl. U tetrapeptidu se dá čekat rozklad během minut.\n\nPlatí tu totéž co u pinealonu a je to zásadní: látka má působit v mozku, ale průchod hematoencefalickou bariérou u ní doložen není. Bez toho zůstává celý deklarovaný mechanismus na papíře.",
+      "en": "No half-life has been measured. For a tetrapeptide, degradation within minutes can be expected.\n\nThe same applies as with pinealon and it is fundamental: the substance is meant to act in the brain, but its passage across the blood-brain barrier is not documented. Without that the whole declared mechanism stays on paper."
+    },
+    "oralBioavailability": {
+      "cs": "Prodává se i v kapslích. U tetrapeptidu je vstřebání v nezměněné podobě méně pravděpodobné než u kratších peptidů.",
+      "en": "It is also sold in capsules. For a tetrapeptide, absorption in unchanged form is less likely than for shorter peptides."
+    },
+    "metabolism": {
+      "cs": "Rozkládá se peptidázami na čtyři běžné aminokyseliny.",
+      "en": "Broken down by peptidases into four ordinary amino acids."
+    }
+  },
+  "evidence": {
+    "grade": "D",
+    "summary": {
+      "cs": "Humánní studie tetrapeptidu neexistuje. Existují ruské práce o cortexinu, tedy o tom výtažku, ale to je jiná látka: směs mnoha peptidů z telecí mozkové kůry, ne definovaná molekula.\n\nTenhle rozdíl se v nabídkách stírá a je dobré ho držet. Když se prodejce odvolává na desítky let ruských zkušeností, mluví o výtažku. Když prodává vialku, prodává tetrapeptid.\n\nCo o tetrapeptidu samotném existuje, jsou zvířecí a buněčné práce z jedné skupiny. Popisují lepší obnovu poškozeného nervu a lepší výsledky v úlohách na paměť u hlodavců.\n\nHodnocení D tady znamená: preklinická data jsou, humánní žádná, a to, co se jako humánní zkušenost prezentuje, se týká jiné látky.",
+      "en": "No human study of the tetrapeptide exists. Russian work on cortexin exists, but that is a different substance: a mixture of many peptides from calf cerebral cortex, not a defined molecule.\n\nThat difference is blurred in the listings and is worth holding on to. When a seller invokes decades of Russian experience, they are talking about the extract. When they sell a vial, they are selling the tetrapeptide.\n\nWhat exists about the tetrapeptide itself is animal and cell work from one group. It describes better repair of a damaged nerve and better memory task performance in rodents.\n\nA grade of D here means: preclinical data exist, human data none, and what is presented as human experience concerns a different substance."
+    },
+    "humanTrialCount": 0,
+    "findings": [
+      {
+        "claim": {
+          "cs": "U hlodavců s poškozeným periferním nervem byla po podávání popsána rychlejší obnova vedení vzruchu.",
+          "en": "In rodents with a damaged peripheral nerve, faster recovery of nerve conduction was described after administration."
+        },
+        "species": "rat",
+        "studyType": "animal",
+        "outcome": "positive",
+        "citation": "Zvířecí práce Petrohradského ústavu k obnově nervu."
+      },
+      {
+        "claim": {
+          "cs": "U hlodavců bylo popsáno lepší zvládání úloh na paměť a učení.",
+          "en": "In rodents, better performance in memory and learning tasks was described."
+        },
+        "species": "rat",
+        "studyType": "animal",
+        "outcome": "positive",
+        "citation": "Zvířecí práce téže skupiny k poznávacím funkcím."
+      },
+      {
+        "claim": {
+          "cs": "Ruské klinické zkušenosti uváděné v souvislosti s touhle látkou se týkají cortexinu, tedy výtažku z mozkové kůry, nikoli syntetického tetrapeptidu.",
+          "en": "The Russian clinical experience cited in connection with this substance concerns cortexin, the cortical extract, not the synthetic tetrapeptide."
+        },
+        "species": "other",
+        "studyType": "review",
+        "outcome": "mixed",
+        "citation": "Přehled literatury k cortexinu a k odvozeným peptidům."
+      }
+    ],
+    "replicationStatus": "single_group_only"
+  },
+  "risk": {
+    "tier": "R3",
+    "reasons": [
+      {
+        "cs": "Žádná humánní data. Neexistuje informace o bezpečné dávce ani o snášenlivosti.",
+        "en": "No human data. There is no information on a safe dose or on tolerability."
+      },
+      {
+        "cs": "Zkušenost, na kterou se prodejci odvolávají, se týká jiné látky. Kupující tedy vychází z dokladů, které se k obsahu vialky nevztahují.",
+        "en": "The experience sellers invoke concerns a different substance. A buyer is therefore relying on evidence that does not apply to what is in the vial."
+      },
+      {
+        "cs": "Nabízí se lidem s neurologickými potížemi, tedy skupině, u které odložené vyšetření může mít vážné následky.",
+        "en": "It is offered to people with neurological problems, a group for whom a delayed investigation can have serious consequences."
+      },
+      {
+        "cs": "Prodává se jako prášek z neregulovaného zdroje bez ověřené totožnosti, čistoty a sterility.",
+        "en": "It is sold as powder from an unregulated source with no verified identity, purity or sterility."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Nejsou hlášeny, protože nikdo nic nesbírá",
+        "en": "None reported, because nobody is collecting anything"
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Nervové potíže, kvůli kterým si lidé látku kupují, mohou být projevem onemocnění, které vyžaduje vyšetření. Doplněk vyšetření nenahradí a odložení diagnózy je tu největší skutečné riziko.",
+        "en": "The nerve problems for which people buy the substance may be the sign of an illness requiring investigation. A supplement does not replace investigation, and a delayed diagnosis is the biggest real risk here."
+      },
+      {
+        "cs": "Pokud látka na nervovou tkáň skutečně působí, jde o zásah do orgánu, jehož poškození se projeví pozdě a napravuje se špatně.",
+        "en": "If the substance really acts on nervous tissue, it is an intervention in an organ where damage shows late and is hard to reverse."
+      },
+      {
+        "cs": "Původní výtažek pochází z telecí mozkové tkáně. U tetrapeptidu tenhle problém odpadá, ale stojí za zmínku, proč se od výtažků z nervové tkáně obecně ustupuje.",
+        "en": "The original extract comes from calf brain tissue. With a tetrapeptide that problem disappears, but it is worth noting why extracts of nervous tissue are generally being abandoned."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Podle autorů tetrapeptid ovlivňuje čtení genů v nervových buňkách a tím podporuje jejich obnovu a činnost. Je to stejná úvaha jako u ostatních bioregulátorů, jen s jiným cílovým orgánem.\n\nCo je doloženo: v pokusech na hlodavcích s poškozeným nervem se popisuje rychlejší obnova vedení vzruchu. To je zajímavé pozorování a u periferního nervu, který na rozdíl od mozku regeneruje, není nepravděpodobné.\n\nCo doloženo není: že se peptid po podání dostane k nervové tkáni v množství, které by něco změnilo, a že se totéž děje u člověka.\n\nStojí za pozornost, že u periferního nervu je situace o něco příznivější než u mozku, protože bariéra kolem periferních nervů je propustnější než ta mozková. Pokud by tahle látka někdy něco doložila, bude to spíš u nervu na ruce než u paměti.",
+    "en": "According to its authors the tetrapeptide influences gene reading in nerve cells and thereby supports their repair and function. It is the same reasoning as with the other bioregulators, only with a different target organ.\n\nWhat is documented: in rodent experiments with a damaged nerve, faster recovery of nerve conduction is described. That is an interesting observation and, for a peripheral nerve, which unlike the brain does regenerate, not implausible.\n\nWhat is not documented: that after administration the peptide reaches nervous tissue in an amount that would change anything, and that the same happens in a human.\n\nIt is worth noting that the situation is somewhat more favourable for a peripheral nerve than for the brain, because the barrier around peripheral nerves is more permeable than the brain's. If this substance ever documents anything, it will more likely be for a nerve in the arm than for memory."
+  },
+  "mechanismSimple": {
+    "cs": "Čtyři aminokyseliny, které mají podpořit obnovu nervů a činnost mozkové kůry. Zkušenosti, na které se prodejci odvolávají, se ale týkají výtažku z telecího mozku, ne téhle molekuly.",
+    "en": "Four amino acids meant to support nerve repair and cortical function. The experience sellers invoke, though, concerns an extract of calf brain, not this molecule."
+  },
+  "claimedUses": [
+    {
+      "cs": "Obnova poškozeného nervu",
+      "en": "Repair of a damaged nerve"
+    },
+    {
+      "cs": "Zlepšení paměti a soustředění",
+      "en": "Improving memory and concentration"
+    },
+    {
+      "cs": "Zotavení po úrazu hlavy",
+      "en": "Recovery after a head injury"
+    },
+    {
+      "cs": "Podpora nervového systému ve stáří",
+      "en": "Supporting the nervous system in old age"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Rychlejší obnova vedení vzruchu u hlodavců s poškozeným nervem",
+      "en": "Faster recovery of nerve conduction in rodents with a damaged nerve"
+    },
+    {
+      "cs": "Lepší výsledky v úlohách na paměť u hlodavců",
+      "en": "Better memory task performance in rodents"
+    },
+    {
+      "cs": "U lidí nic",
+      "en": "Nothing in humans"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "V Rusku se používá desítky let, je to ověřené.",
+        "en": "It has been used in Russia for decades, it is proven."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Tohle tvrzení stojí na záměně dvou různých látek.\n\nCo se v Rusku desítky let používá, je cortexin: výtažek z mozkové kůry telat, tedy směs mnoha peptidů s proměnlivým složením. Ten má ruskou registraci a klinickou praxi.\n\nCo se prodává jako cortagen, je jedna syntetická molekula o čtyřech aminokyselinách. Ta registraci nemá nikde, ani v Rusku, a humánní studie o ní neexistuje.\n\nTvrdit, že jedno dokládá druhé, znamená předpokládat, že v celém výtažku působil právě tenhle tetrapeptid. To je hypotéza, na které je celý přípravek postaven, a nikdo ji neověřil.",
+        "en": "This claim rests on conflating two different substances.\n\nWhat has been used in Russia for decades is cortexin: an extract of calf cerebral cortex, a mixture of many peptides with variable composition. That has Russian registration and clinical practice behind it.\n\nWhat is sold as cortagen is a single synthetic molecule of four amino acids. It has no registration anywhere, not even in Russia, and no human study exists about it.\n\nTo claim one substantiates the other assumes that this very tetrapeptide was what acted in the whole extract. That is the hypothesis the entire product rests on, and nobody has verified it."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Obnoví poškozený nerv po úrazu.",
+        "en": "It will repair a damaged nerve after an injury."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Zvířecí práce popisují rychlejší obnovu vedení vzruchu u hlodavců s poškozeným nervem. Je to nejzajímavější nález o téhle látce a nedá se odbýt.\n\nU člověka to ale nikdo nezkoumal. A u poškození nervu je zásadní jiná věc: co za poškozením stojí a jestli se to dá odstranit. Nerv utlačený v zápěstí, nerv poškozený cukrovkou a nerv přerušený řezným zraněním potřebují každý něco jiného, a v prvních dvou případech jde o vyšetření a léčbu příčiny.\n\nDoplněk tuhle otázku neřeší a čas, který se s ním ztratí, je u nervového poškození drahý: čím déle nerv nefunguje, tím hůř se obnovuje.",
+        "en": "Animal work describes faster recovery of nerve conduction in rodents with a damaged nerve. It is the most interesting finding about this substance and cannot be dismissed.\n\nBut nobody has studied it in humans. And with nerve damage something else is decisive: what is causing it and whether that can be removed. A nerve compressed at the wrist, a nerve damaged by diabetes and a nerve severed by a cut each need something different, and in the first two cases that means investigating and treating the cause.\n\nA supplement does not address that question, and the time lost with it is expensive in nerve damage: the longer a nerve is not working, the worse it recovers."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Je bezpečnější než cortexin, protože není ze zvířecí tkáně.",
+        "en": "It is safer than cortexin, because it is not from animal tissue."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "V tomhle jednom ohledu má tvrzení pravdu. Přípravky z nervové tkáně skotu s sebou nesou obavy, kvůli kterým se od nich obecně ustupuje, a definovaná syntetická molekula je nemá.\n\nCo se z toho ale nedá vyvodit, je celková bezpečnost. Cortexin má ruskou registraci a desítky let používání, takže o něm existují alespoň data o snášenlivosti. O tetrapeptidu neexistuje nic.\n\nBezpečnější v jedné otázce a neprozkoumaný ve všech ostatních není totéž co bezpečnější.",
+        "en": "In that one respect the claim is right. Products made from bovine nervous tissue carry concerns that are the reason they are generally being abandoned, and a defined synthetic molecule does not have them.\n\nWhat cannot be inferred from that is overall safety. Cortexin has Russian registration and decades of use, so at least tolerability data exist for it. About the tetrapeptide nothing exists.\n\nSafer on one question and unexamined on every other is not the same as safer."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "community_practice",
+    "route": [
+      "intramuscular",
+      "subcutaneous",
+      "oral"
+    ],
+    "unit": "mcg",
+    "startingDose": "v komunitní praxi 100 mcg denně",
+    "maintenanceDose": "v komunitní praxi 100 až 200 mcg denně po dobu deseti dnů",
+    "maxReported": "200 mcg denně, bez podkladu",
+    "frequency": "denně po dobu kúry, kúry se opakují jednou až dvakrát ročně",
+    "timing": {
+      "cs": "V komunitní praxi ráno. Zdůvodnění pro konkrétní denní dobu neexistuje.",
+      "en": "In community practice in the morning. No rationale for a particular time of day exists."
+    },
+    "notes": {
+      "cs": "Tahle čísla nejsou dávkování a nepocházejí z měření. Jsou převzatá od ostatních peptidů téhle rodiny, u kterých se také jen odhadovala.\n\nDávkování cortexinu, tedy toho výtažku, se sem přenést nedá: jde o jiný přípravek s jiným obsahem a s dávkami v miligramech, ne v mikrogramech.\n\nPříklad převodu: vialka 10 mg naředěná 2 ml bakteriostatické vody dá 5 mg/ml, tedy 5 000 mcg/ml. Jeden dílek inzulinové stříkačky U-100 je pak 50 mcg a dávka 100 mcg odpovídá dvěma dílkům. Naředit větším objemem je tu praktická nutnost, protože dva dílky se odměřují nepřesně.",
+      "en": "These figures are not dosing and do not come from measurement. They are carried over from the other peptides of this family, where they were also only estimated.\n\nThe dosing of cortexin, the extract, cannot be transferred here: it is a different product with different contents and doses in milligrams, not micrograms.\n\nA worked conversion: a 10 mg vial reconstituted with 2 ml of bacteriostatic water gives 5 mg/ml, i.e. 5,000 mcg/ml. One mark on a U-100 insulin syringe is then 50 mcg, and a 100 mcg dose is two marks. Reconstituting with a larger volume is a practical necessity here, because two marks is imprecise to measure."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "v komunitní praxi kúry deseti dnů, jednou až dvakrát ročně",
+    "notes": {
+      "cs": "Rozvrh je převzatý od ostatních bioregulátorů, ne odvozený z pozorování.\n\nU látky, která má podporovat obnovu nervu, má krátká kúra jednu zvláštní nevýhodu: obnova nervu trvá měsíce, ne dny. Deset dnů podávání a pak půl roku pauza neodpovídá tomu, jak dlouho děj, který se má podpořit, probíhá.",
+      "en": "The schedule is taken over from the other bioregulators, not derived from observation.\n\nFor a substance meant to support nerve repair, a short course has one peculiar drawback: nerve repair takes months, not days. Ten days of dosing and then six months off does not match how long the process it is meant to support actually runs."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      10,
+      20
+    ],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce, chráněný před světlem.",
+      "en": "Powder refrigerated and protected from light."
+    },
+    "storageReconstituted": {
+      "cs": "Po naředění v chladničce. Publikovaná data o stabilitě neexistují.",
+      "en": "Refrigerated after reconstitution. No published stability data exist."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Postup je stejný jako u ostatních peptidů: voda po stěně vialky, převalovat, netřepat.\n\nStejně jako u ostatních bioregulátorů platí, že dávky v mikrogramech se při běžném ředění odměřují v jednotkách dílků, takže větší objem ředění je praktická nutnost.",
+      "en": "The procedure is the same as for other peptides: water down the vial wall, roll, do not shake.\n\nAs with the other bioregulators, microgram doses are measured in single syringe marks at ordinary dilutions, so a larger reconstitution volume is a practical necessity."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [
+      {
+        "cs": "Reakce v místě vpichu",
+        "en": "Injection site reactions"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Bolest hlavy",
+        "en": "Headache"
+      },
+      {
+        "cs": "Přechodné potíže se spánkem",
+        "en": "Transient sleep disturbance"
+      }
+    ],
+    "serious": [
+      {
+        "cs": "Nejsou hlášeny, protože nikdo nic nesbírá",
+        "en": "None reported, because nobody is collecting anything"
+      }
+    ],
+    "frequencyDataSource": "anecdotal",
+    "onsetTiming": {
+      "cs": "Neznámé. Žádné systematické pozorování u lidí neexistuje.",
+      "en": "Unknown. No systematic human observation exists."
+    },
+    "reversibility": {
+      "cs": "Neznámá.",
+      "en": "Unknown."
+    },
+    "note": {
+      "cs": "Prázdný seznam neznamená bezpečnou látku, ale nesledovanou látku. Údaje o snášenlivosti cortexinu se sem přenést nedají, protože jde o jiný přípravek.",
+      "en": "An empty list does not mean a safe substance but an unmonitored one. Tolerability data for cortexin cannot be transferred here, because it is a different product."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Dětský a dospívající věk",
+        "en": "Childhood and adolescence"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Nevyšetřené neurologické příznaky",
+        "en": "Uninvestigated neurological symptoms"
+      },
+      {
+        "cs": "Epilepsie",
+        "en": "Epilepsy"
+      },
+      {
+        "cs": "Poškození nervu, u kterého nebyla určena příčina",
+        "en": "Nerve damage whose cause has not been established"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Lidé s poškozením nervu",
+          "en": "People with nerve damage"
+        },
+        "concern": {
+          "cs": "U poškozeného nervu rozhoduje příčina a čas. Útlak nervu se řeší uvolněním, poškození při cukrovce úpravou glykemie, přerušený nerv operací. Všechny tyhle cesty vedou přes vyšetření a čím déle nerv nefunguje, tím hůř se obnoví.",
+          "en": "With a damaged nerve, the cause and time decide. Compression is treated by releasing it, diabetic damage by controlling blood sugar, a severed nerve by surgery. All those routes run through investigation, and the longer a nerve is not working, the worse it recovers."
+        },
+        "severity": "caution"
+      },
+      {
+        "population": {
+          "cs": "Lidé po úrazu hlavy",
+          "en": "People after a head injury"
+        },
+        "concern": {
+          "cs": "Po úrazu hlavy je namístě vyšetření a sledování, ne doplněk. Příznaky, které se objeví s odstupem, mohou znamenat krvácení, které se řeší v hodinách.",
+          "en": "After a head injury, investigation and monitoring are what is called for, not a supplement. Symptoms appearing later can mean bleeding that is dealt with in hours."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Data nejsou žádná.",
+          "en": "There are no data at all."
+        },
+        "severity": "no_data"
+      },
+      {
+        "population": {
+          "cs": "Děti a mladiství",
+          "en": "Children and adolescents"
+        },
+        "concern": {
+          "cs": "Data nejsou. Zásah do vyvíjejícího se nervového systému nebyl zkoumán.",
+          "en": "There are no data. Interfering with a developing nervous system has not been studied."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Léky ovlivňující nervový systém",
+        "description": {
+          "cs": "Souběh znemožňuje posoudit, co za případnou změnu stavu odpovídá. U léků na epilepsii nebo na bolest nervového původu je to podstatné, protože jejich dávka se upravuje podle stavu.",
+          "en": "Running them together makes it impossible to judge what is responsible for any change. With medicines for epilepsy or nerve pain this matters, because their dose is adjusted according to how the person is."
+        },
+        "severity": "low",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Nové nebo zhoršující se neurologické příznaky",
+        "en": "New or worsening neurological symptoms"
+      },
+      {
+        "cs": "Zhoršující se necitlivost nebo slabost končetiny",
+        "en": "Worsening numbness or weakness of a limb"
+      },
+      {
+        "cs": "Horečka nebo zarudnutí v místě vpichu",
+        "en": "Fever or redness at the injection site"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Odborné vyšetření příčiny nervových potíží, které užívání nenahrazuje",
+        "en": "Proper investigation of the cause of the nerve problem, which taking it does not replace"
+      },
+      {
+        "cs": "Vývoj příznaků v čase, aby bylo možné rozpoznat zhoršení",
+        "en": "How symptoms develop over time, so that worsening can be recognised"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "pinealon",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Oba peptidy míří na tutéž oblast, tedy na nervovou tkáň, a pocházejí z téhož programu. Podávat oba znamená dodat dvakrát totéž.\n\nAni u jednoho neexistuje humánní studie a ani u jednoho nebyl doložen průchod do mozku. Kombinace tedy nezvyšuje pravděpodobnost účinku, jen počet vpichů.",
+        "en": "Both peptides aim at the same area, nervous tissue, and come from the same programme. Giving both means delivering the same thing twice.\n\nNeither has a human study and for neither has passage into the brain been documented. The combination therefore does not raise the likelihood of an effect, only the number of injections."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Dvě látky bez humánních dat naráz",
+          "en": "Two substances without human data at once"
+        },
+        {
+          "cs": "Vyšší počet vpichů bez doloženého přínosu",
+          "en": "More injections with no documented benefit"
+        }
+      ]
+    },
+    {
+      "partnerId": "cerebrolysin",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Obě látky vycházejí z téže myšlenky: podat nervové tkáni peptidy odvozené od mozkové tkáně. Cerebrolysin je výtažek z vepřového mozku, cortagen syntetická obdoba výtažku z telecího.\n\nRozdíl je v tom, co za nimi stojí. Cerebrolysin má registraci v řadě zemí a klinické studie, i když jejich výsledky jsou předmětem sporu. Cortagen nemá ani jedno.\n\nKombinovat je znamená přidávat k látce s určitými daty látku bez nich a ztratit tím možnost poznat, co působí.",
+        "en": "Both rest on the same idea: give nervous tissue peptides derived from brain tissue. Cerebrolysin is an extract of porcine brain, cortagen a synthetic counterpart of a calf extract.\n\nThe difference is what stands behind them. Cerebrolysin is registered in a number of countries and has clinical trials, even if their results are disputed. Cortagen has neither.\n\nCombining them means adding a substance without data to one that has some, and losing any chance of knowing what is acting."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Nelze rozlišit, která látka za případný účinek nebo reakci odpovídá",
+          "en": "It cannot be told which substance is responsible for any effect or reaction"
+        },
+        {
+          "cs": "Dvě látky působící na nervový systém bez sledování",
+          "en": "Two substances acting on the nervous system with no monitoring"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "research_chemical",
+    "detail": {
+      "cs": "Není registrovaný nikde na světě, ani v Rusku. Registraci v Rusku má cortexin, tedy výtažek z mozkové kůry, což je jiný přípravek.",
+      "en": "It is registered nowhere in the world, not even in Russia. What is registered in Russia is cortexin, the cortical extract, which is a different product."
+    },
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaný a prodej k humánnímu použití je nelegální.\n\nU téhle látky je namístě zdůraznit rozdíl proti cortexinu. Odkazy na ruskou lékařskou praxi se týkají výtažku, ne tetrapeptidu, a mezi tím dvojím je rozdíl, který kupující z nabídky nepozná.",
+      "en": "It is not registered in Czechia or the European Union and selling it for human use is illegal.\n\nFor this substance the difference from cortexin deserves emphasis. References to Russian medical practice concern the extract, not the tetrapeptide, and the difference between the two is not something a buyer can tell from a listing."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 149,
+    "glyph": "nootropic"
+  },
+  "sources": [
+    {
+      "title": "Short peptides and peripheral nerve repair in rodents",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=cortagen+peptide+nerve",
+      "type": "pubmed"
+    },
+    {
+      "title": "Peptide bioregulators — overview from the St Petersburg group",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Khavinson+peptide+bioregulators",
+      "type": "review"
+    },
+    {
+      "title": "Cortexin — literature on the cortical extract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=cortexin+peptide+brain",
+      "type": "pubmed"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

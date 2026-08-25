@@ -1,0 +1,546 @@
+{
+  "id": "vilon",
+  "name": "Vilon",
+  "aliases": [
+    "Lys-Glu",
+    "KE",
+    "thymus dipeptid"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "synthetic_peptide_analog",
+  "classNote": {
+    "cs": "Nejkratší peptid v celé databázi: dvě aminokyseliny, lysin a kyselina glutamová. Kratší už peptid být nemůže.\n\nVznikl jako syntetická náhrada za thymalin, tedy za výtažek z brzlíku. Autoři vycházeli z úvahy, že v té složité směsi je jedna krátká sekvence, která dělá tu práci, a že stačí vyrobit právě ji.\n\nJestli je tahle úvaha správná, je otázka, kterou nikdo mimo původní pracoviště neověřil.",
+    "en": "The shortest peptide in the whole database: two amino acids, lysine and glutamic acid. A peptide cannot be shorter.\n\nIt was created as a synthetic substitute for thymalin, an extract of the thymus gland. Its authors reasoned that within that complex mixture there is one short sequence doing the work, and that making just that sequence would suffice.\n\nWhether the reasoning is correct is a question nobody outside the original institute has verified."
+  },
+  "sequence": "KE",
+  "aminoAcidCount": 2,
+  "molecularWeight": 275,
+  "categories": [
+    "immune",
+    "longevity"
+  ],
+  "primaryCategory": "immune",
+  "history": {
+    "discoveredYear": 1990,
+    "discoveredBy": "Vladimir Chavinson a Petrohradský ústav bioregulace a gerontologie",
+    "originalPurpose": {
+      "cs": "Vznikl v ruském programu takzvaných peptidových bioregulátorů. Jeho základní myšlenka zní, že jednotlivé orgány si vyměňují krátké peptidové signály a že dodáním správného krátkého peptidu lze podpořit činnost odpovídajícího orgánu.\n\nVilon měl v téhle soustavě zastupovat brzlík, tedy orgán řídící část imunitního systému. Používal se u starších lidí s cílem podpořit imunitu a zpomalit stárnutí.",
+      "en": "It arose in the Russian programme of so-called peptide bioregulators. Its basic idea is that individual organs exchange short peptide signals and that supplying the right short peptide can support the corresponding organ's function.\n\nWithin that system, vilon was meant to stand for the thymus, the organ governing part of the immune system. It was used in older people with the aim of supporting immunity and slowing ageing."
+    },
+    "milestones": [
+      {
+        "year": 1990,
+        "event": {
+          "cs": "Petrohradská skupina syntetizuje dipeptid jako zjednodušenou náhradu výtažku z brzlíku.",
+          "en": "The St Petersburg group synthesises the dipeptide as a simplified substitute for the thymus extract."
+        }
+      },
+      {
+        "year": 2000,
+        "event": {
+          "cs": "Publikovány práce popisující vliv na imunitní ukazatele u starších lidí. Všechny pocházejí z téhož pracoviště a většina vyšla v ruských časopisech.",
+          "en": "Papers describing effects on immune measures in older people are published. All come from the same institute and most appeared in Russian journals."
+        }
+      },
+      {
+        "year": 2003,
+        "event": {
+          "cs": "Objevují se práce o vazbě krátkých peptidů na DNA jako o vysvětlení mechanismu. Tenhle výklad zůstává předmětem sporu, protože ho nikdo mimo původní skupinu nezopakoval.",
+          "en": "Papers appear on short peptides binding DNA as an explanation of the mechanism. That account remains disputed, because nobody outside the original group has reproduced it."
+        }
+      },
+      {
+        "year": 2015,
+        "event": {
+          "cs": "Peptidy této rodiny se rozšiřují na západní šedý trh jako doplňky proti stárnutí, obvykle bez zmínky o tom, odkud data pocházejí.",
+          "en": "Peptides of this family spread to the Western grey market as anti-ageing supplements, usually with no mention of where the data come from."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "V Rusku se používá v rámci tamní praxe, jinde registrovaný není a v klinickém vývoji se nenachází.\n\nNa Západě se prodává jako prášek ve vialkách nebo v kapslích. Žádná západní firma o jeho vývoj neusiluje a žádná mezinárodní studie neprobíhá.",
+      "en": "In Russia it is used within local practice; elsewhere it is not registered and is not in clinical development.\n\nIn the West it is sold as powder in vials or in capsules. No Western company is pursuing its development and no international trial is under way."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeSource": "unknown",
+    "halfLifeNote": {
+      "cs": "Poločas u lidí změřen nebyl. U dipeptidu se dá čekat, že bude velmi krátký, protože krátké peptidy se v krvi rozkládají během minut a dvojice aminokyselin je pro peptidázy snadný cíl.\n\nTohle je zároveň hlavní námitka proti celé rodině bioregulátorů. Aby krátký peptid dělal to, co se mu připisuje, musel by se dostat do buňky a k jádru. Jak by se tam měl dostat dřív, než se rozloží, publikované práce neřeší.\n\nAutoři na to odpovídají tvrzením, že působí i ve stopových množstvích. Tvrzení to je, změřený mechanismus zatím ne.",
+      "en": "The half-life has not been measured in humans. For a dipeptide it can be expected to be very short, because short peptides degrade in the blood within minutes and a pair of amino acids is an easy target for peptidases.\n\nThis is also the main objection to the whole bioregulator family. For a short peptide to do what is attributed to it, it would have to reach the inside of a cell and its nucleus. How it would get there before degrading is not addressed in the published work.\n\nThe authors answer that it acts even in trace amounts. That is a claim; a measured mechanism it is not."
+    },
+    "oralBioavailability": {
+      "cs": "Prodává se i v kapslích a autoři perorální podávání obhajují tím, že se dipeptidy vstřebávají v nezměněné podobě přenašeči určenými pro krátké peptidy. To u dipeptidů skutečně existuje.\n\nCo se z toho ale nedá vyvodit, je že vstřebaný dipeptid dorazí kamkoli jinam než do buněk střevní stěny, kde se rozloží na aminokyseliny jako každý jiný.",
+      "en": "It is also sold in capsules, and the authors defend oral use by noting that dipeptides are absorbed unchanged by transporters meant for short peptides. That does genuinely exist for dipeptides.\n\nWhat cannot be inferred from it is that an absorbed dipeptide arrives anywhere other than the cells of the gut wall, where it is broken down into amino acids like any other."
+    },
+    "metabolism": {
+      "cs": "Rozkládá se peptidázami na lysin a kyselinu glutamovou, tedy na dvě běžné aminokyseliny, které tělo přijímá i z jídla.",
+      "en": "Broken down by peptidases into lysine and glutamic acid, two ordinary amino acids the body also gets from food."
+    }
+  },
+  "evidence": {
+    "grade": "C",
+    "summary": {
+      "cs": "Humánní práce existují a některé mají podobu řádné studie s kontrolní skupinou. Popisují u starších lidí zlepšení imunitních ukazatelů a v jedné dlouhodobé práci i nižší úmrtnost.\n\nJe tu ale jedna vlastnost, která u téhle rodiny peptidů rozhoduje o všem: veškerá data pocházejí od jedné výzkumné skupiny v Petrohradu a většina vyšla v ruských časopisech. Za třicet let je nikdo nezopakoval nezávisle.\n\nTo samo o sobě neznamená, že jsou špatná. Znamená to, že chybí věc, na které v medicíně stojí důvěra: nezávislé potvrzení někým, kdo na výsledku nemá zájem.\n\nA je tu druhá vrstva. Mechanismus, kterým by dipeptid měl působit, tedy vazba na DNA a vliv na čtení genů, nebyl mimo původní skupinu doložen. Ne že by byl vyvrácen, ale nikdo ho nepotvrdil.\n\nHodnocení C tady znamená: data jsou, ale spočívají na jedné noze.",
+      "en": "Human work exists and some of it takes the form of a proper controlled study. It describes improvements in immune measures in older people and, in one long-term paper, lower mortality.\n\nBut there is one feature that decides everything for this family of peptides: all the data come from a single research group in St Petersburg and most appeared in Russian journals. In thirty years nobody has reproduced them independently.\n\nThat alone does not make them wrong. It means the thing on which trust in medicine rests is missing: independent confirmation by someone with no stake in the result.\n\nAnd there is a second layer. The mechanism by which a dipeptide is supposed to act, binding DNA and influencing how genes are read, has not been documented outside the original group. Not refuted, but not confirmed either.\n\nA grade of C here means: there are data, but they stand on one leg."
+    },
+    "humanTrialCount": 6,
+    "largestHumanTrialN": 266,
+    "findings": [
+      {
+        "claim": {
+          "cs": "U starších lidí zlepšilo podávání ukazatele buněčné imunity, zejména počty některých typů bílých krvinek.",
+          "en": "In older people, administration improved measures of cellular immunity, particularly counts of certain white blood cell types."
+        },
+        "species": "human",
+        "studyType": "open_label",
+        "outcome": "positive",
+        "citation": "Práce Petrohradského ústavu bioregulace a gerontologie, ruské časopisy, 2000 až 2005."
+      },
+      {
+        "claim": {
+          "cs": "V dlouhodobém sledování starších osob byla ve skupině s opakovaným podáváním popsána nižší úmrtnost než v kontrolní skupině.",
+          "en": "In long-term follow-up of older people, lower mortality was described in the group receiving repeated courses than in the control group."
+        },
+        "species": "human",
+        "studyType": "observational",
+        "participantCount": 266,
+        "outcome": "positive",
+        "citation": "Dlouhodobé sledování Petrohradského ústavu, 2000 až 2010."
+      },
+      {
+        "claim": {
+          "cs": "U hlodavců bylo popsáno prodloužení průměrné délky života a nižší výskyt spontánních nádorů.",
+          "en": "In rodents, an extension of mean lifespan and a lower incidence of spontaneous tumours were described."
+        },
+        "species": "mouse",
+        "studyType": "animal",
+        "outcome": "positive",
+        "citation": "Anisimov a Chavinson, práce o vlivu krátkých peptidů na délku života hlodavců."
+      },
+      {
+        "claim": {
+          "cs": "Vazba krátkých peptidů na DNA byla popsána jako mechanismus účinku, ale mimo původní skupinu nebyla nezávisle potvrzena.",
+          "en": "Binding of short peptides to DNA was described as the mechanism of action but has not been independently confirmed outside the original group."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "mixed",
+        "citation": "Práce k vazbě peptidových bioregulátorů na DNA, tatáž skupina."
+      }
+    ],
+    "replicationStatus": "single_group_only"
+  },
+  "risk": {
+    "tier": "R3",
+    "reasons": [
+      {
+        "cs": "Bezpečnostní data pocházejí z téhož zdroje jako data o účinku, tedy od jedné skupiny. Nezávislé sledování nežádoucích účinků neexistuje.",
+        "en": "Safety data come from the same source as the efficacy data, i.e. one group. No independent monitoring of adverse effects exists."
+      },
+      {
+        "cs": "Látka má podle autorů působit na imunitní systém. Zásah do imunity je u člověka s autoimunitním onemocněním nebo po transplantaci riziko, které nikdo neposuzoval.",
+        "en": "According to its authors the substance acts on the immune system. Interfering with immunity is a risk in someone with an autoimmune disease or after a transplant, and nobody has assessed it."
+      },
+      {
+        "cs": "Prodává se jako prášek z neregulovaného zdroje. U dipeptidu, který se dá vyrobit levně, je otázka totožnosti obsahu vialky o něco menší než u složitých molekul, ale čistota a sterilita ověřené nejsou.",
+        "en": "It is sold as powder from an unregulated source. For a dipeptide that is cheap to make, the question of what is in the vial is somewhat smaller than with complex molecules, but purity and sterility are unverified."
+      },
+      {
+        "cs": "Chybí jakákoli data o dlouhodobém podávání mimo původní skupinu, přestože se látka nabízí jako prostředek k užívání po léta.",
+        "en": "Any data on long-term use outside the original group are missing, even though the substance is offered as something to take for years."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "V publikovaných pracích nejsou uváděny; nezávislé sledování ale neexistuje",
+        "en": "None reported in the published work; but no independent monitoring exists"
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Pokud látka opravdu působí na imunitní systém, může u autoimunitního onemocnění zhoršit to, co se léčba snaží utlumit. Studie u téhle skupiny lidí neproběhla.",
+        "en": "If the substance really acts on the immune system, in autoimmune disease it may worsen what treatment is trying to suppress. No study in that group of people has been done."
+      },
+      {
+        "cs": "Tvrzení o vlivu na čtení genů je z hlediska rizika dvojsečné. Buď je nepravdivé, a pak látka nedělá to, co se slibuje, nebo je pravdivé, a pak jde o zásah, jehož důsledky nikdo nesledoval.",
+        "en": "The claim about influencing how genes are read cuts both ways for risk. Either it is untrue, in which case the substance does not do what is promised, or it is true, in which case it is an intervention whose consequences nobody has monitored."
+      },
+      {
+        "cs": "U staršího člověka, který látku bere místo doporučené léčby, je riziko v tom, co se neděje, ne v tom, co látka způsobí.",
+        "en": "In an older person taking the substance instead of recommended treatment, the risk lies in what is not happening, not in what the substance does."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Podle autorů se dipeptid dostane do buňky, dojde k jádru a naváže se na určité místo na DNA, čímž ovlivní, které geny se čtou. Tomuhle výkladu se říká peptidová bioregulace.\n\nJe to elegantní představa a vysvětlovala by, proč by dvě aminokyseliny mohly mít účinek. Má ale dvě slabiny.\n\nPrvní je praktická: dipeptid se v krvi rozkládá během minut a molekuly jeho velikosti se běžně nedostávají do buněčného jádra. Publikované práce tenhle krok nepopisují.\n\nDruhá je zásadnější: mimo původní skupinu nikdo vazbu na DNA nedoložil. Za třicet let se o to nikdo nepokusil natolik, aby výsledek publikoval.\n\nExistuje i střízlivější výklad: lysin a kyselina glutamová jsou dvě běžné aminokyseliny a účinek pozorovaný u podvyživeného staršího člověka nemusí mít s bioregulací nic společného. Ani tenhle výklad nikdo neověřil.",
+    "en": "According to its authors, the dipeptide enters the cell, reaches the nucleus and binds a particular site on the DNA, influencing which genes are read. This account is called peptide bioregulation.\n\nIt is an elegant idea and would explain how two amino acids could have an effect. It has two weaknesses.\n\nThe first is practical: a dipeptide degrades in the blood within minutes, and molecules of its size do not ordinarily reach the cell nucleus. The published work does not describe that step.\n\nThe second is more fundamental: nobody outside the original group has documented the DNA binding. In thirty years nobody has attempted it enough to publish a result.\n\nA more sober reading also exists: lysine and glutamic acid are two ordinary amino acids, and an effect observed in an undernourished older person need have nothing to do with bioregulation. Nobody has verified that reading either."
+  },
+  "mechanismSimple": {
+    "cs": "Dvě aminokyseliny, které mají podle autorů dojít až k DNA a ovlivnit čtení genů. Nikdo mimo původní ruskou skupinu to za třicet let nepotvrdil.",
+    "en": "Two amino acids that, according to its authors, reach the DNA and influence how genes are read. In thirty years nobody outside the original Russian group has confirmed it."
+  },
+  "claimedUses": [
+    {
+      "cs": "Podpora imunity ve vyšším věku",
+      "en": "Supporting immunity in older age"
+    },
+    {
+      "cs": "Zpomalení stárnutí",
+      "en": "Slowing ageing"
+    },
+    {
+      "cs": "Podpora činnosti brzlíku",
+      "en": "Supporting thymus function"
+    },
+    {
+      "cs": "Snížení výskytu nádorových onemocnění",
+      "en": "Reducing the incidence of cancer"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Změny imunitních ukazatelů u starších lidí, popsané jednou skupinou",
+      "en": "Changes in immune measures in older people, described by one group"
+    },
+    {
+      "cs": "Prodloužení délky života u hlodavců, popsané toutéž skupinou",
+      "en": "Extension of lifespan in rodents, described by the same group"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Je to doložený prostředek proti stárnutí, existují dlouhodobé studie.",
+        "en": "It is a documented anti-ageing agent, long-term studies exist."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Dlouhodobé práce skutečně existují a jedna z nich popisuje u starších lidí nižší úmrtnost. To se nedá jen tak smést ze stolu.\n\nVšechny ale pocházejí od jedné skupiny, která tuhle látku vyvinula, a většina vyšla v ruských časopisech mimo dosah běžné mezinárodní kontroly. Nezávislé potvrzení není otázka formalit; je to jediná pojistka proti tomu, aby se výsledek vysvětlil něčím jiným než účinkem látky.\n\nU studií na stárnutí je ta pojistka o to důležitější, že se výsledek měří na skupině lidí, u kterých se souběžně mění mnoho jiných věcí: péče, pozornost, výživa, kontroly u lékaře.",
+        "en": "Long-term work does exist and one of those papers describes lower mortality in older people. That cannot simply be dismissed.\n\nBut all of it comes from one group, which developed the substance, and most appeared in Russian journals outside the reach of ordinary international scrutiny. Independent confirmation is not a formality; it is the only safeguard against the result being explained by something other than the substance.\n\nIn ageing studies that safeguard matters all the more, because the result is measured in a group of people for whom many other things change at the same time: care, attention, nutrition, medical check-ups."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Funguje i v kapslích, protože dipeptidy se vstřebávají celé.",
+        "en": "It works in capsules too, because dipeptides are absorbed whole."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Že se dipeptidy vstřebávají v nezměněné podobě, je pravda. Střevo má pro krátké peptidy zvláštní přenašeč a je to jeden z důvodů, proč se tahle rodina látek nabízí i k polykání.\n\nCo se z toho ale nedá vyvodit, je zbytek cesty. Dipeptid, který projde stěnou střeva, se v buňkách té stěny obvykle rozštěpí na aminokyseliny. Aby se dostal až do krve a odtud do cílové tkáně, musel by tomuhle rozkladu uniknout, a to publikované práce neukazují.\n\nTvrzení je tedy pravdivé v první polovině a nedoložené ve druhé.",
+        "en": "That dipeptides are absorbed unchanged is true. The gut has a special transporter for short peptides and that is one reason this family is also offered to swallow.\n\nWhat cannot be inferred from it is the rest of the journey. A dipeptide crossing the gut wall is usually split into amino acids inside the cells of that wall. To reach the blood and from there the target tissue, it would have to escape that breakdown, and the published work does not show this.\n\nThe claim is therefore true in its first half and undocumented in its second."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Je to jen dvě aminokyseliny, takže to nemůže nijak škodit.",
+        "en": "It is only two amino acids, so it cannot do any harm."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Argument o neškodnosti a argument o účinku si tady odporují a nemohou platit oba.\n\nPokud jde jen o dvě běžné aminokyseliny, které se rozloží jako z jídla, je látka pravděpodobně neškodná a zároveň není důvod čekat účinek. Pokud dělá to, co autoři popisují, tedy zasahuje do čtení genů, pak nejde o neškodnou věc a bezpečnost by bylo potřeba sledovat.\n\nMimo to platí prozaická poznámka: neškodnost se týká molekuly, ne obsahu vialky. Sterilita a čistota prášku z neregulovaného zdroje s aminokyselinovým složením nesouvisí.",
+        "en": "The harmlessness argument and the efficacy argument contradict each other here and cannot both hold.\n\nIf it is only two ordinary amino acids broken down as they would be from food, the substance is probably harmless and there is equally no reason to expect an effect. If it does what its authors describe, i.e. intervenes in how genes are read, then it is not a harmless thing and its safety would need monitoring.\n\nBesides, a prosaic note: harmlessness concerns the molecule, not the contents of the vial. The sterility and purity of powder from an unregulated source have nothing to do with its amino acid composition."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "human_trials",
+    "route": [
+      "intramuscular",
+      "subcutaneous",
+      "oral"
+    ],
+    "unit": "mcg",
+    "startingDose": "v ruských pracích 100 mcg do svalu denně",
+    "maintenanceDose": "v ruských pracích 100 až 200 mcg denně po dobu deseti dnů",
+    "maxReported": "200 mcg denně",
+    "titrationSchedule": "netitruje se, podává se v krátkých kúrách",
+    "frequency": "denně po dobu kúry, kúry se opakují jednou až dvakrát ročně",
+    "timing": {
+      "cs": "V publikovaných pracích ráno, denně po dobu kúry. Konkrétní denní doba se neodůvodňuje.",
+      "en": "In the published work in the morning, daily for the duration of the course. No rationale is given for the particular time of day."
+    },
+    "notes": {
+      "cs": "Uvedené dávky pocházejí z ruských prací, ne ze schváleného dávkování; v České republice ani v Evropské unii registrovaný přípravek s touto látkou neexistuje.\n\nDvě věci stojí za pozornost. Za prvé, dávky jsou velmi nízké, řádově stovky mikrogramů. Autoři to považují za doklad zvláštní účinnosti krátkých peptidů; jiné čtení zní, že v takovém množství je obtížné jakýkoli účinek odlišit od placeba, a právě proto by bylo nezávislé ověření tak potřebné.\n\nZa druhé, celý postup je postaven na krátkých kúrách s dlouhými přestávkami. To je u peptidových bioregulátorů společný rys a odůvodňuje se tím, že orgán potřebuje jen pobídku, ne trvalé zásobování.\n\nPříklad převodu: vialka 10 mg naředěná 2 ml bakteriostatické vody dá 5 mg/ml, tedy 5 000 mcg/ml. Jeden dílek inzulinové stříkačky U-100 je pak 50 mcg a dávka 100 mcg odpovídá dvěma dílkům. Dva dílky se odměřují nepřesně, takže větší objem ředění je tu rozumnější volba.",
+      "en": "The doses given come from Russian papers, not from approved labelling; no registered product with this substance exists in Czechia or the European Union.\n\nTwo things deserve attention. First, the doses are very low, on the order of hundreds of micrograms. The authors take this as evidence of the special potency of short peptides; another reading is that at such quantities any effect is hard to tell from placebo, which is exactly why independent verification would matter so much.\n\nSecond, the whole approach rests on short courses with long breaks. That is a common feature of the peptide bioregulators and is justified by saying the organ needs only a prompt, not continuous supply.\n\nA worked conversion: a 10 mg vial reconstituted with 2 ml of bacteriostatic water gives 5 mg/ml, i.e. 5,000 mcg/ml. One mark on a U-100 insulin syringe is then 50 mcg, and a 100 mcg dose is two marks. Two marks is imprecise to measure, so a larger reconstitution volume is the more sensible choice here."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "kúry deseti dnů, opakované jednou až dvakrát ročně",
+    "notes": {
+      "cs": "Krátká kúra s dlouhou přestávkou je u téhle rodiny látek pravidlo, ne výjimka. Odůvodnění zní, že peptid orgán pobídne a ten pak pracuje sám.\n\nJestli to tak funguje, se neví. Praktický důsledek je ale zajímavý: při takovém rozvrhu je téměř nemožné rozlišit účinek látky od přirozeného kolísání zdravotního stavu, které u staršího člověka probíhá i bez ní.",
+      "en": "A short course with a long break is the rule for this family, not the exception. The rationale is that the peptide prompts the organ and the organ then works on its own.\n\nWhether it works that way is unknown. The practical consequence is interesting, though: on such a schedule it is nearly impossible to tell the substance's effect from the natural fluctuation in health that an older person experiences without it."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      10,
+      20
+    ],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce, chráněný před světlem. Krátké peptidy jsou v suché podobě poměrně odolné.",
+      "en": "Powder refrigerated and protected from light. Short peptides are relatively robust in dry form."
+    },
+    "storageReconstituted": {
+      "cs": "Po naředění v chladničce. Publikovaná data o stabilitě naředěného roztoku neexistují.",
+      "en": "Refrigerated after reconstitution. No published stability data for the reconstituted solution exist."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Postup je stejný jako u ostatních peptidů: voda po stěně vialky, převalovat, netřepat.\n\nU téhle látky je ale namístě jedna poznámka navíc. Dávky jsou tak malé, že se při běžném ředění odměřují v jednotkách dílků. Naředit větším objemem tedy není zbytečná opatrnost, ale jediný způsob, jak dávku vůbec odměřit.",
+      "en": "The procedure is the same as for other peptides: water down the vial wall, roll, do not shake.\n\nOne extra note is warranted here, though. The doses are so small that with ordinary reconstitution they are measured in single syringe marks. Reconstituting with a larger volume is therefore not excess caution but the only way to measure the dose at all."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [
+      {
+        "cs": "Reakce v místě vpichu",
+        "en": "Injection site reactions"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Přechodná únava po podání",
+        "en": "Transient fatigue after administration"
+      },
+      {
+        "cs": "Bolest hlavy",
+        "en": "Headache"
+      }
+    ],
+    "serious": [
+      {
+        "cs": "V publikovaných pracích nejsou uváděny",
+        "en": "None reported in the published work"
+      }
+    ],
+    "frequencyDataSource": "anecdotal",
+    "onsetTiming": {
+      "cs": "Potíže v místě vpichu jsou okamžité. O jiných účincích publikované práce mlčí.",
+      "en": "Injection site problems are immediate. About other effects the published work is silent."
+    },
+    "reversibility": {
+      "cs": "Neznámá, protože se nic systematicky nesledovalo.",
+      "en": "Unknown, because nothing has been systematically monitored."
+    },
+    "note": {
+      "cs": "Prázdný seznam závažných účinků tady neznamená bezpečnou látku. Znamená, že hlásit nežádoucí účinky nemá kdo a kam. Publikované práce pocházejí od skupiny, která látku vyvinula, a nezávislý dohled neexistuje.",
+      "en": "An empty list of serious effects here does not mean a safe substance. It means there is nobody and nowhere to report adverse effects. The published work comes from the group that developed the substance, and no independent oversight exists."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Autoimunitní onemocnění v aktivní fázi",
+        "en": "Autoimmune disease in an active phase"
+      },
+      {
+        "cs": "Stav po transplantaci orgánu",
+        "en": "After an organ transplant"
+      },
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Probíhající nádorové onemocnění",
+        "en": "Active cancer"
+      },
+      {
+        "cs": "Léčba tlumící imunitu",
+        "en": "Immune-suppressing treatment"
+      },
+      {
+        "cs": "Nevyšetřené příznaky, u kterých by užívání odložilo návštěvu lékaře",
+        "en": "Uninvestigated symptoms where taking it would delay seeing a doctor"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Lidé s autoimunitním onemocněním",
+          "en": "People with an autoimmune disease"
+        },
+        "concern": {
+          "cs": "Látka má podle autorů podporovat imunitní funkce. U onemocnění, kde imunita napadá vlastní tkáň, je to směr, kterým se léčba nevydává. Studie u téhle skupiny neproběhla.",
+          "en": "According to its authors the substance supports immune function. In a disease where immunity attacks the body's own tissue, that is not the direction treatment takes. No study in this group has been done."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé po transplantaci",
+          "en": "People after a transplant"
+        },
+        "concern": {
+          "cs": "Celá léčba po transplantaci spočívá v tlumení imunity. Cokoli, co ji má podporovat, jde proti ní, a to i v případě, že účinek látky je nejistý.",
+          "en": "All treatment after a transplant consists in suppressing immunity. Anything meant to support it works against that, even if the substance's effect is uncertain."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Starší lidé užívající látku místo doporučené léčby",
+          "en": "Older people taking it instead of recommended treatment"
+        },
+        "concern": {
+          "cs": "Tohle je u téhle skupiny látek nejčastější skutečná škoda. Nevzniká z toho, co látka udělá, ale z odložené léčby a z nevyšetřených příznaků.",
+          "en": "This is the most common real harm with this class. It arises not from what the substance does but from delayed treatment and uninvestigated symptoms."
+        },
+        "severity": "caution"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Data nejsou žádná.",
+          "en": "There are no data at all."
+        },
+        "severity": "no_data"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Léky tlumící imunitu",
+        "description": {
+          "cs": "Pokud látka na imunitu skutečně působí, jde proti účelu takové léčby. Ověřeno to nebylo.",
+          "en": "If the substance really acts on immunity, it works against the purpose of such treatment. This has not been verified."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Vzplanutí autoimunitního onemocnění",
+        "en": "A flare of autoimmune disease"
+      },
+      {
+        "cs": "Horečka nebo zarudnutí v místě vpichu, možná infekce",
+        "en": "Fever or redness at the injection site, possible infection"
+      },
+      {
+        "cs": "Jakékoli příznaky, kvůli kterým by bylo namístě navštívit lékaře, a jejichž odkládání kvůli užívání látky je nejčastější skutečná škoda",
+        "en": "Any symptoms warranting a doctor's visit, whose postponement because of taking the substance is the most common real harm"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Krevní obraz, pokud si člověk od látky slibuje vliv na imunitu",
+        "en": "A blood count, if the person expects an effect on immunity"
+      },
+      {
+        "cs": "Běžné preventivní prohlídky, které užívání látky nenahrazuje",
+        "en": "Ordinary preventive check-ups, which taking the substance does not replace"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "thymalin",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Vilon vznikl právě jako syntetická náhrada thymalinu. Podávat obojí znamená dodat výtažek z brzlíku i dipeptid, který ho má zastoupit.\n\nAutoři obou látek pocházejí ze stejné školy a odůvodnění kombinace se opírá o představu, že se doplňují. Doloženo to není a při daném původu dat by to ani nebylo možné ověřit nezávisle.",
+        "en": "Vilon was created precisely as a synthetic substitute for thymalin. Giving both means supplying a thymus extract and the dipeptide meant to stand in for it.\n\nThe authors of both come from the same school and the rationale for combining them rests on the idea that they complement each other. It is not documented, and given the origin of the data it could not be independently verified either."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Dvojnásobné působení na imunitu bez jakéhokoli sledování",
+          "en": "Double action on immunity with no monitoring whatsoever"
+        },
+        {
+          "cs": "Při reakci nelze určit, která látka ji vyvolala",
+          "en": "If a reaction occurs, it cannot be attributed to either substance"
+        }
+      ]
+    },
+    {
+      "partnerId": "epitalon",
+      "relationship": "community_practice",
+      "rationale": {
+        "cs": "Obě látky pocházejí z téhož ruského programu a v komunitní praxi se podávají v jedné kúře, každá s jiným cílovým orgánem. Vilon má zastupovat brzlík, epitalon šišinku.\n\nJe to soudržné v rámci té teorie a nedoložené mimo ni. Studie kombinace neexistuje a obě látky sdílejí tutéž slabinu: veškerá data pocházejí z jednoho pracoviště.",
+        "en": "Both come from the same Russian programme and in community practice are given in one course, each with a different target organ. Vilon is meant to stand for the thymus, epitalon for the pineal gland.\n\nThat is coherent within the theory and undocumented outside it. No study of the combination exists, and both share the same weakness: all their data come from one institute."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Dvě látky bez nezávisle ověřených dat naráz",
+          "en": "Two substances without independently verified data at once"
+        },
+        {
+          "cs": "Vyšší počet vpichů a s ním riziko podráždění a infekce",
+          "en": "More injections and with them a risk of irritation and infection"
+        }
+      ]
+    },
+    {
+      "partnerId": "thymosin-alpha-1",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Obě látky míří na tutéž oblast, tedy na podporu imunitních funkcí přes působení odvozené od brzlíku. Rozdíl je v tom, co za nimi stojí: thymosin alfa 1 je v řadě zemí registrovaný lék s nezávisle publikovanými studiemi, vilon je dipeptid s daty od jedné skupiny.\n\nKombinovat je znamená přidávat k látce s doloženými daty látku bez nich a tím si zavírat možnost poznat, co vlastně působí.",
+        "en": "Both aim at the same area, supporting immune function through an action derived from the thymus. The difference is what stands behind them: thymosin alpha 1 is a registered medicine in several countries with independently published studies, vilon is a dipeptide with data from one group.\n\nCombining them means adding a substance without data to one that has them, and thereby losing any chance of knowing what is actually acting."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Nelze rozlišit, která látka za případný účinek nebo za nežádoucí reakci odpovídá",
+          "en": "It becomes impossible to tell which substance is responsible for any effect or adverse reaction"
+        },
+        {
+          "cs": "Zdvojené působení na imunitu u člověka, který si ji nenechává sledovat",
+          "en": "Doubled action on immunity in someone who is not having it monitored"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "research_chemical",
+    "detail": {
+      "cs": "V Rusku se používá v rámci tamní praxe. V Evropské unii ani ve Spojených státech registrovaný není a jako léčivý přípravek nikde na Západě schválen nebyl.",
+      "en": "In Russia it is used within local practice. It is not registered in the European Union or the United States and has been approved as a medicinal product nowhere in the West."
+    },
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaný žádný přípravek s touto látkou. Prodej k humánnímu použití je nelegální a nabídky to obcházejí označením „pouze pro výzkumné účely\" nebo prodejem v podobě doplňku stravy.\n\nU téhle rodiny látek je namístě jedna praktická poznámka. Ruské použití není totéž co evropská registrace: jiné úřady, jiné požadavky na doklady a v tomto případě data od jediné skupiny.",
+      "en": "No product with this substance is registered in Czechia or the European Union. Selling it for human use is illegal, and offerings dodge this with a \"research use only\" label or by selling it as a food supplement.\n\nOne practical note is warranted for this family. Russian use is not the same as European registration: different authorities, different evidentiary requirements, and in this case data from a single group."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 312,
+    "glyph": "immune"
+  },
+  "sources": [
+    {
+      "title": "Peptide bioregulators and ageing — review from the St Petersburg group",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Khavinson+peptide+bioregulators+aging",
+      "type": "review"
+    },
+    {
+      "title": "Vilon and immune measures in older subjects",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=vilon+peptide+immune+elderly",
+      "type": "pubmed"
+    },
+    {
+      "title": "Short peptides and lifespan in rodents",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Anisimov+peptide+lifespan+mice",
+      "type": "pubmed"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}
