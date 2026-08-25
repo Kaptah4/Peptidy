@@ -112,16 +112,6 @@
         "studyType": "review",
         "outcome": "mixed",
         "citation": "Přehledové práce k úloze senescentních buněk."
-      },
-      {
-        "claim": {
-          "cs": "Pro FOXO4-DRI u lidí nebyla publikována žádná studie účinnosti ani bezpečnosti.",
-          "en": "For FOXO4-DRI in humans, no efficacy or safety study has been published."
-        },
-        "species": "human",
-        "studyType": "review",
-        "outcome": "negative",
-        "citation": "Rešerše publikované literatury k FOXO4-DRI."
       }
     ],
     "replicationStatus": "single_group_only"
