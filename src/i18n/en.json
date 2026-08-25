@@ -748,5 +748,24 @@
       "title": "Contact and feedback",
       "body": "Found an error in the data, an inaccuracy in the text, or a substance missing from the catalogue? Feedback is welcome, especially with a source attached.\n\nA contact address will be added here."
     }
+  },
+  "compare": {
+    "title": "Comparison",
+    "intro": "Two or three substances side by side. What is compared is what can be compared: strength of evidence, risk, half-life, route and regulatory status.",
+    "slot": "Substance {{number}}",
+    "choose": "Choose a substance",
+    "awaitingInput": "Choose at least two substances.",
+    "axes": "Evidence and risk",
+    "category": "Category",
+    "type": "Type",
+    "halfLife": "Half-life",
+    "route": "Route",
+    "humanTrials": "Human studies",
+    "regulatory": "Regulatory status",
+    "presence": "On the market",
+    "demonstrated": "What is documented",
+    "nothing": "nothing",
+    "unknown": "not known",
+    "note": "There is deliberately no price row. Prices are indicative, concern an unregulated market and say nothing about quality or effect, so in a comparison they would only mislead."
   }
 }

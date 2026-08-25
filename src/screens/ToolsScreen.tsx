@@ -1,6 +1,7 @@
 import { useTranslation } from "react-i18next";
 import { useSearchParams } from "react-router";
 
+import { CompareTool } from "@/components/tools/CompareTool";
 import { LevelChartTool } from "@/components/tools/LevelChartTool";
 import { TierListTool } from "@/components/tools/TierListTool";
 import { ReconstitutionTool } from "@/components/tools/ReconstitutionTool";
@@ -15,6 +16,7 @@ const TOOLS = [
   { id: "redeni", labelKey: "tools.reconstitution.title" },
   { id: "hladina", labelKey: "tools.levels.title" },
   { id: "tier-list", labelKey: "tierList.title" },
+  { id: "porovnani", labelKey: "compare.title" },
 ] as const;
 
 type ToolId = (typeof TOOLS)[number]["id"];
@@ -63,6 +65,7 @@ export function ToolsScreen() {
       {active === "redeni" && <ReconstitutionTool />}
       {active === "hladina" && <LevelChartTool />}
       {active === "tier-list" && <TierListTool />}
+      {active === "porovnani" && <CompareTool />}
     </section>
   );
 }

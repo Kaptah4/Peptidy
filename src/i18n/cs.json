@@ -766,5 +766,24 @@
       "title": "Kontakt a zpětná vazba",
       "body": "Našli jste chybu v datech, nepřesnost v textu nebo látku, která v katalogu chybí? Zpětná vazba je vítaná, zvlášť když je s ní odkaz na zdroj.\n\nKontaktní adresa se sem doplní."
     }
+  },
+  "compare": {
+    "title": "Porovnání",
+    "intro": "Dvě nebo tři látky vedle sebe. Porovnávají se údaje, které se porovnat dají: síla důkazů, riziko, poločas, cesta podání a regulační status.",
+    "slot": "Látka {{number}}",
+    "choose": "Vyberte látku",
+    "awaitingInput": "Vyberte aspoň dvě látky.",
+    "axes": "Důkazy a riziko",
+    "category": "Kategorie",
+    "type": "Typ",
+    "halfLife": "Poločas",
+    "route": "Cesta podání",
+    "humanTrials": "Humánních studií",
+    "regulatory": "Regulační status",
+    "presence": "Na trhu",
+    "demonstrated": "Co je doloženo",
+    "nothing": "nic",
+    "unknown": "není známý",
+    "note": "Cenový řádek tu schválně není. Ceny jsou orientační, týkají se neregulovaného trhu a o kvalitě ani účinku nevypovídají, takže by v porovnání jen mátly."
   }
 }
