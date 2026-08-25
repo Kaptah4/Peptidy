@@ -1,0 +1,522 @@
+{
+  "id": "humanin",
+  "name": "Humanin",
+  "aliases": [
+    "HN",
+    "HNG",
+    "S14G-humanin",
+    "mitochondriální peptid humanin"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "natural_peptide",
+  "classNote": {
+    "cs": "Peptid o 24 aminokyselinách, zapsaný nikoli v jádře buňky, ale v mitochondriální DNA. Patří tedy do stejné rodiny jako MOTS-c: jsou to zprávy, které mitochondrie posílají zbytku buňky.\n\nNa šedém trhu se prodává také jako HNG, což je upravená verze s jednou záměnou aminokyseliny. V laboratorních pokusech je řádově účinnější než původní molekula, ale je to jiná látka.",
+    "en": "A 24-amino-acid peptide encoded not in the cell nucleus but in mitochondrial DNA. It belongs to the same family as MOTS-c: these are messages mitochondria send to the rest of the cell.\n\nOn the grey market it is also sold as HNG, a modified version with one amino acid substitution. In laboratory experiments it is orders of magnitude more potent than the original molecule, but it is a different substance."
+  },
+  "sequence": "MAPRGFSCLLLLTSEIDLPVKRRA",
+  "aminoAcidCount": 24,
+  "molecularWeight": 2687,
+  "categories": [
+    "mitochondrial",
+    "longevity"
+  ],
+  "primaryCategory": "mitochondrial",
+  "history": {
+    "discoveredYear": 2001,
+    "discoveredBy": "Yuichi Hashimoto",
+    "originalPurpose": {
+      "cs": "Nebyl vyroben, ale nalezen, a to při hledání odpovědi na jinou otázku. Japonští výzkumníci zkoumali mozek pacienta s Alzheimerovou chorobou a všimli si, že v jedné oblasti nervové buňky přežily, zatímco jinde odumřely.\n\nHledali tedy, co je chránilo. Odpovědí byl krátký peptid, který v pokusech na buňkách bránil odumírání neuronů vystavených amyloidu. Dostal jméno humanin.",
+      "en": "It was not made but found, and while looking for the answer to a different question. Japanese researchers were studying the brain of a patient with Alzheimer's disease and noticed that in one region nerve cells had survived while elsewhere they had died.\n\nSo they looked for what had protected them. The answer was a short peptide that, in cell experiments, prevented the death of neurons exposed to amyloid. It was named humanin."
+    },
+    "milestones": [
+      {
+        "year": 2001,
+        "event": {
+          "cs": "Humanin je popsán jako první peptid zapsaný v mitochondriální DNA, který má vlastní působení mimo mitochondrii. Do té doby se předpokládalo, že mitochondriální geny slouží jen k výrobě součástek dýchacího řetězce.",
+          "en": "Humanin is described as the first peptide encoded in mitochondrial DNA with an action of its own outside the mitochondrion. Until then mitochondrial genes were assumed to serve only for building parts of the respiratory chain."
+        }
+      },
+      {
+        "year": 2003,
+        "event": {
+          "cs": "Vzniká upravená verze HNG s jednou záměnou aminokyseliny. V buněčných pokusech je asi tisíckrát účinnější, což se stalo důvodem, proč se ve výzkumu používá častěji než původní molekula.",
+          "en": "The modified version HNG is created, with one amino acid substitution. In cell experiments it is about a thousand times more potent, which is why it is used in research more often than the original molecule."
+        }
+      },
+      {
+        "year": 2009,
+        "event": {
+          "cs": "U hlodavců se ukazuje vliv na citlivost k inzulinu a na přežití buněk při různých zátěžích. Tím se zájem rozšiřuje z Alzheimerovy choroby na metabolismus a stárnutí.",
+          "en": "Effects on insulin sensitivity and on cell survival under various stresses are shown in rodents. Interest thus widens from Alzheimer's disease to metabolism and ageing."
+        }
+      },
+      {
+        "year": 2016,
+        "event": {
+          "cs": "Publikováno pozorování, že hladina humaninu v krvi u lidí klesá s věkem a že děti stoletých rodičů ji mají vyšší než jejich vrstevníci. Odtud pochází spojení s dlouhověkostí.",
+          "en": "An observation is published that blood humanin levels in humans decline with age and that children of centenarian parents have higher levels than their peers. This is the origin of the link with longevity."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Nikdy nebyl v klinickém vývoji jako lék. Výzkum probíhá dál na akademické půdě a týká se buněk, zvířat a měření hladin u lidí.\n\nNa šedém trhu se prodává jako peptid pro dlouhověkost a ochranu nervové tkáně, obvykle spolu s MOTS-c. Prodejní argumenty se opírají o skutečné práce, jenže z těch prací nevyplývá nic o tom, co se stane, když se látka někomu píchne.",
+      "en": "It has never been in clinical development as a drug. Research continues in academia and concerns cells, animals and measurements of levels in humans.\n\nOn the grey market it is sold as a peptide for longevity and nerve tissue protection, usually alongside MOTS-c. The sales arguments rest on real work, but that work says nothing about what happens when the substance is injected into someone."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeRange": "krátký, v řádu desítek minut",
+    "halfLifeSource": "estimated",
+    "halfLifeNote": {
+      "cs": "Humánní farmakokinetická studie neexistuje. Odhad vychází z velikosti molekuly a z prací na zvířatech.\n\nU téhle látky je ale otázka poločasu podružnější než jinde a stojí za to říct proč. Humanin vzniká uvnitř buňky a část jeho popisovaného působení se odehrává tam: brání spuštění programu buněčné smrti zevnitř. Peptid podaný do podkoží musí nejdřív do krve, pak k cílové tkáni a nakonec dovnitř buňky.\n\nKterý z těch kroků nastane a v jaké míře, u člověka nikdo neměřil. Je to stejná mezera jako u MOTS-c.",
+      "en": "No human pharmacokinetic study exists. The estimate comes from the size of the molecule and from animal work.\n\nBut here the question of half-life matters less than elsewhere, and it is worth saying why. Humanin is produced inside the cell and part of its described action happens there: it blocks the cell death programme from within. A peptide injected under the skin must first reach the blood, then the target tissue, and finally get inside the cell.\n\nWhich of those steps happens, and to what degree, nobody has measured in humans. It is the same gap as with MOTS-c."
+    },
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje. Peptid se v trávicím traktu rozloží.",
+      "en": "It does not work by mouth. The peptide is broken down in the digestive tract."
+    },
+    "metabolism": {
+      "cs": "Rozkládá se peptidázami na aminokyseliny. Část humaninu v krvi je navázaná na vazebné bílkoviny, což jeho osud v těle dále mění.",
+      "en": "It is broken down by peptidases into amino acids. Part of the humanin in blood is bound to carrier proteins, which further changes its fate in the body."
+    }
+  },
+  "evidence": {
+    "grade": "C",
+    "summary": {
+      "cs": "Humánní data existují, ale jsou to měření hladin, ne studie podávání. Rozdíl mezi tím je u téhle látky celý příběh.\n\nCo doloženo je: hladina humaninu v krvi klesá s věkem. Děti stoletých rodičů ji mají vyšší. U zvířat podávání zlepšovalo citlivost k inzulinu a chránilo buňky při různých zátěžích. V buněčných kulturách brání odumírání neuronů vystavených amyloidu, což byl původní nález.\n\nCo doloženo není: cokoli o podávání humaninu člověku. Neexistuje jediná klinická studie. Neví se tedy ani dávka, ani jestli se podaný peptid dostane tam, kde má působit, ani co dělá při dlouhodobém užívání.\n\nA je tu ještě jedna mezera, kterou stojí za to pojmenovat. Z toho, že vysoká hladina provází dlouhověkost, neplyne, že ji způsobuje. Rozlišit obojí by šlo jedině pokusem: doplnit látku a sledovat, co se stane. Přesně to u lidí chybí.",
+      "en": "Human data exist, but they are measurements of levels, not studies of administration. The difference between the two is the whole story of this substance.\n\nWhat is documented: blood humanin levels decline with age. Children of centenarian parents have higher levels. In animals, administration improved insulin sensitivity and protected cells under various stresses. In cell cultures it prevents the death of neurons exposed to amyloid, which was the original finding.\n\nWhat is not documented: anything about giving humanin to a person. Not a single clinical trial exists. So neither the dose, nor whether the injected peptide reaches where it should act, nor what long-term use does is known.\n\nAnd there is one more gap worth naming. That a high level accompanies longevity does not mean it causes it. Only an experiment could tell the two apart: supply the substance and see what happens. That is exactly what is missing in humans."
+    },
+    "humanTrialCount": 2,
+    "findings": [
+      {
+        "claim": {
+          "cs": "Hladina humaninu v krvi u lidí klesá s věkem.",
+          "en": "Blood humanin levels in humans decline with age."
+        },
+        "species": "human",
+        "studyType": "observational",
+        "outcome": "positive",
+        "citation": "Pozorovací práce o hladinách mitochondriálních peptidů v závislosti na věku."
+      },
+      {
+        "claim": {
+          "cs": "Děti stoletých rodičů mají hladinu humaninu vyšší než jejich vrstevníci.",
+          "en": "Children of centenarian parents have higher humanin levels than their peers."
+        },
+        "species": "human",
+        "studyType": "observational",
+        "outcome": "positive",
+        "citation": "Studie potomků stoletých osob, hladiny humaninu v plazmě."
+      },
+      {
+        "claim": {
+          "cs": "U hlodavců zlepšovalo podávání citlivost k inzulinu.",
+          "en": "In rodents, administration improved insulin sensitivity."
+        },
+        "species": "rat",
+        "studyType": "animal",
+        "outcome": "positive",
+        "citation": "Práce o vlivu humaninu na glukózový metabolismus u hlodavců."
+      },
+      {
+        "claim": {
+          "cs": "V buněčných kulturách brání humanin odumírání nervových buněk vystavených amyloidu.",
+          "en": "In cell cultures humanin prevents the death of nerve cells exposed to amyloid."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "positive",
+        "citation": "Původní práce popisující humanin, 2001."
+      }
+    ],
+    "replicationStatus": "independently_replicated"
+  },
+  "risk": {
+    "tier": "R3",
+    "reasons": [
+      {
+        "cs": "Neexistují žádná humánní bezpečnostní data. Nikdo nikdy nepublikoval studii, ve které by se humanin člověku podával.",
+        "en": "No human safety data exist. Nobody has ever published a study in which humanin was given to a person."
+      },
+      {
+        "cs": "Látka je tělu vlastní a vzniká v mitochondriích, což samo o sobě o bezpečnosti podávání nevypovídá. Rozhoduje dávka, doba a místo.",
+        "en": "The substance is endogenous and made in mitochondria, which in itself says nothing about the safety of administration. Dose, duration and location decide."
+      },
+      {
+        "cs": "Popisované působení zahrnuje bránění buněčné smrti. To je žádoucí u nervové buňky pod zátěží a nežádoucí u buňky, která má být odklizena.",
+        "en": "The described action includes blocking cell death. That is desirable in a nerve cell under stress and undesirable in a cell that should be cleared away."
+      },
+      {
+        "cs": "Prášek ze šedého trhu nemá zaručený obsah a u peptidu bez okamžitého účinku se rozdíl nedá poznat.",
+        "en": "Grey-market powder has no guaranteed content, and for a peptide with no immediate effect the difference cannot be noticed."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Nejsou publikovány, protože se látka u lidí nikdy systematicky nepodávala.",
+        "en": "None published, because the substance has never been systematically given to humans."
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Bránit odumírání buněk je dvousečné. Tělo tímhle mechanismem odklízí buňky s poškozenou DNA, tedy i ty, ze kterých by mohl vzniknout nádor.",
+        "en": "Blocking cell death cuts both ways. It is the mechanism by which the body clears cells with damaged DNA, including those a tumour might arise from."
+      },
+      {
+        "cs": "Humanin působí přes receptor sdílený se zánětlivými signálními dráhami. Co znamená jeho dlouhodobé dráždění, se u člověka nesledovalo.",
+        "en": "Humanin acts through a receptor shared with inflammatory signalling pathways. What long-term stimulation means has not been followed in humans."
+      },
+      {
+        "cs": "Zásahy do citlivosti k inzulinu mohou být u zdravého člověka nechtěné, zvlášť pokud se kombinují s dalšími látkami působícími na metabolismus.",
+        "en": "Interfering with insulin sensitivity can be unwanted in a healthy person, especially when combined with other substances acting on metabolism."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Mitochondrie mají vlastní malou DNA. Dlouho se předpokládalo, že v ní jsou zapsané jen součástky dýchacího řetězce, tedy nářadí na výrobu energie. Humanin ukázal, že to není celá pravda: mitochondrie posílají zbytku buňky i zprávy.\n\nZákladní popisované působení je bránění buněčné smrti. Když je buňka pod zátěží, spustí se program, na jehož konci se buňka rozloží. Humanin do tohohle programu zasahuje a zastaví ho. Právě proto se našel v mozku, kde některé neurony přežily.\n\nDruhá část působení jde přes receptor na povrchu buňky, který humanin sdílí se signály imunitního systému. Odtud pramení popisované tlumení zánětu.\n\nA třetí popsaná vazba je na bílkovinu, která přenáší IGF-1. Tím humanin zasahuje do růstové osy, což je pravděpodobně důvod, proč se objevuje v úvahách o dlouhověkosti: méně signálu z téhle osy se u zvířat pojí s delším životem.",
+    "en": "Mitochondria have their own small DNA. For a long time it was assumed to encode only parts of the respiratory chain, the tools for making energy. Humanin showed that is not the whole truth: mitochondria also send messages to the rest of the cell.\n\nThe basic described action is blocking cell death. When a cell is under stress, a programme starts that ends with the cell being dismantled. Humanin interferes with that programme and stops it. That is exactly why it was found in a brain where some neurons had survived.\n\nThe second part of the action goes through a surface receptor that humanin shares with immune system signals. From this comes the described dampening of inflammation.\n\nAnd the third described interaction is with a protein that carries IGF-1. Through it humanin reaches into the growth axis, which is probably why it appears in reasoning about longevity: less signalling through that axis is associated with longer life in animals."
+  },
+  "mechanismSimple": {
+    "cs": "Je to zpráva, kterou mitochondrie posílají buňce, aby se nerozkládala, když je pod zátěží. U lidí jeho hladina s věkem klesá a stoletým lidem a jejich dětem zůstává vyšší. Že by ho pomohlo dodat zvenčí, nikdo u člověka nezkoušel.",
+    "en": "It is a message mitochondria send the cell telling it not to dismantle itself when under stress. In humans its level falls with age and stays higher in centenarians and their children. Whether supplying it from outside helps has never been tested in a person."
+  },
+  "claimedUses": [
+    {
+      "cs": "Zpomalení stárnutí",
+      "en": "Slowed ageing"
+    },
+    {
+      "cs": "Ochrana nervové tkáně a paměti",
+      "en": "Protection of nerve tissue and memory"
+    },
+    {
+      "cs": "Lepší citlivost k inzulinu",
+      "en": "Better insulin sensitivity"
+    },
+    {
+      "cs": "Podpora funkce mitochondrií",
+      "en": "Support for mitochondrial function"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "V buněčných kulturách ochrana neuronů před amyloidem",
+      "en": "Protection of neurons from amyloid in cell cultures"
+    },
+    {
+      "cs": "U hlodavců zlepšení citlivosti k inzulinu",
+      "en": "Improved insulin sensitivity in rodents"
+    },
+    {
+      "cs": "U lidí souvislost mezi vyšší hladinou a dlouhověkostí v rodině",
+      "en": "In humans, an association between higher levels and longevity in the family"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Století lidé ho mají víc, takže jeho doplňování prodlouží život.",
+        "en": "Centenarians have more of it, so supplementing it will extend life."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Pozorování je pravdivé a je zajímavé. Vysoká hladina humaninu skutečně provází dlouhověkost v rodině.\n\nZ toho ale neplyne, že ji způsobuje. Stejně dobře může být vysoká hladina průvodním jevem něčeho jiného, třeba lépe fungujících mitochondrií, které dlouhověkost způsobují samy.\n\nRozlišit obojí jde jedině pokusem: doplnit látku a sledovat, co se stane. U humaninu takový pokus u lidí neproběhl ani jednou. Je to táž mezera jako u MOTS-c a je to nejdůležitější věc, kterou o téhle látce zatím víme.",
+        "en": "The observation is true and interesting. High humanin levels genuinely accompany longevity in a family.\n\nBut it does not follow that they cause it. The high level may just as well accompany something else, such as better functioning mitochondria that cause the longevity themselves.\n\nOnly an experiment can tell the two apart: supply the substance and see what happens. For humanin no such experiment has ever been run in humans. It is the same gap as with MOTS-c, and it is the most important thing we know about this substance so far."
+      }
+    },
+    {
+      "claim": {
+        "cs": "HNG je jen silnější humanin, takže se dá dávkovat stejně.",
+        "en": "HNG is just a stronger humanin, so it can be dosed the same way."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "HNG je humanin s jednou záměnou aminokyseliny a v buněčných pokusech je asi tisíckrát účinnější. To je změřené a je to důvod, proč se ve výzkumu používá.\n\nTa účinnost ale byla změřená v nádobě s buňkami, ne v člověku. Násobek z buněčné kultury se na dávku pro člověka přepočítat nedá, protože mezi tím stojí vstřebání, rozklad, průnik do tkáně i vstup do buňky.\n\nA platí tu obecnější pravidlo z tohohle katalogu: jakmile se molekula upraví, přestávají pro ni platit data měřená u té původní. HNG je jiná látka, u které je humánních dat ještě míň než u humaninu, tedy žádná.",
+        "en": "HNG is humanin with one amino acid substitution and is about a thousand times more potent in cell experiments. That is measured and it is why research uses it.\n\nBut that potency was measured in a dish of cells, not in a person. A multiple from cell culture cannot be converted into a human dose, because absorption, breakdown, tissue penetration and entry into the cell all stand in between.\n\nAnd a more general rule from this catalogue applies: once a molecule is modified, data measured on the original stop applying to it. HNG is a different substance with even less human data than humanin, which is to say none."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Chrání nervové buňky, takže pomůže při Alzheimerově chorobě.",
+        "en": "It protects nerve cells, so it will help in Alzheimer's disease."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Původní nález je skutečný: v nádobě s buňkami humanin brání odumírání neuronů vystavených amyloidu. Odtud celý příběh téhle látky začal.\n\nCesta od buněčné kultury k léku na Alzheimerovu chorobu je ale dlouhá a je poseta neúspěchy. Řada látek, které v nádobě fungovaly, u pacientů nic nezměnila.\n\nU humaninu navíc chybí i mezikrok. Neexistuje studie, která by ukázala, že se podaný peptid vůbec dostane do mozku v množství, které by mělo význam.",
+        "en": "The original finding is real: in a dish of cells humanin prevents the death of neurons exposed to amyloid. That is where this substance's whole story began.\n\nBut the road from a cell culture to an Alzheimer's drug is long and littered with failures. Many substances that worked in a dish changed nothing in patients.\n\nWith humanin an intermediate step is missing too. No study has shown that the injected peptide even reaches the brain in a meaningful amount."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "community_practice",
+    "route": [
+      "subcutaneous"
+    ],
+    "unit": "mg",
+    "startingDose": "komunitní praxe uvádí kolem 1 mg denně",
+    "maintenanceDose": "1 až 5 mg denně",
+    "maxReported": "kolem 10 mg denně",
+    "frequency": "jednou denně",
+    "timing": {
+      "cs": "Denní doba nemá doložený význam. Zvyklost podávat ráno vychází z úvahy o souvislosti s energetickým metabolismem, ne z měření.",
+      "en": "The time of day has no documented significance. The habit of dosing in the morning comes from reasoning about energy metabolism, not from measurement."
+    },
+    "notes": {
+      "cs": "Uvedená čísla pocházejí z komunitní praxe a nemají oporu v žádné studii. U humaninu neexistuje ani přepočet ze zvířat, protože ve zvířecích pracích se často používal analog HNG a jiná cesta podání.\n\nJak se to dělá v praxi: vialka 10 mg naředěná 2 ml bakteriostatické vody dá 5 mg/ml, tedy 1 mg na dva dílky inzulinové stříkačky U-100.\n\nA jedna poznámka je tady důležitější než dávka. U téhle látky není podle čeho posoudit, jestli se něco děje. Nemá okamžitý účinek, nemá měřitelný ukazatel dostupný v běžné laboratoři a hladina v krvi se běžně nevyšetřuje. Zbývá subjektivní dojem, což je u látky s touhle pověstí ten nejméně spolehlivý zdroj.",
+      "en": "The figures above come from community practice and have no basis in any study. For humanin there is not even a conversion from animals, because animal work often used the HNG analog and a different route.\n\nHow it is done in practice: a 10 mg vial reconstituted with 2 ml of bacteriostatic water gives 5 mg/ml, so 1 mg is two units on a U-100 insulin syringe.\n\nAnd one note matters more here than the dose. With this substance there is nothing by which to judge whether anything is happening. It has no immediate effect, no measurable marker available in an ordinary laboratory, and blood levels are not routinely tested. What remains is subjective impression, the least reliable source for a substance with this reputation."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "komunitní praxe uvádí čtyři až dvanáct týdnů",
+    "washout": "neurčeno",
+    "notes": {
+      "cs": "Pauzy nemají u téhle látky žádné doložené odůvodnění. Není popsaný receptor, který by se otupil, ani hormonální osa, kterou by šlo utlumit.\n\nCo se dá říct: humanin je tělu vlastní peptid, jehož hladina kolísá podle zátěže a věku. Jak se tělo zachová, když se dodává zvenčí delší dobu, se nesledovalo ani u zvířat, ani u lidí.",
+      "en": "Breaks have no documented rationale here. No receptor that might be blunted has been described, nor a hormonal axis that could be suppressed.\n\nWhat can be said: humanin is an endogenous peptide whose level fluctuates with stress and age. How the body responds when it is supplied from outside for a longer period has not been followed in animals or humans."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      5,
+      10
+    ],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce nebo v mrazáku, chráněný před světlem.",
+      "en": "Powder refrigerated or frozen, protected from light."
+    },
+    "storageReconstituted": {
+      "cs": "Po naředění v chladničce, netřepat. Data o stabilitě naředěného roztoku publikována nejsou, proto zde není uveden počet dnů.",
+      "en": "Refrigerated after reconstitution, do not shake. No stability data for the reconstituted solution are published, so no number of days is given here."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Ředí se jako ostatní peptidy. Voda se nechá stékat po stěně vialky a vialka se převaluje mezi prsty, netřepe.\n\nU humaninu stojí za pozornost jedna vlastnost: molekula obsahuje cystein, tedy aminokyselinu se sirnou skupinou, která se v roztoku snadno oxiduje. Peptidy s touhle vlastností bývají v roztoku méně stálé, což je další důvod ředit menší objemy a spotřebovat je dřív.\n\nA u nabídek je namístě opatrnost, protože se pod jedním názvem prodává humanin i HNG. Jsou to dvě různé molekuly a označení bývá nepřesné.",
+      "en": "It is reconstituted like other peptides. The water is let run down the vial wall and the vial is rolled between the fingers, not shaken.\n\nOne property of humanin deserves attention: the molecule contains cysteine, an amino acid with a sulphur group that oxidises easily in solution. Peptides with this property tend to be less stable once dissolved, another reason to reconstitute smaller volumes and use them sooner.\n\nAnd caution is warranted with listings, because humanin and HNG are sold under one name. They are two different molecules and the labelling is often imprecise."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [
+      {
+        "cs": "Reakce v místě vpichu",
+        "en": "Injection site reaction"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Přechodná únava",
+        "en": "Transient fatigue"
+      },
+      {
+        "cs": "Bolest hlavy",
+        "en": "Headache"
+      }
+    ],
+    "serious": [],
+    "frequencyDataSource": "anecdotal",
+    "onsetTiming": {
+      "cs": "Popisované potíže se objevují krátce po podání a jsou mírné. Cokoli, co má látka podle tvrzení dělat, by se projevovalo pomalu a nenápadně.",
+      "en": "The reported complaints appear shortly after dosing and are mild. Anything the substance is claimed to do would show up slowly and inconspicuously."
+    },
+    "reversibility": {
+      "cs": "Popsané potíže po vysazení odezní. O čemkoli, co by se odehrávalo pomalu, data nejsou.",
+      "en": "The reported complaints resolve after stopping. About anything that would unfold slowly there are no data."
+    },
+    "note": {
+      "cs": "Pro humanin u lidí neexistuje žádný zdroj frekvencí nežádoucích účinků: žádné klinické studie, žádná hlášení, žádný registr.\n\nRoztřídění výše proto vychází z anekdotických zpráv uživatelů a týká se toho, co se dá zaznamenat hned po injekci.\n\nA právě v tom je u téhle látky problém. Zásahy do rozhodování buňky o tom, jestli má přežít, se neprojeví jako reakce po injekci. Projevily by se pomalu a nenápadně, tedy způsobem, který by bez cíleného sledování nikdo nespojil s příčinou.",
+      "en": "For humanin in humans there is no source of adverse effect frequencies: no clinical trials, no reporting, no registry.\n\nThe grouping above therefore comes from anecdotal user reports and concerns what can be noticed right after an injection.\n\nAnd that is the problem with this substance. Interference with a cell's decision about whether to survive would not show up as a reaction after an injection. It would appear slowly and inconspicuously, in a way nobody would connect to the cause without deliberate follow-up."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Aktivní nádorové onemocnění",
+        "en": "Active malignancy"
+      },
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Dětský a dospívající věk",
+        "en": "Childhood and adolescence"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Nádor v anamnéze",
+        "en": "History of cancer"
+      },
+      {
+        "cs": "Autoimunitní onemocnění",
+        "en": "Autoimmune disease"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Onkologická anamnéza",
+          "en": "History of cancer"
+        },
+        "concern": {
+          "cs": "Popisované působení zahrnuje bránění buněčné smrti. To je přesně mechanismus, kterým tělo odklízí buňky s poškozenou DNA.",
+          "en": "The described action includes blocking cell death. That is exactly the mechanism by which the body clears cells with damaged DNA."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Žádná data. Zásah do rozhodování buněk o přežití v době, kdy se vyvíjí plod, není namístě.",
+          "en": "No data. Interfering with cells' survival decisions while a fetus is developing is not appropriate."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Nedospělí",
+          "en": "Minors"
+        },
+        "concern": {
+          "cs": "Žádná data. U rostoucího organismu se navíc buněčná smrt podílí na normálním vývoji tkání.",
+          "en": "No data. In a growing organism cell death also takes part in normal tissue development."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Protinádorová léčba",
+        "description": {
+          "cs": "Řada protinádorových léků působí právě tím, že spustí v nádorové buňce program smrti. Látka bránící tomuhle programu jde proti smyslu léčby.",
+          "en": "Many anticancer drugs work precisely by triggering the death programme in a tumour cell. A substance blocking that programme works against the treatment."
+        },
+        "severity": "high",
+        "evidenceBasis": "theoretical"
+      },
+      {
+        "with": "Léky na cukrovku",
+        "description": {
+          "cs": "U zvířat humanin zlepšoval citlivost k inzulinu. Jestli se to u člověka projeví a sčítá s léčbou, nikdo neměřil.",
+          "en": "In animals humanin improved insulin sensitivity. Whether this occurs in humans and adds to treatment nobody has measured."
+        },
+        "severity": "low",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Nový nebo zvětšující se útvar kdekoli na těle",
+        "en": "A new or growing lump anywhere on the body"
+      },
+      {
+        "cs": "Nevysvětlený úbytek hmotnosti",
+        "en": "Unexplained weight loss"
+      },
+      {
+        "cs": "Vyrážka nebo otok obličeje po podání",
+        "en": "Rash or facial swelling after dosing"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Běžná preventivní vyšetření podle věku, protože u látky bránící buněčné smrti je to jediná smysluplná kontrola",
+        "en": "Routine age-appropriate screening, since for a substance blocking cell death that is the only meaningful check"
+      },
+      {
+        "cs": "Glykemie nalačno, pokud se látka kombinuje s dalšími metabolickými peptidy",
+        "en": "Fasting glucose if the substance is combined with other metabolic peptides"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "mots-c",
+      "relationship": "community_practice",
+      "rationale": {
+        "cs": "Nejrozšířenější dvojice v oblasti mitochondriálních peptidů. Odůvodnění zní, že jde o dvě různé zprávy z téže mitochondrie a že se tedy doplňují.\n\nMechanismy si skutečně neodporují: MOTS-c působí přes energetický spínač AMPK, humanin přes bránění buněčné smrti a přes zánětlivý receptor.\n\nDoložené na tom ale není nic. Ani jedna z látek nemá studii podávání u člověka a kombinace nebyla zkoumána vůbec. Spojit dvě látky, u kterých se doufá, že fungují, nezvyšuje pravděpodobnost, že fungují: jen znásobí nejistotu i náklady.",
+        "en": "The most widespread pairing in the mitochondrial peptide space. The rationale is that these are two different messages from the same mitochondrion and therefore complement each other.\n\nThe mechanisms genuinely do not conflict: MOTS-c acts through the AMPK energy switch, humanin through blocking cell death and through an inflammatory receptor.\n\nBut nothing about it is documented. Neither substance has an administration study in humans and the combination has not been examined at all. Combining two substances one hopes work does not raise the probability that they work: it only multiplies the uncertainty and the cost."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Nelze rozlišit, co dělá která látka",
+          "en": "It becomes impossible to tell which substance does what"
+        },
+        {
+          "cs": "Dvojnásobná nejistota v obsahu obou vialek",
+          "en": "Doubled uncertainty about the content of both vials"
+        },
+        {
+          "cs": "Sečtený zásah do metabolismu bez měřitelného ukazatele",
+          "en": "A summed interference with metabolism with no measurable marker"
+        }
+      ]
+    },
+    {
+      "partnerId": "ss-31",
+      "relationship": "theoretical_synergy",
+      "rationale": {
+        "cs": "Obě látky míří na mitochondrie, ale zasahují jinam. SS-31 se váže na kardiolipin ve vnitřní membráně a pomáhá dýchacímu řetězci pracovat, jak má. Humanin je zpráva ven z mitochondrie, která má buňce říct, aby vydržela.\n\nÚvaha o doplnění je hodnověrná, ale zůstává úvahou.\n\nStojí za zmínku rozdíl v kvalitě dat. SS-31 prošel randomizovanými studiemi na stovkách pacientů, i když hlavní cíl nesplnil. Humanin nemá studii žádnou. Kombinovat je znamená přidat k látce s daty látku bez nich.",
+        "en": "Both target mitochondria but act in different places. SS-31 binds cardiolipin in the inner membrane and helps the respiratory chain work as it should. Humanin is a message out of the mitochondrion telling the cell to hold on.\n\nThe complementarity argument is plausible but remains an argument.\n\nThe difference in data quality is worth noting. SS-31 went through randomised trials in hundreds of patients, even though it missed its primary endpoint. Humanin has no trial at all. Combining them means adding a substance without data to one that has some."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Sečtený zásah do mitochondriálních dějů bez možnosti to změřit",
+          "en": "A summed interference with mitochondrial processes with no way to measure it"
+        },
+        {
+          "cs": "Vysoké náklady u dvojice, kde ani jedna látka nemá doložený přínos u zdravého člověka",
+          "en": "High cost for a pair where neither substance has a documented benefit in a healthy person"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "research_chemical",
+    "detail": {
+      "cs": "Není registrovaným léčivem nikde na světě a nikdy nebyl v klinickém vývoji. Prodává se jako takzvaná výzkumná chemikálie, tedy s označením, které znamená, že za obsah nikdo neručí.\n\nVýzkum probíhá dál na akademické půdě, ale netýká se podávání lidem.",
+      "en": "It is not a registered medicine anywhere in the world and has never been in clinical development. It is sold as a so-called research chemical, a label meaning nobody vouches for the content.\n\nResearch continues in academia, but it does not concern giving it to people."
+    },
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaný přípravek s touhle látkou a prodej k humánnímu použití je nezákonný.\n\nNabídky se pohybují v šedé zóně takzvaných výzkumných chemikálií. Pod jedním názvem se přitom prodává humanin i jeho upravená verze HNG.",
+      "en": "There is no registered product with this substance in Czechia or the European Union and sale for human use is unlawful.\n\nOfferings sit in the grey zone of so-called research chemicals. Humanin and its modified version HNG are sold under one name."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 130,
+    "glyph": "mitochondrial"
+  },
+  "sources": [
+    {
+      "title": "A rescue factor abolishing neuronal cell death by a wide spectrum of familial Alzheimer's disease genes and Abeta",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=humanin+rescue+factor+neuronal+cell+death+2001",
+      "type": "pubmed"
+    },
+    {
+      "title": "Naturally occurring mitochondrial-derived peptides are age-dependent regulators of apoptosis, insulin sensitivity and inflammation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=humanin+age+dependent+insulin+sensitivity+mitochondrial+derived+peptide",
+      "type": "pubmed"
+    },
+    {
+      "title": "Small humanin-like peptides a mitochondriální peptidy: přehled",
+      "url": "https://en.wikipedia.org/wiki/Small_humanin-like_peptide",
+      "type": "review"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

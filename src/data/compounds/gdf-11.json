@@ -1,0 +1,533 @@
+{
+  "id": "gdf-11",
+  "name": "GDF-11",
+  "aliases": [
+    "growth differentiation factor 11",
+    "faktor mladé krve",
+    "BMP-11"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "growth_factor",
+  "molecularWeight": 25000,
+  "classNote": {
+    "cs": "Není to peptid v běžném smyslu, ale růstový faktor, tedy plnohodnotná bílkovina. Patří do rodiny TGF-beta a vyrábí se biotechnologicky v buňkách, ne chemickou syntézou.\n\nJedna podrobnost je pro celý tenhle záznam klíčová: GDF-11 je velmi blízký příbuzný myostatinu, tedy látky, která růst svalu brzdí. Účinné části obou molekul se shodují zhruba z devadesáti procent.\n\nPrávě tahle podobnost stojí za většinou zmatku kolem GDF-11, protože běžné laboratorní metody obě bílkoviny spolehlivě nerozliší.",
+    "en": "It is not a peptide in the ordinary sense but a growth factor, a full protein. It belongs to the TGF-beta family and is produced biotechnologically in cells rather than by chemical synthesis.\n\nOne detail is central to this whole entry: GDF-11 is a very close relative of myostatin, the substance that brakes muscle growth. The active parts of the two molecules are roughly ninety percent identical.\n\nThat similarity is behind most of the confusion around GDF-11, because ordinary laboratory methods cannot reliably tell the two proteins apart."
+  },
+  "categories": [
+    "longevity",
+    "muscle"
+  ],
+  "primaryCategory": "longevity",
+  "history": {
+    "discoveredYear": 1999,
+    "discoveredBy": "Se-Jin Lee",
+    "originalPurpose": {
+      "cs": "Objeven při zkoumání rodiny bílkovin příbuzných myostatinu. Ukázalo se, že GDF-11 řídí u vyvíjejícího se zárodku, kde vzniknou které obratle a orgány, tedy že jde o vývojový signál.\n\nS omlazováním neměl původně nic společného. Tenhle příběh začal až o čtrnáct let později.",
+      "en": "Discovered while studying the family of proteins related to myostatin. It turned out that GDF-11 governs where vertebrae and organs form in a developing embryo, making it a developmental signal.\n\nIt had nothing to do with rejuvenation originally. That story began fourteen years later."
+    },
+    "milestones": [
+      {
+        "year": 2013,
+        "event": {
+          "cs": "Publikována práce, která GDF-11 proslavila. Harvardská skupina spojila oběh staré a mladé myši a hledala látku, která by vysvětlila, proč se staré myši srdce zlepšilo. Označila za ni GDF-11 a uvedla, že jeho hladina s věkem klesá.",
+          "en": "The paper that made GDF-11 famous is published. A Harvard group joined the circulations of an old and a young mouse and looked for the substance explaining why the old mouse's heart improved. They named GDF-11 and reported that its level declines with age."
+        }
+      },
+      {
+        "year": 2014,
+        "event": {
+          "cs": "Následují dvě práce v prestižním časopise: jedna popisuje zlepšení svalové obnovy, druhá tvorbu nových nervových buněk a cév v mozku starých myší. Vzniká představa faktoru mladé krve.",
+          "en": "Two papers in a prestigious journal follow: one describes improved muscle repair, the other the formation of new nerve cells and vessels in the brains of old mice. The idea of a young blood factor takes hold."
+        }
+      },
+      {
+        "year": 2015,
+        "event": {
+          "cs": "Nezávislá skupina publikuje opak. Podle jejího měření hladina GDF-11 s věkem naopak stoupá a podávání svalovou obnovu spíš brzdí. Autoři zároveň ukazují proč: protilátky používané k měření nerozlišují GDF-11 od myostatinu.",
+          "en": "An independent group publishes the opposite. By their measurements GDF-11 levels rise rather than fall with age, and administration hinders rather than helps muscle repair. They also show why: the antibodies used for measurement do not distinguish GDF-11 from myostatin."
+        }
+      },
+      {
+        "year": 2015,
+        "event": {
+          "cs": "Další skupina se pokouší zopakovat srdeční nález a nenachází žádný účinek. Pokusy se lišily pohlavím a kmenem myší, což se stalo jedním z vysvětlení rozporu.",
+          "en": "Another group attempts to replicate the cardiac finding and detects no effect. The experiments differed in the sex and strain of the mice, which became one explanation for the discrepancy."
+        }
+      },
+      {
+        "year": 2017,
+        "event": {
+          "cs": "Publikována práce s vyššími dávkami u myší. Zvířata výrazně zhubla, ztrácela svalovou hmotu a objevilo se poškození orgánů. Z faktoru mladé krve se tím stala látka, u které záleží na dávce mnohem víc, než se čekalo.",
+          "en": "Work with higher doses in mice is published. The animals lost substantial weight and muscle mass and organ damage appeared. The young blood factor thereby became a substance where dose matters far more than expected."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Žádný klinický program neexistuje a látka nebyla nikdy podána člověku v publikované studii.\n\nVýzkum pokračuje na akademické půdě a je dodnes rozporuplný. Část prací popisuje ochranné působení na srdce a cévy, jiná část opak. Rozpor se dosud nepodařilo uzavřít, mimo jiné proto, že se pořádně neví, co která studie vlastně měřila.\n\nNa šedém trhu se GDF-11 přesto prodává jako látka pro omlazení, obvykle draze. Prodejní materiály se opírají o práce z let 2013 a 2014 a mlčí o tom, co následovalo.",
+      "en": "There is no clinical programme and the substance has never been given to a human in a published study.\n\nResearch continues in academia and remains contradictory to this day. Some work describes protective effects on the heart and vessels, other work the opposite. The contradiction has not been resolved, partly because it is not properly known what each study actually measured.\n\nGDF-11 is nevertheless sold on the grey market as a rejuvenation substance, usually at a high price. The sales material rests on the 2013 and 2014 papers and stays silent about what followed."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeRange": "u člověka neměřeno",
+    "halfLifeSource": "unknown",
+    "halfLifeNote": {
+      "cs": "Farmakokinetika u člověka změřena nebyla. U bílkoviny téhle velikosti se dá čekat, že v oběhu vydrží podstatně déle než krátké peptidy, ale konkrétní číslo by tady bylo vymyšlené.\n\nDůležitější je něco jiného. GDF-11 koluje v krvi navázaný na propeptid, tedy na část molekuly, která ho drží v neaktivní podobě. Aktivní se stává až po odštěpení. Kolik z podané dávky se aktivuje a kde, u člověka nikdo nesledoval.\n\nPráce se zvýšenými dávkami u myší přitom ukázala, že mezi dávkou, která nedělá nic, a dávkou, po které zvířata hubnou a ztrácejí sval, není velký rozestup.",
+      "en": "Human pharmacokinetics have not been measured. For a protein of this size one can expect it to persist in circulation considerably longer than short peptides, but a specific figure here would be invented.\n\nSomething else matters more. GDF-11 circulates bound to a propeptide, the part of the molecule that keeps it inactive. It becomes active only after that is cleaved off. How much of a given dose is activated, and where, has not been followed in humans.\n\nMeanwhile the higher-dose mouse work showed that the gap between a dose that does nothing and one after which animals lose weight and muscle is not wide."
+    },
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje. Jde o bílkovinu, která se v trávicím traktu rozloží.",
+      "en": "It does not work by mouth. This is a protein and is broken down in the digestive tract."
+    },
+    "metabolism": {
+      "cs": "Odbourává se jako ostatní bílkoviny, štěpením na aminokyseliny. Jeho dostupnost v těle ale závisí i na vazbě na propeptid a na bílkoviny, které ho v tkáni zadržují.",
+      "en": "It is cleared like other proteins, by cleavage into amino acids. Its availability in the body also depends on binding to the propeptide and to proteins that retain it in tissue."
+    }
+  },
+  "evidence": {
+    "grade": "C",
+    "summary": {
+      "cs": "Tenhle záznam je v katalogu spíš ukázkou toho, jak se vědecký spor vyvíjí, než přehledem doložených účinků.\n\nCo doloženo je: GDF-11 je vývojový signál z rodiny TGF-beta, blízce příbuzný myostatinu. To je pevné a nezpochybňované.\n\nCo je sporné: prakticky všechno ostatní. Jedna skupina prací popisuje zlepšení srdce, svalů i mozku u starých myší. Jiná skupina prací popisuje opak, tedy že podávání brzdí svalovou obnovu, a uvádí, že hladina látky s věkem stoupá, ne klesá.\n\nCo je doloženo u člověka: jen měření hladin, a i ta si odporují. Novější práce spojují vyšší hladinu GDF-11 se ztrátou svalové hmoty ve stáří, tedy s pravým opakem toho, co tvrdila původní představa.\n\nA co za tím rozporem nejspíš stojí: metody měření. Ukázalo se, že běžné protilátky nerozliší GDF-11 od myostatinu, takže co se v jedné práci označuje jako GDF-11, nemusí být totéž jako v druhé.\n\nŽádná studie podávání u člověka neexistuje.",
+      "en": "This entry is more a demonstration of how a scientific dispute unfolds than an overview of documented effects.\n\nWhat is documented: GDF-11 is a developmental signal from the TGF-beta family, closely related to myostatin. That is solid and undisputed.\n\nWhat is contested: practically everything else. One group of papers describes improvement of the heart, muscle and brain in old mice. Another group describes the opposite, that administration hinders muscle repair, and reports that the level rises rather than falls with age.\n\nWhat is documented in humans: only measurements of levels, and even those conflict. Newer work links higher GDF-11 to loss of muscle mass in old age, the exact opposite of the original idea.\n\nAnd what most likely lies behind the contradiction: the measurement methods. Ordinary antibodies turned out not to distinguish GDF-11 from myostatin, so what one paper calls GDF-11 need not be the same as in another.\n\nNo administration study in humans exists."
+    },
+    "humanTrialCount": 2,
+    "findings": [
+      {
+        "claim": {
+          "cs": "U starých myší zlepšilo podávání stav srdce a zmenšilo věkem podmíněné zbytnění srdečního svalu.",
+          "en": "In old mice, administration improved the heart and reduced age-related thickening of heart muscle."
+        },
+        "species": "mouse",
+        "studyType": "animal",
+        "outcome": "positive",
+        "citation": "Práce o faktoru mladé krve a srdečním zbytnění, 2013."
+      },
+      {
+        "claim": {
+          "cs": "Pokus zopakovat srdeční nález u jiného pohlaví a kmene myší žádný účinek nenašel.",
+          "en": "An attempt to replicate the cardiac finding in a different sex and strain of mice found no effect."
+        },
+        "species": "mouse",
+        "studyType": "animal",
+        "outcome": "negative",
+        "citation": "Nezávislý pokus o zopakování srdečního nálezu, 2015."
+      },
+      {
+        "claim": {
+          "cs": "Podávání brzdilo u myší obnovu svalu a snižovalo množení svalových kmenových buněk. Podle téže práce hladina látky s věkem stoupá.",
+          "en": "Administration hindered muscle repair in mice and reduced the expansion of muscle stem cells. According to the same work, levels rise with age."
+        },
+        "species": "mouse",
+        "studyType": "animal",
+        "outcome": "negative",
+        "citation": "Práce zpochybňující GDF-11 jako omlazující faktor, 2015."
+      },
+      {
+        "claim": {
+          "cs": "Ve vyšších dávkách vedlo podávání u myší k výraznému hubnutí, úbytku svalové hmoty a poškození orgánů.",
+          "en": "At higher doses, administration in mice led to marked weight loss, muscle wasting and organ damage."
+        },
+        "species": "mouse",
+        "studyType": "animal",
+        "outcome": "negative",
+        "citation": "Práce o toxicitě vyšších dávek rekombinantního GDF-11, 2017."
+      },
+      {
+        "claim": {
+          "cs": "Měření hladin u lidí si odporují. Novější práce spojují vyšší hladinu se ztrátou svalové hmoty ve stáří.",
+          "en": "Measurements of levels in humans conflict. Newer work links higher levels with loss of muscle mass in old age."
+        },
+        "species": "human",
+        "studyType": "observational",
+        "outcome": "mixed",
+        "citation": "Pozorovací práce o hladinách GDF-11 a sarkopenii."
+      }
+    ],
+    "replicationStatus": "not_replicated"
+  },
+  "risk": {
+    "tier": "R4",
+    "reasons": [
+      {
+        "cs": "Ve zvířecích pracích s vyššími dávkami vedlo podávání k výraznému hubnutí, ztrátě svalové hmoty a poškození orgánů. To je doložená toxicita, ne teoretická obava.",
+        "en": "In animal work with higher doses, administration led to marked weight loss, muscle wasting and organ damage. That is documented toxicity, not a theoretical concern."
+      },
+      {
+        "cs": "Rozestup mezi dávkou bez účinku a dávkou působící škodu byl u zvířat malý. U látky bez humánního dávkování je to nebezpečná kombinace.",
+        "en": "The gap between a dose with no effect and a harmful dose was small in animals. For a substance with no human dosing, that is a dangerous combination."
+      },
+      {
+        "cs": "Neexistují žádná humánní bezpečnostní data. Látka nebyla nikdy podána člověku v publikované studii.",
+        "en": "No human safety data exist. The substance has never been given to a human in a published study."
+      },
+      {
+        "cs": "Je blízce příbuzná myostatinu, tedy látce, která brzdí růst svalu. Část prací popisuje, že GDF-11 svalovou obnovu opravdu zhoršuje.",
+        "en": "It is closely related to myostatin, the substance that brakes muscle growth. Some work describes GDF-11 as genuinely worsening muscle repair."
+      },
+      {
+        "cs": "Co je ve vialce ze šedého trhu, se u téhle látky ověřit nedá ani laboratorně snadno, protože běžné metody nerozliší GDF-11 od myostatinu.",
+        "en": "What is in a grey-market vial cannot be easily verified even in a laboratory here, because ordinary methods do not distinguish GDF-11 from myostatin."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "U zvířat výrazné hubnutí a úbytek svalové hmoty při vyšších dávkách",
+        "en": "Marked weight loss and muscle wasting in animals at higher doses"
+      },
+      {
+        "cs": "U zvířat popsané poškození orgánů při vyšších dávkách",
+        "en": "Organ damage described in animals at higher doses"
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Rodina TGF-beta se podílí na vzniku vaziva. Dlouhodobé zvyšování signálu z téhle rodiny je spojováno s fibrózou, tedy s vazivovou přestavbou tkání.",
+        "en": "The TGF-beta family takes part in the formation of connective tissue. Long-term increases in signalling from this family are linked with fibrosis, the fibrous remodelling of tissue."
+      },
+      {
+        "cs": "Signály z rodiny TGF-beta mají v nádorové biologii dvojznačnou roli: v raném stadiu růst brzdí, v pozdějším ho mohou podporovat.",
+        "en": "TGF-beta family signals have an ambiguous role in tumour biology: they restrain growth early on and may promote it later."
+      },
+      {
+        "cs": "U dospělého člověka není jasné, k čemu vývojový signál řídící stavbu obratlů slouží. Zvyšovat ho znamená zasahovat do děje, jehož smysl v dospělosti popsaný není.",
+        "en": "In an adult it is unclear what a developmental signal governing vertebral patterning is for. Raising it means interfering with a process whose purpose in adulthood is not described."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "GDF-11 je signál z rodiny TGF-beta. Váže se na receptory na povrchu buňky a přes ně mění činnost genů, podobně jako to dělá myostatin.\n\nPráce z roku 2013 vycházela z pokusu, kdy se spojí krevní oběh staré a mladé myši. Staré myši se srdce zlepšilo a hledalo se, co v mladé krvi to způsobilo. Vyšlo, že GDF-11, jehož hladina podle tehdejšího měření s věkem klesá.\n\nPotíž nastala u ověřování. Ukázalo se, že metody, kterými se hladina měřila, nerozlišují GDF-11 od myostatinu. Obě bílkoviny se v účinné části shodují zhruba z devadesáti procent a protilátka je nerozezná. Část toho, co se označovalo jako klesající GDF-11, tedy mohl být ve skutečnosti myostatin nebo směs obojího.\n\nZ toho plyne, proč se spor dodnes neuzavřel. Nejde jen o rozdílné výsledky, ale o nejistotu, jestli různé skupiny vůbec měřily tutéž věc.",
+    "en": "GDF-11 is a signal from the TGF-beta family. It binds receptors on the cell surface and through them changes gene activity, much as myostatin does.\n\nThe 2013 work grew out of an experiment in which the circulations of an old and a young mouse are joined. The old mouse's heart improved and the search was on for what in the young blood caused it. The answer was GDF-11, whose level by the measurement of the time declines with age.\n\nThe trouble came with verification. The methods used to measure the level turned out not to distinguish GDF-11 from myostatin. The two proteins are roughly ninety percent identical in their active part and an antibody cannot tell them apart. Part of what was labelled declining GDF-11 may in fact have been myostatin or a mixture of both.\n\nHence why the dispute is still open. It is not only about differing results but about uncertainty as to whether different groups were even measuring the same thing."
+  },
+  "mechanismSimple": {
+    "cs": "Je to blízký příbuzný myostatinu, tedy látky brzdící růst svalu. V roce 2013 byl označen za faktor mladé krve, který omlazuje srdce. Pozdější práce to zpochybnily a ukázaly, že se hladina špatně měřila. U vyšších dávek zvířata hubla a ztrácela sval.",
+    "en": "It is a close relative of myostatin, the substance that brakes muscle growth. In 2013 it was named the young blood factor that rejuvenates the heart. Later work called that into question and showed the level was being measured badly. At higher doses animals lost weight and muscle."
+  },
+  "claimedUses": [
+    {
+      "cs": "Omlazení srdce a cév",
+      "en": "Rejuvenation of the heart and vessels"
+    },
+    {
+      "cs": "Obnova svalové tkáně",
+      "en": "Renewal of muscle tissue"
+    },
+    {
+      "cs": "Podpora tvorby nervových buněk",
+      "en": "Support for the formation of nerve cells"
+    },
+    {
+      "cs": "Zpomalení stárnutí",
+      "en": "Slowed ageing"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Řízení vývoje obratlů a orgánů u zárodku",
+      "en": "Governing the development of vertebrae and organs in the embryo"
+    },
+    {
+      "cs": "U starých myší rozporuplné výsledky na srdci a svalu, podle pracoviště kladné i záporné",
+      "en": "Contradictory results on heart and muscle in old mice, positive and negative depending on the laboratory"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Je to faktor mladé krve, jeho hladina s věkem klesá a doplněním se stárnutí zvrátí.",
+        "en": "It is the young blood factor, its level falls with age and replacing it reverses ageing."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Tohle tvrzení pochází z prací z let 2013 a 2014 a v době vzniku bylo míněné vážně. Následující roky ho ale rozebraly.\n\nZa prvé, samotný předpoklad o klesající hladině neplatí. Nezávislé měření ukázalo, že hladina s věkem naopak stoupá, a novější humánní práce spojují vyšší hladinu se ztrátou svalové hmoty ve stáří.\n\nZa druhé, ukázalo se proč se výsledky rozcházejí: běžné protilátky nerozliší GDF-11 od myostatinu. Není tedy jisté, co původní práce vlastně měřily.\n\nZa třetí, pokusy zopakovat omlazující účinek u jiného pohlaví a kmene myší selhaly.\n\nZ faktoru mladé krve tak zbyla především učebnicová ukázka toho, jak snadno se z jednoho měření stane celý příběh.",
+        "en": "This claim comes from the 2013 and 2014 papers and was meant seriously at the time. The following years took it apart.\n\nFirst, the premise of a declining level does not hold. Independent measurement showed the level rises rather than falls with age, and newer human work links higher levels with loss of muscle mass in old age.\n\nSecond, it became clear why results diverge: ordinary antibodies do not distinguish GDF-11 from myostatin. So it is not certain what the original papers actually measured.\n\nThird, attempts to replicate the rejuvenating effect in a different sex and strain of mice failed.\n\nWhat mainly remains of the young blood factor is a textbook illustration of how easily one measurement turns into a whole story."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Je to opak myostatinu, takže pomáhá růstu svalu.",
+        "en": "It is the opposite of myostatin, so it helps muscle growth."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Opak to není, právě naopak. GDF-11 a myostatin jsou blízcí příbuzní: v účinné části molekuly se shodují zhruba z devadesáti procent a váží se na tytéž receptory.\n\nČást prací popisuje, že podávání GDF-11 svalovou obnovu brzdí, tedy dělá totéž, co se od myostatinu čeká. A práce s vyššími dávkami popsala u myší přímo úbytek svalové hmoty.\n\nJe to důležité rozlišení, protože v nabídkách se GDF-11 někdy prodává lidem, kteří chtějí přesně opačný účinek. Kdo hledá blokádu myostatinu, hledá follistatin nebo ACE-031, ne GDF-11.",
+        "en": "It is not the opposite, quite the contrary. GDF-11 and myostatin are close relatives: their active parts are roughly ninety percent identical and they bind the same receptors.\n\nSome work describes GDF-11 administration as hindering muscle repair, doing exactly what myostatin is expected to do. And the higher-dose work described outright muscle wasting in mice.\n\nThe distinction matters, because in listings GDF-11 is sometimes sold to people who want precisely the opposite effect. Anyone looking for myostatin blockade is looking for follistatin or ACE-031, not GDF-11."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Studie z prestižního časopisu to potvrdily, takže je to doložené.",
+        "en": "Studies in a prestigious journal confirmed it, so it is documented."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Publikace v prestižním časopise není totéž co potvrzený nález. Znamená, že práci považovali recenzenti za zajímavou a dobře udělanou v době, kdy vyšla.\n\nPotvrzení přichází až se zopakováním jinou skupinou. U GDF-11 se to nepodařilo: nezávislé pokusy dopadly opačně a metoda měření se ukázala jako nespolehlivá.\n\nJe to jeden z lepších příkladů, proč tenhle katalog rozlišuje sílu důkazů a proč se u každé látky ptá, jestli nález někdo zopakoval.",
+        "en": "Publication in a prestigious journal is not the same as a confirmed finding. It means reviewers considered the work interesting and well done at the time it appeared.\n\nConfirmation comes only with replication by another group. For GDF-11 that failed: independent experiments came out the other way and the measurement method proved unreliable.\n\nIt is one of the better examples of why this catalogue grades evidence strength and why it asks, for every substance, whether anyone replicated the finding."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": false,
+    "suppressionReason": {
+      "cs": "Dávkovací schéma se zde neuvádí a je to záměr.\n\nDůvod je konkrétní. Ve zvířecích pracích byl rozestup mezi dávkou bez zjevného účinku a dávkou, po které zvířata hubla, ztrácela sval a měla poškozené orgány, malý. Humánní dávkování neexistuje, takže by jakékoli číslo na téhle stránce vzniklo přepočtem z myší přes tenhle úzký rozestup.\n\nDruhý důvod je v tom, co se prodává. Běžné metody nerozliší GDF-11 od myostatinu, takže ani laboratoř snadno neurčí, co je ve vialce. Uvádět dávku pro látku, u které není jisté, o kterou látku jde, nedává smysl.\n\nVšechno ostatní (mechanismus, historie, důkazy i rizika) najdete v ostatních sekcích v plném rozsahu.",
+      "en": "No dosing scheme is given here, and that is deliberate.\n\nThe reason is concrete. In animal work the gap was small between a dose with no apparent effect and one after which animals lost weight and muscle and showed organ damage. No human dosing exists, so any number on this page would come from converting mouse doses across that narrow gap.\n\nThe second reason lies in what is sold. Ordinary methods do not distinguish GDF-11 from myostatin, so not even a laboratory easily determines what is in a vial. Giving a dose for a substance whose identity is uncertain makes no sense.\n\nEverything else (mechanism, history, evidence and risks) is given in full in the other sections."
+    },
+    "dataAvailable": false,
+    "dataOrigin": "unknown",
+    "route": [
+      "subcutaneous"
+    ],
+    "unit": "mcg",
+    "notes": {
+      "cs": "Ověřené dávkování pro člověka neexistuje a čísla se zde záměrně neuvádějí.\n\nPro úplnost stojí za to říct, co se ví ze zvířat: pracovalo se s dávkami v mikrogramech na kilogram tělesné hmotnosti podávanými denně, a právě v tomhle pásmu se lišily kladné a škodlivé výsledky.",
+      "en": "No validated human dosing exists and figures are deliberately not given here.\n\nFor completeness, what is known from animals: doses in micrograms per kilogram of body weight were given daily, and it was within that range that beneficial and harmful results diverged."
+    }
+  },
+  "cycling": {
+    "notes": {
+      "cs": "Kúry ani pauzy nemají u téhle látky odůvodnění, protože neexistuje dávkování, ke kterému by se vztahovaly.\n\nCo stojí za zmínku: signály z rodiny TGF-beta působí na přestavbu tkání, tedy na děje, které probíhají v týdnech a měsících. Pokud by nějaký účinek nastal, projevil by se pomalu a stejně pomalu by odezníval.",
+      "en": "Cycles and breaks have no rationale here, because there is no dosing for them to relate to.\n\nWorth noting: TGF-beta family signals act on tissue remodelling, processes that unfold over weeks and months. If any effect occurred, it would appear slowly and fade just as slowly."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek v mrazáku, chráněný před světlem. U bílkoviny téhle velikosti je chladový řetězec podstatnější než u krátkých peptidů.",
+      "en": "Powder frozen, protected from light. For a protein of this size the cold chain matters more than for short peptides."
+    },
+    "storageReconstituted": {
+      "cs": "Po naředění v chladničce, netřepat. Data o stabilitě publikována nejsou, proto zde není uveden počet dnů.",
+      "en": "Refrigerated after reconstitution, do not shake. No stability data are published, so no number of days is given here."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Platí tu totéž co u ostatních velkých bílkovin v tomhle katalogu, tedy u růstového hormonu nebo follistatinu. Molekula je citlivější na teplo a mechanické namáhání než krátké peptidy, takže se s ní zachází opatrněji a netřepe se.\n\nU GDF-11 je ale praktičtější poznámka jiná. Bílkovina se vyrábí v buňkách a její správné poskládání je náročné ověřit. K tomu se přidává to hlavní: běžné metody nerozliší GDF-11 od myostatinu.\n\nJinými slovy, u téhle položky není jistota v tom, co je ve vialce, o stupeň nižší než jinde, ale o dva.",
+      "en": "The same applies here as to the other large proteins in this catalogue, growth hormone or follistatin. The molecule is more sensitive to heat and mechanical stress than short peptides, so it is handled more carefully and not shaken.\n\nBut a different note is more practical for GDF-11. The protein is produced in cells and verifying its correct folding is demanding. On top of that comes the main point: ordinary methods do not distinguish GDF-11 from myostatin.\n\nIn other words, the certainty about what is in the vial is not one notch lower here than elsewhere, but two."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [],
+    "uncommon": [],
+    "serious": [],
+    "frequencyDataSource": "none",
+    "note": {
+      "cs": "Pro GDF-11 u lidí neexistuje žádný zdroj údajů o nežádoucích účincích. Žádná klinická studie, žádná hlášení, žádný registr.\n\nPrázdné sloupce tedy neodrážejí bezpečnost. U téhle látky je to zvlášť zavádějící, protože zvířecí data o škodlivém působení existují a jsou docela konkrétní: při vyšších dávkách myši hubly, ztrácely svalovou hmotu a měly poškozené orgány.\n\nCo z toho plyne prakticky: závažné účinky téhle látky by se u člověka neprojevily jako reakce po injekci. Projevily by se jako pomalý úbytek hmotnosti a síly, tedy jako něco, co si člověk snadno vysvětlí jinak.",
+      "en": "For GDF-11 in humans there is no source of adverse effect data. No clinical trial, no reporting, no registry.\n\nEmpty columns therefore do not reflect safety. That is particularly misleading here, because animal data on harm exist and are quite specific: at higher doses mice lost weight and muscle mass and showed organ damage.\n\nWhat follows practically: this substance's serious effects would not show up in a human as a reaction after an injection. They would show up as a slow loss of weight and strength, something a person easily explains another way."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Dětský a dospívající věk",
+        "en": "Childhood and adolescence"
+      },
+      {
+        "cs": "Aktivní nádorové onemocnění",
+        "en": "Active malignancy"
+      },
+      {
+        "cs": "Nezamýšlený úbytek hmotnosti nebo svalové hmoty",
+        "en": "Unintended loss of weight or muscle mass"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Onemocnění srdce",
+        "en": "Heart disease"
+      },
+      {
+        "cs": "Fibrotická onemocnění, tedy vazivová přestavba plic, jater nebo ledvin",
+        "en": "Fibrotic disease, meaning fibrous remodelling of lung, liver or kidney"
+      },
+      {
+        "cs": "Vyšší věk s ubývající svalovou hmotou",
+        "en": "Older age with declining muscle mass"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Starší lidé s ubývající svalovou hmotou",
+          "en": "Older people with declining muscle mass"
+        },
+        "concern": {
+          "cs": "Právě u téhle skupiny se látka prodává nejčastěji, a přitom novější humánní pozorování spojují vyšší hladinu GDF-11 se ztrátou svalu, tedy s opakem toho, co se od podávání očekává.",
+          "en": "This is the group the substance is sold to most often, yet newer human observations link higher GDF-11 with muscle loss, the opposite of what administration is expected to achieve."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Onkologická anamnéza",
+          "en": "History of cancer"
+        },
+        "concern": {
+          "cs": "Signály z rodiny TGF-beta mají v nádorové biologii dvojznačnou roli a v pozdějších stadiích mohou růst podporovat.",
+          "en": "TGF-beta family signals have an ambiguous role in tumour biology and may promote growth at later stages."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "GDF-11 je vývojový signál, který u zárodku řídí stavbu obratlů a orgánů. Zasahovat do něj v těhotenství je z tohohle důvodu obzvlášť nevhodné.",
+          "en": "GDF-11 is a developmental signal governing the patterning of vertebrae and organs in the embryo. Interfering with it in pregnancy is especially inappropriate for that reason."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Nedospělí",
+          "en": "Minors"
+        },
+        "concern": {
+          "cs": "Zásah do vývojového signálu v době, kdy tělo ještě roste, nemá žádné opodstatnění a žádná data.",
+          "en": "Interfering with a developmental signal while the body is still growing has no justification and no data."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Blokátory myostatinu, tedy follistatin a ACE-031",
+        "description": {
+          "cs": "Působí přímo proti sobě. Blokátory myostatinu zachytávají i GDF-11, protože obě bílkoviny se váží na tytéž receptory.",
+          "en": "They act directly against each other. Myostatin blockers also capture GDF-11, because both proteins bind the same receptors."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Protinádorová léčba",
+        "description": {
+          "cs": "Zásah do signálů rodiny TGF-beta může léčbu ovlivnit v obou směrech. U pacienta v onkologické péči je to otázka pro ošetřujícího lékaře, ne pro samoléčbu.",
+          "en": "Interfering with TGF-beta family signals can affect treatment in either direction. For a patient in oncological care that is a question for the treating physician, not for self-treatment."
+        },
+        "severity": "high",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Nezamýšlený úbytek hmotnosti",
+        "en": "Unintended weight loss"
+      },
+      {
+        "cs": "Ubývání svalové síly nebo obtížnější zvládání běžné zátěže",
+        "en": "Loss of muscle strength or increasing difficulty with ordinary exertion"
+      },
+      {
+        "cs": "Dušnost nebo otoky nohou",
+        "en": "Breathlessness or swelling of the legs"
+      },
+      {
+        "cs": "Zežloutnutí kůže nebo tmavá moč, tedy možné postižení jater",
+        "en": "Yellowing of the skin or dark urine, meaning possible liver injury"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Hmotnost a obvod paže nebo stehna, protože úbytek svalu je tady hlavní obava",
+        "en": "Weight and arm or thigh circumference, because muscle loss is the main concern here"
+      },
+      {
+        "cs": "Objektivní ukazatel síly, například stisk ruky",
+        "en": "An objective strength measure, such as grip strength"
+      },
+      {
+        "cs": "Jaterní a ledvinné testy",
+        "en": "Liver and kidney tests"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "gdf-8",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Jsou to blízcí příbuzní, kteří se v účinné části molekuly shodují zhruba z devadesáti procent a váží se na tytéž receptory.\n\nKombinace tedy nepřidává mechanismus, jen zvyšuje množství signálu působícího stejným směrem. A ten směr je u obou látek spíš brzdění růstu svalu než jeho podpora.\n\nV praxi se dvojice objevuje hlavně nedopatřením, protože běžné metody obě bílkoviny nerozliší a v nabídkách se popisují protichůdně.",
+        "en": "They are close relatives, roughly ninety percent identical in the active part of the molecule and binding the same receptors.\n\nThe combination therefore adds no mechanism, only more signal acting in the same direction. And for both substances that direction is braking muscle growth rather than supporting it.\n\nIn practice the pair appears mainly by accident, because ordinary methods do not distinguish the two proteins and listings describe them in contradictory ways."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Zdvojený signál brzdící obnovu svalu",
+          "en": "A doubled signal braking muscle repair"
+        },
+        {
+          "cs": "Nulová možnost ověřit, co je ve které vialce",
+          "en": "No way at all to verify what is in which vial"
+        }
+      ]
+    },
+    {
+      "partnerId": "follistatin-344",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Tahle dvojice se ruší. Follistatin zachytává myostatin, ale zachytává i GDF-11, protože obě bílkoviny jsou si blízké.\n\nPodávat obojí najednou tedy znamená dodávat signál a zároveň ho odstraňovat. Výsledek nikdo neměřil a měřit ho ani není proč.\n\nZa zmínku stojí, že se kombinace v nabídkách objevuje, obvykle s odůvodněním, že jedna látka podporuje sval a druhá omlazuje. Obojí je nepřesné.",
+        "en": "This pair cancels itself out. Follistatin captures myostatin, but it also captures GDF-11, because the two proteins are close relatives.\n\nGiving both at once therefore means supplying a signal and removing it at the same time. Nobody has measured the result and there is no reason to.\n\nWorth noting that the combination does appear in listings, usually justified by the idea that one substance supports muscle and the other rejuvenates. Both are inaccurate."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Vysoké náklady u dvojice, která si vzájemně odporuje",
+          "en": "High cost for a pair that works against itself"
+        },
+        {
+          "cs": "Nemožnost posoudit, co dělá která látka",
+          "en": "No way to judge which substance does what"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "research_chemical",
+    "detail": {
+      "cs": "Není registrovaným léčivem nikde na světě a nikdy nebyl v klinickém vývoji. Prodává se jako takzvaná výzkumná chemikálie, tedy s označením, které znamená, že za obsah nikdo neručí.\n\nU téhle látky má ta věta výjimečnou váhu, protože ani laboratoř nerozliší GDF-11 od myostatinu běžnou metodou.",
+      "en": "It is not a registered medicine anywhere in the world and has never been in clinical development. It is sold as a so-called research chemical, a label meaning nobody vouches for the content.\n\nHere that sentence carries unusual weight, because not even a laboratory distinguishes GDF-11 from myostatin by ordinary methods."
+    },
+    "wadaProhibited": true,
+    "wadaCategory": "S2: peptidové hormony, růstové faktory a příbuzné látky (růstové faktory, zakázáno stále)",
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaný přípravek s touhle látkou a prodej k humánnímu použití je nezákonný.\n\nPro sportovce je podstatné, že růstové faktory jsou zakázané v soutěži i mimo ni.",
+      "en": "There is no registered product with this substance in Czechia or the European Union and sale for human use is unlawful.\n\nFor athletes, growth factors are banned both in and out of competition."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 28,
+    "glyph": "longevity"
+  },
+  "sources": [
+    {
+      "title": "Growth differentiation factor 11 is a circulating factor that reverses age-related cardiac hypertrophy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=GDF11+circulating+factor+age+related+cardiac+hypertrophy",
+      "type": "pubmed"
+    },
+    {
+      "title": "GDF11 increases with age and inhibits skeletal muscle regeneration",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=GDF11+increases+with+age+inhibits+skeletal+muscle+regeneration",
+      "type": "pubmed"
+    },
+    {
+      "title": "Growth differentiation factor 11: a rejuvenation factor involved in regulation of age-related diseases?",
+      "url": "https://www.aging-us.com/article/202881/text",
+      "type": "review"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

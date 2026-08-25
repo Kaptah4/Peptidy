@@ -1,0 +1,338 @@
+{
+  "id": "shlp-6",
+  "name": "SHLP-6",
+  "aliases": [
+    "small humanin-like peptide 6",
+    "malý humaninu podobný peptid 6"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "natural_peptide",
+  "classNote": {
+    "cs": "Nejkratší člen rodiny malých humaninu podobných peptidů, zapsaný v mitochondriální DNA ve stejné oblasti jako humanin a MOTS-c. Rodina má šest členů a SHLP-6 je z nich ten nejméně prozkoumaný.\n\nJe to jediná látka v tomhle katalogu, u které se v původní práci popisuje působení opačné, než jaké má zbytek rodiny.",
+    "en": "The shortest member of the small humanin-like peptide family, encoded in mitochondrial DNA in the same region as humanin and MOTS-c. The family has six members and SHLP-6 is the least studied of them.\n\nIt is the only substance in this catalogue whose original description reports an action opposite to that of the rest of its family."
+  },
+  "categories": [
+    "mitochondrial",
+    "longevity"
+  ],
+  "primaryCategory": "mitochondrial",
+  "history": {
+    "discoveredYear": 2016,
+    "discoveredBy": "Pinchas Cohen",
+    "originalPurpose": {
+      "cs": "Nebyl vyroben, ale nalezen při systematickém prohledávání mitochondriální DNA. Hledaly se další zprávy podobné humaninu a vyšlo jich šest.\n\nZáměr byl popisný, ne léčebný: šlo o to zjistit, kolik takových peptidů vlastně existuje a co dělají.",
+      "en": "It was not made but found during a systematic scan of mitochondrial DNA. The search was for further messages similar to humanin, and six turned up.\n\nThe intent was descriptive rather than therapeutic: to find out how many such peptides exist and what they do."
+    },
+    "milestones": [
+      {
+        "year": 2016,
+        "event": {
+          "cs": "Popsána celá šestice SHLP peptidů. U SHLP-6 se na rozdíl od ostatních členů rodiny popisuje spíš podpora buněčné smrti než ochrana před ní.",
+          "en": "The full set of six SHLP peptides is described. Unlike the rest of the family, SHLP-6 is described as promoting cell death rather than protecting against it."
+        }
+      },
+      {
+        "year": 2023,
+        "event": {
+          "cs": "Práce srovnávající tyhle peptidy napříč obratlovci ukazuje, že humanin a SHLP-6 jsou zachovalé nejlépe z celé rodiny. To bývá známkou toho, že molekula má nějakou skutečnou úlohu.",
+          "en": "Work comparing these peptides across vertebrates shows that humanin and SHLP-6 are the best conserved of the family. That usually indicates a molecule has some genuine role."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Nikdy nebyl v klinickém vývoji a v akademickém výzkumu je okrajový. Prací, které se mu věnují samostatně, je jen hrstka.\n\nNa šedém trhu se objevuje výjimečně, obvykle jako součást nabídky mitochondriálních peptidů, kde slouží spíš k doplnění sortimentu než k něčemu jinému.",
+      "en": "It has never been in clinical development and is marginal even in academic research. Only a handful of papers address it on its own.\n\nIt appears on the grey market only exceptionally, usually as part of a mitochondrial peptide range, where it serves to round out the catalogue rather than anything else."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeSource": "unknown",
+    "halfLifeNote": {
+      "cs": "Farmakokinetická data neexistují. Nikdo neměřil, jak dlouho peptid v těle vydrží, ani u zvířat, ani u člověka.\n\nU látky, u které chybí i základní popis působení, je to očekávatelné. Uvádět tady odhad by znamenalo vytvořit číslo, které nemá o co se opřít.",
+      "en": "No pharmacokinetic data exist. Nobody has measured how long the peptide lasts in the body, in animals or in humans.\n\nFor a substance lacking even a basic description of its action, that is to be expected. Giving an estimate here would mean inventing a number with nothing to rest on."
+    },
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje. Peptid se v trávicím traktu rozloží.",
+      "en": "It does not work by mouth. The peptide is broken down in the digestive tract."
+    }
+  },
+  "evidence": {
+    "grade": "E",
+    "summary": {
+      "cs": "Tohle je jeden z nejchudších záznamů v celém katalogu, pokud jde o data.\n\nCo doloženo je: peptid existuje a je zapsaný v mitochondriální DNA. Napříč obratlovci je dobře zachovalý, což bývá známkou nějaké skutečné úlohy. V buněčných pokusech se u něj popisuje působení opačné než u zbytku rodiny, tedy spíš podpora buněčné smrti.\n\nCo doloženo není: prakticky všechno ostatní. Neexistuje zvířecí studie podávání, natož humánní. Neví se, co dělá v celém organismu, ani k čemu by mohl být.\n\nStupeň E znamená pouze laboratorní pokusy nebo teorii. U téhle látky je to přesný popis stavu.",
+      "en": "This is one of the poorest entries in the whole catalogue in terms of data.\n\nWhat is documented: the peptide exists and is encoded in mitochondrial DNA. It is well conserved across vertebrates, which usually indicates some genuine role. In cell experiments its described action is the opposite of the rest of the family, promoting cell death rather than preventing it.\n\nWhat is not documented: practically everything else. There is no animal administration study, let alone a human one. What it does in a whole organism, or what it might be good for, is unknown.\n\nGrade E means laboratory work or theory only. For this substance that is an accurate description of the state of things."
+    },
+    "humanTrialCount": 0,
+    "findings": [
+      {
+        "claim": {
+          "cs": "V buněčných pokusech SHLP-6 na rozdíl od ostatních členů rodiny spíš podporoval buněčnou smrt.",
+          "en": "In cell experiments SHLP-6, unlike the rest of the family, tended to promote cell death."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "mixed",
+        "citation": "Původní práce popisující rodinu SHLP peptidů, 2016."
+      },
+      {
+        "claim": {
+          "cs": "Napříč obratlovci patří SHLP-6 spolu s humaninem k nejlépe zachovalým peptidům rodiny.",
+          "en": "Across vertebrates, SHLP-6 together with humanin is among the best conserved peptides of the family."
+        },
+        "species": "other",
+        "studyType": "observational",
+        "outcome": "positive",
+        "citation": "Analýza přirozeného výběru u mitochondriálních peptidů, 2023."
+      }
+    ],
+    "replicationStatus": "single_group_only"
+  },
+  "risk": {
+    "tier": "R3",
+    "reasons": [
+      {
+        "cs": "Neexistují žádná humánní data ani zvířecí studie podávání. Riziko se tedy nedá odhadnout z ničeho jiného než z mechanismu, a ten je popsaný jen v buňkách.",
+        "en": "No human data and no animal administration studies exist. Risk therefore cannot be estimated from anything but the mechanism, and that is described only in cells."
+      },
+      {
+        "cs": "V původní práci se u SHLP-6 popisuje spíš podpora buněčné smrti. To je opačný směr, než jaký se od mitochondriálních peptidů obvykle očekává, a je to důvod k opatrnosti, ne k nadšení.",
+        "en": "The original work describes SHLP-6 as tending to promote cell death. That is the opposite direction from what is usually expected of mitochondrial peptides, and it is a reason for caution rather than enthusiasm."
+      },
+      {
+        "cs": "Prodává se výjimečně, takže i množství anekdotických zkušeností, ze kterých se u jiných látek dá aspoň něco odhadnout, je tu nulové.",
+        "en": "It is sold only exceptionally, so even the pool of anecdotal experience from which something can at least be guessed for other substances is empty here."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Nejsou publikovány, protože se látka u lidí nikdy nepodávala.",
+        "en": "None published, because the substance has never been given to humans."
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Pokud látka skutečně podporuje buněčnou smrt, je to působení, které si nikdo nekupuje záměrně a jehož následky by se projevily pomalu a nenápadně.",
+        "en": "If the substance genuinely promotes cell death, that is an action nobody buys deliberately and whose consequences would appear slowly and inconspicuously."
+      },
+      {
+        "cs": "Dobrá zachovalost napříč obratlovci naznačuje, že molekula nějakou úlohu má. Jaká to je, se ale neví, takže zásah do ní je zásahem naslepo.",
+        "en": "Good conservation across vertebrates suggests the molecule has some role. But what that role is remains unknown, so interfering with it is interfering blind."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Mitochondriální DNA obsahuje kromě součástek dýchacího řetězce i krátké peptidy, které fungují jako zprávy pro zbytek buňky. Humanin a MOTS-c jsou z nich nejznámější, SHLP-6 patří do téže skupiny.\n\nU většiny členů téhle rodiny se popisuje ochranné působení: brání spuštění buněčné smrti nebo podporují práci mitochondrií. U SHLP-6 vyšel v původní práci opak, tedy spíš podpora buněčné smrti.\n\nDál popis nesahá. Není známý receptor, na který by peptid působil, ani dráha, kterou by se signál přenášel. Není ani jasné, jestli se peptid dostává z buňky ven a působí na dálku, nebo zůstává uvnitř.\n\nCo se dá říct navíc, je jediná nepřímá stopa. Peptid je napříč obratlovci dobře zachovalý, tedy evoluce ho z nějakého důvodu udržela. To je slabý, ale skutečný náznak, že nějakou úlohu má.",
+    "en": "Besides parts of the respiratory chain, mitochondrial DNA also encodes short peptides that work as messages to the rest of the cell. Humanin and MOTS-c are the best known; SHLP-6 belongs to the same group.\n\nFor most members of this family a protective action is described: they block the triggering of cell death or support mitochondrial work. For SHLP-6 the original work found the opposite, a tendency to promote cell death.\n\nThe description goes no further. No receptor the peptide acts on is known, nor any pathway carrying the signal. It is not even clear whether the peptide leaves the cell and acts at a distance or stays inside.\n\nWhat can be added is a single indirect clue. The peptide is well conserved across vertebrates, so evolution kept it for some reason. That is a weak but real hint that it has a role."
+  },
+  "mechanismSimple": {
+    "cs": "Je to nejméně prozkoumaná zpráva z mitochondrie. Na rozdíl od svých příbuzných buňku spíš netlačí k přežití, ale k opaku. U zvířat ani u lidí se nikdy nepodával.",
+    "en": "It is the least studied message from the mitochondrion. Unlike its relatives it seems to push the cell not towards survival but the opposite. It has never been given to animals or humans."
+  },
+  "claimedUses": [
+    {
+      "cs": "Podpora funkce mitochondrií",
+      "en": "Support for mitochondrial function"
+    },
+    {
+      "cs": "Zpomalení stárnutí",
+      "en": "Slowed ageing"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "V buněčných pokusech vliv na spuštění buněčné smrti",
+      "en": "An effect on the triggering of cell death in cell experiments"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Je to mitochondriální peptid, takže funguje jako humanin a MOTS-c.",
+        "en": "It is a mitochondrial peptide, so it works like humanin and MOTS-c."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Příslušnost k rodině neznamená stejné působení. U SHLP-6 vyšel v původní práci opačný směr než u ostatních členů: spíš podpora buněčné smrti než ochrana před ní.\n\nJe to dobrá připomínka toho, jak se v téhle oblasti zachází s příbuzností. Že jsou dvě molekuly zapsané ve stejné oblasti DNA a mají podobný název, o jejich působení nevypovídá nic.\n\nA je to zároveň důvod, proč tenhle záznam v katalogu vůbec je: aby si člověk, který kupuje mitochondriální sestavu, nemyslel, že přidává další ochranný peptid.",
+        "en": "Belonging to the family does not mean the same action. In the original work SHLP-6 came out in the opposite direction from the others: promoting cell death rather than protecting against it.\n\nIt is a good reminder of how kinship is treated in this field. That two molecules are encoded in the same region of DNA and have similar names says nothing about their action.\n\nAnd it is also why this entry is in the catalogue at all: so that someone buying a mitochondrial stack does not think they are adding another protective peptide."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Je evolučně zachovalý, takže musí být prospěšný.",
+        "en": "It is evolutionarily conserved, so it must be beneficial."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Zachovalost napříč obratlovci je skutečná a něco znamená: molekuly bez úlohy se v genomu obvykle rozpadají, tahle ne.\n\nZ toho ale neplyne, že je její působení prospěšné pro dospělého člověka, ani že je prospěšné ho zesilovat injekcí. Buněčná smrt je běžný a potřebný děj, kterým se tělo zbavuje poškozených buněk. Molekula, která ho řídí, může být zachovalá právě proto.\n\nEvoluce udržuje to, co je užitečné pro přežití druhu, ne to, co si člověk přeje po čtyřicítce.",
+        "en": "Conservation across vertebrates is real and means something: molecules without a role usually decay in the genome, and this one did not.\n\nBut it does not follow that its action is beneficial for an adult human, or that amplifying it with an injection is beneficial. Cell death is a normal and necessary process by which the body rids itself of damaged cells. A molecule that governs it may be conserved for exactly that reason.\n\nEvolution keeps what is useful for a species' survival, not what a person wants after forty."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": false,
+    "dataOrigin": "unknown",
+    "route": [
+      "subcutaneous"
+    ],
+    "unit": "mg",
+    "notes": {
+      "cs": "Dávkování neexistuje v žádné podobě. Nejde jen o to, že chybí humánní studie: chybí i zvířecí práce s podáváním, ze které by se dalo cokoli odvodit.\n\nČísla, která se u téhle látky občas objeví v nabídkách, jsou převzatá od jiných peptidů rodiny. Nemají žádný vztah k SHLP-6.",
+      "en": "No dosing exists in any form. It is not just that human studies are missing: even animal administration work from which anything could be derived is absent.\n\nThe figures that occasionally appear in listings for this substance are borrowed from other peptides in the family. They bear no relation to SHLP-6."
+    }
+  },
+  "cycling": {
+    "notes": {
+      "cs": "Kúry ani pauzy nemají u téhle látky smysl, protože není z čeho vyjít. Neexistuje dávkování, ke kterému by se pauza vztahovala.",
+      "en": "Cycles and breaks make no sense here, because there is nothing to base them on. There is no dosing for a break to relate to."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce nebo v mrazáku, chráněný před světlem.",
+      "en": "Powder refrigerated or frozen, protected from light."
+    },
+    "storageReconstituted": {
+      "cs": "Po naředění v chladničce, netřepat. Data o stabilitě publikována nejsou.",
+      "en": "Refrigerated after reconstitution, do not shake. No stability data are published."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Obvyklá pravidla pro peptidy platí i tady, ale u téhle látky je praktičtější poznámka jiná.\n\nSHLP-6 se prodává tak vzácně, že pravděpodobnost, že ve vialce označené tímhle názvem je opravdu SHLP-6, je nižší než u kterékoli jiné položky v katalogu. Ověřit to doma nelze ničím: peptid nemá barvu, měřitelný ukazatel ani jakýkoli okamžitý účinek.",
+      "en": "The usual rules for peptides apply here too, but a different note is more practical for this substance.\n\nSHLP-6 is sold so rarely that the probability of a vial labelled with this name actually containing SHLP-6 is lower than for any other item in the catalogue. Nothing can verify it at home: the peptide has no colour, no measurable marker and no immediate effect of any kind."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [],
+    "uncommon": [],
+    "serious": [],
+    "frequencyDataSource": "none",
+    "note": {
+      "cs": "Pro SHLP-6 neexistuje žádný zdroj údajů o nežádoucích účincích. Ani klinická studie, ani hlášení, ani registr, ani zvířecí práce s podáváním.\n\nPrázdné sloupce tedy neodrážejí bezpečnost, ale úplnou absenci sledování.\n\nU téhle látky je navíc namístě říct něco, co u ostatních peptidů rodiny neplatí. Pokud je popsané působení správné, tedy že peptid spíš podporuje buněčnou smrt, pak by se případné následky projevily pomalu a nikdo by je nespojil s injekcí.",
+      "en": "For SHLP-6 there is no source of adverse effect data. No clinical trial, no reporting, no registry, and no animal administration work either.\n\nEmpty columns therefore do not reflect safety but a complete absence of monitoring.\n\nAnd something is worth saying here that does not apply to the family's other peptides. If the described action is correct, namely that the peptide tends to promote cell death, then any consequences would appear slowly and nobody would connect them to an injection."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Dětský a dospívající věk",
+        "en": "Childhood and adolescence"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Jakékoli chronické onemocnění, protože chybí data o čemkoli",
+        "en": "Any chronic illness, because data on anything are missing"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Všichni",
+          "en": "Everyone"
+        },
+        "concern": {
+          "cs": "U téhle látky nejde o zvláštní skupinu. Chybí data pro kohokoli, protože nikdy nebyla podávána ani zvířatům v publikované studii.",
+          "en": "With this substance it is not a matter of a special group. Data are missing for anyone, because it has never been administered even to animals in a published study."
+        },
+        "severity": "no_data"
+      },
+      {
+        "population": {
+          "cs": "Onkologická anamnéza",
+          "en": "History of cancer"
+        },
+        "concern": {
+          "cs": "Popisované působení na buněčnou smrt míří opačným směrem než u ostatních peptidů rodiny. Co to znamená u člověka s nádorem, se nezkoumalo.",
+          "en": "The described action on cell death points in the opposite direction from the family's other peptides. What that means in someone with a tumour has not been studied."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [],
+    "stopSignals": [
+      {
+        "cs": "Jakákoli nová a nevysvětlená potíž po zahájení podávání",
+        "en": "Any new and unexplained complaint after starting"
+      },
+      {
+        "cs": "Vyrážka nebo otok obličeje po podání",
+        "en": "Rash or facial swelling after dosing"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Běžná preventivní vyšetření podle věku, protože nic cílenějšího se u téhle látky sledovat nedá",
+        "en": "Routine age-appropriate screening, because nothing more targeted can be monitored for this substance"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "shlp-2",
+      "relationship": "avoid",
+      "rationale": {
+        "cs": "Obě látky pocházejí z téže rodiny, ale v původní práci vyšly opačným směrem: SHLP-2 buněčnou smrt spíš tlumí, SHLP-6 spíš podporuje.\n\nKombinovat je tedy znamená podávat současně dvě látky, u kterých se dá čekat, že si vzájemně překážejí, a ani jedna z nich nemá u člověka doložený účinek.\n\nJe to jeden z mála případů v tomhle katalogu, kdy je proti kombinaci argument nejen z chybějících dat, ale přímo z mechanismu.",
+        "en": "Both come from the same family, but in the original work they pointed in opposite directions: SHLP-2 tends to suppress cell death, SHLP-6 to promote it.\n\nCombining them therefore means giving two substances that can be expected to work against each other, neither of which has a documented effect in humans.\n\nIt is one of the few cases in this catalogue where the argument against a combination comes not only from missing data but directly from the mechanism."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Protichůdné působení na rozhodování buňky o přežití",
+          "en": "Opposing actions on the cell's survival decision"
+        },
+        {
+          "cs": "Nulová možnost posoudit, co dělá která látka",
+          "en": "No way at all to tell which substance does what"
+        },
+        {
+          "cs": "Vysoké náklady u dvojice bez doloženého přínosu",
+          "en": "High cost for a pair with no documented benefit"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "research_chemical",
+    "detail": {
+      "cs": "Není registrovaným léčivem nikde na světě a nikdy nebyl v klinickém vývoji. Prodává se jako takzvaná výzkumná chemikálie, což je u téhle látky výstižnější než u většiny ostatních: skutečně jde o látku, se kterou se zatím pracuje jen v laboratoři.",
+      "en": "It is not a registered medicine anywhere in the world and has never been in clinical development. It is sold as a so-called research chemical, a label more apt here than for most: this really is a substance so far handled only in the laboratory."
+    },
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaný přípravek s touhle látkou a prodej k humánnímu použití je nezákonný.",
+      "en": "There is no registered product with this substance in Czechia or the European Union and sale for human use is unlawful."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 178,
+    "glyph": "mitochondrial"
+  },
+  "sources": [
+    {
+      "title": "Naturally occurring mitochondrial-derived peptides: the SHLP family",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=small+humanin+like+peptides+SHLP+mitochondrial+derived",
+      "type": "pubmed"
+    },
+    {
+      "title": "Evidence of natural selection in the mitochondrial-derived peptides humanin and SHLP6",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10465549/",
+      "type": "pubmed"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

@@ -1,0 +1,463 @@
+{
+  "id": "slu-pp-332",
+  "name": "SLU-PP-332",
+  "aliases": [
+    "pan-ERR agonista",
+    "exercise mimetic SLU-PP-332"
+  ],
+  "isPeptide": false,
+  "chemicalClass": "small_molecule",
+  "classNote": {
+    "cs": "Není to peptid. SLU-PP-332 je malá syntetická molekula vyrobená chemickou syntézou, bez aminokyselin a bez peptidových vazeb.\n\nV peptidových nabídkách se objevuje proto, že se prodává na stejných místech a stejnému okruhu lidí jako MOTS-c nebo AICAR. Řadí se k takzvaným napodobeninám cvičení, tedy k látkám, které mají v těle spustit část dějů, jaké vyvolá zátěž.\n\nPatří do jiné chemické třídy než peptidy a chová se jinak: v myších pokusech se podávala injekčně, protože ústy se vstřebává špatně.",
+    "en": "It is not a peptide. SLU-PP-332 is a small synthetic molecule made by chemical synthesis, with no amino acids and no peptide bonds.\n\nIt appears in peptide listings because it is sold in the same places and to the same circle of people as MOTS-c or AICAR. It belongs to the so-called exercise mimetics, substances meant to trigger part of what exertion sets off in the body.\n\nIt is in a different chemical class from peptides and behaves differently: in mouse experiments it was injected, because it is poorly absorbed by mouth."
+  },
+  "categories": [
+    "mitochondrial",
+    "metabolic"
+  ],
+  "primaryCategory": "mitochondrial",
+  "history": {
+    "discoveredYear": 2022,
+    "discoveredBy": "Thomas Burris",
+    "originalPurpose": {
+      "cs": "Vznikl jako nástroj k prozkoumání jedné konkrétní otázky: co se stane, když se zapne skupina jaderných receptorů, které řídí, kolik energie buňka spálí.\n\nTyhle receptory se jmenují ERR a v buňce rozhodují o tom, kolik má být mitochondrií a jak intenzivně mají pracovat. Zátěž jejich činnost zvyšuje. Otázka zněla, jestli se totéž dá udělat molekulou.",
+      "en": "It was created as a tool to explore one specific question: what happens when a group of nuclear receptors that govern how much energy a cell burns is switched on.\n\nThese receptors are called ERR and inside a cell they decide how many mitochondria there should be and how hard they work. Exertion increases their activity. The question was whether the same could be done with a molecule."
+    },
+    "milestones": [
+      {
+        "year": 2022,
+        "event": {
+          "cs": "Publikována první práce: molekula zapíná všechny tři typy ERR receptorů a u myší vyvolá v kosterním svalu vzorec genové aktivity podobný tomu, jaký vzniká po aerobní zátěži.",
+          "en": "The first paper is published: the molecule switches on all three ERR receptor types and in mice produces a pattern of gene activity in skeletal muscle resembling that after aerobic exercise."
+        }
+      },
+      {
+        "year": 2023,
+        "event": {
+          "cs": "Publikovány výsledky, které látku proslavily. Myši s metabolickým syndromem po podávání přibraly řádově méně tuku a zhubly zhruba o desetinu hmotnosti, aniž by méně jedly nebo se víc hýbaly. Zdravé myši uběhly asi o sedmdesát procent delší dobu než neléčené.",
+          "en": "The results that made the substance famous are published. Mice with metabolic syndrome gained an order of magnitude less fat and lost roughly a tenth of their body weight without eating less or moving more. Healthy mice ran about seventy percent longer than untreated ones."
+        }
+      },
+      {
+        "year": 2024,
+        "event": {
+          "cs": "Vychází práce o vlivu na metabolický syndrom u zvířat. Autoři zároveň uvádějí, že pro vývoj léku je potřeba molekulu přepracovat tak, aby se dala podávat ústy.",
+          "en": "Work on its effect on metabolic syndrome in animals appears. The authors also state that developing a drug would require reworking the molecule so it can be given by mouth."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Klinický program neexistuje. K roku 2026 nebyla látka zkoušena u člověka a není schválená nikde na světě.\n\nAutoři sami uvádějí, co je potřeba udělat dřív: přepracovat molekulu do podoby vhodné pro podání ústy a doplnit zvířecí studie zaměřené na vzácnější nežádoucí účinky.\n\nNa šedém trhu se přesto prodává, a to obvykle s odkazem na myší čísla o výdrži a úbytku tuku. Mezi tou myší studií a nabídkou pro lidi neleží žádná humánní data.",
+      "en": "There is no clinical programme. As of 2026 the substance has not been tested in humans and is not approved anywhere in the world.\n\nThe authors themselves state what needs to happen first: reworking the molecule into a form suitable for oral dosing and adding animal studies aimed at rarer adverse effects.\n\nIt is nevertheless sold on the grey market, usually with reference to the mouse figures on endurance and fat loss. Between that mouse study and an offering for humans lie no human data at all."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeRange": "u myší krátký, u člověka neměřeno",
+    "halfLifeSource": "animal_pk_study",
+    "halfLifeNote": {
+      "cs": "Farmakokinetika je popsaná u myší, u člověka vůbec. To je podstatný rozdíl proti peptidům v tomhle katalogu, kde se aspoň něco dá odvodit z příbuzných látek.\n\nZ myších prací plyne jedna praktická věc: molekula se ústy vstřebává špatně, a proto se ve studiích podávala injekčně. Autoři to uvádějí jako hlavní překážku dalšího vývoje.\n\nCo z toho vyplývá pro člověka, se neví. Přepočet dávek ze zvířat je u malých molekul jiný než u peptidů a bez humánní studie zůstává odhadem.",
+      "en": "The pharmacokinetics are described in mice and not at all in humans. That is an important difference from the peptides in this catalogue, where at least something can be inferred from related substances.\n\nOne practical thing follows from the mouse work: the molecule is poorly absorbed by mouth, which is why the studies injected it. The authors cite this as the main obstacle to further development.\n\nWhat that means for a human is unknown. Dose conversion from animals differs for small molecules compared with peptides, and without a human study it remains a guess."
+    },
+    "oralBioavailability": {
+      "cs": "Ústy se vstřebává špatně, což je důvod, proč se ve zvířecích studiích podávala injekčně. Právě tuhle vlastnost chtějí autoři úpravou molekuly odstranit.",
+      "en": "It is poorly absorbed by mouth, which is why animal studies injected it. Removing this property by modifying the molecule is exactly what the authors intend."
+    },
+    "metabolism": {
+      "cs": "Jde o malou molekulu, kterou odbourávají jaterní enzymy. Tím se liší od peptidů, které se štěpí na aminokyseliny, a je to důvod, proč je u ní otázka lékových interakcí jiná.",
+      "en": "It is a small molecule cleared by liver enzymes. That distinguishes it from peptides, which are cleaved into amino acids, and it is why the question of drug interactions differs here."
+    }
+  },
+  "evidence": {
+    "grade": "D",
+    "summary": {
+      "cs": "Všechna data pocházejí ze zvířat a z buněk. U člověka neproběhla jediná studie a k roku 2026 neexistuje ani klinický program.\n\nCo doloženo je: u myší molekula zapíná ERR receptory a vyvolá ve svalu vzorec genové aktivity podobný tomu po aerobní zátěži. Zdravé myši uběhly delší vzdálenost a vydržely déle běžet. Myši s metabolickým syndromem přibraly řádově méně tuku a zhubly zhruba o desetinu hmotnosti, aniž by změnily příjem potravy nebo pohyb.\n\nCo doloženo není: cokoli u člověka. Ani dávka, ani bezpečnost, ani vstřebávání.\n\nA je tu ještě jedna věc, kterou stojí za to říct nahlas. Napodobeniny cvičení mají v historii výzkumu dlouhou řadu myších úspěchů, které se u lidí nezopakovaly. AICAR je v tomhle katalogu učebnicový příklad: myši uběhly o 44 procent víc a u člověka se to nikdy nepotvrdilo.",
+      "en": "All the data come from animals and cells. Not a single study has been done in humans and as of 2026 there is not even a clinical programme.\n\nWhat is documented: in mice the molecule switches on ERR receptors and produces a pattern of gene activity in muscle resembling that after aerobic exercise. Healthy mice ran further and lasted longer. Mice with metabolic syndrome gained an order of magnitude less fat and lost roughly a tenth of their body weight without changing food intake or activity.\n\nWhat is not documented: anything in humans. Not the dose, not safety, not absorption.\n\nAnd one more thing is worth saying out loud. Exercise mimetics have a long history of mouse successes that were not repeated in humans. AICAR is the textbook example in this catalogue: mice ran 44 percent further and it was never confirmed in a person."
+    },
+    "humanTrialCount": 0,
+    "findings": [
+      {
+        "claim": {
+          "cs": "Podání zvýšilo u myší výdrž při běhu zhruba o sedmdesát procent a uběhnutou vzdálenost přibližně o polovinu.",
+          "en": "Administration increased running endurance in mice by roughly seventy percent and distance covered by about half."
+        },
+        "species": "mouse",
+        "studyType": "animal",
+        "outcome": "positive",
+        "citation": "Práce o syntetickém agonistovi ERR a jeho vlivu na výkonnost, 2022."
+      },
+      {
+        "claim": {
+          "cs": "U myší s metabolickým syndromem vedlo podávání k výrazně menšímu přírůstku tuku a k úbytku hmotnosti bez změny příjmu potravy.",
+          "en": "In mice with metabolic syndrome, dosing led to markedly less fat gain and to weight loss without a change in food intake."
+        },
+        "species": "mouse",
+        "studyType": "animal",
+        "outcome": "positive",
+        "citation": "Práce o působení agonisty ERR na metabolický syndrom, 2024."
+      },
+      {
+        "claim": {
+          "cs": "Ve svalu myší vznikl po podání vzorec genové aktivity podobný tomu, jaký vyvolá aerobní zátěž.",
+          "en": "In mouse muscle, dosing produced a pattern of gene activity resembling that induced by aerobic exercise."
+        },
+        "species": "mouse",
+        "studyType": "animal",
+        "outcome": "positive",
+        "citation": "Táž práce z roku 2022, analýza genové aktivity."
+      }
+    ],
+    "replicationStatus": "single_group_only"
+  },
+  "risk": {
+    "tier": "R3",
+    "reasons": [
+      {
+        "cs": "Neexistují žádná humánní data. K roku 2026 nebyla látka podána člověku v žádné publikované studii.",
+        "en": "No human data exist. As of 2026 the substance has not been given to a human in any published study."
+      },
+      {
+        "cs": "Zvířecí práce pocházejí z jednoho pracoviště a nezávisle zopakované nebyly.",
+        "en": "The animal work comes from a single laboratory and has not been independently replicated."
+      },
+      {
+        "cs": "Autoři sami uvádějí, že jsou potřeba další zvířecí studie zaměřené na vzácnější nežádoucí účinky. Ty zatím neproběhly.",
+        "en": "The authors themselves state that further animal studies aimed at rarer adverse effects are needed. Those have not been done."
+      },
+      {
+        "cs": "Zásah do jaderných receptorů znamená změnu činnosti mnoha genů najednou. To je něco jiného než zásah do jednoho receptoru na povrchu buňky.",
+        "en": "Acting on nuclear receptors means changing the activity of many genes at once. That is different from acting on a single receptor on the cell surface."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Nejsou publikovány, protože se látka u lidí nikdy nepodávala.",
+        "en": "None published, because the substance has never been given to humans."
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Receptor ERR alfa je zapojený do látkové výměny nádorových buněk a jeho zvýšená činnost se u některých nádorů pojí s horší prognózou. Co znamená jeho dlouhodobé zapínání u zdravého člověka, se nezkoumalo.",
+        "en": "The ERR alpha receptor is involved in tumour cell metabolism and its increased activity is associated with worse prognosis in some cancers. What long-term activation means in a healthy person has not been studied."
+      },
+      {
+        "cs": "ERR receptory jsou hojné v srdci. Působení na srdeční sval bylo ve zvířecích pracích popsáno jako příznivé, ale dlouhodobě nikdo nesledoval nic.",
+        "en": "ERR receptors are abundant in the heart. Effects on heart muscle were described as favourable in animal work, but nothing has been followed long-term."
+      },
+      {
+        "cs": "Napodobit cvičení jednou molekulou nelze. Zátěž mění srdce a cévy, kosti, nervovou soustavu, spánek i to, jak tělo zachází s cukrem, a to různými cestami. Tahle látka pokrývá jednu z nich.",
+        "en": "Exercise cannot be mimicked by one molecule. Exertion changes the heart and vessels, bone, the nervous system, sleep and how the body handles sugar, by different routes. This substance covers one of them."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Uvnitř buňky existují bílkoviny, které fungují jako přepínače genů. Jmenují se jaderné receptory a podle toho, jestli jsou zapnuté, se mění, které geny jsou aktivní.\n\nSkupina zvaná ERR řídí právě tu část, která se týká energie: kolik má buňka mitochondrií, kolik spálí tuku a jak zvládne delší zátěž. Při cvičení se činnost těchhle receptorů zvyšuje, a to je jedna z cest, kterými zátěž mění sval.\n\nSLU-PP-332 tyhle receptory zapíná přímo, bez cvičení. V myších pokusech se to projevilo vzorcem genové aktivity ve svalu podobným tomu po aerobní zátěži, vyšší výdrží při běhu a menším ukládáním tuku.\n\nTady je ale potřeba dodat, kde ta podobnost končí. Cvičení nedělá jednu věc: mění i srdce, cévy, kosti, nervovou soustavu a spánek. Zapnutí jednoho přepínače pokryje část toho obrazu, ne celý.",
+    "en": "Inside a cell there are proteins that work as gene switches. They are called nuclear receptors, and which genes are active depends on whether they are switched on.\n\nThe group called ERR governs the part concerning energy: how many mitochondria a cell has, how much fat it burns and how it handles prolonged exertion. Exercise increases these receptors' activity, and that is one of the routes by which exertion changes muscle.\n\nSLU-PP-332 switches these receptors on directly, without exercise. In mouse experiments this showed up as a pattern of gene activity in muscle resembling that after aerobic exercise, greater running endurance and less fat storage.\n\nBut it must be added where the resemblance ends. Exercise does not do one thing: it also changes the heart, vessels, bone, the nervous system and sleep. Flipping one switch covers part of that picture, not the whole."
+  },
+  "mechanismSimple": {
+    "cs": "Zapne v buňce přepínač, který jinak zapíná vytrvalostní zátěž, takže se spaluje víc tuku a přibývá mitochondrií. U myší to zvýšilo výdrž a zabránilo tloustnutí. U člověka nebyla látka nikdy zkoušena a není to peptid, ale běžná chemická molekula.",
+    "en": "It flips a switch in the cell that endurance exercise otherwise flips, so more fat is burned and mitochondria increase. In mice this raised endurance and prevented weight gain. It has never been tested in a human and it is not a peptide but an ordinary chemical molecule."
+  },
+  "claimedUses": [
+    {
+      "cs": "Vyšší vytrvalost bez tréninku",
+      "en": "Greater endurance without training"
+    },
+    {
+      "cs": "Úbytek tuku bez změny jídelníčku",
+      "en": "Fat loss without changing diet"
+    },
+    {
+      "cs": "Podpora funkce mitochondrií",
+      "en": "Support for mitochondrial function"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "U myší vyšší výdrž při běhu",
+      "en": "Greater running endurance in mice"
+    },
+    {
+      "cs": "U myší menší přírůstek tuku při překrmování",
+      "en": "Less fat gain in mice during overfeeding"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Je to cvičení v injekci, myši uběhly o sedmdesát procent víc.",
+        "en": "It is exercise in an injection, mice ran seventy percent further."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Myší čísla jsou skutečná a jsou působivá. Zvířata běžela déle a přibývala míň tuku, aniž by měnila příjem potravy.\n\nJenže myš není člověk a v tomhle oboru je ta vzdálenost obzvlášť velká. Přesně stejný příběh už jednou proběhl: u AICAR uběhly myši o 44 procent víc, vznikla kolem toho celá vlna zájmu a u lidí se nikdy nic nepotvrdilo.\n\nA je tu druhá vrstva. I kdyby látka u člověka fungovala, napodobí jednu cestu z mnoha, kterými cvičení tělo mění. Srdce, cévy, kosti a nervovou soustavu nechá stranou.",
+        "en": "The mouse figures are real and impressive. The animals ran longer and gained less fat without changing food intake.\n\nBut a mouse is not a human, and in this field that distance is especially large. The very same story has played out once before: with AICAR, mice ran 44 percent further, a wave of interest followed, and nothing was ever confirmed in people.\n\nAnd there is a second layer. Even if the substance worked in a human, it would mimic one of the many routes by which exercise changes the body. It leaves the heart, vessels, bone and nervous system aside."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Je to peptid jako MOTS-c, jen novější.",
+        "en": "It is a peptide like MOTS-c, only newer."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Peptid to není. Je to malá molekula vyrobená chemickou syntézou, bez aminokyselin a bez peptidových vazeb.\n\nRozdíl není akademický. Malá molekula se chová jinak: prochází do buňky a působí přímo na jaderné receptory, odbourávají ji jaterní enzymy a otázka lékových interakcí je u ní jiná než u peptidů.\n\nV nabídkách se objevuje mezi peptidy jen proto, že ji kupuje stejný okruh lidí.",
+        "en": "It is not a peptide. It is a small molecule made by chemical synthesis, with no amino acids and no peptide bonds.\n\nThe difference is not academic. A small molecule behaves differently: it passes into the cell and acts directly on nuclear receptors, it is cleared by liver enzymes, and the question of drug interactions differs from peptides.\n\nIt appears among peptides in listings only because the same circle of people buys it."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Zatím nemá nežádoucí účinky, ve studiích se nic neobjevilo.",
+        "en": "It has no side effects so far, nothing showed up in the studies."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Ve zvířecích pracích se skutečně nic závažného nepopisuje. To je ale slabý argument, a autoři sami vysvětlují proč: k odhalení vzácnějších účinků je potřeba víc zvířecích modelů a delší sledování, které zatím neproběhlo.\n\nU člověka je situace jednoduchá. Nežádoucí účinky nejsou popsané, protože látka nikdy nebyla nikomu podána v žádné publikované studii.\n\nA jedna obava je konkrétní. Receptor ERR alfa je zapojený do látkové výměny nádorových buněk. Nikdo netvrdí, že látka nádory způsobuje, ale je to přesně ten typ otázky, kvůli kterému se dělají dlouhodobé studie.",
+        "en": "The animal work genuinely describes nothing serious. But that is a weak argument, and the authors themselves explain why: uncovering rarer effects requires more animal models and longer follow-up, which has not been done.\n\nIn humans the situation is simple. No adverse effects are described because the substance has never been given to anyone in a published study.\n\nAnd one concern is concrete. The ERR alpha receptor is involved in tumour cell metabolism. Nobody claims the substance causes cancer, but this is exactly the kind of question long-term studies are done for."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": false,
+    "dataOrigin": "animal_extrapolation",
+    "route": [
+      "subcutaneous",
+      "oral"
+    ],
+    "unit": "mg",
+    "notes": {
+      "cs": "Ověřené dávkování pro člověka neexistuje a čísla se zde proto neuvádějí.\n\nČísla, která kolují v nabídkách, vznikla přepočtem z myších dávek na kilogram tělesné hmotnosti. Takový přepočet je u malých molekul ještě nespolehlivější než u peptidů, protože závisí na rychlosti odbourávání jaterními enzymy, a ta se mezi myší a člověkem liší.\n\nStojí za zmínku i cesta podání. Ve zvířecích studiích se podávalo injekčně právě proto, že ústy se molekula vstřebává špatně. Nabídky prášku k užívání ústy tedy míří na cestu, kterou zvířecí data nepokrývají.",
+      "en": "No validated human dosing exists, so no figures are given here.\n\nThe numbers circulating in listings were produced by converting mouse doses per kilogram of body weight. Such conversion is even less reliable for small molecules than for peptides, because it depends on the rate of clearance by liver enzymes, and that differs between mouse and human.\n\nThe route deserves mention too. Animal studies injected the substance precisely because it is poorly absorbed by mouth. Offerings of powder for oral use therefore aim at a route the animal data do not cover."
+    }
+  },
+  "cycling": {
+    "notes": {
+      "cs": "Kúry ani pauzy nemají u téhle látky doložené odůvodnění. Ve zvířecích studiích se podávalo souvisle po dobu pokusu, který trval týdny.\n\nCo by pauza teoreticky řešila, je otázka, jestli se buňka na trvale zapnutý přepínač přizpůsobí. U jaderných receptorů se takové přizpůsobení popisuje, ale u téhle látky ho nikdo neměřil.",
+      "en": "Cycles and breaks have no documented rationale here. Animal studies dosed continuously for the length of the experiment, which ran for weeks.\n\nWhat a break would theoretically address is whether a cell adapts to a permanently flipped switch. Such adaptation is described for nuclear receptors, but nobody has measured it for this substance."
+    }
+  },
+  "reconstitution": {
+    "applicable": false,
+    "commonVialSizes": [],
+    "diluent": "nevztahuje se, jde o malou molekulu, ne o lyofilizovaný peptid",
+    "storageLyophilized": {
+      "cs": "",
+      "en": ""
+    },
+    "storageReconstituted": {
+      "cs": "",
+      "en": ""
+    },
+    "lightSensitive": false,
+    "notes": {
+      "cs": "Neředí se jako peptid. Prodává se obvykle jako prášek nebo roztok v rozpouštědle, protože ve vodě se malé molekuly tohohle typu rozpouštějí špatně.\n\nPrávě rozpustnost je u téhle látky praktický problém. Nabídky roztoků obsahují rozpouštědla, o kterých se u výrobku ze šedého trhu neví, co přesně jsou a v jakém množství. To je jiný typ nejistoty než u peptidu, kde se ředí čistou vodou.",
+      "en": "It is not reconstituted like a peptide. It is usually sold as a powder or as a solution in a solvent, because small molecules of this type dissolve poorly in water.\n\nSolubility is the practical problem here. Solution products contain solvents whose exact identity and quantity are unknown for a grey-market item. That is a different kind of uncertainty from a peptide reconstituted with plain water."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [],
+    "uncommon": [],
+    "serious": [],
+    "frequencyDataSource": "none",
+    "note": {
+      "cs": "Pro SLU-PP-332 u lidí neexistuje žádný zdroj údajů o nežádoucích účincích: žádná klinická studie, žádná hlášení, žádný registr.\n\nPrázdné sloupce tedy neznamenají, že látka nežádoucí účinky nemá. Znamenají, že nikdy nebyla podána člověku ve sledovaných podmínkách.\n\nZe zvířecích prací se závažné potíže nepopisují, ale autoři sami uvádějí, že k jejich vyloučení je potřeba víc studií, než zatím proběhlo.",
+      "en": "For SLU-PP-332 in humans there is no source of adverse effect data: no clinical trial, no reporting, no registry.\n\nEmpty columns therefore do not mean the substance has no adverse effects. They mean it has never been given to a human under monitored conditions.\n\nThe animal work describes no serious problems, but the authors themselves state that ruling them out requires more studies than have been done."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Dětský a dospívající věk",
+        "en": "Childhood and adolescence"
+      },
+      {
+        "cs": "Aktivní nádorové onemocnění",
+        "en": "Active malignancy"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Onemocnění srdce",
+        "en": "Heart disease"
+      },
+      {
+        "cs": "Onemocnění jater",
+        "en": "Liver disease"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Onkologická anamnéza",
+          "en": "History of cancer"
+        },
+        "concern": {
+          "cs": "Receptor, na který látka působí, je zapojený do látkové výměny nádorových buněk a u některých nádorů se jeho zvýšená činnost pojí s horší prognózou.",
+          "en": "The receptor the substance acts on is involved in tumour cell metabolism, and in some cancers its increased activity is associated with worse prognosis."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé s onemocněním srdce",
+          "en": "People with heart disease"
+        },
+        "concern": {
+          "cs": "ERR receptory jsou hojné v srdečním svalu. Zvířecí data vypadají příznivě, ale u nemocného srdce se nezkoušelo nic a dlouhodobé sledování neexistuje.",
+          "en": "ERR receptors are abundant in heart muscle. The animal data look favourable, but nothing has been tried in a diseased heart and there is no long-term follow-up."
+        },
+        "severity": "caution"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Žádná data. Zásah do genové aktivity řídící energetický metabolismus v době vývoje plodu není namístě.",
+          "en": "No data. Interfering with gene activity governing energy metabolism while a fetus is developing is not appropriate."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Léky odbourávané jaterními enzymy",
+        "description": {
+          "cs": "Na rozdíl od peptidů prochází tahle molekula jaterním metabolismem, takže se interakce s jinými léky vyloučit nedají. Konkrétní údaje ale publikované nejsou.",
+          "en": "Unlike peptides, this molecule passes through liver metabolism, so interactions with other drugs cannot be ruled out. No specific data are published, however."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "theoretical"
+      },
+      {
+        "with": "Léky na cukrovku",
+        "description": {
+          "cs": "Ve zvířecích pracích látka zlepšovala zpracování cukru. Jestli se to u člověka projeví a sčítá s léčbou, nikdo neměřil.",
+          "en": "In animal work the substance improved sugar handling. Whether this occurs in humans and adds to treatment nobody has measured."
+        },
+        "severity": "low",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Bušení srdce nebo nepravidelný tep",
+        "en": "Palpitations or an irregular heartbeat"
+      },
+      {
+        "cs": "Nevysvětlený úbytek hmotnosti",
+        "en": "Unexplained weight loss"
+      },
+      {
+        "cs": "Bolest na hrudi nebo dušnost při běžné zátěži",
+        "en": "Chest pain or breathlessness on ordinary exertion"
+      },
+      {
+        "cs": "Zežloutnutí kůže nebo tmavá moč, tedy možné postižení jater",
+        "en": "Yellowing of the skin or dark urine, meaning possible liver injury"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Jaterní testy, protože jde o malou molekulu odbourávanou v játrech",
+        "en": "Liver tests, because this is a small molecule cleared by the liver"
+      },
+      {
+        "cs": "Klidový tep a krevní tlak",
+        "en": "Resting heart rate and blood pressure"
+      },
+      {
+        "cs": "Objektivní ukazatel výkonnosti místo pocitu, jinak se účinek nedá odlišit od tréninkového pokroku",
+        "en": "An objective performance measure rather than feel, otherwise the effect cannot be told from training progress"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "aicar",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Obě látky patří k napodobeninám cvičení a obě míří na energetický metabolismus, jen z jiné strany. AICAR zapíná spínač AMPK, SLU-PP-332 zapíná jaderné receptory ERR.\n\nNa papíře jde o dvě různé cesty, takže kombinace vypadá logicky. Praktický pohled je ale jiný: ani u jedné z těch látek se u člověka nikdy nepotvrdilo, že dělá to, co dělá u myší.\n\nSpojit dvě látky, u kterých se doufá, že fungují, nezvyšuje pravděpodobnost, že fungují.",
+        "en": "Both belong to the exercise mimetics and both target energy metabolism, just from different sides. AICAR flips the AMPK switch, SLU-PP-332 switches on the ERR nuclear receptors.\n\nOn paper these are two different routes, so the combination looks logical. The practical view is different: neither substance has ever been confirmed in a human to do what it does in mice.\n\nCombining two substances one hopes work does not raise the probability that they work."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Sečtený zásah do energetického metabolismu bez měřitelného ukazatele",
+          "en": "A summed interference with energy metabolism with no measurable marker"
+        },
+        {
+          "cs": "U AICAR navíc riziko zvýšení kyseliny močové",
+          "en": "With AICAR there is also the risk of raised uric acid"
+        }
+      ]
+    },
+    {
+      "partnerId": "mots-c",
+      "relationship": "community_practice",
+      "rationale": {
+        "cs": "Kombinace se objevuje v nabídkách takzvaných sestav na napodobení cvičení. Odůvodnění zní, že jedna látka působí přes mitochondriální zprávu a druhá přes jaderné receptory.\n\nMechanismy si neodporují. Doložené o kombinaci ale není nic a u obou látek chybí důkaz účinku u člověka.\n\nStojí za zmínku, že MOTS-c má aspoň měření hladin u lidí a jednu ranou studii s upraveným analogem. SLU-PP-332 nemá u člověka vůbec nic.",
+        "en": "The combination appears in listings of so-called exercise mimetic stacks. The rationale is that one substance acts through a mitochondrial message and the other through nuclear receptors.\n\nThe mechanisms do not conflict. But nothing about the combination is documented and both substances lack evidence of an effect in humans.\n\nIt is worth noting that MOTS-c at least has measurements of levels in humans and one early trial of a modified analog. SLU-PP-332 has nothing at all in humans."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Nelze rozlišit, co dělá která látka",
+          "en": "It becomes impossible to tell which substance does what"
+        },
+        {
+          "cs": "Dvojnásobná nejistota v obsahu i v čistotě",
+          "en": "Doubled uncertainty about content and purity"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "research_chemical",
+    "detail": {
+      "cs": "Není registrovaným léčivem nikde na světě a k roku 2026 neexistuje klinický program. Prodává se jako takzvaná výzkumná chemikálie.\n\nU téhle látky je označení výstižné: opravdu jde o výzkumnou molekulu, se kterou se dosud pracovalo jen ve zvířecích pokusech.",
+      "en": "It is not a registered medicine anywhere in the world and as of 2026 there is no clinical programme. It is sold as a so-called research chemical.\n\nHere the label is apt: this really is a research molecule so far used only in animal experiments."
+    },
+    "wadaProhibited": true,
+    "wadaCategory": "S4: hormonální a metabolické modulátory (agonisté receptorů ovlivňujících metabolismus, zakázáno stále)",
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaný přípravek s touhle látkou a prodej k humánnímu použití je nezákonný.\n\nPro sportovce je podstatné, že látky zapínající metabolické přepínače spadají do zakázané skupiny podobně jako AICAR, a to v soutěži i mimo ni.",
+      "en": "There is no registered product with this substance in Czechia or the European Union and sale for human use is unlawful.\n\nFor athletes, substances that switch on metabolic regulators fall into a prohibited group much as AICAR does, both in and out of competition."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 206,
+    "glyph": "mitochondrial"
+  },
+  "sources": [
+    {
+      "title": "Synthetic ERR agonist induces an acute aerobic exercise response and enhances exercise capacity",
+      "url": "https://pubs.acs.org/doi/abs/10.1021/acschembio.2c00720",
+      "type": "pubmed"
+    },
+    {
+      "title": "A synthetic ERR agonist alleviates metabolic syndrome",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0022356524171583",
+      "type": "pubmed"
+    },
+    {
+      "title": "Exercise-mimicking drug sheds weight and boosts muscle activity in mice",
+      "url": "https://medicalxpress.com/news/2023-09-exercise-mimicking-drug-weight-boosts-muscle.html",
+      "type": "other"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

@@ -1,0 +1,464 @@
+{
+  "id": "shlp-2",
+  "name": "SHLP-2",
+  "aliases": [
+    "small humanin-like peptide 2",
+    "malý humaninu podobný peptid 2"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "natural_peptide",
+  "classNote": {
+    "cs": "Krátký peptid zapsaný v mitochondriální DNA, ve stejné oblasti jako humanin. Rodina se jmenuje malé humaninu podobné peptidy a má šest členů, označených SHLP-1 až SHLP-6. Jsou dlouhé zhruba dvacet až čtyřicet aminokyselin.\n\nPatří tedy do stejné skupiny jako humanin a MOTS-c: jsou to zprávy, které mitochondrie posílají zbytku buňky. SHLP-2 je z celé šestice ten nejlépe prozkoumaný.",
+    "en": "A short peptide encoded in mitochondrial DNA, in the same region as humanin. The family is called small humanin-like peptides and has six members, SHLP-1 to SHLP-6. They are roughly twenty to forty amino acids long.\n\nIt therefore belongs to the same group as humanin and MOTS-c: messages mitochondria send to the rest of the cell. SHLP-2 is the best studied of the six."
+  },
+  "categories": [
+    "mitochondrial",
+    "metabolic"
+  ],
+  "primaryCategory": "mitochondrial",
+  "history": {
+    "discoveredYear": 2016,
+    "discoveredBy": "Pinchas Cohen",
+    "originalPurpose": {
+      "cs": "Nebyl vyroben, ale nalezen. Poté, co se ukázalo, že mitochondriální DNA obsahuje humanin a MOTS-c, začalo se hledat, jestli tam nejsou další podobné zprávy.\n\nSystematické prohledávání téže oblasti mitochondriálního genomu vyneslo šest dalších krátkých peptidů. SHLP-2 byl z nich ten, u kterého se hned ukázalo nejvíc měřitelných účinků na buňky.",
+      "en": "It was not made but found. After it became clear that mitochondrial DNA contains humanin and MOTS-c, a search began for other similar messages.\n\nA systematic scan of the same region of the mitochondrial genome turned up six further short peptides. SHLP-2 was the one that immediately showed the most measurable effects on cells."
+    },
+    "milestones": [
+      {
+        "year": 2016,
+        "event": {
+          "cs": "Popsána celá šestice SHLP peptidů. U SHLP-2 se v buňkách ukazuje zvýšení spotřeby kyslíku a tvorby ATP a ochrana před spuštěním buněčné smrti.",
+          "en": "The full set of six SHLP peptides is described. In cells, SHLP-2 shows increased oxygen consumption and ATP production and protection against the triggering of cell death."
+        }
+      },
+      {
+        "year": 2017,
+        "event": {
+          "cs": "Publikována práce popisující u SHLP-2 chaperonové působení, tedy schopnost bránit chybnému skládání bílkovin. Zkoumalo se to na bílkovině, která se chybně skládá u cukrovky 2. typu.",
+          "en": "Work is published describing chaperone-like action for SHLP-2, the ability to prevent protein misfolding. It was studied on a protein that misfolds in type 2 diabetes."
+        }
+      },
+      {
+        "year": 2018,
+        "event": {
+          "cs": "Popsán ochranný účinek na buňky sítnice v modelu věkem podmíněné makulární degenerace.",
+          "en": "A protective effect on retinal cells is described in a model of age-related macular degeneration."
+        }
+      },
+      {
+        "year": 2023,
+        "event": {
+          "cs": "Publikována dosud nejucelenější práce: u myší chránilo podávání SHLP-2 před přibýváním na váze při vysokotučné stravě a zlepšovalo citlivost k inzulinu. Ukázalo se také, kde peptid působí, totiž na skupinu neuronů v hypotalamu, které řídí příjem potravy a výdej tepla.",
+          "en": "The most complete work so far is published: in mice, giving SHLP-2 protected against weight gain on a high-fat diet and improved insulin sensitivity. It also showed where the peptide acts, on a group of hypothalamic neurons that govern food intake and heat production."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Nikdy nebyl v klinickém vývoji. Výzkum je akademický a týká se buněk a hlodavců.\n\nNa šedém trhu se objevuje okrajově, obvykle jako doplněk k MOTS-c a humaninu v takzvaných mitochondriálních sestavách. Nabídky bývají drahé a označení nespolehlivé, protože jde o látku, kterou málokdo umí ověřit.",
+      "en": "It has never been in clinical development. Research is academic and concerns cells and rodents.\n\nIt appears marginally on the grey market, usually as an add-on to MOTS-c and humanin in so-called mitochondrial stacks. Listings tend to be expensive and the labelling unreliable, because few can verify this substance."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeRange": "neurčeno",
+    "halfLifeSource": "unknown",
+    "halfLifeNote": {
+      "cs": "Farmakokinetická data neexistují ani u člověka, ani ve zveřejněné podobě u zvířat. Poločas se proto neuvádí jako číslo.\n\nZ toho, jak byly pokusy uspořádané, se dá odvodit jedna věc. V myší práci se peptid podával jak do těla, tak přímo do mozkových komor, a účinek na příjem potravy se popisoval v obou případech. To naznačuje, že látka působí v mozku, ale neříká to nic o tom, jaká část podkožní dávky se tam u člověka dostane.",
+      "en": "Pharmacokinetic data exist neither in humans nor, in published form, in animals. The half-life is therefore not given as a number.\n\nOne thing can be inferred from how the experiments were set up. In the mouse work the peptide was given both systemically and directly into the brain ventricles, and an effect on food intake was described in both cases. That suggests the substance acts in the brain, but it says nothing about what fraction of a subcutaneous dose would get there in a human."
+    },
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje. Peptid se v trávicím traktu rozloží.",
+      "en": "It does not work by mouth. The peptide is broken down in the digestive tract."
+    },
+    "metabolism": {
+      "cs": "Rozkládá se peptidázami na aminokyseliny. Podrobnější údaje publikovány nejsou.",
+      "en": "It is broken down by peptidases into amino acids. No more detailed data are published."
+    }
+  },
+  "evidence": {
+    "grade": "D",
+    "summary": {
+      "cs": "Data jsou výhradně z buněk a hlodavců. U člověka neproběhla jediná studie, a to ani měření hladin, jaké existuje u humaninu a MOTS-c.\n\nCo doloženo je: u myší krmených vysokotučnou stravou bránilo podávání přibývání na váze a zlepšovalo citlivost k inzulinu. Popsáno bylo i místo působení, tedy skupina neuronů v hypotalamu řídící chuť k jídlu a výdej tepla. V buňkách peptid zvyšuje spotřebu kyslíku a tvorbu ATP a brání spuštění buněčné smrti.\n\nCo doloženo není: cokoli u člověka. Ani dávka, ani bezpečnost, ani to, jestli se podaný peptid dostane do mozku.\n\nStojí za zmínku jedna podrobnost, která se v přenosu na člověka snadno ztrácí: myší práce byly z velké části na samcích. U mitochondriálních peptidů se přitom opakovaně popisuje, že se účinek mezi pohlavími liší.",
+      "en": "The data are exclusively from cells and rodents. Not a single study has been done in humans, not even the measurement of levels that exists for humanin and MOTS-c.\n\nWhat is documented: in mice fed a high-fat diet, administration prevented weight gain and improved insulin sensitivity. The site of action was also described, a group of hypothalamic neurons governing appetite and heat production. In cells the peptide increases oxygen consumption and ATP production and blocks the triggering of cell death.\n\nWhat is not documented: anything in humans. Not the dose, not safety, not whether an injected peptide reaches the brain.\n\nOne detail is worth mentioning, easily lost in the transfer to humans: the mouse work was largely in males. For mitochondrial peptides, effects are repeatedly described as differing between the sexes."
+    },
+    "humanTrialCount": 0,
+    "findings": [
+      {
+        "claim": {
+          "cs": "U myší na vysokotučné stravě bránilo podávání přibývání na váze a zlepšilo citlivost k inzulinu.",
+          "en": "In mice on a high-fat diet, administration prevented weight gain and improved insulin sensitivity."
+        },
+        "species": "mouse",
+        "studyType": "animal",
+        "outcome": "positive",
+        "citation": "Práce o vlivu SHLP-2 na energetickou rovnováhu a hypotalamické neurony, 2023."
+      },
+      {
+        "claim": {
+          "cs": "V buňkách zvyšuje SHLP-2 spotřebu kyslíku a tvorbu ATP.",
+          "en": "In cells SHLP-2 increases oxygen consumption and ATP production."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "positive",
+        "citation": "Původní práce popisující rodinu SHLP peptidů, 2016."
+      },
+      {
+        "claim": {
+          "cs": "V pokusech bránil SHLP-2 chybnému skládání bílkoviny, která se chybně skládá u cukrovky 2. typu.",
+          "en": "In experiments SHLP-2 prevented misfolding of a protein that misfolds in type 2 diabetes."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "positive",
+        "citation": "Práce o chaperonovém působení humaninu a SHLP-2, 2017."
+      },
+      {
+        "claim": {
+          "cs": "V modelu makulární degenerace chránil buňky sítnice před poškozením.",
+          "en": "In a macular degeneration model it protected retinal cells from damage."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "positive",
+        "citation": "Práce o ochranném působení SHLP-2 u makulární degenerace, 2018."
+      }
+    ],
+    "replicationStatus": "not_replicated"
+  },
+  "risk": {
+    "tier": "R3",
+    "reasons": [
+      {
+        "cs": "Neexistují žádná humánní data, ani bezpečnostní, ani o hladinách. U téhle látky se tedy nedá vyjít vůbec z ničeho, co by se týkalo člověka.",
+        "en": "No human data exist, neither safety data nor measurements of levels. So there is nothing about humans to start from."
+      },
+      {
+        "cs": "Zvířecí práce jsou zatím z jednoho okruhu pracovišť a nezávisle zopakované nebyly.",
+        "en": "The animal work so far comes from one circle of laboratories and has not been independently replicated."
+      },
+      {
+        "cs": "Popisované působení zasahuje do řízení chuti k jídlu v hypotalamu, tedy do děje, který má u člověka mnoho vrstev a špatně se odhaduje z myší.",
+        "en": "The described action reaches into appetite control in the hypothalamus, a process with many layers in humans that is poorly predicted from mice."
+      },
+      {
+        "cs": "Prášek ze šedého trhu nemá zaručený obsah a u vzácně prodávaného peptidu je riziko záměny nebo úplně jiné látky vyšší než u běžného zboží.",
+        "en": "Grey-market powder has no guaranteed content, and for a rarely sold peptide the risk of substitution or an entirely different substance is higher than for common goods."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Nejsou publikovány, protože se látka u lidí nikdy nepodávala.",
+        "en": "None published, because the substance has never been given to humans."
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Bránit buněčné smrti je dvousečné. Je to způsob, jakým tělo odklízí poškozené buňky.",
+        "en": "Blocking cell death cuts both ways. It is how the body clears damaged cells."
+      },
+      {
+        "cs": "Zásah do neuronů řídících příjem potravy může mít i účinky, které v myší práci nikdo neměřil, od nálady po spánek.",
+        "en": "Interfering with neurons that govern food intake may have effects nobody measured in the mouse work, from mood to sleep."
+      },
+      {
+        "cs": "U mitochondriálních peptidů se opakovaně popisuje rozdílné působení u samců a samic. Přenášet výsledek ze samců myší na člověka je proto ještě nejistější než obvykle.",
+        "en": "For mitochondrial peptides, differing effects in males and females are repeatedly described. Carrying a result from male mice to a human is therefore even less certain than usual."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Mitochondrie neslouží jen jako spalovna energie. V jejich malé DNA jsou zapsané i krátké peptidy, které fungují jako zprávy pro zbytek buňky. SHLP-2 je jednou z nich.\n\nPopisované působení má dvě roviny. Uvnitř buňky peptid podporuje práci dýchacího řetězce, což se v pokusech projeví vyšší spotřebou kyslíku a větší tvorbou ATP. Zároveň brání spuštění programu buněčné smrti, podobně jako humanin.\n\nDruhá rovina je celková. V myší práci se ukázalo, že peptid působí na skupinu neuronů v hypotalamu, které řídí chuť k jídlu a výdej tepla. Zvířata na vysokotučné stravě po podání méně přibývala na váze a lépe zvládala cukr.\n\nPro úplnost je potřeba dodat, kde tenhle popis končí. Jak se peptid podaný do podkoží dostane k těmhle neuronům, popsané není, a u člověka se to nezkoumalo vůbec.",
+    "en": "Mitochondria are not only an energy furnace. Their small DNA also encodes short peptides that work as messages to the rest of the cell. SHLP-2 is one of them.\n\nThe described action has two levels. Inside the cell the peptide supports the work of the respiratory chain, which shows up in experiments as higher oxygen consumption and more ATP. At the same time it blocks the cell death programme, much as humanin does.\n\nThe second level is whole-body. Mouse work showed that the peptide acts on a group of hypothalamic neurons governing appetite and heat production. Animals on a high-fat diet gained less weight after dosing and handled sugar better.\n\nFor completeness it must be added where this description ends. How a peptide injected under the skin reaches those neurons is not described, and in humans it has not been studied at all."
+  },
+  "mechanismSimple": {
+    "cs": "Je to další zpráva z mitochondrie, tentokrát taková, která v myších pokusech tlumila chuť k jídlu a zlepšovala zpracování cukru. U člověka nebyla nikdy zkoušená.",
+    "en": "It is another message from the mitochondrion, this one dampening appetite and improving sugar handling in mouse experiments. It has never been tested in a human."
+  },
+  "claimedUses": [
+    {
+      "cs": "Úbytek tuku a lepší zpracování cukru",
+      "en": "Fat loss and better sugar handling"
+    },
+    {
+      "cs": "Podpora funkce mitochondrií",
+      "en": "Support for mitochondrial function"
+    },
+    {
+      "cs": "Zpomalení stárnutí",
+      "en": "Slowed ageing"
+    },
+    {
+      "cs": "Ochrana zraku",
+      "en": "Protection of eyesight"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "U myší menší přírůstek hmotnosti na vysokotučné stravě",
+      "en": "Less weight gain in mice on a high-fat diet"
+    },
+    {
+      "cs": "V buňkách vyšší spotřeba kyslíku a tvorba ATP",
+      "en": "Higher oxygen consumption and ATP production in cells"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Je to silnější humanin, protože je z téže rodiny.",
+        "en": "It is a stronger humanin, because it is from the same family."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Příbuznost je skutečná: oba peptidy jsou zapsané v téže oblasti mitochondriální DNA a oba brání spuštění buněčné smrti.\n\nTo z nich ale nedělá slabší a silnější verzi jedné látky. Jsou to různé molekuly s odlišnou stavbou a přinejmenším částečně jiným působením. SHLP-2 má popsaný vliv na hypotalamické neurony a chuť k jídlu, což u humaninu popsané není.\n\nSrovnávací studie, která by obě látky postavila vedle sebe u téhož modelu, přitom neexistuje. Tvrzení o síle proto nemá odkud vzít podklad.",
+        "en": "The kinship is real: both peptides are encoded in the same region of mitochondrial DNA and both block the triggering of cell death.\n\nBut that does not make them weaker and stronger versions of one substance. They are different molecules with different structures and at least partly different actions. SHLP-2 has a described effect on hypothalamic neurons and appetite, which humanin does not.\n\nAnd no comparative study placing the two side by side in the same model exists. A claim about strength therefore has nowhere to draw support from."
+      }
+    },
+    {
+      "claim": {
+        "cs": "U myší zhubli, takže to funguje na hubnutí.",
+        "en": "Mice lost weight, so it works for weight loss."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Myší práce je skutečná a je slušně udělaná. Zvířata na vysokotučné stravě po podání méně přibývala a měla lepší citlivost k inzulinu.\n\nDvě věci ale stojí za zmínku. Za prvé, výsledek se netýká hubnutí u zvířete s normální hmotností, ale menšího přibývání při překrmování. To je jiná situace než ta, kvůli které si látku někdo kupuje.\n\nZa druhé, historie výzkumu obezity je plná myších úspěchů, které se u lidí nezopakovaly. Vzdálenost mezi myší na vysokotučné stravě a člověkem je tady zvlášť velká, protože jde o zásah do řízení chuti k jídlu v mozku.",
+        "en": "The mouse work is real and decently done. Animals on a high-fat diet gained less after dosing and had better insulin sensitivity.\n\nTwo things are worth noting. First, the result concerns not weight loss in an animal of normal weight but less gain during overfeeding. That is a different situation from the one for which someone buys the substance.\n\nSecond, the history of obesity research is full of mouse successes that were not repeated in humans. The distance between a mouse on a high-fat diet and a person is especially large here, because this is an intervention in appetite control in the brain."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Tělo si ho vyrábí samo, takže je bezpečné ho doplňovat.",
+        "en": "The body makes it itself, so supplementing it is safe."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Přirozený původ o bezpečnosti podávání nevypovídá nic. Rozhoduje koncentrace, doba a místo.\n\nU mitochondriálních peptidů je to zvlášť názorné. Přirozený SHLP-2 vzniká uvnitř buňky v množstvích, která nikdo přesně nezná, a působí tam, kde vznikl. Injekce dodá nesrovnatelně větší množství do krve, tedy někam jinam.\n\nVíc než u kterékoli jiné otázky tady platí, že chybějící humánní data se nedají nahradit úvahou o přirozenosti.",
+        "en": "Natural origin says nothing about the safety of administration. Concentration, duration and location decide.\n\nWith mitochondrial peptides this is particularly clear. Natural SHLP-2 arises inside the cell in amounts nobody knows precisely and acts where it was made. An injection delivers an incomparably larger amount into the blood, which is somewhere else.\n\nMore than for any other question, missing human data cannot be replaced here by reasoning about what is natural."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": false,
+    "dataOrigin": "community_practice",
+    "route": [
+      "subcutaneous"
+    ],
+    "unit": "mg",
+    "notes": {
+      "cs": "Ověřené dávkování neexistuje a čísla se zde proto neuvádějí.\n\nDůvod je jednoduchý: u člověka látka nikdy zkoušená nebyla a ze zvířecích prací se dávka přepočítat nedá. V myší práci se navíc část pokusů dělala podáním přímo do mozkových komor, což je cesta, která u člověka nepřichází v úvahu.\n\nČísla, která kolují v komunitních zdrojích, tedy nemají původ ani v měření u lidí, ani v registračním dokumentu. Bývají odvozená od dávek MOTS-c, což je jiná látka s jiným působením.",
+      "en": "No validated dosing exists, so no figures are given here.\n\nThe reason is simple: the substance has never been tested in a human and a dose cannot be converted from the animal work. In the mouse study part of the experiments used administration directly into the brain ventricles, a route that is not an option in humans.\n\nThe figures circulating in community sources therefore originate neither in human measurement nor in a registration document. They tend to be derived from MOTS-c doses, which is a different substance with a different action."
+    }
+  },
+  "cycling": {
+    "notes": {
+      "cs": "Kúry ani pauzy nemají u téhle látky žádné odůvodnění, protože není z čeho vyjít. Není popsaný receptor, který by se otupil, a délka podávání se u člověka nikdy nezkoušela.",
+      "en": "Cycles and breaks have no rationale here, because there is nothing to base them on. No receptor that might be blunted has been described, and no dosing length has ever been tried in humans."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      5,
+      10
+    ],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce nebo v mrazáku, chráněný před světlem.",
+      "en": "Powder refrigerated or frozen, protected from light."
+    },
+    "storageReconstituted": {
+      "cs": "Po naředění v chladničce, netřepat. Data o stabilitě naředěného roztoku publikována nejsou, proto zde není uveden počet dnů.",
+      "en": "Refrigerated after reconstitution, do not shake. No stability data for the reconstituted solution are published, so no number of days is given here."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Ředí se jako ostatní peptidy. Voda se nechá stékat po stěně vialky a vialka se převaluje mezi prsty, netřepe.\n\nU téhle látky je ale ještě před ředěním namístě otázka, co je vlastně ve vialce. SHLP-2 se prodává vzácně, je drahý a nedá se doma ověřit ničím: nemá barvu, měřitelný ukazatel ani okamžitý účinek. To je kombinace, u které se padělek pozná nejhůř ze všech látek v tomhle katalogu.",
+      "en": "It is reconstituted like other peptides. The water is let run down the vial wall and the vial is rolled between the fingers, not shaken.\n\nBut with this substance the question of what is actually in the vial arises before reconstitution. SHLP-2 is rarely sold, expensive and verifiable at home by nothing: it has no colour, no measurable marker and no immediate effect. That is the combination in which a counterfeit is hardest to spot of any substance in this catalogue."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [],
+    "uncommon": [],
+    "serious": [],
+    "frequencyDataSource": "none",
+    "note": {
+      "cs": "Pro SHLP-2 u lidí neexistuje žádný zdroj údajů o nežádoucích účincích. Žádná klinická studie, žádná hlášení, žádný registr, ani anekdotické zprávy v množství, ze kterého by se dalo něco vyčíst.\n\nPrázdné sloupce tedy neznamenají, že látka nežádoucí účinky nemá. Znamenají, že je nikdo nesbíral a že se u téhle látky nemá kam hlásit.\n\nZ toho, co je popsané ve zvířecích pracích, by se dalo čekat spíš pomalé a nenápadné změny v metabolismu než reakce po injekci. Právě takové změny by ale bez cíleného sledování nikdo nespojil s příčinou.",
+      "en": "For SHLP-2 in humans there is no source of adverse effect data. No clinical trial, no reporting, no registry, and not even anecdotal reports in a quantity from which anything could be read.\n\nEmpty columns therefore do not mean the substance has no adverse effects. They mean nobody has collected them and that there is nowhere to report.\n\nFrom what the animal work describes, one would expect slow, inconspicuous metabolic changes rather than reactions after an injection. But such changes are exactly what nobody would connect to the cause without deliberate follow-up."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Dětský a dospívající věk",
+        "en": "Childhood and adolescence"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Aktivní nádorové onemocnění",
+        "en": "Active malignancy"
+      },
+      {
+        "cs": "Poruchy příjmu potravy v anamnéze",
+        "en": "History of an eating disorder"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Žádná data. Zásah do energetického metabolismu a do řízení příjmu potravy v době vývoje plodu není namístě.",
+          "en": "No data. Interfering with energy metabolism and appetite control while a fetus is developing is not appropriate."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Onkologická anamnéza",
+          "en": "History of cancer"
+        },
+        "concern": {
+          "cs": "Popisované působení zahrnuje bránění buněčné smrti, tedy mechanismu, kterým tělo odklízí poškozené buňky.",
+          "en": "The described action includes blocking cell death, the mechanism by which the body clears damaged cells."
+        },
+        "severity": "caution"
+      },
+      {
+        "population": {
+          "cs": "Nedospělí",
+          "en": "Minors"
+        },
+        "concern": {
+          "cs": "Žádná data. Zásah do hypotalamických okruhů řídících příjem potravy u dospívajícího není namístě.",
+          "en": "No data. Interfering with hypothalamic circuits governing food intake in an adolescent is not appropriate."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Léky na cukrovku",
+        "description": {
+          "cs": "Ve zvířecích pracích zlepšoval SHLP-2 citlivost k inzulinu. Jestli se to u člověka projeví a sčítá s léčbou, nikdo neměřil.",
+          "en": "In animal work SHLP-2 improved insulin sensitivity. Whether this occurs in humans and adds to treatment nobody has measured."
+        },
+        "severity": "low",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Nevysvětlený úbytek hmotnosti",
+        "en": "Unexplained weight loss"
+      },
+      {
+        "cs": "Příznaky nízkého cukru, tedy třes, pocení a zmatenost",
+        "en": "Signs of low blood sugar: trembling, sweating and confusion"
+      },
+      {
+        "cs": "Vyrážka nebo otok obličeje po podání",
+        "en": "Rash or facial swelling after dosing"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Glykemie nalačno nebo glykovaný hemoglobin",
+        "en": "Fasting glucose or glycated haemoglobin"
+      },
+      {
+        "cs": "Hmotnost, protože jinak není podle čeho posoudit, jestli se něco děje",
+        "en": "Weight, because otherwise there is nothing by which to judge whether anything is happening"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "mots-c",
+      "relationship": "community_practice",
+      "rationale": {
+        "cs": "Obě látky jsou zprávy z mitochondrie a v komunitní praxi se prodávají spolu jako mitochondriální sestava.\n\nMechanismy si neodporují, ale doložené o kombinaci není nic. MOTS-c má aspoň měření hladin u lidí a jednu ranou studii s upraveným analogem. SHLP-2 nemá u člověka vůbec nic.\n\nSpojit dvě látky, u kterých se doufá, že fungují, nezvyšuje pravděpodobnost, že fungují. Jen znásobí nejistotu a cenu, která je u téhle dvojice vysoká.",
+        "en": "Both substances are messages from the mitochondrion and are sold together in community practice as a mitochondrial stack.\n\nThe mechanisms do not conflict, but nothing about the combination is documented. MOTS-c at least has measurements of levels in humans and one early trial of a modified analog. SHLP-2 has nothing at all in humans.\n\nCombining two substances one hopes work does not raise the probability that they work. It only multiplies the uncertainty and the cost, which is high for this pair."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Nelze rozlišit, co dělá která látka",
+          "en": "It becomes impossible to tell which substance does what"
+        },
+        {
+          "cs": "Dvojnásobná nejistota v obsahu obou vialek",
+          "en": "Doubled uncertainty about the content of both vials"
+        }
+      ]
+    },
+    {
+      "partnerId": "humanin",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Obě látky pocházejí z téže oblasti mitochondriální DNA a v části působení se překrývají: obě brání spuštění buněčné smrti.\n\nKombinace tedy nepřidává nový mechanismus, jen zvyšuje množství látky působící stejným směrem. Přidané je jen to, čím se SHLP-2 liší, tedy popsaný vliv na hypotalamické neurony, a ten je doložený u myší.\n\nA platí tu poznámka, která u obou látek zaznívá zvlášť: bránění buněčné smrti je dvousečné, takže zdvojnásobit ho není samozřejmě lepší.",
+        "en": "Both come from the same region of mitochondrial DNA and their actions partly overlap: both block the triggering of cell death.\n\nThe combination therefore adds no new mechanism, only more substance acting in the same direction. What is added is only what makes SHLP-2 different, its described effect on hypothalamic neurons, and that is documented in mice.\n\nAnd a point that applies to both substances is relevant here: blocking cell death cuts both ways, so doubling it is not obviously better."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Zdvojený zásah do rozhodování buňky o přežití",
+          "en": "A doubled interference with the cell's survival decision"
+        },
+        {
+          "cs": "Vysoké náklady bez doloženého přínosu",
+          "en": "High cost with no documented benefit"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "research_chemical",
+    "detail": {
+      "cs": "Není registrovaným léčivem nikde na světě a nikdy nebyl v klinickém vývoji. Prodává se jako takzvaná výzkumná chemikálie.\n\nAkademický výzkum pokračuje, ale týká se buněk a hlodavců.",
+      "en": "It is not a registered medicine anywhere in the world and has never been in clinical development. It is sold as a so-called research chemical.\n\nAcademic research continues, but it concerns cells and rodents."
+    },
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaný přípravek s touhle látkou a prodej k humánnímu použití je nezákonný.\n\nNabídky se pohybují v šedé zóně takzvaných výzkumných chemikálií a jsou vzácné.",
+      "en": "There is no registered product with this substance in Czechia or the European Union and sale for human use is unlawful.\n\nOfferings sit in the grey zone of so-called research chemicals and are rare."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 174,
+    "glyph": "mitochondrial"
+  },
+  "sources": [
+    {
+      "title": "Mitochondria-derived peptide SHLP2 regulates energy homeostasis through the activation of hypothalamic neurons",
+      "url": "https://www.nature.com/articles/s41467-023-40082-7",
+      "type": "pubmed"
+    },
+    {
+      "title": "The mitochondrial-derived peptides, HumaninS14G and small humanin-like peptide 2, exhibit chaperone-like activity",
+      "url": "https://www.nature.com/articles/s41598-017-08372-5",
+      "type": "pubmed"
+    },
+    {
+      "title": "Characterizing the protective effects of SHLP2, a mitochondrial-derived peptide, in macular degeneration",
+      "url": "https://www.nature.com/articles/s41598-018-33290-5",
+      "type": "pubmed"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}
