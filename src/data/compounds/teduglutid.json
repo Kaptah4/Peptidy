@@ -1,0 +1,632 @@
+{
+  "id": "teduglutid",
+  "name": "Teduglutid",
+  "aliases": [
+    "teduglutide",
+    "Revestive",
+    "Gattex",
+    "GLP-2 analog"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "synthetic_peptide_analog",
+  "classNote": {
+    "cs": "Analog hormonu GLP-2 o 33 aminokyselinách. Od přirozené molekuly se liší jedinou záměnou na druhém místě řetězce, díky které odolá enzymu, jenž by ho jinak rozložil během minut.\n\nGLP-2 je sourozencem GLP-1, tedy hormonu, ze kterého vycházejí semaglutid a tirzepatid. Vzniká ve stejné buňce ze stejné výchozí bílkoviny, ale dělá něco úplně jiného: neovlivňuje chuť k jídlu, ale růst střevní sliznice.",
+    "en": "An analog of the hormone GLP-2, 33 amino acids long. It differs from the natural molecule by a single substitution at the second position of the chain, which lets it resist the enzyme that would otherwise break it down within minutes.\n\nGLP-2 is a sibling of GLP-1, the hormone semaglutide and tirzepatide derive from. It arises in the same cell from the same precursor protein but does something entirely different: it does not affect appetite but the growth of the intestinal lining."
+  },
+  "sequence": "HGDGSFSDEMNTILDNLAARDFINWLIQTKITD",
+  "aminoAcidCount": 33,
+  "molecularWeight": 3752,
+  "categories": [
+    "metabolic",
+    "repair"
+  ],
+  "primaryCategory": "metabolic",
+  "history": {
+    "discoveredYear": 1996,
+    "discoveredBy": "Daniel Drucker a kolegové",
+    "originalPurpose": {
+      "cs": "Vyvinut pro lidi se syndromem krátkého střeva. To je stav po rozsáhlém chirurgickém odstranění střeva, kdy zbylá část nestačí vstřebat dost živin a člověk je odkázán na výživu podávanou do žíly, často doživotně.\n\nMyšlenka byla přimět zbylé střevo, aby lépe vstřebávalo, a snížit tím závislost na nitrožilní výživě. Byl to cíl u vzácného, ale velmi závažného onemocnění.",
+      "en": "Developed for people with short bowel syndrome. That is the state after extensive surgical removal of intestine, when the remaining part cannot absorb enough nutrients and a person depends on nutrition given into a vein, often for life.\n\nThe idea was to make the remaining bowel absorb better and thereby reduce dependence on intravenous nutrition. It was a goal in a rare but very serious disease."
+    },
+    "milestones": [
+      {
+        "year": 1996,
+        "event": {
+          "cs": "Popsáno, že hormon GLP-2 podporuje růst střevní sliznice a zvyšuje její vstřebávací plochu. Objev otevřel možnost léčby tam, kde do té doby žádná nebyla.",
+          "en": "It was described that the hormone GLP-2 promotes growth of the intestinal lining and increases its absorptive surface. The discovery opened a treatment possibility where none had existed."
+        }
+      },
+      {
+        "year": 2012,
+        "event": {
+          "cs": "Schválen v Evropské unii i ve Spojených státech pro léčbu syndromu krátkého střeva. Součástí schválení je požadavek na vyšetření tlustého střeva před zahájením léčby a pak pravidelně.",
+          "en": "Approved in the European Union and the United States for short bowel syndrome. Part of the approval is a requirement for colon examination before starting treatment and regularly thereafter."
+        }
+      },
+      {
+        "year": 2019,
+        "event": {
+          "cs": "Schválení rozšířeno i na děti od jednoho roku, opět s podmínkou sledování.",
+          "en": "Approval extended to children from one year of age, again with a monitoring condition."
+        }
+      },
+      {
+        "year": 2023,
+        "event": {
+          "cs": "Objevuje se na šedém trhu jako prostředek na propustné střevo a na střevní potíže. To je použití, které nemá s registrovanou indikací nic společného a u kterého chybí právě to, co registrace vyžaduje: vyšetření střeva.",
+          "en": "It appears on the grey market as a remedy for leaky gut and digestive problems. That use has nothing to do with the registered indication and lacks precisely what the registration requires: examination of the bowel."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Registrovaný lék pro vzácné onemocnění, s dobře doloženým přínosem u přesně vymezené skupiny pacientů. Léčba probíhá ve specializovaných centrech.\n\nSoučasně se objevuje na šedém trhu k použití, pro které nebyl určen. Rozdíl mezi oběma světy je tady stejně ostrý jako u melanotanu 1, a to včetně toho, co v šedotržní verzi chybí: povinného sledování.",
+      "en": "A registered medicine for a rare disease, with well-documented benefit in a precisely defined group of patients. Treatment takes place at specialist centres.\n\nAt the same time it appears on the grey market for a use it was never intended for. The gap between the two worlds is as sharp here as with melanotan 1, including what the grey-market version lacks: mandatory monitoring."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeHours": 2,
+    "halfLifeRange": "přibližně 2 hodiny, proti sedmi minutám u přirozeného GLP-2",
+    "halfLifeSource": "manufacturer_label",
+    "halfLifeSourceCitation": "Souhrn údajů o přípravku Revestive",
+    "halfLifeNote": {
+      "cs": "Přirozený GLP-2 vydrží v krvi sedm minut. Jediná záměna aminokyseliny prodlouží tuhle dobu na dvě hodiny, protože chrání molekulu před enzymem, který ji rozkládá.\n\nJe to tentýž enzym a tentýž trik, jaký se použil u léků na cukrovku odvozených od GLP-1. Ukazuje to, jak úzká může být hranice mezi hormonem, který jako lék použít nelze, a jeho použitelnou verzí.\n\nDva hodiny jsou přitom pořád krátká doba a přípravek se podává jednou denně. Účinek ale netrvá dvě hodiny: podnět k růstu sliznice pokračuje dál, protože buňky, které se začaly dělit, se dělit nepřestanou.\n\nTo je u téhle látky podstatné. Hladina v krvi je krátká, ale její následek trvá týdny a po vysazení se sliznice postupně vrací k původnímu stavu.",
+      "en": "Natural GLP-2 lasts seven minutes in the blood. A single amino acid substitution extends that to two hours, because it protects the molecule from the enzyme that degrades it.\n\nIt is the same enzyme and the same trick used for diabetes drugs derived from GLP-1. It shows how narrow the line can be between a hormone unusable as a medicine and its usable version.\n\nTwo hours is still short and the product is given once daily. But the effect does not last two hours: the stimulus to mucosal growth continues, because cells that have begun dividing do not stop.\n\nThat matters here. The blood level is brief, but its consequence lasts weeks, and after stopping the lining gradually returns to its previous state."
+    },
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje, přestože cílem je střevo. Peptid by se rozložil dřív, než by dosáhl místa, kde má působit, a hlavně: receptory pro GLP-2 jsou na buňkách ve stěně střeva, ke kterým se dostane krví, ne z jeho vnitřku.",
+      "en": "It does not work by mouth, even though the target is the intestine. The peptide would be broken down before reaching where it should act, and more importantly: GLP-2 receptors are on cells in the bowel wall, which it reaches via the blood rather than from inside the gut."
+    },
+    "metabolism": {
+      "cs": "Rozkládá se štěpením peptidové kostry a vylučuje se ledvinami. U poruchy funkce ledvin se dávka snižuje.",
+      "en": "Broken down by cleavage of the peptide backbone and excreted by the kidneys. With impaired kidney function the dose is reduced."
+    }
+  },
+  "evidence": {
+    "grade": "A",
+    "summary": {
+      "cs": "V registrované indikaci jde o dobře doložený lék. Randomizované studie s placebem, posouzení lékovými agenturami v Evropě i v USA, měřený a klinicky významný přínos.\n\nCo je doloženo: u pacientů se syndromem krátkého střeva podávání zvyšuje vstřebávací plochu střeva a u zhruba poloviny z nich umožní snížit objem výživy podávané do žíly. U části pacientů se podařilo nitrožilní výživu vysadit úplně. Pro člověka, který na ní byl závislý roky, je to zásadní změna.\n\nCo je doloženo neblaze: podnět k růstu sliznice nerozlišuje mezi zdravou tkání a tou, která by růst neměla. Ve studiích se pozorovaly polypy a jiné novotvary ve střevě, a právě proto registrace vyžaduje vyšetření tlustého střeva před léčbou a pak pravidelně.\n\nCo doloženo není: účinek u zdravého člověka nebo u běžných střevních potíží. Žádná studie u lidí bez syndromu krátkého střeva neproběhla.\n\nTohle je jedna z mála látek v katalogu, kde je hodnocení „A\" plně zasloužené a kde přesto platí, že mimo registrovanou indikaci nevíme nic.",
+      "en": "In its registered indication it is a well-documented medicine. Randomised placebo-controlled trials, assessment by drug agencies in Europe and the US, a measured and clinically meaningful benefit.\n\nDocumented: in patients with short bowel syndrome, treatment increases the bowel's absorptive surface and allows roughly half of them to reduce the volume of nutrition given into a vein. Some patients were able to stop intravenous nutrition entirely. For someone dependent on it for years that is a fundamental change.\n\nGrimly documented: a stimulus to mucosal growth does not distinguish healthy tissue from tissue that should not grow. Polyps and other new growths in the bowel were observed in trials, and that is precisely why the registration requires colon examination before treatment and regularly thereafter.\n\nNot documented: any effect in a healthy person or in ordinary digestive complaints. No study in people without short bowel syndrome has been run.\n\nThis is one of the few substances in the catalogue where the grade \"A\" is fully deserved and where it nonetheless holds that outside the registered indication we know nothing."
+    },
+    "humanTrialCount": 12,
+    "largestHumanTrialN": 173,
+    "findings": [
+      {
+        "claim": {
+          "cs": "U pacientů se syndromem krátkého střeva umožnilo podávání snížit objem nitrožilní výživy; u části pacientů ji bylo možné vysadit zcela.",
+          "en": "In patients with short bowel syndrome, treatment allowed a reduction in intravenous nutrition volume; in some patients it could be stopped entirely."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "participantCount": 173,
+        "durationWeeks": 24,
+        "outcome": "positive",
+        "citation": "Registrační studie teduglutidu u syndromu krátkého střeva."
+      },
+      {
+        "claim": {
+          "cs": "Podávání zvyšuje výšku klků a hloubku krypt střevní sliznice, tedy vstřebávací plochu.",
+          "en": "Treatment increases villus height and crypt depth of the intestinal lining, that is the absorptive surface."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "positive",
+        "citation": "Histologická data z registračních studií."
+      },
+      {
+        "claim": {
+          "cs": "Ve studiích byly pozorovány polypy a novotvary ve střevě; registrace proto vyžaduje vyšetření tlustého střeva před léčbou a v jejím průběhu.",
+          "en": "Polyps and new growths in the bowel were observed in trials; the registration therefore requires colon examination before and during treatment."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "negative",
+        "citation": "Bezpečnostní data a podmínky registrace."
+      },
+      {
+        "claim": {
+          "cs": "Po vysazení se vstřebávací plocha střeva postupně vrací k původnímu stavu a část pacientů se vrací k nitrožilní výživě.",
+          "en": "After stopping, the bowel's absorptive surface gradually returns to its previous state and some patients return to intravenous nutrition."
+        },
+        "species": "human",
+        "studyType": "observational",
+        "outcome": "mixed",
+        "citation": "Sledování po ukončení léčby v prodloužených fázích studií."
+      }
+    ],
+    "replicationStatus": "independently_replicated"
+  },
+  "risk": {
+    "tier": "R2",
+    "reasons": [
+      {
+        "cs": "Bezpečnostní profil je dobře popsaný, ale platí pro pacienty se syndromem krátkého střeva léčené ve specializovaném centru s pravidelným vyšetřováním střeva.",
+        "en": "The safety profile is well characterised, but it applies to patients with short bowel syndrome treated at a specialist centre with regular bowel examinations."
+      },
+      {
+        "cs": "Látka podporuje růst střevní sliznice. Ten podnět nerozlišuje mezi tkání, která má růst, a polypem, který růst nemá.",
+        "en": "The substance promotes growth of the intestinal lining. That stimulus does not distinguish tissue that should grow from a polyp that should not."
+      },
+      {
+        "cs": "Registrace vyžaduje vyšetření tlustého střeva před zahájením a pak pravidelně. U šedotržního použití tahle podmínka odpadá, a je to právě ta podmínka, za které bylo schválení uděleno.",
+        "en": "The registration requires colon examination before starting and regularly thereafter. In grey-market use that condition falls away, and it is precisely the condition on which approval was granted."
+      },
+      {
+        "cs": "Popsané jsou i komplikace, které s růstem sliznice souvisejí přímo: neprůchodnost střeva, zánět žlučníku a zánět slinivky.",
+        "en": "Complications directly related to mucosal growth are also described: bowel obstruction, gallbladder inflammation and pancreatitis."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Polypy a novotvary ve střevě",
+        "en": "Polyps and new growths in the bowel"
+      },
+      {
+        "cs": "Neprůchodnost střeva",
+        "en": "Bowel obstruction"
+      },
+      {
+        "cs": "Zánět žlučníku a onemocnění žlučových cest",
+        "en": "Gallbladder inflammation and biliary tract disease"
+      },
+      {
+        "cs": "Zánět slinivky břišní",
+        "en": "Pancreatitis"
+      },
+      {
+        "cs": "Zhoršení srdečního selhání při zadržování tekutin",
+        "en": "Worsening heart failure with fluid retention"
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Podpora růstu sliznice u člověka s nepoznaným polypem nebo časným nádorem střeva je hlavní obava. Není teoretická v obvyklém smyslu: registrace vyžaduje kolonoskopii právě kvůli ní.",
+        "en": "Promoting mucosal growth in someone with an undetected polyp or early bowel cancer is the main concern. It is not theoretical in the usual sense: the registration requires colonoscopy precisely because of it."
+      },
+      {
+        "cs": "Růst sliznice ve zúženém úseku střeva může vést k neprůchodnosti. U člověka s onemocněním střev, který látku užívá bez vyšetření, je to konkrétní riziko.",
+        "en": "Mucosal growth in a narrowed segment of bowel can cause obstruction. In someone with bowel disease taking the substance without examination that is a concrete risk."
+      },
+      {
+        "cs": "Účinek po vysazení odezní a sliznice se vrací k původnímu stavu. U registrované indikace to znamená návrat k nitrožilní výživě; mimo ni to znamená, že jakýkoli pozorovaný přínos vyžaduje trvalé podávání.",
+        "en": "The effect subsides after stopping and the lining returns to its previous state. In the registered indication that means returning to intravenous nutrition; outside it, it means any observed benefit requires continuous dosing."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Ve střevě jsou buňky, které po jídle vyplavují dva příbuzné hormony. Jeden z nich, GLP-1, hlásí sytost a je základem léků na cukrovku a obezitu. Druhý, GLP-2, dělá něco docela jiného: říká střevní sliznici, aby rostla.\n\nStřevní sliznice se obnovuje rychleji než jakákoli jiná tkáň v těle a její povrch je zvětšený klky, drobnými výběžky, které mnohonásobně zvyšují vstřebávací plochu. GLP-2 tenhle růst podporuje: klky se prodlužují, buňky se dělí rychleji a vstřebávání se zlepšuje.\n\nU člověka, kterému chirurgové museli odebrat většinu střeva, je právě tohle to, co potřebuje. Zbylý úsek se přizpůsobí a začne vstřebávat víc, takže výživy podávané do žíly je potřeba míň.\n\nAle podnět k růstu je jen podnět. Nedokáže rozlišit, které buňky mají růst a které ne. Pokud je ve střevě polyp, dostane stejný signál jako zdravá sliznice.\n\nProto je součástí schválení požadavek na vyšetření tlustého střeva před léčbou a v jejím průběhu. Není to opatrnost navíc; je to podmínka, za které byl přípravek uznán za přijatelný.",
+    "en": "In the intestine there are cells that release two related hormones after a meal. One, GLP-1, signals fullness and underlies the drugs for diabetes and obesity. The other, GLP-2, does something quite different: it tells the intestinal lining to grow.\n\nThe intestinal lining renews faster than any other tissue in the body, and its surface is enlarged by villi, tiny projections that multiply the absorptive area. GLP-2 promotes that growth: villi lengthen, cells divide faster and absorption improves.\n\nFor someone whose surgeons had to remove most of their intestine, that is exactly what is needed. The remaining segment adapts and starts absorbing more, so less nutrition needs to be given into a vein.\n\nBut a growth stimulus is only a stimulus. It cannot distinguish which cells should grow and which should not. If there is a polyp in the bowel, it receives the same signal as healthy lining.\n\nHence the approval requires colon examination before and during treatment. It is not extra caution; it is the condition on which the product was deemed acceptable."
+  },
+  "mechanismSimple": {
+    "cs": "Napodobuje střevní hormon, který říká sliznici, aby rostla a lépe vstřebávala. U lidí, kterým chybí většina střeva, to znamená menší závislost na výživě do žíly. Podnět k růstu ale nerozlišuje mezi zdravou sliznicí a polypem, a proto schválení vyžaduje kontrolní vyšetření střeva.",
+    "en": "It mimics the gut hormone that tells the lining to grow and absorb better. In people missing most of their intestine that means less dependence on intravenous nutrition. But a growth stimulus does not distinguish healthy lining from a polyp, which is why the approval requires bowel examinations."
+  },
+  "claimedUses": [
+    {
+      "cs": "Syndrom krátkého střeva",
+      "en": "Short bowel syndrome"
+    },
+    {
+      "cs": "Propustné střevo",
+      "en": "Leaky gut"
+    },
+    {
+      "cs": "Zánětlivé onemocnění střev",
+      "en": "Inflammatory bowel disease"
+    },
+    {
+      "cs": "Zlepšení vstřebávání živin",
+      "en": "Improved nutrient absorption"
+    },
+    {
+      "cs": "Obecné střevní zdraví",
+      "en": "General gut health"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Zvětšení vstřebávací plochy střeva",
+      "en": "Increased absorptive surface of the intestine"
+    },
+    {
+      "cs": "Snížení potřeby nitrožilní výživy u syndromu krátkého střeva",
+      "en": "Reduced need for intravenous nutrition in short bowel syndrome"
+    },
+    {
+      "cs": "Vznik polypů a novotvarů ve střevě",
+      "en": "Formation of polyps and new growths in the bowel"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Léčí propustné střevo, protože posiluje střevní sliznici.",
+        "en": "It heals leaky gut, because it strengthens the intestinal lining."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Že látka podporuje růst střevní sliznice, je doloženo. Zbytek tvrzení má dvě slabá místa.\n\nZa prvé, propustné střevo není diagnóza v běžném lékařském smyslu. Zvýšená propustnost střevní stěny se dá měřit a u některých onemocnění se skutečně vyskytuje, ale jako samostatná příčina potíží doložená není. Léčit stav, který není definovaný, je obtížné i s účinnou látkou.\n\nZa druhé, a to je podstatnější: u lidí bez syndromu krátkého střeva neproběhla žádná studie. Není známo, co podávání udělá se zdravou sliznicí, která nemá důvod dorůstat.\n\nA k tomu se přidává riziko. Registrace vyžaduje kolonoskopii kvůli riziku růstu polypů. Užívat látku bez toho vyšetření znamená vzít si rizikovou část a vynechat pojistku.",
+        "en": "That the substance promotes growth of the intestinal lining is documented. The rest of the claim has two weak points.\n\nFirst, leaky gut is not a diagnosis in the ordinary medical sense. Increased permeability of the bowel wall can be measured and does occur in some diseases, but as an independent cause of symptoms it is not documented. Treating a condition that is not defined is hard even with an effective substance.\n\nSecond, and more importantly: no study has been run in people without short bowel syndrome. What administration does to a healthy lining that has no reason to regrow is unknown.\n\nAnd the risk is added on top. The registration requires colonoscopy because of the risk of polyp growth. Taking the substance without that examination means taking the risky part and skipping the safeguard."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Je to jen GLP-2, sourozenec semaglutidu, takže je to podobně bezpečné.",
+        "en": "It's just GLP-2, semaglutide's sibling, so it's similarly safe."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Příbuznost je skutečná a je zajímavá: oba hormony vznikají ve stejné buňce ze stejné výchozí bílkoviny. Tím ale podobnost končí.\n\nGLP-1 působí na chuť k jídlu a na slinivku. GLP-2 působí na růst střevní sliznice. Jsou to úplně jiné děje s úplně jinými riziky.\n\nSemaglutid nezpůsobuje růst tkáně ve střevě a jeho registrace nevyžaduje kolonoskopii. U teduglutidu ji registrace vyžaduje, a to je rozdíl, který ukazuje, jak málo se dá z příbuznosti hormonů usuzovat.",
+        "en": "The kinship is real and interesting: both hormones arise in the same cell from the same precursor protein. The similarity ends there.\n\nGLP-1 acts on appetite and the pancreas. GLP-2 acts on growth of the intestinal lining. These are entirely different processes with entirely different risks.\n\nSemaglutide does not cause tissue growth in the bowel and its registration requires no colonoscopy. Teduglutide's registration does, and that difference shows how little can be inferred from hormonal kinship."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Když je to schválený lék na střevo, na střevní potíže to pomůže.",
+        "en": "Since it's an approved bowel medicine, it will help digestive problems."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Schválení se týká syndromu krátkého střeva, což je stav po chirurgickém odstranění většiny střeva. Nemá s běžnými střevními potížemi nic společného.\n\nU pacienta se syndromem krátkého střeva je problém v tom, že chybí vstřebávací plocha. Látka ji zvětší a tím pomůže. U člověka, který má střevo celé, žádná chybějící plocha není a není co zvětšovat.\n\nBěžné střevní potíže mají jiné příčiny: dráždivý tračník, nesnášenlivost některých potravin, celiakii, zánětlivé onemocnění střev, změny střevní mikroflóry. Na žádnou z nich teduglutid nemíří a u žádné nebyl zkoumán.",
+        "en": "The approval covers short bowel syndrome, the state after surgical removal of most of the intestine. It has nothing to do with ordinary digestive complaints.\n\nIn a patient with short bowel syndrome the problem is missing absorptive surface. The substance increases it and thereby helps. In someone with an intact bowel there is no missing surface and nothing to increase.\n\nOrdinary digestive problems have other causes: irritable bowel syndrome, food intolerances, coeliac disease, inflammatory bowel disease, changes in gut flora. Teduglutide targets none of these and has been studied in none of them."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "approved_label",
+    "route": [
+      "subcutaneous"
+    ],
+    "unit": "mg",
+    "startingDose": "registrační dávka 0,05 mg na kilogram tělesné hmotnosti jednou denně",
+    "maintenanceDose": "0,05 mg na kilogram denně; při poruše funkce ledvin se dávka snižuje na polovinu",
+    "maxReported": "u dospělého s hmotností 70 kg jde o 3,5 mg denně",
+    "frequency": "jednou denně",
+    "timing": {
+      "cs": "Kdykoli během dne, nezávisle na jídle, ale nejlépe ve stejnou dobu. Místa vpichu se střídají, protože se podává denně a dlouhodobě.",
+      "en": "At any time of day, independently of meals, but preferably at the same time. Injection sites are rotated, because it is given daily and long-term."
+    },
+    "notes": {
+      "cs": "Registrační dávkování vychází z tělesné hmotnosti a předpokládá léčbu ve specializovaném centru. Součástí léčby je pravidelné vyšetření tlustého střeva a sledování funkce ledvin, jater a žlučníku.\n\nJak se to dělá mimo lékárnu: registrovaný přípravek se dodává jako prášek s vlastním rozpouštědlem a s odměřenou dávkou. Na šedém trhu se teduglutid prodává jako lyofilizovaný prášek ve vialkách po 5 nebo 10 mg a dávkuje se odhadem.\n\nPřepočet: vialka 10 mg naředěná 1 ml bakteriostatické vody dá 10 mg/ml, tedy 0,1 mg na jeden dílek inzulinové stříkačky U-100. Registrační dávka pro člověka o hmotnosti 70 kg, tedy 3,5 mg, je pak 35 dílků.\n\nA poznámka, která je u téhle látky důležitější než jakékoli číslo: registrace vyžaduje kolonoskopii před zahájením léčby. Nejde o formalitu. Vyšetření má najít polypy dřív, než dostanou podnět k růstu, a je to jediná pojistka, kterou tahle léčba má.",
+      "en": "The registered dosing is based on body weight and assumes treatment at a specialist centre. Regular colon examination and monitoring of kidney, liver and gallbladder function are part of the treatment.\n\nHow it is done outside a pharmacy: the registered product comes as powder with its own solvent and a metered dose. On the grey market teduglutide is sold as lyophilised powder in 5 or 10 mg vials and dosed by estimation.\n\nConversion: a 10 mg vial reconstituted with 1 ml of bacteriostatic water gives 10 mg/ml, i.e. 0.1 mg per mark on a U-100 insulin syringe. The registered dose for a 70 kg person, 3.5 mg, is then 35 marks.\n\nAnd a note more important here than any number: the registration requires a colonoscopy before starting treatment. It is not a formality. The examination is meant to find polyps before they receive a growth stimulus, and it is the only safeguard this treatment has."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "dlouhodobé souvislé podávání; registrační studie a jejich prodloužení trvaly roky",
+    "notes": {
+      "cs": "Necykluje se. U syndromu krátkého střeva jde o dlouhodobou léčbu, protože po vysazení se sliznice postupně vrací k původnímu stavu a část pacientů se vrací k nitrožilní výživě.\n\nTo je informace, která patří i k jakémukoli použití mimo indikaci: účinek na sliznici trvá jen po dobu podávání. Nejde tedy o kúru, po které něco zůstane, ale o trvalé udržování stavu.",
+      "en": "It is not cycled. In short bowel syndrome it is long-term treatment, because after stopping the lining gradually returns to its previous state and some patients return to intravenous nutrition.\n\nThat applies to any off-label use too: the effect on the lining lasts only while dosing continues. It is not a course that leaves something behind but the continuous maintenance of a state."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      1.25,
+      5,
+      10
+    ],
+    "diluent": "registrovaný přípravek se ředí rozpouštědlem dodaným v balení; prášek z neregulovaného trhu bakteriostatickou vodou",
+    "storageLyophilized": {
+      "cs": "Prášek podle pokynů výrobce, u registrovaného přípravku při pokojové teplotě, chráněný před světlem. Prášek z neregulovaného trhu v chladničce.",
+      "en": "Powder per the manufacturer's instructions; for the registered product at room temperature, protected from light. Powder from the unregulated market refrigerated."
+    },
+    "storageReconstituted": {
+      "cs": "Registrovaný přípravek se po naředění podává do několika hodin. Pro vlastnoručně naředěný prášek žádná ověřená lhůta neexistuje.",
+      "en": "The registered product is given within a few hours of reconstitution. For self-reconstituted powder no validated period exists."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Registrovaný přípravek přichází s vlastním rozpouštědlem a s návodem, kde je dávka odměřená podle hmotnosti pacienta.\n\nU prášku ze šedého trhu platí obvyklý postup: voda po stěně vialky, převalovat, netřepat.\n\nU téhle látky ale technika ředění není to hlavní, co odlišuje registrované použití od šedotržního. Rozdíl je v tom, co léčbu provází. Registrovaná léčba znamená vyšetření střeva před zahájením, pravidelné kontroly v jejím průběhu a sledování žlučníku, slinivky a ledvin.\n\nKdo si přípravek podává sám kvůli střevním potížím, si bere látku, která podporuje růst tkáně ve střevě, a vynechává právě to vyšetření, kvůli kterému bylo schválení podmíněné.",
+      "en": "The registered product comes with its own solvent and instructions, with the dose measured according to the patient's weight.\n\nFor grey-market powder the usual procedure applies: water down the vial wall, roll, do not shake.\n\nWith this substance, though, reconstitution technique is not the main thing separating registered from grey-market use. The difference lies in what accompanies the treatment. Registered treatment means bowel examination before starting, regular checks during it, and monitoring of the gallbladder, pancreas and kidneys.\n\nSomeone injecting it themselves for digestive complaints is taking a substance that promotes tissue growth in the bowel while skipping the very examination on which the conditional approval rests."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [
+      {
+        "cs": "Bolest a nadýmání břicha",
+        "en": "Abdominal pain and bloating"
+      },
+      {
+        "cs": "Nevolnost",
+        "en": "Nausea"
+      },
+      {
+        "cs": "Reakce v místě vpichu",
+        "en": "Injection site reactions"
+      },
+      {
+        "cs": "Otok kolem vývodu stomie u pacientů, kteří ji mají",
+        "en": "Swelling around a stoma in patients who have one"
+      }
+    ],
+    "common": [
+      {
+        "cs": "Zvracení",
+        "en": "Vomiting"
+      },
+      {
+        "cs": "Zadržování tekutin a otoky",
+        "en": "Fluid retention and swelling"
+      },
+      {
+        "cs": "Bolest hlavy",
+        "en": "Headache"
+      },
+      {
+        "cs": "Nechutenství",
+        "en": "Loss of appetite"
+      },
+      {
+        "cs": "Chřipce podobné příznaky",
+        "en": "Flu-like symptoms"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Polypy ve střevě",
+        "en": "Bowel polyps"
+      },
+      {
+        "cs": "Zúžení nebo neprůchodnost střeva",
+        "en": "Bowel narrowing or obstruction"
+      },
+      {
+        "cs": "Onemocnění žlučníku a žlučových cest",
+        "en": "Gallbladder and biliary tract disease"
+      },
+      {
+        "cs": "Zánět slinivky břišní",
+        "en": "Pancreatitis"
+      }
+    ],
+    "serious": [
+      {
+        "cs": "Novotvary ve střevě",
+        "en": "New growths in the bowel"
+      },
+      {
+        "cs": "Neprůchodnost střeva vyžadující zákrok",
+        "en": "Bowel obstruction requiring intervention"
+      },
+      {
+        "cs": "Zhoršení srdečního selhání při zadržování tekutin",
+        "en": "Worsening heart failure with fluid retention"
+      }
+    ],
+    "frequencyDataSource": "clinical_trials",
+    "onsetTiming": {
+      "cs": "Trávicí potíže se objevují v prvních týdnech léčby. Změny na střevní sliznici, včetně polypů, se rozvíjejí postupně a zjistí se jen vyšetřením.",
+      "en": "Digestive problems appear in the first weeks of treatment. Changes in the intestinal lining, polyps included, develop gradually and are found only by examination."
+    },
+    "reversibility": {
+      "cs": "Trávicí potíže a zadržování tekutin po vysazení odezní a sliznice se vrací k původnímu stavu. Polypy a novotvary samy nezmizí a vyžadují odstranění.",
+      "en": "Digestive problems and fluid retention resolve after stopping and the lining returns to its previous state. Polyps and new growths do not disappear on their own and require removal."
+    },
+    "note": {
+      "cs": "Frekvence pocházejí z registračních studií a z hlášení po uvedení na trh, tedy z dobrého zdroje.\n\nJedna položka v tomhle seznamu ale vyžaduje zvláštní pozornost. Polypy a novotvary ve střevě se neprojeví jako nežádoucí účinek, který by uživatel pocítil. Nebolí, neomezují a člověk o nich neví. Zjistí se jedině vyšetřením.\n\nProto je u téhle látky sledování součástí schválení. A proto je i seznam nežádoucích účinků u šedotržního použití klamavý: to nejzávažnější, co se může stát, nemá žádné příznaky.",
+      "en": "The frequencies come from registration trials and post-marketing reporting, a good source.\n\nOne item on this list requires special attention, though. Polyps and new growths in the bowel do not present as an adverse effect a user would feel. They do not hurt, do not restrict, and a person does not know about them. They are found only by examination.\n\nThat is why monitoring is part of the approval for this substance. And it is why the adverse effect list is deceptive for grey-market use: the gravest thing that can happen has no symptoms."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Nádorové onemocnění trávicího traktu, aktivní i v posledních pěti letech",
+        "en": "Cancer of the digestive tract, active or within the past five years"
+      },
+      {
+        "cs": "Aktivní nádorové onemocnění jakéhokoli typu",
+        "en": "Active cancer of any type"
+      },
+      {
+        "cs": "Známá přecitlivělost na léčivou látku",
+        "en": "Known hypersensitivity to the active substance"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Polypy ve střevě v anamnéze",
+        "en": "History of bowel polyps"
+      },
+      {
+        "cs": "Onemocnění žlučníku nebo slinivky",
+        "en": "Gallbladder or pancreatic disease"
+      },
+      {
+        "cs": "Srdeční selhání",
+        "en": "Heart failure"
+      },
+      {
+        "cs": "Onemocnění ledvin",
+        "en": "Kidney disease"
+      },
+      {
+        "cs": "Zánětlivé onemocnění střev se zúžením",
+        "en": "Inflammatory bowel disease with strictures"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Kdokoli užívající látku bez vyšetření střeva",
+          "en": "Anyone taking the substance without a bowel examination"
+        },
+        "concern": {
+          "cs": "Registrace vyžaduje kolonoskopii před zahájením léčby a pak pravidelně, protože látka podporuje růst tkáně ve střevě. Bez vyšetření se podává růstový podnět do prostředí, o kterém se neví, co obsahuje.",
+          "en": "The registration requires a colonoscopy before starting and regularly thereafter, because the substance promotes tissue growth in the bowel. Without an examination, a growth stimulus is applied to an environment whose contents are unknown."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé s nádorem trávicího traktu v anamnéze",
+          "en": "People with a history of digestive tract cancer"
+        },
+        "concern": {
+          "cs": "Kontraindikováno. Podpora růstu sliznice u člověka, který prodělal nádor střeva, je zásah přesně tam, kde by neměl být.",
+          "en": "Contraindicated. Promoting mucosal growth in someone who has had bowel cancer is an intervention exactly where it should not be."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé s běžnými střevními potížemi",
+          "en": "People with ordinary digestive complaints"
+        },
+        "concern": {
+          "cs": "Žádná data. Registrace se týká stavu po odstranění většiny střeva. U člověka s celým střevem není co zvětšovat a riziko zůstává stejné.",
+          "en": "No data. The registration covers the state after removal of most of the intestine. In someone with an intact bowel there is nothing to enlarge, and the risk remains the same."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Data chybí. Podávání látky podporující růst tkáně v těhotenství není namístě.",
+          "en": "Data are lacking. Giving a substance that promotes tissue growth in pregnancy is not appropriate."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Léky podávané ústy s úzkým terapeutickým rozmezím",
+        "description": {
+          "cs": "Zlepšené vstřebávání ve střevě může zvýšit hladiny léků užívaných ústy. U léků, kde na hladině přesně záleží, je to podstatné.",
+          "en": "Improved intestinal absorption can raise the levels of medicines taken by mouth. For drugs where the level matters precisely, that is significant."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Léky odvodňovací a léčba srdečního selhání",
+        "description": {
+          "cs": "Látka může vést k zadržování tekutin. U člověka se srdečním selháním to jde proti smyslu léčby.",
+          "en": "The substance can cause fluid retention. In someone with heart failure that works against the purpose of treatment."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Silná bolest břicha se zvracením a zástavou odchodu plynů, což může znamenat neprůchodnost střeva",
+        "en": "Severe abdominal pain with vomiting and no passage of gas, which can mean bowel obstruction"
+      },
+      {
+        "cs": "Krev ve stolici",
+        "en": "Blood in the stool"
+      },
+      {
+        "cs": "Silná bolest pod pravým žeberním obloukem nebo v nadbřišku vystřelující do zad",
+        "en": "Severe pain under the right rib cage or in the upper abdomen radiating to the back"
+      },
+      {
+        "cs": "Otoky nohou a dušnost",
+        "en": "Leg swelling and breathlessness"
+      },
+      {
+        "cs": "Zežloutnutí očního bělma",
+        "en": "Yellowing of the whites of the eyes"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Kolonoskopie před zahájením a pak pravidelně, protože je to jediný způsob, jak zachytit to nejzávažnější",
+        "en": "Colonoscopy before starting and regularly thereafter, since it is the only way to catch the gravest problem"
+      },
+      {
+        "cs": "Jaterní testy a ukazatele funkce žlučníku",
+        "en": "Liver tests and measures of gallbladder function"
+      },
+      {
+        "cs": "Ledvinné funkce",
+        "en": "Kidney function"
+      },
+      {
+        "cs": "Tělesná hmotnost a otoky",
+        "en": "Body weight and swelling"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "bpc-157",
+      "relationship": "avoid",
+      "rationale": {
+        "cs": "Obě látky se v komunitní praxi používají na střevo a obě podporují růst a obnovu tkáně, jen jinou cestou. Kombinace se objevuje s odůvodněním, že se doplňují.\n\nSčítá se tím ale právě to, co je u teduglutidu důvodem povinného vyšetření střeva: podnět k růstu tkáně v prostředí, kde nikdo neví, co roste.\n\nU teduglutidu je riziko polypů doložené a registrace kvůli němu vyžaduje kolonoskopii. Přidat k němu další látku podporující růst a hojení znamená zesílit právě tu složku, kvůli které je léčba podmíněná dohledem.",
+        "en": "Both substances are used in community practice for the gut and both promote tissue growth and renewal, by different routes. The combination appears with the rationale that they complement each other.\n\nWhat adds up is precisely what makes bowel examination mandatory with teduglutide: a stimulus to tissue growth in an environment where nobody knows what is growing.\n\nFor teduglutide the risk of polyps is documented and the registration requires colonoscopy because of it. Adding another substance that promotes growth and healing means amplifying exactly the component that makes the treatment conditional on supervision."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Sečtený podnět k růstu tkáně ve střevě",
+          "en": "Additive stimulus to tissue growth in the bowel"
+        },
+        {
+          "cs": "Zesílení právě toho účinku, kvůli kterému registrace vyžaduje kolonoskopii",
+          "en": "Amplification of the very effect for which the registration requires colonoscopy"
+        },
+        {
+          "cs": "Při potížích nelze určit, která z látek je způsobila",
+          "en": "If problems arise, it is impossible to tell which substance caused them"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "approved_drug",
+    "detail": {
+      "cs": "Registrovaný lék na předpis v Evropské unii i ve Spojených státech, v jediné indikaci u vzácného onemocnění. Léčba probíhá ve specializovaných centrech.\n\nSoučástí registrace je požadavek na vyšetření tlustého střeva před zahájením a v průběhu léčby. Jde tedy o schválení podmíněné sledováním, podobně jako u melanotanu 1.",
+      "en": "A registered prescription medicine in the European Union and the United States, in a single indication for a rare disease. Treatment takes place at specialist centres.\n\nPart of the registration is a requirement for colon examination before and during treatment. It is therefore an approval conditional on monitoring, similar to melanotan 1."
+    },
+    "approvedIndications": [
+      {
+        "cs": "Syndrom krátkého střeva u dospělých a dětí od jednoho roku",
+        "en": "Short bowel syndrome in adults and children from one year of age"
+      }
+    ],
+    "approvedIn": [
+      "EU",
+      "CZ",
+      "US"
+    ],
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice registrovaný a dostupný na předpis, s léčbou vázanou na specializovaná centra a s úhradou omezenou na schválenou indikaci.\n\nNabídky prášku ze šedého trhu se registrované jakosti ani schválené indikace netýkají. Podstatnější než právní stránka je ale to, co v šedotržní verzi chybí: vyšetření střeva, které je u téhle léčby jedinou pojistkou.",
+      "en": "Registered and available on prescription in Czechia, with treatment restricted to specialist centres and reimbursement limited to the approved indication.\n\nGrey-market powder offerings relate neither to registered quality nor to the approved indication. More important than the legal side, though, is what the grey-market version lacks: the bowel examination that is this treatment's only safeguard."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 161,
+    "glyph": "metabolic"
+  },
+  "sources": [
+    {
+      "title": "EMA — Revestive, informace o přípravku",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/revestive",
+      "type": "regulatory"
+    },
+    {
+      "title": "Teduglutide in short bowel syndrome — STEPS trials",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=teduglutide+short+bowel+syndrome+trial",
+      "type": "pubmed"
+    },
+    {
+      "title": "Přehled publikací k teduglutidu na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=teduglutide",
+      "type": "pubmed"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

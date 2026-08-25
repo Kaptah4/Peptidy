@@ -1,0 +1,554 @@
+{
+  "id": "cerebrolysin",
+  "name": "Cerebrolysin",
+  "aliases": [
+    "cerebrolysin",
+    "FPF-1070",
+    "peptidový výtažek z mozku"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "natural_peptide",
+  "classNote": {
+    "cs": "Není to jedna látka, ale směs. Vyrábí se enzymatickým rozkladem mozkové tkáně prasat a obsahuje směs krátkých peptidů a volných aminokyselin.\n\nTo je u tohohle katalogu výjimka. Všechny ostatní položky jsou definované molekuly, u kterých se dá říct, co přesně je ve vialce. Tady je obsahem výtažek, jehož přesné složení se popsat nedá a mezi šaržemi se může lišit.\n\nZ toho plyne i to, proč se u něj neuvádí sekvence ani molekulová hmotnost: takové údaje u směsi nedávají smysl.",
+    "en": "It is not one substance but a mixture. It is made by enzymatic breakdown of pig brain tissue and contains a mix of short peptides and free amino acids.\n\nThat is an exception in this catalogue. Every other entry is a defined molecule for which it can be said what exactly is in the vial. Here the contents are an extract whose precise composition cannot be described and may vary between batches.\n\nHence no sequence or molecular weight is given: such figures make no sense for a mixture."
+  },
+  "categories": [
+    "nootropic"
+  ],
+  "primaryCategory": "nootropic",
+  "history": {
+    "discoveredYear": 1954,
+    "discoveredBy": "Ebewe Pharma, Rakousko",
+    "originalPurpose": {
+      "cs": "Vznikl v době, kdy byla představa o léčbě jiná než dnes. Myšlenka zněla, že když se poškozenému mozku dodají stavební látky z mozkové tkáně, bude se snáz opravovat.\n\nDnes by takový postup nikdo nezvolil, protože se ví, že peptidy z krve do mozku většinou neprojdou. V padesátých letech to ale byla legitimní úvaha a přípravek se používá dodnes.",
+      "en": "It arose at a time when ideas about treatment differed from today's. The thinking was that supplying a damaged brain with building materials from brain tissue would help it repair itself.\n\nToday nobody would choose that approach, because peptides are known mostly not to cross from blood into the brain. In the 1950s, though, it was a legitimate idea, and the product is still in use."
+    },
+    "milestones": [
+      {
+        "year": 1954,
+        "event": {
+          "cs": "Uveden na trh v Rakousku. Registrace pochází z doby, kdy byly nároky na doložení účinnosti nesrovnatelně nižší než dnes.",
+          "en": "Launched in Austria. The registration dates from a time when the requirements for demonstrating efficacy were incomparably lower than today."
+        }
+      },
+      {
+        "year": 2000,
+        "event": {
+          "cs": "Rozšíření do desítek zemí, hlavně ve východní Evropě a v Asii. V zemích s nejpřísnějším schvalováním registrován nikdy nebyl.",
+          "en": "Expansion into dozens of countries, mainly in Eastern Europe and Asia. It was never registered in the countries with the strictest approval requirements."
+        }
+      },
+      {
+        "year": 2020,
+        "event": {
+          "cs": "Souhrnná analýza studií u cévní mozkové příhody dochází k závěru, že přínos není prokázán. Jde o práci nezávislé mezinárodní skupiny, která hodnotí kvalitu důkazů.",
+          "en": "A pooled analysis of stroke trials concludes that benefit is not demonstrated. The work comes from an independent international group that assesses evidence quality."
+        }
+      },
+      {
+        "year": 2023,
+        "event": {
+          "cs": "Přesto zůstává v řadě zemí běžně předepisovaným lékem a objevuje se i na šedém trhu jako nootropikum.",
+          "en": "It nonetheless remains a routinely prescribed medicine in many countries and appears on the grey market as a nootropic."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Registrovaný lék ve velkém počtu zemí, s desetiletími používání a s velkým počtem studií. Zároveň látka, u které nezávislé souhrnné analýzy přínos nepotvrdily.\n\nJe to jeden z nejnázornějších příkladů rozdílu mezi tím, co se předepisuje, a tím, co je doloženo. Přípravek se drží hlavně setrvačností: lékaři jsou na něj zvyklí, pacienti ho očekávají a bezpečnostní profil je příznivý.",
+      "en": "A registered medicine in a large number of countries, with decades of use and many trials. At the same time a substance whose benefit independent pooled analyses have not confirmed.\n\nIt is one of the clearest illustrations of the gap between what is prescribed and what is documented. The product persists mainly by inertia: doctors are used to it, patients expect it, and the safety profile is favourable."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeSource": "unknown",
+    "halfLifeNote": {
+      "cs": "U směsi peptidů nedává poločas smysl jako jedno číslo. Každá složka se chová jinak a přesné složení není známo.\n\nPodstatnější je jiná otázka: dostane se cokoli z podaného přípravku do mozku? Výrobce tvrdí, že ano, a odkazuje na práce, které to mají doložit. Nezávislé potvrzení ale chybí a obecně platí, že peptidy hematoencefalickou bariérou neprocházejí.\n\nTohle je u přípravku, jehož celý smysl spočívá v působení na mozek, zásadní neznámá. Kdyby se do mozku nedostalo nic, byl by výsledek podávání totéž co podání směsi aminokyselin, tedy prakticky nic.\n\nPodává se nitrožilně nebo nitrosvalově, v sériích infuzí trvajících několik týdnů.",
+      "en": "For a mixture of peptides a half-life makes no sense as a single figure. Each component behaves differently and the exact composition is unknown.\n\nA different question matters more: does anything from the administered product reach the brain? The manufacturer says it does and cites work meant to show it. Independent confirmation is lacking, and as a rule peptides do not cross the blood-brain barrier.\n\nFor a product whose entire purpose is to act on the brain, that is a fundamental unknown. If nothing reached the brain, the result of administration would be the same as giving a mixture of amino acids, which is to say practically nothing.\n\nIt is given intravenously or intramuscularly, in series of infusions lasting several weeks."
+    },
+    "oralBioavailability": {
+      "cs": "Ústy se nepodává. Peptidy by se v trávicím traktu rozložily na aminokyseliny.",
+      "en": "It is not given by mouth. The peptides would be broken down into amino acids in the digestive tract."
+    },
+    "metabolism": {
+      "cs": "Peptidy ve směsi se rozkládají na aminokyseliny jako běžná bílkovina.",
+      "en": "The peptides in the mixture are broken down into amino acids like ordinary protein."
+    }
+  },
+  "evidence": {
+    "grade": "B",
+    "summary": {
+      "cs": "Cerebrolysin má v tomhle katalogu neobvyklé postavení: studií je hodně, jsou humánní a randomizované, a přesto přínos doložen není.\n\nCo existuje: desítky klinických studií u cévní mozkové příhody, u poranění mozku, u demence. Mnohé z nich vycházejí příznivě. Registrace v desítkách zemí.\n\nCo z toho plyne po nezávislém posouzení: souhrnné analýzy provedené skupinami, které hodnotí kvalitu důkazů, docházejí k závěru, že přínos u cévní mozkové příhody prokázán není. Studie byly často menší, metodicky slabší nebo pocházely z prostředí, kde je hodnocení volnější.\n\nTohle je jiný případ než u většiny položek v katalogu. Nechybí tu data. Data jsou, jen po pečlivém prozkoumání nestačí.\n\nA je tu ještě jedna okolnost, kterou stojí za to říct: u pacienta po mrtvici je nabídnout něco lepší než nenabídnout nic, a to i pro lékaře. Přípravek s příznivým bezpečnostním profilem a nejistým účinkem se v takové situaci předepisuje snadno.",
+      "en": "Cerebrolysin holds an unusual position in this catalogue: there are many trials, they are human and randomised, and yet benefit is not demonstrated.\n\nWhat exists: dozens of clinical trials in stroke, brain injury and dementia. Many of them come out favourable. Registration in dozens of countries.\n\nWhat follows after independent assessment: pooled analyses by groups that grade evidence quality conclude that benefit in stroke is not demonstrated. The trials were often smaller, methodologically weaker, or came from settings where assessment is looser.\n\nThis is a different case from most entries in this catalogue. Data are not missing. Data exist; they simply do not suffice on careful examination.\n\nAnd one more circumstance is worth stating: for a patient after a stroke, offering something is better than offering nothing, for the doctor too. A product with a favourable safety profile and an uncertain effect is easily prescribed in that situation."
+    },
+    "humanTrialCount": 40,
+    "largestHumanTrialN": 1070,
+    "findings": [
+      {
+        "claim": {
+          "cs": "Souhrnná analýza randomizovaných studií u cévní mozkové příhody nepotvrdila přínos na úmrtnost ani na míru postižení.",
+          "en": "A pooled analysis of randomised stroke trials did not confirm benefit on mortality or on degree of disability."
+        },
+        "species": "human",
+        "studyType": "meta_analysis",
+        "participantCount": 6000,
+        "outcome": "negative",
+        "citation": "Nezávislé souhrnné hodnocení studií cerebrolysinu u cévní mozkové příhody."
+      },
+      {
+        "claim": {
+          "cs": "Jednotlivé studie u poranění mozku a u demence popisovaly zlepšení poznávacích funkcí; kvalita těchto studií byla různá.",
+          "en": "Individual trials in brain injury and dementia described improved cognitive function; the quality of those trials varied."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "mixed",
+        "citation": "Klinické studie cerebrolysinu u traumatického poškození mozku a demence."
+      },
+      {
+        "claim": {
+          "cs": "Snášenlivost byla ve studiích dobrá, nejčastěji šlo o návaly a pocit tepla během infuze.",
+          "en": "Tolerability in trials was good, most commonly flushing and a sensation of warmth during infusion."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "positive",
+        "citation": "Souhrn bezpečnostních dat z klinických studií."
+      },
+      {
+        "claim": {
+          "cs": "V pokusech na zvířatech přípravek zmírňoval následky navozeného poškození mozku a působil na buňky podobně jako neurotrofické faktory.",
+          "en": "In animal experiments the product reduced the consequences of induced brain damage and acted on cells similarly to neurotrophic factors."
+        },
+        "species": "rat",
+        "studyType": "animal",
+        "outcome": "positive",
+        "citation": "Preklinické práce k cerebrolysinu."
+      }
+    ],
+    "replicationStatus": "independently_replicated"
+  },
+  "risk": {
+    "tier": "R2",
+    "reasons": [
+      {
+        "cs": "Bezpečnostní data z desetiletí používání a z klinických studií existují a jsou příznivá. To je hlavní důvod, proč se přípravek drží.",
+        "en": "Safety data from decades of use and from clinical trials exist and are favourable. That is the main reason the product persists."
+      },
+      {
+        "cs": "Jde o výtažek ze zvířecí tkáně, takže hrozí alergická reakce. U přípravků biologického původu je to riziko, které u čistých syntetických peptidů nehrozí.",
+        "en": "It is an extract from animal tissue, so an allergic reaction is possible. With products of biological origin that is a risk pure synthetic peptides do not carry."
+      },
+      {
+        "cs": "Podává se nitrožilně nebo nitrosvalově, obvykle ve zdravotnickém zařízení. Mimo něj se k rizikům látky přidávají rizika samotného způsobu podání.",
+        "en": "It is given intravenously or intramuscularly, usually in a healthcare facility. Outside one, the risks of the route are added to those of the substance."
+      },
+      {
+        "cs": "Přesné složení směsi není známo a mezi šaržemi se může lišit. U registrovaného přípravku to řeší výrobní kontrola; u nabídek ze šedého trhu neřeší nikdo nic.",
+        "en": "The exact composition of the mixture is unknown and may vary between batches. For the registered product manufacturing controls address this; for grey-market offerings nothing is addressed by anyone."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Alergická reakce včetně závažné, jak je u přípravků ze zvířecí tkáně možné",
+        "en": "Allergic reaction, including severe, as is possible with products from animal tissue"
+      },
+      {
+        "cs": "Komplikace spojené s nitrožilním podáním, pokud se provádí mimo zdravotnické zařízení",
+        "en": "Complications of intravenous administration, if performed outside a healthcare facility"
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Přípravky ze zvířecí tkáně nesou obecné riziko přenosu původců onemocnění. U registrovaného přípravku se to řeší kontrolou výroby, ale je to riziko, které u syntetických látek neexistuje. Historickou připomínkou je růstový hormon z lidských dárců.",
+        "en": "Products from animal tissue carry a general risk of transmitting disease agents. For a registered product this is addressed by manufacturing controls, but it is a risk synthetic substances do not have. Growth hormone from human donors is the historical reminder."
+      },
+      {
+        "cs": "U opakovaného podávání cizorodé směsi bílkovin může vzniknout přecitlivělost, která se projeví až při dalším podání.",
+        "en": "Repeated administration of a foreign protein mixture can produce sensitisation that manifests only on a subsequent dose."
+      },
+      {
+        "cs": "Užívání přípravku bez doloženého přínosu u stavu, který vyžaduje léčbu, znamená odklad. U demence i po mrtvici existují postupy s doloženým účinkem a čas u nich hraje roli.",
+        "en": "Taking a product without documented benefit for a condition requiring treatment means delay. In dementia and after a stroke there are approaches with documented effects, and time matters for them."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Přípravek obsahuje směs krátkých peptidů a aminokyselin získanou rozložením mozkové tkáně prasat. Výrobce tvrdí, že některé z těch peptidů působí podobně jako neurotrofické faktory, tedy látky, které pomáhají nervovým buňkám přežít a vytvářet spojení.\n\nV buněčných kulturách a u zvířat se takové působení skutečně popisuje. Přípravek zmírňoval následky navozeného poškození mozku a chránil nervové buňky před zánikem.\n\nZ toho ale plyne otázka, kterou nelze obejít. Aby peptid působil na nervové buňky, musí se k nim dostat. Hematoencefalická bariéra je právě proto, aby většina látek z krve do mozku neprošla, a krátké peptidy jí obvykle neprocházejí.\n\nVýrobce uvádí, že složky přípravku bariérou projdou. Nezávislé potvrzení chybí a je to nejslabší článek celého vysvětlení.\n\nKdyby se do mozku nedostalo nic, výsledkem podání by byla směs aminokyselin v krvi, tedy něco, co člověk získá i z jídla. To by odpovídalo tomu, jak dopadly nezávislé souhrnné analýzy studií.",
+    "en": "The product contains a mixture of short peptides and amino acids obtained by breaking down pig brain tissue. The manufacturer says some of those peptides act like neurotrophic factors, substances that help nerve cells survive and form connections.\n\nIn cell cultures and in animals such action is indeed described. The product reduced the consequences of induced brain damage and protected nerve cells from dying.\n\nBut a question follows that cannot be sidestepped. For a peptide to act on nerve cells, it must reach them. The blood-brain barrier exists precisely to keep most substances from crossing from blood into brain, and short peptides generally do not cross it.\n\nThe manufacturer states that the product's components do cross the barrier. Independent confirmation is lacking, and this is the weakest link in the whole explanation.\n\nIf nothing reached the brain, the result of administration would be a mixture of amino acids in the blood, something one also gets from food. That would fit how the independent pooled analyses of the trials turned out."
+  },
+  "mechanismSimple": {
+    "cs": "Je to výtažek z prasečího mozku obsahující směs krátkých peptidů. Má chránit nervové buňky a podporovat jejich spojení, což u zvířat funguje. Otevřená otázka je, jestli se do lidského mozku vůbec dostane. Nezávislé souhrnné analýzy studií u mrtvice přínos nepotvrdily.",
+    "en": "It is an extract from pig brain containing a mixture of short peptides. It is meant to protect nerve cells and support their connections, which works in animals. The open question is whether anything reaches the human brain at all. Independent pooled analyses of stroke trials did not confirm benefit."
+  },
+  "claimedUses": [
+    {
+      "cs": "Zotavení po cévní mozkové příhodě",
+      "en": "Recovery after stroke"
+    },
+    {
+      "cs": "Poranění mozku",
+      "en": "Brain injury"
+    },
+    {
+      "cs": "Demence a poruchy paměti",
+      "en": "Dementia and memory disorders"
+    },
+    {
+      "cs": "Zlepšení soustředění a paměti u zdravých lidí",
+      "en": "Improved concentration and memory in healthy people"
+    },
+    {
+      "cs": "Vývojové poruchy u dětí",
+      "en": "Developmental disorders in children"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Ochrana nervových buněk v laboratorních a zvířecích podmínkách",
+      "en": "Protection of nerve cells in laboratory and animal conditions"
+    },
+    {
+      "cs": "Zmírnění následků navozeného poškození mozku u zvířat",
+      "en": "Reduced consequences of induced brain damage in animals"
+    },
+    {
+      "cs": "Žádný potvrzený přínos u cévní mozkové příhody podle nezávislých souhrnných analýz",
+      "en": "No confirmed benefit in stroke according to independent pooled analyses"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Je registrovaný ve čtyřiceti zemích a předepisuje se desítky let, takže funguje.",
+        "en": "It's registered in forty countries and prescribed for decades, so it works."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Registrace i dlouhé používání jsou fakt, ale ani jedno není doklad účinnosti.\n\nPřípravek byl uveden na trh v padesátých letech, kdy se nároky na doložení účinku od dnešních zcela lišily. Řada přípravků z té doby by dnešním schvalováním neprošla, a to nikoli proto, že by byly nebezpečné, ale proto, že by se jejich přínos nepodařilo doložit.\n\nA pak je tu druhá věc. Nezávislá souhrnná analýza studií u cévní mozkové příhody, tedy u hlavní indikace, přínos nepotvrdila. Ta analýza hodnotila právě ty studie, o které se registrace opírá.\n\nDlouhé používání se u léků udržuje také zvykem a očekáváním. U stavu, kde jiná možnost není, se přípravek s dobrou snášenlivostí předepisuje snadno.",
+        "en": "Registration and long use are facts, but neither is evidence of efficacy.\n\nThe product was launched in the 1950s, when the requirements for demonstrating effect differed entirely from today's. Many products of that era would not pass today's approval process, not because they are dangerous but because their benefit could not be demonstrated.\n\nAnd then there is the second point. An independent pooled analysis of stroke trials, the main indication, did not confirm benefit. That analysis assessed precisely the trials the registration rests on.\n\nLong use is also sustained by habit and expectation. Where no other option exists, a well-tolerated product is easily prescribed."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Jsou to peptidy z mozku, takže mozku pomůžou.",
+        "en": "They're peptides from brain, so they'll help the brain."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Tahle úvaha vychází z představy, která byla běžná v polovině minulého století: že dodáním tkáně z nemocného orgánu se orgán posílí. Podle stejné logiky se kdysi podávaly výtažky z jater na jaterní nemoci.\n\nDnes víme, že to takhle nefunguje. Peptid z prasečího mozku není v ničem výjimečný; jsou to aminokyseliny v určitém pořadí a tělo je stráví jako každou jinou bílkovinu.\n\nAby působily, musely by se do mozku dostat celé, a právě to je u téhle látky nejsporněji doložená část.",
+        "en": "This reasoning stems from an idea common in the mid-twentieth century: that supplying tissue from a diseased organ strengthens that organ. By the same logic, liver extracts were once given for liver disease.\n\nToday we know it does not work that way. A peptide from a pig's brain is in no way special; it is amino acids in a particular order and the body digests it like any other protein.\n\nFor them to act they would have to reach the brain intact, and that is exactly the least well-documented part of this substance."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Pomáhá po mrtvici, viděl jsem to na vlastní oči.",
+        "en": "It helps after a stroke; I've seen it with my own eyes."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Zotavení po mrtvici probíhá samo a v prvních měsících může být výrazné. Mozek se přizpůsobuje, přebírá funkce a rehabilitace v tom hraje velkou roli.\n\nPrávě proto se u téhle diagnózy nedá soudit z jednotlivého případu. Cokoli se podá v období, kdy se člověk sám zlepšuje, bude vypadat, že pomohlo.\n\nA přesně kvůli tomu se dělají randomizované studie: porovnávají skupinu, která přípravek dostala, se skupinou, která ho nedostala, a obě se zotavují. U cerebrolysinu takové studie proběhly a nezávislé posouzení jejich výsledků přínos nepotvrdilo.",
+        "en": "Recovery after a stroke happens on its own and can be marked in the first months. The brain adapts, takes over functions, and rehabilitation plays a large part.\n\nThat is precisely why individual cases cannot settle anything in this diagnosis. Anything given during a period when a person is improving anyway will look as though it helped.\n\nAnd that is exactly why randomised trials are done: they compare a group that received the product with one that did not, and both recover. For cerebrolysin such trials were run and independent assessment of their results did not confirm benefit."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "approved_label",
+    "route": [
+      "intravenous",
+      "intramuscular"
+    ],
+    "unit": "mg",
+    "startingDose": "registrační dávkování se udává v mililitrech roztoku, obvykle 5 až 10 ml denně",
+    "maintenanceDose": "u závažnějších stavů 10 až 30 ml denně nitrožilní infuzí, v sériích",
+    "maxReported": "50 ml denně u akutních stavů v nemocnici",
+    "titrationSchedule": "podává se v sériích deseti až dvaceti dnů, které se po přestávce opakují",
+    "frequency": "denně po dobu série",
+    "timing": {
+      "cs": "Podává se dopoledne, protože u části pacientů způsobuje neklid nebo horší usínání při večerním podání.",
+      "en": "Given in the morning, because in some patients it causes restlessness or difficulty falling asleep when given in the evening."
+    },
+    "notes": {
+      "cs": "Registrační dávkování se udává v mililitrech, ne v miligramech, protože jde o roztok směsi. To samo o sobě naznačuje, že přesné množství účinné látky není definované.\n\nPodává se v nemocnici nebo v ambulanci, obvykle infuzí, v sériích trvajících dva až čtyři týdny.\n\nJak se to dělá mimo lékárnu: na šedém trhu se cerebrolysin objevuje v ampulích jako originální přípravek, obvykle z dovozu ze zemí, kde je registrovaný. Neředí se, ampule obsahuje hotový roztok.\n\nUživatelé si ho podávají nitrosvalově, protože nitrožilní infuze doma není proveditelná. Nitrosvalové podání je u tohohle přípravku registrované, ale v nižších objemech.\n\nA praktická poznámka: pokud jde o následky mrtvice nebo o zhoršující se paměť, patří to k lékaři. U obou stavů existují postupy s doloženým účinkem a u obou hraje čas roli.",
+      "en": "The registered dosing is stated in millilitres rather than milligrams, because it is a solution of a mixture. That in itself indicates the exact amount of active substance is undefined.\n\nIt is given in hospital or an outpatient clinic, usually by infusion, in series lasting two to four weeks.\n\nHow it is done outside a pharmacy: on the grey market cerebrolysin appears in ampoules as the original product, usually imported from countries where it is registered. It is not reconstituted; the ampoule contains a ready solution.\n\nUsers give it intramuscularly, because an intravenous infusion at home is not feasible. Intramuscular administration is registered for this product, but at lower volumes.\n\nAnd a practical note: if the issue is the aftermath of a stroke or worsening memory, that belongs with a doctor. Both conditions have approaches with documented effects, and in both, time matters."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "série deseti až dvaceti dnů",
+    "washout": "obvykle dva až tři měsíce mezi sériemi",
+    "notes": {
+      "cs": "Podávání v sériích s pauzami je součástí registrovaného použití, ne komunitní zvyk. Vychází z představy, že se přípravek podává v období, kdy se mozek zotavuje, a pak se nechá pracovat.\n\nU přípravku ze zvířecí tkáně má pauza ještě jeden důvod: opakované podávání cizorodých bílkovin zvyšuje pravděpodobnost přecitlivělosti.",
+      "en": "Dosing in series with breaks is part of the registered use, not a community habit. It stems from the idea that the product is given during a period when the brain is recovering, and is then left to work.\n\nFor a product from animal tissue a break has a further reason: repeated administration of foreign proteins raises the likelihood of sensitisation."
+    }
+  },
+  "reconstitution": {
+    "applicable": false,
+    "commonVialSizes": [
+      5,
+      10,
+      20,
+      30
+    ],
+    "diluent": "nevztahuje se; přípravek se dodává jako hotový roztok v ampuli",
+    "storageLyophilized": {
+      "cs": "",
+      "en": ""
+    },
+    "storageReconstituted": {
+      "cs": "",
+      "en": ""
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Přípravek se dodává jako hotový roztok v ampulích a neředí se. Skladuje se při pokojové teplotě, chráněný před světlem, a nesmí zmrznout. Roztok má být čirý a nažloutlý; zákal nebo změna barvy znamenají, že se nemá použít.\n\nU nitrožilního podání platí, co bylo řečeno u glutathionu: infuze patří do zdravotnického zařízení, protože všechno, co je v roztoku navíc, jde přímo do krevního oběhu.\n\nJe tu ještě jedna okolnost specifická pro tenhle přípravek. Protože se dováží ze zemí, kde je registrovaný, objevují se v nabídkách i padělky. U výtažku ze zvířecí tkáně, jehož složení nelze ověřit ani u pravého přípravku, je padělek nerozeznatelný.",
+      "en": "The product comes as a ready solution in ampoules and is not reconstituted. It is stored at room temperature, protected from light, and must not freeze. The solution should be clear and yellowish; cloudiness or a colour change mean it should not be used.\n\nFor intravenous administration, what was said under glutathione applies: an infusion belongs in a healthcare facility, because anything extra in the solution goes straight into the bloodstream.\n\nOne circumstance is specific to this product. Because it is imported from countries where it is registered, counterfeits appear in listings. For an animal tissue extract whose composition cannot be verified even in the genuine product, a counterfeit is indistinguishable."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [
+      {
+        "cs": "Návaly a pocit tepla během podání",
+        "en": "Flushing and a sensation of warmth during administration"
+      },
+      {
+        "cs": "Závrať",
+        "en": "Dizziness"
+      },
+      {
+        "cs": "Bolest v místě vpichu",
+        "en": "Pain at the injection site"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Neklid a horší usínání při večerním podání",
+        "en": "Restlessness and difficulty falling asleep with evening dosing"
+      },
+      {
+        "cs": "Nevolnost",
+        "en": "Nausea"
+      },
+      {
+        "cs": "Bolest hlavy",
+        "en": "Headache"
+      },
+      {
+        "cs": "Pocení",
+        "en": "Sweating"
+      }
+    ],
+    "serious": [
+      {
+        "cs": "Alergická reakce, u přípravků ze zvířecí tkáně možná i závažná",
+        "en": "Allergic reaction, potentially severe with products from animal tissue"
+      },
+      {
+        "cs": "Křeče u člověka se záchvatovitým onemocněním mozku",
+        "en": "Seizures in someone with a seizure disorder"
+      }
+    ],
+    "frequencyDataSource": "postmarketing",
+    "onsetTiming": {
+      "cs": "Návaly a pocit tepla se objevují během podání, zejména při rychlé infuzi. Alergická reakce se může objevit i při opakovaném podání po předchozím bezproblémovém průběhu.",
+      "en": "Flushing and warmth appear during administration, especially with a rapid infusion. An allergic reaction can appear on a repeat dose after previous uneventful use."
+    },
+    "reversibility": {
+      "cs": "Popsané potíže odezní po ukončení podání nebo po zpomalení infuze.",
+      "en": "The described problems resolve after stopping administration or slowing the infusion."
+    },
+    "note": {
+      "cs": "Údaje pocházejí z klinických studií a z hlášení po uvedení na trh, tedy z dobrého zdroje. Přípravek je desítky let registrovaný a nežádoucí účinky se sledují.\n\nSnášenlivost je dobrá a je to jeho nejsilnější stránka. Právě příznivý bezpečnostní profil je hlavní důvod, proč se dál používá i přesto, že nezávislé analýzy přínos nepotvrdily.\n\nJedna věc ale platí u výtažků ze zvířecí tkáně obecně: riziko alergické reakce je vyšší než u syntetických látek a může se objevit i po předchozím bezproblémovém podání.",
+      "en": "The figures come from clinical trials and post-marketing reporting, a good source. The product has been registered for decades and adverse effects are monitored.\n\nTolerability is good and is its strongest feature. That favourable safety profile is the main reason it remains in use even though independent analyses did not confirm benefit.\n\nOne thing holds for animal tissue extracts generally: the risk of an allergic reaction is higher than with synthetic substances and can appear even after previous uneventful use."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Známá přecitlivělost na přípravek",
+        "en": "Known hypersensitivity to the product"
+      },
+      {
+        "cs": "Záchvatovité onemocnění mozku se špatně zvládnutými záchvaty",
+        "en": "A seizure disorder with poorly controlled seizures"
+      },
+      {
+        "cs": "Těžké onemocnění ledvin",
+        "en": "Severe kidney disease"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Sklon k alergickým reakcím",
+        "en": "A tendency to allergic reactions"
+      },
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Podávání mimo zdravotnické zařízení",
+        "en": "Administration outside a healthcare facility"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Lidé po mrtvici nebo s poruchou paměti",
+          "en": "People after a stroke or with memory problems"
+        },
+        "concern": {
+          "cs": "Pro oba stavy existují postupy s doloženým účinkem, u nichž záleží na čase. Rehabilitace po mrtvici a vyšetření příčiny poruchy paměti mají prokazatelný přínos, na rozdíl od tohoto přípravku.",
+          "en": "Both conditions have approaches with documented effects where timing matters. Rehabilitation after a stroke and investigating the cause of memory problems have demonstrable benefit, unlike this product."
+        },
+        "severity": "caution"
+      },
+      {
+        "population": {
+          "cs": "Lidé se záchvatovitým onemocněním mozku",
+          "en": "People with a seizure disorder"
+        },
+        "concern": {
+          "cs": "V souhrnu údajů o přípravku je uveden vyšší výskyt křečí. U člověka se špatně zvládnutými záchvaty je to důvod k vyloučení.",
+          "en": "The product information notes a higher incidence of seizures. In someone with poorly controlled seizures that is grounds for exclusion."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Zdraví lidé užívající přípravek jako nootropikum",
+          "en": "Healthy people using it as a nootropic"
+        },
+        "concern": {
+          "cs": "Žádná data. Veškeré studie se týkají lidí s poškozením mozku. U zdravého člověka není známo, na co by měl přípravek působit, a podává se přitom injekčně.",
+          "en": "No data. All the trials concern people with brain damage. In a healthy person it is not known what the product would act on, and it is nonetheless given by injection."
+        },
+        "severity": "no_data"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Data chybí a jde o výtažek ze zvířecí tkáně.",
+          "en": "Data are lacking and it is an extract from animal tissue."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Antidepresiva ze skupiny inhibitorů monoaminooxidázy",
+        "description": {
+          "cs": "Souhrn údajů o přípravku upozorňuje na možné zesílení účinku. Souběžné podávání se nedoporučuje.",
+          "en": "The product information warns of possible potentiation. Concurrent use is not recommended."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Roztoky pro infuzi s odlišným pH",
+        "description": {
+          "cs": "Přípravek se nesmí míchat s některými infuzními roztoky. U podání mimo zdravotnické zařízení je to okolnost, kterou nikdo nehlídá.",
+          "en": "The product must not be mixed with certain infusion solutions. With administration outside a healthcare facility that is a circumstance nobody supervises."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Vyrážka, otok obličeje nebo dušnost během podání",
+        "en": "Rash, facial swelling or breathlessness during administration"
+      },
+      {
+        "cs": "Křeče",
+        "en": "Seizures"
+      },
+      {
+        "cs": "Výrazné návaly s bušením srdce",
+        "en": "Marked flushing with palpitations"
+      },
+      {
+        "cs": "Zarudnutí a bolest v průběhu žíly",
+        "en": "Redness and pain along the vein"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Objektivní stav, ne dojem, protože zotavení po mrtvici probíhá i bez léčby",
+        "en": "Objective status rather than impression, since recovery after a stroke happens without treatment too"
+      },
+      {
+        "cs": "Reakce během podání, zejména při prvních dávkách",
+        "en": "Reactions during administration, especially with the first doses"
+      },
+      {
+        "cs": "Stav místa vpichu",
+        "en": "The condition of the injection site"
+      }
+    ]
+  },
+  "combinations": [],
+  "regulatory": {
+    "status": "approved_drug",
+    "detail": {
+      "cs": "Registrovaný lék na předpis v desítkách zemí, zejména ve východní Evropě a v Asii. V Evropské unii centralizovanou registraci nemá a ve Spojených státech ani v dalších zemích s nejpřísnějším schvalováním registrován není.\n\nRozložení zemí, kde registraci má a kde ne, je u téhle látky nejvýmluvnější údaj v celém záznamu.",
+      "en": "A registered prescription medicine in dozens of countries, especially in Eastern Europe and Asia. It has no centralised European Union registration and is not registered in the United States or other countries with the strictest approval requirements.\n\nThe distribution of countries where it is and is not registered is the most telling figure in this entry."
+    },
+    "approvedIndications": [
+      {
+        "cs": "Zotavení po cévní mozkové příhodě",
+        "en": "Recovery after stroke"
+      },
+      {
+        "cs": "Poranění mozku",
+        "en": "Brain injury"
+      },
+      {
+        "cs": "Demence",
+        "en": "Dementia"
+      }
+    ],
+    "approvedIn": [
+      "AT",
+      "RU",
+      "CN"
+    ],
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice registrovaný přípravek s cerebrolysinem není. V některých okolních zemích ano.\n\nDovoz pro vlastní potřebu je právně složitější, než se obvykle předpokládá. Podstatnější ale je, že u stavu, kvůli kterému se přípravek obvykle shání, existují postupy s doloženým přínosem a u nichž záleží na čase.",
+      "en": "No product containing cerebrolysin is registered in Czechia. In some neighbouring countries there is one.\n\nImport for personal use is legally more complicated than usually assumed. More important, though, is that for the conditions the product is usually sought for, there are approaches with documented benefit where timing matters."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 201,
+    "glyph": "nootropic"
+  },
+  "sources": [
+    {
+      "title": "Cerebrolysin for acute ischaemic stroke — Cochrane review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=cerebrolysin+acute+ischaemic+stroke+cochrane",
+      "type": "review"
+    },
+    {
+      "title": "Přehled publikací k cerebrolysinu na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=cerebrolysin",
+      "type": "pubmed"
+    },
+    {
+      "title": "Klinické studie s cerebrolysinem",
+      "url": "https://clinicaltrials.gov/search?intr=cerebrolysin",
+      "type": "clinicaltrials"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

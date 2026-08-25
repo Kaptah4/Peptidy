@@ -1,0 +1,464 @@
+{
+  "id": "argirelin",
+  "name": "Argirelin",
+  "aliases": [
+    "Argireline",
+    "acetyl hexapeptid-8",
+    "acetyl hexapeptide-3",
+    "botox v krému"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "cosmetic_peptide",
+  "classNote": {
+    "cs": "Syntetický hexapeptid navržený jako kosmetická složka. Napodobuje kousek bílkoviny, kterou nervová buňka potřebuje k tomu, aby vyslala signál ke svalu.\n\nJe to jedna z mála látek v tomhle katalogu, která byla od začátku určena k nanášení na kůži, ne k injekčnímu podání. V kosmetice se používá běžně a legálně a najdete ji ve složení řady krémů proti vráskám.",
+    "en": "A synthetic hexapeptide designed as a cosmetic ingredient. It mimics a fragment of a protein a nerve cell needs in order to send a signal to a muscle.\n\nIt is one of the few substances in this catalogue intended from the outset for application to skin rather than injection. It is used routinely and legally in cosmetics and appears in the ingredient lists of many anti-wrinkle creams."
+  },
+  "sequence": "EEMQRR",
+  "aminoAcidCount": 6,
+  "molecularWeight": 889,
+  "categories": [
+    "cosmetic"
+  ],
+  "primaryCategory": "cosmetic",
+  "history": {
+    "discoveredYear": 2001,
+    "discoveredBy": "Lipotec, Španělsko",
+    "originalPurpose": {
+      "cs": "Vyvinut jako kosmetická odpověď na botulotoxin. Myšlenka byla najít látku, která by mimické vrásky zmírnila podobným způsobem, ale bez injekce a bez lékaře.\n\nZ obchodního hlediska to byl chytrý záměr: v době, kdy se botulotoxin stával populárním, nabídnout něco, co se namaže z tuby.",
+      "en": "Developed as a cosmetic answer to botulinum toxin. The idea was to find a substance that would soften expression lines in a similar way, but without an injection and without a doctor.\n\nCommercially it was a clever intent: at a time when botulinum toxin was becoming popular, to offer something that comes out of a tube."
+    },
+    "milestones": [
+      {
+        "year": 2002,
+        "event": {
+          "cs": "Publikována první studie s krémem obsahujícím tenhle peptid. U deseti žen se po měsíci zmenšila hloubka vrásek kolem očí. Studie byla malá a provedená výrobcem, ale stala se základem veškeré propagace.",
+          "en": "The first study of a cream containing this peptide was published. In ten women, wrinkle depth around the eyes decreased after a month. The study was small and run by the manufacturer, but it became the basis of all subsequent promotion."
+        }
+      },
+      {
+        "year": 2005,
+        "event": {
+          "cs": "Látka se rozšiřuje do kosmetického průmyslu a objevuje se ve stovkách přípravků. Přezdívka botox v krému vzniká právě v téhle době.",
+          "en": "The substance spreads through the cosmetics industry and appears in hundreds of products. The nickname botox in a cream arises at this time."
+        }
+      },
+      {
+        "year": 2013,
+        "event": {
+          "cs": "Nezávislé práce upozorňují na to, že peptid téhle velikosti se kůží dostane hluboko jen obtížně. Nervosvalová ploténka, na kterou má působit, je přitom ve svalu pod kůží.",
+          "en": "Independent work points out that a peptide of this size penetrates deep into skin only with difficulty. The neuromuscular junction it is supposed to act on lies in the muscle beneath the skin."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Zavedená kosmetická složka, běžně dostupná a legálně používaná. Není to lék a nikdy neměla být.\n\nSpor o ni se nevede o bezpečnost, ale o účinnost: zda se peptid dostane tam, kam by musel, aby dělal to, co se od něj čeká.",
+      "en": "An established cosmetic ingredient, widely available and legally used. It is not a medicine and was never meant to be.\n\nThe dispute about it concerns not safety but efficacy: whether the peptide reaches where it would have to in order to do what is expected of it."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeSource": "unknown",
+    "halfLifeNote": {
+      "cs": "U kosmetické složky nanášené na kůži nemá poločas v krvi smysl a neměří se.\n\nPodstatná je jiná otázka a je to jádro celého sporu o tuhle látku: jak hluboko se peptid dostane.\n\nKůže je bariéra a je navržená k tomu, aby dovnitř nepouštěla. Peptid o šesti aminokyselinách je na její poměry velký a navíc vodomilný, což průchod ztěžuje. Nezávislé práce proto zpochybňují, že by se dostal až k nervosvalové ploténce, tedy k místu, kde se sval napojuje na nerv.\n\nTo místo totiž není v kůži. Je ve svalu, pod ní.\n\nVýrobci uvádějí, že se peptid dostatečně vstřebá, a odkazují na vlastní měření. Nezávislé potvrzení chybí a je to nejslabší článek celého vysvětlení.",
+      "en": "For a cosmetic ingredient applied to skin, a blood half-life is meaningless and is not measured.\n\nA different question matters and it is the heart of the dispute about this substance: how deep the peptide penetrates.\n\nSkin is a barrier and is designed to keep things out. A six-amino-acid peptide is large by its standards and also water-loving, which makes passage harder. Independent work therefore doubts that it reaches the neuromuscular junction, the point where muscle connects to nerve.\n\nBecause that point is not in the skin. It is in the muscle beneath it.\n\nManufacturers state that the peptide is absorbed sufficiently and cite their own measurements. Independent confirmation is lacking and it is the weakest link in the whole explanation."
+    },
+    "routeSpecific": [
+      {
+        "route": "topical",
+        "bioavailability": "průnik kůží je omezený a sporný; nervosvalová ploténka, na kterou má látka působit, leží pod kůží ve svalu"
+      }
+    ],
+    "oralBioavailability": {
+      "cs": "Ústy se nepoužívá a nemělo by to smysl.",
+      "en": "It is not used by mouth and would make no sense."
+    },
+    "metabolism": {
+      "cs": "V kůži se rozkládá peptidázami na aminokyseliny.",
+      "en": "In skin it is broken down by peptidases into amino acids."
+    }
+  },
+  "evidence": {
+    "grade": "C",
+    "summary": {
+      "cs": "U argirelinu je situace jednodušší než u většiny položek v katalogu, protože jde o kosmetiku, ne o lék.\n\nCo existuje: několik malých humánních studií s krémy obsahujícími tenhle peptid, které popisují zmenšení hloubky vrásek. Studie jsou malé, krátké a většinou financované výrobcem přípravku.\n\nCo je sporné: jestli za pozorovaným účinkem stojí peptid, nebo krém sám. Každý hydratační krém vrásky opticky zmírní, protože kůži nasytí vodou a ta se vyhladí. Studie, které by peptid porovnaly se stejným krémem bez něj a na dost velkém počtu lidí, prakticky nejsou.\n\nCo je sporné ještě víc: jestli se peptid vůbec dostane tam, kam by musel. Nervosvalová ploténka leží ve svalu pod kůží a peptid téhle velikosti se kůží dostane hluboko jen obtížně.\n\nCo naopak není sporné: bezpečnost. Jako kosmetická složka je látka dobře snášená a v Evropské unii povolená.",
+      "en": "With argireline the situation is simpler than for most entries in this catalogue, because it is cosmetics rather than medicine.\n\nWhat exists: several small human studies of creams containing this peptide describing reduced wrinkle depth. The studies are small, short and mostly funded by the product's maker.\n\nWhat is disputed: whether the peptide or the cream itself is behind the observed effect. Any moisturiser softens wrinkles optically, because it saturates the skin with water and it smooths out. Studies comparing the peptide against the same cream without it, in enough people, barely exist.\n\nWhat is disputed even more: whether the peptide reaches where it would have to at all. The neuromuscular junction lies in muscle beneath the skin, and a peptide of this size penetrates deep into skin only with difficulty.\n\nWhat is not disputed: safety. As a cosmetic ingredient the substance is well tolerated and permitted in the European Union."
+    },
+    "humanTrialCount": 5,
+    "largestHumanTrialN": 60,
+    "findings": [
+      {
+        "claim": {
+          "cs": "Krém s desetiprocentním obsahem peptidu zmenšil po měsíci nanášení hloubku vrásek kolem očí.",
+          "en": "A cream containing ten percent of the peptide reduced wrinkle depth around the eyes after a month of application."
+        },
+        "species": "human",
+        "studyType": "open_label",
+        "participantCount": 10,
+        "durationWeeks": 4,
+        "outcome": "positive",
+        "citation": "Původní studie účinku argirelinu na mimické vrásky, 2002."
+      },
+      {
+        "claim": {
+          "cs": "V laboratorních podmínkách peptid snižuje uvolňování přenašeče na nervovém zakončení, tedy působí obdobným způsobem jako botulotoxin, jen mnohonásobně slaběji.",
+          "en": "In laboratory conditions the peptide reduces transmitter release at a nerve ending, acting in a similar way to botulinum toxin but many times more weakly."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "positive",
+        "citation": "Mechanistické práce k acetyl hexapeptidu."
+      },
+      {
+        "claim": {
+          "cs": "Průnik peptidu této velikosti kůží je omezený; nezávislé práce zpochybňují, že se dostane až k nervosvalové ploténce.",
+          "en": "Penetration of a peptide this size through skin is limited; independent work doubts it reaches the neuromuscular junction."
+        },
+        "species": "in_vitro",
+        "studyType": "review",
+        "outcome": "negative",
+        "citation": "Přehledové práce k průniku kosmetických peptidů kůží."
+      },
+      {
+        "claim": {
+          "cs": "Jako kosmetická složka je látka dobře snášená; hlášení nežádoucích reakcí jsou vzácná a mírná.",
+          "en": "As a cosmetic ingredient the substance is well tolerated; reports of adverse reactions are rare and mild."
+        },
+        "species": "human",
+        "studyType": "observational",
+        "outcome": "positive",
+        "citation": "Data o bezpečnosti kosmetických přípravků s acetyl hexapeptidem."
+      }
+    ],
+    "replicationStatus": "single_group_only"
+  },
+  "risk": {
+    "tier": "R1",
+    "reasons": [
+      {
+        "cs": "Jako kosmetická složka nanášená na kůži jde o dobře snášenou látku s desítkami let používání a s hlášením nežádoucích reakcí, které je u kosmetiky povinné.",
+        "en": "As a cosmetic ingredient applied to skin it is a well-tolerated substance with decades of use and with the adverse reaction reporting that is mandatory for cosmetics."
+      },
+      {
+        "cs": "Průnik kůží je omezený, což je z hlediska bezpečnosti spíš dobrá zpráva: do těla se dostane málo.",
+        "en": "Skin penetration is limited, which from a safety standpoint is rather good news: little enters the body."
+      },
+      {
+        "cs": "Hlavní riziko není zdravotní, ale finanční. Přípravky s tímhle peptidem bývají drahé a jejich účinek je sporný.",
+        "en": "The main risk is not medical but financial. Products with this peptide tend to be expensive and their effect is disputed."
+      },
+      {
+        "cs": "Injekční podání, které se v nabídkách peptidů občas objevuje, je něco jiného. Pro tuhle cestu podání nejsou žádná data a látka pro ni nebyla určena.",
+        "en": "Injection, which occasionally appears in peptide listings, is a different matter. For that route there are no data and the substance was not intended for it."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Závažné příhody nejsou u kosmetického použití hlášeny.",
+        "en": "No serious events are reported for cosmetic use."
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Injekční podání by látku dostalo do těla v množství, které při nanášení na kůži nehrozí. Pro tuhle cestu neexistují žádná data a mechanismus působení na nervosvalový přenos není něco, co by se mělo zkoušet naslepo.",
+        "en": "Injection would deliver the substance into the body in amounts that topical use does not risk. For that route there are no data, and a mechanism affecting neuromuscular transmission is not something to try blindly."
+      },
+      {
+        "cs": "U kosmetiky připravované doma z prášku odpadá kontrola mikrobiální čistoty, kterou u hotového přípravku zajišťuje konzervační systém.",
+        "en": "With cosmetics prepared at home from powder, the microbial control that a preservative system provides in a finished product falls away."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Aby sval dostal od nervu povel ke stažení, musí nervové zakončení vypustit přenašeč. K tomu potřebuje soubor bílkovin, které vezmou váček s přenašečem a přitáhnou ho k membráně.\n\nBotulotoxin tenhle soubor rozstřihne a sval se přestane stahovat. Právě proto mimické vrásky po jeho injekci zmizí.\n\nArgirelin míří na totéž místo, ale jinak. Napodobuje kousek jedné z těch bílkovin a snaží se v souboru zabrat její místo, aby se váček nepřitáhl tak ochotně. Výsledek by měl být stejný, jen mnohem mírnější.\n\nV laboratorní misce to funguje. Problém je jinde a je praktický: nervosvalová ploténka je ve svalu, pod kůží. Krém se nanáší na povrch a kůže je bariéra, která má bránit vstupu.\n\nPeptid o šesti aminokyselinách je na její poměry velký a vodomilný, což jsou dvě vlastnosti, které průnik ztěžují. Jestli se ho dolů dostane dost na to, aby něco ovlivnil, je otázka, na kterou nezávislá odpověď chybí.\n\nA jestli ne, pak pozorované zmírnění vrásek dělá krém, nikoli peptid v něm.",
+    "en": "For a muscle to receive a contraction command from a nerve, the nerve ending must release a transmitter. To do so it needs a set of proteins that take the vesicle holding the transmitter and pull it to the membrane.\n\nBotulinum toxin cuts that set apart and the muscle stops contracting. That is why expression lines disappear after an injection of it.\n\nArgireline targets the same place, but differently. It mimics a fragment of one of those proteins and tries to occupy its position in the set, so the vesicle is pulled less readily. The result should be the same, only far milder.\n\nIn a laboratory dish it works. The problem lies elsewhere and is practical: the neuromuscular junction is in the muscle, beneath the skin. A cream is applied to the surface and skin is a barrier designed to prevent entry.\n\nA six-amino-acid peptide is large by its standards and water-loving, two properties that hinder passage. Whether enough of it gets down there to influence anything is a question to which an independent answer is lacking.\n\nAnd if not, then the observed softening of wrinkles is the work of the cream, not the peptide in it."
+  },
+  "mechanismSimple": {
+    "cs": "Napodobuje část bílkoviny, kterou nerv potřebuje k vyslání povelu svalu, a tím ho má oslabit. Je to stejné místo, na které míří botulotoxin, jen mnohem slaběji a z krému místo z injekce. Otevřená otázka je, jestli se peptid kůží vůbec dostane k místu, kde by měl působit.",
+    "en": "It mimics part of a protein a nerve needs to send its command to a muscle, thereby weakening it. It is the same target as botulinum toxin, only far more weakly and from a cream rather than an injection. The open question is whether the peptide reaches the site of action through skin at all."
+  },
+  "claimedUses": [
+    {
+      "cs": "Zmírnění mimických vrásek",
+      "en": "Softening expression lines"
+    },
+    {
+      "cs": "Náhrada botulotoxinu bez injekce",
+      "en": "A needle-free alternative to botulinum toxin"
+    },
+    {
+      "cs": "Vyhlazení vrásek kolem očí a na čele",
+      "en": "Smoothing wrinkles around the eyes and on the forehead"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Snížení uvolňování přenašeče na nervovém zakončení v laboratorních podmínkách",
+      "en": "Reduced transmitter release at a nerve ending in laboratory conditions"
+    },
+    {
+      "cs": "Zmenšení hloubky vrásek v malých studiích s krémem",
+      "en": "Reduced wrinkle depth in small cream studies"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Je to botox v krému, jen bez injekce.",
+        "en": "It's botox in a cream, just without the needle."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Přirovnání sedí na mechanismus a nesedí na všechno ostatní.\n\nBotulotoxin je bílkovina, která se vpichuje přímo do svalu a tam nervosvalový přenos přeruší. Účinek je silný, spolehlivý a trvá měsíce, a proto je to zákrok, který provádí lékař.\n\nArgirelin se nanáší na kůži a míří na totéž místo, ale musí se k němu nejdřív dostat. Nervosvalová ploténka je ve svalu, pod kůží, a peptid téhle velikosti tam kůží proniká obtížně.\n\nRozdíl tedy není v tom, že by šlo o slabší verzi téhož. Je v tom, že jedna látka je na místě určení a druhá se tam možná nikdy nedostane.\n\nA praktický důsledek stojí za zmínku: kdyby argirelin fungoval tak, jak přirovnání naznačuje, byl by to lék, ne kosmetika, a nesměl by se prodávat volně.",
+        "en": "The comparison fits the mechanism and fits nothing else.\n\nBotulinum toxin is a protein injected directly into muscle where it interrupts neuromuscular transmission. The effect is strong, reliable and lasts months, which is why it is a procedure performed by a doctor.\n\nArgireline is applied to skin and targets the same place, but must first get there. The neuromuscular junction is in the muscle, beneath the skin, and a peptide of this size penetrates there with difficulty.\n\nThe difference is therefore not that this is a weaker version of the same thing. It is that one substance is at its destination and the other may never arrive.\n\nAnd a practical consequence is worth noting: if argireline worked as the comparison implies, it would be a medicine rather than a cosmetic and could not be sold freely."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Studie ukázala, že vrásky se zmenšily o třicet procent.",
+        "en": "A study showed wrinkles decreased by thirty percent."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Číslo z té studie pochází a je citované správně. Slabiny jsou jinde.\n\nStudie zahrnovala deset lidí, trvala měsíc a provedl ji výrobce látky. U kosmetiky to není nic neobvyklého, ale je to nejnižší možná úroveň dokladu.\n\nPodstatnější je, s čím se porovnávalo. Aby se dalo říct, že účinek dělá peptid, musel by se krém s peptidem porovnat se stejným krémem bez něj. Hydratační krém sám o sobě vrásky opticky zmírní, protože kůži nasytí vodou.\n\nTohle je u kosmetiky obecný problém: krém funguje, jen ne nutně kvůli tomu, co je na obalu vyzdviženo.",
+        "en": "The figure comes from that study and is quoted correctly. The weaknesses lie elsewhere.\n\nThe study included ten people, lasted a month and was run by the substance's maker. In cosmetics that is not unusual, but it is the lowest possible level of evidence.\n\nMore important is what it was compared against. To say the peptide produces the effect, the cream with it would have to be compared with the same cream without it. A moisturiser by itself softens wrinkles optically, because it saturates the skin with water.\n\nThis is a general problem in cosmetics: the cream works, just not necessarily because of what the packaging highlights."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Když funguje na kůži, injekčně bude fungovat líp.",
+        "en": "If it works on skin, injecting it will work better."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Tahle úvaha se v tomhle katalogu objevuje u několika kosmetických peptidů a je pokaždé stejně nebezpečná.\n\nArgirelin byl vyvinut jako kosmetická složka a jeho bezpečnostní data se týkají nanášení na kůži, kde je průnik do těla malý. To je zároveň důvod, proč je bezpečný, a důvod, proč je jeho účinek sporný.\n\nInjekce by ten poměr obrátila. Látka by se do těla dostala v množství, o kterém nikdo nic neví, a působila by na nervosvalový přenos, tedy na děj, u kterého se experimentovat nevyplácí.\n\nA je tu ještě věcná poznámka: pro účinek na mimické vrásky existuje registrovaný přípravek s doloženou účinností a známým bezpečnostním profilem. Podává ho lékař a je to botulotoxin.",
+        "en": "This reasoning appears with several cosmetic peptides in this catalogue and is equally dangerous every time.\n\nArgireline was developed as a cosmetic ingredient and its safety data concern application to skin, where entry into the body is small. That is at once why it is safe and why its effect is disputed.\n\nAn injection would invert that ratio. The substance would enter the body in an amount nobody knows anything about, and would act on neuromuscular transmission, a process where experimenting does not pay.\n\nAnd a factual note: for an effect on expression lines there is a registered product with documented efficacy and a known safety profile. A doctor administers it and it is botulinum toxin."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "community_practice",
+    "route": [
+      "topical"
+    ],
+    "unit": "mg",
+    "startingDose": "v kosmetice se používají koncentrace 5 až 10 % roztoku peptidu v přípravku",
+    "maintenanceDose": "nanášení jednou až dvakrát denně na místa s mimickými vráskami",
+    "maxReported": "10 % je obvyklá horní hranice v kosmetických přípravcích",
+    "frequency": "denně, dlouhodobě",
+    "timing": {
+      "cs": "Obvykle ráno a večer na čistou pleť. Význam denní doby doložený není.",
+      "en": "Usually morning and evening on clean skin. The time of day has no documented significance."
+    },
+    "notes": {
+      "cs": "Uváděné koncentrace vycházejí z kosmetické praxe a z původní studie, která pracovala s desetiprocentním roztokem.\n\nJe tu ale detail, který se často plete. Argirelin se dodává jako roztok o určité koncentraci, ne jako čistý peptid. Přípravek označený jako obsahující deset procent argirelinu tedy obsahuje deset procent toho roztoku, v němž je samotného peptidu jen malá část. Skutečné množství peptidu v krému je proto výrazně nižší, než se z obalu zdá.\n\nU domácí přípravy z prášku se tenhle rozdíl ztrácí úplně a člověk může namíchat koncentraci řádově jinou, než jaká se používá.\n\nA poznámka, která u kosmetiky platí obecně: účinek na vrásky se hodnotí obtížně, protože kolísá podle hydratace, denní doby a osvětlení. Fotografie pořízená ve stejnou dobu a za stejného světla je jediný způsob, jak se dá cokoli porovnat.",
+      "en": "The concentrations given come from cosmetic practice and from the original study, which used a ten percent solution.\n\nBut there is a detail often confused. Argireline is supplied as a solution of a given concentration, not as pure peptide. A product labelled as containing ten percent argireline therefore contains ten percent of that solution, in which the peptide itself is only a small fraction. The actual amount of peptide in a cream is therefore far lower than the label suggests.\n\nWith home preparation from powder this distinction disappears entirely and one may mix a concentration an order of magnitude different from what is used.\n\nAnd a note that applies to cosmetics generally: an effect on wrinkles is hard to judge, because it varies with hydration, time of day and lighting. A photograph taken at the same time and in the same light is the only way anything can be compared."
+    }
+  },
+  "cycling": {
+    "notes": {
+      "cs": "Necykluje se, jde o běžnou kosmetickou péči. Účinek, pokud je, trvá jen po dobu používání.\n\nTo platí i pro krémy obecně: zlepšení stavu pleti z hydratace vymizí během několika dní po vysazení.",
+      "en": "It is not cycled; it is ordinary skincare. The effect, if any, lasts only while it is used.\n\nThat holds for creams generally: improvement in skin condition from hydration disappears within days of stopping."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      50,
+      100
+    ],
+    "diluent": "voda nebo kosmetický základ; pro injekční podání se látka nepoužívá",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce, chráněný před světlem.",
+      "en": "Powder in the refrigerator, protected from light."
+    },
+    "storageReconstituted": {
+      "cs": "Namíchaný přípravek v chladničce. U domácí kosmetiky je hlavní otázkou mikrobiální čistota: krém bez konzervačního systému je živná půda a používá se týdny.",
+      "en": "The mixed product refrigerated. With home-made cosmetics the main question is microbial cleanliness: a cream without a preservative system is a culture medium and is used for weeks."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Argirelin se prodává jako prášek nebo jako hotový roztok pro domácí přípravu kosmetiky. Míchá se do krému nebo séra, obvykle ve vodné fázi.\n\nDvě věci stojí za zmínku.\n\nZa prvé, konzervace. Hotový kosmetický přípravek obsahuje konzervační systém, který brání množení bakterií a plísní. Krém namíchaný doma ho nemá, a přitom se z něj nabírá prsty a používá se týdny. U přípravku určeného na obličej to není zanedbatelné.\n\nZa druhé, koncentrace. Argirelin se běžně dodává jako roztok, ne jako čistý peptid, a při přípravě z prášku se dá snadno namíchat něco úplně jiného, než se zamýšlelo.\n\nInjekční podání se v nabídkách občas objevuje. Pro tuhle cestu neexistují žádná data a látka pro ni nebyla vyvinuta.",
+      "en": "Argireline is sold as powder or as a ready solution for home cosmetic preparation. It is mixed into a cream or serum, usually in the water phase.\n\nTwo things are worth mentioning.\n\nFirst, preservation. A finished cosmetic product contains a preservative system that prevents bacterial and fungal growth. A cream mixed at home has none, and yet it is scooped out with fingers and used for weeks. For a product meant for the face that is not negligible.\n\nSecond, concentration. Argireline is commonly supplied as a solution rather than pure peptide, and preparing from powder makes it easy to mix something entirely different from what was intended.\n\nInjection occasionally appears in listings. For that route there are no data and the substance was not developed for it."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [],
+    "uncommon": [
+      {
+        "cs": "Podráždění nebo zarudnutí kůže",
+        "en": "Skin irritation or redness"
+      },
+      {
+        "cs": "Suchost kůže v místě nanášení",
+        "en": "Dryness at the application site"
+      }
+    ],
+    "serious": [],
+    "frequencyDataSource": "postmarketing",
+    "onsetTiming": {
+      "cs": "Podráždění se objevuje v prvních dnech používání, obvykle při vyšších koncentracích.",
+      "en": "Irritation appears in the first days of use, usually at higher concentrations."
+    },
+    "reversibility": {
+      "cs": "Podráždění po vysazení odezní.",
+      "en": "Irritation resolves after stopping."
+    },
+    "note": {
+      "cs": "Údaje pocházejí z kosmetického použití, kde se přípravky testují a nežádoucí reakce hlásí. Je to zdroj lepší než u většiny položek v tomhle katalogu.\n\nBezpečnostní profil je příznivý a spor o tuhle látku se o bezpečnost nevede. Vede se o to, jestli má látka nějaký účinek.\n\nPro injekční podání data neexistují a látka pro něj nebyla určena.",
+      "en": "The figures come from cosmetic use, where products are tested and adverse reactions reported. It is a better source than for most entries in this catalogue.\n\nThe safety profile is favourable and the dispute about this substance is not about safety. It is about whether the substance has any effect.\n\nFor injection there are no data and the substance was not intended for it."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Známá alergie na složku přípravku",
+        "en": "Known allergy to a component of the product"
+      },
+      {
+        "cs": "Injekční podání, pro které látka nebyla určena a data neexistují",
+        "en": "Injection, for which the substance was not intended and no data exist"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Poškozená nebo zanícená kůže v místě nanášení",
+        "en": "Damaged or inflamed skin at the application site"
+      },
+      {
+        "cs": "Onemocnění nervosvalového přenosu",
+        "en": "Neuromuscular transmission disorders"
+      },
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Lidé s onemocněním nervosvalového přenosu",
+          "en": "People with a neuromuscular transmission disorder"
+        },
+        "concern": {
+          "cs": "Mechanismus látky míří právě na nervosvalový přenos. Při nanášení na kůži je průnik malý a riziko teoretické, ale u člověka s onemocněním, jako je myasthenia gravis, není důvod ho podstupovat.",
+          "en": "The substance's mechanism targets neuromuscular transmission itself. With topical use, penetration is small and the risk theoretical, but in someone with a condition such as myasthenia gravis there is no reason to take it."
+        },
+        "severity": "caution"
+      },
+      {
+        "population": {
+          "cs": "Kdokoli zvažující injekční podání",
+          "en": "Anyone considering injection"
+        },
+        "concern": {
+          "cs": "Látka byla vyvinuta jako kosmetická složka a veškerá její bezpečnostní data se týkají nanášení na kůži. Injekce znamená jiné množství, jiné místo působení a žádná data.",
+          "en": "The substance was developed as a cosmetic ingredient and all its safety data concern topical application. An injection means a different amount, a different site of action and no data."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Průnik do těla je při nanášení na kůži malý a riziko se považuje za nízké. Cílená data ale chybí, jako u většiny kosmetických složek.",
+          "en": "Entry into the body from topical use is small and the risk is considered low. Targeted data are lacking, though, as with most cosmetic ingredients."
+        },
+        "severity": "caution"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Botulotoxin podaný do stejné oblasti",
+        "description": {
+          "cs": "Působí na tentýž děj. Souběžné použití nebylo zkoumáno a vzhledem k omezenému průniku peptidu kůží je málo pravděpodobné, že by cokoli přidalo.",
+          "en": "They act on the same process. Concurrent use has not been studied and, given the peptide's limited skin penetration, it is unlikely to add anything."
+        },
+        "severity": "low",
+        "evidenceBasis": "theoretical"
+      },
+      {
+        "with": "Přípravky s kyselinami a retinoidy",
+        "description": {
+          "cs": "Zvyšují propustnost kůže, což může zvýšit průnik peptidu i podráždění. Není to interakce v pravém smyslu, ale praktická okolnost.",
+          "en": "They increase skin permeability, which can increase both peptide penetration and irritation. Not an interaction in the strict sense, but a practical circumstance."
+        },
+        "severity": "low",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Zarudnutí, pálení nebo vyrážka v místě nanášení",
+        "en": "Redness, burning or a rash at the application site"
+      },
+      {
+        "cs": "Otok očních víček",
+        "en": "Swelling of the eyelids"
+      },
+      {
+        "cs": "Svalová slabost v obličeji, byť je při nanášení na kůži nepravděpodobná",
+        "en": "Facial muscle weakness, though unlikely with topical use"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Stav pleti a případné podráždění",
+        "en": "The condition of the skin and any irritation"
+      },
+      {
+        "cs": "Fotografie pořízené za stejného světla, pokud chce člověk účinek posoudit",
+        "en": "Photographs taken in the same light, if one wants to judge the effect"
+      },
+      {
+        "cs": "Trvanlivost doma připraveného přípravku",
+        "en": "The shelf life of a home-made preparation"
+      }
+    ]
+  },
+  "combinations": [],
+  "regulatory": {
+    "status": "cosmetic_unregulated",
+    "detail": {
+      "cs": "Povolená kosmetická složka v Evropské unii i jinde, běžně používaná v přípravcích proti vráskám. Kosmetika se ale neschvaluje jako lék: posuzuje se její bezpečnost, ne účinnost.\n\nTvrzení na obalu tedy nemusí být podložena klinickou studií a u téhle látky obvykle nejsou.",
+      "en": "A permitted cosmetic ingredient in the European Union and elsewhere, routinely used in anti-wrinkle products. But cosmetics are not approved like medicines: their safety is assessed, not their efficacy.\n\nClaims on the packaging therefore need not be backed by a clinical trial, and with this substance usually are not."
+    },
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice i v Evropské unii povolená kosmetická složka. Přípravky s ní se běžně prodávají a jejich nákup je zcela legální.\n\nProdej samotného peptidu k domácí přípravě kosmetiky je rovněž běžný. Injekční podání je jiná věc: pro ni látka určena nebyla a jako léčivý přípravek registrovaná není.",
+      "en": "A permitted cosmetic ingredient in Czechia and the European Union. Products containing it are routinely sold and buying them is entirely legal.\n\nSelling the peptide itself for home cosmetic preparation is also commonplace. Injection is a different matter: the substance was not intended for it and it is not registered as a medicinal product."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 323,
+    "glyph": "cosmetic"
+  },
+  "sources": [
+    {
+      "title": "A synthetic hexapeptide able to reduce wrinkle depth",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=acetyl+hexapeptide+wrinkle+depth+argireline",
+      "type": "pubmed"
+    },
+    {
+      "title": "Skin penetration of cosmetic peptides — review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=cosmetic+peptides+skin+penetration+review",
+      "type": "review"
+    },
+    {
+      "title": "CosIng — databáze kosmetických složek Evropské komise",
+      "url": "https://ec.europa.eu/growth/tools-databases/cosing/",
+      "type": "regulatory"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

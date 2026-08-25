@@ -1,0 +1,608 @@
+{
+  "id": "hexarelin",
+  "name": "Hexarelin",
+  "aliases": [
+    "examorelin",
+    "EP-23905",
+    "hexapeptid hexarelin"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "synthetic_peptide_analog",
+  "classNote": {
+    "cs": "Syntetický hexapeptid ze stejné rodiny jako GHRP-6 a ipamorelin. Obsahuje nepřirozené aminokyseliny, proto se zde neuvádí jednopísmenná sekvence.\n\nJe z celé rodiny nejsilnější v uvolňování růstového hormonu. Zároveň má vlastnost, kterou ostatní nemají: působí přímo na srdeční sval, a to cestou, která s růstovým hormonem nesouvisí.",
+    "en": "A synthetic hexapeptide from the same family as GHRP-6 and ipamorelin. It contains non-natural amino acids, so no single-letter sequence is given here.\n\nIt is the most potent of the family at releasing growth hormone. It also has a property the others lack: it acts directly on heart muscle, by a route unrelated to growth hormone."
+  },
+  "aminoAcidCount": 6,
+  "molecularWeight": 887,
+  "categories": [
+    "gh_axis"
+  ],
+  "primaryCategory": "gh_axis",
+  "history": {
+    "discoveredYear": 1991,
+    "discoveredBy": "Romano Deghenghi",
+    "originalPurpose": {
+      "cs": "Vyvinut jako silnější pokračovatel starších látek téže skupiny. Cílem byl lék na nedostatek růstového hormonu u dětí a na úbytek svalu ve stáří.",
+      "en": "Developed as a more potent successor to older substances of the same class. The goal was a drug for growth hormone deficiency in children and for age-related muscle loss."
+    },
+    "milestones": [
+      {
+        "year": 1994,
+        "event": {
+          "cs": "Klinické studie u dětí i dospělých potvrdily, že látka spolehlivě zvyšuje růstový hormon, a to výrazněji než starší látky téže skupiny.",
+          "en": "Clinical trials in children and adults confirmed that the substance reliably raises growth hormone, and more markedly than older substances of the same class."
+        }
+      },
+      {
+        "year": 1999,
+        "event": {
+          "cs": "Zjištěno, že hexarelin chrání srdeční sval při nedostatku kyslíku, a to i u zvířat, kterým byl odstraněn podvěsek mozkový. Účinek tedy nevede přes růstový hormon, ale přes jiný receptor přímo v srdci.",
+          "en": "Hexarelin was found to protect heart muscle during oxygen shortage, even in animals whose pituitary had been removed. The effect therefore does not run through growth hormone but through a different receptor directly in the heart."
+        }
+      },
+      {
+        "year": 2002,
+        "event": {
+          "cs": "Ukázalo se, že při denním podávání účinek na růstový hormon během dvou týdnů výrazně klesá. Tenhle rychlý útlum odpovědi byl hlavní překážkou dalšího vývoje.",
+          "en": "It emerged that with daily dosing the effect on growth hormone falls markedly within two weeks. This rapid blunting of the response was the main obstacle to further development."
+        }
+      },
+      {
+        "year": 2005,
+        "event": {
+          "cs": "Farmaceutický vývoj ustává. Látka se objevuje na šedém trhu jako nejsilnější sekretagog.",
+          "en": "Pharmaceutical development ceases. The substance appears on the grey market as the most potent secretagogue."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Vývoj skončil a nikdo v něm nepokračuje. Zájem přetrvává jen v akademickém výzkumu ochrany srdce, protože působení hexarelinu na srdeční sval je jiné než u ostatních látek této skupiny.\n\nNa šedém trhu se prodává s argumentem, že je nejsilnější. To je pravda, ale zamlčuje se u toho, proč z něj lék nebyl.",
+      "en": "Development ended and nobody is continuing it. Interest survives only in academic research on heart protection, because hexarelin's action on heart muscle differs from the rest of this class.\n\nOn the grey market it is sold on the argument that it is the strongest. That is true, but why it never became a drug goes unmentioned."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeHours": 1,
+    "halfLifeRange": "přibližně 55 minut",
+    "halfLifeSource": "human_pk_study",
+    "halfLifeSourceCitation": "Farmakokinetická data z klinických studií",
+    "halfLifeNote": {
+      "cs": "Poločas kolem hodiny je delší než u ostatních látek téhle skupiny, ale pořád krátký. Podání vyvolá jeden nárůst růstového hormonu, který během několika hodin odezní.\n\nU hexarelinu je ale podstatnější jiný časový údaj: jak rychle přestane fungovat. Při denním podávání odpověď během čtrnácti dnů výrazně klesá a nevrátí se, dokud se nepřestane podávat.\n\nJe to jediná látka v téhle skupině, u které je útlum odpovědi doložený měřením, ne jen předpokládaný. A je to hlavní důvod, proč z ní nevznikl lék.",
+      "en": "A half-life of about an hour is longer than for the other substances in this class, but still short. A dose produces a single growth hormone rise that subsides within hours.\n\nWith hexarelin, though, another timescale matters more: how quickly it stops working. With daily dosing the response falls markedly within fourteen days and does not return until dosing stops.\n\nIt is the only substance in this class for which blunting of the response is documented by measurement rather than merely assumed. And it is the main reason it never became a drug."
+    },
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje. Peptid se v trávicím traktu rozloží.",
+      "en": "It does not work by mouth. The peptide is broken down in the digestive tract."
+    },
+    "metabolism": {
+      "cs": "Rozkládá se štěpením peptidové vazby. Nepřirozené aminokyseliny rozklad zpomalují.",
+      "en": "Broken down by peptide bond cleavage. The non-natural amino acids slow that breakdown."
+    }
+  },
+  "evidence": {
+    "grade": "B",
+    "summary": {
+      "cs": "Hexarelin prošel řádnými humánními studiemi v době, kdy se z něj měl stát lék, takže data existují a jsou slušná.\n\nCo je doloženo: spolehlivě zvyšuje růstový hormon u dětí i dospělých, a to výrazněji než ostatní látky téže skupiny. Zvyšuje také kortizol a prolaktin, byť méně než GHRP-6.\n\nCo je doloženo a je zvláštní: hexarelin chrání srdeční sval při nedostatku kyslíku i tehdy, když se růstový hormon vyplavit nemůže. Působí tedy na srdce přímo, přes jiný receptor. Tenhle nález je opakovaný a je to důvod, proč se o látku dodnes zajímá akademický výzkum.\n\nCo je doloženo nepříjemně: při denním podávání účinek na růstový hormon během dvou týdnů výrazně klesá. Tohle je změřené, ne odhadnuté, a je to důvod, proč vývoj skončil.\n\nCo doloženo není: že by delší podávání vedlo k přírůstku svalové hmoty nebo k jinému užitku. Stejně jako u ostatních sekretagogů takové studie neproběhly.",
+      "en": "Hexarelin went through proper human trials back when it was meant to become a drug, so data exist and they are decent.\n\nDocumented: it reliably raises growth hormone in children and adults, more markedly than the other substances of its class. It also raises cortisol and prolactin, though less than GHRP-6.\n\nDocumented and curious: hexarelin protects heart muscle during oxygen shortage even when growth hormone cannot be released. It therefore acts on the heart directly, through a different receptor. That finding is repeated and is why academic research still takes an interest.\n\nDocumented inconveniently: with daily dosing the growth hormone effect falls markedly within two weeks. This is measured, not estimated, and it is why development ended.\n\nNot documented: that longer administration leads to muscle gain or any other benefit. As with the other secretagogues, such studies were never run."
+    },
+    "humanTrialCount": 15,
+    "largestHumanTrialN": 100,
+    "findings": [
+      {
+        "claim": {
+          "cs": "U dětí i dospělých zvyšuje podání hladinu růstového hormonu výrazněji než starší látky téže skupiny.",
+          "en": "In children and adults, administration raises growth hormone more markedly than older substances of the same class."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "positive",
+        "citation": "Klinické studie hexarelinu u poruchy růstu a u zdravých dobrovolníků."
+      },
+      {
+        "claim": {
+          "cs": "Při denním podávání klesá odpověď růstového hormonu během zhruba dvou týdnů na zlomek původní.",
+          "en": "With daily dosing the growth hormone response falls to a fraction of the original within about two weeks."
+        },
+        "species": "human",
+        "studyType": "open_label",
+        "outcome": "negative",
+        "citation": "Studie opakovaného podávání hexarelinu."
+      },
+      {
+        "claim": {
+          "cs": "Chrání srdeční sval při nedostatku kyslíku i u zvířat, kterým byl odstraněn podvěsek mozkový; účinek tedy nevede přes růstový hormon.",
+          "en": "It protects heart muscle during oxygen shortage even in animals whose pituitary was removed; the effect therefore does not run through growth hormone."
+        },
+        "species": "rat",
+        "studyType": "animal",
+        "outcome": "positive",
+        "citation": "Práce ke kardioprotektivnímu působení hexarelinu."
+      },
+      {
+        "claim": {
+          "cs": "Podání zvyšuje kromě růstového hormonu i kortizol a prolaktin, méně než GHRP-6, ale více než ipamorelin.",
+          "en": "Besides growth hormone, administration also raises cortisol and prolactin, less than GHRP-6 but more than ipamorelin."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "negative",
+        "citation": "Hormonální profil hexarelinu v klinických studiích."
+      }
+    ],
+    "replicationStatus": "independently_replicated"
+  },
+  "risk": {
+    "tier": "R2",
+    "reasons": [
+      {
+        "cs": "Humánní data z krátkodobého podávání existují a pocházejí z řádných klinických studií.",
+        "en": "Human data from short-term administration exist and come from proper clinical trials."
+      },
+      {
+        "cs": "Vývoj skončil kvůli útlumu odpovědi, ne kvůli toxicitě. Je to podstatný rozdíl proti látkám staženým kvůli poškození.",
+        "en": "Development ended over blunting of the response, not over toxicity. That is an important difference from substances withdrawn for harm."
+      },
+      {
+        "cs": "Zvyšuje kortizol a prolaktin. Opakované zvyšování kortizolu jde proti většině cílů, kvůli kterým se sekretagogy užívají.",
+        "en": "It raises cortisol and prolactin. Repeatedly raising cortisol works against most of the goals secretagogues are taken for."
+      },
+      {
+        "cs": "Působí přímo na srdce přes jiný receptor. U zdravého člověka to zatím vypadá spíš příznivě, ale dlouhodobé podávání nikdo nesledoval a jde o zásah do srdečního svalu.",
+        "en": "It acts directly on the heart through a different receptor. In a healthy person that currently looks rather favourable, but nobody has monitored long-term use, and it is an intervention in heart muscle."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "V klinických studiích nebyla zaznamenána závažná příhoda přisouzená látce; sledování bylo krátké.",
+        "en": "No serious event attributed to the substance was recorded in clinical trials; follow-up was short."
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Působení na srdeční sval je u téhle látky dvojznačné. V pokusech vychází ochranně, ale zásah do srdce u zdravého člověka po delší dobu nikdo nezkoumal a jde o orgán, kde se chyby špatně napravují.",
+        "en": "The action on heart muscle is ambiguous here. In experiments it comes out protective, but nobody has studied intervening in the heart of a healthy person over a longer period, and it is an organ where mistakes are hard to correct."
+      },
+      {
+        "cs": "Opakované zvyšování kortizolu má vlastní následky: zhoršenou citlivost na inzulin, horší spánek a úbytek svalu.",
+        "en": "Repeatedly raising cortisol has its own consequences: worsened insulin sensitivity, poorer sleep and muscle loss."
+      },
+      {
+        "cs": "Zvýšený prolaktin může u mužů způsobit potíže se sexuální funkcí a růst prsní žlázy.",
+        "en": "Raised prolactin can cause sexual dysfunction and breast tissue growth in men."
+      },
+      {
+        "cs": "Útlum odpovědi během dvou týdnů znamená, že delší kúry nedávají smysl. Kdo přesto pokračuje, vystavuje se vedlejším účinkům bez hlavního účinku.",
+        "en": "Blunting of the response within two weeks means longer courses make no sense. Anyone continuing anyway is exposed to the side effects without the main effect."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Hexarelin sedá na ghrelinový receptor v podvěsku mozkovém, stejně jako GHRP-6 a ipamorelin, a spouští výdej růstového hormonu. Z celé rodiny je v tom nejsilnější.\n\nMá ale ještě druhé působiště, které ostatní látky téhle skupiny nemají. Váže se na receptor v srdečním svalu, který s růstovým hormonem nesouvisí. Právě proto chrání srdce před poškozením z nedostatku kyslíku i u zvířat, kterým byl odstraněn podvěsek mozkový.\n\nTenhle nález je pozoruhodný a je jediným důvodem, proč se o hexarelin dodnes zajímá výzkum. Kdyby se ho podařilo využít, byl by to lék na srdce, ne na svaly.\n\nA teď to, co u hexarelinu rozhoduje o všem ostatním. Při denním podávání odpověď na látku rychle klesá. Během dvou týdnů se vyplavení růstového hormonu zmenší na zlomek původního a nevrátí se, dokud se s podáváním nepřestane.\n\nJe to nejlepší doklad toho, o čem se u ostatních sekretagogů jen spekuluje. Otupení odpovědi při opakované stimulaci není teoretická obava; u téhle látky se změřilo a bylo důvodem, proč se od ní upustilo.",
+    "en": "Hexarelin binds the ghrelin receptor in the pituitary, like GHRP-6 and ipamorelin, and triggers growth hormone release. It is the most potent of the family at it.\n\nBut it has a second site of action the others lack. It binds a receptor in heart muscle unrelated to growth hormone. That is why it protects the heart from oxygen-shortage damage even in animals whose pituitary was removed.\n\nThis finding is remarkable and is the sole reason research still takes an interest in hexarelin. Were it turned to account, it would be a heart drug, not a muscle one.\n\nAnd now what decides everything else about hexarelin. With daily dosing the response falls rapidly. Within two weeks growth hormone release shrinks to a fraction of the original and does not return until dosing stops.\n\nIt is the best evidence for what is merely speculated about with the other secretagogues. Blunting of the response under repeated stimulation is not a theoretical concern; with this substance it was measured and it was the reason the substance was abandoned."
+  },
+  "mechanismSimple": {
+    "cs": "Nejsilnější látka svého druhu na uvolnění růstového hormonu a jediná, která navíc působí přímo na srdeční sval. Její slabina je ale změřená: při denním podávání účinek do dvou týdnů výrazně klesne a vrátí se až po vysazení. Právě proto z ní lék nevznikl.",
+    "en": "The most potent substance of its kind at releasing growth hormone, and the only one that also acts directly on heart muscle. But its weakness is measured: with daily dosing the effect falls markedly within two weeks and returns only after stopping. That is why it never became a drug."
+  },
+  "claimedUses": [
+    {
+      "cs": "Přírůstek svalové hmoty",
+      "en": "Muscle mass gain"
+    },
+    {
+      "cs": "Rychlejší regenerace",
+      "en": "Faster recovery"
+    },
+    {
+      "cs": "Ochrana srdečního svalu",
+      "en": "Protection of heart muscle"
+    },
+    {
+      "cs": "Zpomalení stárnutí",
+      "en": "Slowing ageing"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Výrazné zvýšení hladiny růstového hormonu, nejvyšší z celé skupiny",
+      "en": "Marked increase in growth hormone, the highest in the class"
+    },
+    {
+      "cs": "Ochrana srdečního svalu při nedostatku kyslíku, nezávisle na růstovém hormonu",
+      "en": "Protection of heart muscle during oxygen shortage, independently of growth hormone"
+    },
+    {
+      "cs": "Zvýšení kortizolu a prolaktinu",
+      "en": "Raised cortisol and prolactin"
+    },
+    {
+      "cs": "Výrazný útlum odpovědi během dvou týdnů denního podávání",
+      "en": "Marked blunting of the response within two weeks of daily dosing"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Je nejsilnější ze všech sekretagogů, takže je nejlepší volba.",
+        "en": "It's the most potent of all secretagogues, so it's the best choice."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "První část je pravda a je doložená. Hexarelin zvedne růstový hormon výš než GHRP-6 i ipamorelin.\n\nDruhá část přehlíží, proč z něj nevznikl lék. Při denním podávání účinek během dvou týdnů výrazně klesne. Kdo se řídí sílou jednorázového podání, vybírá si látku, která ze všech nejrychleji přestane fungovat.\n\nA je tu ještě jedna okolnost. Vyšší vyplavení růstového hormonu nemá u žádné z těchhle látek doloženou souvislost s tím, kvůli čemu se berou. Vybírat mezi nimi podle síly znamená porovnávat je v čísle, které samo o sobě nic neznamená.",
+        "en": "The first part is true and documented. Hexarelin raises growth hormone higher than GHRP-6 or ipamorelin.\n\nThe second part overlooks why it never became a drug. With daily dosing the effect falls markedly within two weeks. Choosing on the strength of a single dose means picking the substance that stops working fastest of all.\n\nAnd one more circumstance. For none of these substances is a greater growth hormone release documented as connected to what they are taken for. Choosing between them by potency means comparing them on a number that means nothing in itself."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Chrání srdce, což je oproti ostatním sekretagogům výhoda navíc.",
+        "en": "It protects the heart, an extra advantage over other secretagogues."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Kardioprotektivní působení je doložené a je to na téhle látce vědecky nejzajímavější věc. Že působí i u zvířat bez podvěsku mozkového, znamená, že jde o skutečně jiný mechanismus.\n\nJenže data pocházejí ze zvířat a z malých studií u lidí se srdečním onemocněním. U zdravého člověka žádný přínos doložen není a není ani zřejmé, co by měl chránit.\n\nA co je podstatnější: zásah do srdečního svalu u zdravého člověka po delší dobu nikdo nesledoval. To, že v pokusech vychází ochranně, je slibné, ale není to totéž jako bezpečné.",
+        "en": "The cardioprotective action is documented and is the scientifically most interesting thing about this substance. That it works in animals without a pituitary means it really is a different mechanism.\n\nBut the data come from animals and from small studies in people with heart disease. In a healthy person no benefit is documented, nor is it clear what would be protected.\n\nAnd more importantly: nobody has monitored intervening in heart muscle in a healthy person over a longer period. That it comes out protective in experiments is promising, but that is not the same as safe."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Ten útlum účinku se dá obejít vyšší dávkou.",
+        "en": "The blunted effect can be overcome with a higher dose."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Útlum odpovědi nevzniká proto, že by dávka byla malá. Vzniká proto, že receptor přestává na opakovaný podnět reagovat, a vyšší dávka na tom nic nezmění.\n\nStudie s opakovaným podáváním to ukázaly přímo: odpověď klesala i při zachované dávce a obnovila se až po vysazení.\n\nZvyšování dávky u téhle látky navíc nese vlastní cenu. Kortizol a prolaktin stoupají dál i tehdy, když už růstový hormon nereaguje. Vyšší dávka tedy přinese víc vedlejších účinků a méně toho hlavního.",
+        "en": "The blunting does not arise because the dose is too small. It arises because the receptor stops responding to a repeated stimulus, and a higher dose changes nothing about that.\n\nRepeated-dosing studies showed it directly: the response declined even at a maintained dose and recovered only after stopping.\n\nEscalating the dose with this substance also carries its own price. Cortisol and prolactin keep rising even when growth hormone no longer responds. A higher dose therefore delivers more of the side effects and less of the main effect."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "community_practice",
+    "route": [
+      "subcutaneous"
+    ],
+    "unit": "mcg",
+    "startingDose": "komunitní praxe uvádí 100 mcg na jedno podání",
+    "maintenanceDose": "100 až 200 mcg jednou až dvakrát denně",
+    "maxReported": "300 mcg na jedno podání",
+    "frequency": "jednou až dvakrát denně, kúra obvykle jen dva týdny",
+    "timing": {
+      "cs": "S odstupem od jídla, protože cukr a inzulin po jídle tlumí výdej růstového hormonu.",
+      "en": "Away from meals, since post-meal sugar and insulin blunt growth hormone release."
+    },
+    "foodInteraction": {
+      "cs": "Jídlo před podáním tlumí očekávaný vzestup.",
+      "en": "Food before dosing blunts the expected rise."
+    },
+    "notes": {
+      "cs": "Uvedená čísla pocházejí z komunitní praxe. Klinické studie pracovaly s nitrožilním podáním a s dávkami přepočtenými na hmotnost.\n\nU téhle látky je ale důležitější než dávka délka kúry. Odpověď na hexarelin klesá během dvou týdnů denního podávání a to je změřený údaj, ne odhad. Kúry delší než čtrnáct dní tedy nedávají smysl: přinášejí vedlejší účinky bez hlavního účinku.\n\nPřepočet: vialka 5 mg naředěná 2 ml bakteriostatické vody dá 2,5 mg/ml, tedy 25 mcg na jeden dílek inzulinové stříkačky U-100. Dávka 100 mcg je pak 4 dílky.\n\nA poznámka k volbě látky: pokud je cílem opakované podávání po delší dobu, je hexarelin ze všech sekretagogů nejhorší volbou právě kvůli rychlému útlumu odpovědi. Jeho síla se projeví u prvních podání a pak mizí.",
+      "en": "The figures above come from community practice. Clinical trials used intravenous administration and weight-scaled doses.\n\nWith this substance, though, course length matters more than dose. The response to hexarelin declines within two weeks of daily dosing, and that is a measured figure, not a guess. Courses longer than fourteen days therefore make no sense: they deliver the side effects without the main effect.\n\nConversion: a 5 mg vial reconstituted with 2 ml of bacteriostatic water gives 2.5 mg/ml, i.e. 25 mcg per mark on a U-100 insulin syringe. A 100 mcg dose is then 4 marks.\n\nAnd a note on choosing a substance: if the goal is repeated dosing over a longer period, hexarelin is the worst choice among the secretagogues, precisely because of the rapid blunting. Its potency shows in the first doses and then fades."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "nejvýše dva týdny, protože pak odpověď klesá",
+    "washout": "několik týdnů, než se odpověď obnoví",
+    "notes": {
+      "cs": "U hexarelinu není cyklování opatrností odvozenou z teorie, ale nutností odvozenou z měření. Odpověď na látku klesá během dvou týdnů denního podávání a obnoví se až po přestávce.\n\nJe to jediná látka v tomhle katalogu, u které je útlum odpovědi doložený přímo. U ostatních sekretagogů se předpokládá a délky kúr se odhadují; tady se ví.\n\nJak dlouhá pauza stačí k plnému obnovení, přesně známo není, ale ve studiích se odpověď po několika týdnech vracela.",
+      "en": "With hexarelin, cycling is not caution derived from theory but a necessity derived from measurement. The response declines within two weeks of daily dosing and returns only after a break.\n\nIt is the only substance in this catalogue for which blunting of the response is documented directly. With the other secretagogues it is assumed and course lengths are guessed; here it is known.\n\nExactly how long a break suffices for full recovery is not known, but in the trials the response returned after several weeks."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      2,
+      5
+    ],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce, chráněný před světlem.",
+      "en": "Powder in the refrigerator, protected from light."
+    },
+    "storageReconstituted": {
+      "cs": "Naředěný roztok v chladničce, chráněný před světlem.",
+      "en": "The reconstituted solution refrigerated, protected from light."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Postup je obvyklý: voda po stěně vialky, převalovat mezi prsty, netřepat.\n\nGHRP-2, GHRP-6 a hexarelin se prodávají ve stejně vypadajících vialkách a jejich názvy se liší jen málo. Přitom se liší silou i profilem vedlejších účinků: hexarelin je nejsilnější, GHRP-6 zvedá nejvíc kortizol a chuť k jídlu, ipamorelin je z nich nejčistší.\n\nOznačit si vialky je proto u téhle skupiny rozumné opatření.\n\nA praktická poznámka: protože kúra hexarelinu má být krátká, vystačí obvykle jedna menší vialka. Kupovat velké balení znamená mít doma peptid, který se do doby další kúry může znehodnotit.",
+      "en": "The procedure is the usual one: water down the vial wall, roll between the fingers, do not shake.\n\nGHRP-2, GHRP-6 and hexarelin are sold in identical-looking vials with names differing only slightly. Yet they differ in potency and side effect profile: hexarelin is the most potent, GHRP-6 raises cortisol and appetite the most, ipamorelin is the cleanest of them.\n\nLabelling the vials is therefore a sensible precaution with this group.\n\nAnd a practical note: since a hexarelin course should be short, one smaller vial usually suffices. Buying a large pack means keeping a peptide at home that may degrade before the next course."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [
+      {
+        "cs": "Návaly tepla a mravenčení krátce po podání",
+        "en": "Flushing and tingling shortly after dosing"
+      },
+      {
+        "cs": "Zvýšená chuť k jídlu, méně výrazná než u GHRP-6",
+        "en": "Increased appetite, less pronounced than with GHRP-6"
+      },
+      {
+        "cs": "Zarudnutí v místě vpichu",
+        "en": "Redness at the injection site"
+      },
+      {
+        "cs": "Ospalost",
+        "en": "Drowsiness"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Zadržování vody a otoky",
+        "en": "Water retention and swelling"
+      },
+      {
+        "cs": "Brnění prstů",
+        "en": "Tingling fingers"
+      },
+      {
+        "cs": "Zvýšení hladiny cukru v krvi",
+        "en": "Raised blood sugar"
+      },
+      {
+        "cs": "Potíže se sexuální funkcí u mužů při zvýšeném prolaktinu",
+        "en": "Sexual dysfunction in men with raised prolactin"
+      }
+    ],
+    "serious": [],
+    "frequencyDataSource": "anecdotal",
+    "onsetTiming": {
+      "cs": "Návaly a mravenčení nastupují během několika minut po podání. Zadržování vody se objevuje po týdnech pravidelného podávání, tedy v době, kdy už odpověď na růstový hormon klesá.",
+      "en": "Flushing and tingling begin within minutes of dosing. Water retention appears after weeks of regular use, by which time the growth hormone response is already declining."
+    },
+    "reversibility": {
+      "cs": "Popsané účinky po vysazení odezní během jednoho dne. Útlum odpovědi na růstový hormon se obnovuje pomaleji, během několika týdnů.",
+      "en": "The described effects resolve within a day of stopping. The blunted growth hormone response recovers more slowly, over several weeks."
+    },
+    "note": {
+      "cs": "Roztřídění podle frekvence vychází z anekdotických zpráv. Výjimkou je zvýšení kortizolu a prolaktinu, které bylo ve studiích změřeno.\n\nV klinických studiích byla snášenlivost při krátkodobém podání dobrá. Studie ale sledovaly desítky lidí a shodou okolností právě po tu dobu, po kterou látka ještě fungovala.\n\nZa zmínku stojí, že u hexarelinu je nepříjemná souvislost mezi časem a účinky: hlavní účinek s časem klesá, zatímco vedlejší účinky, které se rozvíjejí pomaleji, zůstávají nebo přibývají.",
+      "en": "The frequency grouping comes from anecdotal reports. The exception is the rise in cortisol and prolactin, which was measured in trials.\n\nIn clinical trials, short-term tolerability was good. But those trials followed dozens of people, and as it happens for exactly as long as the substance still worked.\n\nIt is worth noting an awkward relationship between time and effects with hexarelin: the main effect declines with time, while the side effects, which develop more slowly, persist or increase."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Aktivní nádorové onemocnění",
+        "en": "Active malignancy"
+      },
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Nedospělý věk",
+        "en": "Minors"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Cukrovka nebo porucha glukózové tolerance",
+        "en": "Diabetes or impaired glucose tolerance"
+      },
+      {
+        "cs": "Onemocnění srdce",
+        "en": "Heart disease"
+      },
+      {
+        "cs": "Zvýšený prolaktin nebo nádor podvěsku mozkového",
+        "en": "Raised prolactin or a pituitary tumour"
+      },
+      {
+        "cs": "Nádor v anamnéze",
+        "en": "History of cancer"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Lidé s onemocněním srdce",
+          "en": "People with heart disease"
+        },
+        "concern": {
+          "cs": "Hexarelin působí přímo na srdeční sval, což ho odlišuje od ostatních látek této skupiny. V pokusech vychází toto působení ochranně, ale u člověka s onemocněním srdce jde o zásah do orgánu, který si zaslouží dohled, ne experiment.",
+          "en": "Hexarelin acts directly on heart muscle, which sets it apart from the rest of this class. In experiments that action comes out protective, but in someone with heart disease it is an intervention in an organ that deserves supervision, not experiment."
+        },
+        "severity": "caution"
+      },
+      {
+        "population": {
+          "cs": "Onkologická anamnéza",
+          "en": "History of cancer"
+        },
+        "concern": {
+          "cs": "Zvýšení IGF-1 je teoretickým rizikem, protože IGF-1 podporuje dělení buněk. U hexarelinu je vzestup nejvyšší z celé skupiny.",
+          "en": "Raised IGF-1 is a theoretical risk because IGF-1 promotes cell division. With hexarelin the rise is the highest in the class."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Cukrovka",
+          "en": "Diabetes"
+        },
+        "concern": {
+          "cs": "Zvýšený růstový hormon i kortizol působí proti inzulinu a jejich vliv na hladinu cukru se sčítá.",
+          "en": "Raised growth hormone and cortisol both counteract insulin and their effects on blood sugar add up."
+        },
+        "severity": "caution"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Žádná data. Zásah do hormonální osy v těhotenství není namístě.",
+          "en": "No data. Interfering with a hormonal axis in pregnancy is not appropriate."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Léky na cukrovku",
+        "description": {
+          "cs": "Zvýšený růstový hormon a kortizol působí proti inzulinu, takže může být potřeba častější kontrola glykémie.",
+          "en": "Raised growth hormone and cortisol counteract insulin, so more frequent glucose checks may be needed."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Kortikosteroidy",
+        "description": {
+          "cs": "Účinek na kortizol se sčítá a kortikosteroidy zároveň tlumí výdej růstového hormonu.",
+          "en": "The effect on cortisol adds up, and corticosteroids also suppress growth hormone release."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Léky na srdce",
+        "description": {
+          "cs": "Hexarelin působí na receptor v srdečním svalu. Souběžné podávání s léky na srdce nebylo zkoumáno.",
+          "en": "Hexarelin acts on a receptor in heart muscle. Concurrent use with cardiac medicines has not been studied."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Bušení srdce nebo nepravidelný tep",
+        "en": "Palpitations or an irregular heartbeat"
+      },
+      {
+        "cs": "Trvalé brnění nebo slabost v rukou",
+        "en": "Persistent tingling or weakness in the hands"
+      },
+      {
+        "cs": "Otoky, které neustupují",
+        "en": "Swelling that does not subside"
+      },
+      {
+        "cs": "Výtok z prsní bradavky nebo citlivost prsní žlázy",
+        "en": "Nipple discharge or breast tenderness"
+      },
+      {
+        "cs": "Výrazná žízeň a časté močení",
+        "en": "Marked thirst and frequent urination"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "IGF-1 na začátku a po dvou týdnech, protože právě tehdy se ukáže, jestli odpověď klesla",
+        "en": "IGF-1 at the start and after two weeks, since that is when it shows whether the response has declined"
+      },
+      {
+        "cs": "Prolaktin a ranní kortizol",
+        "en": "Prolactin and morning cortisol"
+      },
+      {
+        "cs": "Hladina cukru nalačno",
+        "en": "Fasting blood sugar"
+      },
+      {
+        "cs": "Skutečná délka kúry, protože po dvou týdnech přestává mít smysl",
+        "en": "The actual course length, since after two weeks it ceases to make sense"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "cjc-1295-dac",
+      "relationship": "community_practice",
+      "rationale": {
+        "cs": "Obvyklá dvojice: analog GHRH plus látka působící na ghrelinový receptor. Fyziologické odůvodnění je stejné jako u ostatních dvojic tohoto typu a u téhle třídy je doložené, že současné podráždění obou drah dá vyšší vyplavení než součet obou samostatně.\n\nU hexarelinu je tu ale problém navíc, který ostatní dvojice nemají. Odpověď na hexarelin klesá během dvou týdnů, zatímco CJC-1295 s DAC se podává týdny až měsíce. Po prvních čtrnácti dnech tedy zůstane kombinace, ve které jedna složka přestala fungovat.",
+        "en": "The usual pairing: a GHRH analog plus a substance acting on the ghrelin receptor. The physiological rationale is the same as for other pairings of this type, and for this class it is documented that stimulating both pathways at once releases more than their separate sum.\n\nWith hexarelin there is an added problem the other pairings lack. The response to hexarelin declines within two weeks, while CJC-1295 with DAC is given for weeks to months. After the first fortnight what remains is a combination in which one component has stopped working."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Vyšší IGF-1, než jakého dosáhne kterákoli látka sama",
+          "en": "Higher IGF-1 than either substance achieves alone"
+        },
+        {
+          "cs": "Přidaný kortizol a prolaktin z hexarelinu",
+          "en": "Added cortisol and prolactin from hexarelin"
+        },
+        {
+          "cs": "Po dvou týdnech zůstává jen jedna účinná složka, ale platí se za obě",
+          "en": "After two weeks only one component remains effective, but both are paid for"
+        }
+      ]
+    },
+    {
+      "partnerId": "ipamorelin",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Obě látky sedají na tentýž ghrelinový receptor. Nejde o dvě páky, ale o dvě ruce na jedné.\n\nKombinace tedy nepřidává mechanismus, jen přidává kortizol a prolaktin, kterých je ipamorelin prostý. A protože hexarelin receptor otupuje rychleji, zhorší se tím i odpověď na ipamorelin.",
+        "en": "Both substances bind the same ghrelin receptor. These are not two levers but two hands on one.\n\nThe combination therefore adds no mechanism, only the cortisol and prolactin ipamorelin is free of. And since hexarelin blunts the receptor faster, it worsens the response to ipamorelin too."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Zdvojená stimulace téhož receptoru s rychlejším útlumem odpovědi",
+          "en": "Doubled stimulation of the same receptor with faster blunting of the response"
+        },
+        {
+          "cs": "Přidaný kortizol a prolaktin",
+          "en": "Added cortisol and prolactin"
+        },
+        {
+          "cs": "Zdvojené náklady bez doloženého přínosu",
+          "en": "Doubled cost with no documented benefit"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "research_chemical",
+    "detail": {
+      "cs": "Není registrovaným léčivem nikde na světě. Farmaceutický vývoj skončil kvůli rychlému útlumu odpovědi. Prodává se s označením „pouze pro výzkumné účely\".",
+      "en": "Not a registered medicine anywhere in the world. Pharmaceutical development ended because of the rapid blunting of the response. It is sold labelled \"for research use only\"."
+    },
+    "wadaProhibited": true,
+    "wadaCategory": "S2 — peptidové hormony, růstové faktory a příbuzné látky (sekretagogy růstového hormonu)",
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaný a k humánnímu použití se prodávat nesmí.\n\nPro sportovce pod dopingovou kontrolou platí zákaz stále, tedy i mimo soutěž.",
+      "en": "It is registered neither in Czechia nor in the European Union and may not be sold for human use.\n\nFor athletes under anti-doping testing the ban applies at all times, including out of competition."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 216,
+    "glyph": "gh_axis"
+  },
+  "sources": [
+    {
+      "title": "Přehled publikací k hexarelinu na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=hexarelin",
+      "type": "pubmed"
+    },
+    {
+      "title": "Hexarelin and cardiac protection independent of growth hormone",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=hexarelin+cardioprotection+CD36",
+      "type": "pubmed"
+    },
+    {
+      "title": "Desensitisation of the growth hormone response to hexarelin",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=hexarelin+desensitization+growth+hormone",
+      "type": "pubmed"
+    },
+    {
+      "title": "WADA — seznam zakázaných látek",
+      "url": "https://www.wada-ama.org/en/prohibited-list",
+      "type": "regulatory"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

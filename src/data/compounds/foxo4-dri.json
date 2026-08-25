@@ -1,0 +1,511 @@
+{
+  "id": "foxo4-dri",
+  "name": "FOXO4-DRI",
+  "aliases": [
+    "FOXO4 D-Retro-Inverso",
+    "senolytický peptid",
+    "FOXO4-p53 inhibitor"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "synthetic_peptide_analog",
+  "classNote": {
+    "cs": "Syntetický peptid postavený neobvyklým způsobem. Aminokyseliny jsou v něm v zrcadlově obrácené podobě a v obráceném pořadí, takže výsledná molekula má stejný tvar jako původní úsek bílkoviny, ale enzymy ji nerozpoznají a nerozloží.\n\nK tomu je připojen úsek, který molekule umožní projít buněčnou membránou. Bez něj by peptid zůstal venku, zatímco jeho cíl je uvnitř buňky, v jejím jádře.\n\nZ obou úprav plyne, proč se zde neuvádí jednopísmenná sekvence: zrcadlově obrácené aminokyseliny se standardními kódy zapsat nedají.",
+    "en": "A synthetic peptide built in an unusual way. Its amino acids are in mirror-image form and in reverse order, so the resulting molecule has the same shape as the original protein stretch but enzymes do not recognise or degrade it.\n\nAttached to it is a stretch that lets the molecule cross the cell membrane. Without it the peptide would stay outside, while its target is inside the cell, in its nucleus.\n\nBoth modifications are why no single-letter sequence is given here: mirror-image amino acids cannot be written in standard codes."
+  },
+  "aminoAcidCount": 46,
+  "molecularWeight": 5300,
+  "categories": [
+    "longevity"
+  ],
+  "primaryCategory": "longevity",
+  "history": {
+    "discoveredYear": 2017,
+    "discoveredBy": "Peter de Keizer a kolegové",
+    "originalPurpose": {
+      "cs": "Vznikl jako nástroj k ověření myšlenky, která patří k nejzajímavějším v biologii stárnutí. Ve stárnoucí tkáni se hromadí buňky, které se přestaly dělit, ale nezanikly. Říká se jim senescentní a vypouštějí do okolí látky, které dráždí zdravou tkáň.\n\nOtázka zněla: co se stane, když se takové buňky cíleně odstraní? Aby se to dalo zjistit, byl potřeba nástroj, který je zabije a zdravé buňky nechá být.",
+      "en": "It arose as a tool to test one of the most interesting ideas in ageing biology. Ageing tissue accumulates cells that have stopped dividing but have not died. They are called senescent and they release substances into their surroundings that irritate healthy tissue.\n\nThe question was: what happens if such cells are removed deliberately? Answering it required a tool that kills them and leaves healthy cells alone."
+    },
+    "milestones": [
+      {
+        "year": 2017,
+        "event": {
+          "cs": "Publikován pokus na myších, který vzbudil velkou pozornost. Starým myším po podání dorostla srst, zlepšila se funkce ledvin a vzrostla jejich pohyblivost. U myší s předčasným stárnutím byl účinek ještě výraznější.",
+          "en": "A mouse experiment that drew great attention was published. Old mice regrew fur after treatment, kidney function improved and their mobility increased. In mice with premature ageing the effect was even more marked."
+        }
+      },
+      {
+        "year": 2018,
+        "event": {
+          "cs": "Objevuje se na šedém trhu, tedy rok po zveřejnění myší studie. Cena je z celého katalogu nejvyšší.",
+          "en": "It appears on the grey market, a year after the mouse study was published. Its price is the highest in this catalogue."
+        }
+      },
+      {
+        "year": 2021,
+        "event": {
+          "cs": "Objevují se práce upozorňující na to, že senescentní buňky nejsou jen odpad. Hrají roli při hojení ran, při regeneraci jater a při vývoji, takže jejich plošné odstranění nemusí být bez následků.",
+          "en": "Papers appear pointing out that senescent cells are not merely waste. They play a role in wound healing, liver regeneration and development, so removing them wholesale may not be without consequences."
+        }
+      },
+      {
+        "year": 2024,
+        "event": {
+          "cs": "Klinický vývoj senolytik pokračuje, ale s jinými látkami. FOXO4-DRI mezi ně nepatří a klinická studie s ním neproběhla.",
+          "en": "Clinical development of senolytics continues, but with other substances. FOXO4-DRI is not among them and no clinical trial with it has been run."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Klinický vývoj nikdy nezačal. Látka zůstává výzkumným nástrojem.\n\nOblast senolytik jako celku je přitom živá a některé látky se u lidí zkoušejí. Že mezi nimi FOXO4-DRI není, má důvody: je to velká, složitá a extrémně drahá molekula a její podání do těla je obtížnější než u malých molekul, které se testují místo ní.",
+      "en": "Clinical development never began. The substance remains a research tool.\n\nThe senolytics field as a whole is active and some substances are being tested in humans. That FOXO4-DRI is not among them has reasons: it is a large, complex and extremely expensive molecule, and delivering it into the body is harder than for the small molecules being tested instead."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeSource": "unknown",
+    "halfLifeNote": {
+      "cs": "Pro podávání u lidí neexistuje žádná farmakokinetická studie.\n\nZ konstrukce molekuly se dá odhadnout, že v krvi vydrží déle než běžný peptid, protože zrcadlově obrácené aminokyseliny enzymy nerozpoznávají. To byl ostatně smysl té úpravy.\n\nPodstatnější je ale jiná otázka. Peptid musí dovnitř buňky a odtud do jejího jádra. K tomu slouží připojený úsek, který membránou projde. Jenže ten úsek nerozlišuje, do které buňky vstoupí; vstupuje do všech, ke kterým se dostane.\n\nCílenost celé látky tedy nespočívá v tom, kam se dostane, ale v tom, co uvnitř najde. V senescentní buňce naruší vazbu, která ji drží naživu. Ve zdravé buňce ta vazba nemá stejnou úlohu, takže se teoreticky nic nestane.\n\nSlovo teoreticky je tu na místě. U člověka to nikdo neověřoval.",
+      "en": "There is no pharmacokinetic study of administration in humans.\n\nFrom the molecule's construction one can estimate it lasts longer in the blood than an ordinary peptide, because enzymes do not recognise mirror-image amino acids. That was the point of the modification.\n\nA different question matters more, though. The peptide must get inside the cell and from there into its nucleus. The attached stretch serves that purpose, crossing the membrane. But that stretch does not choose which cell it enters; it enters every cell it reaches.\n\nThe substance's targeting therefore lies not in where it goes but in what it finds inside. In a senescent cell it disrupts the bond keeping it alive. In a healthy cell that bond does not have the same role, so in theory nothing happens.\n\nThe word theory belongs here. Nobody has verified it in a human."
+    },
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje. Jde o velký peptid, který se v trávicím traktu rozloží.",
+      "en": "It does not work by mouth. It is a large peptide, broken down in the digestive tract."
+    },
+    "metabolism": {
+      "cs": "Zrcadlově obrácené aminokyseliny chrání molekulu před běžným rozkladem. Jak se z těla odbourává a kde končí, u člověka známo není.",
+      "en": "Mirror-image amino acids protect the molecule from ordinary breakdown. How it clears from the body and where it ends up is unknown in humans."
+    }
+  },
+  "evidence": {
+    "grade": "D",
+    "summary": {
+      "cs": "Veškerá data pocházejí ze zvířat a z buněčných kultur. U lidí neproběhla jediná studie, ani fáze 1.\n\nCo je doloženo: u starých myší a u myší s předčasným stárnutím vedlo podávání ke zlepšení, které bylo vidět pouhým okem. Dorostla srst, zlepšila se funkce ledvin, zvířata byla pohyblivější. Ten pokus je skutečný, vyšel v předním časopise a jeho výsledek je působivý.\n\nCo je doloženo v buňkách: peptid narušuje vazbu, která drží senescentní buňky naživu, a spouští jejich zánik. Zdravé buňky přežívají. Mechanismus je promyšlený a elegantní.\n\nCo doloženo není: cokoli u člověka. Ani jestli se peptid dostane tam, kam má, ani jestli je bezpečný, ani v jaké dávce.\n\nA k tomu jedna okolnost, která u ostatních položek chybí. Představa, že senescentní buňky jsou jen odpad, se od publikace té myší studie zkomplikovala. Ukázalo se, že hrají roli při hojení ran a při obnově jater. Plošné odstranění tedy nemusí být jednoznačná výhra, a to platí i pro látky, které se u lidí testují.",
+      "en": "All data come from animals and cell cultures. Not a single study has been run in humans, not even phase 1.\n\nDocumented: in old mice and in mice with premature ageing, administration produced improvement visible to the naked eye. Fur regrew, kidney function improved, the animals were more mobile. That experiment is real, appeared in a leading journal, and its result is striking.\n\nDocumented in cells: the peptide disrupts the bond that keeps senescent cells alive and triggers their death. Healthy cells survive. The mechanism is thought through and elegant.\n\nNot documented: anything in humans. Not whether the peptide reaches where it should, not whether it is safe, not at what dose.\n\nPlus one circumstance missing from other entries. The idea that senescent cells are merely waste has grown more complicated since that mouse study. They turned out to play a role in wound healing and liver regeneration. Removing them wholesale may therefore not be a clear win, and that applies to the substances being tested in humans too."
+    },
+    "humanTrialCount": 0,
+    "findings": [
+      {
+        "claim": {
+          "cs": "U starých myší a u myší s předčasným stárnutím vedlo podávání k obnově srsti, zlepšení funkce ledvin a vyšší pohyblivosti.",
+          "en": "In old mice and in mice with premature ageing, administration restored fur, improved kidney function and increased mobility."
+        },
+        "species": "mouse",
+        "studyType": "animal",
+        "outcome": "positive",
+        "citation": "Původní práce k FOXO4-DRI, 2017."
+      },
+      {
+        "claim": {
+          "cs": "V buněčných kulturách peptid narušuje vazbu mezi bílkovinami FOXO4 a p53 a spouští zánik senescentních buněk, zatímco zdravé buňky přežívají.",
+          "en": "In cell cultures the peptide disrupts the bond between the proteins FOXO4 and p53 and triggers the death of senescent cells, while healthy cells survive."
+        },
+        "species": "in_vitro",
+        "studyType": "in_vitro",
+        "outcome": "positive",
+        "citation": "Mechanistické práce k FOXO4-DRI."
+      },
+      {
+        "claim": {
+          "cs": "Senescentní buňky se podílejí na hojení ran, na obnově jater a na vývoji; jejich plošné odstranění tedy nemusí být bez následků.",
+          "en": "Senescent cells take part in wound healing, liver regeneration and development; removing them wholesale may therefore not be without consequences."
+        },
+        "species": "mouse",
+        "studyType": "review",
+        "outcome": "mixed",
+        "citation": "Přehledové práce k úloze senescentních buněk."
+      },
+      {
+        "claim": {
+          "cs": "Pro FOXO4-DRI u lidí nebyla publikována žádná studie účinnosti ani bezpečnosti.",
+          "en": "For FOXO4-DRI in humans, no efficacy or safety study has been published."
+        },
+        "species": "human",
+        "studyType": "review",
+        "outcome": "negative",
+        "citation": "Rešerše publikované literatury k FOXO4-DRI."
+      }
+    ],
+    "replicationStatus": "single_group_only"
+  },
+  "risk": {
+    "tier": "R4",
+    "reasons": [
+      {
+        "cs": "Pro podávání u lidí neexistují žádná bezpečnostní data. Ani z jednorázového podání.",
+        "en": "For administration in humans there are no safety data. Not even from a single dose."
+      },
+      {
+        "cs": "Látka záměrně spouští zánik buněk. To je zásah jiné povahy než u ostatních peptidů v katalogu: cílem není buňku podpořit, ale zabít ji.",
+        "en": "The substance deliberately triggers cell death. That is an intervention of a different nature from other peptides in this catalogue: the goal is not to support a cell but to kill it."
+      },
+      {
+        "cs": "Rozlišení mezi senescentní a zdravou buňkou je doloženo v laboratorních podmínkách a u myší. U člověka to nikdo neověřoval, a pokud by rozlišení nefungovalo dokonale, umírají zdravé buňky.",
+        "en": "The distinction between a senescent and a healthy cell is documented in laboratory conditions and in mice. Nobody has verified it in a human, and if the distinction were not perfect, healthy cells die."
+      },
+      {
+        "cs": "Senescentní buňky nejsou jen odpad. Podílejí se na hojení ran a na obnově jater, takže jejich odstranění může mít i nežádoucí stránku.",
+        "en": "Senescent cells are not merely waste. They participate in wound healing and liver regeneration, so removing them can have an unwanted side."
+      },
+      {
+        "cs": "Připojený úsek umožňující vstup do buňky vstupuje do všech buněk, ke kterým se dostane. Cílenost tedy nespočívá v tom, kam se látka dostane, ale v tom, co uvnitř udělá.",
+        "en": "The attached cell-entry stretch enters every cell it reaches. Targeting therefore lies not in where the substance goes but in what it does inside."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Žádné příhody u lidí nejsou zaznamenány, protože podávání u lidí nikdo nesleduje.",
+        "en": "No events in humans are recorded, because nobody monitors human use."
+      },
+      {
+        "cs": "U myší se po podání objevovala přechodná ztráta hmotnosti a útlum",
+        "en": "In mice, transient weight loss and lethargy appeared after administration"
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Nedokonalé rozlišení buněk je hlavní obava. Peptid působí přes p53, bílkovinu, která rozhoduje o životě a smrti buňky. Pokud by se rovnováha porušila i ve zdravých buňkách, následkem by byl jejich zánik ve tkáni, která je potřebuje.",
+        "en": "Imperfect cell discrimination is the main concern. The peptide acts through p53, the protein that decides a cell's life or death. If the balance were disturbed in healthy cells too, the consequence would be their death in tissue that needs them."
+      },
+      {
+        "cs": "Odstranění senescentních buněk v místě, kde plní úlohu, může zhoršit hojení. U člověka po operaci nebo se zraněním je to konkrétní riziko.",
+        "en": "Removing senescent cells where they serve a purpose can impair healing. In someone after surgery or with an injury that is a concrete risk."
+      },
+      {
+        "cs": "Úseky umožňující vstup do buňky mají vlastní toxicitu, která se u vyšších koncentrací popisuje. Není to neutrální nosič.",
+        "en": "Cell-entry stretches have their own toxicity, described at higher concentrations. It is not a neutral carrier."
+      },
+      {
+        "cs": "Odstranění velkého počtu buněk najednou znamená zátěž pro tělo, které je musí uklidit. U myší se popisoval přechodný útlum a ztráta hmotnosti.",
+        "en": "Removing a large number of cells at once burdens the body that must clear them. In mice, transient lethargy and weight loss were described."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Když se buňka poškodí natolik, že už by bylo riskantní ji nechat dělit, přepne se do stavu, kterému se říká senescence. Přestane se množit, ale nezanikne. Zůstane na místě a vypouští do okolí zánětlivé látky.\n\nU mladého organismu je to užitečné: buňka, která by mohla být nebezpečná, se vyřadí a imunitní systém ji uklidí. S věkem ale úklid vázne a senescentní buňky se hromadí. Předpokládá se, že se tím podílejí na stárnutí tkání.\n\nAby taková buňka přežila, musí udržet v šachu bílkovinu p53, která by jinak spustila její zánik. Dělá to tak, že p53 drží v jádře pomocí jiné bílkoviny, FOXO4.\n\nFOXO4-DRI tuhle vazbu naruší. p53 se uvolní, přesune se z jádra a buňka zanikne. Ve zdravé buňce ta vazba stejnou úlohu nemá, takže by se nemělo stát nic.\n\nJe to elegantní a promyšlené a u myší to fungovalo pozoruhodně. Jenže mezi tím a podáváním člověku leží všechno, co obvykle trvá deset let a co se u téhle látky nekonalo.",
+    "en": "When a cell is damaged enough that letting it divide would be risky, it switches into a state called senescence. It stops multiplying but does not die. It stays put and releases inflammatory substances into its surroundings.\n\nIn a young organism that is useful: a potentially dangerous cell is taken out of service and the immune system clears it. With age the clearing falters and senescent cells accumulate. They are thought to contribute to tissue ageing.\n\nFor such a cell to survive, it must keep in check the protein p53, which would otherwise trigger its death. It does so by holding p53 in the nucleus using another protein, FOXO4.\n\nFOXO4-DRI disrupts that bond. p53 is released, moves out of the nucleus and the cell dies. In a healthy cell that bond has no such role, so nothing should happen.\n\nIt is elegant and thought through, and in mice it worked remarkably. But between that and giving it to a person lies everything that usually takes ten years and that never happened with this substance."
+  },
+  "mechanismSimple": {
+    "cs": "Ve stárnoucí tkáni se hromadí buňky, které se přestaly dělit, ale nezemřely, a dráždí okolí. Tenhle peptid naruší vazbu, kterou si takové buňky udržují naživu, takže zaniknou. U starých myší po tom dorostla srst a zlepšila se funkce ledvin. U lidí to nikdo nezkoušel.",
+    "en": "Ageing tissue accumulates cells that have stopped dividing but have not died and irritate their surroundings. This peptide disrupts the bond such cells use to stay alive, so they die. In old mice, fur regrew afterwards and kidney function improved. Nobody has tried it in humans."
+  },
+  "claimedUses": [
+    {
+      "cs": "Zpomalení nebo zvrácení stárnutí",
+      "en": "Slowing or reversing ageing"
+    },
+    {
+      "cs": "Odstranění stárnoucích buněk z tkání",
+      "en": "Removing senescent cells from tissues"
+    },
+    {
+      "cs": "Zlepšení funkce ledvin a jater",
+      "en": "Improved kidney and liver function"
+    },
+    {
+      "cs": "Obnova vlasů",
+      "en": "Hair restoration"
+    },
+    {
+      "cs": "Zotavení po chemoterapii",
+      "en": "Recovery after chemotherapy"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Zánik senescentních buněk v buněčných kulturách",
+      "en": "Death of senescent cells in cell cultures"
+    },
+    {
+      "cs": "Obnova srsti a zlepšení funkce ledvin u starých myší",
+      "en": "Fur restoration and improved kidney function in old mice"
+    },
+    {
+      "cs": "Zvýšená pohyblivost u myší s předčasným stárnutím",
+      "en": "Increased mobility in mice with premature ageing"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Zvrátilo to stárnutí u myší, dorostla jim srst.",
+        "en": "It reversed ageing in mice; their fur grew back."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Ten pokus je skutečný a výsledek působivý. Starým myším skutečně dorostla srst a zlepšila se funkce ledvin.\n\nTři věci se ale při přebírání ztrácejí.\n\nZa prvé, největší účinek byl u myší s uměle navozeným předčasným stárnutím. To je model, kde je senescentních buněk mnohem víc než u normálně stárnoucího zvířete, a účinek se tam projeví zřetelněji.\n\nZa druhé, myš není člověk a u látky, která spouští zánik buněk, je ta vzdálenost obzvlášť velká.\n\nZa třetí, a to je nejpodstatnější: mezi tou studií a dneškem uplynulo skoro deset let a klinická studie neproběhla. U látky, která vzbudila takovou pozornost, to samo o sobě něco naznačuje.",
+        "en": "That experiment is real and the result striking. Old mice really did regrow fur and their kidney function improved.\n\nThree things get lost in the retelling, though.\n\nFirst, the greatest effect was in mice with artificially induced premature ageing. That is a model with far more senescent cells than a normally ageing animal, where the effect shows more clearly.\n\nSecond, a mouse is not a human, and for a substance that triggers cell death that distance is particularly large.\n\nThird, and most importantly: nearly ten years have passed between that study and today, and no clinical trial has been run. For a substance that drew such attention, that in itself is suggestive."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Zabíjí jen stárnoucí buňky, zdravé nechá být, takže je to bezpečné.",
+        "en": "It kills only senescent cells and leaves healthy ones alone, so it's safe."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Rozlišení mezi oběma typy buněk je doloženo v laboratorní misce a u myší, což není málo. Elegance mechanismu je skutečná.\n\nJenže bezpečnost není totéž co selektivita v misce. Peptid vstupuje do všech buněk, ke kterým se dostane, a spoléhá se na to, že uvnitř zdravé buňky nenajde, co by narušil. To je dobrý předpoklad, ale u člověka neověřený.\n\nA je tu druhá věc, která se ukázala až po původní studii. Senescentní buňky nejsou jen odpad. Podílejí se na hojení ran a na obnově jater a jejich odstranění tam, kde plní úlohu, může uškodit.\n\nSelektivně zabíjet buňky je tedy dvojznačný cíl i tehdy, když se to daří přesně.",
+        "en": "The distinction between the two cell types is documented in a laboratory dish and in mice, which is not nothing. The elegance of the mechanism is real.\n\nBut safety is not the same as selectivity in a dish. The peptide enters every cell it reaches and relies on finding nothing to disrupt inside a healthy one. That is a good assumption, but unverified in a human.\n\nAnd there is a second thing that emerged after the original study. Senescent cells are not merely waste. They participate in wound healing and liver regeneration, and removing them where they serve a purpose can cause harm.\n\nSelectively killing cells is therefore an ambiguous goal even when done accurately."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Je to nejpokročilejší senolytikum, proto je tak drahé.",
+        "en": "It's the most advanced senolytic, hence the price."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Cena vychází z toho, jak je molekula obtížná na výrobu, ne z toho, jak je prověřená. Peptid o desítkách zrcadlově obrácených aminokyselin s připojeným úsekem pro vstup do buňky je jedna z nejnáročnějších věcí, které se dají syntetizovat.\n\nPokročilost se u léků měří tím, jak daleko došly v klinickém zkoušení. Podle toho měřítka je FOXO4-DRI naopak nejméně pokročilé senolytikum ze všech, o kterých se mluví: neproběhla s ním ani studie fáze 1.\n\nLátky, které se u lidí skutečně testují, jsou přitom levné a jednoduché. Jedna z nich je běžný lék na leukémii, druhá barvivo z rostlin. Že se zkoušejí ony a ne tenhle peptid, není náhoda.",
+        "en": "The price reflects how hard the molecule is to make, not how well tested it is. A peptide of dozens of mirror-image amino acids with an attached cell-entry stretch is among the most demanding things that can be synthesised.\n\nWith medicines, advancement is measured by how far they have got in clinical testing. By that yardstick FOXO4-DRI is the least advanced senolytic of all those discussed: not even a phase 1 study has been run with it.\n\nThe substances actually being tested in humans are cheap and simple. One is an ordinary leukaemia drug, another a plant pigment. That they are being tested and this peptide is not is no accident."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "animal_extrapolation",
+    "route": [
+      "subcutaneous",
+      "intravenous"
+    ],
+    "unit": "mg",
+    "startingDose": "komunitní praxe uvádí 5 až 10 mg na jedno podání",
+    "maintenanceDose": "podává se ve třech dávkách během jednoho týdne, obvykle obden",
+    "maxReported": "20 mg na jedno podání",
+    "frequency": "tři dávky v jednom týdnu, kúra se opakuje po několika měsících",
+    "timing": {
+      "cs": "Doložený význam denní doby není. Schéma tří dávek během týdne pochází z myší studie, kde se podávalo obden po dobu tří týdnů.",
+      "en": "The time of day has no documented significance. The scheme of three doses in a week derives from the mouse study, where it was given every other day for three weeks."
+    },
+    "notes": {
+      "cs": "Žádné z uvedených čísel nepochází z humánní studie, protože žádná neproběhla. Vznikla přepočtem z dávek použitých u myší.\n\nU téhle látky je ale přepočet ještě nespolehlivější než jinde. Peptid musí projít do nitra buněk a jeho účinek závisí na tom, kolik senescentních buněk v těle je. Ten počet se u člověka nedá změřit a mezi lidmi se výrazně liší.\n\nPřepočet: vialka 10 mg naředěná 2 ml bakteriostatické vody dá 5 mg/ml, tedy 0,05 mg na jeden dílek inzulinové stříkačky U-100. Dávka 5 mg je pak 100 dílků, tedy celá stříkačka.\n\nA praktická poznámka, kterou u téhle látky nelze vynechat: jde o nejdražší položku v katalogu a jedna kúra může stát desítky tisíc korun. U látky, u které neproběhla ani studie fáze 1, je to cena za účast v pokusu, jehož výsledek nikdo nezaznamená.",
+      "en": "None of the figures above comes from a human study, because none was run. They arose by converting doses used in mice.\n\nWith this substance the conversion is even less reliable than elsewhere. The peptide must get inside cells and its effect depends on how many senescent cells the body holds. That number cannot be measured in a human and varies widely between people.\n\nConversion: a 10 mg vial reconstituted with 2 ml of bacteriostatic water gives 5 mg/ml, i.e. 0.05 mg per mark on a U-100 insulin syringe. A 5 mg dose is then 100 marks, a full syringe.\n\nAnd a practical note that cannot be omitted here: this is the most expensive item in the catalogue and one course can cost tens of thousands of crowns. For a substance without even a phase 1 study, that is the price of taking part in an experiment whose result nobody will record."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "tři dávky během jednoho týdne",
+    "washout": "komunitní praxe uvádí tři až šest měsíců mezi kúrami",
+    "notes": {
+      "cs": "Podávání v krátkých kúrách s dlouhými pauzami vychází z povahy zamýšleného účinku. Senolytikum nemá působit trvale: má odstranit nahromaděné buňky a pak se nechat čas, aby se znovu nashromáždily.\n\nTahle úvaha je logická a odpovídá tomu, jak se navrhují klinické studie s ostatními senolytiky. Konkrétní délky pauz ale u FOXO4-DRI nevycházejí z ničeho měřeného.\n\nA je tu ještě jedna nepříjemná okolnost. Aby mělo smysl kúru opakovat, musel by člověk vědět, jestli první kúra něco udělala. Žádný ukazatel, kterým by se to dalo zjistit, neexistuje.",
+      "en": "Dosing in short courses with long breaks follows from the nature of the intended effect. A senolytic is not meant to act continuously: it should remove accumulated cells and then allow time for them to accumulate again.\n\nThat reasoning is logical and matches how clinical trials with other senolytics are designed. But the specific break lengths for FOXO4-DRI derive from nothing measured.\n\nAnd there is one further awkward circumstance. For repeating a course to make sense, a person would have to know whether the first course did anything. No marker exists by which to find out."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      5,
+      10
+    ],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek v mrazáku nebo v chladničce, chráněný před světlem. U složité molekuly téhle velikosti je skladování citlivější než u krátkých peptidů.",
+      "en": "Powder frozen or refrigerated, protected from light. For a complex molecule of this size, storage is more delicate than for short peptides."
+    },
+    "storageReconstituted": {
+      "cs": "Po naředění v chladničce, netřepat. Údaje o stabilitě publikované nejsou.",
+      "en": "Refrigerated after reconstitution, do not shake. No stability data are published."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Postup je obvyklý: voda po stěně vialky, převalovat mezi prsty, netřepat.\n\nU téhle látky ale stojí za zmínku něco, co se týká samotného obsahu vialky. FOXO4-DRI je jedna z nejsložitějších molekul, jaké se v tomhle prostředí prodávají. Zrcadlově obrácené aminokyseliny se vyrábějí zvlášť a jsou drahé, syntéza je náročná a výsledek se musí ověřit.\n\nCena, za kterou se peptid prodává, je vysoká, ale u molekuly téhle složitosti není jasné, jestli je dost vysoká. A protože účinek se nedá poznat ani při správném obsahu vialky, kupující nemá jak zjistit, co si koupil.\n\nJe to nejdražší položka v katalogu a zároveň ta, u které je ověření obsahu nejméně možné.",
+      "en": "The procedure is the usual one: water down the vial wall, roll between the fingers, do not shake.\n\nBut something about the vial's contents deserves mention here. FOXO4-DRI is one of the most complex molecules sold in this setting. Mirror-image amino acids are made separately and are expensive, the synthesis is demanding and the result must be verified.\n\nThe price the peptide sells for is high, but for a molecule of this complexity it is not clear whether it is high enough. And since the effect cannot be discerned even with correct contents, a buyer has no way of learning what they bought.\n\nIt is the most expensive item in the catalogue and at the same time the one where verifying the contents is least possible."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [],
+    "common": [],
+    "uncommon": [],
+    "serious": [],
+    "frequencyDataSource": "none",
+    "onsetTiming": {
+      "cs": "Anekdotické zprávy zmiňují únavu, chřipce podobné příznaky a bolest v místě vpichu v prvních dnech. U myší se popisoval přechodný útlum a ztráta hmotnosti. Nic z toho není u lidí ověřeno.",
+      "en": "Anecdotal reports mention fatigue, flu-like symptoms and injection site pain in the first days. In mice, transient lethargy and weight loss were described. None of this is verified in humans."
+    },
+    "note": {
+      "cs": "Pro FOXO4-DRI u lidí neexistuje žádný zdroj frekvencí nežádoucích účinků. Žádné klinické studie, žádná hlášení, žádný registr.\n\nPrázdné sloupce neznamenají, že látka nežádoucí účinky nemá.\n\nU téhle látky je ale namístě zmínit něco navíc. Zamýšlený účinek spočívá v tom, že v těle zanikne velké množství buněk najednou. Takový děj má vlastní projevy: tělo musí odumřelé buňky uklidit a to se u zvířat projevovalo útlumem a přechodnou ztrátou hmotnosti.\n\nJinými slovy: příznaky po podání by u téhle látky mohly znamenat, že působí, i že působí špatně. A rozlišit obojí bez sledování nejde.",
+      "en": "For FOXO4-DRI in humans there is no source of adverse effect frequencies. No clinical trials, no reporting, no registry.\n\nThe empty columns do not mean the substance has no adverse effects.\n\nBut something extra deserves mention here. The intended effect is that a large number of cells die in the body at once. Such a process has its own manifestations: the body must clear the dead cells, and in animals that showed as lethargy and transient weight loss.\n\nIn other words: symptoms after a dose could mean here that it is working, or that it is going wrong. Telling the two apart without monitoring is impossible."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Nádorové onemocnění, aktivní i v léčbě",
+        "en": "Cancer, active or under treatment"
+      },
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Nedospělý věk",
+        "en": "Minors"
+      },
+      {
+        "cs": "Stav po operaci nebo probíhající hojení rány",
+        "en": "State after surgery or ongoing wound healing"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Onemocnění jater",
+        "en": "Liver disease"
+      },
+      {
+        "cs": "Onemocnění ledvin",
+        "en": "Kidney disease"
+      },
+      {
+        "cs": "Autoimunitní onemocnění",
+        "en": "Autoimmune disease"
+      },
+      {
+        "cs": "Probíhající infekce",
+        "en": "Ongoing infection"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Lidé po operaci nebo se zraněním",
+          "en": "People after surgery or with an injury"
+        },
+        "concern": {
+          "cs": "Senescentní buňky se podílejí na hojení ran. Jejich odstranění v době, kdy se tkáň hojí, může hojení zhoršit. Je to jeden z mála konkrétních rizik, které se u téhle látky dají pojmenovat.",
+          "en": "Senescent cells participate in wound healing. Removing them while tissue is healing can impair it. It is one of the few concrete risks that can be named for this substance."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé s nádorovým onemocněním",
+          "en": "People with cancer"
+        },
+        "concern": {
+          "cs": "Látka působí přes p53, bílkovinu, která má v nádorové biologii ústřední roli a bývá v nádorech změněná. Zasahovat do ní bez dohledu u člověka s nádorem je nepředvídatelné.",
+          "en": "The substance acts through p53, a protein central to cancer biology and often altered in tumours. Interfering with it unsupervised in someone with cancer is unpredictable."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Zdraví lidé užívající látku proti stárnutí",
+          "en": "Healthy people using it against ageing"
+        },
+        "concern": {
+          "cs": "Žádná data. Jde o podání látky, která záměrně spouští zánik buněk, člověku bez onemocnění, bez možnosti zjistit, kolik buněk zanikne a kterých.",
+          "en": "No data. This means giving a substance that deliberately triggers cell death to a person without a disease, with no way of learning how many cells die or which."
+        },
+        "severity": "no_data"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Žádná data. Senescence hraje roli i ve vývoji plodu, takže zásah do ní je v tomhle období obzvlášť nevhodný.",
+          "en": "No data. Senescence also plays a role in fetal development, so interfering with it is particularly inappropriate in this period."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Protinádorová léčba",
+        "description": {
+          "cs": "Chemoterapie sama vytváří senescentní buňky a působí přes p53. Souběžné podávání by mohlo léčbu ovlivnit nepředvídatelným způsobem.",
+          "en": "Chemotherapy itself creates senescent cells and acts through p53. Concurrent use could affect the treatment in unpredictable ways."
+        },
+        "severity": "high",
+        "evidenceBasis": "theoretical"
+      },
+      {
+        "with": "Jiná senolytika",
+        "description": {
+          "cs": "Působí na stejný cíl jinou cestou. Součet znamená větší počet buněk zanikajících najednou, což je zátěž pro tělo, které je musí uklidit.",
+          "en": "They act on the same target by a different route. The combination means more cells dying at once, a burden on the body that must clear them."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Výrazná únava, horečka nebo chřipce podobné příznaky trvající déle než několik dní",
+        "en": "Marked fatigue, fever or flu-like symptoms lasting more than a few days"
+      },
+      {
+        "cs": "Zhoršené hojení rány nebo poranění",
+        "en": "Impaired healing of a wound or injury"
+      },
+      {
+        "cs": "Nevysvětlitelná ztráta hmotnosti",
+        "en": "Unexplained weight loss"
+      },
+      {
+        "cs": "Otoky, snížené močení nebo zežloutnutí očního bělma",
+        "en": "Swelling, reduced urination or yellowing of the whites of the eyes"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Krevní obraz, jaterní a ledvinné testy před kúrou a po ní, protože jiný způsob, jak zjistit, co se stalo, neexistuje",
+        "en": "Blood count, liver and kidney tests before and after a course, since there is no other way to learn what happened"
+      },
+      {
+        "cs": "Průběh hojení jakéhokoli zranění",
+        "en": "The course of healing of any injury"
+      },
+      {
+        "cs": "Objektivní ukazatele místo pocitu, protože u látky proti stárnutí je subjektivní hodnocení bezcenné",
+        "en": "Objective measures rather than feel, since with an anti-ageing substance subjective assessment is worthless"
+      }
+    ]
+  },
+  "combinations": [],
+  "regulatory": {
+    "status": "research_chemical",
+    "detail": {
+      "cs": "Není registrovaným léčivem nikde na světě a neprobíhá s ním klinický vývoj. Prodává se jako reagencie pro laboratorní použití nebo s označením „pouze pro výzkumné účely\".\n\nOblast senolytik se přitom u lidí zkoumá, jen s jinými látkami. FOXO4-DRI mezi ně nepatří.",
+      "en": "Not a registered medicine anywhere in the world, and no clinical development is under way with it. It is sold as a laboratory reagent or labelled \"for research use only\".\n\nThe senolytics field is being studied in humans, but with other substances. FOXO4-DRI is not among them."
+    },
+    "wadaProhibited": true,
+    "wadaCategory": "S0 — neschválené látky",
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaný a k humánnímu použití se prodávat nesmí.",
+      "en": "It is registered neither in Czechia nor in the European Union and may not be sold for human use."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 74,
+    "glyph": "longevity"
+  },
+  "sources": [
+    {
+      "title": "Targeted apoptosis of senescent cells restores tissue homeostasis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=FOXO4+p53+senescent+cells+apoptosis+peptide",
+      "type": "pubmed"
+    },
+    {
+      "title": "Přehled publikací k FOXO4-DRI na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=FOXO4-DRI",
+      "type": "pubmed"
+    },
+    {
+      "title": "Senescent cells in wound healing and regeneration — review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=senescent+cells+wound+healing+regeneration+review",
+      "type": "review"
+    },
+    {
+      "title": "Klinické studie se senolytiky",
+      "url": "https://clinicaltrials.gov/search?intr=senolytic",
+      "type": "clinicaltrials"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}
