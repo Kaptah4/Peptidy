@@ -167,8 +167,8 @@
     ]
   },
   "mechanism": {
-    "cs": "V mozku existují dvě nezávislé páky, které spouštějí výdej růstového hormonu. První je GHRH, kterou používá tesamorelin. Druhá je ghrelinový receptor a na ten sedá ipamorelin.\n\nGhrelin je hormon žaludku, známý hlavně tím, že hlásí hlad. Kromě toho ale spouští i vyplavení růstového hormonu, a to jinou cestou než GHRH. Obě páky se dají zmáčknout současně a výsledek je vyšší, než kdyby se sečetly jednotlivě.\n\nStarší látky napodobující ghrelin — GHRP-6 a GHRP-2 — měly problém, že aktivovaly i sousední dráhy: zvedaly kortizol, prolaktin a nesnesitelný hlad. Ipamorelin byl navržen tak, aby sedal jen na ghrelinový receptor a nikam jinam. Proto se mu říká čistý sekretagog.\n\nZásadní je, že jde stále o stimulaci vlastní produkce. Výdej zůstává pod kontrolou zpětné vazby a je omezený tím, kolik hormonu má podvěsek mozkový k dispozici. Ipamorelin nemůže hladinu vyhnat tak vysoko jako injekce růstového hormonu, což je bezpečnostní výhoda i strop účinku zároveň.",
-    "en": "The brain has two independent levers that trigger growth hormone release. The first is GHRH, used by tesamorelin. The second is the ghrelin receptor, and that is what ipamorelin binds.\n\nGhrelin is a stomach hormone, best known for signalling hunger. Besides that it also triggers growth hormone release, by a different route from GHRH. Both levers can be pressed at once and the result is higher than their individual sum.\n\nOlder ghrelin-mimicking substances — GHRP-6 and GHRP-2 — had the problem of activating neighbouring pathways too: they raised cortisol, prolactin and unbearable hunger. Ipamorelin was designed to bind the ghrelin receptor and nothing else. Hence the label clean secretagogue.\n\nCrucially, this is still stimulation of the body's own production. Release stays under feedback control and is limited by how much hormone the pituitary has available. Ipamorelin cannot drive levels as high as a growth hormone injection, which is both a safety advantage and a ceiling on the effect."
+    "cs": "V mozku existují dvě nezávislé páky, které spouštějí výdej růstového hormonu. První je GHRH, kterou používá tesamorelin. Druhá je ghrelinový receptor a na ten sedá ipamorelin.\n\nGhrelin je hormon žaludku, známý hlavně tím, že hlásí hlad. Kromě toho ale spouští i vyplavení růstového hormonu, a to jinou cestou než GHRH. Obě páky se dají zmáčknout současně a výsledek je vyšší, než kdyby se sečetly jednotlivě.\n\nStarší látky napodobující ghrelin (GHRP-6 a GHRP-2) měly problém, že aktivovaly i sousední dráhy: zvedaly kortizol, prolaktin a nesnesitelný hlad. Ipamorelin byl navržen tak, aby sedal jen na ghrelinový receptor a nikam jinam. Proto se mu říká čistý sekretagog.\n\nZásadní je, že jde stále o stimulaci vlastní produkce. Výdej zůstává pod kontrolou zpětné vazby a je omezený tím, kolik hormonu má podvěsek mozkový k dispozici. Ipamorelin nemůže hladinu vyhnat tak vysoko jako injekce růstového hormonu, což je bezpečnostní výhoda i strop účinku zároveň.",
+    "en": "The brain has two independent levers that trigger growth hormone release. The first is GHRH, used by tesamorelin. The second is the ghrelin receptor, and that is what ipamorelin binds.\n\nGhrelin is a stomach hormone, best known for signalling hunger. Besides that it also triggers growth hormone release, by a different route from GHRH. Both levers can be pressed at once and the result is higher than their individual sum.\n\nOlder ghrelin-mimicking substances (GHRP-6 and GHRP-2) had the problem of activating neighbouring pathways too: they raised cortisol, prolactin and unbearable hunger. Ipamorelin was designed to bind the ghrelin receptor and nothing else. Hence the label clean secretagogue.\n\nCrucially, this is still stimulation of the body's own production. Release stays under feedback control and is limited by how much hormone the pituitary has available. Ipamorelin cannot drive levels as high as a growth hormone injection, which is both a safety advantage and a ceiling on the effect."
   },
   "mechanismSimple": {
     "cs": "Zmáčkne v mozku spínač, kterým tělo samo vyplavuje růstový hormon. Oproti starším látkám téhle skupiny nezvedá stresový hormon ani hlad. Vyvolá jeden nárůst, který za pár hodin odezní — nedodává hormon zvenčí a hladinu nedokáže vyhnat libovolně vysoko.",
@@ -360,8 +360,8 @@
         "en": "Pregnancy and breastfeeding"
       },
       {
-        "cs": "Nedospělý věk — zásah do růstové osy před uzavřením růstových štěrbin",
-        "en": "Minors — interference with the growth axis before the growth plates close"
+        "cs": "Nedospělý věk: zásah do růstové osy před uzavřením růstových štěrbin",
+        "en": "Minors: interference with the growth axis before the growth plates close"
       }
     ],
     "relative": [
@@ -467,8 +467,8 @@
         "en": "Swelling that does not subside during the day"
       },
       {
-        "cs": "Výrazná žízeň a časté močení — možné zhoršení glukózové tolerance",
-        "en": "Marked thirst and frequent urination — possible worsening of glucose tolerance"
+        "cs": "Výrazná žízeň a časté močení: možné zhoršení glukózové tolerance",
+        "en": "Marked thirst and frequent urination: possible worsening of glucose tolerance"
       },
       {
         "cs": "Bolest hlavy se zhoršujícím se nebo rozmazaným viděním",
@@ -477,8 +477,8 @@
     ],
     "monitoringSuggested": [
       {
-        "cs": "IGF-1 před zahájením a po několika týdnech — jediná veličina, ze které je vidět, jestli látka vůbec něco dělá",
-        "en": "IGF-1 before starting and after a few weeks — the only measure that shows whether the substance does anything at all"
+        "cs": "IGF-1 před zahájením a po několika týdnech: jediná veličina, ze které je vidět, jestli látka vůbec něco dělá",
+        "en": "IGF-1 before starting and after a few weeks: the only measure that shows whether the substance does anything at all"
       },
       {
         "cs": "Hladina cukru nalačno a glykovaný hemoglobin",
@@ -568,7 +568,7 @@
       "en": "Not a registered medicine anywhere in the world. Corporate development ended at phase 2 and nobody continued it. It is sold labelled \"for research use only\"."
     },
     "wadaProhibited": true,
-    "wadaCategory": "S2 — peptidové hormony, růstové faktory a příbuzné látky (sekretagogy růstového hormonu)",
+    "wadaCategory": "S2: peptidové hormony, růstové faktory a příbuzné látky (sekretagogy růstového hormonu)",
     "controlledSubstanceConcern": false,
     "czEuStatus": {
       "cs": "V České republice ani v Evropské unii není registrovaný přípravek s touto látkou a legálně ji nelze prodávat k humánnímu použití.\n\nV některých zemích, hlavně v USA, se ipamorelin dříve objevoval v individuálně připravovaných přípravcích z klinik zaměřených na hormonální terapii. Léková agentura tuhle cestu uzavřela zařazením látky mezi ty, které se k přípravě používat nesmí.",

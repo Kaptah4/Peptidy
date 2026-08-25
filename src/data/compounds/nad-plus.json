@@ -147,8 +147,8 @@
         "en": "Infection and vein inflammation related to cannulation, especially outside a healthcare setting"
       },
       {
-        "cs": "Výrazné nepříjemné pocity při rychlé infuzi — tlak na hrudi, nevolnost, návaly, křeče",
-        "en": "Marked discomfort during rapid infusion — chest pressure, nausea, flushing, cramping"
+        "cs": "Výrazné nepříjemné pocity při rychlé infuzi: tlak na hrudi, nevolnost, návaly, křeče",
+        "en": "Marked discomfort during rapid infusion: chest pressure, nausea, flushing, cramping"
       }
     ],
     "requiresMedicalAdministration": true,
@@ -342,8 +342,8 @@
     "absolute": [],
     "relative": [
       {
-        "cs": "Onemocnění srdce — tlak na hrudi během infuze může zakrýt nebo napodobit srdeční potíže",
-        "en": "Heart disease — chest pressure during infusion may mask or mimic cardiac symptoms"
+        "cs": "Onemocnění srdce: tlak na hrudi během infuze může zakrýt nebo napodobit srdeční potíže",
+        "en": "Heart disease: chest pressure during infusion may mask or mimic cardiac symptoms"
       },
       {
         "cs": "Aktivní infekce",
@@ -385,12 +385,12 @@
         "en": "Severe chest pain, shortness of breath or palpitations during the infusion"
       },
       {
-        "cs": "Zarudnutí, otok, bolest nebo teplá kůže v místě vpichu — možný zánět žíly",
-        "en": "Redness, swelling, pain or warm skin at the puncture site — possible vein inflammation"
+        "cs": "Zarudnutí, otok, bolest nebo teplá kůže v místě vpichu: možný zánět žíly",
+        "en": "Redness, swelling, pain or warm skin at the puncture site: possible vein inflammation"
       },
       {
-        "cs": "Horečka a zimnice po výkonu — podezření na infekci",
-        "en": "Fever and chills after the procedure — suspected infection"
+        "cs": "Horečka a zimnice po výkonu: podezření na infekci",
+        "en": "Fever and chills after the procedure: suspected infection"
       },
       {
         "cs": "Vyrážka, otok obličeje nebo dušnost",

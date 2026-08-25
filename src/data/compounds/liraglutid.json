@@ -254,7 +254,7 @@
       },
       "verdict": "partially_supported",
       "explanation": {
-        "cs": "V tom, co lidi zajímá nejvíc — kolik hmotnosti ubude —, je semaglutid skutečně lepší, a to výrazně. Přímé srovnání to potvrdilo.\n\nVe třech ohledech ale liraglutid navrch má. Denní podávání znamená, že se účinek dá ukončit za dva dny místo za několik týdnů; u někoho, kdo špatně snáší nežádoucí účinky, to není maličkost. Má schválení pro dospívající od dvanácti let. A po vypršení patentu je díky generikům podstatně levnější.\n\nSprávná odpověď tedy zní: silnější účinek má semaglutid, ale „ve všem lepší\" ne. U léků je volba mezi několika vlastnostmi, ne jen mezi silou.",
+        "cs": "V tom, co lidi zajímá nejvíc (kolik hmotnosti ubude), je semaglutid skutečně lepší, a to výrazně. Přímé srovnání to potvrdilo.\n\nVe třech ohledech ale liraglutid navrch má. Denní podávání znamená, že se účinek dá ukončit za dva dny místo za několik týdnů; u někoho, kdo špatně snáší nežádoucí účinky, to není maličkost. Má schválení pro dospívající od dvanácti let. A po vypršení patentu je díky generikům podstatně levnější.\n\nSprávná odpověď tedy zní: silnější účinek má semaglutid, ale „ve všem lepší\" ne. U léků je volba mezi několika vlastnostmi, ne jen mezi silou.",
         "en": "On what people care about most, how much weight comes off — semaglutide really is better, and by a clear margin. A head-to-head comparison confirmed it.\n\nIn three respects liraglutide has the edge. Daily dosing means the effect can be stopped in two days rather than several weeks; for someone who tolerates adverse effects poorly that is not trivial. It has approval for adolescents from age twelve. And since patent expiry it is substantially cheaper thanks to generics.\n\nThe accurate answer is therefore: semaglutide has the stronger effect, but \"better in every way\" it is not. With medicines the choice is between several properties, not just potency."
       }
     },
@@ -539,8 +539,8 @@
     ],
     "stopSignals": [
       {
-        "cs": "Trvalá silná bolest v nadbřišku vystřelující do zad — možný zánět slinivky",
-        "en": "Persistent severe upper abdominal pain radiating to the back — possible pancreatitis"
+        "cs": "Trvalá silná bolest v nadbřišku vystřelující do zad: možný zánět slinivky",
+        "en": "Persistent severe upper abdominal pain radiating to the back: possible pancreatitis"
       },
       {
         "cs": "Zvracení, které nedovolí pít, nebo výrazně snížené močení",
@@ -555,8 +555,8 @@
         "en": "A lump in the neck or hoarseness that does not resolve"
       },
       {
-        "cs": "Příznaky nízké hladiny cukru — třes, pocení, zmatenost",
-        "en": "Signs of low blood sugar — trembling, sweating, confusion"
+        "cs": "Příznaky nízké hladiny cukru: třes, pocení, zmatenost",
+        "en": "Signs of low blood sugar: trembling, sweating, confusion"
       }
     ],
     "monitoringSuggested": [

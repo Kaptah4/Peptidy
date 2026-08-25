@@ -359,8 +359,8 @@
         "en": "Injection site reactions"
       },
       {
-        "cs": "Ztmavnutí kůže na místech, kde je nežádoucí — v podpaží, na dlaních, v obličeji nerovnoměrně",
-        "en": "Darkening of skin where it is unwanted — armpits, palms, patchy on the face"
+        "cs": "Ztmavnutí kůže na místech, kde je nežádoucí: v podpaží, na dlaních, v obličeji nerovnoměrně",
+        "en": "Darkening of skin where it is unwanted: armpits, palms, patchy on the face"
       }
     ],
     "uncommon": [],
@@ -422,7 +422,7 @@
       },
       {
         "cs": "Světlá pleť s pihami, tedy typ kůže s nejvyšším rizikem melanomu",
-        "en": "Fair, freckled skin — the skin type at highest melanoma risk"
+        "en": "Fair, freckled skin: the skin type at highest melanoma risk"
       }
     ],
     "populationWarnings": [
@@ -482,12 +482,12 @@
     ],
     "stopSignals": [
       {
-        "cs": "Erekce trvající déle než čtyři hodiny — okamžitě vyhledat lékařskou pomoc, hrozí trvalé poškození",
-        "en": "An erection lasting more than four hours — seek medical help immediately, permanent damage is possible"
+        "cs": "Erekce trvající déle než čtyři hodiny: okamžitě vyhledat lékařskou pomoc, hrozí trvalé poškození",
+        "en": "An erection lasting more than four hours: seek medical help immediately, permanent damage is possible"
       },
       {
-        "cs": "Tmavá moč barvy coca-coly spolu se svalovou bolestí a slabostí — podezření na rozpad svalové tkáně",
-        "en": "Dark cola-coloured urine together with muscle pain and weakness — suspected muscle breakdown"
+        "cs": "Tmavá moč barvy coca-coly spolu se svalovou bolestí a slabostí: podezření na rozpad svalové tkáně",
+        "en": "Dark cola-coloured urine together with muscle pain and weakness: suspected muscle breakdown"
       },
       {
         "cs": "Jakákoli změna velikosti, tvaru, barvy nebo okrajů znaménka",

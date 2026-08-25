@@ -425,8 +425,8 @@
     ],
     "monitoringSuggested": [
       {
-        "cs": "Tělesná hmotnost a složení těla zaznamenávané i v pauze — jinak se účinek látky nerozliší od změn v jídelníčku a pohybu",
-        "en": "Body weight and composition recorded during breaks too — otherwise the substance's effect cannot be told from changes in diet and exercise"
+        "cs": "Tělesná hmotnost a složení těla zaznamenávané i v pauze: jinak se účinek látky nerozliší od změn v jídelníčku a pohybu",
+        "en": "Body weight and composition recorded during breaks too: otherwise the substance's effect cannot be told from changes in diet and exercise"
       },
       {
         "cs": "Skutečný příjem jídla, který se se zahájením kúry obvykle mění",
@@ -442,7 +442,7 @@
       "en": "Not a registered medicine anywhere in the world. Development ended in phase 2 failure and the US drug agency also rejected its listing as a dietary supplement ingredient.\n\nIt is sold labelled \"for research use only\"."
     },
     "wadaProhibited": true,
-    "wadaCategory": "S2 — peptidové hormony, růstové faktory a příbuzné látky",
+    "wadaCategory": "S2: peptidové hormony, růstové faktory a příbuzné látky",
     "controlledSubstanceConcern": false,
     "czEuStatus": {
       "cs": "V České republice ani v Evropské unii není registrovaný a k humánnímu použití se prodávat nesmí. Není ani povolenou složkou doplňků stravy.\n\nPro sportovce platí zákaz stále, tedy i mimo soutěž. Látka byla předmětem rozsáhlé dopingové kauzy v australském profesionálním sportu.",

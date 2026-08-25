@@ -10,8 +10,8 @@
   "isPeptide": true,
   "chemicalClass": "synthetic_peptide_analog",
   "classNote": {
-    "cs": "Syntetický cyklický peptid o sedmi aminokyselinách, odvozený od melanotanu II odstraněním části molekuly odpovědné za tmavnutí kůže. Obsahuje nepřirozené aminokyseliny a je uzavřený do kruhu, proto se zde neuvádí jednopísmenná sekvence.\n\nPříbuznost s melanotanem II je důležitá: PT-141 je jeho očištěná verze, u které se z původního nechtěného vedlejšího účinku, vzrušení — stal hlavní záměr.",
-    "en": "A synthetic cyclic seven-amino-acid peptide derived from melanotan II by removing the part of the molecule responsible for skin darkening. It contains non-natural amino acids and is closed into a ring, so no single-letter sequence is given here.\n\nThe kinship with melanotan II matters: PT-141 is its cleaned-up version, in which the original unwanted side effect, arousal — became the main purpose."
+    "cs": "Syntetický cyklický peptid o sedmi aminokyselinách, odvozený od melanotanu II odstraněním části molekuly odpovědné za tmavnutí kůže. Obsahuje nepřirozené aminokyseliny a je uzavřený do kruhu, proto se zde neuvádí jednopísmenná sekvence.\n\nPříbuznost s melanotanem II je důležitá: PT-141 je jeho očištěná verze, u které se z původního nechtěného vedlejšího účinku, vzrušení, stal hlavní záměr.",
+    "en": "A synthetic cyclic seven-amino-acid peptide derived from melanotan II by removing the part of the molecule responsible for skin darkening. It contains non-natural amino acids and is closed into a ring, so no single-letter sequence is given here.\n\nThe kinship with melanotan II matters: PT-141 is its cleaned-up version, in which the original unwanted side effect, arousal, became the main purpose."
   },
   "aminoAcidCount": 7,
   "molecularWeight": 1025.2,
@@ -23,8 +23,8 @@
     "discoveredYear": 2000,
     "discoveredBy": "Palatin Technologies",
     "originalPurpose": {
-      "cs": "Vznikl jako vedlejší produkt výzkumu opalovacích peptidů. Při zkoušení melanotanu II se ukázalo, že vyvolává erekci a sexuální vzrušení — účinek, který s opalováním nesouvisel. Firma proto molekulu přepracovala tak, aby pigmentaci nevyvolávala, a začala ji vyvíjet jako lék na sexuální poruchy.",
-      "en": "It arose as a by-product of research into tanning peptides. Testing melanotan II revealed that it produced erections and sexual arousal — an effect unrelated to tanning. The company therefore reworked the molecule so that it would not cause pigmentation and began developing it as a drug for sexual dysfunction."
+      "cs": "Vznikl jako vedlejší produkt výzkumu opalovacích peptidů. Při zkoušení melanotanu II se ukázalo, že vyvolává erekci a sexuální vzrušení, účinek, který s opalováním nesouvisel. Firma proto molekulu přepracovala tak, aby pigmentaci nevyvolávala, a začala ji vyvíjet jako lék na sexuální poruchy.",
+      "en": "It arose as a by-product of research into tanning peptides. Testing melanotan II revealed that it produced erections and sexual arousal, an effect unrelated to to tanning. The company therefore reworked the molecule so that it would not cause pigmentation and began developing it as a drug for sexual dysfunction."
     },
     "milestones": [
       {
@@ -57,8 +57,8 @@
       }
     ],
     "currentDevelopmentStatus": {
-      "cs": "Schválený lék v jediné úzké indikaci u žen. V Evropské unii registraci nemá.\n\nNa šedém trhu se prodává převážně mužům, tedy skupině, pro kterou schválen není a u které se dokončený klinický program nikdy nekonal — vývoj u mužů skončil ve chvíli, kdy se přešlo na jinou cestu podání a jinou cílovou skupinu.",
-      "en": "An approved drug in a single narrow indication in women. It has no registration in the European Union.\n\nOn the grey market it is sold predominantly to men — the group it is not approved for and in which no completed clinical programme ever took place; development in men ended when the route of administration and target group changed."
+      "cs": "Schválený lék v jediné úzké indikaci u žen. V Evropské unii registraci nemá.\n\nNa šedém trhu se prodává převážně mužům, tedy skupině, pro kterou schválen není a u které se dokončený klinický program nikdy nekonal. Vývoj u mužů skončil ve chvíli, kdy se přešlo na jinou cestu podání a jinou cílovou skupinu.",
+      "en": "An approved drug in a single narrow indication in women. It has no registration in the European Union.\n\nOn the grey market it is sold predominantly to men, the group it is not approved for and in which no completed clinical programme ever took place; development in men ended when the route of administration and target group changed."
     }
   },
   "pharmacokinetics": {
@@ -67,13 +67,13 @@
     "halfLifeSource": "manufacturer_label",
     "halfLifeSourceCitation": "Souhrn údajů o přípravku Vyleesi (FDA)",
     "halfLifeNote": {
-      "cs": "Poločas kolem tří hodin odpovídá tomu, jak se látka používá: podává se podle potřeby, ne pravidelně. Účinek nastupuje zhruba za půl hodiny až hodinu a přetrvává několik hodin.\n\nU části uživatelů ale subjektivní účinek trvá podstatně déle, než by odpovídalo hladině v krvi. To není zvláštnost měření — látka působí v mozku a spustí děje, které pokračují i poté, co sama zmizí.\n\nPraktický důsledek: nevolnost, která je nejčastějším nežádoucím účinkem, se objevuje v prvních hodinách a odezní zhruba do půl dne.",
-      "en": "A half-life of about three hours matches how the substance is used: as needed, not regularly. The effect starts roughly half an hour to an hour later and persists for several hours.\n\nIn some users, however, the subjective effect lasts considerably longer than blood levels would suggest. That is not a measurement quirk — the substance acts in the brain and sets off processes that continue after it has itself disappeared.\n\nPractical consequence: nausea, the most common adverse effect, appears in the first hours and subsides within about half a day."
+      "cs": "Poločas kolem tří hodin odpovídá tomu, jak se látka používá: podává se podle potřeby, ne pravidelně. Účinek nastupuje zhruba za půl hodiny až hodinu a přetrvává několik hodin.\n\nU části uživatelů ale subjektivní účinek trvá podstatně déle, než by odpovídalo hladině v krvi. To není zvláštnost měření. Látka působí v mozku a spustí děje, které pokračují i poté, co sama zmizí.\n\nPraktický důsledek: nevolnost, která je nejčastějším nežádoucím účinkem, se objevuje v prvních hodinách a odezní zhruba do půl dne.",
+      "en": "A half-life of about three hours matches how the substance is used: as needed, not regularly. The effect starts roughly half an hour to an hour later and persists for several hours.\n\nIn some users, however, the subjective effect lasts considerably longer than blood levels would suggest. That is not a measurement quirk. The substance acts in the brain and sets off processes that continue after it has itself disappeared.\n\nPractical consequence: nausea, the most common adverse effect, appears in the first hours and subsides within about half a day."
     },
     "tmaxHours": 1,
     "oralBioavailability": {
-      "cs": "Ústy nefunguje. Nosní sprej existoval a fungoval, ale jeho vývoj byl zastaven kvůli zvýšení krevního tlaku — podání do nosu vede k rychlejšímu a prudšímu nárůstu hladiny než podkožní injekce.",
-      "en": "It does not work by mouth. A nasal spray existed and worked, but its development was halted because of blood pressure increases — nasal administration produces a faster and steeper rise in levels than subcutaneous injection."
+      "cs": "Ústy nefunguje. Nosní sprej existoval a fungoval, ale jeho vývoj byl zastaven kvůli zvýšení krevního tlaku. Podání do nosu vede k rychlejšímu a prudšímu nárůstu hladiny než podkožní injekce.",
+      "en": "It does not work by mouth. A nasal spray existed and worked, but its development was halted because of blood pressure increases. Nasal administration produces a faster and steeper rise in levels than subcutaneous injection."
     },
     "metabolism": {
       "cs": "Rozkládá se štěpením peptidové kostry. Cyklická struktura a nepřirozené aminokyseliny prodlužují dobu, než k tomu dojde.",
@@ -83,8 +83,8 @@
   "evidence": {
     "grade": "A",
     "summary": {
-      "cs": "U žen jde o jednu z nejlépe doložených látek v tomto katalogu: dvě rozsáhlé randomizované studie s placebem, dohromady přes tisíc účastnic, a posouzení lékovou agenturou.\n\nStojí za to být přesný v tom, co se prokázalo. Účinek byl statisticky průkazný, ale svým rozsahem malý — rozdíl proti placebu odpovídal zhruba půl bodu na použité škále touhy a přibližně o jedno uspokojivé sexuální setkání za měsíc navíc. Zároveň platí, že u téhle skupiny obtíží je odpověď na placebo obzvlášť silná, takže i skromný rozdíl proti placebu něco znamená.\n\nU mužů je situace jiná. Rané studie s nosním sprejem ukázaly, že látka vyvolává erekci i u mužů, kteří nereagovali na běžné léky: to je zajímavé a doložené. Program ale nikdy nedošel do fáze 3 a byl ukončen kvůli krevnímu tlaku. Kompletní data o účinnosti ani bezpečnosti u mužů tedy neexistují, přestože právě mužům se látka na šedém trhu prodává nejčastěji.",
-      "en": "In women this is one of the best-documented substances in this catalogue: two large randomised placebo-controlled trials, over a thousand participants in total, and assessment by a drug agency.\n\nIt is worth being precise about what was shown. The effect was statistically demonstrable but small in magnitude — the difference from placebo amounted to roughly half a point on the desire scale used and about one additional satisfying sexual event per month. At the same time, placebo response in this kind of complaint is particularly strong, so even a modest difference from placebo means something.\n\nIn men the situation is different. Early nasal spray studies showed the substance produces erections even in men who did not respond to conventional drugs: that is interesting and documented. But the programme never reached phase 3 and was terminated over blood pressure. Complete efficacy and safety data in men therefore do not exist, even though men are the most frequent buyers on the grey market."
+      "cs": "U žen jde o jednu z nejlépe doložených látek v tomto katalogu: dvě rozsáhlé randomizované studie s placebem, dohromady přes tisíc účastnic, a posouzení lékovou agenturou.\n\nStojí za to být přesný v tom, co se prokázalo. Účinek byl statisticky průkazný, ale svým rozsahem malý. Rozdíl proti placebu odpovídal zhruba půl bodu na použité škále touhy a přibližně o jedno uspokojivé sexuální setkání za měsíc navíc. Zároveň platí, že u téhle skupiny obtíží je odpověď na placebo obzvlášť silná, takže i skromný rozdíl proti placebu něco znamená.\n\nU mužů je situace jiná. Rané studie s nosním sprejem ukázaly, že látka vyvolává erekci i u mužů, kteří nereagovali na běžné léky: to je zajímavé a doložené. Program ale nikdy nedošel do fáze 3 a byl ukončen kvůli krevnímu tlaku. Kompletní data o účinnosti ani bezpečnosti u mužů tedy neexistují, přestože právě mužům se látka na šedém trhu prodává nejčastěji.",
+      "en": "In women this is one of the best-documented substances in this catalogue: two large randomised placebo-controlled trials, over a thousand participants in total, and assessment by a drug agency.\n\nIt is worth being precise about what was shown. The effect was statistically demonstrable but small in magnitude. The difference from placebo amounted to roughly half a point on the desire scale used and about one additional satisfying sexual event per month. At the same time, placebo response in this kind of complaint is particularly strong, so even a modest difference from placebo means something.\n\nIn men the situation is different. Early nasal spray studies showed the substance produces erections even in men who did not respond to conventional drugs: that is interesting and documented. But the programme never reached phase 3 and was terminated over blood pressure. Complete efficacy and safety data in men therefore do not exist, even though men are the most frequent buyers on the grey market."
     },
     "humanTrialCount": 12,
     "largestHumanTrialN": 1247,
@@ -160,8 +160,8 @@
         "en": "The effect on blood pressure is documented and caused one form's development to be halted. In someone with untreated hypertension or heart disease that is not a marginal note."
       },
       {
-        "cs": "Při častějším podávání, než povoluje registrace, se objevuje tmavnutí kůže — připomínka toho, že molekula je příbuzná melanotanu II a příbuzné receptory nepřestala oslovovat úplně.",
-        "en": "With dosing more frequent than the registration allows, skin darkening appears — a reminder that the molecule is related to melanotan II and has not entirely stopped engaging the related receptors."
+        "cs": "Při častějším podávání, než povoluje registrace, se objevuje tmavnutí kůže, připomínka toho, že molekula je příbuzná melanotanu II a příbuzné receptory nepřestala oslovovat úplně.",
+        "en": "With dosing more frequent than the registration allows, skin darkening appears, a reminder that the molecule is related to melanotan II and has not entirely stopped engaging the related receptors."
       }
     ],
     "knownSeriousEvents": [
@@ -178,7 +178,7 @@
     "theoreticalConcerns": [
       {
         "cs": "Opakované podávání nad rámec doporučené četnosti může vést ke ztmavnutí kůže a k tvorbě nových pigmentových skvrn. Na rozdíl od melanotanu II je to u PT-141 účinek okrajový, ne hlavní, ale zcela nezmizel.",
-        "en": "Repeated dosing beyond the recommended frequency can lead to skin darkening and new pigmented spots. Unlike with melanotan II, this is a marginal rather than the main effect of PT-141 — but it has not disappeared entirely."
+        "en": "Repeated dosing beyond the recommended frequency can lead to skin darkening and new pigmented spots. Unlike with melanotan II, this is a marginal rather than the main effect of PT-141, but it has not disappeared entirely."
       },
       {
         "cs": "Melanokortinové receptory se podílejí na regulaci chuti k jídlu, krevního tlaku i zánětlivé odpovědi. Dlouhodobé opakované působení na tento systém u zdravého člověka nebylo zkoumáno.",
@@ -191,12 +191,12 @@
     ]
   },
   "mechanism": {
-    "cs": "Většina léků na sexuální potíže působí na cévy, zlepší prokrvení a umožní tělesnou odpověď, pokud vzrušení už existuje. PT-141 funguje jinak: působí v mozku, na melanokortinové receptory v hypotalamu.\n\nTenhle systém je součástí okruhu, který sexuální touhu vytváří, nikoli vykonává. Zjednodušeně řečeno ostatní léky umožní tělu odpovědět, tahle látka vyvolá samotné přání.\n\nZ toho plyne rozdíl v použití. U ženy se sníženou touhou, u které tělesná odpověď funguje, běžné léky na cévy nepomáhají: není co zlepšovat. PT-141 míří na chybějící článek.\n\nZ téhož mechanismu plynou i nežádoucí účinky. Melanokortinové receptory nejsou jen v okruzích touhy: podílejí se na regulaci krevního tlaku, chuti k jídlu a — u příbuzného receptoru, na tvorbě pigmentu. Nevolnost, přechodné zvýšení tlaku a při častém podávání tmavnutí kůže tedy nejsou nahodilé, ale plynou z toho, že se nedá oslovit jen jedna část systému.",
-    "en": "Most drugs for sexual difficulties act on blood vessels, they improve blood flow and enable a physical response if arousal already exists. PT-141 works differently: it acts in the brain, on melanocortin receptors in the hypothalamus.\n\nThis system is part of the circuitry that creates sexual desire rather than executing it. Put simply, other drugs let the body respond; this substance produces the wanting itself.\n\nHence the difference in use. In a woman with reduced desire whose physical response works, vascular drugs do not help: there is nothing to improve. PT-141 targets the missing link.\n\nThe adverse effects follow from the same mechanism. Melanocortin receptors are not confined to desire circuits: they help regulate blood pressure, appetite and — through a related receptor, pigment production. Nausea, a transient rise in blood pressure, and skin darkening with frequent dosing are therefore not incidental but follow from the impossibility of addressing only one part of the system."
+    "cs": "Většina léků na sexuální potíže působí na cévy, zlepší prokrvení a umožní tělesnou odpověď, pokud vzrušení už existuje. PT-141 funguje jinak: působí v mozku, na melanokortinové receptory v hypotalamu.\n\nTenhle systém je součástí okruhu, který sexuální touhu vytváří, nikoli vykonává. Zjednodušeně řečeno ostatní léky umožní tělu odpovědět, tahle látka vyvolá samotné přání.\n\nZ toho plyne rozdíl v použití. U ženy se sníženou touhou, u které tělesná odpověď funguje, běžné léky na cévy nepomáhají: není co zlepšovat. PT-141 míří na chybějící článek.\n\nZ téhož mechanismu plynou i nežádoucí účinky. Melanokortinové receptory nejsou jen v okruzích touhy: podílejí se na regulaci krevního tlaku, chuti k jídlu a u příbuzného receptoru také na tvorbě pigmentu. Nevolnost, přechodné zvýšení tlaku a při častém podávání tmavnutí kůže tedy nejsou nahodilé, ale plynou z toho, že se nedá oslovit jen jedna část systému.",
+    "en": "Most drugs for sexual difficulties act on blood vessels, they improve blood flow and enable a physical response if arousal already exists. PT-141 works differently: it acts in the brain, on melanocortin receptors in the hypothalamus.\n\nThis system is part of the circuitry that creates sexual desire rather than executing it. Put simply, other drugs let the body respond; this substance produces the wanting itself.\n\nHence the difference in use. In a woman with reduced desire whose physical response works, vascular drugs do not help: there is nothing to improve. PT-141 targets the missing link.\n\nThe adverse effects follow from the same mechanism. Melanocortin receptors are not confined to desire circuits: they help regulate blood pressure, appetite and, through a related receptor, pigment production. Nausea, a transient rise in blood pressure, and skin darkening with frequent dosing are therefore not incidental but follow from the impossibility of addressing only one part of the system."
   },
   "mechanismSimple": {
-    "cs": "Na rozdíl od běžných léků na potenci nepůsobí na cévy, ale na mozek — na okruh, který vytváří samotnou touhu. Proto může fungovat tam, kde tělesná odpověď není problém. Ze stejného důvodu ale zasahuje i do regulace tlaku a chuti k jídlu, odkud pochází nevolnost jako nejčastější nežádoucí účinek.",
-    "en": "Unlike ordinary potency drugs it acts not on blood vessels but on the brain — on the circuit that creates desire itself. That is why it can work where the physical response is not the problem. For the same reason it also touches blood pressure and appetite regulation, which is where nausea, its most common adverse effect, comes from."
+    "cs": "Na rozdíl od běžných léků na potenci nepůsobí na cévy, ale na mozek, na okruh, který vytváří samotnou touhu. Proto může fungovat tam, kde tělesná odpověď není problém. Ze stejného důvodu ale zasahuje i do regulace tlaku a chuti k jídlu, odkud pochází nevolnost jako nejčastější nežádoucí účinek.",
+    "en": "Unlike ordinary potency drugs it acts not on blood vessels but on the brain, on the circuit that creates desire itself. That is why it can work where the physical response is not the problem. For the same reason it also touches blood pressure and appetite regulation, which is where nausea, its most common adverse effect, comes from."
   },
   "claimedUses": [
     {
@@ -214,8 +214,8 @@
   ],
   "demonstratedEffects": [
     {
-      "cs": "Zvýšení sexuální touhy a snížení s ní spojené tísně u žen — malý, ale prokazatelný účinek",
-      "en": "Increased sexual desire and reduced associated distress in women — a small but demonstrable effect"
+      "cs": "Zvýšení sexuální touhy a snížení s ní spojené tísně u žen: malý, ale prokazatelný účinek",
+      "en": "Increased sexual desire and reduced associated distress in women: a small but demonstrable effect"
     },
     {
       "cs": "Vyvolání erekce u mužů v raných studiích s nosní formou",
@@ -238,8 +238,8 @@
       },
       "verdict": "contradicted",
       "explanation": {
-        "cs": "Působí na úplně jiném místě a řeší jiný problém. Léky typu sildenafilu ovlivňují prokrvení a fungují jen tehdy, když sexuální podnět a vzrušení existují — samy touhu nevyvolávají. PT-141 působí v mozku a vyvolává touhu, ale nedělá nic s prokrvením.\n\nProto se nedají porovnávat jako slabší a silnější. U muže, jehož problém je cévní, PT-141 sám o sobě nemusí stačit; u člověka, jehož problém je nedostatek touhy, běžné léky nepomohou vůbec.\n\nSrovnání „silnější\" bývá založené na tom, že PT-141 vyvolá výraznější subjektivní prožitek. To je pravda, ale je to jiná veličina než účinnost.",
-        "en": "It acts in a completely different place and addresses a different problem. Sildenafil-type drugs affect blood flow and work only when sexual stimulus and arousal exist — they do not create desire. PT-141 acts in the brain and creates desire but does nothing about blood flow.\n\nSo they cannot be compared as weaker and stronger. In a man whose problem is vascular, PT-141 alone may not suffice; in someone whose problem is a lack of desire, conventional drugs do not help at all.\n\nThe \"stronger\" comparison usually rests on PT-141 producing a more pronounced subjective experience. That is true, but it is a different quantity from efficacy."
+        "cs": "Působí na úplně jiném místě a řeší jiný problém. Léky typu sildenafilu ovlivňují prokrvení a fungují jen tehdy, když sexuální podnět a vzrušení existují, samy touhu nevyvolávají. PT-141 působí v mozku a vyvolává touhu, ale nedělá nic s prokrvením.\n\nProto se nedají porovnávat jako slabší a silnější. U muže, jehož problém je cévní, PT-141 sám o sobě nemusí stačit; u člověka, jehož problém je nedostatek touhy, běžné léky nepomohou vůbec.\n\nSrovnání „silnější\" bývá založené na tom, že PT-141 vyvolá výraznější subjektivní prožitek. To je pravda, ale je to jiná veličina než účinnost.",
+        "en": "It acts in a completely different place and addresses a different problem. Sildenafil-type drugs affect blood flow and work only when sexual stimulus and arousal exist, but they do not create desire. PT-141 acts in the brain and creates desire but does nothing about blood flow.\n\nSo they cannot be compared as weaker and stronger. In a man whose problem is vascular, PT-141 alone may not suffice; in someone whose problem is a lack of desire, conventional drugs do not help at all.\n\nThe \"stronger\" comparison usually rests on PT-141 producing a more pronounced subjective experience. That is true, but it is a different quantity from efficacy."
       }
     },
     {
@@ -249,14 +249,14 @@
       },
       "verdict": "unsupported",
       "explanation": {
-        "cs": "Schválení se vztahuje k ženám před menopauzou, k dávce 1,75 mg podle potřeby a k četnosti nejvýše osmkrát měsíčně. Vše ostatní je mimo schválené použití.\n\nU mužů byl vývoj zastaven, a to konkrétně kvůli bezpečnosti — kvůli zvýšení krevního tlaku u nosní formy. To neznamená, že je podkožní podání u mužů nebezpečné; znamená to, že se nedokončilo hodnocení, které by to zodpovědělo.\n\nRozdíl mezi „bylo prověřeno a je to v pořádku\" a „prověřování skončilo dřív, než došlo k závěru\" je zásadní a v prodejních textech se stírá.",
-        "en": "The approval covers premenopausal women, a 1.75 mg dose as needed, and a frequency of at most eight times a month. Everything else is off-label.\n\nIn men, development was halted — specifically over safety, over blood pressure increases with the nasal form. That does not mean subcutaneous use in men is dangerous; it means the assessment that would answer the question was never completed.\n\nThe difference between \"it was checked and is fine\" and \"the checking stopped before reaching a conclusion\" is fundamental and is erased in sales copy."
+        "cs": "Schválení se vztahuje k ženám před menopauzou, k dávce 1,75 mg podle potřeby a k četnosti nejvýše osmkrát měsíčně. Vše ostatní je mimo schválené použití.\n\nU mužů byl vývoj zastaven, a to konkrétně kvůli bezpečnosti, kvůli zvýšení krevního tlaku u nosní formy. To neznamená, že je podkožní podání u mužů nebezpečné; znamená to, že se nedokončilo hodnocení, které by to zodpovědělo.\n\nRozdíl mezi „bylo prověřeno a je to v pořádku\" a „prověřování skončilo dřív, než došlo k závěru\" je zásadní a v prodejních textech se stírá.",
+        "en": "The approval covers premenopausal women, a 1.75 mg dose as needed, and a frequency of at most eight times a month. Everything else is off-label.\n\nIn men, development was halted, specifically over safety, over blood pressure increases with the nasal form. That does not mean subcutaneous use in men is dangerous; it means the assessment that would answer the question was never completed.\n\nThe difference between \"it was checked and is fine\" and \"the checking stopped before reaching a conclusion\" is fundamental and is erased in sales copy."
       }
     },
     {
       "claim": {
         "cs": "Nezpůsobuje tmavnutí kůže jako melanotan, ta část byla odstraněna.",
-        "en": "It doesn't cause skin darkening like melanotan — that part was removed."
+        "en": "It doesn't cause skin darkening like melanotan, that part was removed."
       },
       "verdict": "partially_supported",
       "explanation": {
@@ -286,13 +286,13 @@
       "en": "No link to meals. A full stomach does worsen nausea, the most common adverse effect."
     },
     "notes": {
-      "cs": "Registrovaný přípravek je jednorázový autoinjektor s pevnou dávkou 1,75 mg, nic se neředí a nic nepočítá. Omezení na osm dávek měsíčně není formalita: souvisí s tmavnutím kůže při častějším podávání a s opakovaným zásahem do regulace krevního tlaku.\n\nJak se to dělá mimo lékárnu: na šedém trhu se PT-141 prodává jako lyofilizovaný prášek ve vialkách po 10 mg. Komunitní praxe u mužů pracuje s nižšími dávkami než registrační — nejčastěji 0,5 až 1 mg, s odůvodněním, že nevolnost je při 1,75 mg pro mnoho lidí nesnesitelná. Tenhle postup má logiku, ale je odvozený ze zkušenosti, ne ze studie.\n\nPřepočet na stříkačku: vialka 10 mg naředěná 2 ml bakteriostatické vody dá 5 mg/ml, tedy 0,05 mg na jeden dílek inzulinové stříkačky U-100. Dávka 0,5 mg je pak 10 dílků, dávka 1,75 mg zhruba 35 dílků.\n\nJedna zkušenost se opakuje natolik, že stojí za zmínku: kdo poprvé zkusí rovnou plnou dávku, obvykle stráví následující hodiny s nevolností místo toho, k čemu látku bral.",
-      "en": "The registered product is a single-use autoinjector with a fixed 1.75 mg dose: nothing to reconstitute, nothing to calculate. The limit of eight doses a month is not a formality: it relates to skin darkening with more frequent dosing and to repeated interference with blood pressure regulation.\n\nHow it is done outside a pharmacy: on the grey market PT-141 is sold as lyophilised powder in 10 mg vials. Community practice in men uses lower doses than the registered one — most often 0.5 to 1 mg, on the grounds that 1.75 mg makes many people intolerably nauseous. That approach has logic, but it derives from experience, not a study.\n\nSyringe conversion: a 10 mg vial reconstituted with 2 ml of bacteriostatic water gives 5 mg/ml, i.e. 0.05 mg per mark on a U-100 insulin syringe. A 0.5 mg dose is then 10 marks, a 1.75 mg dose about 35 marks.\n\nOne experience recurs often enough to be worth mentioning: someone trying a full dose first time round usually spends the following hours with nausea instead of what they took it for."
+      "cs": "Registrovaný přípravek je jednorázový autoinjektor s pevnou dávkou 1,75 mg, nic se neředí a nic nepočítá. Omezení na osm dávek měsíčně není formalita: souvisí s tmavnutím kůže při častějším podávání a s opakovaným zásahem do regulace krevního tlaku.\n\nJak se to dělá mimo lékárnu: na šedém trhu se PT-141 prodává jako lyofilizovaný prášek ve vialkách po 10 mg. Komunitní praxe u mužů pracuje s nižšími dávkami než registrační, nejčastěji 0,5 až 1 mg, s odůvodněním, že nevolnost je při 1,75 mg pro mnoho lidí nesnesitelná. Tenhle postup má logiku, ale je odvozený ze zkušenosti, ne ze studie.\n\nPřepočet na stříkačku: vialka 10 mg naředěná 2 ml bakteriostatické vody dá 5 mg/ml, tedy 0,05 mg na jeden dílek inzulinové stříkačky U-100. Dávka 0,5 mg je pak 10 dílků, dávka 1,75 mg zhruba 35 dílků.\n\nJedna zkušenost se opakuje natolik, že stojí za zmínku: kdo poprvé zkusí rovnou plnou dávku, obvykle stráví následující hodiny s nevolností místo toho, k čemu látku bral.",
+      "en": "The registered product is a single-use autoinjector with a fixed 1.75 mg dose: nothing to reconstitute, nothing to calculate. The limit of eight doses a month is not a formality: it relates to skin darkening with more frequent dosing and to repeated interference with blood pressure regulation.\n\nHow it is done outside a pharmacy: on the grey market PT-141 is sold as lyophilised powder in 10 mg vials. Community practice in men uses lower doses than the registered one, most often 0.5 to 1 mg, on the grounds that 1.75 mg makes many people intolerably nauseous. That approach has logic, but it derives from experience, not a study.\n\nSyringe conversion: a 10 mg vial reconstituted with 2 ml of bacteriostatic water gives 5 mg/ml, i.e. 0.05 mg per mark on a U-100 insulin syringe. A 0.5 mg dose is then 10 marks, a 1.75 mg dose about 35 marks.\n\nOne experience recurs often enough to be worth mentioning: someone trying a full dose first time round usually spends the following hours with nausea instead of what they took it for."
     }
   },
   "cycling": {
     "notes": {
-      "cs": "Necykluje se, protože se nepodává pravidelně — používá se podle potřeby. Registrace ale stanoví strop osm dávek za měsíc, což je ve svém důsledku obdoba pauzy.\n\nDůvod toho stropu stojí za zopakování: nejde o snížení účinku při častém podávání, ale o hromadění vlivu na pigmentaci a o opakovaný zásah do regulace krevního tlaku.",
+      "cs": "Necykluje se, protože se nepodává pravidelně, ale podle potřeby. Registrace ale stanoví strop osm dávek za měsíc, což je ve svém důsledku obdoba pauzy.\n\nDůvod toho stropu stojí za zopakování: nejde o snížení účinku při častém podávání, ale o hromadění vlivu na pigmentaci a o opakovaný zásah do regulace krevního tlaku.",
       "en": "It is not cycled, because it is not taken regularly: it is used as needed. The registration does, however, set a ceiling of eight doses a month, which amounts to a break.\n\nThe reason for that ceiling is worth repeating: it is not about a diminishing effect with frequent use, but about accumulating influence on pigmentation and repeated interference with blood pressure regulation."
     }
   },
@@ -312,15 +312,15 @@
     },
     "lightSensitive": true,
     "notes": {
-      "cs": "Registrovaný přípravek přichází jako hotový autoinjektor s pevnou dávkou; nic se nemíchá.\n\nU prášku z neregulovaného trhu je hlavní praktická otázka volba objemu. Protože se v komunitní praxi používají dávky výrazně nižší než registrační, vyplatí se ředit větším objemem — u vialky 10 mg dají 2 ml vody koncentraci, ve které je i malá dávka rozložená do desítek dílků a dá se odečíst přesně. Ředění 1 ml by ze stejné dávky udělalo pět dílků, kde se každá nepřesnost projeví dvojnásobně.\n\nProtože se látka používá jen občas, stojí za pozornost i to, jak dlouho naředěná vialka vydrží. Údaje k tomu nejsou, takže „vydrží měsíc\" je odhad přenesený od jiných peptidů, ne měření.",
-      "en": "The registered product comes as a ready autoinjector with a fixed dose; nothing is mixed.\n\nWith powder from the unregulated market the main practical question is the choice of volume. Since community practice uses doses well below the registered one, a larger volume pays off — for a 10 mg vial, 2 ml of water gives a concentration in which even a small dose spreads across tens of marks and can be read accurately. Reconstituting with 1 ml would turn the same dose into five marks, where every imprecision counts double.\n\nBecause the substance is used only occasionally, how long a reconstituted vial lasts also matters. There are no data on this, so \"it keeps for a month\" is an estimate carried over from other peptides, not a measurement."
+      "cs": "Registrovaný přípravek přichází jako hotový autoinjektor s pevnou dávkou; nic se nemíchá.\n\nU prášku z neregulovaného trhu je hlavní praktická otázka volba objemu. Protože se v komunitní praxi používají dávky výrazně nižší než registrační, vyplatí se ředit větším objemem: u vialky 10 mg dají 2 ml vody koncentraci, ve které je i malá dávka rozložená do desítek dílků a dá se odečíst přesně. Ředění 1 ml by ze stejné dávky udělalo pět dílků, kde se každá nepřesnost projeví dvojnásobně.\n\nProtože se látka používá jen občas, stojí za pozornost i to, jak dlouho naředěná vialka vydrží. Údaje k tomu nejsou, takže „vydrží měsíc\" je odhad přenesený od jiných peptidů, ne měření.",
+      "en": "The registered product comes as a ready autoinjector with a fixed dose; nothing is mixed.\n\nWith powder from the unregulated market the main practical question is the choice of volume. Since community practice uses doses well below the registered one, a larger volume pays off: for a 10 mg vial, 2 ml of water gives a concentration in which even a small dose spreads across tens of marks and can be read accurately. Reconstituting with 1 ml would turn the same dose into five marks, where every imprecision counts double.\n\nBecause the substance is used only occasionally, how long a reconstituted vial lasts also matters. There are no data on this, so \"it keeps for a month\" is an estimate carried over from other peptides, not a measurement."
     }
   },
   "sideEffects": {
     "veryCommon": [
       {
-        "cs": "Nevolnost — u přibližně 40 % uživatelů",
-        "en": "Nausea — in roughly 40 % of users"
+        "cs": "Nevolnost: u přibližně 40 % uživatelů",
+        "en": "Nausea: in roughly 40 % of users"
       },
       {
         "cs": "Návaly horka a zčervenání",
@@ -377,8 +377,8 @@
         "en": "Marked blood pressure increase in someone with untreated hypertension or heart disease"
       },
       {
-        "cs": "Dlouhotrvající bolestivá erekce — hlášena v souvislosti s látkou u mužů, vyžaduje lékařské ošetření",
-        "en": "Prolonged painful erection — reported in association with the substance in men, requires medical attention"
+        "cs": "Dlouhotrvající bolestivá erekce: hlášena v souvislosti s látkou u mužů, vyžaduje lékařské ošetření",
+        "en": "Prolonged painful erection: reported in association with the substance in men, requires medical attention"
       }
     ],
     "frequencyDataSource": "clinical_trials",
@@ -391,8 +391,8 @@
       "en": "Nausea, flushing and blood pressure changes resolve within hours. Skin darkening from frequent dosing may not fully resolve after stopping."
     },
     "note": {
-      "cs": "Frekvence pocházejí z registračních studií u žen, tedy z dobrého zdroje, ale u dávky 1,75 mg a u ženské populace.\n\nU mužů a u nižších dávek používaných v komunitní praxi měřená data nejsou. Zkušenost naznačuje, že nevolnost je závislá na dávce, což by odpovídalo mechanismu, ale změřeno to není.\n\nStojí za zmínku, že čtyřicetiprocentní výskyt nevolnosti je na schválený lék hodně. Byl přijatelný proto, že se látka podává příležitostně a účinek odezní během několika hodin — ne proto, že by šlo o zanedbatelnou potíž.",
-      "en": "The frequencies come from registration trials in women, a good source, but at the 1.75 mg dose and in a female population.\n\nFor men and for the lower doses used in community practice there are no measured data. Experience suggests nausea is dose-dependent, which would fit the mechanism, but this has not been measured.\n\nIt is worth noting that a 40 % rate of nausea is high for an approved drug. It was acceptable because the substance is taken occasionally and the effect passes within hours — not because the problem is negligible."
+      "cs": "Frekvence pocházejí z registračních studií u žen, tedy z dobrého zdroje, ale u dávky 1,75 mg a u ženské populace.\n\nU mužů a u nižších dávek používaných v komunitní praxi měřená data nejsou. Zkušenost naznačuje, že nevolnost je závislá na dávce, což by odpovídalo mechanismu, ale změřeno to není.\n\nStojí za zmínku, že čtyřicetiprocentní výskyt nevolnosti je na schválený lék hodně. Byl přijatelný proto, že se látka podává příležitostně a účinek odezní během několika hodin, ne proto, že by šlo o zanedbatelnou potíž.",
+      "en": "The frequencies come from registration trials in women, a good source, but at the 1.75 mg dose and in a female population.\n\nFor men and for the lower doses used in community practice there are no measured data. Experience suggests nausea is dose-dependent, which would fit the mechanism, but this has not been measured.\n\nIt is worth noting that a 40 % rate of nausea is high for an approved drug. It was acceptable because the substance is taken occasionally and the effect passes within hours, not because the problem is negligible."
     }
   },
   "contraindications": {
@@ -487,8 +487,8 @@
       {
         "with": "Léky užívané ústy, u nichž záleží na rychlosti vstřebání",
         "description": {
-          "cs": "Zpomaluje vyprazdňování žaludku, což může u některých léků oddálit nástup účinku. U léků, kde na tom záleží — například u některých antibiotik nebo léků proti bolesti —, je to praktický rozdíl.",
-          "en": "It slows stomach emptying, which can delay the onset of some medicines. Where that matters, certain antibiotics or painkillers, for example — it makes a practical difference."
+          "cs": "Zpomaluje vyprazdňování žaludku, což může u některých léků oddálit nástup účinku. U léků, kde na tom záleží (například u některých antibiotik nebo léků proti bolesti), je to praktický rozdíl.",
+          "en": "It slows stomach emptying, which can delay the onset of some medicines. Where that matters, certain antibiotics or painkillers for example, it makes a practical difference."
         },
         "severity": "low",
         "evidenceBasis": "documented"
@@ -505,16 +505,16 @@
     ],
     "stopSignals": [
       {
-        "cs": "Bolest hlavy s bušením srdce a rozmazaným viděním — možné výrazné zvýšení tlaku",
-        "en": "Headache with palpitations and blurred vision — possible marked blood pressure rise"
+        "cs": "Bolest hlavy s bušením srdce a rozmazaným viděním: možné výrazné zvýšení tlaku",
+        "en": "Headache with palpitations and blurred vision: possible marked blood pressure rise"
       },
       {
         "cs": "Bolest na hrudi nebo dušnost",
         "en": "Chest pain or breathlessness"
       },
       {
-        "cs": "Erekce trvající déle než čtyři hodiny — vyžaduje neodkladné lékařské ošetření",
-        "en": "An erection lasting more than four hours — requires urgent medical attention"
+        "cs": "Erekce trvající déle než čtyři hodiny: vyžaduje neodkladné lékařské ošetření",
+        "en": "An erection lasting more than four hours: requires urgent medical attention"
       },
       {
         "cs": "Zvracení, které nedovolí pít",
@@ -531,8 +531,8 @@
         "en": "Blood pressure, especially with the first doses"
       },
       {
-        "cs": "Počet dávek za měsíc — registrace stanoví strop osm",
-        "en": "The number of doses per month — the registration sets a ceiling of eight"
+        "cs": "Počet dávek za měsíc: registrace stanoví strop osm",
+        "en": "The number of doses per month: the registration sets a ceiling of eight"
       },
       {
         "cs": "Pigmentová znaménka při opakovaném podávání",
@@ -545,8 +545,8 @@
       "partnerId": "melanotan-2",
       "relationship": "avoid",
       "rationale": {
-        "cs": "PT-141 je z melanotanu II odvozený a působí na stejnou skupinu receptorů. Kombinace tedy nespojuje dvě různé látky, ale dvě verze téhož — jednu očištěnou od pigmentačního účinku a druhou, u které je pigmentační účinek hlavní.\n\nVýsledkem je sečtené působení na melanokortinový systém se vším, co k němu patří: silnější nevolnost, výraznější zásah do krevního tlaku a plný pigmentační účinek, jehož odstranění bylo důvodem, proč PT-141 vůbec vznikl.\n\nMelanotan II má navíc v této databázi povinné zařazení do nejvyššího rizikového stupně kvůli změnám pigmentových znamének a nejasnému vztahu k melanomu. Přidávat k němu druhou látku ze stejné rodiny nemá žádné odůvodnění.",
-        "en": "PT-141 is derived from melanotan II and acts on the same receptor family. The combination therefore does not join two different substances but two versions of the same one — one stripped of the pigmentation effect and one in which pigmentation is the main effect.\n\nThe result is additive action on the melanocortin system with everything that entails: stronger nausea, a greater impact on blood pressure, and the full pigmentation effect whose removal was the very reason PT-141 was created.\n\nMelanotan II is also mandatorily placed in the highest risk tier in this database because of changes to pigmented moles and an unclear relationship to melanoma. Adding a second substance from the same family to it has no justification whatsoever."
+        "cs": "PT-141 je z melanotanu II odvozený a působí na stejnou skupinu receptorů. Kombinace tedy nespojuje dvě různé látky, ale dvě verze téhož: jednu očištěnou od pigmentačního účinku a druhou, u které je pigmentační účinek hlavní.\n\nVýsledkem je sečtené působení na melanokortinový systém se vším, co k němu patří: silnější nevolnost, výraznější zásah do krevního tlaku a plný pigmentační účinek, jehož odstranění bylo důvodem, proč PT-141 vůbec vznikl.\n\nMelanotan II má navíc v této databázi povinné zařazení do nejvyššího rizikového stupně kvůli změnám pigmentových znamének a nejasnému vztahu k melanomu. Přidávat k němu druhou látku ze stejné rodiny nemá žádné odůvodnění.",
+        "en": "PT-141 is derived from melanotan II and acts on the same receptor family. The combination therefore does not join two different substances but two versions of the same one: one stripped of the pigmentation effect and one in which pigmentation is the main effect.\n\nThe result is additive action on the melanocortin system with everything that entails: stronger nausea, a greater impact on blood pressure, and the full pigmentation effect whose removal was the very reason PT-141 was created.\n\nMelanotan II is also mandatorily placed in the highest risk tier in this database because of changes to pigmented moles and an unclear relationship to melanoma. Adding a second substance from the same family to it has no justification whatsoever."
       },
       "humanDataExists": false,
       "addedRisks": [
@@ -587,8 +587,8 @@
     "wadaProhibited": false,
     "controlledSubstanceConcern": false,
     "czEuStatus": {
-      "cs": "V Evropské unii ani v České republice registrovaný není — schválení má pouze v USA. U nás tedy nejde o dostupný registrovaný přípravek a nabídky na šedém trhu se schválené indikace ani registrované jakosti netýkají.\n\nPro pořádek: v Evropě existují jiné přístupy k téže potíži, ale žádný z nich není totožný s touto látkou.",
-      "en": "It is registered neither in the European Union nor in Czechia — its approval is US-only. Here it is therefore not an available registered product, and grey-market offerings relate neither to the approved indication nor to registered quality.\n\nFor completeness: other approaches to the same complaint exist in Europe, but none is identical to this substance."
+      "cs": "V Evropské unii ani v České republice registrovaný není, schválení má pouze v USA. U nás tedy nejde o dostupný registrovaný přípravek a nabídky na šedém trhu se schválené indikace ani registrované jakosti netýkají.\n\nPro pořádek: v Evropě existují jiné přístupy k téže potíži, ale žádný z nich není totožný s touto látkou.",
+      "en": "It is registered neither in the European Union nor in Czechia, its approval is US-only. Here it is therefore not an available registered product, and grey-market offerings relate neither to the approved indication nor to registered quality.\n\nFor completeness: other approaches to the same complaint exist in Europe, but none is identical to this substance."
     }
   },
   "pricing": {

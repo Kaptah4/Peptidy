@@ -266,8 +266,8 @@
   "sideEffects": {
     "veryCommon": [
       {
-        "cs": "Reakce v místě vpichu — zarudnutí, svědění, bolest",
-        "en": "Injection site reactions — redness, itching, pain"
+        "cs": "Reakce v místě vpichu: zarudnutí, svědění, bolest",
+        "en": "Injection site reactions: redness, itching, pain"
       },
       {
         "cs": "Bolest kloubů",
@@ -424,12 +424,12 @@
     ],
     "stopSignals": [
       {
-        "cs": "Vyrážka, otok obličeje nebo hrdla, dušnost — možná alergická reakce",
-        "en": "Rash, swelling of the face or throat, shortness of breath — possible allergic reaction"
+        "cs": "Vyrážka, otok obličeje nebo hrdla, dušnost: možná alergická reakce",
+        "en": "Rash, swelling of the face or throat, shortness of breath: possible allergic reaction"
       },
       {
-        "cs": "Výrazná žízeň, časté močení a únava — možné zhoršení glukózové tolerance",
-        "en": "Marked thirst, frequent urination and fatigue — possible worsening of glucose tolerance"
+        "cs": "Výrazná žízeň, časté močení a únava: možné zhoršení glukózové tolerance",
+        "en": "Marked thirst, frequent urination and fatigue: possible worsening of glucose tolerance"
       },
       {
         "cs": "Vytrvalé brnění a slabost v rukou",
@@ -500,7 +500,7 @@
       "US"
     ],
     "wadaProhibited": true,
-    "wadaCategory": "S2 — peptidové hormony, růstové faktory a příbuzné látky",
+    "wadaCategory": "S2: peptidové hormony, růstové faktory a příbuzné látky",
     "controlledSubstanceConcern": false,
     "czEuStatus": {
       "cs": "V Evropské unii není registrován; schválení má v USA. V České republice tedy nejde o dostupný registrovaný přípravek. Nabídky na šedém trhu se schválené indikace ani registrované jakosti netýkají.",

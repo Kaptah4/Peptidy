@@ -156,8 +156,8 @@
     ],
     "knownSeriousEvents": [
       {
-        "cs": "Iatrogenní botulismus — otrava způsobená podáním, s obtížemi při polykání, dvojitým viděním a slabostí, vyžadující hospitalizaci a někdy antitoxin",
-        "en": "Iatrogenic botulism — poisoning caused by administration, with swallowing difficulty, double vision and weakness, requiring hospitalisation and sometimes antitoxin"
+        "cs": "Iatrogenní botulismus: otrava způsobená podáním, s obtížemi při polykání, dvojitým viděním a slabostí, vyžadující hospitalizaci a někdy antitoxin",
+        "en": "Iatrogenic botulism: poisoning caused by administration, with swallowing difficulty, double vision and weakness, requiring hospitalisation and sometimes antitoxin"
       },
       {
         "cs": "Porucha polykání s rizikem vdechnutí potravy a zápalu plic",
@@ -493,8 +493,8 @@
     ],
     "stopSignals": [
       {
-        "cs": "Obtížné polykání, dušení se při jídle nebo pití — okamžitě vyhledat lékařskou pomoc",
-        "en": "Difficulty swallowing, choking on food or drink — seek medical help immediately"
+        "cs": "Obtížné polykání, dušení se při jídle nebo pití: okamžitě vyhledat lékařskou pomoc",
+        "en": "Difficulty swallowing, choking on food or drink: seek medical help immediately"
       },
       {
         "cs": "Dušnost nebo pocit, že se nedá zhluboka nadechnout",

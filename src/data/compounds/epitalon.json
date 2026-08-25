@@ -288,8 +288,8 @@
     "drugInteractions": [],
     "stopSignals": [
       {
-        "cs": "Reakce v místě vpichu s bolestí, zarudnutím a otokem, které se zhoršují — možný absces",
-        "en": "Injection site reaction with pain, redness and swelling that worsen — possible abscess"
+        "cs": "Reakce v místě vpichu s bolestí, zarudnutím a otokem, které se zhoršují: možný absces",
+        "en": "Injection site reaction with pain, redness and swelling that worsen: possible abscess"
       },
       {
         "cs": "Horečka, zimnice nebo celkově chřipkovité příznaky po podání",

@@ -222,8 +222,8 @@
       "en": "Increased muscle mass in animals with myostatin knocked out"
     },
     {
-      "cs": "Zvýšení svalové hmoty u lidí při blokádě myostatinu protilátkou — bez zlepšení síly",
-      "en": "Increased muscle mass in humans with antibody myostatin blockade — without improved strength"
+      "cs": "Zvýšení svalové hmoty u lidí při blokádě myostatinu protilátkou: bez zlepšení síly",
+      "en": "Increased muscle mass in humans with antibody myostatin blockade: without improved strength"
     },
     {
       "cs": "Blokáda aktivinu vedle myostatinu",
@@ -444,8 +444,8 @@
         "en": "Tendon or joint pain under load"
       },
       {
-        "cs": "Vyrážka, horečka nebo otok po podání — možná imunitní reakce",
-        "en": "Rash, fever or swelling after dosing — possible immune reaction"
+        "cs": "Vyrážka, horečka nebo otok po podání: možná imunitní reakce",
+        "en": "Rash, fever or swelling after dosing: possible immune reaction"
       },
       {
         "cs": "Změny menstruačního cyklu nebo sexuální funkce",
@@ -455,7 +455,7 @@
     "monitoringSuggested": [
       {
         "cs": "Objektivní síla, ne obvod svalu: u blokády myostatinu je právě tenhle rozdíl podstatou věci",
-        "en": "Objective strength rather than muscle circumference — with myostatin blockade that distinction is the whole point"
+        "en": "Objective strength rather than muscle circumference: with myostatin blockade that distinction is the whole point"
       },
       {
         "cs": "Stav šlach a kloubů při zvyšování zátěže",
@@ -503,7 +503,7 @@
       "en": "It is not and never was a medicine. What was studied clinically was gene therapy with the follistatin gene, not administration of the protein.\n\nIt is sold labelled \"for research use only\" and as a laboratory reagent."
     },
     "wadaProhibited": true,
-    "wadaCategory": "S4 — hormonální a metabolické modulátory (látky snižující účinek myostatinu)",
+    "wadaCategory": "S4: hormonální a metabolické modulátory (látky snižující účinek myostatinu)",
     "controlledSubstanceConcern": false,
     "czEuStatus": {
       "cs": "V České republice ani v Evropské unii není registrovaný a k humánnímu použití se prodávat nesmí.\n\nPro sportovce platí zákaz stále, tedy i mimo soutěž. Látky snižující účinek myostatinu jsou uvedeny na seznamu zakázaných látek výslovně.",

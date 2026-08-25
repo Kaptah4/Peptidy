@@ -566,7 +566,7 @@
       "en": "Not a registered medicine anywhere in the world. Pharmaceutical development ended because of the rapid blunting of the response. It is sold labelled \"for research use only\"."
     },
     "wadaProhibited": true,
-    "wadaCategory": "S2 — peptidové hormony, růstové faktory a příbuzné látky (sekretagogy růstového hormonu)",
+    "wadaCategory": "S2: peptidové hormony, růstové faktory a příbuzné látky (sekretagogy růstového hormonu)",
     "controlledSubstanceConcern": false,
     "czEuStatus": {
       "cs": "V České republice ani v Evropské unii není registrovaný a k humánnímu použití se prodávat nesmí.\n\nPro sportovce pod dopingovou kontrolou platí zákaz stále, tedy i mimo soutěž.",

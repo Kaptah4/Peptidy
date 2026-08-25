@@ -12,7 +12,7 @@
   "chemicalClass": "peptide_hormone",
   "classNote": {
     "cs": "Přirozený lidský hormon bílkovinné povahy. Není to jeden řetězec, ale dvě spojené podjednotky doplněné cukernými řetězci: právě ty cukry mu dávají nezvykle dlouhou životnost v těle. Proto se zde neuvádí jednopísmenná sekvence: jednoduchý řetězec to není.",
-    "en": "A natural human protein hormone. It is not a single chain but two joined subunits with attached sugar chains — those sugars give it an unusually long lifetime in the body. This is why no single-letter sequence is shown: it is not a simple chain."
+    "en": "A natural human protein hormone. It is not a single chain but two joined subunits with attached sugar chains, and those sugars give it an unusually long lifetime in the body. This is why no single-letter sequence is shown: it is not a simple chain."
   },
   "aminoAcidCount": 237,
   "molecularWeight": 36700,
@@ -24,8 +24,8 @@
     "discoveredYear": 1927,
     "discoveredBy": "Selmar Aschheim a Bernhard Zondek",
     "originalPurpose": {
-      "cs": "Objeven jako látka, kterou v těhotenství vylučuje placenta. Prvním praktickým využitím byl těhotenský test — dodnes je HCG přesně to, co těhotenské testy v moči detekují.",
-      "en": "Discovered as a substance secreted by the placenta during pregnancy. Its first practical use was the pregnancy test — to this day HCG is exactly what urine pregnancy tests detect."
+      "cs": "Objeven jako látka, kterou v těhotenství vylučuje placenta. Prvním praktickým využitím byl těhotenský test. Dodnes je HCG přesně to, co těhotenské testy v moči detekují.",
+      "en": "Discovered as a substance secreted by the placenta during pregnancy. Its first practical use was the pregnancy test. To this day HCG is exactly what urine pregnancy tests detect."
     },
     "milestones": [
       {
@@ -38,8 +38,8 @@
       {
         "year": 1954,
         "event": {
-          "cs": "Britský lékař Simeons představuje takzvanou HCG dietu — kombinaci injekcí s příjmem kolem 500 kalorií denně. Přestože se od té doby opakovaně ukázalo, že za hubnutí může hladovění a ne hormon, dieta se drží dodnes.",
-          "en": "British physician Simeons introduces the so-called HCG diet — injections combined with an intake of around 500 calories a day. Although it has since been repeatedly shown that the starvation, not the hormone, causes the weight loss, the diet persists."
+          "cs": "Britský lékař Simeons představuje takzvanou HCG dietu, kombinaci injekcí s příjmem kolem 500 kalorií denně. Přestože se od té doby opakovaně ukázalo, že za hubnutí může hladovění a ne hormon, dieta se drží dodnes.",
+          "en": "British physician Simeons introduces the so-called HCG diet, injections combined with an intake of around 500 calories a day. Although it has since been repeatedly shown that the starvation, not the hormone, causes the weight loss, the diet persists."
         }
       },
       {
@@ -53,7 +53,7 @@
     ],
     "currentDevelopmentStatus": {
       "cs": "Zavedený registrovaný lék s desítkami let používání v reprodukční medicíně. Mimo schválené indikace se hojně užívá k obnovení vlastní tvorby testosteronu po užívání anabolik: to je použití, které registrační dokument nezahrnuje, ale má aspoň jasný fyziologický základ.",
-      "en": "An established registered medicine with decades of use in reproductive medicine. Outside approved indications it is widely used to restore the body's own testosterone production after anabolic steroid use — a use not covered by the registration document, but at least one with a clear physiological rationale."
+      "en": "An established registered medicine with decades of use in reproductive medicine. Outside approved indications it is widely used to restore the body's own testosterone production after anabolic steroid use, a use not covered by the registration document, but at least one with a clear physiological rationale."
     }
   },
   "pharmacokinetics": {
@@ -62,7 +62,7 @@
     "halfLifeSource": "manufacturer_label",
     "halfLifeSourceCitation": "Souhrn údajů o přípravku (EMA)",
     "halfLifeNote": {
-      "cs": "Poločas kolem 30 hodin je na hormon neobvykle dlouhý a je to zásluha cukerných řetězců na molekule, ty ji chrání před odbouráním. Vlastní luteinizační hormon, který HCG napodobuje, vydrží v těle jen kolem hodiny.\n\nPraktický důsledek: po podání zůstává hladina zvýšená několik dní. Proto se také podává jen několikrát týdně, ne denně, a proto je detekovatelný v moči — na čemž stojí těhotenský test.",
+      "cs": "Poločas kolem 30 hodin je na hormon neobvykle dlouhý a je to zásluha cukerných řetězců na molekule, ty ji chrání před odbouráním. Vlastní luteinizační hormon, který HCG napodobuje, vydrží v těle jen kolem hodiny.\n\nPraktický důsledek: po podání zůstává hladina zvýšená několik dní. Proto se také podává jen několikrát týdně, ne denně, a proto je detekovatelný v moči, na čemž stojí těhotenský test.",
       "en": "A half-life of about 30 hours is unusually long for a hormone, thanks to the sugar chains on the molecule that shield it from breakdown. The body's own luteinising hormone, which HCG mimics, lasts only about an hour.\n\nThe practical consequence: levels stay raised for several days after a dose. That is why it is given a few times a week rather than daily, and why it is detectable in urine, which is what a pregnancy test relies on."
     },
     "oralBioavailability": {
@@ -73,7 +73,7 @@
   "evidence": {
     "grade": "A",
     "summary": {
-      "cs": "V reprodukční medicíně jde o jeden z nejdéle a nejlépe doložených hormonů vůbec: desítky let používání, randomizované studie, jasná registrační data.\n\nRozlišit je ale potřeba tři různá použití. Pro vyvolání ovulace a léčbu neplodnosti jsou důkazy silné. Pro obnovení vlastní tvorby testosteronu po anabolicích je fyziologický základ jasný a data přiměřená, byť to není schválená indikace. A pro hubnutí — tam jsou důkazy opakovaně negativní: kontrolované studie ukázaly, že HCG nepřidává k úbytku hmotnosti nic nad rámec hladovky, kterou dieta předepisuje.",
+      "cs": "V reprodukční medicíně jde o jeden z nejdéle a nejlépe doložených hormonů vůbec: desítky let používání, randomizované studie, jasná registrační data.\n\nRozlišit je ale potřeba tři různá použití. Pro vyvolání ovulace a léčbu neplodnosti jsou důkazy silné. Pro obnovení vlastní tvorby testosteronu po anabolicích je fyziologický základ jasný a data přiměřená, byť to není schválená indikace. A pro hubnutí jsou důkazy opakovaně negativní: kontrolované studie ukázaly, že HCG nepřidává k úbytku hmotnosti nic nad rámec hladovky, kterou dieta předepisuje.",
       "en": "In reproductive medicine this is one of the longest and best documented hormones there is: decades of use, randomised trials, clear registration data.\n\nThree different uses need separating, however. For triggering ovulation and treating infertility the evidence is strong. For restoring the body's own testosterone production after anabolic steroids the physiological rationale is clear and the data reasonable, though it is not an approved indication. And for weight loss the evidence is repeatedly negative: controlled trials showed HCG adds nothing to weight loss beyond the starvation the diet prescribes."
     },
     "humanTrialCount": 20,
@@ -90,8 +90,8 @@
       },
       {
         "claim": {
-          "cs": "U mužů se sníženou funkcí varlat centrálního původu obnovuje tvorbu testosteronu a podporuje tvorbu spermií — na rozdíl od podávání testosteronu zvenčí, které tvorbu spermií naopak potlačuje.",
-          "en": "In men with centrally caused testicular underfunction it restores testosterone production and supports sperm production — unlike giving testosterone from outside, which suppresses sperm production."
+          "cs": "U mužů se sníženou funkcí varlat centrálního původu obnovuje tvorbu testosteronu a podporuje tvorbu spermií, na rozdíl od podávání testosteronu zvenčí, které tvorbu spermií naopak potlačuje.",
+          "en": "In men with centrally caused testicular underfunction it restores testosterone production and supports sperm production, unlike giving testosterone from outside, which suppresses sperm production."
         },
         "species": "human",
         "studyType": "observational",
@@ -123,14 +123,14 @@
         "en": "Adverse effects are known and their frequencies traceable in registration documents."
       },
       {
-        "cs": "Hlavní závažné riziko, nadměrná reakce vaječníků — se týká léčby neplodnosti a probíhá pod lékařským dohledem s kontrolami.",
-        "en": "The main serious risk, excessive ovarian response — concerns fertility treatment and occurs under medical supervision with monitoring."
+        "cs": "Hlavní závažné riziko (nadměrná reakce vaječníků) se týká léčby neplodnosti a probíhá pod lékařským dohledem s kontrolami.",
+        "en": "The main serious risk (excessive ovarian response) concerns fertility treatment and occurs under medical supervision with monitoring."
       }
     ],
     "knownSeriousEvents": [
       {
-        "cs": "Syndrom hyperstimulace vaječníků — u léčby neplodnosti, může být závažný a vyžadovat hospitalizaci",
-        "en": "Ovarian hyperstimulation syndrome — in fertility treatment; can be severe and require hospitalisation"
+        "cs": "Syndrom hyperstimulace vaječníků: u léčby neplodnosti, může být závažný a vyžadovat hospitalizaci",
+        "en": "Ovarian hyperstimulation syndrome: in fertility treatment; can be severe and require hospitalisation"
       },
       {
         "cs": "Vícečetné těhotenství při indukci ovulace",
@@ -158,8 +158,8 @@
     ]
   },
   "mechanism": {
-    "cs": "Napodobuje luteinizační hormon a váže se na tentýž receptor. U žen tím spouští závěrečné dozrání a uvolnění vajíčka. U mužů působí na Leydigovy buňky ve varlatech, které na jeho signál začnou tvořit testosteron.\n\nPrávě z toho plyne jeho použití po anabolicích: podávání testosteronu zvenčí utlumí vlastní signál z mozku a varlata přestanou pracovat. HCG tento signál nahradí přímo, takže se varlata znovu rozběhnou — obchází tím utlumenou část osy.",
-    "en": "It mimics luteinising hormone and binds the same receptor. In women this triggers final maturation and release of the egg. In men it acts on the Leydig cells in the testes, which start producing testosterone on its signal.\n\nThat is where its use after anabolic steroids comes from: giving testosterone from outside suppresses the body's own signal from the brain and the testes shut down. HCG replaces that signal directly, so the testes start working again — bypassing the suppressed part of the axis."
+    "cs": "Napodobuje luteinizační hormon a váže se na tentýž receptor. U žen tím spouští závěrečné dozrání a uvolnění vajíčka. U mužů působí na Leydigovy buňky ve varlatech, které na jeho signál začnou tvořit testosteron.\n\nPrávě z toho plyne jeho použití po anabolicích: podávání testosteronu zvenčí utlumí vlastní signál z mozku a varlata přestanou pracovat. HCG tento signál nahradí přímo, takže se varlata znovu rozběhnou, obchází tím utlumenou část osy.",
+    "en": "It mimics luteinising hormone and binds the same receptor. In women this triggers final maturation and release of the egg. In men it acts on the Leydig cells in the testes, which start producing testosterone on its signal.\n\nThat is where its use after anabolic steroids comes from: giving testosterone from outside suppresses the body's own signal from the brain and the testes shut down. HCG replaces that signal directly, so the testes start working again, bypassing the suppressed part of the axis."
   },
   "mechanismSimple": {
     "cs": "Napodobuje hormon, kterým mozek dává povel pohlavním žlázám. U žen tím spustí uvolnění vajíčka, u mužů rozběhne tvorbu testosteronu ve varlatech. Právě proto se používá po anabolicích, po kterých varlata přestanou pracovat.",
@@ -208,13 +208,13 @@
   "mythsAndClaims": [
     {
       "claim": {
-        "cs": "HCG dieta funguje — lidé na ní hubnou.",
-        "en": "The HCG diet works — people lose weight on it."
+        "cs": "HCG dieta funguje, lidé na ní hubnou.",
+        "en": "The HCG diet works, people lose weight on it."
       },
       "verdict": "contradicted",
       "explanation": {
-        "cs": "Hubnou, ale ne kvůli HCG. Dieta předepisuje kolem 500 kalorií denně, což je méně než třetina běžné potřeby — na takovém příjmu zhubne každý bez ohledu na to, co si píchá. Kontrolované studie srovnaly HCG s placebem při stejné dietě a rozdíl nenašly, ani v úbytku hmotnosti, ani v pocitu hladu.\n\nSamotný extrémně nízký příjem je přitom vlastní riziko: ztráta svalové hmoty, žlučové kameny a poruchy srdečního rytmu.",
-        "en": "They do, but not because of HCG. The diet prescribes around 500 calories a day, less than a third of normal needs — anyone loses weight on that regardless of what they inject. Controlled trials compared HCG with placebo on the same diet and found no difference, neither in weight loss nor in hunger.\n\nThe extreme calorie restriction is itself the risk: muscle loss, gallstones and heart rhythm disturbances."
+        "cs": "Hubnou, ale ne kvůli HCG. Dieta předepisuje kolem 500 kalorií denně, což je méně než třetina běžné potřeby. Na takovém příjmu zhubne každý bez ohledu na to, co si píchá. Kontrolované studie srovnaly HCG s placebem při stejné dietě a rozdíl nenašly, ani v úbytku hmotnosti, ani v pocitu hladu.\n\nSamotný extrémně nízký příjem je přitom vlastní riziko: ztráta svalové hmoty, žlučové kameny a poruchy srdečního rytmu.",
+        "en": "They do, but not because of HCG. The diet prescribes around 500 calories a day, less than a third of normal needs. Anyone loses weight on that regardless of what they inject. Controlled trials compared HCG with placebo on the same diet and found no difference, neither in weight loss nor in hunger.\n\nThe extreme calorie restriction is itself the risk: muscle loss, gallstones and heart rhythm disturbances."
       },
       "citation": "FDA a FTC, varovné dopisy k HCG přípravkům na hubnutí, 2011."
     },
@@ -251,10 +251,10 @@
     ],
     "unit": "IU",
     "maintenanceDose": "podle indikace se registrační dávky pohybují řádově od stovek do několika tisíc mezinárodních jednotek",
-    "frequency": "podle indikace — jednorázově pro vyvolání ovulace, nebo několikrát týdně u dlouhodobé léčby",
+    "frequency": "podle indikace: jednorázově pro vyvolání ovulace, nebo několikrát týdně u dlouhodobé léčby",
     "notes": {
-      "cs": "HCG se dávkuje v mezinárodních jednotkách, ne v miligramech. Konkrétní dávka se u jednotlivých indikací liší řádově, od jednorázového podání k vyvolání ovulace až po opakované podávání u snížené funkce pohlavních žláz. Proto zde není uvedeno jedno číslo: bez určení indikace by nedávalo smysl a s ním patří do rukou lékaře, který sleduje hladiny.\n\nU použití po anabolicích, které registrační dokument nezahrnuje, žádné ověřené schéma neexistuje. Komunitní praxe pracuje s dávkami řádově 250 až 1 000 jednotek dvakrát až třikrát týdně po dobu několika týdnů, případně s vyššími dávkami krátkodobě. Tato čísla nepocházejí ze studie a jejich rozptyl je značný, což samo o sobě naznačuje, že se nikdo neopírá o měření.\n\nJak se to počítá: HCG se dodává jako prášek ve vialce označené počtem jednotek, například 5 000 IU. Po naředění 5 ml bakteriostatické vody vychází 1 000 IU/ml, tedy 10 jednotek HCG na jeden dílek inzulinové stříkačky U-100. Dávka 250 IU je pak 25 dílků. Pozor na dvojí význam slova jednotka: dílky na inzulinové stříkačce jsou jednotky inzulinu, ne jednotky HCG, a mezi oběma neexistuje žádný pevný vztah — platí jen ten, který si člověk sám vytvořil volbou objemu vody.\n\nRegistrovaný přípravek se ředí rozpouštědlem dodaným v balení a podává se celý; komunitní praxe ředí vyšším objemem právě proto, aby se z jedné vialky odebíralo opakovaně.",
-      "en": "HCG is dosed in international units, not milligrams. The actual dose differs by an order of magnitude between indications — from a single dose to trigger ovulation to repeated dosing in underactive sex glands. That is why no single figure is given here: without specifying the indication it would be meaningless, and with it, it belongs to a physician monitoring hormone levels.\n\nFor use after anabolic steroids, which the registration document does not cover, no validated scheme exists. Community practice works with doses on the order of 250 to 1,000 units two to three times weekly for several weeks, or higher doses short-term. These figures come from no study and their spread is wide, which itself suggests nobody is relying on measurement.\n\nHow it is calculated: HCG comes as a powder in a vial labelled with a number of units, for example 5,000 IU. Reconstituted with 5 ml of bacteriostatic water that gives 1,000 IU/ml, i.e. 10 units of HCG per mark on a U-100 insulin syringe. A 250 IU dose is then 25 marks. Beware the double meaning of the word unit: the marks on an insulin syringe are insulin units, not HCG units, and there is no fixed relationship between them, only the one a person creates by their choice of water volume.\n\nThe registered product is reconstituted with the solvent supplied in the pack and given in full; community practice uses a larger volume precisely so that one vial can be drawn from repeatedly."
+      "cs": "HCG se dávkuje v mezinárodních jednotkách, ne v miligramech. Konkrétní dávka se u jednotlivých indikací liší řádově, od jednorázového podání k vyvolání ovulace až po opakované podávání u snížené funkce pohlavních žláz. Proto zde není uvedeno jedno číslo: bez určení indikace by nedávalo smysl a s ním patří do rukou lékaře, který sleduje hladiny.\n\nU použití po anabolicích, které registrační dokument nezahrnuje, žádné ověřené schéma neexistuje. Komunitní praxe pracuje s dávkami řádově 250 až 1 000 jednotek dvakrát až třikrát týdně po dobu několika týdnů, případně s vyššími dávkami krátkodobě. Tato čísla nepocházejí ze studie a jejich rozptyl je značný, což samo o sobě naznačuje, že se nikdo neopírá o měření.\n\nJak se to počítá: HCG se dodává jako prášek ve vialce označené počtem jednotek, například 5 000 IU. Po naředění 5 ml bakteriostatické vody vychází 1 000 IU/ml, tedy 10 jednotek HCG na jeden dílek inzulinové stříkačky U-100. Dávka 250 IU je pak 25 dílků. Pozor na dvojí význam slova jednotka: dílky na inzulinové stříkačce jsou jednotky inzulinu, ne jednotky HCG, a mezi oběma neexistuje žádný pevný vztah, platí jen ten, který si člověk sám vytvořil volbou objemu vody.\n\nRegistrovaný přípravek se ředí rozpouštědlem dodaným v balení a podává se celý; komunitní praxe ředí vyšším objemem právě proto, aby se z jedné vialky odebíralo opakovaně.",
+      "en": "HCG is dosed in international units, not milligrams. The actual dose differs by an order of magnitude between indications, from a single dose to trigger ovulation to repeated dosing in underactive sex glands. That is why no single figure is given here: without specifying the indication it would be meaningless, and with it, it belongs to a physician monitoring hormone levels.\n\nFor use after anabolic steroids, which the registration document does not cover, no validated scheme exists. Community practice works with doses on the order of 250 to 1,000 units two to three times weekly for several weeks, or higher doses short-term. These figures come from no study and their spread is wide, which itself suggests nobody is relying on measurement.\n\nHow it is calculated: HCG comes as a powder in a vial labelled with a number of units, for example 5,000 IU. Reconstituted with 5 ml of bacteriostatic water that gives 1,000 IU/ml, i.e. 10 units of HCG per mark on a U-100 insulin syringe. A 250 IU dose is then 25 marks. Beware the double meaning of the word unit: the marks on an insulin syringe are insulin units, not HCG units, and there is no fixed relationship between them, only the one a person creates by their choice of water volume.\n\nThe registered product is reconstituted with the solvent supplied in the pack and given in full; community practice uses a larger volume precisely so that one vial can be drawn from repeatedly."
     }
   },
   "cycling": {
@@ -283,8 +283,8 @@
     "stabilityDaysReconstituted": 30,
     "lightSensitive": true,
     "notes": {
-      "cs": "Velikost balení se udává v mezinárodních jednotkách, ne v miligramech. Při výpočtu dávky ze stříkačky je proto nutné pracovat s jednotkami — přepočet na miligramy u této látky nedává smysl.",
-      "en": "Pack size is stated in international units, not milligrams. When calculating a syringe dose you must therefore work in units — converting to milligrams makes no sense for this substance."
+      "cs": "Velikost balení se udává v mezinárodních jednotkách, ne v miligramech. Při výpočtu dávky ze stříkačky je proto nutné pracovat s jednotkami, přepočet na miligramy u této látky nedává smysl.",
+      "en": "Pack size is stated in international units, not milligrams. When calculating a syringe dose you must therefore work in units, converting to milligrams makes no sense for this substance."
     }
   },
   "sideEffects": {
@@ -358,15 +358,15 @@
       "en": "Most effects resolve after stopping. Ovarian hyperstimulation requires medical monitoring and, in severe cases, hospitalisation."
     },
     "note": {
-      "cs": "Frekvence pocházejí z registračních dat a z desetiletí klinického používání, převážně v reprodukční medicíně pod lékařským dohledem. Na dlouhodobé podávání mužům po anabolicích, které probíhá mimo dohled, se nevztahují — tam měřená data nejsou.",
-      "en": "The frequencies come from registration data and decades of clinical use, mostly in reproductive medicine under medical supervision. They do not apply to long-term use in men after anabolic steroids, which happens outside supervision — no measured data exist there."
+      "cs": "Frekvence pocházejí z registračních dat a z desetiletí klinického používání, převážně v reprodukční medicíně pod lékařským dohledem. Na dlouhodobé podávání mužům po anabolicích, které probíhá mimo dohled, se nevztahují, tam měřená data nejsou.",
+      "en": "The frequencies come from registration data and decades of clinical use, mostly in reproductive medicine under medical supervision. They do not apply to long-term use in men after anabolic steroids, which happens outside supervision, no measured data exist there."
     }
   },
   "contraindications": {
     "absolute": [
       {
-        "cs": "Nádory závislé na pohlavních hormonech — rakovina prsu, vaječníků, dělohy, prostaty",
-        "en": "Hormone-dependent tumours — breast, ovarian, uterine, prostate cancer"
+        "cs": "Nádory závislé na pohlavních hormonech: rakovina prsu, vaječníků, dělohy, prostaty",
+        "en": "Hormone-dependent tumours: breast, ovarian, uterine, prostate cancer"
       },
       {
         "cs": "Neobjasněné krvácení z rodidel",
@@ -387,8 +387,8 @@
         "en": "Predisposition to blood clots"
       },
       {
-        "cs": "Syndrom polycystických vaječníků — vyšší riziko hyperstimulace",
-        "en": "Polycystic ovary syndrome — higher risk of hyperstimulation"
+        "cs": "Syndrom polycystických vaječníků: vyšší riziko hyperstimulace",
+        "en": "Polycystic ovary syndrome: higher risk of hyperstimulation"
       },
       {
         "cs": "Nedoléčené onemocnění štítné žlázy nebo nadledvin",
@@ -406,8 +406,8 @@
           "en": "Pregnancy"
         },
         "concern": {
-          "cs": "V těhotenství se nepodává. Podávání HCG navíc znemožňuje spolehlivé odečtení těhotenského testu, protože právě HCG test detekuje — po podání může být test falešně pozitivní i řadu dní.",
-          "en": "Not given during pregnancy. Administering HCG also makes a pregnancy test unreliable, because HCG is exactly what the test detects — a test can read falsely positive for days afterwards."
+          "cs": "V těhotenství se nepodává. Podávání HCG navíc znemožňuje spolehlivé odečtení těhotenského testu, protože právě HCG test detekuje. Po podání může být test falešně pozitivní i řadu dní.",
+          "en": "Not given during pregnancy. Administering HCG also makes a pregnancy test unreliable, because HCG is exactly what the test detects. A test can read falsely positive for days afterwards."
         },
         "severity": "avoid"
       },
@@ -428,8 +428,8 @@
           "en": "Adolescents"
         },
         "concern": {
-          "cs": "Léčebné použití u chlapců s nesestouplými varlaty existuje a patří do rukou dětského endokrinologa. Jiné použití u nedospělých namístě není — předčasná stimulace pohlavní osy může urychlit uzavření růstových štěrbin.",
-          "en": "Therapeutic use in boys with undescended testes exists and belongs with a paediatric endocrinologist. Other use in minors is not appropriate — premature stimulation of the sex axis can accelerate closure of the growth plates."
+          "cs": "Léčebné použití u chlapců s nesestouplými varlaty existuje a patří do rukou dětského endokrinologa. Jiné použití u nedospělých namístě není, předčasná stimulace pohlavní osy může urychlit uzavření růstových štěrbin.",
+          "en": "Therapeutic use in boys with undescended testes exists and belongs with a paediatric endocrinologist. Other use in minors is not appropriate, premature stimulation of the sex axis can accelerate closure of the growth plates."
         },
         "severity": "caution"
       }
@@ -437,12 +437,12 @@
     "drugInteractions": [],
     "stopSignals": [
       {
-        "cs": "Silná bolest břicha, zvětšení břicha, nevolnost a dušnost — možná hyperstimulace vaječníků",
-        "en": "Severe abdominal pain, distension, nausea and breathlessness — possible ovarian hyperstimulation"
+        "cs": "Silná bolest břicha, zvětšení břicha, nevolnost a dušnost: možná hyperstimulace vaječníků",
+        "en": "Severe abdominal pain, distension, nausea and breathlessness: possible ovarian hyperstimulation"
       },
       {
-        "cs": "Bolest a otok jedné dolní končetiny nebo náhlá dušnost — možná krevní sraženina",
-        "en": "Pain and swelling in one leg or sudden breathlessness — possible blood clot"
+        "cs": "Bolest a otok jedné dolní končetiny nebo náhlá dušnost: možná krevní sraženina",
+        "en": "Pain and swelling in one leg or sudden breathlessness: possible blood clot"
       },
       {
         "cs": "Otok obličeje, vyrážka nebo dušnost po podání",
@@ -472,8 +472,8 @@
   "regulatory": {
     "status": "approved_drug",
     "detail": {
-      "cs": "Registrovaný lék na lékařský předpis, používaný desítky let především v reprodukční medicíně. Přípravky na hubnutí obsahující nebo deklarující HCG jsou samostatná věc — ty úřady označily za neúčinné a nezákonně prodávané.",
-      "en": "A registered prescription medicine used for decades, mainly in reproductive medicine. Weight-loss products containing or claiming HCG are a separate matter — authorities have declared those ineffective and unlawfully marketed."
+      "cs": "Registrovaný lék na lékařský předpis, používaný desítky let především v reprodukční medicíně. Přípravky na hubnutí obsahující nebo deklarující HCG jsou samostatná věc, ty úřady označily za neúčinné a nezákonně prodávané.",
+      "en": "A registered prescription medicine used for decades, mainly in reproductive medicine. Weight-loss products containing or claiming HCG are a separate matter, authorities have declared those ineffective and unlawfully marketed."
     },
     "approvedIndications": [
       {
@@ -495,10 +495,10 @@
       "CZ"
     ],
     "wadaProhibited": true,
-    "wadaCategory": "S2 — u mužů zakázáno stále, v soutěži i mimo ni",
+    "wadaCategory": "S2: u mužů zakázáno stále, v soutěži i mimo ni",
     "controlledSubstanceConcern": false,
     "czEuStatus": {
-      "cs": "V České republice registrovaný léčivý přípravek vázaný na lékařský předpis, dostupný v lékárnách. Pro sportovce je podstatné, že u mužů jde o látku zakázanou WADA v soutěži i mimo ni — používá se totiž k maskování a k obnově po anabolicích.",
+      "cs": "V České republice registrovaný léčivý přípravek vázaný na lékařský předpis, dostupný v lékárnách. Pro sportovce je podstatné, že u mužů jde o látku zakázanou WADA v soutěži i mimo ni, používá se totiž k maskování a k obnově po anabolicích.",
       "en": "In Czechia a registered prescription-only medicine available in pharmacies. For athletes it matters that in men WADA prohibits it both in and out of competition, because it is used for masking and for recovery after anabolic steroids."
     }
   },

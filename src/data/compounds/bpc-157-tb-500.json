@@ -461,7 +461,7 @@
       "en": "The blend is registered nowhere and cannot be, because it is not a defined medicinal product. Both its components are placed by the US drug agency among substances that may not be used even for pharmacy compounding.\n\nIt is sold labelled \"for research use only\"."
     },
     "wadaProhibited": true,
-    "wadaCategory": "S2 — peptidové hormony, růstové faktory a příbuzné látky (obě složky, zakázáno stále)",
+    "wadaCategory": "S2: peptidové hormony, růstové faktory a příbuzné látky (obě složky, zakázáno stále)",
     "controlledSubstanceConcern": false,
     "czEuStatus": {
       "cs": "V České republice ani v Evropské unii není registrovaná a k humánnímu použití se prodávat nesmí. Totéž platí pro obě její složky samostatně.\n\nPro sportovce pod dopingovou kontrolou platí zákaz stále, tedy i mimo soutěž, a obě složky jsou detekovatelné.",

@@ -123,8 +123,8 @@
     ],
     "knownSeriousEvents": [
       {
-        "cs": "Otrava benzylalkoholem u nedonošených novorozenců s úmrtími — historicky doložená, dnes se jí předchází tím, že se u této skupiny nepoužívá",
-        "en": "Benzyl alcohol poisoning in premature newborns with fatalities — historically documented, now prevented by not using it in this group"
+        "cs": "Otrava benzylalkoholem u nedonošených novorozenců s úmrtími: historicky doložená, dnes se jí předchází tím, že se u této skupiny nepoužívá",
+        "en": "Benzyl alcohol poisoning in premature newborns with fatalities: historically documented, now prevented by not using it in this group"
       },
       {
         "cs": "Infekce z nesterilní lahvičky nebo z nesprávné práce s ní",
@@ -253,8 +253,8 @@
     "veryCommon": [],
     "common": [
       {
-        "cs": "Mírné pálení v místě vpichu — způsobuje ho konzervant, ne peptid",
-        "en": "Mild stinging at the injection site — caused by the preservative, not the peptide"
+        "cs": "Mírné pálení v místě vpichu: způsobuje ho konzervant, ne peptid",
+        "en": "Mild stinging at the injection site: caused by the preservative, not the peptide"
       }
     ],
     "uncommon": [
@@ -286,8 +286,8 @@
   "contraindications": {
     "absolute": [
       {
-        "cs": "Novorozenci a nedonošené děti — benzylalkohol je u nich doloženě toxický",
-        "en": "Newborns and premature infants — benzyl alcohol is demonstrably toxic in them"
+        "cs": "Novorozenci a nedonošené děti: benzylalkohol je u nich doloženě toxický",
+        "en": "Newborns and premature infants: benzyl alcohol is demonstrably toxic in them"
       },
       {
         "cs": "Známá alergie na benzylalkohol",
@@ -363,8 +363,8 @@
     ],
     "monitoringSuggested": [
       {
-        "cs": "Datum otevření lahvičky — nejjednodušší a nejúčinnější opatření v celé této oblasti",
-        "en": "The bottle's opening date — the simplest and most effective precaution in this whole field"
+        "cs": "Datum otevření lahvičky: nejjednodušší a nejúčinnější opatření v celé této oblasti",
+        "en": "The bottle's opening date: the simplest and most effective precaution in this whole field"
       },
       {
         "cs": "Vzhled roztoku před každým odběrem",

@@ -219,8 +219,8 @@
       "en": "Accelerated wound healing in animal models"
     },
     {
-      "cs": "Podpora tvorby nových cév — doloženo v laboratorních a zvířecích podmínkách",
-      "en": "Promotion of new blood vessel formation — documented in laboratory and animal conditions"
+      "cs": "Podpora tvorby nových cév: doloženo v laboratorních a zvířecích podmínkách",
+      "en": "Promotion of new blood vessel formation: documented in laboratory and animal conditions"
     },
     {
       "cs": "Zlepšení hojení rohovky u části pacientů při lokálním podání celé molekuly",
@@ -402,8 +402,8 @@
     ],
     "stopSignals": [
       {
-        "cs": "Otok, zarudnutí a bolest v místě vpichu, které se zhoršují — možný zánět",
-        "en": "Swelling, redness and pain at the injection site that are worsening — possible infection"
+        "cs": "Otok, zarudnutí a bolest v místě vpichu, které se zhoršují: možný zánět",
+        "en": "Swelling, redness and pain at the injection site that are worsening: possible infection"
       },
       {
         "cs": "Vyrážka nebo otok obličeje po podání",
@@ -420,8 +420,8 @@
     ],
     "monitoringSuggested": [
       {
-        "cs": "Objektivní stav poranění, rozsah pohybu, zátěž, kterou místo snese — místo pocitu úlevy",
-        "en": "The objective state of the injury, range of motion, load the site tolerates — rather than a feeling of relief"
+        "cs": "Objektivní stav poranění, rozsah pohybu, zátěž, kterou místo snese: místo pocitu úlevy",
+        "en": "The objective state of the injury, range of motion, load the site tolerates: rather than a feeling of relief"
       },
       {
         "cs": "Místo vpichu, kvůli riziku zánětu",
@@ -471,8 +471,8 @@
           "en": "The sum of two substances with no human safety data"
         },
         {
-          "cs": "Obě podporují tvorbu cév — teoretická obava se přičítá, nikoli ruší",
-          "en": "Both promote vessel formation — the theoretical concern adds up rather than cancelling"
+          "cs": "Obě podporují tvorbu cév: teoretická obava se přičítá, nikoli ruší",
+          "en": "Both promote vessel formation: the theoretical concern adds up rather than cancelling"
         }
       ]
     }
@@ -484,7 +484,7 @@
       "en": "It is not a registered medicine anywhere in the world. It is sold labelled \"for research use only\", which serves to sidestep medicines regulation, not to describe actual use.\n\nThe US drug agency has explicitly placed the substance among those that may not even be used for compounding in a pharmacy, because its safety risks have not been sufficiently characterised."
     },
     "wadaProhibited": true,
-    "wadaCategory": "S2 — peptidové hormony, růstové faktory a příbuzné látky (zakázáno stále, v soutěži i mimo ni)",
+    "wadaCategory": "S2: peptidové hormony, růstové faktory a příbuzné látky (zakázáno stále, v soutěži i mimo ni)",
     "controlledSubstanceConcern": false,
     "czEuStatus": {
       "cs": "V České republice ani v Evropské unii není registrovaný přípravek s touto látkou. Nabídky jsou vedeny jako chemikálie pro výzkum, což je s ohledem na to, k čemu se kupují, formální označení.\n\nPro sportovce pod dopingovou kontrolou platí zákaz stále, tedy i mimo soutěžní období. Látka je v moči detekovatelná.",

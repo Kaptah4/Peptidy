@@ -560,7 +560,7 @@
       "en": "It was a registered medicine in the US, but the registration lapsed after market withdrawal and nobody revived it. Today it is an approved medicine nowhere.\n\nThe US drug agency also placed the substance among those that may not be used for pharmacy compounding, closing the route through hormone-therapy clinics as well."
     },
     "wadaProhibited": true,
-    "wadaCategory": "S2 — peptidové hormony, růstové faktory a příbuzné látky (uvolňující faktory růstového hormonu)",
+    "wadaCategory": "S2: peptidové hormony, růstové faktory a příbuzné látky (uvolňující faktory růstového hormonu)",
     "controlledSubstanceConcern": false,
     "czEuStatus": {
       "cs": "V České republice ani v Evropské unii nebyl registrovaný a k humánnímu použití se prodávat nesmí.\n\nPro sportovce pod dopingovou kontrolou platí zákaz stále, tedy i mimo soutěž.",

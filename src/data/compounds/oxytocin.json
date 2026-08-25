@@ -374,8 +374,8 @@
     ],
     "serious": [
       {
-        "cs": "Těžké snížení hladiny sodíku v krvi s křečemi — při vysokých dávkách a velkých objemech tekutin",
-        "en": "Severe lowering of blood sodium with seizures — at high doses and large fluid volumes"
+        "cs": "Těžké snížení hladiny sodíku v krvi s křečemi: při vysokých dávkách a velkých objemech tekutin",
+        "en": "Severe lowering of blood sodium with seizures: at high doses and large fluid volumes"
       },
       {
         "cs": "Nadměrné dráždění dělohy u těhotné ženy",
@@ -407,8 +407,8 @@
         "en": "Pregnancy, outside an obstetric indication under medical supervision"
       },
       {
-        "cs": "Stavy, kdy je porod vaginální cestou nevhodný — patří výhradně do rukou lékaře",
-        "en": "Conditions in which vaginal delivery is inappropriate — a matter exclusively for a physician"
+        "cs": "Stavy, kdy je porod vaginální cestou nevhodný: patří výhradně do rukou lékaře",
+        "en": "Conditions in which vaginal delivery is inappropriate: a matter exclusively for a physician"
       },
       {
         "cs": "Známá přecitlivělost na látku",
@@ -499,8 +499,8 @@
     ],
     "stopSignals": [
       {
-        "cs": "Bolest hlavy se zmateností, nevolností nebo křečemi — možné snížení hladiny sodíku",
-        "en": "Headache with confusion, nausea or seizures — possible lowered sodium"
+        "cs": "Bolest hlavy se zmateností, nevolností nebo křečemi: možné snížení hladiny sodíku",
+        "en": "Headache with confusion, nausea or seizures: possible lowered sodium"
       },
       {
         "cs": "Křeče v podbřišku nebo stahy dělohy",

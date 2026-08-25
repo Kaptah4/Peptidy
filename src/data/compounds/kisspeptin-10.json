@@ -547,7 +547,7 @@
       "en": "An investigational substance with an ongoing clinical programme but no approval anywhere in the world. Development is furthest along in IVF.\n\nSale for human use is illegal; offerings are labelled as research chemicals."
     },
     "wadaProhibited": true,
-    "wadaCategory": "S2 — peptidové hormony a jejich uvolňující faktory (u mužů zakázány látky vedoucí k výdeji luteinizačního hormonu)",
+    "wadaCategory": "S2: peptidové hormony a jejich uvolňující faktory (u mužů zakázány látky vedoucí k výdeji luteinizačního hormonu)",
     "controlledSubstanceConcern": false,
     "czEuStatus": {
       "cs": "V České republice ani v Evropské unii není registrovaný a k humánnímu použití se prodávat nesmí.\n\nPro sportovce je podstatné, že u mužů jsou zakázané látky vedoucí k výdeji luteinizačního hormonu, a kisspeptin je právě takovou látkou.",

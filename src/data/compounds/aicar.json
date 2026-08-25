@@ -470,12 +470,12 @@
     ],
     "stopSignals": [
       {
-        "cs": "Náhlá silná bolest a otok kloubu, nejčastěji palce u nohy — možný záchvat dny",
-        "en": "Sudden severe pain and swelling in a joint, most often the big toe — possible gout attack"
+        "cs": "Náhlá silná bolest a otok kloubu, nejčastěji palce u nohy: možný záchvat dny",
+        "en": "Sudden severe pain and swelling in a joint, most often the big toe: possible gout attack"
       },
       {
-        "cs": "Bolest v zádech nebo v boku s krví v moči — možné ledvinové kameny",
-        "en": "Back or flank pain with blood in the urine — possible kidney stones"
+        "cs": "Bolest v zádech nebo v boku s krví v moči: možné ledvinové kameny",
+        "en": "Back or flank pain with blood in the urine: possible kidney stones"
       },
       {
         "cs": "Výrazně snížené močení",
@@ -488,16 +488,16 @@
     ],
     "monitoringSuggested": [
       {
-        "cs": "Kyselina močová v krvi — u téhle látky nejdůležitější ukazatel",
-        "en": "Blood uric acid — the most important measure with this substance"
+        "cs": "Kyselina močová v krvi: u téhle látky nejdůležitější ukazatel",
+        "en": "Blood uric acid: the most important measure with this substance"
       },
       {
         "cs": "Ledvinné funkce",
         "en": "Kidney function"
       },
       {
-        "cs": "Objektivní ukazatele výkonnosti, ne pocit — jinak se účinek od tréninkového pokroku nerozliší",
-        "en": "Objective performance measures rather than feel — otherwise the effect cannot be told from training progress"
+        "cs": "Objektivní ukazatele výkonnosti, ne pocit: jinak se účinek od tréninkového pokroku nerozliší",
+        "en": "Objective performance measures rather than feel: otherwise the effect cannot be told from training progress"
       }
     ]
   },
@@ -533,7 +533,7 @@
       "en": "Not a registered medicine anywhere in the world. Clinical development ended in phase 3 failure and nobody continued it. It is sold labelled \"for research use only\"."
     },
     "wadaProhibited": true,
-    "wadaCategory": "S4 — hormonální a metabolické modulátory (zakázáno stále, v soutěži i mimo ni)",
+    "wadaCategory": "S4: hormonální a metabolické modulátory (zakázáno stále, v soutěži i mimo ni)",
     "controlledSubstanceConcern": false,
     "czEuStatus": {
       "cs": "V České republice ani v Evropské unii není registrovaný a k humánnímu použití se prodávat nesmí.\n\nPro sportovce platí zákaz stále, tedy i mimo soutěž, a látka je v moči detekovatelná. Zajímavé je, že na seznam se dostala rok po zveřejnění myší studie, tedy dřív, než u lidí kdokoli cokoli změřil.",

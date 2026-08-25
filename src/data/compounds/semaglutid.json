@@ -149,8 +149,8 @@
     ],
     "knownSeriousEvents": [
       {
-        "cs": "Zánět slinivky břišní — vzácný, ale popsaný",
-        "en": "Pancreatitis — rare but documented"
+        "cs": "Zánět slinivky břišní: vzácný, ale popsaný",
+        "en": "Pancreatitis: rare but documented"
       },
       {
         "cs": "Onemocnění žlučníku včetně zánětu a kamenů",
@@ -283,7 +283,7 @@
       "en": "Large, fatty portions markedly worsen nausea, because the stomach empties more slowly."
     },
     "notes": {
-      "cs": "Postupné zvyšování dávky je hlavní nástroj proti nevolnosti a zvracení, většina trávicích potíží vzniká při příliš rychlém navyšování. Dávkování zde odpovídá registračním dokumentům a předpokládá lékařský dohled.\n\nJak se to dělá mimo lékárnu: Semaglutid se na šedém trhu prodává jako lyofilizovaný prášek ve vialce, ne v peru. Dávková čísla se přebírají z registračního schématu — 0,25 mg čtyři týdny, pak 0,5 mg a dál —, ale odměřují se inzulinovou stříkačkou z vlastnoručně naředěného roztoku. Tím vzniká krok, který u pera neexistuje a který je zde hlavním zdrojem chyb.\n\nPříklad převodu: vialka 5 mg naředěná 2 ml bakteriostatické vody dá koncentraci 2,5 mg/ml. Inzulinová stříkačka U-100 má 100 dílků na 1 ml, takže jeden dílek odpovídá 0,025 mg. Dávka 0,25 mg je pak 10 dílků, dávka 1 mg je 40 dílků.\n\nDva omyly se opakují nejčastěji. První: záměna dílků a mililitrů, kdo si přečte „0,25\" a natáhne 0,25 ml místo 10 dílků, podá desetinásobek. Druhý: předpoklad, že vialka označená 5 mg obsahuje 5 mg. Nezávislé rozbory vzorků z internetových zdrojů opakovaně nacházejí jiný obsah, než uvádí štítek, a v takovém případě je celý výpočet od začátku posunutý.",
+      "cs": "Postupné zvyšování dávky je hlavní nástroj proti nevolnosti a zvracení, většina trávicích potíží vzniká při příliš rychlém navyšování. Dávkování zde odpovídá registračním dokumentům a předpokládá lékařský dohled.\n\nJak se to dělá mimo lékárnu: Semaglutid se na šedém trhu prodává jako lyofilizovaný prášek ve vialce, ne v peru. Dávková čísla se přebírají z registračního schématu (0,25 mg čtyři týdny, pak 0,5 mg a dál), ale odměřují se inzulinovou stříkačkou z vlastnoručně naředěného roztoku. Tím vzniká krok, který u pera neexistuje a který je zde hlavním zdrojem chyb.\n\nPříklad převodu: vialka 5 mg naředěná 2 ml bakteriostatické vody dá koncentraci 2,5 mg/ml. Inzulinová stříkačka U-100 má 100 dílků na 1 ml, takže jeden dílek odpovídá 0,025 mg. Dávka 0,25 mg je pak 10 dílků, dávka 1 mg je 40 dílků.\n\nDva omyly se opakují nejčastěji. První: záměna dílků a mililitrů, kdo si přečte „0,25\" a natáhne 0,25 ml místo 10 dílků, podá desetinásobek. Druhý: předpoklad, že vialka označená 5 mg obsahuje 5 mg. Nezávislé rozbory vzorků z internetových zdrojů opakovaně nacházejí jiný obsah, než uvádí štítek, a v takovém případě je celý výpočet od začátku posunutý.",
       "en": "Gradual dose escalation is the main tool against nausea and vomiting, most gastrointestinal problems arise from escalating too fast. The dosing here follows registration documents and assumes medical supervision.\n\nHow it is done outside a pharmacy: On the grey market semaglutide is sold as a lyophilised powder in a vial, not in a pen. The dose figures are taken from the registration schedule — 0.25 mg for four weeks, then 0.5 mg and onwards, but they are measured out with an insulin syringe from a self-reconstituted solution. This introduces a step that does not exist with a pen and that is the main source of errors here.\n\nA worked conversion: a 5 mg vial reconstituted with 2 ml of bacteriostatic water gives a concentration of 2.5 mg/ml. A U-100 insulin syringe has 100 marks per 1 ml, so one mark equals 0.025 mg. A 0.25 mg dose is then 10 marks, and a 1 mg dose is 40 marks.\n\nTwo mistakes recur most often. First: confusing marks with millilitres, reading \"0.25\" and drawing 0.25 ml instead of 10 marks delivers a tenfold overdose. Second: assuming a vial labelled 5 mg contains 5 mg. Independent analyses of samples from internet sources repeatedly find content differing from the label, in which case the whole calculation is off from the start."
     }
   },
@@ -506,8 +506,8 @@
     ],
     "stopSignals": [
       {
-        "cs": "Vytrvalá silná bolest břicha vyzařující do zad, zvláště se zvracením — podezření na zánět slinivky",
-        "en": "Persistent severe abdominal pain radiating to the back, especially with vomiting — suspected pancreatitis"
+        "cs": "Vytrvalá silná bolest břicha vyzařující do zad, zvláště se zvracením: podezření na zánět slinivky",
+        "en": "Persistent severe abdominal pain radiating to the back, especially with vomiting: suspected pancreatitis"
       },
       {
         "cs": "Zvracení nebo průjem, které nelze zvládnout a hrozí odvodnění",

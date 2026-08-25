@@ -382,8 +382,8 @@
     ],
     "relative": [
       {
-        "cs": "Onemocnění jater — měď se vylučuje žlučí",
-        "en": "Liver disease — copper is excreted in the bile"
+        "cs": "Onemocnění jater: měď se vylučuje žlučí",
+        "en": "Liver disease: copper is excreted in the bile"
       },
       {
         "cs": "Těhotenství a kojení",
@@ -475,8 +475,8 @@
     ],
     "stopSignals": [
       {
-        "cs": "Zežloutnutí kůže nebo očního bělma, tmavá moč — možné postižení jater",
-        "en": "Yellowing of the skin or whites of the eyes, dark urine — possible liver involvement"
+        "cs": "Zežloutnutí kůže nebo očního bělma, tmavá moč: možné postižení jater",
+        "en": "Yellowing of the skin or whites of the eyes, dark urine: possible liver involvement"
       },
       {
         "cs": "Nevysvětlitelná únava, nevolnost a bolest v pravém podžebří",

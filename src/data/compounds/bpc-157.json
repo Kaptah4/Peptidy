@@ -274,8 +274,8 @@
         "en": "Active cancer or a history of cancer"
       },
       {
-        "cs": "Neobjasněné potíže, které dosud nikdo nevyšetřil — utlumení bolesti může oddálit diagnózu",
-        "en": "Unexplained symptoms nobody has investigated — masking pain can delay a diagnosis"
+        "cs": "Neobjasněné potíže, které dosud nikdo nevyšetřil: utlumení bolesti může oddálit diagnózu",
+        "en": "Unexplained symptoms nobody has investigated: masking pain can delay a diagnosis"
       }
     ],
     "populationWarnings": [
@@ -316,8 +316,8 @@
     "drugInteractions": [],
     "stopSignals": [
       {
-        "cs": "Reakce v místě vpichu s bolestí, zarudnutím a otokem, které se zhoršují — možný absces",
-        "en": "Injection site reaction with pain, redness and swelling that worsen — possible abscess"
+        "cs": "Reakce v místě vpichu s bolestí, zarudnutím a otokem, které se zhoršují: možný absces",
+        "en": "Injection site reaction with pain, redness and swelling that worsen: possible abscess"
       },
       {
         "cs": "Horečka nebo zimnice po podání",

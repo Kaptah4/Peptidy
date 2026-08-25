@@ -470,12 +470,12 @@
     ],
     "stopSignals": [
       {
-        "cs": "Dušnost, otoky nohou nebo náhlý přírůstek hmotnosti během dnů — možné srdeční selhání",
-        "en": "Shortness of breath, leg swelling or sudden weight gain over days — possible heart failure"
+        "cs": "Dušnost, otoky nohou nebo náhlý přírůstek hmotnosti během dnů: možné srdeční selhání",
+        "en": "Shortness of breath, leg swelling or sudden weight gain over days: possible heart failure"
       },
       {
-        "cs": "Výrazná žízeň, časté močení a únava — možné zhoršení glukózové tolerance",
-        "en": "Marked thirst, frequent urination and fatigue — possible worsening of glucose tolerance"
+        "cs": "Výrazná žízeň, časté močení a únava: možné zhoršení glukózové tolerance",
+        "en": "Marked thirst, frequent urination and fatigue: possible worsening of glucose tolerance"
       },
       {
         "cs": "Bušení srdce nebo nepravidelný tep",
@@ -513,7 +513,7 @@
       "en": "Not a registered medicine anywhere in the world. Development ended in phase 3. It is sold as a research chemical or as a supplement, which in both cases circumvents medicines regulation."
     },
     "wadaProhibited": true,
-    "wadaCategory": "S2 — peptidové hormony, růstové faktory a příbuzné látky",
+    "wadaCategory": "S2: peptidové hormony, růstové faktory a příbuzné látky",
     "controlledSubstanceConcern": false,
     "czEuStatus": {
       "cs": "V České republice ani v Evropské unii není registrován jako léčivý přípravek a nesmí být uváděn na trh k humánnímu použití ani prodáván jako doplněk stravy. Pro sportovce je podstatné, že jde o látku zakázanou WADA jak v soutěži, tak mimo ni.",

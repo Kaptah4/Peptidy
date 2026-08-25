@@ -9,8 +9,8 @@
   "isPeptide": true,
   "chemicalClass": "natural_peptide",
   "classNote": {
-    "cs": "Přirozený peptid o devíti aminokyselinách, poprvé izolovaný z krve zvířat v hlubokém spánku. Přes padesát let od objevu se ale neví, kde přesně v těle vzniká, jaký receptor obsazuje ani jestli u člověka plní nějakou určenou úlohu.\n\nJe to jediná látka v tomhle katalogu, u které není znám mechanismus účinku — ne že by byl sporný, prostě nebyl nalezen.",
-    "en": "A natural nine-amino-acid peptide, first isolated from the blood of animals in deep sleep. Yet more than fifty years after its discovery it is unknown where exactly in the body it arises, what receptor it occupies, or whether it has any defined role in humans.\n\nIt is the only substance in this catalogue with no known mechanism of action — not disputed, simply never found."
+    "cs": "Přirozený peptid o devíti aminokyselinách, poprvé izolovaný z krve zvířat v hlubokém spánku. Přes padesát let od objevu se ale neví, kde přesně v těle vzniká, jaký receptor obsazuje ani jestli u člověka plní nějakou určenou úlohu.\n\nJe to jediná látka v tomhle katalogu, u které není znám mechanismus účinku, ne že by byl sporný, prostě nebyl nalezen.",
+    "en": "A natural nine-amino-acid peptide, first isolated from the blood of animals in deep sleep. Yet more than fifty years after its discovery it is unknown where exactly in the body it arises, what receptor it occupies, or whether it has any defined role in humans.\n\nIt is the only substance in this catalogue with no known mechanism of action, not disputed, simply never found."
   },
   "sequence": "WAGGDASGE",
   "aminoAcidCount": 9,
@@ -30,15 +30,15 @@
       {
         "year": 1977,
         "event": {
-          "cs": "Popsán a pojmenován podle toho, co měl dělat — navozovat delta spánek, tedy jeho nejhlubší fázi. Název přetrval, doklad pro něj nikdy plně nedorazil.",
-          "en": "Described and named after what it was supposed to do — induce delta sleep, its deepest phase. The name stuck; the evidence for it never fully arrived."
+          "cs": "Popsán a pojmenován podle toho, co měl dělat, tedy navozovat delta spánek, tedy jeho nejhlubší fázi. Název přetrval, doklad pro něj nikdy plně nedorazil.",
+          "en": "Described and named after what it was supposed to do, induce delta sleep, its deepest phase. The name stuck; the evidence for it never fully arrived."
         }
       },
       {
         "year": 1984,
         "event": {
-          "cs": "Rané studie u lidí s nespavostí. Výsledky byly rozporuplné — u části pacientů se spánek zlepšil, u části se nestalo nic, a měření spánkových fází nepotvrdila, že by přibylo právě delta spánku.",
-          "en": "Early studies in people with insomnia. Results were contradictory — some patients' sleep improved, some saw nothing, and sleep stage measurements did not confirm any increase specifically in delta sleep."
+          "cs": "Rané studie u lidí s nespavostí. Výsledky byly rozporuplné: u části pacientů se spánek zlepšil, u části se nestalo nic, a měření spánkových fází nepotvrdila, že by přibylo právě delta spánku.",
+          "en": "Early studies in people with insomnia. Results were contradictory: some patients' sleep improved, some saw nothing, and sleep stage measurements did not confirm any increase specifically in delta sleep."
         }
       },
       {
@@ -67,23 +67,23 @@
     "halfLifeSource": "human_pk_study",
     "halfLifeSourceCitation": "Rané farmakokinetické práce u lidí, 80. léta",
     "halfLifeNote": {
-      "cs": "Poločas kolem deseti minut je u látky, která má působit celou noc, přinejmenším zvláštní.\n\nJsou dvě možná vysvětlení. Buď látka funguje jako spouštěč — něco nastartuje a sama zmizí, podobně jako se to předpokládá u semaxu. Nebo nefunguje tak, jak se od ní čeká.\n\nRozhodnout mezi nimi by šlo měřením: podat látku a sledovat spánkové fáze. Právě to se v 80. letech dělalo a výsledky byly rozporuplné. Přibývání delta spánku, po kterém je látka pojmenovaná, se nepotvrdilo spolehlivě.\n\nZ krátkého poločasu plyne i praktická poznámka: podávat DSIP několik hodin před spaním nedává smysl v žádném z obou vysvětlení.",
-      "en": "A half-life of about ten minutes is, for a substance meant to act all night, peculiar at the least.\n\nThere are two possible explanations. Either it acts as a trigger — starting something and then vanishing, much as is assumed for semax. Or it does not work the way it is expected to.\n\nDeciding between them would require measurement: give the substance and track sleep stages. That is exactly what was done in the 1980s, and the results were contradictory. The increase in delta sleep the substance is named after was not reliably confirmed.\n\nThe short half-life also carries a practical note: giving DSIP several hours before bed makes no sense under either explanation."
+      "cs": "Poločas kolem deseti minut je u látky, která má působit celou noc, přinejmenším zvláštní.\n\nJsou dvě možná vysvětlení. Buď látka funguje jako spouštěč, něco nastartuje a sama zmizí, podobně jako se to předpokládá u semaxu. Nebo nefunguje tak, jak se od ní čeká.\n\nRozhodnout mezi nimi by šlo měřením: podat látku a sledovat spánkové fáze. Právě to se v 80. letech dělalo a výsledky byly rozporuplné. Přibývání delta spánku, po kterém je látka pojmenovaná, se nepotvrdilo spolehlivě.\n\nZ krátkého poločasu plyne i praktická poznámka: podávat DSIP několik hodin před spaním nedává smysl v žádném z obou vysvětlení.",
+      "en": "A half-life of about ten minutes is, for a substance meant to act all night, peculiar at the least.\n\nThere are two possible explanations. Either it acts as a trigger, starting something and then vanishing, much as is assumed for semax. Or it does not work the way it is expected to.\n\nDeciding between them would require measurement: give the substance and track sleep stages. That is exactly what was done in the 1980s, and the results were contradictory. The increase in delta sleep the substance is named after was not reliably confirmed.\n\nThe short half-life also carries a practical note: giving DSIP several hours before bed makes no sense under either explanation."
     },
     "oralBioavailability": {
       "cs": "Ústy nefunguje. Peptid o devíti aminokyselinách se v trávicím traktu rozloží.",
       "en": "It does not work by mouth. A nine-amino-acid peptide is broken down in the digestive tract."
     },
     "metabolism": {
-      "cs": "Rychle se štěpí peptidázami v krvi. Zajímavou otázkou, na kterou není odpověď, je, jak se dostává do mozku — pro krátký peptid to není samozřejmost.",
-      "en": "Rapidly cleaved by peptidases in the blood. An interesting unanswered question is how it reaches the brain — for a short peptide that is not a given."
+      "cs": "Rychle se štěpí peptidázami v krvi. Zajímavou otázkou, na kterou není odpověď, je, jak se dostává do mozku, pro krátký peptid to není samozřejmost.",
+      "en": "Rapidly cleaved by peptidases in the blood. An interesting unanswered question is how it reaches the brain, which for a short peptide is not a given."
     }
   },
   "evidence": {
     "grade": "C",
     "summary": {
-      "cs": "DSIP je v tomhle katalogu zvláštní případ: látka, o které se toho po padesáti letech ví míň, než by člověk čekal.\n\nCo je doloženo: peptid v těle existuje a byl izolován. To je asi všechno, co lze říct bez výhrad.\n\nCo je sporné: že navozuje spánek. Původní pokus, ze kterého vzešel název, se nepodařilo spolehlivě zopakovat. Humánní studie u nespavosti z 80. let daly rozporuplné výsledky a měření spánkových fází nepotvrdila, že by přibývalo právě delta spánku. Několik menších prací u odvykacích stavů a chronické bolesti vyšlo příznivěji, ale byly malé a nikdo je nezopakoval.\n\nCo chybí zcela: mechanismus. Za padesát let se nenašel receptor, na který by látka sedala, ani cesta, kterou by měla působit. To je u peptidu neobvyklé — u ostatních položek v tomhle katalogu je mechanismus obvykle ta nejlépe doložená část.\n\nA co je z toho nejvýmluvnější: výzkum ustal. Nešlo o zákaz ani o bezpečnostní problém, prostě přestal být důvod pokračovat.",
-      "en": "DSIP is a peculiar case in this catalogue: a substance about which, after fifty years, less is known than one would expect.\n\nDocumented: the peptide exists in the body and was isolated. That is about all that can be said without reservation.\n\nDisputed: that it induces sleep. The original experiment behind the name could not be reliably repeated. Human insomnia studies from the 1980s gave contradictory results, and sleep stage measurements did not confirm any increase specifically in delta sleep. Several smaller papers in withdrawal states and chronic pain came out more favourably, but they were small and nobody repeated them.\n\nEntirely missing: a mechanism. In fifty years no receptor it binds has been found, nor any pathway by which it would act. For a peptide that is unusual, for other entries in this catalogue the mechanism is usually the best-documented part.\n\nAnd the most telling part: research stopped. Not through a ban or a safety problem — there simply ceased to be a reason to continue."
+      "cs": "DSIP je v tomhle katalogu zvláštní případ: látka, o které se toho po padesáti letech ví míň, než by člověk čekal.\n\nCo je doloženo: peptid v těle existuje a byl izolován. To je asi všechno, co lze říct bez výhrad.\n\nCo je sporné: že navozuje spánek. Původní pokus, ze kterého vzešel název, se nepodařilo spolehlivě zopakovat. Humánní studie u nespavosti z 80. let daly rozporuplné výsledky a měření spánkových fází nepotvrdila, že by přibývalo právě delta spánku. Několik menších prací u odvykacích stavů a chronické bolesti vyšlo příznivěji, ale byly malé a nikdo je nezopakoval.\n\nCo chybí zcela: mechanismus. Za padesát let se nenašel receptor, na který by látka sedala, ani cesta, kterou by měla působit. To je u peptidu neobvyklé, u ostatních položek v tomhle katalogu je mechanismus obvykle ta nejlépe doložená část.\n\nA co je z toho nejvýmluvnější: výzkum ustal. Nešlo o zákaz ani o bezpečnostní problém, prostě přestal být důvod pokračovat.",
+      "en": "DSIP is a peculiar case in this catalogue: a substance about which, after fifty years, less is known than one would expect.\n\nDocumented: the peptide exists in the body and was isolated. That is about all that can be said without reservation.\n\nDisputed: that it induces sleep. The original experiment behind the name could not be reliably repeated. Human insomnia studies from the 1980s gave contradictory results, and sleep stage measurements did not confirm any increase specifically in delta sleep. Several smaller papers in withdrawal states and chronic pain came out more favourably, but they were small and nobody repeated them.\n\nEntirely missing: a mechanism. In fifty years no receptor it binds has been found, nor any pathway by which it would act. For a peptide that is unusual, for other entries in this catalogue the mechanism is usually the best-documented part.\n\nAnd the most telling part: research stopped. Not through a ban or a safety problem. There simply ceased to be a reason to continue."
     },
     "humanTrialCount": 6,
     "largestHumanTrialN": 60,
@@ -139,12 +139,12 @@
         "en": "Human safety data exist only from a few small studies in the 1980s, where tolerability was described as good. That is little and it is old."
       },
       {
-        "cs": "Chybějící znalost mechanismu znamená, že nelze předvídat, kde jinde by látka mohla působit. U ostatních peptidů se rizika odvozují od mechanismu — tady není z čeho.",
-        "en": "The lack of a known mechanism means it is impossible to predict where else the substance might act. For other peptides risks are inferred from the mechanism — here there is nothing to infer from."
+        "cs": "Chybějící znalost mechanismu znamená, že nelze předvídat, kde jinde by látka mohla působit. U ostatních peptidů se rizika odvozují od mechanismu, tady není z čeho.",
+        "en": "The lack of a known mechanism means it is impossible to predict where else the substance might act. For other peptides risks are inferred from the mechanism, here there is nothing to infer from."
       },
       {
         "cs": "Dlouhodobé podávání nikdo nesledoval. Vzhledem k tomu, že se látka bere kvůli spánku, tedy pravidelně a dlouhodobě, je to podstatná mezera.",
-        "en": "Nobody has monitored long-term administration. Given that the substance is taken for sleep — i.e. regularly and long-term: that is a significant gap."
+        "en": "Nobody has monitored long-term administration. Given that the substance is taken for sleep, i.e. regularly and long-term, that is a significant gap."
       },
       {
         "cs": "Prodávaný prášek nepodléhá žádné kontrole. U krátkého a levného peptidu je záměna technicky snadná.",
@@ -168,18 +168,18 @@
         "en": "Regular use of a sleep-affecting substance can lead to being unable to fall asleep without it. This problem is well described for sleeping pills, and nobody has examined whether it applies to DSIP."
       },
       {
-        "cs": "Spánkové potíže mají často příčinu, kterou je potřeba najít — spánkovou apnoi, úzkost, depresi, práci na směny. Zakrýt příznak látkou bez doloženého účinku znamená hlavně odklad.",
-        "en": "Sleep problems often have a cause that needs finding — sleep apnoea, anxiety, depression, shift work. Masking a symptom with a substance of undocumented effect mainly means delay."
+        "cs": "Spánkové potíže mají často příčinu, kterou je potřeba najít: spánkovou apnoi, úzkost, depresi, práci na směny. Zakrýt příznak látkou bez doloženého účinku znamená hlavně odklad.",
+        "en": "Sleep problems often have a cause that needs finding: sleep apnoea, anxiety, depression, shift work. Masking a symptom with a substance of undocumented effect mainly means delay."
       }
     ]
   },
   "mechanism": {
-    "cs": "Tady je záznam kratší než u ostatních látek, a je to podstatná informace sama o sobě.\n\nMechanismus účinku DSIP není znám. Za padesát let nebyl nalezen receptor, na který by se peptid vázal, ani popsána dráha, kterou by působil. Nabízené vysvětlení, že ovlivňuje vyplavování dalších látek v mozku, tlumí stresovou odpověď nebo působí na okruhy řídící spánkový rytmus — jsou domněnky vycházející z pozorovaných účinků, ne z prokázaného působení.\n\nNejasná je i cesta do mozku. Krátké peptidy hematoencefalickou bariérou obvykle neprojdou, takže není zřejmé, jak by látka podaná pod kůži měla ovlivnit spánkové okruhy.\n\nSamotný název je přitom mechanistický: říká, že peptid navozuje delta spánek. Vznikl v roce 1977 z předpokladu, který následná měření nepotvrdila a přesto je to dodnes hlavní argument, kterým se látka prodává.\n\nUž jen tohle stojí za zapamatování: název látky není důkaz jejího účinku.",
-    "en": "This entry is shorter than for other substances, and that is itself important information.\n\nDSIP's mechanism of action is unknown. In fifty years no receptor it binds has been found, nor any pathway described by which it acts. The explanations offered, that it influences release of other brain substances, dampens the stress response, or acts on circuits governing sleep rhythm — are conjectures from observed effects, not demonstrated actions.\n\nThe route to the brain is unclear too. Short peptides usually do not cross the blood-brain barrier, so it is not obvious how a substance injected under the skin would affect sleep circuits.\n\nThe name itself is mechanistic: it says the peptide induces delta sleep. It arose in 1977 from an assumption that later measurements did not confirm and yet it remains the main argument by which the substance is sold.\n\nThat alone is worth remembering: a substance's name is not proof of its effect."
+    "cs": "Tady je záznam kratší než u ostatních látek, a je to podstatná informace sama o sobě.\n\nMechanismus účinku DSIP není znám. Za padesát let nebyl nalezen receptor, na který by se peptid vázal, ani popsána dráha, kterou by působil. Nabízené vysvětlení, že ovlivňuje vyplavování dalších látek v mozku, tlumí stresovou odpověď nebo působí na okruhy řídící spánkový rytmus, jsou domněnky vycházející z pozorovaných účinků, ne z prokázaného působení.\n\nNejasná je i cesta do mozku. Krátké peptidy hematoencefalickou bariérou obvykle neprojdou, takže není zřejmé, jak by látka podaná pod kůži měla ovlivnit spánkové okruhy.\n\nSamotný název je přitom mechanistický: říká, že peptid navozuje delta spánek. Vznikl v roce 1977 z předpokladu, který následná měření nepotvrdila a přesto je to dodnes hlavní argument, kterým se látka prodává.\n\nUž jen tohle stojí za zapamatování: název látky není důkaz jejího účinku.",
+    "en": "This entry is shorter than for other substances, and that is itself important information.\n\nDSIP's mechanism of action is unknown. In fifty years no receptor it binds has been found, nor any pathway described by which it acts. The explanations offered, that it influences release of other brain substances, dampens the stress response, or acts on circuits governing sleep rhythm, are conjectures from observed effects, not demonstrated actions.\n\nThe route to the brain is unclear too. Short peptides usually do not cross the blood-brain barrier, so it is not obvious how a substance injected under the skin would affect sleep circuits.\n\nThe name itself is mechanistic: it says the peptide induces delta sleep. It arose in 1977 from an assumption that later measurements did not confirm and yet it remains the main argument by which the substance is sold.\n\nThat alone is worth remembering: a substance's name is not proof of its effect."
   },
   "mechanismSimple": {
-    "cs": "Peptid izolovaný v 70. letech z krve spících zvířat a pojmenovaný podle toho, co měl dělat. Jak působí, se za padesát let nezjistilo — nezná se receptor ani dráha. Že by prohluboval spánek, se v měřeních nepotvrdilo spolehlivě.",
-    "en": "A peptide isolated in the 1970s from the blood of sleeping animals and named after what it was supposed to do. How it acts has not been established in fifty years — no receptor, no pathway. That it deepens sleep was never reliably confirmed by measurement."
+    "cs": "Peptid izolovaný v 70. letech z krve spících zvířat a pojmenovaný podle toho, co měl dělat. Jak působí, se za padesát let nezjistilo, nezná se receptor ani dráha. Že by prohluboval spánek, se v měřeních nepotvrdilo spolehlivě.",
+    "en": "A peptide isolated in the 1970s from the blood of sleeping animals and named after what it was supposed to do. How it acts has not been established in fifty years, no receptor, no pathway. That it deepens sleep was never reliably confirmed by measurement."
   },
   "claimedUses": [
     {
@@ -221,8 +221,8 @@
       },
       "verdict": "unsupported",
       "explanation": {
-        "cs": "Název dostala látka v roce 1977 podle toho, co si od ní autoři slibovali, ne podle toho, co se prokázalo.\n\nA právě tohle se nepotvrdilo. Studie, které u lidí měřily spánkové fáze, tedy jediný způsob, jak zjistit, jestli delta spánku přibylo —, k jednoznačnému výsledku nedošly. U části lidí se subjektivní kvalita spánku zlepšila, což je něco jiného a v oblasti spánku obzvlášť náchylné k placebo efektu.\n\nNázvy látek jsou v tomhle oboru vůbec nespolehlivý vodič. Vznikají brzy, na základě prvních dojmů, a přetrvávají i poté, co se ukáže, že nesedí.",
-        "en": "The substance was named in 1977 for what its authors hoped for, not for what was demonstrated.\n\nAnd that is exactly what was not confirmed. Studies measuring sleep stages in humans, the only way to know whether delta sleep increased — reached no clear result. In some people subjective sleep quality improved, which is a different thing and, in the sleep field, particularly prone to placebo.\n\nSubstance names are an unreliable guide in this field generally. They arise early, from first impressions, and persist even after they turn out not to fit."
+        "cs": "Název dostala látka v roce 1977 podle toho, co si od ní autoři slibovali, ne podle toho, co se prokázalo.\n\nA právě tohle se nepotvrdilo. Studie, které u lidí měřily spánkové fáze (tedy jediný způsob, jak zjistit, jestli delta spánku přibylo), k jednoznačnému výsledku nedošly. U části lidí se subjektivní kvalita spánku zlepšila, což je něco jiného a v oblasti spánku obzvlášť náchylné k placebo efektu.\n\nNázvy látek jsou v tomhle oboru vůbec nespolehlivý vodič. Vznikají brzy, na základě prvních dojmů, a přetrvávají i poté, co se ukáže, že nesedí.",
+        "en": "The substance was named in 1977 for what its authors hoped for, not for what was demonstrated.\n\nAnd that is exactly what was not confirmed. Studies measuring sleep stages in humans (the only way to know whether delta sleep increased) reached no clear result. In some people subjective sleep quality improved, which is a different thing and, in the sleep field, particularly prone to placebo.\n\nSubstance names are an unreliable guide in this field generally. They arise early, from first impressions, and persist even after they turn out not to fit."
       }
     },
     {
@@ -232,7 +232,7 @@
       },
       "verdict": "unsupported",
       "explanation": {
-        "cs": "Srovnání s léky na spaní vychází ve prospěch DSIP jen v jednom směru: nemá popsaný návyk ani útlum příští den. Jenže to je proto, že se u něj nesledovalo prakticky nic.\n\nLéky na spaní mají nevýhody, které jsou dobře popsané právě proto, že je někdo měřil na tisících lidí po roky. U DSIP se neví, jestli návyk vzniká, jestli má útlum, ani co se děje po měsících — nikdo to nezkoumal.\n\n„Nemá popsané nežádoucí účinky\" a „nemá nežádoucí účinky\" jsou dvě různá tvrzení. U látky, jejíž výzkum ustal před třiceti lety, platí spolehlivě jen to první.",
+        "cs": "Srovnání s léky na spaní vychází ve prospěch DSIP jen v jednom směru: nemá popsaný návyk ani útlum příští den. Jenže to je proto, že se u něj nesledovalo prakticky nic.\n\nLéky na spaní mají nevýhody, které jsou dobře popsané právě proto, že je někdo měřil na tisících lidí po roky. U DSIP se neví, jestli návyk vzniká, jestli má útlum, ani co se děje po měsících, nikdo to nezkoumal.\n\n„Nemá popsané nežádoucí účinky\" a „nemá nežádoucí účinky\" jsou dvě různá tvrzení. U látky, jejíž výzkum ustal před třiceti lety, platí spolehlivě jen to první.",
         "en": "The comparison with sleeping pills favours DSIP in one respect only: it has no described dependence or next-day grogginess. But that is because practically nothing about it was monitored.\n\nSleeping pills have drawbacks that are well described precisely because someone measured them in thousands of people over years. With DSIP it is unknown whether dependence develops, whether it causes grogginess, or what happens after months: nobody has looked.\n\n\"Has no described adverse effects\" and \"has no adverse effects\" are two different claims. For a substance whose research stopped thirty years ago, only the first reliably holds."
       }
     },
@@ -262,12 +262,12 @@
     "maxReported": "1 mg v anekdotických zprávách",
     "frequency": "podle potřeby před spaním, obvykle ne každý den",
     "timing": {
-      "cs": "Krátce před ulehnutím, obvykle půl hodiny. Vzhledem k poločasu deseti minut nedává dřívější podání smysl — látka by byla z těla pryč dřív, než si člověk lehne.",
-      "en": "Shortly before lying down, usually half an hour. Given a ten-minute half-life, taking it earlier makes no sense — the substance would be gone before one gets into bed."
+      "cs": "Krátce před ulehnutím, obvykle půl hodiny. Vzhledem k poločasu deseti minut nedává dřívější podání smysl, látka by byla z těla pryč dřív, než si člověk lehne.",
+      "en": "Shortly before lying down, usually half an hour. Given a ten-minute half-life, taking it earlier makes no sense, the substance would be gone before one gets into bed."
     },
     "notes": {
-      "cs": "Uvedená čísla pocházejí z komunitní praxe a volně navazují na rozmezí použitá ve studiích z 80. let. Účinná dávka stanovena nebyla, nebylo totiž jasné, co měřit.\n\nJak se to dělá v praxi: vialka 5 mg naředěná 2 ml bakteriostatické vody dá 2,5 mg/ml, tedy 0,025 mg na jeden dílek inzulinové stříkačky U-100. Dávka 0,2 mg je pak 8 dílků.\n\nČást uživatelů podává DSIP do nosu s odůvodněním, že se tak dostane blíž k mozku. Přímý přestup podél čichových nervů je u peptidů doložený obecně, u DSIP konkrétně změřen nebyl.\n\nJedna praktická poznámka je u téhle látky užitečnější než dávkování. Pokud spánkové potíže trvají a mají znaky, které se dají léčit — chrápání s přestávkami v dýchání, brzké probouzení s tísní, usínání až k ránu —, stojí za to hledat příčinu. DSIP žádnou z těchhle příčin neřeší a jeho užíváním se hlavně odloží zjištění, o co jde.",
-      "en": "The figures above come from community practice and loosely follow the ranges used in 1980s studies. No effective dose was ever established, it was not clear what to measure.\n\nHow it is done in practice: a 5 mg vial reconstituted with 2 ml of bacteriostatic water gives 2.5 mg/ml, i.e. 0.025 mg per mark on a U-100 insulin syringe. A 0.2 mg dose is then 8 marks.\n\nSome users give DSIP nasally, arguing it thereby gets closer to the brain. Direct passage along the olfactory nerves is documented for peptides generally; for DSIP specifically it has not been measured.\n\nOne practical note is more useful here than any dose. If sleep problems persist and have treatable features — snoring with pauses in breathing, early waking with dread, falling asleep only towards morning: it is worth finding the cause. DSIP addresses none of these, and taking it mainly delays finding out what is going on."
+      "cs": "Uvedená čísla pocházejí z komunitní praxe a volně navazují na rozmezí použitá ve studiích z 80. let. Účinná dávka stanovena nebyla, nebylo totiž jasné, co měřit.\n\nJak se to dělá v praxi: vialka 5 mg naředěná 2 ml bakteriostatické vody dá 2,5 mg/ml, tedy 0,025 mg na jeden dílek inzulinové stříkačky U-100. Dávka 0,2 mg je pak 8 dílků.\n\nČást uživatelů podává DSIP do nosu s odůvodněním, že se tak dostane blíž k mozku. Přímý přestup podél čichových nervů je u peptidů doložený obecně, u DSIP konkrétně změřen nebyl.\n\nJedna praktická poznámka je u téhle látky užitečnější než dávkování. Pokud spánkové potíže trvají a mají znaky, které se dají léčit (chrápání s přestávkami v dýchání, brzké probouzení s tísní, usínání až k ránu), stojí za to hledat příčinu. DSIP žádnou z těchhle příčin neřeší a jeho užíváním se hlavně odloží zjištění, o co jde.",
+      "en": "The figures above come from community practice and loosely follow the ranges used in 1980s studies. No effective dose was ever established, it was not clear what to measure.\n\nHow it is done in practice: a 5 mg vial reconstituted with 2 ml of bacteriostatic water gives 2.5 mg/ml, i.e. 0.025 mg per mark on a U-100 insulin syringe. A 0.2 mg dose is then 8 marks.\n\nSome users give DSIP nasally, arguing it thereby gets closer to the brain. Direct passage along the olfactory nerves is documented for peptides generally; for DSIP specifically it has not been measured.\n\nOne practical note is more useful here than any dose. If sleep problems persist and have treatable features (snoring with pauses in breathing, early waking with dread, falling asleep only towards morning), it is worth finding the cause. DSIP addresses none of these, and taking it mainly delays finding out what is going on."
     }
   },
   "cycling": {
@@ -295,8 +295,8 @@
     },
     "lightSensitive": true,
     "notes": {
-      "cs": "Postup je stejný jako u ostatních peptidů: voda po stěně vialky, převalovat mezi prsty, netřepat.\n\nProtože se DSIP nepodává denně, vydrží naředěná vialka déle než u látek s denním dávkováním a tím spíš je namístě datum naředění poznamenat. U peptidu, který se používá jednou za čas, se snadno stane, že se roztok používá měsíce.\n\nDSIP patří k nejlevnějším peptidům na trhu, což je samo o sobě informace: krátký peptid je levný na výrobu, ale zároveň levný na napodobení. Ověřit, co je ve vialce, nelze — látka nemá barvu, měřitelný ukazatel ani spolehlivý okamžitý účinek, podle kterého by se dalo poznat, že se nic nestalo.",
-      "en": "The procedure is the same as for other peptides: water down the vial wall, roll between the fingers, do not shake.\n\nBecause DSIP is not taken daily, a reconstituted vial lasts longer than with daily-dosed substances, all the more reason to note the reconstitution date. With a peptide used occasionally it easily happens that a solution is used for months.\n\nDSIP is among the cheapest peptides on the market, which is itself informative: a short peptide is cheap to make, and equally cheap to fake. Verifying what is in the vial is impossible — the substance has no colour, no measurable marker and no reliable immediate effect by which one could tell nothing happened."
+      "cs": "Postup je stejný jako u ostatních peptidů: voda po stěně vialky, převalovat mezi prsty, netřepat.\n\nProtože se DSIP nepodává denně, vydrží naředěná vialka déle než u látek s denním dávkováním a tím spíš je namístě datum naředění poznamenat. U peptidu, který se používá jednou za čas, se snadno stane, že se roztok používá měsíce.\n\nDSIP patří k nejlevnějším peptidům na trhu, což je samo o sobě informace: krátký peptid je levný na výrobu, ale zároveň levný na napodobení. Ověřit, co je ve vialce, nelze, látka nemá barvu, měřitelný ukazatel ani spolehlivý okamžitý účinek, podle kterého by se dalo poznat, že se nic nestalo.",
+      "en": "The procedure is the same as for other peptides: water down the vial wall, roll between the fingers, do not shake.\n\nBecause DSIP is not taken daily, a reconstituted vial lasts longer than with daily-dosed substances, all the more reason to note the reconstitution date. With a peptide used occasionally it easily happens that a solution is used for months.\n\nDSIP is among the cheapest peptides on the market, which is itself informative: a short peptide is cheap to make, and equally cheap to fake. Verifying what is in the vial is impossible, the substance has no colour, no measurable marker and no reliable immediate effect by which one could tell nothing happened."
     }
   },
   "sideEffects": {
@@ -364,8 +364,8 @@
           "en": "People with long-term insomnia"
         },
         "concern": {
-          "cs": "Dlouhodobá nespavost má obvykle příčinu a existuje pro ni léčba s doloženou účinností — u chronické nespavosti je nejlépe doloženým postupem kognitivně behaviorální terapie, ne látka. Podávání peptidu s nejasným účinkem znamená hlavně odklad.",
-          "en": "Long-term insomnia usually has a cause and there is treatment with documented efficacy — for chronic insomnia the best-documented approach is cognitive behavioural therapy, not a substance. Injecting a peptide of unclear effect mainly means delay."
+          "cs": "Dlouhodobá nespavost má obvykle příčinu a existuje pro ni léčba s doloženou účinností: u chronické nespavosti je nejlépe doloženým postupem kognitivně behaviorální terapie, ne látka. Podávání peptidu s nejasným účinkem znamená hlavně odklad.",
+          "en": "Long-term insomnia usually has a cause and there is treatment with documented efficacy: for chronic insomnia the best-documented approach is cognitive behavioural therapy, not a substance. Injecting a peptide of unclear effect mainly means delay."
         },
         "severity": "caution"
       }
@@ -410,16 +410,16 @@
     ],
     "monitoringSuggested": [
       {
-        "cs": "Záznam o spánku vedený i ve dnech bez podání — jinak se účinek od přirozeného kolísání nerozliší",
-        "en": "A sleep log kept on nights without dosing too — otherwise the effect cannot be told from natural fluctuation"
+        "cs": "Záznam o spánku vedený i ve dnech bez podání: jinak se účinek od přirozeného kolísání nerozliší",
+        "en": "A sleep log kept on nights without dosing too: otherwise the effect cannot be told from natural fluctuation"
       },
       {
         "cs": "Denní bdělost a soustředění, ne jen pocit ze spánku",
         "en": "Daytime alertness and concentration, not just how sleep felt"
       },
       {
-        "cs": "Příznaky svědčící pro spánkovou apnoi — chrápání s přestávkami, ranní bolest hlavy",
-        "en": "Signs suggesting sleep apnoea — snoring with pauses, morning headache"
+        "cs": "Příznaky svědčící pro spánkovou apnoi: chrápání s přestávkami, ranní bolest hlavy",
+        "en": "Signs suggesting sleep apnoea: snoring with pauses, morning headache"
       }
     ]
   },
@@ -431,7 +431,7 @@
       "en": "Not a registered medicine anywhere in the world, and no clinical programme is under way with it. It is sold labelled \"for research use only\"."
     },
     "wadaProhibited": true,
-    "wadaCategory": "S0 — neschválené látky",
+    "wadaCategory": "S0: neschválené látky",
     "controlledSubstanceConcern": false,
     "czEuStatus": {
       "cs": "V České republice ani v Evropské unii není registrovaný a nesmí se prodávat k humánnímu použití.\n\nPro srovnání stojí za zmínku, že u nespavosti existují registrované léky i nelékové postupy s doloženou účinností. DSIP mezi ně nepatří a nikdy nepatřil.",

@@ -9,8 +9,8 @@
   "isPeptide": true,
   "chemicalClass": "synthetic_peptide_analog",
   "classNote": {
-    "cs": "Syntetický analog GHRH o 29 aminokyselinách se čtyřmi záměnami proti přirozené molekule a s navázanou spojkou, která ho v krvi trvale připojí k albuminu. Právě ta spojka, zkratkou DAC — z něj dělá jinou látku než CJC-1295 bez DAC, se kterým se běžně zaměňuje. Kvůli nepřirozeným aminokyselinám a chemické spojce se zde neuvádí jednopísmenná sekvence.",
-    "en": "A synthetic 29-amino-acid GHRH analog with four substitutions against the natural molecule and an attached linker that permanently binds it to albumin in the blood. That linker, abbreviated DAC — is what makes it a different substance from CJC-1295 without DAC, with which it is routinely confused. Because of the non-natural amino acids and the chemical linker, no single-letter sequence is given here."
+    "cs": "Syntetický analog GHRH o 29 aminokyselinách se čtyřmi záměnami proti přirozené molekule a s navázanou spojkou, která ho v krvi trvale připojí k albuminu. Právě ta spojka, zkratkou DAC, z něj dělá jinou látku než CJC-1295 bez DAC, se kterým se běžně zaměňuje. Kvůli nepřirozeným aminokyselinám a chemické spojce se zde neuvádí jednopísmenná sekvence.",
+    "en": "A synthetic 29-amino-acid GHRH analog with four substitutions against the natural molecule and an attached linker that permanently binds it to albumin in the blood. That linker, abbreviated DAC, is what makes it a different substance from CJC-1295 without DAC, with which it is routinely confused. Because of the non-natural amino acids and the chemical linker, no single-letter sequence is given here."
   },
   "aminoAcidCount": 29,
   "molecularWeight": 3647,
@@ -22,15 +22,15 @@
     "discoveredYear": 2005,
     "discoveredBy": "ConjuChem",
     "originalPurpose": {
-      "cs": "Vyvinut jako lék pro pacienty s nedostatkem růstového hormonu. Cílem bylo nahradit každodenní injekce růstového hormonu jedním podáním týdně — pohodlnějším a levnějším řešením téhož problému.",
-      "en": "Developed as a drug for patients with growth hormone deficiency. The aim was to replace daily growth hormone injections with a single weekly dose — a more convenient and cheaper solution to the same problem."
+      "cs": "Vyvinut jako lék pro pacienty s nedostatkem růstového hormonu. Cílem bylo nahradit každodenní injekce růstového hormonu jedním podáním týdně, pohodlnějším a levnějším řešením téhož problému.",
+      "en": "Developed as a drug for patients with growth hormone deficiency. The aim was to replace daily growth hormone injections with a single weekly dose, a more convenient and cheaper solution to the same problem."
     },
     "milestones": [
       {
         "year": 2006,
         "event": {
-          "cs": "Publikována studie u zdravých dobrovolníků. Jediná injekce zvýšila hladinu růstového hormonu několikanásobně a IGF-1 zůstal zvýšený déle než týden. To byl technický úspěch — poprvé se podařilo prodloužit působení GHRH z minut na dny.",
-          "en": "A study in healthy volunteers was published. A single injection raised growth hormone several-fold and IGF-1 stayed elevated for over a week. That was a technical success — for the first time GHRH action was extended from minutes to days."
+          "cs": "Publikována studie u zdravých dobrovolníků. Jediná injekce zvýšila hladinu růstového hormonu několikanásobně a IGF-1 zůstal zvýšený déle než týden. To byl technický úspěch: poprvé se podařilo prodloužit působení GHRH z minut na dny.",
+          "en": "A study in healthy volunteers was published. A single injection raised growth hormone several-fold and IGF-1 stayed elevated for over a week. That was a technical success: for the first time GHRH action was extended from minutes to days."
         }
       },
       {
@@ -49,8 +49,8 @@
       }
     ],
     "currentDevelopmentStatus": {
-      "cs": "Vývoj léku je zastaven už přes patnáct let a nikdo v něm nepokračuje. Látka nemá schválení nikde a nikdo ji nezkoumá.\n\nZ hlediska původního cíle je poučné, jak to dopadlo: dlouhodobě působící růstové hormony k podávání jednou týdně se nakonec skutečně dostaly na trh, ale úplně jinou cestou — jako upravené molekuly samotného růstového hormonu, ne jako látky spouštějící jeho výdej.",
-      "en": "Drug development has been halted for over fifteen years and nobody is continuing it. The substance has no approval anywhere and nobody is studying it.\n\nAgainst the original goal, the outcome is instructive: long-acting once-weekly growth hormones did eventually reach the market, but by an entirely different route — as modified molecules of growth hormone itself, not as substances that trigger its release."
+      "cs": "Vývoj léku je zastaven už přes patnáct let a nikdo v něm nepokračuje. Látka nemá schválení nikde a nikdo ji nezkoumá.\n\nZ hlediska původního cíle je poučné, jak to dopadlo: dlouhodobě působící růstové hormony k podávání jednou týdně se nakonec skutečně dostaly na trh, ale úplně jinou cestou, jako upravené molekuly samotného růstového hormonu, ne jako látky spouštějící jeho výdej.",
+      "en": "Drug development has been halted for over fifteen years and nobody is continuing it. The substance has no approval anywhere and nobody is studying it.\n\nAgainst the original goal, the outcome is instructive: long-acting once-weekly growth hormones did eventually reach the market, but by an entirely different route, as modified molecules of growth hormone itself, not as substances that trigger its release."
     }
   },
   "pharmacokinetics": {
@@ -79,8 +79,8 @@
   "evidence": {
     "grade": "B",
     "summary": {
-      "cs": "Humánní studie existují, jsou to řádné placebem kontrolované studie fáze 1, a měřily přesně to, co měly: kolik hormonu se vyplaví a jak dlouho vydrží zvýšený IGF-1. Odpověď je jednoznačná, látka funguje tak, jak se od ní čekalo.\n\nTím ale seznam toho, co víme, končí. Studie sledovaly desítky zdravých lidí po dobu týdnů. Nikdo neměřil, co se stane po měsících. Nikdo neporovnal, jestli trvale zvýšené IGF-1 z bio-bazénu přinese cokoli užitečného oproti přirozenému rytmu. A především, nikdo neudělal studii u pacientů, pro které byla látka určena, protože vývoj skončil dřív.\n\nZbytek toho, co se o látce tvrdí, svaly, tuk, spánek, regenerace — nemá u této konkrétní molekuly žádnou humánní studii. Přenáší se z literatury o růstovém hormonu podávaném ve vysokých dávkách, což je jiná situace.",
-      "en": "Human trials exist, they are proper placebo-controlled phase 1 studies, and they measured exactly what they should: how much hormone is released and how long IGF-1 stays elevated. The answer is unambiguous, the substance works as expected.\n\nBut the list of what we know ends there. The trials followed dozens of healthy people for weeks. Nobody measured what happens after months. Nobody compared whether permanently elevated IGF-1 from a bleed effect brings anything useful over the natural rhythm. And above all: nobody ran a study in the patients the substance was intended for, because development ended first.\n\nThe rest of what is claimed — muscle, fat, sleep, recovery, has no human study for this specific molecule. It is carried over from the literature on high-dose growth hormone, which is a different situation."
+      "cs": "Humánní studie existují, jsou to řádné placebem kontrolované studie fáze 1, a měřily přesně to, co měly: kolik hormonu se vyplaví a jak dlouho vydrží zvýšený IGF-1. Odpověď je jednoznačná, látka funguje tak, jak se od ní čekalo.\n\nTím ale seznam toho, co víme, končí. Studie sledovaly desítky zdravých lidí po dobu týdnů. Nikdo neměřil, co se stane po měsících. Nikdo neporovnal, jestli trvale zvýšené IGF-1 z bio-bazénu přinese cokoli užitečného oproti přirozenému rytmu. A především, nikdo neudělal studii u pacientů, pro které byla látka určena, protože vývoj skončil dřív.\n\nZbytek toho, co se o látce tvrdí (svaly, tuk, spánek, regenerace), nemá u této konkrétní molekuly žádnou humánní studii. Přenáší se z literatury o růstovém hormonu podávaném ve vysokých dávkách, což je jiná situace.",
+      "en": "Human trials exist, they are proper placebo-controlled phase 1 studies, and they measured exactly what they should: how much hormone is released and how long IGF-1 stays elevated. The answer is unambiguous, the substance works as expected.\n\nBut the list of what we know ends there. The trials followed dozens of healthy people for weeks. Nobody measured what happens after months. Nobody compared whether permanently elevated IGF-1 from a bleed effect brings anything useful over the natural rhythm. And above all: nobody ran a study in the patients the substance was intended for, because development ended first.\n\nThe rest of what is claimed (muscle, fat, sleep, recovery) has no human study for this specific molecule. It is carried over from the literature on high-dose growth hormone, which is a different situation."
     },
     "humanTrialCount": 3,
     "largestHumanTrialN": 62,
@@ -109,8 +109,8 @@
       },
       {
         "claim": {
-          "cs": "Přirozený nárazový rytmus výdeje růstového hormonu zůstal při podávání zachován jen zčásti — hladina mezi nárazy nespadla tak nízko jako obvykle.",
-          "en": "The natural pulsatile rhythm of growth hormone release was only partly preserved during administration — the level between bursts did not fall as low as usual."
+          "cs": "Přirozený nárazový rytmus výdeje růstového hormonu zůstal při podávání zachován jen zčásti. Hladina mezi nárazy nespadla tak nízko jako obvykle.",
+          "en": "The natural pulsatile rhythm of growth hormone release was only partly preserved during administration. The level between bursts did not fall as low as usual."
         },
         "species": "human",
         "studyType": "rct",
@@ -128,8 +128,8 @@
         "en": "Human data exist, but only from short-term phase 1 studies in dozens of people. For administration longer than a few weeks there are no safety data at all."
       },
       {
-        "cs": "Firemní vývoj byl zastaven a důvod nebyl nikdy zveřejněn. Nelze proto vyloučit, že se v neuveřejněných datech objevilo něco, co program ukončilo — stejně jako nelze tvrdit, že se objevilo.",
-        "en": "Corporate development was halted and the reason was never disclosed. It therefore cannot be ruled out that something in unpublished data ended the programme — just as it cannot be claimed that it did."
+        "cs": "Firemní vývoj byl zastaven a důvod nebyl nikdy zveřejněn. Nelze proto vyloučit, že se v neuveřejněných datech objevilo něco, co program ukončilo, stejně jako nelze tvrdit, že se objevilo.",
+        "en": "Corporate development was halted and the reason was never disclosed. It therefore cannot be ruled out that something in unpublished data ended the programme, just as it cannot be claimed that it did."
       },
       {
         "cs": "Trvale zvýšené IGF-1 bez prodlev je stav, který v přirozené fyziologii nenastává. Dlouhodobé následky takového stavu u zdravého člověka nikdo nesledoval.",
@@ -161,14 +161,14 @@
         "en": "Worsened insulin sensitivity is documented with persistently raised growth hormone. With long-term administration it is the most likely measurable adverse consequence."
       },
       {
-        "cs": "Vazba na albumin trvá dny — případná alergická reakce nebo nesnášenlivost tedy nemá jak rychle odeznít.",
+        "cs": "Vazba na albumin trvá dny, případná alergická reakce nebo nesnášenlivost tedy nemá jak rychle odeznít.",
         "en": "Albumin binding lasts days, so an allergic reaction or intolerance has no way to subside quickly."
       }
     ]
   },
   "mechanism": {
-    "cs": "Základ molekuly je GHRH, hormon, kterým hypotalamus říká podvěsku mozkovému, aby vyplavil růstový hormon. Přirozený GHRH je ale v krvi rozložen během několika minut, takže jako lék je nepoužitelný.\n\nÚpravy směřovaly ke dvěma cílům. Čtyři záměny aminokyselin molekulu chrání před enzymem, který GHRH nejrychleji štěpí. A spojka DAC obsahuje chemickou skupinu, která se v krvi pevně naváže na albumin — nejhojnější bílkovinu krevní plazmy. Molekula tím získá velikost, kvůli které projde přes ledviny jen pomalu, a je chráněná před rozkladem.\n\nVýsledek je látka, která z minut prodlouží působení GHRH na dny. Funguje pořád stejným způsobem jako přirozený hormon, jen nepřestává.\n\nA právě to je jádro sporu. Zpětná vazba přes somatostatin sice pořád funguje, takže hladiny nevystoupají neomezeně. Ale rytmus, ve kterém se hormon vyplavuje, se stírá. Tělo dostane víc hormonu celkem, ale v rozložení, které nikdy nemělo.",
-    "en": "The basis of the molecule is GHRH, the hormone by which the hypothalamus tells the pituitary to release growth hormone. Natural GHRH is broken down in the blood within minutes, making it unusable as a drug.\n\nThe modifications had two goals. Four amino acid substitutions protect the molecule from the enzyme that cleaves GHRH fastest. And the DAC linker carries a chemical group that binds firmly to albumin — the most abundant protein in blood plasma. This gives the molecule a size that passes the kidneys only slowly and shields it from breakdown.\n\nThe result extends GHRH action from minutes to days. It works in exactly the same way as the natural hormone, it just never stops.\n\nAnd that is the heart of the dispute. Feedback through somatostatin still works, so levels do not rise without limit. But the rhythm in which the hormone is released is erased. The body receives more hormone in total, in a distribution it never had."
+    "cs": "Základ molekuly je GHRH, hormon, kterým hypotalamus říká podvěsku mozkovému, aby vyplavil růstový hormon. Přirozený GHRH je ale v krvi rozložen během několika minut, takže jako lék je nepoužitelný.\n\nÚpravy směřovaly ke dvěma cílům. Čtyři záměny aminokyselin molekulu chrání před enzymem, který GHRH nejrychleji štěpí. A spojka DAC obsahuje chemickou skupinu, která se v krvi pevně naváže na albumin, nejhojnější bílkovinu krevní plazmy. Molekula tím získá velikost, kvůli které projde přes ledviny jen pomalu, a je chráněná před rozkladem.\n\nVýsledek je látka, která z minut prodlouží působení GHRH na dny. Funguje pořád stejným způsobem jako přirozený hormon, jen nepřestává.\n\nA právě to je jádro sporu. Zpětná vazba přes somatostatin sice pořád funguje, takže hladiny nevystoupají neomezeně. Ale rytmus, ve kterém se hormon vyplavuje, se stírá. Tělo dostane víc hormonu celkem, ale v rozložení, které nikdy nemělo.",
+    "en": "The basis of the molecule is GHRH, the hormone by which the hypothalamus tells the pituitary to release growth hormone. Natural GHRH is broken down in the blood within minutes, making it unusable as a drug.\n\nThe modifications had two goals. Four amino acid substitutions protect the molecule from the enzyme that cleaves GHRH fastest. And the DAC linker carries a chemical group that binds firmly to albumin, the most abundant protein in blood plasma. This gives the molecule a size that passes the kidneys only slowly and shields it from breakdown.\n\nThe result extends GHRH action from minutes to days. It works in exactly the same way as the natural hormone, it just never stops.\n\nAnd that is the heart of the dispute. Feedback through somatostatin still works, so levels do not rise without limit. But the rhythm in which the hormone is released is erased. The body receives more hormone in total, in a distribution it never had."
   },
   "mechanismSimple": {
     "cs": "Napodobuje hormon, kterým mozek objednává růstový hormon, ale místo pár minut vydrží několik dní. Hladina IGF-1 tak zůstává zvýšená nepřetržitě. To je zároveň jeho hlavní prodejní argument i hlavní odborná výhrada: tělo tenhle signál nikdy trvale nevysílá.",
@@ -220,13 +220,13 @@
     },
     {
       "claim": {
-        "cs": "Trvale zvýšená hladina je lepší než krátké nárazy — hormon působí pořád.",
-        "en": "A permanently raised level is better than short bursts — the hormone works all the time."
+        "cs": "Trvale zvýšená hladina je lepší než krátké nárazy, hormon působí pořád.",
+        "en": "A permanently raised level is better than short bursts, the hormone works all the time."
       },
       "verdict": "unsupported",
       "explanation": {
-        "cs": "Zní to logicky a je to nejspíš obráceně.\n\nNárazovost výdeje růstového hormonu není nedokonalost, kterou by bylo dobré odstranit. Je to způsob, jakým hormon funguje. U několika hormonů je doloženo, že trvalá stimulace vede k otupění odpovědi, zatímco nárazová ji udržuje — nejnázorněji u hormonů řídících pohlavní osu, kde trvalé podávání dokonce osu vypne.\n\nU růstového hormonu se s jistotou ví, že nárazový rytmus existuje a je řízený. Co přesně způsobí jeho setření u zdravého člověka po měsících, změřeno nebylo. Ale předpoklad „víc a pořád je lepší\" nemá oporu.",
-        "en": "It sounds logical and is most likely the other way round.\n\nThe pulsatility of growth hormone release is not an imperfection worth removing. It is how the hormone works. For several hormones it is documented that continuous stimulation blunts the response while pulsatile stimulation preserves it — most strikingly for the hormones governing the reproductive axis, where continuous administration actually shuts the axis down.\n\nFor growth hormone it is known with certainty that the pulsatile rhythm exists and is regulated. What exactly erasing it does to a healthy person after months has not been measured. But the assumption \"more, all the time, is better\" has nothing to support it."
+        "cs": "Zní to logicky a je to nejspíš obráceně.\n\nNárazovost výdeje růstového hormonu není nedokonalost, kterou by bylo dobré odstranit. Je to způsob, jakým hormon funguje. U několika hormonů je doloženo, že trvalá stimulace vede k otupění odpovědi, zatímco nárazová ji udržuje, nejnázorněji u hormonů řídících pohlavní osu, kde trvalé podávání dokonce osu vypne.\n\nU růstového hormonu se s jistotou ví, že nárazový rytmus existuje a je řízený. Co přesně způsobí jeho setření u zdravého člověka po měsících, změřeno nebylo. Ale předpoklad „víc a pořád je lepší\" nemá oporu.",
+        "en": "It sounds logical and is most likely the other way round.\n\nThe pulsatility of growth hormone release is not an imperfection worth removing. It is how the hormone works. For several hormones it is documented that continuous stimulation blunts the response while pulsatile stimulation preserves it, most strikingly for the hormones governing the reproductive axis, where continuous administration actually shuts the axis down.\n\nFor growth hormone it is known with certainty that the pulsatile rhythm exists and is regulated. What exactly erasing it does to a healthy person after months has not been measured. But the assumption \"more, all the time, is better\" has nothing to support it."
       }
     },
     {
@@ -254,12 +254,12 @@
     "maxReported": "2 000 mcg dvakrát týdně; ve studiích fáze 1 se testovaly jednorázové dávky přepočtené na tělesnou hmotnost",
     "frequency": "jednou až dvakrát týdně",
     "timing": {
-      "cs": "Denní doba nemá u této látky význam — poločas je několik dní, takže jeden podnět působí nepřetržitě. To je rozdíl proti látkám s krátkým poločasem, kde na načasování záleží.",
-      "en": "The time of day is irrelevant here — with a half-life of several days a single dose acts continuously. That differs from short half-life substances, where timing matters."
+      "cs": "Denní doba nemá u této látky význam. Poločas je několik dní, takže jeden podnět působí nepřetržitě. To je rozdíl proti látkám s krátkým poločasem, kde na načasování záleží.",
+      "en": "The time of day is irrelevant here: with a half-life of several days a single dose acts continuously. That differs from short half-life substances, where timing matters."
     },
     "notes": {
-      "cs": "Studie fáze 1 pracovaly s dávkami přepočtenými na kilogram tělesné hmotnosti a s jednorázovým podáním pod dohledem. Čísla používaná v komunitní praxi z nich nevycházejí.\n\nU této látky je jedna vlastnost důležitější než konkrétní dávka: účinek se hromadí. Po prvním podání hladina IGF-1 ještě několik dní stoupá a při týdenním podávání se ustaluje až po několika týdnech. Zvyšování dávky dřív, než se hladina ustálí, je nejčastější chyba — člověk reaguje na hodnotu, která ještě není konečná.\n\nZ toho plyne i to, proč je u této látky namístě měřit IGF-1. Je to jediný způsob, jak zjistit, kde člověk je. U krátkých sekretagogů je měření nepřesné kvůli nárazovosti; tady je hladina stabilní, takže měření dává smysl.",
-      "en": "Phase 1 trials used doses scaled to body weight and single administration under supervision. The figures used in community practice do not derive from them.\n\nOne property matters more here than any specific dose: the effect accumulates. After the first dose IGF-1 keeps rising for several days, and with weekly dosing it only settles after several weeks. Raising the dose before the level settles is the most common mistake — reacting to a value that is not yet final.\n\nThis is also why measuring IGF-1 makes sense with this substance. With short-acting secretagogues a measurement is unreliable because of pulsatility; here the level is stable, so it is informative."
+      "cs": "Studie fáze 1 pracovaly s dávkami přepočtenými na kilogram tělesné hmotnosti a s jednorázovým podáním pod dohledem. Čísla používaná v komunitní praxi z nich nevycházejí.\n\nU této látky je jedna vlastnost důležitější než konkrétní dávka: účinek se hromadí. Po prvním podání hladina IGF-1 ještě několik dní stoupá a při týdenním podávání se ustaluje až po několika týdnech. Zvyšování dávky dřív, než se hladina ustálí, je nejčastější chyba: člověk reaguje na hodnotu, která ještě není konečná.\n\nZ toho plyne i to, proč je u této látky namístě měřit IGF-1. Je to jediný způsob, jak zjistit, kde člověk je. U krátkých sekretagogů je měření nepřesné kvůli nárazovosti; tady je hladina stabilní, takže měření dává smysl.",
+      "en": "Phase 1 trials used doses scaled to body weight and single administration under supervision. The figures used in community practice do not derive from them.\n\nOne property matters more here than any specific dose: the effect accumulates. After the first dose IGF-1 keeps rising for several days, and with weekly dosing it only settles after several weeks. Raising the dose before the level settles is the most common mistake, reacting to a value that is not yet final.\n\nThis is also why measuring IGF-1 makes sense with this substance. With short-acting secretagogues a measurement is unreliable because of pulsatility; here the level is stable, so it is informative."
     }
   },
   "cycling": {
@@ -333,15 +333,15 @@
     "frequencyDataSource": "anecdotal",
     "onsetTiming": {
       "cs": "Návaly se objevují krátce po podání. Zadržování vody a otoky přicházejí až po několika týdnech, kdy se hladina ustálí, což je dřív než u krátkých peptidů právě proto, že se účinek hromadí.",
-      "en": "Flushing appears shortly after administration. Water retention and swelling arrive only after several weeks, as the level settles — sooner than with short peptides precisely because the effect accumulates."
+      "en": "Flushing appears shortly after administration. Water retention and swelling arrive only after several weeks, as the level settles, sooner than with short peptides precisely because the effect accumulates."
     },
     "reversibility": {
-      "cs": "Popsané účinky po vysazení odezní, ale pomalu — látka je v těle vázaná na albumin ještě týdny.",
-      "en": "The described effects resolve after stopping, but slowly — the substance stays bound to albumin in the body for weeks."
+      "cs": "Popsané účinky po vysazení odezní, ale pomalu, protože látka je v těle vázaná na albumin ještě týdny.",
+      "en": "The described effects resolve after stopping, but slowly, because the substance stays bound to albumin in the body for weeks."
     },
     "note": {
-      "cs": "Frekvence pocházejí z anekdotických zpráv, ne z měřených dat. V publikovaných studiích fáze 1 byla snášenlivost dobrá, ale šlo o desítky lidí sledovaných po dobu týdnů.\n\nU této látky je nutné vzít v úvahu ještě jednu věc: firemní bezpečnostní data z ukončeného programu nebyla zveřejněna. Chybí tedy i to, co by u jiných látek existovalo — souhrn z klinického hodnocení, které se doopravdy odehrálo.\n\nDlouhý poločas znamená, že jakýkoli nežádoucí účinek trvá dny až týdny. Není možné podání „vzít zpět\".",
-      "en": "The frequencies come from anecdotal reports, not measured data. In published phase 1 trials tolerability was good, but these were dozens of people followed for weeks.\n\nOne further thing must be taken into account here: the company's safety data from the terminated programme were never published. So even what would exist for other substances is missing — a summary from a clinical evaluation that actually took place.\n\nThe long half-life means any adverse effect lasts days to weeks. A dose cannot be taken back."
+      "cs": "Frekvence pocházejí z anekdotických zpráv, ne z měřených dat. V publikovaných studiích fáze 1 byla snášenlivost dobrá, ale šlo o desítky lidí sledovaných po dobu týdnů.\n\nU této látky je nutné vzít v úvahu ještě jednu věc: firemní bezpečnostní data z ukončeného programu nebyla zveřejněna. Chybí tedy i to, co by u jiných látek existovalo, souhrn z klinického hodnocení, které se doopravdy odehrálo.\n\nDlouhý poločas znamená, že jakýkoli nežádoucí účinek trvá dny až týdny. Není možné podání „vzít zpět\".",
+      "en": "The frequencies come from anecdotal reports, not measured data. In published phase 1 trials tolerability was good, but these were dozens of people followed for weeks.\n\nOne further thing must be taken into account here: the company's safety data from the terminated programme were never published. So even what would exist for other substances is missing, a summary from a clinical evaluation that actually took place.\n\nThe long half-life means any adverse effect lasts days to weeks. A dose cannot be taken back."
     }
   },
   "contraindications": {
@@ -476,8 +476,8 @@
     ],
     "monitoringSuggested": [
       {
-        "cs": "IGF-1 před zahájením a poté v odstupu několika týdnů — u této látky je hladina stabilní, takže měření má vypovídací hodnotu",
-        "en": "IGF-1 before starting and then after several weeks — with this substance the level is stable, so the measurement is informative"
+        "cs": "IGF-1 před zahájením a poté v odstupu několika týdnů: u této látky je hladina stabilní, takže měření má vypovídací hodnotu",
+        "en": "IGF-1 before starting and then after several weeks: with this substance the level is stable, so the measurement is informative"
       },
       {
         "cs": "Hladina cukru nalačno a glykovaný hemoglobin",
@@ -522,7 +522,7 @@
       "relationship": "redundant",
       "rationale": {
         "cs": "Obě látky jsou analogy GHRH a sedají na tentýž receptor. Nejde o dvě páky, ale o dvě ruce na jedné.\n\nKombinace tedy nepřidává nový mechanismus. Přidává jen množství a s ním rizika: vyšší IGF-1, výraznější otoky a horší citlivost na inzulin. Tesamorelin má navíc krátký poločas, takže do trvale zvýšeného pozadí přidá jen krátký vrchol, což je změna, kterou by nikdo nepoznal.",
-        "en": "Both substances are GHRH analogs binding the same receptor. These are not two levers, but two hands on one.\n\nThe combination therefore adds no new mechanism. It adds only quantity, and with it risk: higher IGF-1, more swelling and worse insulin sensitivity. Tesamorelin also has a short half-life, so it adds only a brief peak on top of a permanently raised background — a change nobody would notice."
+        "en": "Both substances are GHRH analogs binding the same receptor. These are not two levers, but two hands on one.\n\nThe combination therefore adds no new mechanism. It adds only quantity, and with it risk: higher IGF-1, more swelling and worse insulin sensitivity. Tesamorelin also has a short half-life, so it adds only a brief peak on top of a permanently raised background, a change nobody would notice."
       },
       "humanDataExists": false,
       "addedRisks": [
@@ -544,8 +544,8 @@
       "partnerId": "mk-677",
       "relationship": "avoid",
       "rationale": {
-        "cs": "Obě látky působí nepřetržitě — CJC-1295 s DAC díky vazbě na albumin, MK-677 díky dennímu podávání a dlouhému účinku. Kombinací vznikne stav, kdy jsou obě dráhy vedoucí k výdeji růstového hormonu stimulované bez přestávky.\n\nTo je z hlediska fyziologie nejvzdálenější možný stav od toho, jak osa funguje přirozeně. Zároveň se sčítají právě ty nežádoucí účinky, které jsou u trvale zvýšeného růstového hormonu nejpravděpodobnější: zadržování vody, otoky, útlak nervů v zápěstí a zhoršení citlivosti na inzulin. U MK-677 je zhoršení glukózové tolerance doloženo měřením, ne odhadem.\n\nProti běžnému tvrzení, že jde o „nejsilnější stack\", stojí prostá okolnost: síla se tu měří výškou IGF-1, což je náhradní ukazatel, ne výsledek.",
-        "en": "Both substances act continuously — CJC-1295 with DAC through albumin binding, MK-677 through daily dosing and a long action. Combining them creates a state in which both pathways leading to growth hormone release are stimulated without pause.\n\nPhysiologically that is the farthest possible state from how the axis naturally works. At the same time, exactly those adverse effects most likely with persistently raised growth hormone add up: water retention, swelling, nerve compression at the wrist and worsened insulin sensitivity. With MK-677 the worsening of glucose tolerance is documented by measurement, not estimated.\n\nAgainst the common claim that this is the \"strongest stack\" stands a simple fact: strength here is measured by how high IGF-1 goes, which is a surrogate marker, not an outcome."
+        "cs": "Obě látky působí nepřetržitě: CJC-1295 s DAC díky vazbě na albumin, MK-677 díky dennímu podávání a dlouhému účinku. Kombinací vznikne stav, kdy jsou obě dráhy vedoucí k výdeji růstového hormonu stimulované bez přestávky.\n\nTo je z hlediska fyziologie nejvzdálenější možný stav od toho, jak osa funguje přirozeně. Zároveň se sčítají právě ty nežádoucí účinky, které jsou u trvale zvýšeného růstového hormonu nejpravděpodobnější: zadržování vody, otoky, útlak nervů v zápěstí a zhoršení citlivosti na inzulin. U MK-677 je zhoršení glukózové tolerance doloženo měřením, ne odhadem.\n\nProti běžnému tvrzení, že jde o „nejsilnější stack\", stojí prostá okolnost: síla se tu měří výškou IGF-1, což je náhradní ukazatel, ne výsledek.",
+        "en": "Both substances act continuously: CJC-1295 with DAC through albumin binding, MK-677 through daily dosing and a long action. Combining them creates a state in which both pathways leading to growth hormone release are stimulated without pause.\n\nPhysiologically that is the farthest possible state from how the axis naturally works. At the same time, exactly those adverse effects most likely with persistently raised growth hormone add up: water retention, swelling, nerve compression at the wrist and worsened insulin sensitivity. With MK-677 the worsening of glucose tolerance is documented by measurement, not estimated.\n\nAgainst the common claim that this is the \"strongest stack\" stands a simple fact: strength here is measured by how high IGF-1 goes, which is a surrogate marker, not an outcome."
       },
       "humanDataExists": false,
       "addedRisks": [
@@ -575,7 +575,7 @@
       "en": "Not a registered medicine anywhere in the world. Corporate development ended around 2008 and nobody continued it. It is sold labelled \"for research use only\"."
     },
     "wadaProhibited": true,
-    "wadaCategory": "S2 — peptidové hormony, růstové faktory a příbuzné látky (uvolňující faktory růstového hormonu)",
+    "wadaCategory": "S2: peptidové hormony, růstové faktory a příbuzné látky (uvolňující faktory růstového hormonu)",
     "controlledSubstanceConcern": false,
     "czEuStatus": {
       "cs": "V České republice ani v Evropské unii není registrovaný přípravek s touto látkou a legálně ji nelze prodávat k humánnímu použití.\n\nPro sportovce pod dopingovou kontrolou platí zákaz stále, tedy i mimo soutěž. Vzhledem k poločasu v řádu dní zůstává látka detekovatelná podstatně déle než krátké peptidy.",

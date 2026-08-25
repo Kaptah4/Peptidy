@@ -454,7 +454,7 @@
       "en": "It is not a registered medicine anywhere in the world, nor is it a permitted supplement ingredient. It is nonetheless sold in capsules, a form that suggests a supplement.\n\nThat matters in this entry. With peptides sold as research chemicals it is at least apparent that the substance is unregistered. A capsule that looks like a supplement gives no such signal."
     },
     "wadaProhibited": true,
-    "wadaCategory": "S0 — neschválené látky",
+    "wadaCategory": "S0: neschválené látky",
     "controlledSubstanceConcern": false,
     "czEuStatus": {
       "cs": "V České republice ani v Evropské unii není registrovaná jako léčivo ani povolená jako složka doplňků stravy.\n\nEvropská pravidla pro doplňky stravy vyžadují, aby nová složka prošla posouzením bezpečnosti dřív, než se smí prodávat. 5-amino-1MQ tímhle posouzením neprošlo, takže jeho prodej jako doplňku není v souladu s předpisy, přestože se tak běžně nabízí.",

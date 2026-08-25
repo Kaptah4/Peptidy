@@ -459,7 +459,7 @@
       "en": "Not a registered medicine anywhere in the world, and no clinical development is under way with it. It is sold as a laboratory reagent or labelled \"for research use only\".\n\nThe senolytics field is being studied in humans, but with other substances. FOXO4-DRI is not among them."
     },
     "wadaProhibited": true,
-    "wadaCategory": "S0 — neschválené látky",
+    "wadaCategory": "S0: neschválené látky",
     "controlledSubstanceConcern": false,
     "czEuStatus": {
       "cs": "V České republice ani v Evropské unii není registrovaný a k humánnímu použití se prodávat nesmí.",

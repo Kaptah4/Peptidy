@@ -203,7 +203,7 @@
     ]
   },
   "mechanism": {
-    "cs": "Vnitřní membrána mitochondrie je poskládaná do záhybů a na těch záhybech sedí dýchací řetězec, soustava, která z živin a kyslíku vyrábí energii. Aby fungoval účinně, musí být jeho části poskládané ve správném pořadí a vzdálenosti.\n\nTo uspořádání drží pohromadě tuk jménem kardiolipin. Když se kardiolipin poškodí — stárnutím, nemocí, nedostatkem kyslíku —, membrána se rozvolní, dýchací řetězec ztrácí účinnost a začne unikat víc volných radikálů. Ty poškozují další kardiolipin a vzniká bludný kruh.\n\nSS-31 se váže právě na kardiolipin a uspořádání membrány stabilizuje. Nedodává energii ani nepřidává mitochondrie, pomáhá těm stávajícím pracovat tak, jak mají.\n\nJe to jeden z nejlépe popsaných mechanismů v celém tomhle katalogu: ví se, na co se peptid váže, kde se hromadí a co to v laboratoři udělá.\n\nA právě proto je poučné, jak dopadly klinické studie. Mezi „stabilizuje membránu a zlepší účinnost dýchacího řetězce\" a „pacient ujde delší vzdálenost\" leží mezera, kterou se opakovaně nepodařilo překlenout.",
+    "cs": "Vnitřní membrána mitochondrie je poskládaná do záhybů a na těch záhybech sedí dýchací řetězec, soustava, která z živin a kyslíku vyrábí energii. Aby fungoval účinně, musí být jeho části poskládané ve správném pořadí a vzdálenosti.\n\nTo uspořádání drží pohromadě tuk jménem kardiolipin. Když se kardiolipin poškodí (stárnutím, nemocí, nedostatkem kyslíku), membrána se rozvolní, dýchací řetězec ztrácí účinnost a začne unikat víc volných radikálů. Ty poškozují další kardiolipin a vzniká bludný kruh.\n\nSS-31 se váže právě na kardiolipin a uspořádání membrány stabilizuje. Nedodává energii ani nepřidává mitochondrie, pomáhá těm stávajícím pracovat tak, jak mají.\n\nJe to jeden z nejlépe popsaných mechanismů v celém tomhle katalogu: ví se, na co se peptid váže, kde se hromadí a co to v laboratoři udělá.\n\nA právě proto je poučné, jak dopadly klinické studie. Mezi „stabilizuje membránu a zlepší účinnost dýchacího řetězce\" a „pacient ujde delší vzdálenost\" leží mezera, kterou se opakovaně nepodařilo překlenout.",
     "en": "The inner mitochondrial membrane is folded, and on those folds sits the respiratory chain, the system that makes energy from nutrients and oxygen. For it to work efficiently, its parts must be arranged in the right order and at the right spacing.\n\nThat arrangement is held together by a lipid called cardiolipin. When cardiolipin is damaged, by ageing, disease, oxygen shortage, the membrane loosens, the respiratory chain loses efficiency and more free radicals leak out. Those damage further cardiolipin, and a vicious circle begins.\n\nSS-31 binds precisely to cardiolipin and stabilises the membrane's arrangement. It supplies no energy and adds no mitochondria — it helps the existing ones work as they should.\n\nIt is one of the best-described mechanisms in this entire catalogue: it is known what the peptide binds, where it accumulates and what that does in the laboratory.\n\nWhich is exactly why the outcome of the clinical trials is instructive. Between \"it stabilises the membrane and improves respiratory chain efficiency\" and \"the patient walks further\" lies a gap that repeatedly could not be bridged."
   },
   "mechanismSimple": {
@@ -337,8 +337,8 @@
   "sideEffects": {
     "veryCommon": [
       {
-        "cs": "Reakce v místě vpichu — zarudnutí, svědění, zatvrdnutí",
-        "en": "Injection site reactions — redness, itching, induration"
+        "cs": "Reakce v místě vpichu: zarudnutí, svědění, zatvrdnutí",
+        "en": "Injection site reactions: redness, itching, induration"
       }
     ],
     "common": [
@@ -480,8 +480,8 @@
     ],
     "monitoringSuggested": [
       {
-        "cs": "Místa vpichu a jejich střídání — u denního podávání nejčastější praktický problém",
-        "en": "Injection sites and their rotation — the most common practical problem with daily dosing"
+        "cs": "Místa vpichu a jejich střídání: u denního podávání nejčastější praktický problém",
+        "en": "Injection sites and their rotation: the most common practical problem with daily dosing"
       },
       {
         "cs": "Objektivní ukazatele výkonnosti místo pocitu",
@@ -525,7 +525,7 @@
       "en": "An investigational substance that went through a large clinical programme but did not gain broad approval. Regulatory proceedings continued only for a very rare inherited disease.\n\nSale for human use is illegal; offerings are labelled as research chemicals."
     },
     "wadaProhibited": true,
-    "wadaCategory": "S0 — neschválené látky",
+    "wadaCategory": "S0: neschválené látky",
     "controlledSubstanceConcern": false,
     "czEuStatus": {
       "cs": "V České republice ani v Evropské unii není registrovaný a nesmí se prodávat k humánnímu použití.\n\nPro sportovce platí, že kategorie zakázaných látek zahrnuje i jakoukoli farmakologicky účinnou látku bez schválení kteroukoli lékovou agenturou — SS-31 do ní spadá.",

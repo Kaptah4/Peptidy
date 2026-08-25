@@ -183,7 +183,7 @@
     ]
   },
   "mechanism": {
-    "cs": "MOTS-c vzniká v mitochondriích a chová se jako zpráva o jejich stavu. Když buňka strádá — při hladovění, zátěži nebo nedostatku energie —, peptid se přesouvá do buněčného jádra a mění tam aktivitu genů zapojených do zvládání zátěže.\n\nHlavní popisované působení vede přes AMPK, což je hlavní energetický spínač buňky. AMPK se zapíná, když je energie málo, a přepíná buňku z režimu stavění do režimu spalování a úklidu. Je to táž dráha, kterou aktivuje hladovění, cvičení a mimo jiné i metformin.\n\nDruhá popsaná cesta je zásah do folátového cyklu a do výroby stavebních kamenů DNA. Tady je vhodné zpozornět: totéž místo je terčem některých protinádorových léků. U MOTS-c jde o mnohem jemnější zásah, ale mechanismus je příbuzný.\n\nZ toho plyne, proč se u této látky mluví o napodobení cvičení. Cvičení aktivuje AMPK a hladinu MOTS-c zvyšuje. Otázka, kterou tahle úvaha přeskakuje, zní, jestli je zvýšený MOTS-c příčinou přínosu cvičení, nebo jen jedním z mnoha jeho průvodních jevů. Zatím se neví.",
+    "cs": "MOTS-c vzniká v mitochondriích a chová se jako zpráva o jejich stavu. Když buňka strádá (při hladovění, zátěži nebo nedostatku energie), peptid se přesouvá do buněčného jádra a mění tam aktivitu genů zapojených do zvládání zátěže.\n\nHlavní popisované působení vede přes AMPK, což je hlavní energetický spínač buňky. AMPK se zapíná, když je energie málo, a přepíná buňku z režimu stavění do režimu spalování a úklidu. Je to táž dráha, kterou aktivuje hladovění, cvičení a mimo jiné i metformin.\n\nDruhá popsaná cesta je zásah do folátového cyklu a do výroby stavebních kamenů DNA. Tady je vhodné zpozornět: totéž místo je terčem některých protinádorových léků. U MOTS-c jde o mnohem jemnější zásah, ale mechanismus je příbuzný.\n\nZ toho plyne, proč se u této látky mluví o napodobení cvičení. Cvičení aktivuje AMPK a hladinu MOTS-c zvyšuje. Otázka, kterou tahle úvaha přeskakuje, zní, jestli je zvýšený MOTS-c příčinou přínosu cvičení, nebo jen jedním z mnoha jeho průvodních jevů. Zatím se neví.",
     "en": "MOTS-c arises in mitochondria and behaves as a report on their state. When a cell is under strain, fasting, exertion or energy shortage — the peptide moves into the cell nucleus and there alters the activity of genes involved in coping with stress.\n\nThe main described action runs through AMPK, the cell's principal energy switch. AMPK turns on when energy is scarce and shifts the cell from building mode to burning and housekeeping mode. It is the same pathway activated by fasting, by exercise and, among other things, by metformin.\n\nThe second described route is interference with the folate cycle and the production of DNA building blocks. Here it is worth paying attention: the same site is targeted by certain anticancer drugs. With MOTS-c the intervention is far gentler, but the mechanism is related.\n\nHence the talk of mimicking exercise. Exercise activates AMPK and raises MOTS-c levels. The question this reasoning skips is whether raised MOTS-c is the cause of exercise's benefit or merely one of its many accompaniments. That is not yet known."
   },
   "mechanismSimple": {
@@ -425,16 +425,16 @@
     ],
     "stopSignals": [
       {
-        "cs": "Příznaky nízké hladiny cukru — třes, pocení, zmatenost",
-        "en": "Signs of low blood sugar — trembling, sweating, confusion"
+        "cs": "Příznaky nízké hladiny cukru: třes, pocení, zmatenost",
+        "en": "Signs of low blood sugar: trembling, sweating, confusion"
       },
       {
         "cs": "Neobvyklá únava, dušnost nebo bledost",
         "en": "Unusual fatigue, breathlessness or pallor"
       },
       {
-        "cs": "Vředy v ústech nebo opakované infekce — možný zásah do dělení rychle se obnovujících buněk",
-        "en": "Mouth ulcers or recurrent infections — possible interference with the division of rapidly renewing cells"
+        "cs": "Vředy v ústech nebo opakované infekce: možný zásah do dělení rychle se obnovujících buněk",
+        "en": "Mouth ulcers or recurrent infections: possible interference with the division of rapidly renewing cells"
       },
       {
         "cs": "Zhoršující se zánět v místě vpichu",
@@ -451,8 +451,8 @@
         "en": "Blood count with longer use, given the interference with the folate cycle"
       },
       {
-        "cs": "Objektivní ukazatele výkonnosti místo pocitu — u této látky není žádný jiný způsob, jak poznat, jestli něco dělá",
-        "en": "Objective performance measures rather than feel — with this substance there is no other way to tell whether it does anything"
+        "cs": "Objektivní ukazatele výkonnosti místo pocitu: u této látky není žádný jiný způsob, jak poznat, jestli něco dělá",
+        "en": "Objective performance measures rather than feel: with this substance there is no other way to tell whether it does anything"
       }
     ]
   },
@@ -484,7 +484,7 @@
       "en": "Not a registered medicine anywhere in the world, and no clinical programme is under way with it. It is sold labelled \"for research use only\"."
     },
     "wadaProhibited": true,
-    "wadaCategory": "S0 — neschválené látky (jakákoli farmakologicky účinná látka bez schválení kteroukoli lékovou agenturou je pro sportovce zakázaná)",
+    "wadaCategory": "S0: neschválené látky (jakákoli farmakologicky účinná látka bez schválení kteroukoli lékovou agenturou je pro sportovce zakázaná)",
     "controlledSubstanceConcern": false,
     "czEuStatus": {
       "cs": "V České republice ani v Evropské unii není registrovaný a nesmí se prodávat k humánnímu použití.\n\nPro sportovce pod dopingovou kontrolou je podstatné, že kategorie zakázaných látek nezahrnuje jen jmenovitě uvedené položky. Vztahuje se i na jakoukoli farmakologicky účinnou látku, která nemá schválení žádné lékové agentury a MOTS-c do téhle skupiny spadá.",

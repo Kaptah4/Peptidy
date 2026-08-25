@@ -456,8 +456,8 @@
         "en": "Severe gastroparesis or another gastric emptying disorder"
       },
       {
-        "cs": "Diabetická retinopatie — rychlé zlepšení kompenzace cukrovky ji může přechodně zhoršit",
-        "en": "Diabetic retinopathy — rapid improvement in glycaemic control may temporarily worsen it"
+        "cs": "Diabetická retinopatie: rychlé zlepšení kompenzace cukrovky ji může přechodně zhoršit",
+        "en": "Diabetic retinopathy: rapid improvement in glycaemic control may temporarily worsen it"
       },
       {
         "cs": "Onemocnění žlučníku",
@@ -541,8 +541,8 @@
     ],
     "stopSignals": [
       {
-        "cs": "Vytrvalá silná bolest břicha vyzařující do zad, zvláště se zvracením — podezření na zánět slinivky",
-        "en": "Persistent severe abdominal pain radiating to the back, especially with vomiting — suspected pancreatitis"
+        "cs": "Vytrvalá silná bolest břicha vyzařující do zad, zvláště se zvracením: podezření na zánět slinivky",
+        "en": "Persistent severe abdominal pain radiating to the back, especially with vomiting: suspected pancreatitis"
       },
       {
         "cs": "Zvracení nebo průjem, které nelze zvládnout a hrozí odvodnění",

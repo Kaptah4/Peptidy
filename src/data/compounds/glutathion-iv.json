@@ -159,8 +159,8 @@
     ],
     "knownSeriousEvents": [
       {
-        "cs": "Těžké kožní reakce s odlučováním kůže — stavy ohrožující život",
-        "en": "Severe skin reactions with skin detachment — life-threatening conditions"
+        "cs": "Těžké kožní reakce s odlučováním kůže: stavy ohrožující život",
+        "en": "Severe skin reactions with skin detachment: life-threatening conditions"
       },
       {
         "cs": "Poškození ledvin",
@@ -352,8 +352,8 @@
     ],
     "serious": [
       {
-        "cs": "Těžké kožní reakce s odlučováním kůže — stavy ohrožující život",
-        "en": "Severe skin reactions with skin detachment — life-threatening conditions"
+        "cs": "Těžké kožní reakce s odlučováním kůže: stavy ohrožující život",
+        "en": "Severe skin reactions with skin detachment: life-threatening conditions"
       },
       {
         "cs": "Poškození ledvin",
@@ -480,12 +480,12 @@
     ],
     "stopSignals": [
       {
-        "cs": "Vyrážka, puchýře nebo odlupování kůže — příznaky těžké kožní reakce vyžadující neodkladné ošetření",
-        "en": "Rash, blisters or peeling skin — signs of a severe skin reaction requiring urgent care"
+        "cs": "Vyrážka, puchýře nebo odlupování kůže: příznaky těžké kožní reakce vyžadující neodkladné ošetření",
+        "en": "Rash, blisters or peeling skin: signs of a severe skin reaction requiring urgent care"
       },
       {
-        "cs": "Horečka, třesavka nebo zhoršující se stav po infuzi — možná infekce krevního řečiště",
-        "en": "Fever, chills or deterioration after an infusion — possible bloodstream infection"
+        "cs": "Horečka, třesavka nebo zhoršující se stav po infuzi: možná infekce krevního řečiště",
+        "en": "Fever, chills or deterioration after an infusion: possible bloodstream infection"
       },
       {
         "cs": "Dušnost nebo bolest na hrudi během infuze",
@@ -514,8 +514,8 @@
         "en": "The condition of the skin and veins at puncture sites"
       },
       {
-        "cs": "Ochrana před sluncem, pokud k zesvětlení pleti došlo — méně pigmentu znamená menší přirozenou ochranu",
-        "en": "Sun protection if lightening did occur — less pigment means less natural protection"
+        "cs": "Ochrana před sluncem, pokud k zesvětlení pleti došlo: méně pigmentu znamená menší přirozenou ochranu",
+        "en": "Sun protection if lightening did occur: less pigment means less natural protection"
       }
     ]
   },

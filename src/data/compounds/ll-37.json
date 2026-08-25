@@ -508,7 +508,7 @@
       "en": "Not a registered medicine anywhere in the world. Topical wound application was tested clinically but did not lead to registration. It is sold labelled \"for research use only\"."
     },
     "wadaProhibited": true,
-    "wadaCategory": "S0 — neschválené látky",
+    "wadaCategory": "S0: neschválené látky",
     "controlledSubstanceConcern": false,
     "czEuStatus": {
       "cs": "V České republice ani v Evropské unii není registrovaný a k humánnímu použití se prodávat nesmí.\n\nStojí za zmínku, že pokud jde o vlastní tvorbu tohoto peptidu, existuje legální a levná cesta, jak ji podpořit: udržet dostatečnou hladinu vitaminu D. Ta se dá změřit a doplnit běžným přípravkem z lékárny.",

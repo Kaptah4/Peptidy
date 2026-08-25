@@ -9,7 +9,7 @@
   "isPeptide": true,
   "chemicalClass": "synthetic_peptide_analog",
   "classNote": {
-    "cs": "Syntetický heptapeptid odvozený od úseku hormonu ACTH. K původnímu fragmentu byla připojena krátká koncovka prolin-glycin-prolin, která molekulu chrání před rychlým rozkladem.\n\nDůležité je, co se přitom ztratilo: hormonální působení. Semax nezvyšuje kortizol a nemá hormonální účinky ACTH — zůstala jen ta část působení, která se týká nervové tkáně.",
+    "cs": "Syntetický heptapeptid odvozený od úseku hormonu ACTH. K původnímu fragmentu byla připojena krátká koncovka prolin-glycin-prolin, která molekulu chrání před rychlým rozkladem.\n\nDůležité je, co se přitom ztratilo: hormonální působení. Semax nezvyšuje kortizol a nemá hormonální účinky ACTH, zůstala jen ta část působení, která se týká nervové tkáně.",
     "en": "A synthetic heptapeptide derived from a stretch of the hormone ACTH. A short proline-glycine-proline tail was attached to the original fragment to protect the molecule from rapid breakdown.\n\nWhat matters is what was lost in the process: hormonal action. Semax does not raise cortisol and lacks ACTH's hormonal effects, only the part of its action concerning nerve tissue remains."
   },
   "sequence": "MEHFPGP",
@@ -23,8 +23,8 @@
     "discoveredYear": 1982,
     "discoveredBy": "Institut molekulární genetiky, Moskva",
     "originalPurpose": {
-      "cs": "Vyvinut v Sovětském svazu jako lék na poškození mozku — mrtvici, poruchy prokrvení a poranění. Vycházel z pozorování, že fragmenty ACTH ovlivňují učení a paměť, aniž by měly hormonální účinky.",
-      "en": "Developed in the Soviet Union as a drug for brain damage — stroke, circulatory disorders and injury. It grew out of the observation that ACTH fragments influence learning and memory without hormonal effects."
+      "cs": "Vyvinut v Sovětském svazu jako lék na poškození mozku: mrtvici, poruchy prokrvení a poranění. Vycházel z pozorování, že fragmenty ACTH ovlivňují učení a paměť, aniž by měly hormonální účinky.",
+      "en": "Developed in the Soviet Union as a drug for brain damage: stroke, circulatory disorders and injury. It grew out of the observation that ACTH fragments influence learning and memory without hormonal effects."
     },
     "milestones": [
       {
@@ -57,8 +57,8 @@
       }
     ],
     "currentDevelopmentStatus": {
-      "cs": "V Rusku a několika sousedních zemích registrovaný lék s desetiletími běžného používání. Mimo tento okruh není schválen nikde a klinický vývoj podle mezinárodních pravidel nikdy neproběhl.\n\nZápadní farmaceutické firmy o látku zájem neprojevily. To samo o sobě nic nedokazuje — obchodní rozhodnutí nejsou vědecký posudek —, ale znamená to, že chybí data, která by jinak existovala.",
-      "en": "In Russia and several neighbouring countries a registered medicine with decades of routine use. Outside that circle it is approved nowhere and clinical development under international rules never took place.\n\nWestern pharmaceutical companies showed no interest in the substance. That in itself proves nothing — commercial decisions are not scientific assessments, but it means data that would otherwise exist are missing."
+      "cs": "V Rusku a několika sousedních zemích registrovaný lék s desetiletími běžného používání. Mimo tento okruh není schválen nikde a klinický vývoj podle mezinárodních pravidel nikdy neproběhl.\n\nZápadní farmaceutické firmy o látku zájem neprojevily. To samo o sobě nic nedokazuje (obchodní rozhodnutí nejsou vědecký posudek), ale znamená to, že chybí data, která by jinak existovala.",
+      "en": "In Russia and several neighbouring countries a registered medicine with decades of routine use. Outside that circle it is approved nowhere and clinical development under international rules never took place.\n\nWestern pharmaceutical companies showed no interest in the substance. That in itself proves nothing, commercial decisions are not scientific assessments, but it means data that would otherwise exist are missing."
     }
   },
   "pharmacokinetics": {
@@ -67,8 +67,8 @@
     "halfLifeSource": "animal_pk_study",
     "halfLifeSourceCitation": "Farmakokinetické práce na hlodavcích",
     "halfLifeNote": {
-      "cs": "Tady je rozpor, který se u této látky nedá obejít: v krvi vydrží řádově minuty, ale popisovaný účinek trvá hodiny.\n\nVysvětlení, které nabízí literatura, zní, že semax působí jako spouštěč. Sám se rozloží rychle, ale stihne nastartovat tvorbu neurotrofických faktorů — bílkovin, které v nervové tkáni působí podstatně déle. Účinek by tedy nebyl účinkem semaxu, ale toho, co semax uvedl do pohybu.\n\nToto vysvětlení je hodnověrné a opírá se o měření u hlodavců. U lidí měřeno nebylo.\n\nPodává se do nosu, což u peptidů není náhoda: část molekul se z nosní sliznice dostane k mozku cestou podél čichových nervů, tedy bez oklikou přes krevní oběh. Kolik se jich takhle dostane u člověka, se přesně neví.",
-      "en": "Here is a contradiction that cannot be sidestepped with this substance: it lasts minutes in the blood, yet the described effect lasts hours.\n\nThe explanation offered by the literature is that semax acts as a trigger. It breaks down quickly but manages to start production of neurotrophic factors — proteins that act in nerve tissue considerably longer. The effect would therefore not be semax's own but that of what semax set in motion.\n\nThis explanation is plausible and rests on measurements in rodents. It has not been measured in humans.\n\nIt is given into the nose, which for peptides is no accident: some molecules reach the brain from the nasal lining along the olfactory nerves, bypassing the bloodstream. How many do so in a human is not precisely known."
+      "cs": "Tady je rozpor, který se u této látky nedá obejít: v krvi vydrží řádově minuty, ale popisovaný účinek trvá hodiny.\n\nVysvětlení, které nabízí literatura, zní, že semax působí jako spouštěč. Sám se rozloží rychle, ale stihne nastartovat tvorbu neurotrofických faktorů, bílkovin, které v nervové tkáni působí podstatně déle. Účinek by tedy nebyl účinkem semaxu, ale toho, co semax uvedl do pohybu.\n\nToto vysvětlení je hodnověrné a opírá se o měření u hlodavců. U lidí měřeno nebylo.\n\nPodává se do nosu, což u peptidů není náhoda: část molekul se z nosní sliznice dostane k mozku cestou podél čichových nervů, tedy bez oklikou přes krevní oběh. Kolik se jich takhle dostane u člověka, se přesně neví.",
+      "en": "Here is a contradiction that cannot be sidestepped with this substance: it lasts minutes in the blood, yet the described effect lasts hours.\n\nThe explanation offered by the literature is that semax acts as a trigger. It breaks down quickly but manages to start production of neurotrophic factors, proteins that act in nerve tissue considerably longer. The effect would therefore not be semax's own but that of what semax set in motion.\n\nThis explanation is plausible and rests on measurements in rodents. It has not been measured in humans.\n\nIt is given into the nose, which for peptides is no accident: some molecules reach the brain from the nasal lining along the olfactory nerves, bypassing the bloodstream. How many do so in a human is not precisely known."
     },
     "routeSpecific": [
       {
@@ -77,8 +77,8 @@
       }
     ],
     "oralBioavailability": {
-      "cs": "Ústy nemá smysl — peptid se v trávicím traktu rozloží. Registrovaná forma je nosní roztok právě proto.",
-      "en": "By mouth it makes no sense — the peptide is broken down in the digestive tract. The registered form is a nasal solution precisely for that reason."
+      "cs": "Ústy nemá smysl, peptid se v trávicím traktu rozloží. Registrovaná forma je nosní roztok právě proto.",
+      "en": "By mouth it makes no sense, the peptide is broken down in the digestive tract. The registered form is a nasal solution precisely for that reason."
     },
     "metabolism": {
       "cs": "Rozkládá se peptidázami postupně od konce řetězce. Vzniká přitom kratší fragment, o kterém se předpokládá, že je sám o sobě aktivní, což by dál vysvětlovalo, proč účinek přetrvává déle než látka.",
@@ -88,8 +88,8 @@
   "evidence": {
     "grade": "C",
     "summary": {
-      "cs": "U semaxu je nejdůležitější informace ta, odkud jeho literatura pochází.\n\nStudií je poměrně hodně, včetně humánních u mrtvice a u poruch zrakového nervu, a jejich výsledky jsou příznivé. Prakticky všechny ale vznikly v Rusku nebo v zemích bývalého Sovětského svazu, řada z nich vyšla jen rusky a jejich metodika není podle mezinárodních pravidel dohledatelná. Nezávislé západní pracoviště zjištění nepotvrdilo, ne proto, že by je vyvrátilo, ale proto, že se o to nikdo nepokusil.\n\nTo není důvod literaturu odmítnout. Je to důvod hodnotit ji opatrněji, než by odpovídalo počtu publikací. Zkušenost s látkami hodnocenými výhradně jedním prostředím je taková, že po nezávislém prověření účinek obvykle vychází menší, než sliboval.\n\nCo je lépe doloženo: působení na tvorbu neurotrofických faktorů BDNF a NGF v mozku hlodavců. Tahle část je opakovaně změřená.\n\nCo doloženo není: že podávání zdravému člověku zlepší paměť, soustředění nebo pracovní výkon. Studie u zdravých lidí prakticky neexistují — celá literatura se týká lidí s poškozením mozku, tedy situace, kdy je co napravovat.",
-      "en": "The most important information about semax is where its literature comes from.\n\nThere are quite a few studies, including human ones in stroke and optic nerve disorders, and their results are favourable. Practically all originated in Russia or the former Soviet Union, many were published only in Russian, and their methodology is not traceable by international standards. No independent Western centre has confirmed the findings, not because it refuted them, but because nobody attempted it.\n\nThat is not a reason to dismiss the literature. It is a reason to weigh it more cautiously than the number of publications would suggest. Experience with substances evaluated exclusively within one setting is that, once independently examined, the effect usually turns out smaller than promised.\n\nBetter documented: the effect on production of the neurotrophic factors BDNF and NGF in rodent brains. That part has been measured repeatedly.\n\nNot documented: that giving it to a healthy person improves memory, concentration or work performance. Studies in healthy people barely exist — the entire literature concerns people with brain damage, i.e. a situation where there is something to repair."
+      "cs": "U semaxu je nejdůležitější informace ta, odkud jeho literatura pochází.\n\nStudií je poměrně hodně, včetně humánních u mrtvice a u poruch zrakového nervu, a jejich výsledky jsou příznivé. Prakticky všechny ale vznikly v Rusku nebo v zemích bývalého Sovětského svazu, řada z nich vyšla jen rusky a jejich metodika není podle mezinárodních pravidel dohledatelná. Nezávislé západní pracoviště zjištění nepotvrdilo, ne proto, že by je vyvrátilo, ale proto, že se o to nikdo nepokusil.\n\nTo není důvod literaturu odmítnout. Je to důvod hodnotit ji opatrněji, než by odpovídalo počtu publikací. Zkušenost s látkami hodnocenými výhradně jedním prostředím je taková, že po nezávislém prověření účinek obvykle vychází menší, než sliboval.\n\nCo je lépe doloženo: působení na tvorbu neurotrofických faktorů BDNF a NGF v mozku hlodavců. Tahle část je opakovaně změřená.\n\nCo doloženo není: že podávání zdravému člověku zlepší paměť, soustředění nebo pracovní výkon. Studie u zdravých lidí prakticky neexistují, celá literatura se týká lidí s poškozením mozku, tedy situace, kdy je co napravovat.",
+      "en": "The most important information about semax is where its literature comes from.\n\nThere are quite a few studies, including human ones in stroke and optic nerve disorders, and their results are favourable. Practically all originated in Russia or the former Soviet Union, many were published only in Russian, and their methodology is not traceable by international standards. No independent Western centre has confirmed the findings, not because it refuted them, but because nobody attempted it.\n\nThat is not a reason to dismiss the literature. It is a reason to weigh it more cautiously than the number of publications would suggest. Experience with substances evaluated exclusively within one setting is that, once independently examined, the effect usually turns out smaller than promised.\n\nBetter documented: the effect on production of the neurotrophic factors BDNF and NGF in rodent brains. That part has been measured repeatedly.\n\nNot documented: that giving it to a healthy person improves memory, concentration or work performance. Studies in healthy people barely exist, the entire literature concerns people with brain damage, i.e. a situation where there is something to repair."
     },
     "humanTrialCount": 10,
     "largestHumanTrialN": 110,
@@ -153,7 +153,7 @@
     "reasons": [
       {
         "cs": "V Rusku se používá jako registrovaný lék přes třicet let, včetně podávání dětem. Za tu dobu se závažné bezpečnostní problémy neobjevily: to je informace, kterou nelze přehlížet.",
-        "en": "In Russia it has been used as a registered medicine for over thirty years, including in children. No serious safety problems have emerged in that time — information that cannot be dismissed."
+        "en": "In Russia it has been used as a registered medicine for over thirty years, including in children. No serious safety problems have emerged in that time, information that cannot be dismissed."
       },
       {
         "cs": "Zároveň platí, že sběr hlášení nežádoucích účinků v tomhle prostředí neprobíhal podle mezinárodních pravidel. Absence hlášení a absence problémů nejsou totéž.",
@@ -185,18 +185,18 @@
         "en": "The registered indication concerns acute conditions and short-term administration, usually days to weeks. Daily use over months, common among nootropic users, is not supported even by Russian practice."
       },
       {
-        "cs": "U modifikovaných verzí, zejména u N-acetyl semax amidátu, chybí i ta ruská data. Jde o jinou molekulu s delším působením, u které se předpokládá stejná bezpečnost — bez důvodu.",
-        "en": "For modified versions, particularly N-acetyl semax amidate, even the Russian data are missing. It is a different molecule with longer action, assumed to have the same safety — without reason."
+        "cs": "U modifikovaných verzí, zejména u N-acetyl semax amidátu, chybí i ta ruská data. Jde o jinou molekulu s delším působením, u které se předpokládá stejná bezpečnost, a to bez důvodu.",
+        "en": "For modified versions, particularly N-acetyl semax amidate, even the Russian data are missing. It is a different molecule with longer action, assumed to have the same safety, without reason."
       }
     ]
   },
   "mechanism": {
-    "cs": "Semax vychází z krátkého úseku hormonu ACTH. Ten hormon má v těle dvojí roli: řídí tvorbu kortizolu v nadledvinách a zároveň působí v mozku na paměť a učení. Při vývoji se podařilo obě role oddělit — z molekuly zbylo jen to, co působí v nervové tkáni.\n\nPopisovaný účinek stojí na dvou pilířích.\n\nPrvní je působení na melanokortinové receptory v mozku, které se podílejí na pozornosti, motivaci a zpracování stresu. To je stejná rodina receptorů jako u PT-141 a melanotanu, jen jiné podtypy a jiné oblasti mozku.\n\nDruhý, a v literatuře podstatnější, je vliv na tvorbu neurotrofických faktorů BDNF a NGF. To jsou bílkoviny, které nervovým buňkám umožňují přežít, vytvářet nová spojení a přestavovat je. Právě odsud plyne důvod, proč se látka používá u poškození mozku: nedodává funkci, ale podporuje děje, kterými se poškozená tkáň zotavuje.\n\nZ toho vyplývá i to nejužitečnější, co se dá o semaxu říct. Nejde o stimulant. Nedodává energii ani bdělost jako kofein nebo amfetaminy a jeho účinek by měl být tím zřetelnější, čím víc je co napravovat. U zdravého, odpočatého mozku není zřejmé, na co by měl působit.",
+    "cs": "Semax vychází z krátkého úseku hormonu ACTH. Ten hormon má v těle dvojí roli: řídí tvorbu kortizolu v nadledvinách a zároveň působí v mozku na paměť a učení. Při vývoji se podařilo obě role oddělit, z molekuly zbylo jen to, co působí v nervové tkáni.\n\nPopisovaný účinek stojí na dvou pilířích.\n\nPrvní je působení na melanokortinové receptory v mozku, které se podílejí na pozornosti, motivaci a zpracování stresu. To je stejná rodina receptorů jako u PT-141 a melanotanu, jen jiné podtypy a jiné oblasti mozku.\n\nDruhý, a v literatuře podstatnější, je vliv na tvorbu neurotrofických faktorů BDNF a NGF. To jsou bílkoviny, které nervovým buňkám umožňují přežít, vytvářet nová spojení a přestavovat je. Právě odsud plyne důvod, proč se látka používá u poškození mozku: nedodává funkci, ale podporuje děje, kterými se poškozená tkáň zotavuje.\n\nZ toho vyplývá i to nejužitečnější, co se dá o semaxu říct. Nejde o stimulant. Nedodává energii ani bdělost jako kofein nebo amfetaminy a jeho účinek by měl být tím zřetelnější, čím víc je co napravovat. U zdravého, odpočatého mozku není zřejmé, na co by měl působit.",
     "en": "Semax derives from a short stretch of the hormone ACTH. That hormone has a dual role: it governs cortisol production in the adrenals and also acts in the brain on memory and learning. Development managed to separate the two, only what acts in nerve tissue remained.\n\nThe described effect rests on two pillars.\n\nThe first is action on melanocortin receptors in the brain, involved in attention, motivation and stress processing. This is the same receptor family as with PT-141 and melanotan, just different subtypes and different brain regions.\n\nThe second, and more substantial in the literature, is an influence on production of the neurotrophic factors BDNF and NGF. These are proteins that let nerve cells survive, form new connections and remodel them. This is where the rationale for use in brain damage comes from: it does not supply function but supports the processes by which damaged tissue recovers.\n\nFrom this follows the most useful thing that can be said about semax. It is not a stimulant. It does not supply energy or alertness the way caffeine or amphetamines do, and its effect should be the more apparent the more there is to repair. In a healthy, rested brain it is not obvious what it would act on."
   },
   "mechanismSimple": {
-    "cs": "Není to stimulant — nedodává bdělost jako kofein. Podporuje tvorbu bílkovin, kterými mozek opravuje a přestavuje spojení mezi buňkami. Proto se v Rusku používá po mrtvici. Že by pomohl zdravému a odpočatému mozku, doloženo není.",
-    "en": "It is not a stimulant — it does not supply alertness the way caffeine does. It supports production of the proteins with which the brain repairs and remodels connections between cells. That is why it is used after stroke in Russia. That it helps a healthy, rested brain is not documented."
+    "cs": "Není to stimulant, nedodává bdělost jako kofein. Podporuje tvorbu bílkovin, kterými mozek opravuje a přestavuje spojení mezi buňkami. Proto se v Rusku používá po mrtvici. Že by pomohl zdravému a odpočatému mozku, doloženo není.",
+    "en": "It is not a stimulant, it does not supply alertness the way caffeine does. It supports production of the proteins with which the brain repairs and remodels connections between cells. That is why it is used after stroke in Russia. That it helps a healthy, rested brain is not documented."
   },
   "claimedUses": [
     {
@@ -238,7 +238,7 @@
     {
       "claim": {
         "cs": "Je to prověřený lék, v Rusku ho mají v lékárnách třicet let.",
-        "en": "It's a proven medicine — Russian pharmacies have had it for thirty years."
+        "en": "It's a proven medicine, Russian pharmacies have had it for thirty years."
       },
       "verdict": "partially_supported",
       "explanation": {
@@ -264,8 +264,8 @@
       },
       "verdict": "unsupported",
       "explanation": {
-        "cs": "Je to jiná molekula. Chemické úpravy na obou koncích řetězce ji chrání před rozkladem, takže působí déle, a to je změna povahy, ne jen síly.\n\nPodstatnější ale je, čeho se tím člověk vzdává. Veškerá data, na která se u semaxu odkazuje — ruská registrace, třicet let používání, klinické studie —, se týkají původní molekuly. Pro modifikovanou verzi neexistuje ani to.\n\nZbývá tedy látka bez registrace kdekoli, bez klinických studií a bez historie používání, prodávaná s odvoláním na literaturu, která se jí netýká.",
-        "en": "It is a different molecule. Chemical modifications at both ends of the chain protect it from breakdown so that it acts longer, a change in nature, not merely in strength.\n\nMore important is what one gives up. All the data cited for semax — Russian registration, thirty years of use, clinical trials, concern the original molecule. For the modified version not even that exists.\n\nWhat remains is a substance with no registration anywhere, no clinical trials and no history of use, sold by reference to a literature that does not concern it."
+        "cs": "Je to jiná molekula. Chemické úpravy na obou koncích řetězce ji chrání před rozkladem, takže působí déle, a to je změna povahy, ne jen síly.\n\nPodstatnější ale je, čeho se tím člověk vzdává. Veškerá data, na která se u semaxu odkazuje (ruská registrace, třicet let používání, klinické studie), se týkají původní molekuly. Pro modifikovanou verzi neexistuje ani to.\n\nZbývá tedy látka bez registrace kdekoli, bez klinických studií a bez historie používání, prodávaná s odvoláním na literaturu, která se jí netýká.",
+        "en": "It is a different molecule. Chemical modifications at both ends of the chain protect it from breakdown so that it acts longer, a change in nature, not merely in strength.\n\nMore important is what one gives up. All the data cited for semax (Russian registration, thirty years of use, clinical trials) concern the original molecule. For the modified version not even that exists.\n\nWhat remains is a substance with no registration anywhere, no clinical trials and no history of use, sold by reference to a literature that does not concern it."
       }
     }
   ],
@@ -278,7 +278,7 @@
       "subcutaneous"
     ],
     "unit": "mcg",
-    "startingDose": "registrovaný nosní roztok 0,1 % — obvykle 2 až 3 kapky do každé nosní dírky",
+    "startingDose": "registrovaný nosní roztok 0,1 %: obvykle 2 až 3 kapky do každé nosní dírky",
     "maintenanceDose": "podle indikace 200 až 600 mcg denně u registrované formy; u těžkých stavů se v Rusku používají výrazně vyšší dávky nemocniční cestou",
     "maxReported": "komunitní praxe uvádí 300 až 1 000 mcg denně, tedy až za horní hranicí registračního rozmezí",
     "frequency": "jednou až třikrát denně, kúra obvykle několik dní až týdnů",
@@ -288,15 +288,15 @@
     },
     "notes": {
       "cs": "Registrovaná forma je nosní roztok o koncentraci 0,1 % nebo 1 %, s dávkováním v kapkách a s kúrou omezenou na dny až týdny. Vyšší koncentrace je vyhrazena pro nemocniční použití u akutních stavů.\n\nJak se to dělá mimo lékárnu: na západním šedém trhu se semax prodává jako lyofilizovaný prášek ve vialkách po 5 až 30 mg. Uživatel si z něj připravuje buď nosní sprej, nebo roztok k podkožnímu podání. Obojí je odklon od registrované formy a u podkožního podání jde o cestu, pro kterou registrační dokumentace neexistuje vůbec.\n\nPřepočet pro nosní sprej: vialka 30 mg naředěná 3 ml fyziologického roztoku dá 10 mg/ml. Běžný sprejový rozprašovač dodá zhruba 0,1 ml na stisk, tedy asi 1 mg na dávku, což je několikanásobek registrační dávky. Kdo počítá s kapkami z ruského přípravku a pak si připraví sprej s tímhle ředěním, podá si podstatně víc, než si myslí.\n\nDelší kúry než několikatýdenní nemají oporu ani v ruské praxi. Zvyk brát semax denně měsíce vznikl na západních fórech, ne v klinickém použití.",
-      "en": "The registered form is a nasal solution at 0.1 % or 1 %, dosed in drops, with courses limited to days or weeks. The higher concentration is reserved for hospital use in acute conditions.\n\nHow it is done outside a pharmacy: on the Western grey market semax is sold as lyophilised powder in 5 to 30 mg vials. Users prepare either a nasal spray or a solution for subcutaneous injection from it. Both depart from the registered form and for subcutaneous use no registration documentation exists at all.\n\nConversion for a nasal spray: a 30 mg vial reconstituted with 3 ml of saline gives 10 mg/ml. A typical spray pump delivers about 0.1 ml per actuation, so roughly 1 mg per dose — several times the registered dose. Anyone reasoning from drops of the Russian product and then preparing a spray at this concentration gives themselves substantially more than they think.\n\nCourses longer than a few weeks have no support even in Russian practice. The habit of taking semax daily for months arose on Western forums, not in clinical use."
+      "en": "The registered form is a nasal solution at 0.1 % or 1 %, dosed in drops, with courses limited to days or weeks. The higher concentration is reserved for hospital use in acute conditions.\n\nHow it is done outside a pharmacy: on the Western grey market semax is sold as lyophilised powder in 5 to 30 mg vials. Users prepare either a nasal spray or a solution for subcutaneous injection from it. Both depart from the registered form and for subcutaneous use no registration documentation exists at all.\n\nConversion for a nasal spray: a 30 mg vial reconstituted with 3 ml of saline gives 10 mg/ml. A typical spray pump delivers about 0.1 ml per actuation, so roughly 1 mg per dose, several times the registered dose. Anyone reasoning from drops of the Russian product and then preparing a spray at this concentration gives themselves substantially more than they think.\n\nCourses longer than a few weeks have no support even in Russian practice. The habit of taking semax daily for months arose on Western forums, not in clinical use."
     }
   },
   "cycling": {
     "typicalDuration": "registrované kúry trvají dny až několik týdnů podle indikace",
     "washout": "mezi kúrami několik týdnů",
     "notes": {
-      "cs": "Semax se v původním použití nikdy nebral trvale. Kúra byla vázaná na konkrétní situaci — akutní mrtvici, období zotavení a měla konec.\n\nTohle je patrně nejdůležitější rozdíl mezi tím, jak se látka používá v Rusku a jak na západních fórech. Denní užívání po měsíce s cílem trvale lepšího soustředění není zavedená praxe, ke které by existovala data; je to nový způsob použití vzniklý mimo klinické prostředí.",
-      "en": "In its original use semax was never taken continuously. A course was tied to a specific situation — acute stroke, a recovery period and had an end.\n\nThis is probably the most important difference between how the substance is used in Russia and how it is used on Western forums. Daily use over months for permanently better concentration is not an established practice with data behind it; it is a new mode of use that arose outside the clinical setting."
+      "cs": "Semax se v původním použití nikdy nebral trvale. Kúra byla vázaná na konkrétní situaci (akutní mrtvici, období zotavení) a měla konec.\n\nTohle je patrně nejdůležitější rozdíl mezi tím, jak se látka používá v Rusku a jak na západních fórech. Denní užívání po měsíce s cílem trvale lepšího soustředění není zavedená praxe, ke které by existovala data; je to nový způsob použití vzniklý mimo klinické prostředí.",
+      "en": "In its original use semax was never taken continuously. A course was tied to a specific situation (acute stroke, a recovery period) and had an end.\n\nThis is probably the most important difference between how the substance is used in Russia and how it is used on Western forums. Daily use over months for permanently better concentration is not an established practice with data behind it; it is a new mode of use that arose outside the clinical setting."
     }
   },
   "reconstitution": {
@@ -317,7 +317,7 @@
     },
     "lightSensitive": true,
     "notes": {
-      "cs": "Registrovaný ruský přípravek přichází jako hotový nosní roztok v kapátku — nic se nemíchá a dávkování je v kapkách.\n\nCo následuje, se týká prášku ze šedého trhu. Volba mezi nosním a podkožním podáním není jen otázka pohodlí: nosní cesta je ta, pro kterou existuje veškerá dostupná dokumentace, a předpokládá se u ní přímý přestup k mozku podél čichových nervů. Podkožní podání tuhle cestu obchází a data pro něj nejsou žádná.\n\nU domácí přípravy nosního spreje stojí za pozornost ještě jedna věc, kterou registrovaný přípravek řeší za uživatele: sterilita a konzervace. Roztok používaný týdny, do kterého se opakovaně vrací rozprašovač z nosní sliznice, je prostředí, kde se bakteriím daří.",
+      "cs": "Registrovaný ruský přípravek přichází jako hotový nosní roztok v kapátku, nic se nemíchá a dávkování je v kapkách.\n\nCo následuje, se týká prášku ze šedého trhu. Volba mezi nosním a podkožním podáním není jen otázka pohodlí: nosní cesta je ta, pro kterou existuje veškerá dostupná dokumentace, a předpokládá se u ní přímý přestup k mozku podél čichových nervů. Podkožní podání tuhle cestu obchází a data pro něj nejsou žádná.\n\nU domácí přípravy nosního spreje stojí za pozornost ještě jedna věc, kterou registrovaný přípravek řeší za uživatele: sterilita a konzervace. Roztok používaný týdny, do kterého se opakovaně vrací rozprašovač z nosní sliznice, je prostředí, kde se bakteriím daří.",
       "en": "The registered Russian product comes as a ready nasal solution in a dropper: nothing is mixed and dosing is in drops.\n\nWhat follows concerns grey-market powder. The choice between nasal and subcutaneous administration is not merely a matter of convenience: the nasal route is the one all available documentation covers, and it is assumed to allow direct passage to the brain along the olfactory nerves. Subcutaneous administration bypasses that route and has no data at all.\n\nWith home-made nasal sprays one more thing deserves attention, which the registered product handles for the user: sterility and preservation. A solution used for weeks, into which a pump repeatedly returns from the nasal mucosa, is an environment where bacteria thrive."
     }
   },
@@ -421,7 +421,7 @@
         },
         "concern": {
           "cs": "V Rusku se u dětí používá v registrovaných indikacích. Mimo tento rámec, tedy pro zlepšení soustředění nebo prospěchu, jde o podávání látky vyvíjejícímu se mozku bez jakéhokoli podkladu.",
-          "en": "In Russia it is used in children within registered indications. Outside that framework — to improve concentration or school results: it means giving a substance to a developing brain with no basis whatsoever."
+          "en": "In Russia it is used in children within registered indications. Outside that framework, to improve concentration or school results, it means giving a substance to a developing brain with no basis whatsoever."
         },
         "severity": "caution"
       }
@@ -466,16 +466,16 @@
     ],
     "monitoringSuggested": [
       {
-        "cs": "Kvalita spánku — první věc, která se u této látky obvykle zhorší",
-        "en": "Sleep quality — usually the first thing to worsen with this substance"
+        "cs": "Kvalita spánku: první věc, která se u této látky obvykle zhorší",
+        "en": "Sleep quality: usually the first thing to worsen with this substance"
       },
       {
         "cs": "Stav nosní sliznice při nosním podání",
         "en": "The condition of the nasal mucosa with nasal administration"
       },
       {
-        "cs": "Skutečná délka kúry oproti zamýšlené — u nootropik se snadno protáhne na měsíce",
-        "en": "The actual course length against the intended one — with nootropics it easily stretches into months"
+        "cs": "Skutečná délka kúry oproti zamýšlené: u nootropik se snadno protáhne na měsíce",
+        "en": "The actual course length against the intended one: with nootropics it easily stretches into months"
       }
     ]
   },
@@ -483,8 +483,8 @@
   "regulatory": {
     "status": "approved_drug",
     "detail": {
-      "cs": "Registrovaný léčivý přípravek v Rusku a v několika zemích bývalého Sovětského svazu, ve formě nosního roztoku. Mimo tento okruh schválen není nikde — ani v Evropské unii, ani v USA.\n\nRegistrace v jedné zemi není totéž co mezinárodně uznané schválení. Ruský registrační rámec, ve kterém látka získala schválení, měl jiné požadavky na doklad účinnosti než dnešní evropský.",
-      "en": "A registered medicine in Russia and several former Soviet countries, in the form of a nasal solution. Outside that circle it is approved nowhere — neither in the European Union nor in the US.\n\nRegistration in one country is not the same as internationally recognised approval. The Russian framework under which it was approved had different requirements for demonstrating efficacy than today's European one."
+      "cs": "Registrovaný léčivý přípravek v Rusku a v několika zemích bývalého Sovětského svazu, ve formě nosního roztoku. Mimo tento okruh schválen není nikde, ani v Evropské unii, ani v USA.\n\nRegistrace v jedné zemi není totéž co mezinárodně uznané schválení. Ruský registrační rámec, ve kterém látka získala schválení, měl jiné požadavky na doklad účinnosti než dnešní evropský.",
+      "en": "A registered medicine in Russia and several former Soviet countries, in the form of a nasal solution. Outside that circle it is approved nowhere, neither in the European Union nor in the US.\n\nRegistration in one country is not the same as internationally recognised approval. The Russian framework under which it was approved had different requirements for demonstrating efficacy than today's European one."
     },
     "approvedIndications": [
       {
