@@ -2,10 +2,12 @@
 <html lang="cs">
   <head>
     <meta charset="UTF-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"
-    />
+    <!--
+      Bez viewport-fit=cover iOS aplikaci orámuje černými pruhy. Klíč
+      interactive-widget tady schválně není: Safari mu nerozumí a rozbije si
+      tím parsování celého řádku. Klávesnici řeší visualViewport v useAppHeight.
+    -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="theme-color" content="#0B0D10" />
     <meta name="color-scheme" content="dark" />
     <meta
