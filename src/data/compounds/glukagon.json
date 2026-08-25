@@ -1,0 +1,674 @@
+{
+  "id": "glukagon",
+  "name": "Glukagon",
+  "aliases": [
+    "glucagon",
+    "GlucaGen",
+    "glukagonový kit"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "peptide_hormone",
+  "classNote": {
+    "cs": "Tělu vlastní hormon o 29 aminokyselinách, vylučovaný alfa buňkami slinivky. Léčivý přípravek je jeho přesná kopie, dnes vyráběná biotechnologicky.\n\nStojí za zmínku, že tenhle hormon je zároveň stavebním kamenem několika moderních léků na obezitu. Glukagonová část retatrutidu, mazdutidu i survodutidu vychází právě odsud.",
+    "en": "A 29-amino-acid hormone native to the body, secreted by the alpha cells of the pancreas. The medicinal product is an exact copy of it, today made biotechnologically.\n\nIt is worth noting that this hormone is also a building block of several modern obesity drugs. The glucagon part of retatrutide, mazdutide and survodutide comes from here."
+  },
+  "sequence": "HSQGTFTSDYSKYLDSRRAQDFVQWLMNT",
+  "aminoAcidCount": 29,
+  "molecularWeight": 3483,
+  "categories": [
+    "metabolic",
+    "ancillary"
+  ],
+  "primaryCategory": "metabolic",
+  "history": {
+    "discoveredYear": 1923,
+    "discoveredBy": "Charles Kimball a John Murlin",
+    "originalPurpose": {
+      "cs": "Objevili ho vlastně omylem. Při čištění inzulinu z výtažků ze slinivky si všimli, že první, co se po podání stane, je vzestup cukru v krvi, ne pokles. Tu nečistotu pojmenovali glukagon.\n\nTrvalo pak přes třicet let, než se ukázalo, že to nečistota není, ale samostatný hormon s vlastní úlohou. Jako lék se začal používat v šedesátých letech k záchraně při těžké hypoglykemii.",
+      "en": "It was discovered more or less by accident. While purifying insulin from pancreatic extracts, researchers noticed that the first thing to happen after an injection was a rise in blood sugar, not a fall. They named that impurity glucagon.\n\nIt then took over thirty years to show that it was not an impurity but a separate hormone with its own role. As a medicine it came into use in the 1960s to rescue people from severe hypoglycaemia."
+    },
+    "milestones": [
+      {
+        "year": 1953,
+        "event": {
+          "cs": "Určena aminokyselinová sekvence. Glukagon je jeden z prvních hormonů, u kterých se to podařilo.",
+          "en": "The amino acid sequence is determined. Glucagon is one of the first hormones for which this was achieved."
+        }
+      },
+      {
+        "year": 1960,
+        "event": {
+          "cs": "Začíná se používat jako záchranný lék při těžké hypoglykemii u diabetiků na inzulinu.",
+          "en": "It comes into use as a rescue medicine for severe hypoglycaemia in people with diabetes on insulin."
+        }
+      },
+      {
+        "year": 1998,
+        "event": {
+          "cs": "Nahrazuje se zvířecí glukagon z hovězích a vepřových slinivek geneticky vyráběnou lidskou verzí.",
+          "en": "Animal glucagon from bovine and porcine pancreas is replaced by a genetically produced human version."
+        }
+      },
+      {
+        "year": 2019,
+        "event": {
+          "cs": "Schválen nosní sprej a hotový autoinjektor. Do té doby se musel prášek před podáním smíchat s rozpouštědlem, což v panice u bezvědomého člověka nebyl triviální úkon.",
+          "en": "A nasal spray and a ready autoinjector are approved. Until then the powder had to be mixed with a solvent before use, which was no trivial task in a panic beside an unconscious person."
+        }
+      },
+      {
+        "year": 2023,
+        "event": {
+          "cs": "Glukagonový receptor se stává terčem nové generace léků na obezitu. Nepodává se přitom glukagon samotný, ale molekuly, ve kterých je jeho působení vyváženo silnějším signálem GLP-1.",
+          "en": "The glucagon receptor becomes a target for a new generation of obesity drugs. Glucagon itself is not given; instead molecules are used in which its action is balanced by a stronger GLP-1 signal."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Zavedený lék s jasně vymezeným místem: záchrana při těžké hypoglykemii a zpomalení pohybu střev při zobrazovacích a endoskopických vyšetřeních.\n\nVedle toho je předmětem výzkumu jako složka kombinovaných molekul na obezitu, ale to je jiné použití. Tam nejde o glukagon jako lék, ale o glukagonové působení vyvážené jiným hormonem.",
+      "en": "An established medicine with a clearly defined place: rescue from severe hypoglycaemia and slowing bowel motion during imaging and endoscopic examinations.\n\nAlongside that it is a subject of research as a component of combination molecules for obesity, but that is a different use. There the point is not glucagon as a medicine but glucagon action balanced by another hormone."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeHours": 0.3,
+    "halfLifeRange": "přibližně 8 až 20 minut podle způsobu podání",
+    "halfLifeSource": "manufacturer_label",
+    "halfLifeSourceCitation": "Souhrn údajů o přípravku GlucaGen (EMA)",
+    "halfLifeNote": {
+      "cs": "Velmi krátký poločas je u záchranného léku výhoda i past zároveň.\n\nVýhoda spočívá v tom, že se účinek rychle dostaví. Nevýhoda je, že stejně rychle skončí. Glukagon vyplaví cukr z jaterních zásob, ale nedodá do těla žádný nový. Za dvacet až čtyřicet minut je po účinku a pokud mezitím do člověka nepřijde jídlo nebo cukr, hladina zase klesne.\n\nProto se v příbalové informaci uvádí, že po probrání má člověk co nejdřív něco sníst. Není to formalita, ale podstata toho, jak lék funguje.",
+      "en": "A very short half-life is both an advantage and a trap in a rescue medicine.\n\nThe advantage is that the effect arrives fast. The drawback is that it ends just as fast. Glucagon releases sugar from liver stores but supplies no new sugar to the body. In twenty to forty minutes the effect is over, and unless food or sugar reaches the person in the meantime, the level falls again.\n\nThat is why the package information says the person should eat something as soon as possible after coming round. It is not a formality but the essence of how the medicine works."
+    },
+    "routeSpecific": [
+      {
+        "route": "intramuscular",
+        "halfLifeHours": 0.4
+      },
+      {
+        "route": "subcutaneous",
+        "halfLifeHours": 0.4
+      },
+      {
+        "route": "intravenous",
+        "halfLifeHours": 0.15
+      },
+      {
+        "route": "intranasal",
+        "halfLifeHours": 0.5
+      }
+    ],
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje. Peptid se v žaludku rozloží.",
+      "en": "It does not work by mouth. The peptide is broken down in the stomach."
+    },
+    "metabolism": {
+      "cs": "Rozkládá se v játrech, ledvinách a v krevní plazmě. Odbourávání je rychlé a nezávisí na lécích, které zpracovávají jaterní enzymy.",
+      "en": "Broken down in the liver, kidneys and blood plasma. Clearance is fast and independent of medicines processed by liver enzymes."
+    }
+  },
+  "evidence": {
+    "grade": "A",
+    "summary": {
+      "cs": "Účinnost při těžké hypoglykemii je doložená a nezpochybňovaná. Lék se používá od šedesátých let a jeho místo v léčbě je dané, ne odvozené z nepřímých ukazatelů. Podání do svalu nebo pod kůži probere člověka z hypoglykemického bezvědomí obvykle do deseti až patnácti minut.\n\nDoložené je i použití při zobrazovacích vyšetřeních, kde se využívá jeho vedlejší vlastnost: uvolňuje hladkou svalovinu trávicího traktu, takže se střeva na chvíli přestanou pohybovat a obraz je ostrý.\n\nCo doložené není: jakýkoli přínos glukagonu samotného pro hubnutí. Studie u lidí ukázaly, že samostatné podávání sice zvyšuje výdej energie, ale současně zvyšuje hladinu cukru a jeho účinek rychle mizí. Právě proto se u léků na obezitu nepoužívá glukagon sám, ale molekuly, kde je jeho působení vyvážené.",
+      "en": "Its efficacy in severe hypoglycaemia is documented and undisputed. The medicine has been in use since the 1960s and its place in treatment is established, not inferred from surrogate measures. Injection into muscle or under the skin usually brings a person round from hypoglycaemic unconsciousness within ten to fifteen minutes.\n\nIts use in imaging examinations is documented too, exploiting a side property: it relaxes the smooth muscle of the digestive tract, so the bowel stops moving for a while and the image is sharp.\n\nWhat is not documented: any benefit of glucagon alone for weight loss. Human studies showed that giving it on its own does raise energy expenditure, but it raises blood sugar at the same time and its effect vanishes quickly. That is exactly why obesity drugs do not use glucagon alone but molecules in which its action is balanced."
+    },
+    "humanTrialCount": 12,
+    "largestHumanTrialN": 129,
+    "findings": [
+      {
+        "claim": {
+          "cs": "Podání do svalu při těžké hypoglykemii vede u naprosté většiny pacientů k obnovení vědomí do patnácti minut.",
+          "en": "Intramuscular injection in severe hypoglycaemia restores consciousness within fifteen minutes in the vast majority of patients."
+        },
+        "species": "human",
+        "studyType": "observational",
+        "outcome": "positive",
+        "citation": "Klinické zkušenosti a registrační dokumentace přípravků s glukagonem."
+      },
+      {
+        "claim": {
+          "cs": "Nosní forma byla v přímém srovnání s injekcí do svalu stejně účinná při zvládnutí těžké hypoglykemie.",
+          "en": "The nasal form was equally effective as intramuscular injection in a head-to-head comparison for managing severe hypoglycaemia."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "participantCount": 129,
+        "outcome": "positive",
+        "citation": "Srovnávací studie nosního a injekčního glukagonu, Diabetes Care, 2016."
+      },
+      {
+        "claim": {
+          "cs": "Podávání glukagonu zvyšuje klidový výdej energie, ale současně zvyšuje hladinu cukru a jeho účinek není trvalý.",
+          "en": "Giving glucagon raises resting energy expenditure but at the same time raises blood sugar, and the effect is not sustained."
+        },
+        "species": "human",
+        "studyType": "open_label",
+        "outcome": "mixed",
+        "citation": "Metabolické studie s podáváním glukagonu u zdravých dobrovolníků."
+      },
+      {
+        "claim": {
+          "cs": "Při zobrazovacích vyšetřeních zastavuje pohyb střev a zlepšuje kvalitu obrazu.",
+          "en": "In imaging examinations it stops bowel movement and improves image quality."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "positive",
+        "citation": "Studie glukagonu jako spasmolytika při zobrazovacích vyšetřeních."
+      },
+      {
+        "claim": {
+          "cs": "Účinek závisí na zásobách glykogenu v játrech. U člověka po delším hladovění, po vyčerpávající zátěži nebo po alkoholu může být výrazně slabší nebo žádný.",
+          "en": "The effect depends on liver glycogen stores. In someone after prolonged fasting, exhausting exercise or alcohol it can be markedly weaker or absent."
+        },
+        "species": "human",
+        "studyType": "observational",
+        "outcome": "mixed",
+        "citation": "Klinická literatura k limitům glukagonu při hypoglykemii."
+      }
+    ],
+    "replicationStatus": "independently_replicated"
+  },
+  "risk": {
+    "tier": "R2",
+    "reasons": [
+      {
+        "cs": "Jako záchranný lék při hypoglykemii je riziko nízké a proti riziku neléčené hypoglykemie zanedbatelné. Podává ho běžně laik, často příbuzný pacienta.",
+        "en": "As a rescue medicine in hypoglycaemia the risk is low and negligible against the risk of untreated hypoglycaemia. It is routinely given by a layperson, often a patient's relative."
+      },
+      {
+        "cs": "Riziko roste, když se použije k něčemu jinému. Podávání glukagonu se záměrem zvýšit výdej energie znamená opakovaně zvedat hladinu cukru a vyčerpávat jaterní zásoby.",
+        "en": "The risk grows when it is used for something else. Giving glucagon with the aim of raising energy expenditure means repeatedly driving up blood sugar and depleting liver stores."
+      },
+      {
+        "cs": "Vzácně vyvolává prudkou alergickou reakci a u určitých nádorů nadledvin nebo slinivky může způsobit nebezpečné zvýšení krevního tlaku nebo naopak těžkou hypoglykemii.",
+        "en": "Rarely it triggers a violent allergic reaction, and with certain adrenal or pancreatic tumours it can cause a dangerous rise in blood pressure or, conversely, severe hypoglycaemia."
+      },
+      {
+        "cs": "Spoléhat na glukagon jako na síť pod inzulinem je zrádné. V situacích, kdy jsou jaterní zásoby prázdné, tedy po alkoholu, po hladovění nebo po dlouhé zátěži, nemusí fungovat vůbec.",
+        "en": "Relying on glucagon as a safety net under insulin is treacherous. In situations where liver stores are empty, after alcohol, fasting or prolonged exercise, it may not work at all."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Prudká alergická reakce, vzácně",
+        "en": "Violent allergic reaction, rarely"
+      },
+      {
+        "cs": "Nebezpečné zvýšení krevního tlaku u nádoru dřeně nadledvin",
+        "en": "Dangerous rise in blood pressure with an adrenal medulla tumour"
+      },
+      {
+        "cs": "Odezněním účinku vyvolaný návrat hypoglykemie, pokud po probrání nenásleduje jídlo",
+        "en": "Return of hypoglycaemia as the effect wears off, if no food follows after coming round"
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Opakované podávání kvůli zvýšení výdeje energie vyčerpává jaterní zásoby glykogenu. Ve chvíli, kdy by byly potřeba, mohou chybět.",
+        "en": "Repeated dosing to raise energy expenditure depletes liver glycogen stores. At the moment they would be needed, they may be missing."
+      },
+      {
+        "cs": "Zvýšení hladiny cukru vyvolá odpověď vlastního inzulinu. U někoho následuje po vzestupu propad, který přijde právě ve chvíli, kdy už glukagon nepůsobí.",
+        "en": "The rise in blood sugar triggers a response from the body's own insulin. In some people the rise is followed by a dip, arriving exactly when glucagon no longer acts."
+      },
+      {
+        "cs": "Používání glukagonu jako pojistky při injekčním podávání inzulinu mimo léčbu cukrovky vytváří falešný pocit bezpečí. Kit v šuplíku nenahrazuje záchrannou službu a nepomůže člověku, který je sám a v bezvědomí.",
+        "en": "Using glucagon as insurance when injecting insulin outside diabetes treatment creates a false sense of safety. A kit in a drawer is not a substitute for the emergency services and will not help someone who is alone and unconscious."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Glukagon je protějšek inzulinu. Vylučuje se, když hladina cukru v krvi klesne, a jeho úkolem je ji zvednout.\n\nDělá to hlavně v játrech. Ta si drží zásobu cukru ve formě glykogenu, což je něco jako sbalený řetěz molekul glukózy. Glukagon dá játrům pokyn tenhle řetěz rozbalit a glukózu uvolnit do krve. Zároveň spustí tvorbu nové glukózy z jiných surovin a podpoří uvolňování mastných kyselin z tuku.\n\nZ toho plyne nejdůležitější praktická věc: glukagon žádný cukr do těla nedodává. Jen otevírá skladiště. Když je skladiště prázdné, tedy po delším hladovění, po vyčerpávající zátěži nebo po alkoholu, který tvorbu nové glukózy v játrech blokuje, nemá glukagon co uvolnit.\n\nDruhá vlastnost, kterou využívají zobrazovací vyšetření, je uvolnění hladké svaloviny trávicího traktu. Střeva se na několik minut přestanou pohybovat.\n\nA třetí věc, kvůli které se glukagon dostal do léků na obezitu: zvyšuje klidový výdej energie. Sám o sobě je to k hubnutí nepoužitelné, protože současně zvyšuje cukr. V kombinovaných molekulách je ale tenhle vzestup přebit silnějším signálem GLP-1, takže zůstane jen ta žádoucí část.",
+    "en": "Glucagon is the counterpart of insulin. It is secreted when blood sugar falls, and its job is to raise it.\n\nIt does so mainly in the liver. The liver holds a sugar reserve as glycogen, something like a folded-up chain of glucose molecules. Glucagon instructs the liver to unfold that chain and release the glucose into the blood. It also starts the making of new glucose from other raw materials and promotes the release of fatty acids from fat.\n\nFrom this follows the most important practical point: glucagon supplies no sugar to the body. It only opens the warehouse. When the warehouse is empty, after prolonged fasting, exhausting exercise, or alcohol, which blocks the liver's making of new glucose, glucagon has nothing to release.\n\nA second property, exploited in imaging examinations, is relaxation of the smooth muscle of the digestive tract. The bowel stops moving for a few minutes.\n\nAnd a third thing, which is why glucagon found its way into obesity drugs: it raises resting energy expenditure. On its own that is useless for weight loss, because it raises blood sugar at the same time. In combination molecules, though, that rise is overridden by a stronger GLP-1 signal, leaving only the desirable part."
+  },
+  "mechanismSimple": {
+    "cs": "Je to opak inzulinu: říká játrům, aby pustila do krve uloženou zásobu cukru. Nový cukr do těla nedodá, jen otevře sklad. Když je sklad prázdný, například po alkoholu nebo po dlouhém hladovění, nefunguje.",
+    "en": "It is the opposite of insulin: it tells the liver to release its stored sugar into the blood. It supplies no new sugar, it only opens the store. When the store is empty, after alcohol or a long fast for instance, it does not work."
+  },
+  "claimedUses": [
+    {
+      "cs": "Záchrana při těžké hypoglykemii",
+      "en": "Rescue in severe hypoglycaemia"
+    },
+    {
+      "cs": "Zpomalení pohybu střev při zobrazovacích vyšetřeních",
+      "en": "Slowing bowel movement during imaging examinations"
+    },
+    {
+      "cs": "Zvýšení spalování tuku",
+      "en": "Increasing fat burning"
+    },
+    {
+      "cs": "Pojistka při injekčním podávání inzulinu mimo léčbu cukrovky",
+      "en": "Insurance when injecting insulin outside diabetes treatment"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Rychlý vzestup hladiny cukru z jaterních zásob",
+      "en": "Rapid rise in blood sugar from liver stores"
+    },
+    {
+      "cs": "Obnovení vědomí při hypoglykemickém bezvědomí",
+      "en": "Restoration of consciousness in hypoglycaemic unconsciousness"
+    },
+    {
+      "cs": "Krátkodobé zastavení pohybu střev",
+      "en": "Short-term arrest of bowel movement"
+    },
+    {
+      "cs": "Přechodné zvýšení klidového výdeje energie",
+      "en": "Transient increase in resting energy expenditure"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Glukagon spaluje tuk, takže se dá použít na hubnutí.",
+        "en": "Glucagon burns fat, so it can be used for weight loss."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Že zvyšuje klidový výdej energie a podporuje uvolňování mastných kyselin z tuku, je pravda a je to změřeno.\n\nProblém je ve zbytku bilance. Glukagon současně zvedá hladinu cukru, na což tělo odpoví vlastním inzulinem, a ten uloží, co se dá. Účinek navíc trvá desítky minut, takže by se musel podávat opakovaně přes den.\n\nProto se u léků na obezitu nepoužívá glukagon samotný. Používají se molekuly, kde je glukagonové působení spojené se silnějším signálem GLP-1, který vzestup cukru přebije a přidá tlumení chuti k jídlu. Rozdíl mezi „glukagon hubne\" a „glukagonová složka v kombinované molekule pomáhá\" je v tomhle případě zásadní.",
+        "en": "That it raises resting energy expenditure and promotes the release of fatty acids from fat is true and has been measured.\n\nThe problem is the rest of the balance. Glucagon simultaneously drives up blood sugar, to which the body responds with its own insulin, which stores whatever it can. The effect also lasts tens of minutes, so it would have to be given repeatedly through the day.\n\nThat is why obesity drugs do not use glucagon alone. They use molecules where the glucagon action is joined to a stronger GLP-1 signal that overrides the sugar rise and adds appetite suppression. The difference between \"glucagon makes you lose weight\" and \"a glucagon component in a combination molecule helps\" is fundamental here."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Kdo si píchá inzulin, má s glukagonovým kitem po ruce vystaráno.",
+        "en": "Anyone injecting insulin is covered as long as a glucagon kit is at hand."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Tohle je nejnebezpečnější představa spojená s touhle látkou a stojí za to ji rozebrat.\n\nGlukagon uvolňuje cukr z jaterních zásob. Když jsou prázdné, nefunguje. Prázdné bývají přesně v těch situacích, ve kterých k těžké hypoglykemii nejčastěji dochází: po alkoholu, po dlouhém hladovění, po vyčerpávající zátěži, u někoho, kdo drží nízkosacharidovou stravu.\n\nDruhá věc: kit si člověk v bezvědomí nepíchne sám. Musí být u toho někdo, kdo ví, kde je a jak se používá.\n\nTřetí věc: účinek trvá desítky minut. Pokud po probrání nepřijde jídlo a inzulin v těle ještě působí, hypoglykemie se vrátí.\n\nGlukagonový kit je pro diabetika na inzulinu smysluplné vybavení, které zachraňuje životy. Pojistka, která by ospravedlnila píchání inzulinu bez lékařského důvodu, to není.",
+        "en": "This is the most dangerous notion attached to this substance and it deserves unpacking.\n\nGlucagon releases sugar from liver stores. When they are empty, it does not work. They tend to be empty in exactly the situations where severe hypoglycaemia most often happens: after alcohol, after a long fast, after exhausting exercise, in someone on a low-carbohydrate diet.\n\nSecond: an unconscious person cannot inject the kit themselves. Somebody has to be there who knows where it is and how to use it.\n\nThird: the effect lasts tens of minutes. If no food follows after coming round and insulin is still acting in the body, the hypoglycaemia returns.\n\nA glucagon kit is sensible equipment for a person with diabetes on insulin and it saves lives. What it is not is insurance that would justify injecting insulin without a medical reason."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Je to hormon z těla, takže je neškodný.",
+        "en": "It is a hormone from the body, so it is harmless."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Že jde o přesnou kopii vlastního hormonu, znamená jen tolik, že se s ním tělo umí vypořádat. Neznamená to, že je jedno, kdy a kolik ho přijde.\n\nPodání v okamžiku, kdy tělo cukr nepotřebuje, vede k vzestupu glykemie a k nevolnosti; u opakovaného podávání se vyčerpávají jaterní zásoby. U člověka s nádorem dřeně nadledvin může glukagon vyvolat nebezpečné zvýšení tlaku a u některých nádorů slinivky naopak těžkou hypoglykemii.\n\nTo, že je látka tělu vlastní, je argument o snášenlivosti, ne o bezpečnosti libovolného použití.",
+        "en": "That it is an exact copy of the body's own hormone means only that the body knows how to handle it. It does not mean it is irrelevant when and how much of it arrives.\n\nGiving it at a moment when the body does not need sugar leads to a rise in glucose and to nausea; repeated dosing depletes liver stores. In someone with an adrenal medulla tumour, glucagon can provoke a dangerous rise in blood pressure, and with certain pancreatic tumours, conversely, severe hypoglycaemia.\n\nThat a substance is native to the body is an argument about tolerability, not about the safety of any use whatsoever."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "approved_label",
+    "route": [
+      "intramuscular",
+      "subcutaneous",
+      "intravenous",
+      "intranasal"
+    ],
+    "unit": "mg",
+    "startingDose": "při těžké hypoglykemii 1 mg do svalu nebo pod kůži u dospělých a dětí nad 25 kg; 0,5 mg u dětí pod 25 kg",
+    "maintenanceDose": "opakované podávání není běžné; pokud se člověk do deseti minut neprobere, volá se záchranná služba",
+    "maxReported": "nosní forma 3 mg jednorázově do jedné nosní dírky",
+    "frequency": "jednorázově podle potřeby",
+    "timing": {
+      "cs": "Podává se okamžitě při rozpoznání těžké hypoglykemie, tedy tehdy, když člověk není schopen bezpečně polknout cukr. U člověka při vědomí, který polknout dokáže, je rychlejší a jednodušší podat cukr ústy.",
+      "en": "Given immediately when severe hypoglycaemia is recognised, i.e. when the person cannot safely swallow sugar. In someone conscious who can swallow, giving sugar by mouth is faster and simpler."
+    },
+    "notes": {
+      "cs": "Tohle jsou dávky ze schváleného dávkování, ne komunitní odhad. Přípravky s glukagonem jsou v České republice registrované a na předpis dostupné v lékárně.\n\nDvě věci k podání, které rozhodují víc než přesná dávka. Za prvé, po probrání má člověk co nejdřív sníst něco se sacharidy. Glukagon jen otevřel sklad, který se musí zase doplnit, jinak hladina cukru znovu klesne. Za druhé, i po úspěšném podání je namístě zavolat záchrannou službu, protože příčina hypoglykemie tím vyřešená není.\n\nStarší přípravky přicházejí jako prášek a rozpouštědlo ve dvou částech, které se před podáním musí smíchat. Nejde o ředění v peptidovém smyslu, ale o dva díly jednoho léku a postup je popsán v příbalové informaci. Nové formy, tedy nosní sprej a autoinjektor, tenhle krok odpadají, protože v panice u člověka v bezvědomí je každý úkon navíc riziko.\n\nCo tady záměrně nenajdete, jsou dávky pro použití k hubnutí. Ne proto, že by je nikdo nezkoušel, ale proto, že samostatné podávání glukagonu za tímhle účelem nemá podklad a smysluplné dávkování pro něj neexistuje.",
+      "en": "These are doses from the approved labelling, not a community estimate. Glucagon products are registered in Czechia and available on prescription in pharmacies.\n\nTwo things about administration matter more than the exact dose. First, after coming round the person should eat something with carbohydrate as soon as possible. Glucagon only opened a store that has to be refilled, otherwise blood sugar falls again. Second, even after a successful dose it is right to call the emergency services, because the cause of the hypoglycaemia has not been resolved.\n\nOlder products come as powder and solvent in two parts that must be mixed before use. This is not reconstitution in the peptide sense but two parts of one medicine, and the procedure is described in the package information. The newer forms, the nasal spray and the autoinjector, drop this step, because beside an unconscious person in a panic every extra action is a risk.\n\nWhat you deliberately will not find here are doses for weight-loss use. Not because nobody has tried them, but because giving glucagon alone for that purpose has no grounding and no meaningful dosing exists for it."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "jednorázové podání podle potřeby",
+    "notes": {
+      "cs": "Cyklování se u záchranného léku nepoužívá. Podává se v okamžiku, kdy je potřeba, a nic víc.\n\nJediné pravidelné podávání, které dává smysl, je v nemocnici při vyšetření, kde se využívá zastavení pohybu střev.",
+      "en": "Cycling does not apply to a rescue medicine. It is given at the moment it is needed, and no more.\n\nThe only regular administration that makes sense is in hospital during an examination that exploits the arrest of bowel movement."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      1
+    ],
+    "diluent": "rozpouštědlo dodané v balení, nikoli bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Nesmíchaný přípravek se skladuje podle příbalové informace, obvykle při pokojové teplotě do uvedeného data. Souprava má být na známém a rychle dostupném místě, protože se používá v naléhavé situaci.",
+      "en": "The unmixed product is stored per the package information, usually at room temperature until the stated date. The kit should be in a known and quickly reachable place, because it is used in an emergency."
+    },
+    "storageReconstituted": {
+      "cs": "Smíchaný roztok se podává ihned a zbytek se nepoužívá. Neskladuje se, na rozdíl od naředěných peptidů z šedého trhu.",
+      "en": "The mixed solution is given at once and the remainder is not used. It is not stored, unlike reconstituted grey-market peptides."
+    },
+    "lightSensitive": false,
+    "notes": {
+      "cs": "Zdejší „ředění\" je něco jiného než u ostatních látek v databázi. Nejde o odhad koncentrace, ale o smíchání dvou dílů jednoho registrovaného léku podle návodu: rozpouštědlo ze stříkačky se vstříkne do lahvičky s práškem, obsah se rozpustí a natáhne zpět.\n\nCelý úkon má trvat desítky sekund a dělá ho člověk, který je vyděšený a stojí nad někým v bezvědomí. Právě proto vznikly nosní a autoinjektorové formy, u kterých se nemíchá nic.\n\nDoporučení, které se vyplatí: kdo má kit doma kvůli někomu blízkému, měl by si postup jednou nanečisto přečíst a projít dřív, než ho bude potřebovat.",
+      "en": "The \"reconstitution\" here is something other than with the rest of the database. It is not an estimate of concentration but the mixing of two parts of one registered medicine per instructions: the solvent from the syringe is injected into the vial of powder, the contents dissolve and are drawn back up.\n\nThe whole action should take tens of seconds and is done by someone frightened, standing over an unconscious person. That is exactly why the nasal and autoinjector forms exist, where nothing is mixed.\n\nOne recommendation worth following: anyone keeping a kit at home for someone close should read through and rehearse the procedure once before they need it."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [
+      {
+        "cs": "Nevolnost",
+        "en": "Nausea"
+      },
+      {
+        "cs": "Zvracení",
+        "en": "Vomiting"
+      }
+    ],
+    "common": [
+      {
+        "cs": "Bolest hlavy",
+        "en": "Headache"
+      },
+      {
+        "cs": "Zvýšení tepové frekvence",
+        "en": "Increased heart rate"
+      },
+      {
+        "cs": "Podráždění nosu a slzení u nosní formy",
+        "en": "Nasal irritation and watering eyes with the nasal form"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Přechodné zvýšení krevního tlaku",
+        "en": "Transient rise in blood pressure"
+      },
+      {
+        "cs": "Bolest břicha",
+        "en": "Abdominal pain"
+      },
+      {
+        "cs": "Návrat hypoglykemie po odeznění účinku",
+        "en": "Return of hypoglycaemia after the effect wears off"
+      }
+    ],
+    "serious": [
+      {
+        "cs": "Prudká alergická reakce",
+        "en": "Violent allergic reaction"
+      },
+      {
+        "cs": "Nebezpečné zvýšení krevního tlaku u nádoru dřeně nadledvin",
+        "en": "Dangerous rise in blood pressure with an adrenal medulla tumour"
+      },
+      {
+        "cs": "Těžká hypoglykemie u nádoru slinivky vylučujícího inzulin",
+        "en": "Severe hypoglycaemia with an insulin-secreting pancreatic tumour"
+      }
+    ],
+    "frequencyDataSource": "postmarketing",
+    "onsetTiming": {
+      "cs": "Nevolnost a zvracení přicházejí obvykle krátce po podání a trvají desítky minut. U člověka, který se právě probral z bezvědomí, je to nepříjemné hlavně proto, že mu to ztěžuje snědení jídla, které potřebuje.",
+      "en": "Nausea and vomiting usually come shortly after the dose and last tens of minutes. In someone who has just come round from unconsciousness this is awkward mainly because it makes eating the food they need harder."
+    },
+    "reversibility": {
+      "cs": "Účinky odezní během desítek minut, protože se látka rychle rozkládá. To je u záchranného léku podstatná vlastnost.",
+      "en": "The effects wear off within tens of minutes, because the substance breaks down quickly. In a rescue medicine that is an essential property."
+    },
+    "note": {
+      "cs": "Údaje pocházejí z desetiletí používání v běžné praxi. U nežádoucích účinků stojí za pozornost, že nevolnost je zároveň příznakem hypoglykemie samotné, takže se obojí často nedá odlišit.",
+      "en": "The data come from decades of routine use. Among adverse effects it is worth noting that nausea is also a symptom of hypoglycaemia itself, so the two often cannot be told apart."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Nádor dřeně nadledvin (feochromocytom)",
+        "en": "Adrenal medulla tumour (phaeochromocytoma)"
+      },
+      {
+        "cs": "Nádor slinivky vylučující inzulin (inzulinom)",
+        "en": "Insulin-secreting pancreatic tumour (insulinoma)"
+      },
+      {
+        "cs": "Prokázaná přecitlivělost na glukagon",
+        "en": "Documented hypersensitivity to glucagon"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Vyčerpané jaterní zásoby glykogenu po delším hladovění nebo po alkoholu, kdy může být účinek slabý",
+        "en": "Depleted liver glycogen after prolonged fasting or alcohol, when the effect may be weak"
+      },
+      {
+        "cs": "Nedostatečnost nadledvin",
+        "en": "Adrenal insufficiency"
+      },
+      {
+        "cs": "Chronické hladovění nebo těžká podvýživa",
+        "en": "Chronic starvation or severe malnutrition"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Lidé užívající inzulin mimo léčbu cukrovky",
+          "en": "People using insulin outside diabetes treatment"
+        },
+        "concern": {
+          "cs": "Glukagonový kit se v této situaci často drží jako pojistka. Právě tady je nejméně spolehlivý: kdo si píchá inzulin s nízkým příjmem sacharidů nebo po zátěži, má jaterní zásoby nízké a glukagon nemá co uvolnit. Sám si ho navíc v bezvědomí nepodá.",
+          "en": "A glucagon kit is often kept as insurance in this situation. This is exactly where it is least reliable: someone injecting insulin on a low carbohydrate intake or after exercise has low liver stores, and glucagon has nothing to release. They also cannot give it to themselves while unconscious."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé používající glukagon k hubnutí",
+          "en": "People using glucagon for weight loss"
+        },
+        "concern": {
+          "cs": "Není k tomu určen a podklad pro to neexistuje. Opakované podávání zvyšuje hladinu cukru, vyvolává nevolnost a vyčerpává jaterní zásoby. Smysluplné dávkování pro tenhle účel nikdo nestanovil.",
+          "en": "It is not intended for this and there is no basis for it. Repeated dosing raises blood sugar, provokes nausea and depletes liver stores. Nobody has established meaningful dosing for this purpose."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Malé děti",
+          "en": "Small children"
+        },
+        "concern": {
+          "cs": "Dávka se u dětí pod 25 kg snižuje na polovinu. Nosní forma má vlastní věkové omezení uvedené v příbalové informaci.",
+          "en": "The dose is halved in children under 25 kg. The nasal form has its own age limit stated in the package information."
+        },
+        "severity": "caution"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Při těžké hypoglykemii v těhotenství se glukagon použít může; neléčená hypoglykemie je nebezpečnější. Přes placentu prakticky neprochází.",
+          "en": "In severe hypoglycaemia during pregnancy glucagon may be used; untreated hypoglycaemia is more dangerous. It practically does not cross the placenta."
+        },
+        "severity": "caution"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Betablokátory",
+        "description": {
+          "cs": "Kombinace může vést k výraznějšímu vzestupu tlaku a tepové frekvence, než je obvyklé.",
+          "en": "The combination can lead to a more marked rise in blood pressure and heart rate than usual."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Warfarin",
+        "description": {
+          "cs": "Glukagon může zesílit jeho účinek na srážlivost krve.",
+          "en": "Glucagon can amplify its effect on blood clotting."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Indometacin",
+        "description": {
+          "cs": "Může zabránit tomu, aby glukagon hladinu cukru zvýšil, a paradoxně ji dál snížit.",
+          "en": "It can prevent glucagon from raising blood sugar and, paradoxically, lower it further."
+        },
+        "severity": "high",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Alkohol",
+        "description": {
+          "cs": "Alkohol blokuje tvorbu nové glukózy v játrech. Hypoglykemie po alkoholu je proto ta, u které glukagon selhává nejčastěji.",
+          "en": "Alcohol blocks the liver's production of new glucose. Hypoglycaemia after alcohol is therefore the kind where glucagon fails most often."
+        },
+        "severity": "high",
+        "evidenceBasis": "documented"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Nedojde k probrání do deseti minut po podání: okamžitě volat záchrannou službu",
+        "en": "No recovery within ten minutes of the dose: call the emergency services immediately"
+      },
+      {
+        "cs": "Otok obličeje, dušnost nebo vyrážka po podání",
+        "en": "Swelling of the face, breathlessness or a rash after the dose"
+      },
+      {
+        "cs": "Opakovaný návrat příznaků nízkého cukru po odeznění účinku",
+        "en": "Repeated return of low blood sugar symptoms after the effect wears off"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Hladina cukru po probrání, opakovaně po dobu následujících hodin",
+        "en": "Blood sugar after recovery, repeatedly over the following hours"
+      },
+      {
+        "cs": "Příjem sacharidů bezprostředně po probrání",
+        "en": "Carbohydrate intake immediately after recovery"
+      },
+      {
+        "cs": "Datum použitelnosti soupravy a její dostupné umístění",
+        "en": "The kit's expiry date and its accessible location"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "semaglutid",
+      "relationship": "community_practice",
+      "rationale": {
+        "cs": "Souběh vzniká u diabetiků, kteří užívají semaglutid a zároveň mají doma glukagonový kit. To je zcela namístě, jen je dobré vědět, kdy je kit potřeba a kdy ne.\n\nSemaglutid samotný hypoglykemii nezpůsobuje, protože zesiluje vylučování inzulinu jen tehdy, když je cukr vysoko. Nebezpečí vzniká v kombinaci s inzulinem nebo s deriváty sulfonylurey, a právě tam má kit své místo.\n\nSamostatná poznámka: semaglutid zpomaluje vyprazdňování žaludku, takže cukr snědený po probrání se vstřebá pomaleji než obvykle. Účinek glukagonu mezitím může odeznít.",
+        "en": "The overlap arises in people with diabetes taking semaglutide who also keep a glucagon kit at home. That is entirely appropriate; it is just worth knowing when the kit is needed and when not.\n\nSemaglutide alone does not cause hypoglycaemia, because it boosts insulin secretion only when sugar is high. The danger arises in combination with insulin or sulfonylureas, and that is where the kit belongs.\n\nA separate note: semaglutide slows stomach emptying, so sugar eaten after recovery is absorbed more slowly than usual. The glucagon effect may wear off in the meantime."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Zpomalené vstřebávání cukru snědeného po probrání kvůli zpomalenému vyprazdňování žaludku",
+          "en": "Slowed absorption of sugar eaten after recovery because of delayed stomach emptying"
+        },
+        {
+          "cs": "Falešný pocit, že kit řeší i hypoglykemii způsobenou jinou příčinou než inzulinem",
+          "en": "A false sense that the kit also solves hypoglycaemia caused by something other than insulin"
+        }
+      ]
+    },
+    {
+      "partnerId": "retatrutid",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Retatrutid obsahuje glukagonové působení přímo ve své molekule, vyvážené silnějším signálem GLP-1 a GIP. Přidat k němu samotný glukagon znamená přidat tutéž složku znovu, tentokrát bez protiváhy.\n\nVýsledkem není silnější spalování, ale vzestup hladiny cukru a nevolnost, tedy přesně to, čemu se konstrukce kombinované molekuly vyhýbá.",
+        "en": "Retatrutide contains glucagon action within its own molecule, balanced by a stronger GLP-1 and GIP signal. Adding glucagon on top means adding the same component again, this time with no counterweight.\n\nThe result is not stronger burning but a rise in blood sugar and nausea, precisely what the design of the combination molecule avoids."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Vzestup hladiny cukru bez protiváhy, kterou má kombinovaná molekula zabudovanou",
+          "en": "A rise in blood sugar without the counterweight built into the combination molecule"
+        },
+        {
+          "cs": "Sečtená nevolnost u dvou látek, které ji každá způsobují samostatně",
+          "en": "Additive nausea from two substances that each cause it alone"
+        }
+      ]
+    },
+    {
+      "partnerId": "pramlintid",
+      "relationship": "avoid",
+      "rationale": {
+        "cs": "Pramlintid tlumí vylučování vlastního glukagonu. Podávat glukagon člověku, který pramlintid užívá, tedy není nesmysl a v případě hypoglykemie je namístě.\n\nProblém je jinde: pramlintid navíc zpomaluje vyprazdňování žaludku, takže cukr podaný ústy po probrání přichází později. Kombinace obou vlastností dělá z hypoglykemie u pramlintidu situaci, která se hůř zvládá, a to je důvod k opatrnosti při každém plánovaném souběhu obou látek mimo tuhle záchrannou situaci.",
+        "en": "Pramlintide suppresses the secretion of the body's own glucagon. Giving glucagon to someone taking pramlintide is therefore not absurd and is appropriate in hypoglycaemia.\n\nThe problem lies elsewhere: pramlintide also slows stomach emptying, so sugar given by mouth after recovery arrives later. The combination of both properties makes hypoglycaemia on pramlintide harder to manage, which is reason for caution about any planned pairing of the two substances outside that rescue situation."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Opožděné vstřebání cukru podaného ústy po probrání",
+          "en": "Delayed absorption of sugar given by mouth after recovery"
+        },
+        {
+          "cs": "Vyšší pravděpodobnost, že se hypoglykemie po odeznění účinku glukagonu vrátí",
+          "en": "A higher chance that hypoglycaemia returns once the glucagon effect wears off"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "approved_drug",
+    "detail": {
+      "cs": "Registrovaný léčivý přípravek v Evropské unii i ve Spojených státech, dostupný v injekční, nosní a autoinjektorové formě.",
+      "en": "A registered medicinal product in the European Union and the United States, available in injection, nasal and autoinjector forms."
+    },
+    "approvedIndications": [
+      {
+        "cs": "Léčba těžké hypoglykemie u dospělých a dětí s cukrovkou léčenou inzulinem",
+        "en": "Treatment of severe hypoglycaemia in adults and children with insulin-treated diabetes"
+      },
+      {
+        "cs": "Zpomalení pohybu trávicího traktu při zobrazovacích a endoskopických vyšetřeních",
+        "en": "Slowing gastrointestinal motility during imaging and endoscopic examinations"
+      }
+    ],
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice registrovaný a v lékárnách na předpis dostupný. Diabetikům léčeným inzulinem se doporučuje mít soupravu doma a naučit blízké, jak se používá.\n\nJe to jeden z mála záznamů v této databázi, kde se hodí říct opak obvyklého varování: pokud někdo v okolí užívá inzulin, mít tenhle lék po ruce dává smysl a stojí za to vědět, jak se podává.",
+      "en": "Registered in Czechia and available in pharmacies on prescription. People with insulin-treated diabetes are advised to keep a kit at home and teach those close to them how to use it.\n\nIt is one of the few entries in this database where the opposite of the usual warning fits: if someone around you uses insulin, having this medicine at hand makes sense and it is worth knowing how it is given."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 24,
+    "glyph": "metabolic"
+  },
+  "sources": [
+    {
+      "title": "Souhrn údajů o přípravku GlucaGen (EMA)",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/glucagen",
+      "type": "regulatory"
+    },
+    {
+      "title": "Nasal glucagon versus intramuscular glucagon for severe hypoglycaemia",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=nasal+glucagon+severe+hypoglycemia+randomized",
+      "type": "pubmed"
+    },
+    {
+      "title": "Glucagon and energy expenditure in humans",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=glucagon+energy+expenditure+humans",
+      "type": "pubmed"
+    },
+    {
+      "title": "Přehled publikací ke glukagonu na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=glucagon+hypoglycemia+treatment",
+      "type": "pubmed"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

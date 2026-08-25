@@ -1,0 +1,706 @@
+{
+  "id": "mazdutid",
+  "name": "Mazdutid",
+  "aliases": [
+    "LY3305677",
+    "IBI362",
+    "mazdutide"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "synthetic_peptide_analog",
+  "classNote": {
+    "cs": "Syntetický analog oxyntomodulinu, tedy přírodního střevního hormonu, který sám o sobě působí na receptor GLP-1 i na receptor glukagonu. Molekula byla upravena tak, aby vydržela v těle týden, a nese navázanou mastnou kyselinu.\n\nJednopísmenná sekvence se tu neuvádí, protože kromě běžných aminokyselin obsahuje i upravená místa, která se takto zapsat nedají.",
+    "en": "A synthetic analogue of oxyntomodulin, a natural gut hormone that by itself acts on both the GLP-1 receptor and the glucagon receptor. The molecule was engineered to last a week in the body and carries an attached fatty acid.\n\nNo single-letter sequence is given here, because besides ordinary amino acids it contains modified positions that cannot be written that way."
+  },
+  "categories": [
+    "metabolic"
+  ],
+  "primaryCategory": "metabolic",
+  "history": {
+    "discoveredYear": 2018,
+    "discoveredBy": "Eli Lilly, dále vyvinuto firmou Innovent Biologics",
+    "originalPurpose": {
+      "cs": "Vznikl jako lék na obezitu a cukrovku 2. typu. Myšlenka byla stejná jako u pozdějšího retatrutidu: k tlumení chuti k jídlu přidat glukagonový signál, který zvyšuje výdej energie.\n\nEli Lilly molekulu vytvořila a v roce 2019 předala práva na vývoj v Číně firmě Innovent. Celý klinický program tak proběhl v Číně a to je pro pochopení dostupných dat důležité.",
+      "en": "It was created as a drug for obesity and type 2 diabetes. The idea was the same as in the later retatrutide: add a glucagon signal that raises energy expenditure to the suppression of appetite.\n\nEli Lilly created the molecule and in 2019 handed development rights in China to Innovent. The entire clinical programme therefore ran in China, which matters for understanding the available data."
+    },
+    "milestones": [
+      {
+        "year": 2019,
+        "event": {
+          "cs": "Innovent přebírá vývoj pro čínský trh a zahajuje klinické studie.",
+          "en": "Innovent takes over development for the Chinese market and begins clinical trials."
+        }
+      },
+      {
+        "year": 2024,
+        "event": {
+          "cs": "Zveřejněna registrační studie fáze 3 u obezity (GLORY-1) na 610 čínských dospělých. Při dávce 6 mg týdně činil rozdíl proti placebu přibližně 13 % tělesné hmotnosti po 32 týdnech.",
+          "en": "The pivotal phase 3 obesity trial (GLORY-1) in 610 Chinese adults was published. At 6 mg weekly the difference from placebo was roughly 13 % of body weight at 32 weeks."
+        }
+      },
+      {
+        "year": 2025,
+        "event": {
+          "cs": "Čínská léková agentura schválila mazdutid pro dlouhodobou léčbu nadváhy a obezity. Je to první schválený dvojitý agonista glukagonového receptoru a receptoru GLP-1 na světě.",
+          "en": "The Chinese drug agency approved mazdutide for long-term treatment of overweight and obesity. It is the world's first approved dual glucagon and GLP-1 receptor agonist."
+        }
+      },
+      {
+        "year": 2025,
+        "event": {
+          "cs": "Následuje čínské schválení také pro kontrolu glykemie u dospělých s cukrovkou 2. typu.",
+          "en": "Chinese approval followed for glycaemic control in adults with type 2 diabetes as well."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "V Číně registrovaný lék, jinde ve světě ne. V Evropské unii ani ve Spojených státech žádost o registraci podanou nemá, takže tam nejde o schválený přípravek a nikdo jej tam nesmí prodávat k humánnímu použití.\n\nMimo Čínu se proto objevuje jen jako prášek ve vialkách od dodavatelů z šedého trhu. Ti nekopírují čínský lék, ale strukturu z odborné literatury.",
+      "en": "A registered medicine in China, nowhere else in the world. It has no marketing application filed in the European Union or the United States, so there it is not an approved product and nobody may sell it there for human use.\n\nOutside China it therefore appears only as powder in vials from grey-market suppliers. They are not copying the Chinese medicine but the structure from the scientific literature."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeHours": 150,
+    "halfLifeRange": "přibližně 6 dní",
+    "halfLifeSource": "human_pk_study",
+    "halfLifeSourceCitation": "Farmakokinetická data ze studií fáze 1 (Eli Lilly, Innovent)",
+    "halfLifeNote": {
+      "cs": "Poločas kolem šesti dní umožňuje podávání jednou týdně. Zajišťuje jej navázaná mastná kyselina, která molekulu drží na krevním albuminu.\n\nPublikované hodnoty se mezi studiemi mírně liší, ale všechny jsou dost dlouhé na týdenní interval. Praktický důsledek je stejný jako u ostatních týdenních látek této skupiny: ustálená hladina nastane až po čtyřech až pěti týdnech a zvyšovat dávku dřív znamená reagovat na hladinu, která ještě neskončila růst.",
+      "en": "A half-life of about six days allows once-weekly dosing. It comes from the attached fatty acid, which keeps the molecule bound to blood albumin.\n\nPublished values differ slightly between studies, but all are long enough for a weekly interval. The practical consequence is the same as for other weekly substances in this class: steady state arrives only after four to five weeks, and raising the dose sooner means reacting to a level that has not finished rising."
+    },
+    "routeSpecific": [
+      {
+        "route": "subcutaneous",
+        "halfLifeHours": 150
+      }
+    ],
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje. Peptid se v trávicím traktu rozloží dřív, než se vstřebá.",
+      "en": "It does not work by mouth. The peptide is broken down in the digestive tract before it can be absorbed."
+    },
+    "metabolism": {
+      "cs": "Rozkládá se štěpením peptidové kostry v tkáních. Jaterní enzymy, které zpracovávají běžné léky, nezatěžuje, takže klasické lékové interakce na této úrovni nejsou očekávané.",
+      "en": "Degraded by cleavage of the peptide backbone in tissues. It does not burden the liver enzymes that process ordinary medicines, so classic drug interactions at that level are not expected."
+    },
+    "steadyStateNote": {
+      "cs": "Ustálený stav nastává po čtyřech až pěti týdnech na stejné dávce.",
+      "en": "Steady state is reached after four to five weeks on the same dose."
+    }
+  },
+  "evidence": {
+    "grade": "A",
+    "summary": {
+      "cs": "Existují dokončené registrační studie fáze 3 u obezity i u cukrovky 2. typu, na jejichž základě látku schválil čínský lékový úřad. To je nejvyšší úroveň důkazů, jakou peptid může mít.\n\nJe u toho ale omezení, které se v nabídkách neuvádí: prakticky všechna data pocházejí z čínské populace a od jednoho sponzora. To neznamená, že jsou špatná, ale zatím se neví, zda stejná čísla platí i u lidí s výrazně vyšší výchozí hmotností, kteří tvoří většinu pacientů na Západě. Čínské studie začínaly u průměrného indexu tělesné hmotnosti kolem 32, západní studie obvykle kolem 38.\n\nCo dále chybí: výsledky delší než přibližně rok a jakákoli data o dopadu na srdeční příhody a úmrtnost. U starších léků této skupiny takové studie existují a právě ony rozhodly, že se předepisují i lidem s vysokým kardiovaskulárním rizikem.",
+      "en": "Completed pivotal phase 3 trials exist in both obesity and type 2 diabetes, on which basis the Chinese drug regulator approved the substance. That is the highest level of evidence a peptide can have.\n\nThere is a caveat the listings omit: practically all data come from a Chinese population and from a single sponsor. That does not make them bad, but it is not yet known whether the same figures hold in people with a much higher starting weight, who make up most patients in the West. The Chinese trials started at an average body mass index around 32, Western trials usually around 38.\n\nAlso missing: results beyond roughly a year, and any data on the impact on cardiac events and mortality. Older drugs in this class have such trials, and those are what decided that they are prescribed even to people at high cardiovascular risk."
+    },
+    "humanTrialCount": 6,
+    "largestHumanTrialN": 610,
+    "findings": [
+      {
+        "claim": {
+          "cs": "U čínských dospělých s nadváhou nebo obezitou vedlo podávání 6 mg týdně po 32 týdnech k úbytku přibližně o 13 % tělesné hmotnosti víc než u placeba.",
+          "en": "In Chinese adults with overweight or obesity, 6 mg weekly for 32 weeks produced a weight loss roughly 13 % of body weight greater than placebo."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "participantCount": 610,
+        "durationWeeks": 32,
+        "outcome": "positive",
+        "citation": "Registrační studie fáze 3 GLORY-1 u obezity, 2024."
+      },
+      {
+        "claim": {
+          "cs": "U cukrovky 2. typu snížilo podávání glykovaný hemoglobin a tělesnou hmotnost víc než porovnávaný dulaglutid.",
+          "en": "In type 2 diabetes, treatment lowered glycated haemoglobin and body weight more than the comparator dulaglutide."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "participantCount": 731,
+        "durationWeeks": 28,
+        "outcome": "positive",
+        "citation": "Studie fáze 3 DREAMS-2 u cukrovky 2. typu, 2024."
+      },
+      {
+        "claim": {
+          "cs": "Zobrazovací podstudie ukázala pokles obsahu tuku v játrech a úbytek viscerálního tuku větší, než by odpovídalo samotnému poklesu hmotnosti.",
+          "en": "An imaging substudy showed a fall in liver fat content and a loss of visceral fat greater than the drop in body weight alone would account for."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "positive",
+        "citation": "Zobrazovací podstudie programu fáze 2 a 3, 2023 a 2024."
+      },
+      {
+        "claim": {
+          "cs": "Trávicí nežádoucí účinky byly nejčastějším důvodem ukončení účasti a jejich výskyt rostl s rychlostí zvyšování dávky.",
+          "en": "Digestive adverse effects were the most common reason for dropping out and their incidence rose with the speed of dose escalation."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "mixed",
+        "citation": "Souhrn bezpečnostních dat programu fáze 3, 2024."
+      },
+      {
+        "claim": {
+          "cs": "U části účastníků došlo k přechodnému vzestupu srdeční frekvence a k mírnému vzestupu jaterních enzymů, obojí se při setrvání na dávce upravovalo.",
+          "en": "Some participants had a transient rise in heart rate and a mild rise in liver enzymes, both settling while the dose was held."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "mixed",
+        "citation": "Bezpečnostní sledování v programu fáze 3, 2024."
+      }
+    ],
+    "replicationStatus": "single_group_only"
+  },
+  "risk": {
+    "tier": "R2",
+    "reasons": [
+      {
+        "cs": "Rozsáhlá humánní bezpečnostní data existují a jsou z registračních studií, ale sahají zhruba do jednoho roku a pocházejí z jedné populace.",
+        "en": "Extensive human safety data exist and come from pivotal trials, but they reach about one year and come from a single population."
+      },
+      {
+        "cs": "Glukagonová složka zvyšuje výdej energie, ale také může zvýšit hladinu cukru a srdeční frekvenci. Je to ta část molekuly, se kterou je nejméně dlouhodobých zkušeností.",
+        "en": "The glucagon component raises energy expenditure but can also raise blood sugar and heart rate. It is the part of the molecule with the least long-term experience."
+      },
+      {
+        "cs": "Mimo Čínu není registrovaný. Co se prodává na Západě, není čínský lék, ale prášek bez kontroly jakosti.",
+        "en": "Outside China it is not registered. What is sold in the West is not the Chinese medicine but powder with no quality control."
+      },
+      {
+        "cs": "Rychlý úbytek hmotnosti nese vlastní rizika bez ohledu na to, čím je způsoben: ztrátu svalové hmoty, žlučové kameny a nedostatečný příjem bílkovin.",
+        "en": "Rapid weight loss carries its own risks whatever causes it: muscle loss, gallstones and inadequate protein intake."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Těžké zvracení a průjem vedoucí k odvodnění",
+        "en": "Severe vomiting and diarrhoea leading to dehydration"
+      },
+      {
+        "cs": "Zánět slinivky břišní, u této skupiny látek hlášený vzácně",
+        "en": "Pancreatitis, reported rarely for this class of substances"
+      },
+      {
+        "cs": "Vzestup jaterních enzymů",
+        "en": "Rise in liver enzymes"
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Glukagon zvyšuje hladinu cukru. Ve studiích to převážila silnější složka GLP-1, ale u člověka, který si glykemii nekontroluje a titruje si sám, to je otevřená otázka.",
+        "en": "Glucagon raises blood sugar. In trials the stronger GLP-1 component outweighed this, but in someone who does not check their glucose and self-titrates it is an open question."
+      },
+      {
+        "cs": "Data z čínské populace se nemusí bez úprav přenášet na lidi s výrazně vyšší výchozí hmotností. Dávky odvozené z čínských studií mohou být u nich jinak účinné i jinak snášené.",
+        "en": "Data from a Chinese population may not transfer unchanged to people with a much higher starting weight. Doses derived from the Chinese trials may differ there in both effect and tolerability."
+      },
+      {
+        "cs": "U hlodavců byly u této skupiny látek pozorovány nádory z C buněk štítné žlázy. U lidí to potvrzeno nebylo, ale je to důvod opatrnosti u dědičných nádorových syndromů štítné žlázy.",
+        "en": "In rodents this class of substances produced thyroid C-cell tumours. It has not been confirmed in humans, but it is why caution applies with hereditary thyroid tumour syndromes."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Mazdutid napodobuje dva hormony najednou: GLP-1 a glukagon.\n\nSložka GLP-1 zpomaluje vyprazdňování žaludku a v mozku tlumí hlad. To je stejný princip jako u semaglutidu.\n\nSložka glukagonu působí opačným směrem, než by člověk čekal od léku na hubnutí. Glukagon je hormon, který tělu říká, aby zásoby uvolnilo a spálilo. Zvyšuje klidový výdej energie a v játrech podporuje odbourávání tuku. Sám o sobě by ale také zvedal hladinu cukru, což je nežádoucí.\n\nRovnováha mezi oběma signály je proto celý trik. U mazdutidu převažuje působení na GLP-1, takže výsledkem je pokles cukru navzdory glukagonové složce. Zároveň zůstává dost glukagonového účinku na to, aby se projevil na výdeji energie a na jaterním tuku.\n\nTím se vysvětluje pozorování ze zobrazovacích podstudií: úbytek jaterního a viscerálního tuku byl větší, než by odpovídalo prostému poklesu hmotnosti.",
+    "en": "Mazdutide mimics two hormones at once: GLP-1 and glucagon.\n\nThe GLP-1 component slows stomach emptying and dampens hunger in the brain. That is the same principle as semaglutide.\n\nThe glucagon component works in the opposite direction from what one would expect of a weight-loss drug. Glucagon is the hormone that tells the body to release stores and burn them. It raises resting energy expenditure and promotes fat breakdown in the liver. On its own it would also raise blood sugar, which is unwanted.\n\nThe balance between the two signals is therefore the whole trick. In mazdutide the GLP-1 action predominates, so the result is a fall in blood sugar despite the glucagon component. At the same time enough glucagon effect remains to show up in energy expenditure and liver fat.\n\nThat explains the observation from the imaging substudies: the loss of liver and visceral fat was greater than a simple drop in weight would account for."
+  },
+  "mechanismSimple": {
+    "cs": "Tlumí hlad a zároveň mírně zvyšuje spalování. Je to první lék s glukagonovou složkou, který se dostal až ke schválení, zatím ale jen v Číně.",
+    "en": "It suppresses hunger and at the same time mildly increases burning. It is the first drug with a glucagon component to reach approval, so far only in China."
+  },
+  "claimedUses": [
+    {
+      "cs": "Léčba obezity a nadváhy",
+      "en": "Treatment of obesity and overweight"
+    },
+    {
+      "cs": "Cukrovka 2. typu",
+      "en": "Type 2 diabetes"
+    },
+    {
+      "cs": "Ztukovatění jater",
+      "en": "Fatty liver disease"
+    },
+    {
+      "cs": "Cílené snížení viscerálního tuku",
+      "en": "Targeted reduction of visceral fat"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Úbytek hmotnosti přibližně o 13 % větší než u placeba po 32 týdnech",
+      "en": "Weight loss roughly 13 % greater than placebo at 32 weeks"
+    },
+    {
+      "cs": "Snížení glykovaného hemoglobinu u cukrovky 2. typu",
+      "en": "Reduced glycated haemoglobin in type 2 diabetes"
+    },
+    {
+      "cs": "Pokles obsahu tuku v játrech",
+      "en": "Reduced liver fat content"
+    },
+    {
+      "cs": "Přechodné zvýšení srdeční frekvence",
+      "en": "Transient increase in heart rate"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Je schválený, takže je to bezpečný lék jako semaglutid.",
+        "en": "It is approved, so it is a safe medicine like semaglutide."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Schválený je v Číně, na základě čínských studií, pro čínské pacienty. To je poctivé schválení a nemá smysl ho zlehčovat. Nedělá z něj ale lék, který by někdo v Evropě mohl dostat na předpis a s ním i příbalový leták, kontrolovanou jakost a lékaře, který ho sleduje.\n\nDruhý rozdíl je v množství zkušeností. U semaglutidu jsou za sebou roky používání u milionů lidí a studie na srdeční příhody. U mazdutidu je za sebou registrační program a první rok na trhu v jedné zemi.\n\nA hlavně: vialka od dodavatele není ten schválený lék. Schválení se vztahuje na konkrétní výrobní linku a konkrétní přípravek, ne na název látky.",
+        "en": "It is approved in China, on the basis of Chinese trials, for Chinese patients. That is a genuine approval and there is no point belittling it. But it does not make it a medicine anyone in Europe could get on prescription, along with a package leaflet, controlled quality and a doctor monitoring them.\n\nThe second difference is the amount of experience. Semaglutide has years of use in millions of people and cardiac outcome trials behind it. Mazdutide has a registration programme and a first year on the market in one country.\n\nAnd above all: a vial from a supplier is not that approved medicine. Approval covers a specific production line and a specific product, not the name of a substance."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Díky glukagonové složce spaluje tuk i bez omezení jídla.",
+        "en": "Thanks to the glucagon component it burns fat even without eating less."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Zvýšení výdeje energie je reálné a měřitelné, ale je to menší část celkového účinku. Rozhodující podíl na úbytku má i tady snížený příjem potravy.\n\nÚčastníci studií navíc dostávali dietní doporučení a byli sledováni. Studie, která by látku samotnou porovnávala s látkou plus dietou, neproběhla, takže tvrzení „funguje i bez změny jídelníčku\" nemá o co se opřít.",
+        "en": "The increase in energy expenditure is real and measurable, but it is the smaller part of the total effect. Here too the decisive share of the loss comes from reduced food intake.\n\nTrial participants also received dietary advice and were monitored. No trial compared the substance alone against the substance plus diet, so the claim \"it works without changing your diet\" has nothing to stand on."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Čínské studie ukázaly menší úbytek než tirzepatid, takže je slabší.",
+        "en": "The Chinese trials showed less weight loss than tirzepatide, so it is weaker."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Čísla z různých studií se takhle porovnávat nedají. Čínští účastníci měli výrazně nižší výchozí hmotnost a v absolutních kilogramech i v procentech je u nich prostor k úbytku menší. Testovaly se také nižší dávky a kratší doba.\n\nPřímé porovnání s tirzepatidem v jedné studii se stejnými pravidly neproběhlo. Dokud proběhne, je pořadí těchto dvou látek otevřená otázka, ne fakt.",
+        "en": "Figures from different trials cannot be compared this way. The Chinese participants had a markedly lower starting weight, and both in absolute kilograms and in percentage terms they have less room to lose. Lower doses and a shorter duration were also tested.\n\nNo head-to-head comparison with tirzepatide in one trial under the same rules has been done. Until it is, the ranking of these two substances is an open question, not a fact."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "approved_label",
+    "route": [
+      "subcutaneous"
+    ],
+    "unit": "mg",
+    "startingDose": "4 mg týdně po dobu čtyř týdnů (čínské schválené dávkování u obezity)",
+    "maintenanceDose": "6 mg týdně; u cukrovky 2. typu se používají nižší dávky",
+    "maxReported": "9 mg týdně (testováno ve studii vyšších dávek)",
+    "titrationSchedule": "z 4 mg na 6 mg po čtyřech týdnech; rychlejší postup zvyšuje výskyt trávicích potíží",
+    "frequency": "jednou týdně",
+    "timing": {
+      "cs": "Jednou týdně ve stejný den, nezávisle na jídle. Denní doba nehraje roli, protože poločas je několik dní.",
+      "en": "Once weekly on the same day, independently of meals. The time of day does not matter because the half-life is several days."
+    },
+    "notes": {
+      "cs": "Uvedené dávky jsou z čínského schváleného dávkování, tedy z příbalové informace tamního přípravku. Platí pro tamní pacienty s tamní výchozí hmotností a pod dohledem lékaře.\n\nJak se to dělá mimo lékárnu: čínský lék je hotové pero s odměřenou dávkou a neředí se. Na šedém trhu se ale mazdutid prodává jako prášek ve vialce a ten se naředit musí.\n\nPříklad převodu: vialka 10 mg naředěná 1 ml bakteriostatické vody dá koncentraci 10 mg/ml. Inzulinová stříkačka U-100 má 100 dílků na 1 ml, takže jeden dílek odpovídá 0,1 mg. Dávka 4 mg je pak 40 dílků, dávka 6 mg 60 dílků. Při naředění 2 ml se koncentrace půlí a všechny počty dílků se zdvojnásobí.\n\nDvě chyby se opakují nejčastěji. První: převzít počet dílků od někoho jiného, aniž by člověk věděl, kolik vody ten druhý použil. Druhá: předpokládat, že vialka označená 10 mg opravdu 10 mg obsahuje. To nikdo neověřil a u dvojitého agonisty s dlouhým poločasem se taková chyba neprojeví hned a nedá se přečkat za den.",
+      "en": "The doses shown come from the Chinese approved labelling, i.e. the package information of the product there. They apply to patients there, with their starting weight, under a doctor's supervision.\n\nHow it is done outside a pharmacy: the Chinese medicine is a ready pen with a metered dose and is not reconstituted. On the grey market, however, mazdutide is sold as powder in a vial, and that has to be reconstituted.\n\nA worked conversion: a 10 mg vial reconstituted with 1 ml of bacteriostatic water gives 10 mg/ml. A U-100 insulin syringe has 100 marks per 1 ml, so one mark is 0.1 mg. A 4 mg dose is then 40 marks, a 6 mg dose 60 marks. Reconstituting with 2 ml halves the concentration and doubles every mark count.\n\nTwo mistakes recur most often. First: taking a mark count from someone else without knowing how much water that person used. Second: assuming a vial labelled 10 mg really contains 10 mg. Nobody has verified that, and with a dual agonist with a long half-life such an error does not show up at once and cannot be waited out in a day."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "ve studiích souvislé podávání po dobu 32 až 48 týdnů",
+    "notes": {
+      "cs": "Necykluje se, podává se souvisle. Po vysazení se hmotnost u této skupiny látek z velké části vrací, což je doloženo u semaglutidu i tirzepatidu.\n\nJde tedy o dlouhodobé užívání, ne o kúru s koncem. To je při rozhodování podstatnější než výběr dávky.",
+      "en": "It is not cycled, it is given continuously. After stopping, weight largely returns with this class of substances, as documented for semaglutide and tirzepatide.\n\nThis is therefore long-term use, not a course with an end. That matters more in the decision than the choice of dose."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      5,
+      10,
+      15,
+      20
+    ],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce, chráněný před světlem. Čínský lék se skladuje v chladu v hotovém peru; na prášek z šedého trhu se údaje z jeho příbalové informace vztahovat nedají.",
+      "en": "Powder refrigerated and protected from light. The Chinese medicine is stored cold in a ready pen; the data from its package information do not apply to grey-market powder."
+    },
+    "storageReconstituted": {
+      "cs": "Po naředění v chladničce. Publikovaná data o stabilitě naředěného roztoku připraveného mimo výrobu neexistují, čísla kolující po internetu jsou přenesená od jiných peptidů.",
+      "en": "Refrigerated after reconstitution. No published stability data exist for a solution reconstituted outside manufacturing; figures circulating online are carried over from other peptides."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Postup je stejný jako u ostatních peptidů: voda se nechá stékat po stěně vialky, vialka se převaluje mezi prsty a netřepe se, roztok má být čirý.\n\nRozdíl proti čínskému léku je zásadní a stojí za to ho říct nahlas. Pero z lékárny obsahuje ověřené množství účinné látky, sterilně naplněné, s dávkovacím mechanismem, který nepřipouští chybu v převodu. Vialka s práškem neobsahuje nic z toho.",
+      "en": "The procedure is the same as for other peptides: the water is let run down the vial wall, the vial is rolled between the fingers and not shaken, and the solution should be clear.\n\nThe difference from the Chinese medicine is fundamental and worth saying out loud. A pharmacy pen contains a verified amount of active substance, filled sterile, with a dosing mechanism that leaves no room for a conversion error. A vial of powder contains none of that."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [
+      {
+        "cs": "Nevolnost",
+        "en": "Nausea"
+      },
+      {
+        "cs": "Průjem",
+        "en": "Diarrhoea"
+      },
+      {
+        "cs": "Snížená chuť k jídlu",
+        "en": "Reduced appetite"
+      },
+      {
+        "cs": "Zvracení",
+        "en": "Vomiting"
+      }
+    ],
+    "common": [
+      {
+        "cs": "Zácpa",
+        "en": "Constipation"
+      },
+      {
+        "cs": "Reakce v místě vpichu",
+        "en": "Injection site reactions"
+      },
+      {
+        "cs": "Zvýšení srdeční frekvence",
+        "en": "Increased heart rate"
+      },
+      {
+        "cs": "Bolest břicha",
+        "en": "Abdominal pain"
+      },
+      {
+        "cs": "Vzestup jaterních enzymů",
+        "en": "Rise in liver enzymes"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Žlučové kameny při rychlém hubnutí",
+        "en": "Gallstones during rapid weight loss"
+      },
+      {
+        "cs": "Vypadávání vlasů provázející rychlý úbytek hmotnosti",
+        "en": "Hair shedding accompanying rapid weight loss"
+      },
+      {
+        "cs": "Přechodné zvýšení hladiny cukru na začátku podávání",
+        "en": "Transient rise in blood sugar at the start of treatment"
+      }
+    ],
+    "serious": [
+      {
+        "cs": "Odvodnění a poškození ledvin následkem opakovaného zvracení nebo průjmu",
+        "en": "Dehydration and kidney injury from repeated vomiting or diarrhoea"
+      },
+      {
+        "cs": "Zánět slinivky břišní",
+        "en": "Pancreatitis"
+      },
+      {
+        "cs": "Těžká hypoglykemie při současném užívání inzulinu nebo derivátů sulfonylurey",
+        "en": "Severe hypoglycaemia when used together with insulin or sulfonylureas"
+      }
+    ],
+    "frequencyDataSource": "clinical_trials",
+    "onsetTiming": {
+      "cs": "Trávicí potíže se objevují nejčastěji v prvních dnech po zvýšení dávky a při setrvání na stejné dávce obvykle slábnou.",
+      "en": "Digestive problems appear most often in the first days after a dose increase and usually ease when the dose is held."
+    },
+    "reversibility": {
+      "cs": "Trávicí obtíže po vysazení odezní, ale pomalu, protože se látka z těla ztrácí týdny. Vzestup jaterních enzymů se ve studiích upravoval. Následky odvodnění nebo zánětu slinivky vratné být nemusí.",
+      "en": "Digestive symptoms resolve after stopping, but slowly, because the substance takes weeks to clear. The rise in liver enzymes settled in the trials. Consequences of dehydration or pancreatitis may not be reversible."
+    },
+    "note": {
+      "cs": "Frekvence pocházejí z čínských registračních studií. Přenášet je bez výhrad na jinou populaci a na vyšší dávky, které se v komunitní praxi objevují, není podložené.",
+      "en": "The frequencies come from the Chinese pivotal trials. Transferring them without reservation to another population and to the higher doses seen in community practice is not supported."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Prodělaný zánět slinivky břišní",
+        "en": "History of pancreatitis"
+      },
+      {
+        "cs": "Dědičný nádorový syndrom postihující štítnou žlázu nebo medulární karcinom štítné žlázy v rodině",
+        "en": "Hereditary tumour syndrome affecting the thyroid or medullary thyroid carcinoma in the family"
+      },
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Cukrovka 1. typu",
+        "en": "Type 1 diabetes"
+      },
+      {
+        "cs": "Poruchy příjmu potravy v anamnéze",
+        "en": "History of an eating disorder"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Onemocnění žlučníku",
+        "en": "Gallbladder disease"
+      },
+      {
+        "cs": "Onemocnění jater s vyššími jaterními testy",
+        "en": "Liver disease with elevated liver tests"
+      },
+      {
+        "cs": "Pokročilé onemocnění ledvin",
+        "en": "Advanced kidney disease"
+      },
+      {
+        "cs": "Poruchy srdečního rytmu nebo klidově zvýšená tepová frekvence",
+        "en": "Heart rhythm disorders or an already elevated resting heart rate"
+      },
+      {
+        "cs": "Nízká výchozí tělesná hmotnost",
+        "en": "Low baseline body weight"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Kontraindikováno. Cílený úbytek hmotnosti a snížený příjem živin jsou v těhotenství škodlivé. Kvůli dlouhému poločasu je namístě látku vysadit několik týdnů před plánovaným otěhotněním.",
+          "en": "Contraindicated. Deliberate weight loss and reduced nutrient intake are harmful in pregnancy. Because of the long half-life, stopping several weeks before a planned pregnancy is appropriate."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé s normální tělesnou hmotností",
+          "en": "People of normal body weight"
+        },
+        "concern": {
+          "cs": "Studie probíhaly u lidí s nadváhou nebo obezitou. U člověka, který nemá co ubrat, znamená účinek této velikosti ztrátu svalové hmoty a nedostatečný příjem živin.",
+          "en": "The trials were run in people with overweight or obesity. In someone with nothing to lose, an effect of this size means muscle loss and inadequate nutrient intake."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé s onemocněním jater",
+          "en": "People with liver disease"
+        },
+        "concern": {
+          "cs": "Glukagonová složka působí přímo na játra a ve studiích byl u části účastníků zaznamenán vzestup jaterních enzymů. U člověka, který jaterní testy nesleduje, se to nepozná.",
+          "en": "The glucagon component acts directly on the liver and some trial participants had a rise in liver enzymes. In someone not monitoring liver tests it goes unnoticed."
+        },
+        "severity": "caution"
+      },
+      {
+        "population": {
+          "cs": "Mladiství",
+          "en": "Adolescents"
+        },
+        "concern": {
+          "cs": "Data nejsou. Zásah do regulace příjmu potravy v období růstu nebyl u této látky zkoumán.",
+          "en": "No data. Interfering with appetite regulation during growth has not been studied for this substance."
+        },
+        "severity": "no_data"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Inzulin a deriváty sulfonylurey",
+        "description": {
+          "cs": "Kombinace výrazně zvyšuje riziko hypoglykemie. Ve studiích se dávky těchto léků při zahájení snižovaly.",
+          "en": "The combination markedly raises the risk of hypoglycaemia. In trials the doses of these medicines were reduced at initiation."
+        },
+        "severity": "high",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Léky s úzkým terapeutickým rozmezím podávané ústy",
+        "description": {
+          "cs": "Zpomalené vyprazdňování žaludku mění rychlost vstřebávání. U léků, kde na hladině přesně záleží, například hormony štítné žlázy nebo léky proti srážení krve, to může znamenat rozdíl.",
+          "en": "Delayed stomach emptying changes the rate of absorption. For medicines where the level matters precisely, such as thyroid hormones or anticoagulants, that can make a difference."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Léky zatěžující játra",
+        "description": {
+          "cs": "U části účastníků stouply jaterní enzymy. Souběh s jiným lékem, který játra zatěžuje, ztěžuje rozlišení, co vzestup způsobilo.",
+          "en": "Some participants had rising liver enzymes. Combining with another medicine that burdens the liver makes it harder to tell what caused the rise."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Trvalá silná bolest v nadbřišku vystřelující do zad, možný zánět slinivky",
+        "en": "Persistent severe upper abdominal pain radiating to the back, possible pancreatitis"
+      },
+      {
+        "cs": "Zvracení, které nedovolí pít, nebo výrazně snížené močení",
+        "en": "Vomiting that prevents drinking, or markedly reduced urination"
+      },
+      {
+        "cs": "Zežloutnutí očního bělma, tmavá moč nebo silná únava",
+        "en": "Yellowing of the whites of the eyes, dark urine or severe fatigue"
+      },
+      {
+        "cs": "Bušení srdce nebo klidová tepová frekvence trvale nad obvyklou hodnotou",
+        "en": "Palpitations or a resting heart rate persistently above the usual value"
+      },
+      {
+        "cs": "Příznaky nízké hladiny cukru: třes, pocení, zmatenost",
+        "en": "Signs of low blood sugar: trembling, sweating, confusion"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Tělesná hmotnost a rychlost úbytku",
+        "en": "Body weight and rate of loss"
+      },
+      {
+        "cs": "Jaterní testy, u této látky víc než u ostatních v této skupině",
+        "en": "Liver tests, more so with this substance than others in this class"
+      },
+      {
+        "cs": "Klidová tepová frekvence",
+        "en": "Resting heart rate"
+      },
+      {
+        "cs": "Glykemie, u cukrovky častěji",
+        "en": "Blood glucose, more often in diabetes"
+      },
+      {
+        "cs": "Příjem bílkovin a podíl svalové hmoty",
+        "en": "Protein intake and muscle mass proportion"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "retatrutid",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Obě látky působí na receptor GLP-1 i na receptor glukagonu. Retatrutid k tomu přidává ještě GIP, ale dva ze tří signálů jsou stejné a v obou molekulách plně obsazené.\n\nSoučasné podávání nepřidá nový mechanismus, jen zdvojí ten stávající. Přibývá u toho všechno nepříjemné a nebezpečné: nevolnost, zvracení, riziko odvodnění a zesílené působení glukagonové složky na játra a srdeční frekvenci.",
+        "en": "Both substances act on the GLP-1 receptor and on the glucagon receptor. Retatrutide adds GIP on top, but two of the three signals are the same and fully occupied in both molecules.\n\nGiving them together adds no new mechanism, only doubles the existing one. Everything unpleasant and dangerous increases with it: nausea, vomiting, the risk of dehydration, and an intensified glucagon action on the liver and heart rate."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Sečtené trávicí potíže až po odvodnění a poškození ledvin",
+          "en": "Additive digestive problems up to dehydration and kidney injury"
+        },
+        {
+          "cs": "Zdvojené glukagonové působení na játra u látek, u nichž se vzestup jaterních enzymů už jednotlivě popisuje",
+          "en": "Doubled glucagon action on the liver, with substances where a rise in liver enzymes is already described individually"
+        },
+        {
+          "cs": "Rychlejší úbytek hmotnosti, než tělo stíhá bez ztráty svalové hmoty",
+          "en": "Weight loss faster than the body can sustain without losing muscle"
+        }
+      ]
+    },
+    {
+      "partnerId": "semaglutid",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Semaglutid působí na receptor GLP-1, který mazdutid obsazuje také. Přidáním semaglutidu se stejná dráha stimuluje dvakrát a přibývá jen nežádoucích účinků.\n\nV komunitní praxi se kombinace objevuje při přechodu z jedné látky na druhou, kdy člověk dojíždí zbytek balení. Obě mají poločas v řádu dnů, takže překryv trvá týdny, ne dny.",
+        "en": "Semaglutide acts on the GLP-1 receptor, which mazdutide also occupies. Adding semaglutide stimulates the same pathway twice and only adds adverse effects.\n\nIn community practice the combination appears when switching from one substance to the other while using up the rest of a package. Both have half-lives measured in days, so the overlap lasts weeks, not days."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Nevolnost a zvracení nad rámec toho, co by způsobila kterákoli látka sama",
+          "en": "Nausea and vomiting beyond what either substance would cause alone"
+        },
+        {
+          "cs": "Překryv při přechodu trvá týdny",
+          "en": "The overlap when switching lasts weeks"
+        }
+      ]
+    },
+    {
+      "partnerId": "tesamorelin",
+      "relationship": "community_practice",
+      "rationale": {
+        "cs": "Kombinace se objevuje s odůvodněním, že obě látky snižují viscerální tuk, každá jinou cestou. To je na úrovni mechanismu pravda: tesamorelin přes růstový hormon, mazdutid přes příjem potravy a glukagonové působení na játra.\n\nStudie kombinace ale neexistuje a obě látky mají vlastní vliv na hladinu cukru, který jde proti sobě. Tesamorelin citlivost na inzulin zhoršuje, mazdutid zlepšuje. Výsledek u konkrétního člověka nikdo nepředpoví a bez pravidelné kontroly glykemie se nepozná.",
+        "en": "The combination appears with the rationale that both substances reduce visceral fat, each by a different route. At the mechanism level that is true: tesamorelin via growth hormone, mazdutide via food intake and the glucagon action on the liver.\n\nBut no study of the combination exists, and both substances have their own effect on blood sugar, pulling in opposite directions. Tesamorelin worsens insulin sensitivity, mazdutide improves it. Nobody can predict the outcome in a given person, and without regular glucose checks it goes unnoticed."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Protichůdné působení na hladinu cukru, jehož výsledek nelze odhadnout",
+          "en": "Opposing effects on blood sugar whose net result cannot be estimated"
+        },
+        {
+          "cs": "Zadržování vody a bolesti kloubů od tesamorelinu se překrývají s únavou při rychlém hubnutí",
+          "en": "Water retention and joint pain from tesamorelin overlap with the fatigue of rapid weight loss"
+        },
+        {
+          "cs": "Při nežádoucím účinku nelze určit, která látka jej způsobila",
+          "en": "When an adverse effect occurs, it cannot be attributed to either substance"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "approved_drug",
+    "detail": {
+      "cs": "V Číně registrovaný léčivý přípravek. Jinde ve světě registrovaný není a žádost o registraci v Evropské unii ani ve Spojených státech podanou nemá.",
+      "en": "A registered medicinal product in China. It is registered nowhere else in the world and has no marketing application filed in the European Union or the United States."
+    },
+    "approvedIndications": [
+      {
+        "cs": "Dlouhodobá léčba nadváhy a obezity u dospělých (Čína)",
+        "en": "Long-term treatment of overweight and obesity in adults (China)"
+      },
+      {
+        "cs": "Kontrola glykemie u dospělých s cukrovkou 2. typu (Čína)",
+        "en": "Glycaemic control in adults with type 2 diabetes (China)"
+      }
+    ],
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaný žádný přípravek s touto účinnou látkou. Čínské schválení pro Evropu neplatí, registrace je vždy věcí konkrétního úřadu a konkrétního výrobce.\n\nProdej k humánnímu použití je proto u nás nelegální. Nabídky se tomu vyhýbají označením „pouze pro výzkumné účely\", které nic nemění na tom, co s látkou kupující dělá. Dovoz nepodléhá kontrole jakosti jako u schváleného léku a zásilka může být zadržena.",
+      "en": "No product with this active substance is registered in Czechia or the European Union. The Chinese approval does not apply in Europe; registration is always a matter for a specific authority and a specific manufacturer.\n\nSelling it for human use is therefore illegal here. Offerings dodge this with a \"research use only\" label, which changes nothing about what the buyer does with it. Import is not subject to the quality control that applies to an approved medicine, and a shipment may be seized."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 72,
+    "glyph": "metabolic"
+  },
+  "sources": [
+    {
+      "title": "Mazdutide: First Approval",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41028652/",
+      "type": "pubmed"
+    },
+    {
+      "title": "GLORY-1: mazdutide in Chinese adults with overweight or obesity",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=mazdutide+GLORY-1",
+      "type": "pubmed"
+    },
+    {
+      "title": "Přehled klinických studií s mazdutidem",
+      "url": "https://clinicaltrials.gov/search?intr=mazdutide",
+      "type": "clinicaltrials"
+    },
+    {
+      "title": "Přehled publikací k mazdutidu na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=mazdutide",
+      "type": "pubmed"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

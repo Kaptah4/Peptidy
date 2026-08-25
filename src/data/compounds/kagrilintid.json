@@ -1,0 +1,683 @@
+{
+  "id": "kagrilintid",
+  "name": "Kagrilintid",
+  "aliases": [
+    "cagrilintide",
+    "AM833",
+    "složka CagriSemy"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "synthetic_peptide_analog",
+  "classNote": {
+    "cs": "Dlouhodobě působící analog amylinu, tedy hormonu, který slinivka vylučuje současně s inzulinem. Přírodní amylin má poločas několik minut a v roztoku se shlukuje, což z něj dělá nepoužitelný lék. Kagrilintid je přepsaná verze, která se neshlukuje a vydrží v těle týden.\n\nSekvence se tu neuvádí, protože molekula obsahuje upravená místa a navázanou mastnou kyselinu, které se jednopísmenným zápisem vyjádřit nedají.",
+    "en": "A long-acting analogue of amylin, the hormone the pancreas secretes together with insulin. Natural amylin has a half-life of minutes and aggregates in solution, which makes it unusable as a medicine. Cagrilintide is a rewritten version that does not aggregate and lasts a week in the body.\n\nNo sequence is given here, because the molecule contains modified positions and an attached fatty acid that cannot be expressed in single-letter notation."
+  },
+  "categories": [
+    "metabolic"
+  ],
+  "primaryCategory": "metabolic",
+  "history": {
+    "discoveredYear": 2017,
+    "discoveredBy": "Novo Nordisk",
+    "originalPurpose": {
+      "cs": "Vznikl jako lék na obezitu, ale s jinou úvahou než celá skupina léků odvozených od GLP-1. Amylinová cesta ke snížení příjmu potravy je samostatná, což znamená, že se dá zapnout současně s tou první.\n\nZáměrem tedy od začátku nebylo nahradit semaglutid, ale postavit se vedle něj. Podle toho vypadá i celý klinický program: hlavní pozornost má kombinace obou látek v jedné injekci, ne kagrilintid sám.",
+      "en": "It was created as an obesity drug, but from a different premise than the whole family of GLP-1 derived medicines. The amylin route to reduced food intake is separate, which means it can be switched on at the same time as the first one.\n\nThe intention from the start was therefore not to replace semaglutide but to stand beside it. The whole clinical programme reflects that: the main attention goes to the combination of both substances in one injection, not to cagrilintide alone."
+    },
+    "milestones": [
+      {
+        "year": 1987,
+        "event": {
+          "cs": "V amyloidových usazeninách ve slinivce diabetiků je objeven amylin. Trvá roky, než se ukáže, že to není odpad, ale hormon regulující sytost.",
+          "en": "Amylin is discovered in amyloid deposits in the pancreas of people with diabetes. It takes years to show that it is not debris but a hormone regulating satiety."
+        }
+      },
+      {
+        "year": 2021,
+        "event": {
+          "cs": "Studie fáze 2 s kagrilintidem samotným ukázala úbytek přibližně 10 % tělesné hmotnosti za 26 týdnů.",
+          "en": "A phase 2 trial of cagrilintide alone showed a weight loss of roughly 10 % over 26 weeks."
+        }
+      },
+      {
+        "year": 2024,
+        "event": {
+          "cs": "Zveřejněna studie fáze 3 REDEFINE-1 s kombinací kagrilintidu a semaglutidu na 3 417 dospělých. Průměrný úbytek 20,4 % za 68 týdnů proti 3 % u placeba.",
+          "en": "The phase 3 REDEFINE-1 trial of the cagrilintide and semaglutide combination in 3,417 adults was published. An average loss of 20.4 % over 68 weeks versus 3 % on placebo."
+        }
+      },
+      {
+        "year": 2025,
+        "event": {
+          "cs": "Novo Nordisk podává v prosinci americkému úřadu žádost o registraci kombinovaného přípravku.",
+          "en": "In December Novo Nordisk files a marketing application for the combination product with the US regulator."
+        }
+      },
+      {
+        "year": 2026,
+        "event": {
+          "cs": "Přímé srovnání s tirzepatidem (REDEFINE-4) skončilo výsledkem 20,2 % proti 23,6 % za 84 týdnů. Kombinace tedy nesplnila cíl studie, kterým bylo prokázat, že není horší než tirzepatid.",
+          "en": "The head-to-head comparison with tirzepatide (REDEFINE-4) ended at 20.2 % versus 23.6 % over 84 weeks. The combination therefore missed the trial's goal of showing it is not worse than tirzepatide."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Zkoumaná látka. Není registrovaná nikde na světě, ani samotná, ani v kombinaci se semaglutidem. Žádost o registraci kombinovaného přípravku je podaná ve Spojených státech a rozhodnutí se čeká.\n\nNa šedém trhu se přesto prodává už roky, obvykle vedle semaglutidu jako dvojice vialek nebo jako hotová směs.",
+      "en": "An investigational substance. It is registered nowhere in the world, neither alone nor combined with semaglutide. A marketing application for the combination product is filed in the United States and a decision is awaited.\n\nOn the grey market it has nevertheless been sold for years, usually alongside semaglutide as a pair of vials or as a ready-made blend."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeHours": 180,
+    "halfLifeRange": "přibližně 7 až 8 dní",
+    "halfLifeSource": "human_pk_study",
+    "halfLifeSourceCitation": "Farmakokinetické studie fáze 1 (Novo Nordisk)",
+    "halfLifeNote": {
+      "cs": "Poločas kolem týdne je celý smysl této molekuly. Přírodní amylin má poločas několik minut, takže se jako lék použít nedá; pramlintid, jeho starší analog, vydrží asi hodinu a musí se píchat ke každému jídlu. Kagrilintid stačí jednou týdně.\n\nDlouhý poločas ale znamená i to, co u ostatních týdenních látek: ustálené hladiny se dosahuje týdny a nežádoucí účinek po vysazení neodezní za den.",
+      "en": "A half-life of about a week is the whole point of this molecule. Natural amylin has a half-life of minutes, so it cannot be used as a medicine; pramlintide, its older analogue, lasts about an hour and must be injected with every meal. Cagrilintide is enough once weekly.\n\nThe long half-life also brings what it brings with other weekly substances: steady state takes weeks to reach, and an adverse effect does not disappear a day after stopping."
+    },
+    "routeSpecific": [
+      {
+        "route": "subcutaneous",
+        "halfLifeHours": 180
+      }
+    ],
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje. Peptid se v trávicím traktu rozloží dřív, než se stihne vstřebat.",
+      "en": "It does not work by mouth. The peptide is broken down in the digestive tract before it can be absorbed."
+    },
+    "metabolism": {
+      "cs": "Rozkládá se štěpením peptidové kostry v tkáních. Vazba na albumin prostřednictvím mastné kyseliny brání rychlé ztrátě ledvinami.",
+      "en": "Degraded by cleavage of the peptide backbone in tissues. Binding to albumin via the fatty acid prevents rapid loss through the kidneys."
+    },
+    "steadyStateNote": {
+      "cs": "Ustálený stav nastává zhruba po pěti týdnech na stejné dávce.",
+      "en": "Steady state is reached after roughly five weeks on the same dose."
+    }
+  },
+  "evidence": {
+    "grade": "B",
+    "summary": {
+      "cs": "Humánní data jsou rozsáhlá a dobré kvality, včetně studií fáze 3 na tisících účastníků. Přesto zůstává hodnocení B, a to ze dvou důvodů.\n\nZa prvé, drtivá většina těchto dat se týká kombinace se semaglutidem, ne kagrilintidu samotného. O samotné látce existuje jedna studie fáze 2 s úbytkem kolem 10 % za 26 týdnů. Kdo si kupuje kagrilintid samostatně, opírá se právě o ni, ne o čísla z velkých studií.\n\nZa druhé, látka není nikde schválená a přímé srovnání kombinace s tirzepatidem v roce 2026 nedopadlo tak, jak se čekalo: 20,2 % proti 23,6 %, tedy cíl studie nesplněn. To nedělá z kombinace neúčinný přípravek, ale mění představu, že jde o nejsilnější věc na trhu.\n\nZajímavější než samotná procenta je jiný nález z těchto studií: v kombinaci tvořila tuková tkáň větší podíl úbytku než u samotného semaglutidu. Pokud se to potvrdí, je to podstatnější než rozdíl několika procent celkové hmotnosti.",
+      "en": "Human data are extensive and of good quality, including phase 3 trials in thousands of participants. The grade nevertheless stays at B, for two reasons.\n\nFirst, the overwhelming majority of those data concern the combination with semaglutide, not cagrilintide alone. For the substance by itself there is one phase 2 trial with a loss of around 10 % over 26 weeks. Someone buying cagrilintide separately is relying on that, not on the numbers from the large trials.\n\nSecond, the substance is approved nowhere, and the 2026 head-to-head of the combination against tirzepatide did not go as expected: 20.2 % versus 23.6 %, i.e. the trial goal was missed. That does not make the combination ineffective, but it changes the notion that it is the strongest thing on the market.\n\nMore interesting than the percentages is another finding from these trials: in the combination, fat tissue made up a larger share of the loss than with semaglutide alone. If that holds up, it matters more than a few percentage points of total weight."
+    },
+    "humanTrialCount": 8,
+    "largestHumanTrialN": 3417,
+    "findings": [
+      {
+        "claim": {
+          "cs": "Kagrilintid samotný v dávce 4,5 mg týdně vedl po 26 týdnech k úbytku přibližně 10 % tělesné hmotnosti proti přibližně 3 % u placeba.",
+          "en": "Cagrilintide alone at 4.5 mg weekly produced a loss of roughly 10 % of body weight at 26 weeks versus about 3 % on placebo."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "participantCount": 706,
+        "durationWeeks": 26,
+        "outcome": "positive",
+        "citation": "Studie fáze 2 s kagrilintidem v monoterapii, The Lancet, 2021."
+      },
+      {
+        "claim": {
+          "cs": "Kombinace kagrilintidu a semaglutidu vedla po 68 týdnech k úbytku 20,4 % tělesné hmotnosti proti 3 % u placeba. Samotný semaglutid dosáhl v téže studii přibližně 16 %, samotný kagrilintid přibližně 11 %.",
+          "en": "The combination of cagrilintide and semaglutide produced a 20.4 % weight loss at 68 weeks versus 3 % on placebo. Semaglutide alone reached roughly 16 % in the same trial, cagrilintide alone roughly 11 %."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "participantCount": 3417,
+        "durationWeeks": 68,
+        "outcome": "positive",
+        "citation": "Studie fáze 3 REDEFINE-1, 2024."
+      },
+      {
+        "claim": {
+          "cs": "V přímém srovnání s tirzepatidem dosáhla kombinace 20,2 % proti 23,6 % za 84 týdnů. Předem stanovený cíl prokázat, že není horší, splněn nebyl.",
+          "en": "In the head-to-head against tirzepatide the combination reached 20.2 % versus 23.6 % over 84 weeks. The pre-specified goal of showing it is not worse was not met."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "durationWeeks": 84,
+        "outcome": "negative",
+        "citation": "Studie fáze 3 REDEFINE-4, 2026."
+      },
+      {
+        "claim": {
+          "cs": "V rozborech složení těla tvořila tuková tkáň v kombinaci větší podíl úbytku než u samotného semaglutidu. Šlo o vedlejší cíl studie, ne o hlavní.",
+          "en": "In body composition analyses, fat tissue made up a larger share of the loss with the combination than with semaglutide alone. This was a secondary trial endpoint, not the primary one."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "positive",
+        "citation": "Podstudie složení těla z programu REDEFINE, 2024 a 2025."
+      },
+      {
+        "claim": {
+          "cs": "Nevolnost a zvracení byly častější než u samotného semaglutidu a byly nejčastějším důvodem ukončení účasti ve studii.",
+          "en": "Nausea and vomiting were more frequent than with semaglutide alone and were the most common reason for dropping out."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "mixed",
+        "citation": "Bezpečnostní data programu REDEFINE, 2024."
+      }
+    ],
+    "replicationStatus": "single_group_only"
+  },
+  "risk": {
+    "tier": "R2",
+    "reasons": [
+      {
+        "cs": "Humánní bezpečnostní data jsou rozsáhlá a pocházejí z řádných studií fáze 3, ale téměř výhradně z kombinace se semaglutidem.",
+        "en": "Human safety data are extensive and come from proper phase 3 trials, but almost exclusively from the combination with semaglutide."
+      },
+      {
+        "cs": "Látka není nikde schválená. Co se prodává na šedém trhu, není přípravek od výrobce, ale prášek bez kontroly jakosti.",
+        "en": "The substance is approved nowhere. What is sold on the grey market is not the manufacturer's product but powder with no quality control."
+      },
+      {
+        "cs": "Amylin působí na oblast mozkového kmene citlivou na nevolnost. Zvracení je zde častější než u samotných látek odvozených od GLP-1 a přináší riziko odvodnění.",
+        "en": "Amylin acts on a brainstem area sensitive to nausea. Vomiting is more common here than with GLP-1 derived substances alone and brings a risk of dehydration."
+      },
+      {
+        "cs": "Přírodní amylin se v tkáních shlukuje do amyloidu. U upravených analogů se to nepředpokládá, ale dlouhodobá data o desetiletích podávání neexistují u žádného z nich.",
+        "en": "Natural amylin aggregates into amyloid in tissues. This is not expected with modified analogues, but long-term data over decades of use exist for none of them."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Těžké zvracení vedoucí k odvodnění",
+        "en": "Severe vomiting leading to dehydration"
+      },
+      {
+        "cs": "Zánět slinivky břišní, hlášen u této oblasti léčby vzácně",
+        "en": "Pancreatitis, reported rarely in this treatment area"
+      },
+      {
+        "cs": "Hypoglykemie u lidí současně užívajících inzulin",
+        "en": "Hypoglycaemia in people also taking insulin"
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Amylin tlumí vylučování glukagonu. U člověka na inzulinu to znamená, že tělo hůř zareaguje na klesající hladinu cukru. Právě proto nese starší amylinový analog pramlintid v USA nejpřísnější typ varování.",
+        "en": "Amylin suppresses glucagon secretion. In someone on insulin that means the body responds worse to a falling blood sugar. This is exactly why the older amylin analogue pramlintide carries the strictest type of warning in the US."
+      },
+      {
+        "cs": "Výrazně zpomalené vyprazdňování žaludku může u někoho přejít v setrvalý stav, kdy jídlo zůstává v žaludku hodiny. U látek této oblasti se takové případy popisují.",
+        "en": "Markedly delayed stomach emptying can in some people become a persistent state where food stays in the stomach for hours. Such cases are described with substances in this area."
+      },
+      {
+        "cs": "Kombinace dvou cest ke snížení příjmu potravy může u člověka bez dohledu vést k příjmu, který nepokryje potřebu bílkovin a mikroživin.",
+        "en": "Combining two routes to reduced food intake can, in an unsupervised person, lead to an intake that fails to cover protein and micronutrient needs."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Amylin je hormon, který slinivka vylučuje spolu s inzulinem po jídle. Dělá tři věci: zpomaluje vyprazdňování žaludku, tlumí vylučování glukagonu a v mozkovém kmeni hlásí sytost.\n\nTa třetí věc je nejzajímavější, protože se odehrává jinde než u léků odvozených od GLP-1. Amylinový signál míří do oblasti zvané area postrema a odtud do jader, která rozhodují o ukončení jídla. Signál GLP-1 vede jinou cestou. Obě cesty se nakonec sbíhají, ale zapínají se odděleně, takže je lze zapnout obě najednou.\n\nProto vzniká kombinovaný přípravek. Nejde o zesílení téhož signálu, ale o dva různé, což je rozdíl proti kombinacím dvou látek ze skupiny GLP-1, kde se stimuluje jedna dráha dvakrát.\n\nPřírodní amylin má jednu vadu, kvůli které se lékem nikdy nestal: v roztoku se shlukuje do vláken, tedy do téhož amyloidu, který se nachází ve slinivce diabetiků. Kagrilintid je přepsán tak, aby se neshlukoval a zároveň vydržel týden.",
+    "en": "Amylin is a hormone the pancreas secretes together with insulin after a meal. It does three things: it slows stomach emptying, suppresses glucagon secretion, and signals satiety in the brainstem.\n\nThe third is the most interesting, because it happens elsewhere than with GLP-1 derived drugs. The amylin signal goes to an area called the area postrema and from there to nuclei that decide to end a meal. The GLP-1 signal travels a different route. The two paths eventually converge, but they switch on separately, so both can be switched on at once.\n\nHence the combination product. This is not amplification of the same signal but two different ones, which is the difference from combining two GLP-1 class substances, where one pathway is stimulated twice.\n\nNatural amylin has one flaw that kept it from ever becoming a medicine: in solution it aggregates into fibrils, the same amyloid found in the pancreas of people with diabetes. Cagrilintide is rewritten so that it does not aggregate and lasts a week."
+  },
+  "mechanismSimple": {
+    "cs": "Napodobuje hormon sytosti, který slinivka vylučuje po jídle. Působí jinou cestou než semaglutid, takže se dají zapnout obě najednou. Právě proto se prodává hlavně jako součást dvojice.",
+    "en": "It mimics the satiety hormone the pancreas releases after a meal. It works by a different route from semaglutide, so both can be switched on at once. That is why it is sold mainly as part of a pair."
+  },
+  "claimedUses": [
+    {
+      "cs": "Léčba obezity",
+      "en": "Treatment of obesity"
+    },
+    {
+      "cs": "Zesílení účinku semaglutidu",
+      "en": "Amplifying the effect of semaglutide"
+    },
+    {
+      "cs": "Zachování svalové hmoty při hubnutí",
+      "en": "Preserving muscle mass during weight loss"
+    },
+    {
+      "cs": "Prolomení zastavení úbytku hmotnosti",
+      "en": "Breaking a weight loss plateau"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Úbytek přibližně 10 % tělesné hmotnosti při podávání samotného kagrilintidu",
+      "en": "A loss of roughly 10 % of body weight with cagrilintide alone"
+    },
+    {
+      "cs": "Úbytek 20,4 % v kombinaci se semaglutidem za 68 týdnů",
+      "en": "A 20.4 % loss combined with semaglutide over 68 weeks"
+    },
+    {
+      "cs": "Vyšší podíl tukové tkáně na celkovém úbytku než u samotného semaglutidu",
+      "en": "A higher share of fat tissue in the total loss than with semaglutide alone"
+    },
+    {
+      "cs": "Častější nevolnost a zvracení než u samotného semaglutidu",
+      "en": "More frequent nausea and vomiting than with semaglutide alone"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Kombinace se semaglutidem je nejsilnější lék na hubnutí, jaký existuje.",
+        "en": "The combination with semaglutide is the strongest weight-loss drug there is."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Do roku 2026 to vypadalo pravděpodobně, protože čísla z různých studií se zdála vyšší. Pak proběhlo přímé srovnání s tirzepatidem v jedné studii se stejnými pravidly a dopadlo obráceně: 20,2 % proti 23,6 %.\n\nPřímé srovnání je jediný způsob, jak se dvě látky dají poctivě porovnat. Čísla z oddělených studií mají různé účastníky, různou výchozí hmotnost i různá dietní doporučení.\n\nTo neznamená, že je kombinace špatná. Znamená to, že tvrzení o nejsilnějším léku bylo vyvráceno tím nejpřímějším možným způsobem.",
+        "en": "Until 2026 that looked likely, because figures from separate trials appeared higher. Then a head-to-head against tirzepatide was run in one trial under the same rules and came out the other way: 20.2 % versus 23.6 %.\n\nA head-to-head is the only way two substances can be compared fairly. Numbers from separate trials have different participants, different starting weights and different dietary advice.\n\nThat does not make the combination bad. It means the claim about the strongest drug was refuted in the most direct way possible."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Kagrilintid chrání svalovou hmotu, takže se hubne jen tuk.",
+        "en": "Cagrilintide protects muscle mass, so only fat is lost."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "V rozborech složení těla vycházel v kombinaci vyšší podíl tuku na celkovém úbytku než u samotného semaglutidu. To je skutečné pozorování a je to jeden z důvodů, proč o látku takový zájem.\n\nDvě výhrady ale platí. Šlo o vedlejší cíl studie, ne o hlavní, a takové výsledky se považují za podklad k dalšímu ověření, ne za prokázané. A „vyšší podíl tuku\" neznamená „žádná ztráta svalu\". Sval při rychlém hubnutí ubývá vždycky, otázka je jen kolik.\n\nCo prokazatelně svalovou hmotu chrání, je dostatečný příjem bílkovin a silový trénink. To platí nezávisle na tom, co je ve vialce.",
+        "en": "In body composition analyses, the combination showed a higher share of fat in the total loss than semaglutide alone. That is a real observation and one reason for the interest in the substance.\n\nTwo caveats hold. It was a secondary endpoint, not the primary one, and such results are treated as grounds for further testing, not as proven. And \"a higher share of fat\" does not mean \"no muscle loss\". Muscle is always lost in rapid weight reduction; the only question is how much.\n\nWhat demonstrably protects muscle mass is adequate protein intake and resistance training. That holds regardless of what is in the vial."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Když se přidá ke stávajícímu semaglutidu, prolomí to zastavení úbytku.",
+        "en": "Adding it to existing semaglutide breaks through a weight loss plateau."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Ve studiích se obě látky nasazovaly společně od začátku a titrovaly se souběžně. Situace, kdy někdo rok bere semaglutid, zastaví se na určité hmotnosti a pak přidá kagrilintid, se nezkoumala.\n\nTo neznamená, že by to nemohlo fungovat; mechanismus je oddělený, takže je to představitelné. Znamená to, že se neví, jaký přírůstek to přinese ani jak se bude snášet u někoho, kdo je už na plné dávce první látky.\n\nZastavení úbytku hmotnosti má navíc často jinou příčinu než slabý lék. Tělo po ztrátě hmotnosti snižuje výdej energie a příjem se postupně vrací nahoru, aniž si toho člověk všimne.",
+        "en": "In the trials both substances were started together and titrated in parallel. The situation where someone takes semaglutide for a year, stalls at a certain weight, and then adds cagrilintide was not studied.\n\nThat does not mean it could not work; the mechanism is separate, so it is conceivable. It means it is not known what increment it would bring or how it would be tolerated by someone already on a full dose of the first substance.\n\nA weight plateau also often has a cause other than a weak drug. After weight loss the body lowers its energy expenditure, and intake gradually creeps back up without the person noticing."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "human_trials",
+    "route": [
+      "subcutaneous"
+    ],
+    "unit": "mg",
+    "startingDose": "0,25 mg týdně ve studiích",
+    "maintenanceDose": "2,4 mg týdně v kombinaci se semaglutidem; 4,5 mg týdně v monoterapii ve studii fáze 2",
+    "maxReported": "4,5 mg týdně",
+    "titrationSchedule": "ve studiích se dávka zvyšovala každé čtyři týdny po krocích 0,25, 0,5, 1, 1,7 a 2,4 mg; v kombinaci se souběžně titroval i semaglutid",
+    "frequency": "jednou týdně",
+    "timing": {
+      "cs": "Jednou týdně ve stejný den, nezávisle na jídle. Denní doba nehraje roli, poločas je zhruba týden.",
+      "en": "Once weekly on the same day, independently of meals. The time of day does not matter, the half-life is about a week."
+    },
+    "notes": {
+      "cs": "Uvedená čísla jsou dávky ze studií, ne schválené dávkování. Schválené neexistuje, protože látka registrovaná není.\n\nJak se to dělá mimo lékárnu: přípravek určený k registraci je hotové pero, ve kterém jsou obě látky smíchané v pevném poměru a neředí se. Na šedém trhu je kagrilintid prášek ve vialce, obvykle samostatně, takže se ředit musí a poměr k semaglutidu si určuje kupující sám.\n\nPříklad převodu: vialka 5 mg naředěná 2 ml bakteriostatické vody dá koncentraci 2,5 mg/ml. Inzulinová stříkačka U-100 má 100 dílků na 1 ml, takže jeden dílek je 0,025 mg. Dávka 0,25 mg je pak 10 dílků, dávka 2,4 mg je 96 dílků, tedy téměř celá stříkačka.\n\nPrávě u posledního čísla vzniká nejčastější chyba: kdo si vialku naředí menším objemem, dostane koncentrovanější roztok a stejná dávka pak odpovídá jinému počtu dílků. Počty dílků se proto nedají přebírat od někoho jiného.\n\nDruhá věc, která se v nabídkách neuvádí: titrace ve studiích trvala dvacet týdnů. Nasadit rovnou udržovací dávku znamená projít si to, čemu se pomalá titrace vyhýbá.",
+      "en": "The figures shown are trial doses, not approved dosing. No approved dosing exists, because the substance is not registered.\n\nHow it is done outside a pharmacy: the product filed for registration is a ready pen in which both substances are mixed in a fixed ratio and it is not reconstituted. On the grey market cagrilintide is powder in a vial, usually on its own, so it has to be reconstituted and the buyer sets the ratio to semaglutide themselves.\n\nA worked conversion: a 5 mg vial reconstituted with 2 ml of bacteriostatic water gives 2.5 mg/ml. A U-100 insulin syringe has 100 marks per 1 ml, so one mark is 0.025 mg. A 0.25 mg dose is then 10 marks, a 2.4 mg dose is 96 marks, i.e. nearly the whole syringe.\n\nThat last figure is where the most common error arises: someone reconstituting the vial with less water gets a more concentrated solution, and the same dose then corresponds to a different number of marks. Mark counts therefore cannot be copied from anyone else.\n\nA second thing the listings omit: titration in the trials took twenty weeks. Starting straight at the maintenance dose means going through exactly what slow titration avoids."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "ve studiích souvislé podávání po dobu 26 až 84 týdnů",
+    "notes": {
+      "cs": "Necykluje se, podává se souvisle. Po vysazení se hmotnost u této skupiny látek z velké části vrací.\n\nU kombinace navíc platí, že se obě látky nasazovaly a titrovaly společně. Vysadit jednu a druhou nechat běžet je situace, kterou žádná studie nesledovala.",
+      "en": "It is not cycled, it is given continuously. After stopping, weight largely returns with this class of substances.\n\nWith the combination it also holds that both substances were started and titrated together. Stopping one and leaving the other running is a situation no trial has followed."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      5,
+      10
+    ],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce, chráněný před světlem.",
+      "en": "Powder refrigerated and protected from light."
+    },
+    "storageReconstituted": {
+      "cs": "Po naředění v chladničce. Data o stabilitě naředěného roztoku připraveného mimo výrobu publikovaná nejsou.",
+      "en": "Refrigerated after reconstitution. No stability data are published for a solution reconstituted outside manufacturing."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Postup je stejný jako u ostatních peptidů: voda po stěně vialky, převalování mezi prsty, netřepat, roztok má být čirý.\n\nU amylinových analogů má klid při ředění zvláštní důvod. Přírodní amylin se v roztoku shlukuje do vláken a energické třepání shlukování obecně podporuje. Kagrilintid je upraven právě proto, aby se to nedělo, ale zbytečné namáhání roztoku je u téhle skupiny látek o důvod horší nápad než jinde.\n\nMíchat kagrilintid a semaglutid do jedné vialky je běžná komunitní praxe. Registrovaný přípravek to dělá také, ale ve výrobě, s ověřeným poměrem a s prokázanou stabilitou směsi. Doma smíchané dva prášky nemají ani jedno.",
+      "en": "The procedure is the same as for other peptides: water down the vial wall, rolling between the fingers, no shaking, and the solution should be clear.\n\nWith amylin analogues, gentleness during reconstitution has a particular reason. Natural amylin aggregates into fibrils in solution, and vigorous shaking generally promotes aggregation. Cagrilintide is engineered precisely so that this does not happen, but needlessly stressing the solution is a worse idea in this class than elsewhere.\n\nMixing cagrilintide and semaglutide into one vial is common community practice. The registered product does that too, but in manufacturing, with a verified ratio and demonstrated stability of the mixture. Two powders mixed at home have neither."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [
+      {
+        "cs": "Nevolnost",
+        "en": "Nausea"
+      },
+      {
+        "cs": "Zvracení",
+        "en": "Vomiting"
+      },
+      {
+        "cs": "Snížená chuť k jídlu",
+        "en": "Reduced appetite"
+      }
+    ],
+    "common": [
+      {
+        "cs": "Průjem nebo zácpa",
+        "en": "Diarrhoea or constipation"
+      },
+      {
+        "cs": "Reakce v místě vpichu",
+        "en": "Injection site reactions"
+      },
+      {
+        "cs": "Bolest břicha a nadýmání",
+        "en": "Abdominal pain and bloating"
+      },
+      {
+        "cs": "Únava",
+        "en": "Fatigue"
+      },
+      {
+        "cs": "Pocit plnosti dlouho po jídle",
+        "en": "A feeling of fullness long after eating"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Žlučové kameny při rychlém hubnutí",
+        "en": "Gallstones during rapid weight loss"
+      },
+      {
+        "cs": "Vypadávání vlasů provázející rychlý úbytek hmotnosti",
+        "en": "Hair shedding accompanying rapid weight loss"
+      },
+      {
+        "cs": "Zvýšená tepová frekvence",
+        "en": "Increased heart rate"
+      }
+    ],
+    "serious": [
+      {
+        "cs": "Odvodnění a poškození ledvin následkem opakovaného zvracení",
+        "en": "Dehydration and kidney injury from repeated vomiting"
+      },
+      {
+        "cs": "Zánět slinivky břišní",
+        "en": "Pancreatitis"
+      },
+      {
+        "cs": "Těžká hypoglykemie u lidí užívajících inzulin",
+        "en": "Severe hypoglycaemia in people taking insulin"
+      }
+    ],
+    "frequencyDataSource": "clinical_trials",
+    "onsetTiming": {
+      "cs": "Nevolnost se objevuje nejčastěji v prvních dnech po zvýšení dávky. Při setrvání na stejné dávce obvykle slábne, ale u části lidí přetrvává.",
+      "en": "Nausea appears most often in the first days after a dose increase. It usually eases when the dose is held, but in some people it persists."
+    },
+    "reversibility": {
+      "cs": "Trávicí obtíže po vysazení odezní, ale pomalu, protože se látka ztrácí z těla týdny. Následky odvodnění vratné být nemusí.",
+      "en": "Digestive symptoms resolve after stopping, but slowly, because the substance takes weeks to clear. The consequences of dehydration may not be reversible."
+    },
+    "note": {
+      "cs": "Frekvence pocházejí ze studií, kde se kagrilintid podával převážně spolu se semaglutidem. Rozlišit, co způsobila která látka, tedy ve většině případů nejde. Jedno je ale z porovnání ramen jasné: nevolnosti a zvracení bylo v kombinaci víc než u samotného semaglutidu.",
+      "en": "The frequencies come from trials where cagrilintide was given mostly together with semaglutide. Telling which substance caused what is therefore mostly impossible. One thing is clear from comparing the arms: nausea and vomiting were more common with the combination than with semaglutide alone."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Prodělaný zánět slinivky břišní",
+        "en": "History of pancreatitis"
+      },
+      {
+        "cs": "Těhotenství a kojení",
+        "en": "Pregnancy and breastfeeding"
+      },
+      {
+        "cs": "Poruchy příjmu potravy v anamnéze",
+        "en": "History of an eating disorder"
+      },
+      {
+        "cs": "Známé opožděné vyprazdňování žaludku",
+        "en": "Known delayed gastric emptying"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Léčba inzulinem",
+        "en": "Insulin treatment"
+      },
+      {
+        "cs": "Onemocnění žlučníku",
+        "en": "Gallbladder disease"
+      },
+      {
+        "cs": "Pokročilé onemocnění ledvin",
+        "en": "Advanced kidney disease"
+      },
+      {
+        "cs": "Nízká výchozí tělesná hmotnost",
+        "en": "Low baseline body weight"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Lidé užívající inzulin",
+          "en": "People taking insulin"
+        },
+        "concern": {
+          "cs": "Amylinové analogy tlumí glukagon, tedy hormon, kterým se tělo brání poklesu cukru. Starší analog pramlintid nese v USA kvůli těžkým hypoglykemiím nejpřísnější typ varování a jeho dávky inzulinu se při nasazení snižovaly o polovinu. U kagrilintidu se to nezkoumalo, ale mechanismus je stejný.",
+          "en": "Amylin analogues suppress glucagon, the hormone by which the body defends against a falling blood sugar. The older analogue pramlintide carries the strictest type of warning in the US because of severe hypoglycaemia, and insulin doses were halved when it was started. This was not studied for cagrilintide, but the mechanism is the same."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Kontraindikováno. Cílený úbytek hmotnosti a snížený příjem živin jsou v těhotenství škodlivé. Kvůli dlouhému poločasu je namístě vysadit několik týdnů předem.",
+          "en": "Contraindicated. Deliberate weight loss and reduced nutrient intake are harmful in pregnancy. Because of the long half-life, stopping several weeks in advance is appropriate."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé s normální tělesnou hmotností",
+          "en": "People of normal body weight"
+        },
+        "concern": {
+          "cs": "Studie probíhaly u lidí s obezitou nebo nadváhou. Dvě současně působící cesty ke snížení příjmu potravy znamenají u člověka, který nemá co ubrat, riziko nedostatečného příjmu bílkovin a ztráty svalové hmoty.",
+          "en": "The trials were run in people with obesity or overweight. Two simultaneous routes to reduced food intake mean, in someone with nothing to lose, a risk of inadequate protein intake and muscle loss."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Mladiství",
+          "en": "Adolescents"
+        },
+        "concern": {
+          "cs": "Data nejsou. Zásah do regulace příjmu potravy v období růstu nebyl u této látky zkoumán.",
+          "en": "No data. Interfering with appetite regulation during growth has not been studied for this substance."
+        },
+        "severity": "no_data"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Inzulin",
+        "description": {
+          "cs": "Riziko těžké hypoglykemie. U staršího amylinového analogu byla nutná redukce dávky inzulinu o polovinu při zahájení. U kagrilintidu chybí doporučení, protože žádné schválené dávkování neexistuje.",
+          "en": "Risk of severe hypoglycaemia. With the older amylin analogue, halving the insulin dose at initiation was required. For cagrilintide no recommendation exists, because there is no approved dosing."
+        },
+        "severity": "high",
+        "evidenceBasis": "theoretical"
+      },
+      {
+        "with": "Léky s úzkým terapeutickým rozmezím podávané ústy",
+        "description": {
+          "cs": "Zpomalené vyprazdňování žaludku mění rychlost vstřebávání. U léků, kde na hladině přesně záleží, to může znamenat rozdíl.",
+          "en": "Delayed stomach emptying changes the rate of absorption. For medicines where the level matters precisely, that can make a difference."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Léky proti nevolnosti",
+        "description": {
+          "cs": "Používají se v komunitní praxi k překonání nevolnosti. Riziko spočívá v tom, že nevolnost je u této skupiny signál, že je dávka příliš vysoká nebo že tělo nestíhá. Potlačit signál a pokračovat znamená přijít o varování před zvracením a odvodněním.",
+          "en": "These are used in community practice to get through the nausea. The risk is that with this class nausea is the signal that the dose is too high or the body is not coping. Suppressing the signal and continuing means losing the warning before vomiting and dehydration."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "theoretical"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Zvracení, které nedovolí pít, nebo výrazně snížené močení",
+        "en": "Vomiting that prevents drinking, or markedly reduced urination"
+      },
+      {
+        "cs": "Trvalá silná bolest v nadbřišku vystřelující do zad",
+        "en": "Persistent severe upper abdominal pain radiating to the back"
+      },
+      {
+        "cs": "Pocit, že jídlo zůstává v žaludku hodiny, provázený zvracením nestráveného jídla",
+        "en": "A sense that food stays in the stomach for hours, with vomiting of undigested food"
+      },
+      {
+        "cs": "Příznaky nízké hladiny cukru: třes, pocení, zmatenost",
+        "en": "Signs of low blood sugar: trembling, sweating, confusion"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Tělesná hmotnost a rychlost úbytku",
+        "en": "Body weight and rate of loss"
+      },
+      {
+        "cs": "Příjem bílkovin, u dvou současně působících cest ke snížení chuti k jídlu víc než jinde",
+        "en": "Protein intake, more so with two simultaneous appetite-reducing routes than elsewhere"
+      },
+      {
+        "cs": "Glykemie u každého, kdo užívá inzulin nebo antidiabetika",
+        "en": "Blood glucose in anyone taking insulin or diabetes medicines"
+      },
+      {
+        "cs": "Ledvinné funkce po epizodě opakovaného zvracení",
+        "en": "Kidney function after an episode of repeated vomiting"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "semaglutid",
+      "relationship": "documented_synergy",
+      "rationale": {
+        "cs": "Tohle je jediná kombinace v celé databázi, kde spojení dvou látek prošlo studií fáze 3 na tisících lidí. Obě působí na příjem potravy, ale jinou cestou, a ve studii dopadla kombinace lépe než kterákoli látka sama: 20,4 % proti přibližně 16 % u semaglutidu a přibližně 11 % u kagrilintidu.\n\nStojí za to si všimnout, že přírůstek není součet. Kdyby se účinky prostě sčítaly, vyšlo by kolem 27 %. Vyšlo 20,4 %, což je pořád víc než každá látka sama, ale ne tolik, kolik by čekal ten, kdo si představuje sčítání.\n\nA druhá věc: obě látky se ve studii nasazovaly společně a titrovaly souběžně. Přidat druhou látku k té první po roce užívání je jiná situace, kterou studie nesledovala.",
+        "en": "This is the only combination in the whole database where joining two substances went through a phase 3 trial in thousands of people. Both act on food intake, but by different routes, and in the trial the combination did better than either substance alone: 20.4 % versus roughly 16 % for semaglutide and roughly 11 % for cagrilintide.\n\nIt is worth noticing that the increment is not a sum. If the effects simply added up, the result would be around 27 %. It came out at 20.4 %, still more than either alone, but not what someone imagining addition would expect.\n\nAnd a second point: in the trial both substances were started together and titrated in parallel. Adding the second to the first after a year of use is a different situation the trial did not follow."
+      },
+      "humanDataExists": true,
+      "citation": "Studie fáze 3 REDEFINE-1 s kombinací kagrilintidu a semaglutidu, 2024.",
+      "addedRisks": [
+        {
+          "cs": "Nevolnost a zvracení byly v kombinaci častější než u samotného semaglutidu",
+          "en": "Nausea and vomiting were more frequent with the combination than with semaglutide alone"
+        },
+        {
+          "cs": "Dvě současně působící cesty ke snížení příjmu potravy zvyšují riziko nedostatečného příjmu bílkovin",
+          "en": "Two simultaneous routes to reduced food intake raise the risk of inadequate protein intake"
+        },
+        {
+          "cs": "Doma míchaná směs nemá ověřený poměr ani prokázanou stabilitu, na rozdíl od přípravku ze studie",
+          "en": "A blend mixed at home has neither a verified ratio nor demonstrated stability, unlike the product used in the trial"
+        }
+      ]
+    },
+    {
+      "partnerId": "tirzepatid",
+      "relationship": "theoretical_synergy",
+      "rationale": {
+        "cs": "Mechanismus je oddělený stejně jako u semaglutidu, takže úvaha o doplnění dává smysl. Kombinaci ale nikdo nezkoumal.\n\nDůvod, proč je tahle kombinace zajímavější než většina ostatních, je výsledek srovnávací studie z roku 2026: tirzepatid dopadl lépe než kombinace kagrilintidu se semaglutidem. Otázka, jestli by kagrilintid přidal něco navíc k tirzepatidu, je proto legitimní.\n\nOtevřená ale zůstává. A obě látky zvyšují nevolnost, takže se sečte i to.",
+        "en": "The mechanism is separate just as with semaglutide, so the idea of complementing makes sense. But nobody has studied the combination.\n\nWhat makes this combination more interesting than most is the result of the 2026 comparative trial: tirzepatide did better than cagrilintide plus semaglutide. The question of whether cagrilintide would add anything on top of tirzepatide is therefore legitimate.\n\nIt remains open, though. And both substances increase nausea, so that adds up too."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Sečtená nevolnost a zvracení u dvou látek, které je způsobují každá samostatně",
+          "en": "Additive nausea and vomiting from two substances that each cause them alone"
+        },
+        {
+          "cs": "Rychlejší úbytek hmotnosti, než tělo stíhá bez ztráty svalové hmoty",
+          "en": "Weight loss faster than the body can sustain without losing muscle"
+        },
+        {
+          "cs": "Žádná studie kombinace neexistuje, takže se dávkování odhaduje",
+          "en": "No study of the combination exists, so the dosing is guesswork"
+        }
+      ]
+    },
+    {
+      "partnerId": "pramlintid",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Obě látky jsou analogy téhož hormonu a působí na stejný receptor. Podávat je současně znamená stimulovat jednu dráhu dvakrát.\n\nRozdíl mezi nimi je jen v tom, jak dlouho vydrží: pramlintid asi hodinu a píchá se ke každému jídlu, kagrilintid týden. Souběh proto znamená hlavně to, že se ke stálé hladině přidávají špičky.",
+        "en": "Both substances are analogues of the same hormone and act on the same receptor. Giving them together means stimulating one pathway twice.\n\nThe only difference between them is how long they last: pramlintide about an hour, injected with every meal, cagrilintide a week. Running them together therefore mainly means adding peaks on top of a steady level."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Zesílené tlumení glukagonu a s ním riziko hypoglykemie, zejména u někoho na inzulinu",
+          "en": "Intensified glucagon suppression and with it a risk of hypoglycaemia, especially in someone on insulin"
+        },
+        {
+          "cs": "Sečtená nevolnost bez přírůstku účinku",
+          "en": "Additive nausea with no gain in effect"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "investigational",
+    "detail": {
+      "cs": "Zkoumaná látka. Není registrovaná nikde na světě. Žádost o registraci kombinovaného přípravku se semaglutidem je podaná ve Spojených státech a rozhodnutí zatím nepadlo.",
+      "en": "An investigational substance. It is registered nowhere in the world. A marketing application for the combination product with semaglutide is filed in the United States and no decision has been made."
+    },
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaný žádný přípravek s touto účinnou látkou. Prodej k humánnímu použití je proto nelegální a nabídky se tomu vyhýbají označením „pouze pro výzkumné účely\".\n\nDovoz nepodléhá kontrole jakosti jako u schváleného léku a zásilka může být zadržena.",
+      "en": "No product with this active substance is registered in Czechia or the European Union. Selling it for human use is therefore illegal, and offerings dodge this with a \"research use only\" label.\n\nImport is not subject to the quality control that applies to an approved medicine, and a shipment may be seized."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 46,
+    "glyph": "metabolic"
+  },
+  "sources": [
+    {
+      "title": "Cagrilintide monotherapy in overweight and obesity — phase 2 randomised trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=cagrilintide+phase+2+obesity",
+      "type": "pubmed"
+    },
+    {
+      "title": "REDEFINE-1: cagrilintide with semaglutide in obesity",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=cagrilintide+semaglutide+REDEFINE",
+      "type": "pubmed"
+    },
+    {
+      "title": "Přehled klinických studií s kagrilintidem",
+      "url": "https://clinicaltrials.gov/search?intr=cagrilintide",
+      "type": "clinicaltrials"
+    },
+    {
+      "title": "Přehled publikací ke kagrilintidu na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=cagrilintide",
+      "type": "pubmed"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

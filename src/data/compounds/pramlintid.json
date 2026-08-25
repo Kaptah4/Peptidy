@@ -1,0 +1,688 @@
+{
+  "id": "pramlintid",
+  "name": "Pramlintid",
+  "aliases": [
+    "pramlintide",
+    "Symlin",
+    "SymlinPen"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "synthetic_peptide_analog",
+  "classNote": {
+    "cs": "Analog lidského amylinu o 37 aminokyselinách. Od přírodního hormonu se liší na třech místech, kde je aminokyselina nahrazena prolinem. Právě tahle drobná změna zabránila tomu, aby se molekula v roztoku shlukovala do vláken, což je vlastnost, kvůli které se přírodní amylin nikdy nedal použít jako lék.\n\nJe to starší bratr kagrilintidu: stejná myšlenka, o dvacet let dřív a s poločasem v desítkách minut místo v dnech.",
+    "en": "A 37-amino-acid analogue of human amylin. It differs from the natural hormone at three positions where an amino acid is replaced by proline. That small change is what stopped the molecule aggregating into fibrils in solution, the property that always kept natural amylin from being usable as a medicine.\n\nIt is the older brother of cagrilintide: the same idea, twenty years earlier and with a half-life of tens of minutes instead of days."
+  },
+  "sequence": "KCNTATCATQRLANFLVHSSNNFGPILPPTNVGSNTY",
+  "aminoAcidCount": 37,
+  "molecularWeight": 3949,
+  "categories": [
+    "metabolic"
+  ],
+  "primaryCategory": "metabolic",
+  "history": {
+    "discoveredYear": 1993,
+    "discoveredBy": "Amylin Pharmaceuticals",
+    "originalPurpose": {
+      "cs": "Vznikl jako doplněk k inzulinu. Úvaha byla logická: diabetik 1. typu nemá poškozený jen jeden hormon, ale dva. Beta buňky slinivky vylučují inzulin i amylin, takže když zaniknou, chybí obojí. Léčba přitom po desetiletí nahrazovala jen inzulin.\n\nPramlintid měl doplnit tu druhou půlku a řešit to, co samotný inzulin neumí: prudký vzestup cukru po jídle a nekontrolovaný glukagon.",
+      "en": "It was created as an addition to insulin. The reasoning was sound: a person with type 1 diabetes has not one damaged hormone but two. The beta cells of the pancreas secrete both insulin and amylin, so when they die, both are missing. Yet for decades treatment replaced only insulin.\n\nPramlintide was meant to fill in the other half and address what insulin alone cannot: the sharp rise in blood sugar after a meal and unchecked glucagon."
+    },
+    "milestones": [
+      {
+        "year": 1987,
+        "event": {
+          "cs": "V usazeninách ve slinivce diabetiků je popsán amylin. Ukáže se, že jde o hormon, ne o odpad.",
+          "en": "Amylin is described in deposits in the pancreas of people with diabetes. It turns out to be a hormone, not debris."
+        }
+      },
+      {
+        "year": 2005,
+        "event": {
+          "cs": "Americký lékový úřad schvaluje pramlintid jako doplněk k inzulinu u cukrovky 1. i 2. typu. Zároveň mu ukládá nejpřísnější typ varování kvůli riziku těžké hypoglykemie.",
+          "en": "The US drug regulator approves pramlintide as an addition to insulin in both type 1 and type 2 diabetes. At the same time it imposes the strictest type of warning because of the risk of severe hypoglycaemia."
+        }
+      },
+      {
+        "year": 2008,
+        "event": {
+          "cs": "Evropská žádost o registraci je stažena. V Evropské unii se lék nikdy neprodával.",
+          "en": "The European marketing application is withdrawn. The medicine was never sold in the European Union."
+        }
+      },
+      {
+        "year": 2010,
+        "event": {
+          "cs": "Objevují se studie pramlintidu u obezity bez cukrovky. Ukazují mírný úbytek hmotnosti, ale nutnost injekce před každým jídlem činí z léku nepraktickou volbu.",
+          "en": "Studies of pramlintide in obesity without diabetes appear. They show a modest weight loss, but the need for an injection before every meal makes it an impractical option."
+        }
+      },
+      {
+        "year": 2024,
+        "event": {
+          "cs": "Zájem o amylinovou cestu se vrací s dlouhodobě působícími analogy. Pramlintid je předchůdce, na kterém se ukázalo, že cesta funguje, a zároveň proč krátký poločas nestačí.",
+          "en": "Interest in the amylin route returns with long-acting analogues. Pramlintide is the predecessor that showed the route works and equally why a short half-life is not enough."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Schválený lék ve Spojených státech, v Evropské unii nikdy registrovaný nebyl. Používá se málo, protože znamená další injekce ke každému jídlu navíc k inzulinu a přináší riziko hypoglykemie.\n\nJeho význam je dnes hlavně v tom, co dokázal: že amylinová cesta u lidí funguje. Na tom stojí celý zájem o kagrilintid a další dlouhodobě působící analogy.",
+      "en": "An approved medicine in the United States, never registered in the European Union. It is little used, because it means extra injections with every meal on top of insulin and carries a risk of hypoglycaemia.\n\nIts significance today lies mainly in what it demonstrated: that the amylin route works in humans. The whole interest in cagrilintide and other long-acting analogues rests on that."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeHours": 0.8,
+    "halfLifeRange": "přibližně 48 minut",
+    "halfLifeSource": "manufacturer_label",
+    "halfLifeSourceCitation": "Informace pro předepisující lékaře, Symlin (FDA)",
+    "halfLifeNote": {
+      "cs": "Poločas necelou hodinu je záměr, ne vada. Amylin se přirozeně vylučuje po jídle a jeho úkol trvá jen po dobu trávení, takže lék měl napodobit právě tenhle krátký nárazový signál.\n\nDůsledek je ale nepříjemný: injekce musí přijít před každým větším jídlem. U diabetika 1. typu, který si už tak píchá inzulin ke každému jídlu, to znamená dvě injekce místo jedné.\n\nPrávě tohle je důvod, proč se lék používá málo a proč se pozdější vývoj vydal cestou dlouhodobě působících analogů.",
+      "en": "A half-life of under an hour is by design, not a flaw. Amylin is naturally secreted after a meal and its job lasts only through digestion, so the medicine was meant to mimic exactly that short burst.\n\nThe consequence is awkward, though: an injection has to come before every larger meal. For someone with type 1 diabetes, already injecting insulin with every meal, that means two injections instead of one.\n\nThat is precisely why the medicine is little used and why later development went the route of long-acting analogues."
+    },
+    "routeSpecific": [
+      {
+        "route": "subcutaneous",
+        "halfLifeHours": 0.8
+      }
+    ],
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje. Peptid se v trávicím traktu rozloží.",
+      "en": "It does not work by mouth. The peptide is broken down in the digestive tract."
+    },
+    "metabolism": {
+      "cs": "Odbourává se převážně ledvinami. U výrazně snížené funkce ledvin se proto chová jinak než u zdravého člověka.",
+      "en": "Cleared predominantly by the kidneys. With markedly reduced kidney function it therefore behaves differently than in a healthy person."
+    }
+  },
+  "evidence": {
+    "grade": "A",
+    "summary": {
+      "cs": "Registrační studie proběhly řádně, na tisících pacientů, s placebem a s dlouhodobým sledováním. Americký lékový úřad na jejich základě lék schválil v roce 2005 a od té doby existuje i zkušenost z běžné praxe.\n\nCo studie ukázaly: u cukrovky 1. i 2. typu pramlintid srovnává vzestup cukru po jídle, mírně snižuje glykovaný hemoglobin a vede k úbytku několika kilogramů. Efekt na hmotnost je skutečný, ale mírný, řádově jednotky kilogramů, ne desítky procent.\n\nCo studie ukázaly stejně zřetelně: v kombinaci s inzulinem přibývá těžkých hypoglykemií, a to natolik, že lék dostal nejpřísnější typ varování v americkém systému. Ve studiích se proto při zahájení dávka inzulinu k jídlu snižovala na polovinu.\n\nJe to tedy lék s velmi dobrými důkazy a zároveň s jasně změřeným rizikem. Obě věci platí současně a jedna druhou nemaže.",
+      "en": "The pivotal trials were properly run, in thousands of patients, placebo-controlled and with long-term follow-up. The US drug regulator approved the medicine on that basis in 2005, and real-world experience has accumulated since.\n\nWhat the trials showed: in both type 1 and type 2 diabetes, pramlintide flattens the post-meal rise in blood sugar, mildly lowers glycated haemoglobin and leads to a loss of a few kilograms. The weight effect is real but modest, a few kilograms, not tens of percent.\n\nWhat the trials showed equally clearly: combined with insulin, severe hypoglycaemia becomes more frequent, enough that the medicine received the strictest type of warning in the US system. In the trials the mealtime insulin dose was therefore halved at initiation.\n\nSo it is a medicine with very good evidence and with a clearly measured risk. Both hold at once and neither cancels the other."
+    },
+    "humanTrialCount": 15,
+    "largestHumanTrialN": 656,
+    "findings": [
+      {
+        "claim": {
+          "cs": "U cukrovky 1. typu snížilo přidání pramlintidu k inzulinu glykovaný hemoglobin přibližně o 0,3 procentního bodu a tělesnou hmotnost o zhruba 1,5 kg za rok.",
+          "en": "In type 1 diabetes, adding pramlintide to insulin lowered glycated haemoglobin by roughly 0.3 percentage points and body weight by about 1.5 kg over a year."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "participantCount": 651,
+        "durationWeeks": 52,
+        "outcome": "positive",
+        "citation": "Registrační studie u cukrovky 1. typu, Diabetes Care, 2002."
+      },
+      {
+        "claim": {
+          "cs": "U cukrovky 2. typu na inzulinu vedlo přidání pramlintidu ke snížení glykovaného hemoglobinu a k úbytku hmotnosti, zatímco samotné zvýšení dávky inzulinu hmotnost obvykle zvyšuje.",
+          "en": "In type 2 diabetes on insulin, adding pramlintide lowered glycated haemoglobin and reduced weight, whereas simply raising the insulin dose usually increases weight."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "participantCount": 656,
+        "durationWeeks": 52,
+        "outcome": "positive",
+        "citation": "Registrační studie u cukrovky 2. typu, Diabetes Care, 2003."
+      },
+      {
+        "claim": {
+          "cs": "U lidí s obezitou bez cukrovky vedlo podávání před jídly k úbytku přibližně 3 až 4 kg za 16 týdnů proti placebu.",
+          "en": "In people with obesity without diabetes, dosing before meals produced a loss of roughly 3 to 4 kg over 16 weeks versus placebo."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "participantCount": 204,
+        "durationWeeks": 16,
+        "outcome": "positive",
+        "citation": "Studie pramlintidu u obezity bez cukrovky, 2007."
+      },
+      {
+        "claim": {
+          "cs": "V kombinaci s inzulinem stoupl výskyt těžkých hypoglykemií, zejména v prvních čtyřech týdnech podávání a u cukrovky 1. typu.",
+          "en": "Combined with insulin, the incidence of severe hypoglycaemia rose, especially in the first four weeks and in type 1 diabetes."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "negative",
+        "citation": "Souhrn bezpečnostních dat registračního programu, 2005."
+      },
+      {
+        "claim": {
+          "cs": "Nevolnost se objevila u velké části pacientů, byla nejsilnější na začátku a při pomalé titraci slábla.",
+          "en": "Nausea occurred in a large share of patients, was strongest at the start and eased with slow titration."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "mixed",
+        "citation": "Souhrn snášenlivosti z registračního programu, 2005."
+      }
+    ],
+    "replicationStatus": "independently_replicated"
+  },
+  "risk": {
+    "tier": "R3",
+    "reasons": [
+      {
+        "cs": "Lék nese v americkém systému nejpřísnější typ varování, a to kvůli těžkým hypoglykemiím při současném podávání s inzulinem. Není to teoretická obava, ale změřený nález z registračních studií.",
+        "en": "In the US system the medicine carries the strictest type of warning, because of severe hypoglycaemia when given together with insulin. That is not a theoretical concern but a measured finding from the pivotal trials."
+      },
+      {
+        "cs": "Bezpečné použití předpokládá, že se současně sníží dávka inzulinu k jídlu a že si člověk měří glykemii. Bez obojího se riziko výrazně zvyšuje.",
+        "en": "Safe use assumes the mealtime insulin dose is reduced at the same time and that the person measures their blood sugar. Without both, the risk rises markedly."
+      },
+      {
+        "cs": "Použití na hubnutí u člověka bez cukrovky znamená podávat lék mimo schválenou indikaci, tedy bez příbalové informace, která by pro tuhle situaci platila.",
+        "en": "Use for weight loss in someone without diabetes means using the medicine outside its approved indication, i.e. without package information that would apply to that situation."
+      },
+      {
+        "cs": "V Evropské unii lék registrovaný není, takže se k němu nedá dostat legální cestou a co koluje jinudy, nemá kontrolovanou jakost.",
+        "en": "The medicine is not registered in the European Union, so it cannot be obtained legally there, and what circulates by other routes has no controlled quality."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Těžká hypoglykemie s poruchou vědomí, zejména u cukrovky 1. typu v prvních týdnech",
+        "en": "Severe hypoglycaemia with impaired consciousness, especially in type 1 diabetes in the first weeks"
+      },
+      {
+        "cs": "Úrazy a dopravní nehody v důsledku hypoglykemie",
+        "en": "Injuries and road accidents resulting from hypoglycaemia"
+      },
+      {
+        "cs": "Přetrvávající zvracení s odvodněním",
+        "en": "Persistent vomiting with dehydration"
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "Riziko hypoglykemie není v tom, že by pramlintid sám snižoval cukr. Spočívá v tom, že tlumí glukagon, tedy hormon, kterým se tělo brání poklesu. Když se k tomu přidá běžná dávka inzulinu, chybí protiváha.",
+        "en": "The hypoglycaemia risk is not that pramlintide itself lowers blood sugar. It is that it suppresses glucagon, the hormone with which the body defends against a fall. Add a usual insulin dose to that and the counterweight is missing."
+      },
+      {
+        "cs": "Zpomalené vyprazdňování žaludku posouvá vstřebávání sacharidů. Kdo si píchne inzulin k jídlu podle zvyku, může mít inzulin v krvi dřív než cukr ze snědeného jídla.",
+        "en": "Delayed stomach emptying shifts carbohydrate absorption. Someone injecting mealtime insulin out of habit may have insulin in the blood before the sugar from the food they ate."
+      },
+      {
+        "cs": "U člověka bez cukrovky, který lék používá na hubnutí, chybí obojí: schválené dávkování pro tuhle situaci i důvod měřit si glykemii, který by ho na blížící se potíž upozornil.",
+        "en": "In someone without diabetes using the medicine for weight loss, both are missing: approved dosing for that situation, and the reason to measure blood sugar that would warn them of trouble approaching."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Amylin vylučují stejné buňky slinivky jako inzulin a vylučují ho současně s ním. Zatímco inzulin říká tkáním, aby cukr z krve přijaly, amylin řídí, jak rychle se ten cukr vůbec do krve dostane.\n\nDělá to třemi způsoby. Zpomaluje vyprazdňování žaludku, takže se jídlo do střeva dostává postupně. Tlumí vylučování glukagonu po jídle, takže játra zbytečně nepouštějí do krve vlastní zásoby cukru. A v mozkovém kmeni hlásí sytost, čímž se jídlo ukončí dřív.\n\nU diabetika 1. typu chybí obojí, inzulin i amylin, protože zanikly tytéž buňky. Klasická léčba dodává jen inzulin, takže druhá polovina regulace zůstává prázdná. Pramlintid ji doplňuje.\n\nTa druhá vlastnost, tlumení glukagonu, je zároveň zdrojem hlavního rizika. Glukagon je totiž nejrychlejší obrana těla proti poklesu cukru. Když se utlumí a inzulin se přitom nesníží, obrana chybí ve chvíli, kdy je potřeba.",
+    "en": "Amylin is secreted by the same pancreatic cells as insulin, and at the same time. While insulin tells tissues to take sugar out of the blood, amylin governs how fast that sugar gets into the blood in the first place.\n\nIt does so in three ways. It slows stomach emptying, so food reaches the intestine gradually. It suppresses glucagon secretion after a meal, so the liver does not needlessly release its own sugar stores. And it signals satiety in the brainstem, ending the meal sooner.\n\nIn type 1 diabetes both are missing, insulin and amylin, because the same cells died. Classic treatment supplies only insulin, so the other half of the regulation stays empty. Pramlintide fills it in.\n\nThat second property, glucagon suppression, is also the source of the main risk. Glucagon is the body's fastest defence against a falling blood sugar. Suppress it without lowering insulin, and the defence is absent at the moment it is needed."
+  },
+  "mechanismSimple": {
+    "cs": "Doplňuje druhý hormon, který diabetikovi chybí vedle inzulinu. Zpomaluje příchod cukru z jídla do krve a hlásí sytost. Tím ale také vypíná přirozenou obranu proti nízkému cukru, což je jeho hlavní nebezpečí.",
+    "en": "It supplies the second hormone a person with diabetes lacks alongside insulin. It slows the arrival of sugar from food into the blood and signals satiety. But it also switches off the natural defence against low blood sugar, which is its main danger."
+  },
+  "claimedUses": [
+    {
+      "cs": "Doplněk k inzulinu u cukrovky 1. a 2. typu",
+      "en": "Addition to insulin in type 1 and type 2 diabetes"
+    },
+    {
+      "cs": "Snížení vzestupu cukru po jídle",
+      "en": "Reducing the post-meal rise in blood sugar"
+    },
+    {
+      "cs": "Hubnutí u lidí bez cukrovky",
+      "en": "Weight loss in people without diabetes"
+    },
+    {
+      "cs": "Omezení chuti k jídlu",
+      "en": "Curbing appetite"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Vyrovnání vzestupu glykemie po jídle",
+      "en": "Flattening of the post-meal glucose rise"
+    },
+    {
+      "cs": "Mírné snížení glykovaného hemoglobinu",
+      "en": "Modest reduction of glycated haemoglobin"
+    },
+    {
+      "cs": "Úbytek řádově jednotek kilogramů",
+      "en": "Weight loss on the order of a few kilograms"
+    },
+    {
+      "cs": "Zvýšený výskyt těžkých hypoglykemií při současné léčbě inzulinem",
+      "en": "Increased incidence of severe hypoglycaemia when used together with insulin"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Je to schválený lék na hubnutí, jen se o něm málo ví.",
+        "en": "It is an approved weight-loss drug, just little known."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Schválený je jako doplněk k inzulinu u cukrovky, ne na hubnutí. Studie u obezity bez cukrovky proběhly, ukázaly úbytek několika kilogramů a k žádosti o rozšíření indikace nevedly.\n\nMálo se o něm ví z praktického důvodu: znamená injekci před každým jídlem, tedy tři až čtyři denně, s nevolností a s rizikem hypoglykemie. To je vedle týdenní injekce s několikanásobně větším účinkem těžko obhajitelná volba.",
+        "en": "It is approved as an addition to insulin in diabetes, not for weight loss. Trials in obesity without diabetes were done, showed a loss of a few kilograms, and did not lead to an application to extend the indication.\n\nIt is little known for a practical reason: it means an injection before every meal, three or four a day, with nausea and a risk of hypoglycaemia. Next to a weekly injection with several times the effect, that is a hard choice to defend."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Hypoglykemie hrozí jen diabetikům, zdravému člověku cukr nesrazí.",
+        "en": "Hypoglycaemia is only a risk for diabetics; it will not drop a healthy person's sugar."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Je pravda, že pramlintid sám o sobě hladinu cukru nesráží a že varování v příbalové informaci se vztahuje na kombinaci s inzulinem. U zdravého člověka bez inzulinu je riziko těžké hypoglykemie výrazně nižší.\n\nNe však nulové. Pramlintid tlumí glukagon a zpomaluje vyprazdňování žaludku. Kdo si ho vezme, sní málo a pak jde cvičit, si sám vytvoří situaci, ve které tělo cukr potřebuje a nemá čím ho uvolnit.\n\nDruhá věc, na kterou se zapomíná: člověk bez cukrovky se glykemie neměří a nezná varovné příznaky, takže první, čeho si všimne, je až samotná potíž.",
+        "en": "It is true that pramlintide by itself does not lower blood sugar and that the labelling warning concerns the combination with insulin. In a healthy person not on insulin, the risk of severe hypoglycaemia is markedly lower.\n\nNot zero, though. Pramlintide suppresses glucagon and slows stomach emptying. Someone who takes it, eats little and then goes to exercise creates exactly the situation where the body needs sugar and has no way to release it.\n\nThe second thing overlooked: a person without diabetes does not measure their glucose and does not know the warning signs, so the first thing they notice is the trouble itself."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Je to totéž co kagrilintid, jen levnější.",
+        "en": "It is the same as cagrilintide, just cheaper."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Působí na stejný receptor, takže se v tomhle smyslu jedna látka podobá druhé. Rozdíl v délce působení ale mění celý způsob použití.\n\nPramlintid vydrží necelou hodinu a napodobuje nárazový signál po jídle. Kagrilintid vydrží týden a drží stálou hladinu. Z toho plyne jiné dávkování, jiný průběh nevolnosti a jiné množství látky v těle.\n\nA hlavně: pramlintid má za sebou dvacet let používání u pacientů se známou bezpečnostní bilancí, kagrilintid má studie fáze 3 a žádné schválení. Levnější a dražší tady nejsou dvě verze téhož.",
+        "en": "They act on the same receptor, so in that sense one resembles the other. The difference in duration changes the whole way they are used, though.\n\nPramlintide lasts under an hour and mimics the burst signal after a meal. Cagrilintide lasts a week and holds a steady level. That means different dosing, a different course of nausea and a different amount of substance in the body.\n\nAnd above all: pramlintide has twenty years of patient use behind it with a known safety record, cagrilintide has phase 3 trials and no approval. Cheaper and dearer are not two versions of the same thing here."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "approved_label",
+    "route": [
+      "subcutaneous"
+    ],
+    "unit": "mcg",
+    "startingDose": "u cukrovky 1. typu 15 mcg před hlavními jídly; u cukrovky 2. typu 60 mcg",
+    "maintenanceDose": "u cukrovky 1. typu 30 až 60 mcg před jídlem; u cukrovky 2. typu 120 mcg",
+    "maxReported": "120 mcg před jídlem",
+    "titrationSchedule": "u cukrovky 1. typu po 15 mcg vždy po nejméně třech dnech bez výrazné nevolnosti; při zahájení se dávka inzulinu k jídlu snižuje na polovinu",
+    "frequency": "před každým hlavním jídlem obsahujícím alespoň zhruba 30 g sacharidů",
+    "timing": {
+      "cs": "Bezprostředně před jídlem, do jiného místa než inzulin a nikdy ne ve stejné stříkačce. Injekce po jídle už zpomalení vyprazdňování žaludku nestihne využít.",
+      "en": "Immediately before a meal, into a different site from insulin and never in the same syringe. An injection after the meal can no longer make use of the delayed stomach emptying."
+    },
+    "notes": {
+      "cs": "Tohle je schválené dávkování z příbalové informace amerického přípravku, ne komunitní odhad. Dvě věci z něj se ale v komunitní praxi běžně vynechávají a právě ony rozhodují o bezpečnosti.\n\nPrvní: při zahájení se dávka inzulinu k jídlu snižuje na polovinu a zvyšuje se zpět až podle naměřených hodnot. Kdo si přidá pramlintid ke stávajícímu inzulinu beze změny, dělá přesně to, před čím varování v příbalové informaci je.\n\nDruhá: pramlintid a inzulin se nesmí míchat v jedné stříkačce. Roztoky mají různé pH a smíchání mění chování obou.\n\nJak to vypadá mimo lékárnu: americký přípravek je hotové pero s odměřenou dávkou a neředí se. Na šedém trhu se pramlintid objevuje jako prášek ve vialce a tam ředění nastává. Příklad převodu: vialka 5 mg naředěná 2 ml bakteriostatické vody dá 2,5 mg/ml, tedy 2 500 mcg/ml. Jeden dílek inzulinové stříkačky U-100 je pak 25 mcg a dávka 60 mcg odpovídá necelým 2,5 dílku.\n\nA tady je jádro problému: 2,5 dílku se na inzulinové stříkačce odměřuje špatně a chyba o jeden dílek je u této látky chyba o 40 %. U léku, jehož hlavním rizikem je hypoglykemie v kombinaci s inzulinem, to není detail.",
+      "en": "This is the approved dosing from the US product's labelling, not a community estimate. Two things in it are routinely omitted in community practice, and those are exactly what decides safety.\n\nFirst: at initiation the mealtime insulin dose is halved and raised back only according to measured values. Someone adding pramlintide to their existing insulin without any change is doing precisely what the labelling warning is about.\n\nSecond: pramlintide and insulin must not be mixed in one syringe. The solutions have different pH and mixing changes the behaviour of both.\n\nHow it looks outside a pharmacy: the US product is a ready pen with a metered dose and is not reconstituted. On the grey market pramlintide appears as powder in a vial, and that is where reconstitution comes in. A worked conversion: a 5 mg vial reconstituted with 2 ml of bacteriostatic water gives 2.5 mg/ml, i.e. 2,500 mcg/ml. One mark on a U-100 insulin syringe is then 25 mcg, and a 60 mcg dose is just under 2.5 marks.\n\nAnd here is the crux: 2.5 marks is hard to measure on an insulin syringe, and being one mark out is a 40 % error with this substance. For a medicine whose main risk is hypoglycaemia in combination with insulin, that is not a detail."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "dlouhodobé podávání, ve studiích až 52 týdnů",
+    "notes": {
+      "cs": "Necykluje se. Jako doplněk k inzulinu se podává trvale, dokud dává smysl.\n\nPo vysazení je třeba počítat s tím, že se vrátí původní potřeba inzulinu k jídlu. Kdo si při nasazení dávku inzulinu snížil, musí ji při vysazení zase upravit, jinak bude mít po jídle vysoké hodnoty.",
+      "en": "It is not cycled. As an addition to insulin it is given continuously for as long as it makes sense.\n\nAfter stopping, the original mealtime insulin requirement returns. Someone who lowered their insulin dose when starting has to adjust it again when stopping, otherwise their post-meal values will run high."
+    }
+  },
+  "reconstitution": {
+    "applicable": true,
+    "commonVialSizes": [
+      5
+    ],
+    "diluent": "bakteriostatická voda",
+    "storageLyophilized": {
+      "cs": "Prášek v chladničce, chráněný před světlem.",
+      "en": "Powder refrigerated and protected from light."
+    },
+    "storageReconstituted": {
+      "cs": "Po naředění v chladničce. Americké pero má po prvním použití určenou dobu použitelnosti při pokojové teplotě; na doma naředěnou vialku se ta doba vztahovat nedá, protože jde o jiný přípravek s jiným složením roztoku.",
+      "en": "Refrigerated after reconstitution. The US pen has a defined in-use period at room temperature after first use; that period cannot be applied to a vial reconstituted at home, because it is a different product with a different solution composition."
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Registrovaný přípravek je hotové pero, které se neředí. Ředění se týká jen prášku z šedého trhu.\n\nU pramlintidu má ředění jednu zvláštnost proti ostatním peptidům: dávky jsou v mikrogramech, ale vialky se prodávají po miligramech. Rozdíl mezi tím, co je na štítku, a tím, co se píchá, je tedy tisícinásobný a řádová chyba se tu udělá snadněji než u látek dávkovaných v miligramech.\n\nProto je namístě naředit větším objemem, než by člověk volil jinak. Čím zředěnější roztok, tím víc dílků na stejnou dávku a tím menší dopad chyby o jeden dílek.",
+      "en": "The registered product is a ready pen and is not reconstituted. Reconstitution concerns only grey-market powder.\n\nWith pramlintide, reconstitution has one peculiarity compared with other peptides: doses are in micrograms but vials are sold in milligrams. The gap between what is on the label and what is injected is therefore a thousandfold, and an order-of-magnitude error is easier to make here than with substances dosed in milligrams.\n\nThat is why reconstituting with a larger volume than one would otherwise choose makes sense. The more dilute the solution, the more marks for the same dose and the smaller the impact of being one mark out."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [
+      {
+        "cs": "Nevolnost, zejména v prvních týdnech",
+        "en": "Nausea, especially in the first weeks"
+      },
+      {
+        "cs": "Snížená chuť k jídlu",
+        "en": "Reduced appetite"
+      }
+    ],
+    "common": [
+      {
+        "cs": "Zvracení",
+        "en": "Vomiting"
+      },
+      {
+        "cs": "Bolest hlavy",
+        "en": "Headache"
+      },
+      {
+        "cs": "Únava a závrať",
+        "en": "Fatigue and dizziness"
+      },
+      {
+        "cs": "Bolest břicha",
+        "en": "Abdominal pain"
+      },
+      {
+        "cs": "Reakce v místě vpichu",
+        "en": "Injection site reactions"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Alergická reakce v místě vpichu",
+        "en": "Allergic reaction at the injection site"
+      },
+      {
+        "cs": "Výrazně zpomalené vyprazdňování žaludku s pocitem plnosti hodiny po jídle",
+        "en": "Markedly delayed stomach emptying with fullness hours after a meal"
+      }
+    ],
+    "serious": [
+      {
+        "cs": "Těžká hypoglykemie s poruchou vědomí při současné léčbě inzulinem",
+        "en": "Severe hypoglycaemia with impaired consciousness when used with insulin"
+      },
+      {
+        "cs": "Odvodnění následkem přetrvávajícího zvracení",
+        "en": "Dehydration from persistent vomiting"
+      }
+    ],
+    "frequencyDataSource": "postmarketing",
+    "onsetTiming": {
+      "cs": "Nevolnost je nejsilnější v prvních dvou až čtyřech týdnech a při pomalé titraci obvykle slábne. Riziko hypoglykemie je naopak největší v prvních čtyřech týdnech, tedy dokud se dávka inzulinu neusadí.",
+      "en": "Nausea is strongest in the first two to four weeks and usually eases with slow titration. The hypoglycaemia risk, by contrast, is highest in the first four weeks, i.e. until the insulin dose settles."
+    },
+    "reversibility": {
+      "cs": "Účinek odezní během hodin po vysazení, protože poločas je krátký. To je proti dlouhodobě působícím látkám výhoda: chybu lze přečkat, ne s ní žít týdny.",
+      "en": "The effect wears off within hours of stopping, because the half-life is short. Against long-acting substances that is an advantage: a mistake can be waited out rather than lived with for weeks."
+    },
+    "note": {
+      "cs": "Frekvence pocházejí z registračních studií a z dvaceti let sledování po uvedení na trh. Je to jeden z mála peptidů v této databázi, u kterého se dá říct, jak často se co stane, a to na základě skutečného sledování, ne odhadu.",
+      "en": "The frequencies come from the pivotal trials and twenty years of post-marketing surveillance. It is one of the few peptides in this database where how often something happens can be stated on the basis of real monitoring rather than estimation."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Neschopnost rozpoznat příznaky nízké hladiny cukru",
+        "en": "Inability to recognise the symptoms of low blood sugar"
+      },
+      {
+        "cs": "Prokázané výrazně opožděné vyprazdňování žaludku (gastroparéza)",
+        "en": "Documented markedly delayed gastric emptying (gastroparesis)"
+      },
+      {
+        "cs": "Opakované těžké hypoglykemie v posledním půl roce",
+        "en": "Repeated severe hypoglycaemia in the past six months"
+      },
+      {
+        "cs": "Glykovaný hemoglobin nad hranicí, při které se cukrovka považuje za neuspokojivě kompenzovanou, bez současné úpravy léčby",
+        "en": "Glycated haemoglobin above the level at which diabetes is considered poorly controlled, without treatment being adjusted at the same time"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Užívání léků zpomalujících vyprazdňování žaludku",
+        "en": "Use of medicines that slow gastric emptying"
+      },
+      {
+        "cs": "Pokročilé onemocnění ledvin",
+        "en": "Advanced kidney disease"
+      },
+      {
+        "cs": "Nepravidelný režim jídla",
+        "en": "An irregular eating pattern"
+      },
+      {
+        "cs": "Nízká tělesná hmotnost",
+        "en": "Low body weight"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Lidé užívající inzulin bez úpravy jeho dávky",
+          "en": "People taking insulin without adjusting its dose"
+        },
+        "concern": {
+          "cs": "Tohle je situace, kvůli které lék nese nejpřísnější typ varování. Při zahájení se dávka inzulinu k jídlu snižuje na polovinu. Bez toho stoupá riziko těžké hypoglykemie, a to nejvíc v prvních čtyřech týdnech.",
+          "en": "This is the situation for which the medicine carries the strictest type of warning. At initiation the mealtime insulin dose is halved. Without that, the risk of severe hypoglycaemia rises, most of all in the first four weeks."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé bez cukrovky užívající lék na hubnutí",
+          "en": "People without diabetes using it for weight loss"
+        },
+        "concern": {
+          "cs": "Studie u obezity bez cukrovky ukázaly úbytek několika kilogramů, což je vedle jiných dostupných možností málo za injekci ke každému jídlu. Chybí přitom schválené dávkování pro tuhle situaci a člověk bez cukrovky si glykemii neměří, takže nemá jak zachytit blížící se potíž.",
+          "en": "Trials in obesity without diabetes showed a loss of a few kilograms, which is little for an injection with every meal next to other available options. There is no approved dosing for this situation, and a person without diabetes does not measure their glucose, so they have no way to catch trouble approaching."
+        },
+        "severity": "caution"
+      },
+      {
+        "population": {
+          "cs": "Děti a mladiství",
+          "en": "Children and adolescents"
+        },
+        "concern": {
+          "cs": "Lék není schválen pro použití u dětí. Data z této věkové skupiny jsou omezená a riziko hypoglykemie je tu praktičtěji obtížnější uhlídat.",
+          "en": "The medicine is not approved for use in children. Data in this age group are limited and the hypoglycaemia risk is practically harder to manage here."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Data u těhotných jsou omezená. Cukrovka v těhotenství se vede podle zvláštních pravidel a přidávat k inzulinu lék s rizikem hypoglykemie a se sníženým příjmem potravy není namístě.",
+          "en": "Data in pregnancy are limited. Diabetes in pregnancy is managed under separate rules, and adding to insulin a medicine that risks hypoglycaemia and reduces food intake is not appropriate."
+        },
+        "severity": "avoid"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Inzulin",
+        "description": {
+          "cs": "Zásadní interakce, kvůli které lék nese nejpřísnější typ varování. Při zahájení se dávka inzulinu k jídlu snižuje na polovinu a upravuje se podle měření. Obě látky se nesmí míchat v jedné stříkačce.",
+          "en": "The key interaction, the reason the medicine carries the strictest type of warning. At initiation the mealtime insulin dose is halved and then adjusted according to measurements. The two must not be mixed in one syringe."
+        },
+        "severity": "high",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Léky podávané ústy, u kterých záleží na rychlosti vstřebání",
+        "description": {
+          "cs": "Zpomalené vyprazdňování žaludku posouvá vstřebání. U léků, které mají zabrat rychle, například u léků proti bolesti, se doporučuje podat je s hodinovým odstupem.",
+          "en": "Delayed stomach emptying shifts absorption. For medicines meant to act quickly, painkillers for example, taking them an hour apart is recommended."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Léky zpomalující vyprazdňování žaludku a léky s anticholinergním působením",
+        "description": {
+          "cs": "Účinky se sčítají a mohou vést k výraznému zadržení jídla v žaludku.",
+          "en": "The effects add up and can lead to marked retention of food in the stomach."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Alkohol",
+        "description": {
+          "cs": "Alkohol tlumí uvolňování cukru z jater, tedy tutéž obranu, kterou tlumí pramlintid přes glukagon. Souběh s inzulinem je nejrizikovější kombinace vůbec.",
+          "en": "Alcohol suppresses the release of sugar from the liver, the same defence pramlintide suppresses via glucagon. Together with insulin this is the riskiest combination of all."
+        },
+        "severity": "high",
+        "evidenceBasis": "documented"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Opakované epizody nízkého cukru, zejména do tří hodin po jídle",
+        "en": "Repeated low blood sugar episodes, especially within three hours of a meal"
+      },
+      {
+        "cs": "Hypoglykemie, kterou člověk nepozná dřív, než se objeví zmatenost",
+        "en": "Hypoglycaemia not noticed before confusion sets in"
+      },
+      {
+        "cs": "Zvracení, které nedovolí pít nebo jíst",
+        "en": "Vomiting that prevents drinking or eating"
+      },
+      {
+        "cs": "Pocit, že jídlo zůstává v žaludku hodiny, s vyzvracením nestráveného jídla",
+        "en": "A sense that food stays in the stomach for hours, with vomiting of undigested food"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Glykemie před jídlem a přibližně dvě hodiny po jídle, v prvních týdnech častěji",
+        "en": "Blood glucose before a meal and about two hours after, more often in the first weeks"
+      },
+      {
+        "cs": "Dávka inzulinu k jídlu a její úpravy podle naměřených hodnot",
+        "en": "The mealtime insulin dose and its adjustments according to measured values"
+      },
+      {
+        "cs": "Tělesná hmotnost",
+        "en": "Body weight"
+      },
+      {
+        "cs": "Glykovaný hemoglobin každé tři měsíce",
+        "en": "Glycated haemoglobin every three months"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "kagrilintid",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Obě látky jsou analogy téhož hormonu a působí na stejný receptor. Podávat je současně znamená stimulovat jednu dráhu dvakrát, nikoli přidat něco nového.\n\nLiší se jen délkou působení: pramlintid necelou hodinu, kagrilintid týden. Souběh proto znamená, že se ke stálé hladině přidávají špičky před jídly, a s nimi i zesílené tlumení glukagonu.",
+        "en": "Both substances are analogues of the same hormone and act on the same receptor. Giving them together means stimulating one pathway twice, not adding anything new.\n\nThey differ only in duration: pramlintide under an hour, cagrilintide a week. Running them together therefore means adding pre-meal peaks on top of a steady level, and with them intensified glucagon suppression."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Zesílené tlumení glukagonu a s ním vyšší riziko hypoglykemie",
+          "en": "Intensified glucagon suppression and with it a higher risk of hypoglycaemia"
+        },
+        {
+          "cs": "Sečtená nevolnost bez přírůstku účinku",
+          "en": "Additive nausea with no gain in effect"
+        }
+      ]
+    },
+    {
+      "partnerId": "semaglutid",
+      "relationship": "theoretical_synergy",
+      "rationale": {
+        "cs": "Působí jinou cestou než semaglutid, takže úvaha o doplnění je stejná jako u kagrilintidu, a ta se ve studii fáze 3 potvrdila. Rozdíl je v tom, že s pramlintidem taková studie neproběhla.\n\nPraktická překážka je zřejmá: semaglutid je jedna injekce týdně, pramlintid tři až čtyři denně. Kombinace by znamenala vyměnit pohodlí za účinek, jehož velikost nikdo nezměřil.\n\nA obě látky zpomalují vyprazdňování žaludku, takže se to sčítá.",
+        "en": "It works by a different route from semaglutide, so the complementarity argument is the same as for cagrilintide, and that one was confirmed in a phase 3 trial. The difference is that no such trial was done with pramlintide.\n\nThe practical obstacle is obvious: semaglutide is one injection a week, pramlintide three or four a day. The combination would trade convenience for an effect whose size nobody has measured.\n\nAnd both substances slow stomach emptying, so that adds up."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Sečtené zpomalení vyprazdňování žaludku až po zadržení jídla na hodiny",
+          "en": "Additive delay of stomach emptying, up to food being retained for hours"
+        },
+        {
+          "cs": "Sečtená nevolnost u dvou látek, které ji každá způsobují samostatně",
+          "en": "Additive nausea from two substances that each cause it alone"
+        },
+        {
+          "cs": "Riziko příjmu, který nepokryje potřebu bílkovin",
+          "en": "A risk of an intake that fails to cover protein needs"
+        }
+      ]
+    },
+    {
+      "partnerId": "hgh",
+      "relationship": "avoid",
+      "rationale": {
+        "cs": "Růstový hormon zhoršuje citlivost na inzulin a zvyšuje hladinu cukru. Pramlintid působí opačně a navíc tlumí obranu proti poklesu cukru.\n\nVýsledkem není vyrovnání, ale nepředvídatelné kolísání. U člověka, který si k tomu píchá inzulin, se tím rozbíjí to jediné, o co se dá při dávkování opřít: odhad, jak se hladina cukru po jídle zachová.",
+        "en": "Growth hormone worsens insulin sensitivity and raises blood sugar. Pramlintide does the opposite and additionally suppresses the defence against a falling sugar.\n\nThe result is not a balance but unpredictable swings. In someone also injecting insulin, this breaks the one thing dosing can rest on: an estimate of how blood sugar will behave after a meal."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Nepředvídatelné kolísání glykemie u člověka, který podle ní dávkuje inzulin",
+          "en": "Unpredictable glucose swings in someone who doses insulin according to it"
+        },
+        {
+          "cs": "Riziko těžké hypoglykemie ve chvíli, kdy působení růstového hormonu odezní",
+          "en": "A risk of severe hypoglycaemia as the growth hormone effect wears off"
+        },
+        {
+          "cs": "Zhoršená kompenzace cukrovky při současném zdánlivém zlepšení hodnot po jídle",
+          "en": "Worsened overall diabetes control despite apparently improved post-meal values"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "approved_drug",
+    "detail": {
+      "cs": "Ve Spojených státech registrovaný léčivý přípravek na předpis, schválený od roku 2005. Nese v americkém systému nejpřísnější typ varování kvůli riziku těžké hypoglykemie při současné léčbě inzulinem.",
+      "en": "A registered prescription medicine in the United States, approved since 2005. In the US system it carries the strictest type of warning because of the risk of severe hypoglycaemia when used together with insulin."
+    },
+    "approvedIndications": [
+      {
+        "cs": "Doplněk k inzulinu u dospělých s cukrovkou 1. typu, u kterých se nedaří dosáhnout cílových hodnot po jídle",
+        "en": "Addition to insulin in adults with type 1 diabetes not reaching post-meal targets"
+      },
+      {
+        "cs": "Doplněk k inzulinu u dospělých s cukrovkou 2. typu za stejných podmínek",
+        "en": "Addition to insulin in adults with type 2 diabetes under the same conditions"
+      }
+    ],
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice ani v Evropské unii není registrovaný. Evropská žádost byla v roce 2008 stažena a od té doby se o registraci neusilovalo, takže tu lék legální cestou dostupný není.\n\nCo se nabízí jinudy, není americký přípravek, ale prášek ve vialce bez kontroly jakosti. U látky dávkované v mikrogramech, jejímž hlavním rizikem je hypoglykemie, je to rozdíl, který stojí za pozornost.",
+      "en": "It is not registered in Czechia or the European Union. The European application was withdrawn in 2008 and registration has not been pursued since, so the medicine is not available here by legal means.\n\nWhat is offered by other routes is not the US product but powder in a vial with no quality control. For a substance dosed in micrograms whose main risk is hypoglycaemia, that difference deserves attention."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 332,
+    "glyph": "metabolic"
+  },
+  "sources": [
+    {
+      "title": "Symlin (pramlintide) prescribing information",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=021332",
+      "type": "regulatory"
+    },
+    {
+      "title": "Pramlintide as an adjunct to insulin in type 1 diabetes — randomised trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=pramlintide+type+1+diabetes+randomized",
+      "type": "pubmed"
+    },
+    {
+      "title": "Pramlintide in obesity without diabetes",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=pramlintide+obesity+weight",
+      "type": "pubmed"
+    },
+    {
+      "title": "Přehled publikací k pramlintidu na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=pramlintide",
+      "type": "pubmed"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}

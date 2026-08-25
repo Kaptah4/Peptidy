@@ -1,0 +1,686 @@
+{
+  "id": "dulaglutid",
+  "name": "Dulaglutid",
+  "aliases": [
+    "dulaglutide",
+    "Trulicity",
+    "LY2189265"
+  ],
+  "isPeptide": true,
+  "chemicalClass": "fusion_protein",
+  "classNote": {
+    "cs": "Není to peptid v běžném smyslu, ale fúzní bílkovina. Dvě upravené kopie GLP-1 jsou navázané na fragment protilátky, konkrétně na část zvanou Fc.\n\nTa protilátková část nemá s imunitou co dělat. Slouží jako kotva: molekula je díky ní tak velká, že se neztrácí ledvinami, a zároveň se recykluje stejným mechanismem, kterým tělo šetří vlastní protilátky. Odtud poločas v řádu dnů.\n\nZ velikosti plyne i praktický důsledek, který u ostatních látek této skupiny neplatí: dulaglutid se nedá vyrobit chemickou syntézou. Musí ho vyrobit živé buňky v bioreaktoru.",
+    "en": "This is not a peptide in the usual sense but a fusion protein. Two modified copies of GLP-1 are attached to an antibody fragment, specifically the part called Fc.\n\nThat antibody part has nothing to do with immunity. It serves as an anchor: it makes the molecule large enough not to be lost through the kidneys, and it is recycled by the same mechanism the body uses to conserve its own antibodies. Hence a half-life measured in days.\n\nIts size also has a practical consequence that does not apply to the other substances in this class: dulaglutide cannot be made by chemical synthesis. Living cells in a bioreactor have to make it."
+  },
+  "molecularWeight": 63000,
+  "categories": [
+    "metabolic"
+  ],
+  "primaryCategory": "metabolic",
+  "history": {
+    "discoveredYear": 2005,
+    "discoveredBy": "Eli Lilly",
+    "originalPurpose": {
+      "cs": "Vznikl jako lék na cukrovku 2. typu v době, kdy se hledal způsob, jak z GLP-1 udělat týdenní injekci. Přírodní GLP-1 vydrží v těle asi dvě minuty, takže se muselo najít, čím ho ukotvit.\n\nZatímco jiné firmy sáhly po mastné kyselině a vazbě na albumin, Eli Lilly zvolila fragment protilátky. Výsledek je stejný, tedy týdenní podávání, ale cestou přes výrazně větší molekulu.",
+      "en": "It was created as a type 2 diabetes drug at a time when the search was on for a way to turn GLP-1 into a weekly injection. Natural GLP-1 lasts about two minutes in the body, so something had to be found to anchor it.\n\nWhile other companies reached for a fatty acid and albumin binding, Eli Lilly chose an antibody fragment. The result is the same, weekly dosing, but by way of a much larger molecule."
+    },
+    "milestones": [
+      {
+        "year": 2014,
+        "event": {
+          "cs": "Schválen americkým i evropským lékovým úřadem pro léčbu cukrovky 2. typu. Je to jedna z prvních týdenních injekcí této skupiny.",
+          "en": "Approved by both the US and European regulators for the treatment of type 2 diabetes. It is one of the first weekly injections of this class."
+        }
+      },
+      {
+        "year": 2019,
+        "event": {
+          "cs": "Zveřejněna studie REWIND na 9 901 pacientech sledovaných v průměru pět let. Ukázala snížení výskytu srdečních příhod a cévních mozkových příhod, a to i u lidí, kteří srdeční onemocnění dosud neměli.",
+          "en": "The REWIND trial in 9,901 patients followed for an average of five years was published. It showed a reduction in heart attacks and strokes, including in people who had no heart disease to start with."
+        }
+      },
+      {
+        "year": 2020,
+        "event": {
+          "cs": "Schváleny vyšší dávky 3 mg a 4,5 mg týdně, které přinášejí větší pokles glykovaného hemoglobinu i hmotnosti.",
+          "en": "Higher doses of 3 mg and 4.5 mg weekly are approved, giving a greater fall in glycated haemoglobin and weight."
+        }
+      },
+      {
+        "year": 2023,
+        "event": {
+          "cs": "Poptávka po lécích na hubnutí vede k výpadkům dodávek i u dulaglutidu, přestože na obezitu schválený není. Část pacientů s cukrovkou se kvůli tomu musí přeléčit na jiné přípravky.",
+          "en": "Demand for weight-loss drugs leads to supply shortages of dulaglutide too, even though it is not approved for obesity. Some patients with diabetes have to be switched to other products as a result."
+        }
+      }
+    ],
+    "currentDevelopmentStatus": {
+      "cs": "Zavedený, běžně předepisovaný lék na cukrovku 2. typu. V České republice je registrovaný a za daných podmínek hrazený ze zdravotního pojištění.\n\nNa šedém trhu se prakticky nevyskytuje, a to z technického důvodu popsaného níže. Je to jeden z mála záznamů v této databázi, kde otázka „co je doopravdy ve vialce\" nevzniká, protože se prodává jen lékárenské pero.",
+      "en": "An established, routinely prescribed medicine for type 2 diabetes. In Czechia it is registered and, under given conditions, reimbursed from health insurance.\n\nIt is practically absent from the grey market, for the technical reason described below. It is one of the few entries in this database where the question \"what is really in the vial\" does not arise, because only the pharmacy pen is sold."
+    }
+  },
+  "pharmacokinetics": {
+    "halfLifeHours": 120,
+    "halfLifeRange": "přibližně 5 dní",
+    "halfLifeSource": "manufacturer_label",
+    "halfLifeSourceCitation": "Souhrn údajů o přípravku Trulicity (EMA)",
+    "halfLifeNote": {
+      "cs": "Poločas kolem pěti dní stačí na týdenní podávání. Zajišťuje ho protilátkový fragment dvěma způsoby: molekula je příliš velká na to, aby prošla ledvinami, a zároveň se váže na receptor, který v buňkách zachraňuje protilátky před rozložením a vrací je do oběhu.\n\nUstálená hladina nastává po dvou až čtyřech týdnech. To je rychleji než u látek s poločasem šesti a více dnů, ale pořád dost pomalu na to, aby se dávka neměnila každý týden.",
+      "en": "A half-life of about five days is enough for weekly dosing. The antibody fragment provides it in two ways: the molecule is too large to pass through the kidneys, and it binds a receptor that rescues antibodies inside cells from degradation and returns them to the circulation.\n\nSteady state arrives after two to four weeks. That is faster than with substances whose half-life is six days or more, but still slow enough that the dose should not be changed every week."
+    },
+    "routeSpecific": [
+      {
+        "route": "subcutaneous",
+        "halfLifeHours": 120
+      }
+    ],
+    "oralBioavailability": {
+      "cs": "Ústy nefunguje a u bílkoviny této velikosti to ani nelze obejít. Perorální formy, které existují u semaglutidu, jsou možné jen díky tomu, že jde o menší molekulu.",
+      "en": "It does not work by mouth, and with a protein this large there is no way around it. The oral forms that exist for semaglutide are possible only because that is a smaller molecule."
+    },
+    "metabolism": {
+      "cs": "Rozkládá se stejnými cestami jako tělu vlastní bílkoviny, tedy štěpením na aminokyseliny. Ledviny ani játra se na jeho odbourávání zvlášť nepodílejí, takže se dávka při jejich onemocnění obvykle neupravuje.",
+      "en": "Broken down by the same routes as the body's own proteins, i.e. cleaved into amino acids. Neither the kidneys nor the liver play a special part in its clearance, so the dose is usually not adjusted in their disease."
+    },
+    "steadyStateNote": {
+      "cs": "Ustálený stav nastává po dvou až čtyřech týdnech na stejné dávce.",
+      "en": "Steady state is reached after two to four weeks on the same dose."
+    }
+  },
+  "evidence": {
+    "grade": "A",
+    "summary": {
+      "cs": "Patří k nejlépe doloženým látkám v celé databázi. Za sebou má program studií AWARD s tisíci účastníků a hlavně studii REWIND: téměř deset tisíc lidí sledovaných v průměru pět let.\n\nREWIND je důležitá z důvodu, který se u ostatních peptidů nevidí. Neptala se, o kolik klesne hmotnost nebo glykovaný hemoglobin, ale jestli lidé míň umírají na srdeční a cévní příhody. Odpověď byla ano, a to i u lidí, kteří srdeční onemocnění dosud neměli. To je typ důkazu, který u naprosté většiny látek v této databázi chybí úplně.\n\nNa hmotnost je dulaglutid mezi příbuznými léky spíš slabší: úbytek se pohybuje v jednotkách kilogramů, ne v desítkách procent. Kdo hledá hubnutí, sáhne po něčem jiném. Kdo má cukrovku 2. typu a k tomu kardiovaskulární riziko, dostává tady doložený přínos, který jinde není.",
+      "en": "It is among the best-documented substances in the whole database. Behind it stand the AWARD trial programme with thousands of participants and, above all, the REWIND trial: nearly ten thousand people followed for an average of five years.\n\nREWIND matters for a reason not seen with the other peptides. It did not ask by how much weight or glycated haemoglobin falls, but whether people die less often of cardiac and vascular events. The answer was yes, including in people with no prior heart disease. That is a type of evidence entirely absent for the vast majority of substances in this database.\n\nOn weight, dulaglutide is on the weaker side among its relatives: the loss runs to a few kilograms, not tens of percent. Anyone looking for weight loss will reach for something else. Anyone with type 2 diabetes and cardiovascular risk gets a documented benefit here that is not available elsewhere."
+    },
+    "humanTrialCount": 20,
+    "largestHumanTrialN": 9901,
+    "findings": [
+      {
+        "claim": {
+          "cs": "U pacientů s cukrovkou 2. typu snížilo pětileté podávání výskyt srdečních a cévních mozkových příhod proti placebu, a to i u těch, kteří dosud srdeční onemocnění neměli.",
+          "en": "In patients with type 2 diabetes, five years of treatment reduced cardiac and cerebrovascular events versus placebo, including in those with no prior heart disease."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "participantCount": 9901,
+        "durationWeeks": 280,
+        "outcome": "positive",
+        "citation": "Studie REWIND, The Lancet, 2019."
+      },
+      {
+        "claim": {
+          "cs": "Ve stejné studii došlo ke zpomalení zhoršování ledvinných funkcí, měřeného poklesem vylučování bílkoviny do moči.",
+          "en": "In the same trial, the worsening of kidney function slowed, measured by a fall in protein excretion into the urine."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "participantCount": 9901,
+        "durationWeeks": 280,
+        "outcome": "positive",
+        "citation": "Ledvinná analýza studie REWIND, The Lancet Diabetes and Endocrinology, 2019."
+      },
+      {
+        "claim": {
+          "cs": "V přímém srovnání se semaglutidem 1 mg snížil semaglutid glykovaný hemoglobin i hmotnost víc než dulaglutid 1,5 mg.",
+          "en": "In a head-to-head against semaglutide 1 mg, semaglutide lowered both glycated haemoglobin and weight more than dulaglutide 1.5 mg."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "participantCount": 1201,
+        "durationWeeks": 40,
+        "outcome": "mixed",
+        "citation": "Studie SUSTAIN 7, přímé srovnání semaglutidu a dulaglutidu, 2018."
+      },
+      {
+        "claim": {
+          "cs": "Vyšší dávky 3 mg a 4,5 mg týdně snížily glykovaný hemoglobin i hmotnost víc než dávka 1,5 mg, za cenu častějších trávicích potíží.",
+          "en": "The higher doses of 3 mg and 4.5 mg weekly lowered glycated haemoglobin and weight more than 1.5 mg, at the cost of more frequent digestive problems."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "participantCount": 1842,
+        "durationWeeks": 52,
+        "outcome": "positive",
+        "citation": "Studie AWARD-11, 2020."
+      },
+      {
+        "claim": {
+          "cs": "Úbytek hmotnosti se ve studiích pohyboval nejčastěji mezi dvěma a pěti kilogramy podle dávky, tedy výrazně méně než u novějších látek této skupiny.",
+          "en": "Weight loss in the trials most often ran between two and five kilograms depending on dose, markedly less than with newer substances in this class."
+        },
+        "species": "human",
+        "studyType": "rct",
+        "outcome": "mixed",
+        "citation": "Souhrn programu AWARD, 2014 až 2020."
+      }
+    ],
+    "replicationStatus": "independently_replicated"
+  },
+  "risk": {
+    "tier": "R1",
+    "reasons": [
+      {
+        "cs": "Registrovaný lék s ověřenou jakostí, podávaný v hotovém peru s odměřenou dávkou. Riziko chybného převodu množství, které provází většinu látek v této databázi, tady odpadá.",
+        "en": "A registered medicine of verified quality, given in a ready pen with a metered dose. The risk of a conversion error that accompanies most substances in this database does not arise here."
+      },
+      {
+        "cs": "Bezpečnostní data pocházejí z téměř deseti tisíc pacientů sledovaných pět let a z deseti let běžného používání.",
+        "en": "Safety data come from nearly ten thousand patients followed for five years and from ten years of routine use."
+      },
+      {
+        "cs": "Nežádoucí účinky jsou převážně trávicí a při pomalé titraci zvládnutelné. Závažné příhody jsou vzácné.",
+        "en": "Adverse effects are predominantly digestive and manageable with slow titration. Serious events are rare."
+      },
+      {
+        "cs": "Zbývající riziko se týká hlavně kombinace s inzulinem a použití mimo schválenou indikaci, tedy u někoho, kdo cukrovku nemá.",
+        "en": "The remaining risk concerns mainly the combination with insulin and use outside the approved indication, i.e. in someone who does not have diabetes."
+      }
+    ],
+    "knownSeriousEvents": [
+      {
+        "cs": "Zánět slinivky břišní, hlášen vzácně",
+        "en": "Pancreatitis, reported rarely"
+      },
+      {
+        "cs": "Těžká hypoglykemie při současném užívání inzulinu nebo derivátů sulfonylurey",
+        "en": "Severe hypoglycaemia when used together with insulin or sulfonylureas"
+      },
+      {
+        "cs": "Odvodnění a zhoršení ledvinných funkcí následkem přetrvávajícího zvracení nebo průjmu",
+        "en": "Dehydration and worsening kidney function from persistent vomiting or diarrhoea"
+      }
+    ],
+    "requiresMedicalAdministration": false,
+    "theoreticalConcerns": [
+      {
+        "cs": "U hlodavců byly u této skupiny látek pozorovány nádory z C buněk štítné žlázy. U lidí to potvrzeno nebylo, ale je to důvod, proč se lék nepodává lidem s dědičným nádorovým syndromem štítné žlázy.",
+        "en": "In rodents this class of substances produced thyroid C-cell tumours. It has not been confirmed in humans, but it is why the medicine is not given to people with a hereditary thyroid tumour syndrome."
+      },
+      {
+        "cs": "Protilátková část molekuly je fragment lidské protilátky, ale organismus si přesto může vytvořit protilátky proti léku. Ve studiích se to stávalo vzácně a bez zjevného dopadu na účinek.",
+        "en": "The antibody part of the molecule is a fragment of a human antibody, yet the body can still form antibodies against the medicine. In the trials this happened rarely and with no apparent effect on efficacy."
+      },
+      {
+        "cs": "Rychlý pokles glykemie může přechodně zhoršit poškození sítnice u lidí s pokročilou diabetickou retinopatií. Je to popsáno u celé skupiny, ne jen u této látky.",
+        "en": "A rapid fall in blood sugar can transiently worsen retinal damage in people with advanced diabetic retinopathy. This is described for the whole class, not only this substance."
+      }
+    ]
+  },
+  "mechanism": {
+    "cs": "Dulaglutid dělá totéž co semaglutid a ostatní léky odvozené od GLP-1: napodobuje střevní hormon, který se vylučuje po jídle.\n\nTen hormon zesiluje vylučování inzulinu, ale jen tehdy, když je v krvi cukr. To je klíčová vlastnost a důvod, proč tyhle léky samy o sobě hypoglykemii nezpůsobují. Dále tlumí glukagon, zpomaluje vyprazdňování žaludku a v mozku snižuje chuť k jídlu.\n\nCo dulaglutid odlišuje, není mechanismus, ale konstrukce molekuly. Dva upravené kousky GLP-1 jsou přišité k fragmentu protilátky. Ten fragment plní roli plováku: díky němu je molekula tak velká, že ji ledviny nepropustí, a navíc se v buňkách zachycuje receptorem, který normálně recykluje protilátky. Tělo tak molekulu opakovaně vrací do oběhu místo aby ji zlikvidovalo.\n\nZ velikosti plyne i to, proč je dulaglutid mezi příbuznými látkami na hmotnost slabší. Velká molekula hůř proniká do mozkových oblastí, kde se rozhoduje o chuti k jídlu.",
+    "en": "Dulaglutide does the same as semaglutide and the other GLP-1 derived medicines: it mimics the gut hormone released after a meal.\n\nThat hormone boosts insulin secretion, but only when there is sugar in the blood. This is the key property and the reason these medicines do not by themselves cause hypoglycaemia. It also suppresses glucagon, slows stomach emptying and reduces appetite in the brain.\n\nWhat sets dulaglutide apart is not the mechanism but the construction of the molecule. Two modified pieces of GLP-1 are stitched to an antibody fragment. That fragment acts as a float: it makes the molecule large enough that the kidneys will not pass it, and inside cells it is caught by a receptor that normally recycles antibodies. The body thus repeatedly returns the molecule to circulation instead of destroying it.\n\nIts size also explains why dulaglutide is weaker on weight than its relatives. A large molecule penetrates less well into the brain areas where appetite is decided."
+  },
+  "mechanismSimple": {
+    "cs": "Napodobuje střevní hormon vylučovaný po jídle: pomáhá vyplavit inzulin, když je cukr vysoko, a tlumí hlad. Je to jeden z mála léků v této databázi, u kterého bylo doloženo, že lidé díky němu míň prodělají srdeční příhodu.",
+    "en": "It mimics the gut hormone released after a meal: it helps release insulin when sugar is high and dampens hunger. It is one of the few medicines in this database shown to actually reduce how often people have a heart attack."
+  },
+  "claimedUses": [
+    {
+      "cs": "Cukrovka 2. typu",
+      "en": "Type 2 diabetes"
+    },
+    {
+      "cs": "Snížení kardiovaskulárního rizika u cukrovky",
+      "en": "Reduction of cardiovascular risk in diabetes"
+    },
+    {
+      "cs": "Hubnutí",
+      "en": "Weight loss"
+    },
+    {
+      "cs": "Ochrana ledvin u cukrovky",
+      "en": "Kidney protection in diabetes"
+    }
+  ],
+  "demonstratedEffects": [
+    {
+      "cs": "Snížení glykovaného hemoglobinu u cukrovky 2. typu",
+      "en": "Reduced glycated haemoglobin in type 2 diabetes"
+    },
+    {
+      "cs": "Snížení výskytu srdečních a cévních mozkových příhod při pětiletém podávání",
+      "en": "Fewer cardiac and cerebrovascular events over five years of treatment"
+    },
+    {
+      "cs": "Zpomalení zhoršování ledvinných funkcí",
+      "en": "Slower worsening of kidney function"
+    },
+    {
+      "cs": "Úbytek hmotnosti v řádu jednotek kilogramů",
+      "en": "Weight loss on the order of a few kilograms"
+    }
+  ],
+  "mythsAndClaims": [
+    {
+      "claim": {
+        "cs": "Je to lék na hubnutí jako Ozempic, jen se předepisuje na cukrovku.",
+        "en": "It is a weight-loss drug like Ozempic, just prescribed for diabetes."
+      },
+      "verdict": "partially_supported",
+      "explanation": {
+        "cs": "Působí stejným mechanismem, ale síla je jiná. V přímém srovnání se semaglutidem dopadl dulaglutid hůř jak na glykovaný hemoglobin, tak na hmotnost. Úbytek se u něj pohybuje v jednotkách kilogramů.\n\nDůvodem je zřejmě velikost molekuly: fúzní bílkovina o hmotnosti šedesáti tisíc jednotek proniká hůř tam, kde se rozhoduje o chuti k jídlu.\n\nDulaglutid má jinou přednost, kterou semaglutid v tomto rozsahu doložený nemá: pětiletou studii, ve které se snížil výskyt srdečních příhod i u lidí bez předchozího srdečního onemocnění.",
+        "en": "It acts by the same mechanism, but the strength differs. In the head-to-head against semaglutide, dulaglutide came off worse on both glycated haemoglobin and weight. Its weight loss runs to a few kilograms.\n\nThe reason is apparently the size of the molecule: a fusion protein of sixty thousand units penetrates less well to where appetite is decided.\n\nDulaglutide has a different strength that semaglutide does not have documented to the same extent: a five-year trial in which cardiac events fell even in people without prior heart disease."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Dá se koupit levněji jako prášek od dodavatele, stejně jako semaglutid.",
+        "en": "It can be bought more cheaply as powder from a supplier, just like semaglutide."
+      },
+      "verdict": "contradicted",
+      "explanation": {
+        "cs": "Tohle je jeden z mála případů, kdy technická vlastnost molekuly zavírá dveře šedému trhu.\n\nSemaglutid, tirzepatid a další látky této skupiny jsou peptidy o několika desítkách aminokyselin. Ty se dají vyrobit chemickou syntézou, kterou zvládne dostatečně vybavená laboratoř.\n\nDulaglutid je fúzní bílkovina o hmotnosti kolem šedesáti tisíc jednotek, která se musí složit do správného tvaru a nese cukerné řetězce. Chemicky ji vyrobit nelze. Vzniká v geneticky upravených savčích buňkách v bioreaktoru, což je zařízení a technologie mimo dosah šedotržní výroby.\n\nCo se pod tímhle názvem případně nabízí jako prášek, tedy skoro jistě dulaglutid není.",
+        "en": "This is one of the few cases where a technical property of the molecule closes the door to the grey market.\n\nSemaglutide, tirzepatide and other substances in this class are peptides of a few dozen amino acids. They can be made by chemical synthesis, which a sufficiently equipped laboratory can manage.\n\nDulaglutide is a fusion protein of around sixty thousand units that must fold into the right shape and carries sugar chains. It cannot be made chemically. It arises in genetically modified mammalian cells in a bioreactor, equipment and technology beyond the reach of grey-market production.\n\nWhatever may be offered as powder under this name is therefore almost certainly not dulaglutide."
+      }
+    },
+    {
+      "claim": {
+        "cs": "Snižuje riziko infarktu, takže ho má smysl brát i bez cukrovky jako prevenci.",
+        "en": "It lowers heart attack risk, so it makes sense to take even without diabetes as prevention."
+      },
+      "verdict": "unsupported",
+      "explanation": {
+        "cs": "Studie REWIND probíhala výhradně u lidí s cukrovkou 2. typu. Ti měli zvýšené kardiovaskulární riziko právě kvůli ní a přínos se měřil proti tomuhle pozadí.\n\nU člověka bez cukrovky se stejný přínos očekávat nedá, protože chybí ta část účinku, která jde přes lepší kompenzaci cukru. Studie, která by to u lidí bez cukrovky ověřila, s dulaglutidem neproběhla.\n\nNeznamená to, že by účinek nemohl existovat. Znamená to, že tvrzení o prevenci se opírá o studii, která pro tuhle skupinu lidí neplatí.",
+        "en": "The REWIND trial ran exclusively in people with type 2 diabetes. They had raised cardiovascular risk because of it, and the benefit was measured against that background.\n\nIn someone without diabetes the same benefit cannot be expected, because the part of the effect that runs through better glucose control is missing. No trial testing this in people without diabetes was done with dulaglutide.\n\nThat does not mean the effect could not exist. It means the prevention claim rests on a trial that does not apply to this group of people."
+      }
+    }
+  ],
+  "dosing": {
+    "displayDosing": true,
+    "dataAvailable": true,
+    "dataOrigin": "approved_label",
+    "route": [
+      "subcutaneous"
+    ],
+    "unit": "mg",
+    "startingDose": "0,75 mg jednou týdně",
+    "maintenanceDose": "1,5 mg týdně; při nedostatečném účinku 3 mg a dále 4,5 mg týdně",
+    "maxReported": "4,5 mg týdně",
+    "titrationSchedule": "zvýšení dávky nejdříve po čtyřech týdnech na předchozí dávce",
+    "frequency": "jednou týdně",
+    "timing": {
+      "cs": "Jednou týdně ve stejný den, nezávisle na jídle. Den v týdnu lze změnit, pokud od poslední injekce uplynuly alespoň tři dny.",
+      "en": "Once weekly on the same day, independently of meals. The day of the week can be changed provided at least three days have passed since the last injection."
+    },
+    "notes": {
+      "cs": "Tohle je schválené dávkování z příbalové informace, ne komunitní odhad. Dulaglutid se v České republice předepisuje běžně a je za daných podmínek hrazený.\n\nRozdíl proti většině látek v této databázi stojí za to říct nahlas: přípravek přichází jako hotové pero s pevně danou dávkou. Nic se neředí, nic se nepřevádí na dílky a otázka, kolik účinné látky je uvnitř, nevzniká. U bílkoviny, kterou nelze vyrobit chemicky, ani žádná šedotržní obdoba prakticky neexistuje.\n\nJediná praktická poznámka k technice: pero se vpichuje do podkoží břicha, stehna nebo paže a místo se střídá. Jehla je v peru skrytá, takže si ho podávají i lidé, kterým injekce vadí.",
+      "en": "This is the approved dosing from the package information, not a community estimate. Dulaglutide is routinely prescribed in Czechia and reimbursed under given conditions.\n\nThe difference from most substances in this database is worth saying out loud: the product comes as a ready pen with a fixed dose. Nothing is reconstituted, nothing is converted into syringe marks, and the question of how much active substance is inside does not arise. For a protein that cannot be made chemically, no grey-market equivalent practically exists either.\n\nOne practical note on technique: the pen is injected into the subcutaneous tissue of the abdomen, thigh or arm, rotating the site. The needle is hidden inside the pen, so even people who dislike injections manage it."
+    }
+  },
+  "cycling": {
+    "typicalDuration": "dlouhodobé podávání, ve studiích až pět let",
+    "notes": {
+      "cs": "Necykluje se. Jako lék na chronické onemocnění se podává trvale.\n\nPo vysazení se glykemie i hmotnost vracejí k původním hodnotám. Přínos ve studii REWIND byl doložen pro pětileté nepřerušené podávání, ne pro kúry.",
+      "en": "It is not cycled. As a medicine for a chronic disease it is given continuously.\n\nAfter stopping, both blood sugar and weight return towards their original values. The benefit in REWIND was documented for five years of uninterrupted treatment, not for courses."
+    }
+  },
+  "reconstitution": {
+    "applicable": false,
+    "commonVialSizes": [],
+    "diluent": "nevztahuje se; přípravek se dodává jako hotový roztok v jednorázovém peru",
+    "storageLyophilized": {
+      "cs": "",
+      "en": ""
+    },
+    "storageReconstituted": {
+      "cs": "",
+      "en": ""
+    },
+    "lightSensitive": true,
+    "notes": {
+      "cs": "Neředí se. Přípravek je hotový roztok v jednorázovém peru, které se skladuje v chladničce a před vpichem se nechá chvíli ohřát na pokojovou teplotu, aby injekce méně pálila.\n\nPero snese omezenou dobu i pokojovou teplotu, konkrétní počet dní je uveden v příbalové informaci. Zmrazit se nesmí; zmražená bílkovina se poškodí a přípravek se musí vyhodit.",
+      "en": "It is not reconstituted. The product is a ready solution in a single-use pen, stored in the refrigerator and left to warm to room temperature briefly before injection so it stings less.\n\nThe pen tolerates room temperature for a limited period; the exact number of days is stated in the package information. It must not be frozen; a frozen protein is damaged and the product has to be discarded."
+    }
+  },
+  "sideEffects": {
+    "veryCommon": [
+      {
+        "cs": "Nevolnost",
+        "en": "Nausea"
+      },
+      {
+        "cs": "Průjem",
+        "en": "Diarrhoea"
+      },
+      {
+        "cs": "Zvracení",
+        "en": "Vomiting"
+      },
+      {
+        "cs": "Bolest břicha",
+        "en": "Abdominal pain"
+      }
+    ],
+    "common": [
+      {
+        "cs": "Snížená chuť k jídlu",
+        "en": "Reduced appetite"
+      },
+      {
+        "cs": "Zácpa a nadýmání",
+        "en": "Constipation and bloating"
+      },
+      {
+        "cs": "Únava",
+        "en": "Fatigue"
+      },
+      {
+        "cs": "Reakce v místě vpichu",
+        "en": "Injection site reactions"
+      },
+      {
+        "cs": "Zvýšení tepové frekvence",
+        "en": "Increased heart rate"
+      }
+    ],
+    "uncommon": [
+      {
+        "cs": "Žlučové kameny",
+        "en": "Gallstones"
+      },
+      {
+        "cs": "Zánět žlučníku",
+        "en": "Gallbladder inflammation"
+      },
+      {
+        "cs": "Alergická reakce",
+        "en": "Allergic reaction"
+      }
+    ],
+    "serious": [
+      {
+        "cs": "Zánět slinivky břišní",
+        "en": "Pancreatitis"
+      },
+      {
+        "cs": "Těžká hypoglykemie při současném užívání inzulinu nebo derivátů sulfonylurey",
+        "en": "Severe hypoglycaemia when used together with insulin or sulfonylureas"
+      },
+      {
+        "cs": "Zhoršení ledvinných funkcí následkem odvodnění",
+        "en": "Worsening kidney function from dehydration"
+      }
+    ],
+    "frequencyDataSource": "postmarketing",
+    "onsetTiming": {
+      "cs": "Trávicí potíže se objevují nejčastěji v prvních týdnech a po zvýšení dávky. Obvykle během několika týdnů slábnou.",
+      "en": "Digestive problems appear most often in the first weeks and after a dose increase. They usually ease within a few weeks."
+    },
+    "reversibility": {
+      "cs": "Účinky po vysazení odezní, ale postupně, protože se látka z těla ztrácí týdny. Následky odvodnění nebo zánětu slinivky vratné být nemusí.",
+      "en": "The effects resolve after stopping, but gradually, because the substance takes weeks to clear. The consequences of dehydration or pancreatitis may not be reversible."
+    },
+    "note": {
+      "cs": "Frekvence pocházejí z registračních studií a z více než deseti let hlášení z běžné praxe. Je to jeden z mála záznamů v této databázi, kde údaj o četnosti není odhad, ale doložené číslo.",
+      "en": "The frequencies come from the pivotal trials and more than ten years of routine-practice reporting. It is one of the few entries in this database where a frequency figure is not an estimate but a documented number."
+    }
+  },
+  "contraindications": {
+    "absolute": [
+      {
+        "cs": "Dědičný nádorový syndrom postihující štítnou žlázu (mnohočetná endokrinní neoplazie typu 2) nebo medulární karcinom štítné žlázy v anamnéze",
+        "en": "Hereditary tumour syndrome affecting the thyroid (multiple endocrine neoplasia type 2) or a history of medullary thyroid carcinoma"
+      },
+      {
+        "cs": "Přecitlivělost na účinnou látku",
+        "en": "Hypersensitivity to the active substance"
+      },
+      {
+        "cs": "Cukrovka 1. typu jako náhrada inzulinu",
+        "en": "Type 1 diabetes as a replacement for insulin"
+      },
+      {
+        "cs": "Diabetická ketoacidóza",
+        "en": "Diabetic ketoacidosis"
+      }
+    ],
+    "relative": [
+      {
+        "cs": "Prodělaný zánět slinivky břišní",
+        "en": "History of pancreatitis"
+      },
+      {
+        "cs": "Pokročilá diabetická retinopatie",
+        "en": "Advanced diabetic retinopathy"
+      },
+      {
+        "cs": "Těžké onemocnění trávicího traktu",
+        "en": "Severe gastrointestinal disease"
+      },
+      {
+        "cs": "Onemocnění žlučníku",
+        "en": "Gallbladder disease"
+      }
+    ],
+    "populationWarnings": [
+      {
+        "population": {
+          "cs": "Těhotenství a kojení",
+          "en": "Pregnancy and breastfeeding"
+        },
+        "concern": {
+          "cs": "Nedoporučuje se. V těhotenství se cukrovka vede inzulinem, u kterého je zkušeností nejvíc. Kvůli dlouhému poločasu je namístě lék vysadit alespoň měsíc před plánovaným otěhotněním.",
+          "en": "Not recommended. In pregnancy diabetes is managed with insulin, where experience is greatest. Because of the long half-life, stopping at least a month before a planned pregnancy is appropriate."
+        },
+        "severity": "avoid"
+      },
+      {
+        "population": {
+          "cs": "Lidé bez cukrovky užívající lék na hubnutí",
+          "en": "People without diabetes using it for weight loss"
+        },
+        "concern": {
+          "cs": "Na obezitu schválený není a mezi příbuznými látkami patří na hmotnost k těm slabším. Přínos ze studie REWIND se na lidi bez cukrovky nevztahuje, protože se u nich neměřil.",
+          "en": "It is not approved for obesity and is among the weaker of its relatives on weight. The REWIND benefit does not extend to people without diabetes, because it was not measured in them."
+        },
+        "severity": "caution"
+      },
+      {
+        "population": {
+          "cs": "Starší lidé",
+          "en": "Older people"
+        },
+        "concern": {
+          "cs": "Ve studii REWIND byla část účastníků starších sedmdesáti let a lék u nich snášeli podobně jako mladší. Pozornost si zaslouží úbytek hmotnosti a příjem bílkovin, protože ve vyšším věku má ztráta svalové hmoty vážnější důsledky.",
+          "en": "In REWIND a share of participants were over seventy and tolerated the medicine similarly to younger ones. Weight loss and protein intake deserve attention, because at an older age muscle loss has graver consequences."
+        },
+        "severity": "caution"
+      },
+      {
+        "population": {
+          "cs": "Děti a mladiství",
+          "en": "Children and adolescents"
+        },
+        "concern": {
+          "cs": "Použití u dětí není v Evropské unii schváleno. Data v této věkové skupině jsou omezená.",
+          "en": "Use in children is not approved in the European Union. Data in this age group are limited."
+        },
+        "severity": "no_data"
+      }
+    ],
+    "drugInteractions": [
+      {
+        "with": "Inzulin a deriváty sulfonylurey",
+        "description": {
+          "cs": "Kombinace zvyšuje riziko hypoglykemie. Při zahájení se dávky těchto léků obvykle snižují.",
+          "en": "The combination raises the risk of hypoglycaemia. At initiation the doses of these medicines are usually reduced."
+        },
+        "severity": "high",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Léky podávané ústy s úzkým terapeutickým rozmezím",
+        "description": {
+          "cs": "Zpomalené vyprazdňování žaludku mění rychlost vstřebávání. U léků, kde na hladině přesně záleží, to může znamenat rozdíl, i když je vliv u dulaglutidu menší než u látek s výraznějším zpomalením.",
+          "en": "Delayed stomach emptying changes the rate of absorption. For medicines where the level matters precisely, that can make a difference, though the effect is smaller with dulaglutide than with substances that slow emptying more."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      },
+      {
+        "with": "Léky odvodňující organismus",
+        "description": {
+          "cs": "Při průjmu nebo zvracení se ztráty tekutin sčítají a stoupá riziko zhoršení ledvinných funkcí.",
+          "en": "During diarrhoea or vomiting the fluid losses add up and the risk of worsening kidney function rises."
+        },
+        "severity": "moderate",
+        "evidenceBasis": "documented"
+      }
+    ],
+    "stopSignals": [
+      {
+        "cs": "Trvalá silná bolest v nadbřišku vystřelující do zad, možný zánět slinivky",
+        "en": "Persistent severe upper abdominal pain radiating to the back, possible pancreatitis"
+      },
+      {
+        "cs": "Zvracení nebo průjem, které nedovolí pít",
+        "en": "Vomiting or diarrhoea that prevents drinking"
+      },
+      {
+        "cs": "Otok obličeje nebo krku, dušnost nebo vyrážka po celém těle",
+        "en": "Swelling of the face or neck, breathlessness or a whole-body rash"
+      },
+      {
+        "cs": "Silná bolest pod pravým žeberním obloukem se zežloutnutím očního bělma",
+        "en": "Severe pain under the right rib cage with yellowing of the whites of the eyes"
+      }
+    ],
+    "monitoringSuggested": [
+      {
+        "cs": "Glykovaný hemoglobin každé tři měsíce",
+        "en": "Glycated haemoglobin every three months"
+      },
+      {
+        "cs": "Ledvinné funkce, zejména po epizodě zvracení nebo průjmu",
+        "en": "Kidney function, especially after an episode of vomiting or diarrhoea"
+      },
+      {
+        "cs": "Tělesná hmotnost",
+        "en": "Body weight"
+      },
+      {
+        "cs": "Oční vyšetření u lidí s diabetickou retinopatií",
+        "en": "Eye examination in people with diabetic retinopathy"
+      }
+    ]
+  },
+  "combinations": [
+    {
+      "partnerId": "semaglutid",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Obě látky obsazují receptor GLP-1. Podávat je současně znamená stimulovat jednu dráhu dvakrát, přičemž se receptor při obvyklých dávkách obsadí už jednou z nich.\n\nPřímé srovnání navíc ukázalo, že semaglutid je v obou sledovaných veličinách silnější. Kombinace tedy nepřidá účinek, jen nežádoucí účinky.\n\nV praxi vzniká souběh při přechodu z jedné látky na druhou. Obě mají poločas v řádu dnů, takže se překrývají několik týdnů, i když se druhá injekce už nepíchne.",
+        "en": "Both substances occupy the GLP-1 receptor. Giving them together means stimulating one pathway twice, when at usual doses either one already occupies the receptor.\n\nThe head-to-head also showed semaglutide is the stronger of the two on both measured variables. The combination therefore adds no effect, only adverse effects.\n\nIn practice the overlap arises when switching from one to the other. Both have half-lives measured in days, so they overlap for several weeks even if no further injection is given."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Sečtené trávicí potíže bez přírůstku účinku",
+          "en": "Additive digestive problems with no gain in effect"
+        },
+        {
+          "cs": "Překryv při přechodu z jedné látky na druhou trvá týdny",
+          "en": "The overlap when switching from one substance to the other lasts weeks"
+        }
+      ]
+    },
+    {
+      "partnerId": "tirzepatid",
+      "relationship": "redundant",
+      "rationale": {
+        "cs": "Tirzepatid obsazuje receptor GLP-1 stejně jako dulaglutid a k tomu přidává GIP. Přidat dulaglutid znamená zdvojit signál, který už je obsazený, a nepřidat nic nového.\n\nDůvod, proč se souběh v praxi objevuje, je obvykle přechod z jedné léčby na druhou. Tady je namístě počítat s tím, že se překryv počítá na týdny.",
+        "en": "Tirzepatide occupies the GLP-1 receptor just as dulaglutide does and adds GIP on top. Adding dulaglutide doubles a signal already occupied and adds nothing new.\n\nThe reason the overlap appears in practice is usually a switch from one treatment to another. Here it is worth reckoning that the overlap is measured in weeks."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Sečtené trávicí potíže bez přírůstku účinku",
+          "en": "Additive digestive problems with no gain in effect"
+        },
+        {
+          "cs": "Vyšší riziko hypoglykemie u člověka, který k tomu užívá inzulin",
+          "en": "Higher risk of hypoglycaemia in someone also taking insulin"
+        }
+      ]
+    },
+    {
+      "partnerId": "mk-677",
+      "relationship": "avoid",
+      "rationale": {
+        "cs": "MK-677 zvyšuje chuť k jídlu a zhoršuje citlivost na inzulin. Dulaglutid se podává právě proto, aby se citlivost na inzulin a kompenzace cukru zlepšily.\n\nU člověka s cukrovkou to znamená, že jedna látka pracuje proti druhé, a přitom se zhoršení nemusí projevit jinak než pozvolným vzestupem glykovaného hemoglobinu, tedy hodnoty, která se měří jednou za tři měsíce.",
+        "en": "MK-677 increases appetite and worsens insulin sensitivity. Dulaglutide is given precisely to improve insulin sensitivity and glucose control.\n\nIn a person with diabetes that means one substance works against the other, and the deterioration may show up only as a slow rise in glycated haemoglobin, a value measured once every three months."
+      },
+      "humanDataExists": false,
+      "addedRisks": [
+        {
+          "cs": "Zhoršení kompenzace cukrovky, které se pozná až s odstupem měsíců",
+          "en": "Worsened diabetes control that only becomes apparent months later"
+        },
+        {
+          "cs": "Zadržování vody a otoky, které maskují skutečný vývoj hmotnosti",
+          "en": "Water retention and swelling that mask the real trend in body weight"
+        },
+        {
+          "cs": "Protichůdné působení na chuť k jídlu ztěžuje posouzení, jestli léčba zabírá",
+          "en": "Opposing effects on appetite make it harder to judge whether the treatment is working"
+        }
+      ]
+    }
+  ],
+  "regulatory": {
+    "status": "approved_drug",
+    "detail": {
+      "cs": "Registrovaný léčivý přípravek na předpis v Evropské unii i ve Spojených státech, schválený od roku 2014.",
+      "en": "A registered prescription medicine in the European Union and the United States, approved since 2014."
+    },
+    "approvedIndications": [
+      {
+        "cs": "Léčba cukrovky 2. typu u dospělých, samostatně nebo s dalšími antidiabetiky",
+        "en": "Treatment of type 2 diabetes in adults, alone or with other diabetes medicines"
+      },
+      {
+        "cs": "Snížení kardiovaskulárního rizika u dospělých s cukrovkou 2. typu (Spojené státy)",
+        "en": "Reduction of cardiovascular risk in adults with type 2 diabetes (United States)"
+      }
+    ],
+    "wadaProhibited": false,
+    "controlledSubstanceConcern": false,
+    "czEuStatus": {
+      "cs": "V České republice registrovaný a běžně předepisovaný lék na cukrovku 2. typu, za stanovených podmínek hrazený ze zdravotního pojištění. Vydává se na předpis v lékárně jako hotové pero.\n\nJe to jeden z mála záznamů v této databázi, u kterého má smysl říct: pokud tuhle látku někdo potřebuje, cesta k ní vede přes diabetologa, ne přes internet. A pokud ji nepotřebuje, šedý trh mu ji stejně nenabídne, protože ji neumí vyrobit.",
+      "en": "In Czechia a registered and routinely prescribed medicine for type 2 diabetes, reimbursed from health insurance under set conditions. It is dispensed on prescription in a pharmacy as a ready pen.\n\nIt is one of the few entries in this database where it makes sense to say: if someone needs this substance, the route to it runs through a diabetologist, not the internet. And if they do not need it, the grey market will not offer it to them anyway, because it cannot make it."
+    }
+  },
+  "pricing": {
+    "displayPricing": true,
+    "bands": []
+  },
+  "visual": {
+    "accentHue": 5,
+    "glyph": "metabolic"
+  },
+  "sources": [
+    {
+      "title": "Souhrn údajů o přípravku Trulicity (EMA)",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/trulicity",
+      "type": "regulatory"
+    },
+    {
+      "title": "REWIND: dulaglutide and cardiovascular outcomes in type 2 diabetes",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=REWIND+dulaglutide+cardiovascular",
+      "type": "pubmed"
+    },
+    {
+      "title": "SUSTAIN 7: semaglutide versus dulaglutide head-to-head trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=SUSTAIN+7+semaglutide+dulaglutide",
+      "type": "pubmed"
+    },
+    {
+      "title": "Přehled publikací k dulaglutidu na PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=dulaglutide",
+      "type": "pubmed"
+    }
+  ],
+  "lastVerified": "2026-08-25",
+  "contentComplete": true
+}
